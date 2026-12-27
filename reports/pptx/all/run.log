@@ -1,0 +1,288 @@
+Logs ./work/pptxqa/qa-logs/run-A7J06K5O
+=== RUN   TestPPTXAllModels
+    pptx_test.go:54: 438 GLB files
+--- PASS: TestPPTXAllModels (1.53s)
+=== RUN   TestPPTXCoordinatesOrderAndPreservation
+--- PASS: TestPPTXCoordinatesOrderAndPreservation (0.04s)
+=== RUN   TestPPTXBatchBounds
+--- PASS: TestPPTXBatchBounds (0.00s)
+=== RUN   TestPPTXRejectSymlinks
+=== RUN   TestPPTXRejectSymlinks/教案
+=== RUN   TestPPTXRejectSymlinks/备课素材
+=== RUN   TestPPTXRejectSymlinks/batch
+=== RUN   TestPPTXRejectSymlinks/source
+=== RUN   TestPPTXRejectSymlinks/target
+=== RUN   TestPPTXRejectSymlinks/P-B4-P57.png
+=== RUN   TestPPTXRejectSymlinks/materials.json
+--- PASS: TestPPTXRejectSymlinks (0.05s)
+    --- PASS: TestPPTXRejectSymlinks/教案 (0.03s)
+    --- PASS: TestPPTXRejectSymlinks/备课素材 (0.00s)
+    --- PASS: TestPPTXRejectSymlinks/batch (0.00s)
+    --- PASS: TestPPTXRejectSymlinks/source (0.00s)
+    --- PASS: TestPPTXRejectSymlinks/target (0.01s)
+    --- PASS: TestPPTXRejectSymlinks/P-B4-P57.png (0.00s)
+    --- PASS: TestPPTXRejectSymlinks/materials.json (0.00s)
+=== RUN   TestPPTXRejectInvalidAnchors
+--- PASS: TestPPTXRejectInvalidAnchors (0.03s)
+=== RUN   TestPPTXRejectUnsafeOrDamaged
+--- PASS: TestPPTXRejectUnsafeOrDamaged (0.00s)
+=== RUN   TestPPTXActualExport
+--- PASS: TestPPTXActualExport (13.97s)
+=== RUN   TestPPTXAllVectors
+    pptx_test.go:474: 3400 SVGs
+--- PASS: TestPPTXAllVectors (5.94s)
+=== RUN   TestPPTXInteractive
+--- PASS: TestPPTXInteractive (0.27s)
+=== RUN   TestPPTXRejectInteractionConflict
+--- PASS: TestPPTXRejectInteractionConflict (0.03s)
+=== RUN   TestPPTXSinglePublish
+--- PASS: TestPPTXSinglePublish (0.08s)
+=== RUN   TestPPTXVideoPosters
+    pptx_test.go:643: 663 library H.264 videos
+--- PASS: TestPPTXVideoPosters (4.31s)
+=== RUN   TestPPTXInteractiveHTMLButton
+--- PASS: TestPPTXInteractiveHTMLButton (0.23s)
+PASS
+ok  	chemview	26.628s
+Artifacts ./work/pptxqa/native-zl46mp47
+Testing exported movie lab/mol/CH3CH2OH
+课堂 校验.pptx 8 items 3 native GLB worst projection 0.36 px
+仅跳转.pptx 0 items 0 native GLB worst projection 0 px
+分步校验.pptx 3 items 0 native GLB worst projection 0 px
+矢量校验.pptx 1 items 0 native GLB worst projection 0 px
+glb-001.pptx 24 items 24 native GLB worst projection 0.67 px
+glb-025.pptx 24 items 24 native GLB worst projection 0.66 px
+glb-049.pptx 24 items 24 native GLB worst projection 0.65 px
+glb-073.pptx 24 items 24 native GLB worst projection 0.69 px
+glb-097.pptx 24 items 24 native GLB worst projection 0.66 px
+glb-121.pptx 24 items 24 native GLB worst projection 0.67 px
+glb-145.pptx 24 items 24 native GLB worst projection 0.69 px
+glb-169.pptx 24 items 24 native GLB worst projection 0.67 px
+glb-193.pptx 24 items 24 native GLB worst projection 0.64 px
+glb-217.pptx 24 items 24 native GLB worst projection 0.66 px
+glb-241.pptx 24 items 24 native GLB worst projection 0.67 px
+glb-265.pptx 24 items 24 native GLB worst projection 0.67 px
+glb-289.pptx 24 items 24 native GLB worst projection 0.68 px
+glb-313.pptx 24 items 24 native GLB worst projection 0.67 px
+glb-337.pptx 24 items 24 native GLB worst projection 0.63 px
+glb-361.pptx 24 items 24 native GLB worst projection 0.66 px
+glb-385.pptx 24 items 24 native GLB worst projection 0.65 px
+glb-409.pptx 24 items 24 native GLB worst projection 0.81 px
+glb-433.pptx 6 items 6 native GLB worst projection 0.68 px
+svg-001.pptx 24 items 0 native GLB worst projection 0 px
+svg-025.pptx 24 items 0 native GLB worst projection 0 px
+svg-049.pptx 24 items 0 native GLB worst projection 0 px
+svg-073.pptx 24 items 0 native GLB worst projection 0 px
+svg-097.pptx 24 items 0 native GLB worst projection 0 px
+svg-121.pptx 24 items 0 native GLB worst projection 0 px
+svg-145.pptx 24 items 0 native GLB worst projection 0 px
+svg-169.pptx 24 items 0 native GLB worst projection 0 px
+svg-193.pptx 24 items 0 native GLB worst projection 0 px
+svg-217.pptx 24 items 0 native GLB worst projection 0 px
+svg-241.pptx 24 items 0 native GLB worst projection 0 px
+svg-265.pptx 24 items 0 native GLB worst projection 0 px
+svg-289.pptx 24 items 0 native GLB worst projection 0 px
+svg-313.pptx 24 items 0 native GLB worst projection 0 px
+svg-337.pptx 24 items 0 native GLB worst projection 0 px
+svg-361.pptx 24 items 0 native GLB worst projection 0 px
+svg-385.pptx 24 items 0 native GLB worst projection 0 px
+svg-409.pptx 24 items 0 native GLB worst projection 0 px
+svg-433.pptx 24 items 0 native GLB worst projection 0 px
+svg-457.pptx 24 items 0 native GLB worst projection 0 px
+svg-481.pptx 13 items 0 native GLB worst projection 0 px
+mp4-001.pptx 24 items 0 native GLB worst projection 0 px
+mp4-025.pptx 24 items 0 native GLB worst projection 0 px
+mp4-049.pptx 24 items 0 native GLB worst projection 0 px
+mp4-073.pptx 24 items 0 native GLB worst projection 0 px
+mp4-097.pptx 24 items 0 native GLB worst projection 0 px
+mp4-121.pptx 24 items 0 native GLB worst projection 0 px
+mp4-145.pptx 24 items 0 native GLB worst projection 0 px
+mp4-169.pptx 24 items 0 native GLB worst projection 0 px
+mp4-193.pptx 24 items 0 native GLB worst projection 0 px
+mp4-217.pptx 24 items 0 native GLB worst projection 0 px
+mp4-241.pptx 24 items 0 native GLB worst projection 0 px
+mp4-265.pptx 24 items 0 native GLB worst projection 0 px
+mp4-289.pptx 24 items 0 native GLB worst projection 0 px
+mp4-313.pptx 24 items 0 native GLB worst projection 0 px
+mp4-337.pptx 24 items 0 native GLB worst projection 0 px
+mp4-361.pptx 24 items 0 native GLB worst projection 0 px
+mp4-385.pptx 24 items 0 native GLB worst projection 0 px
+mp4-409.pptx 24 items 0 native GLB worst projection 0 px
+mp4-433.pptx 24 items 0 native GLB worst projection 0 px
+mp4-457.pptx 24 items 0 native GLB worst projection 0 px
+mp4-481.pptx 24 items 0 native GLB worst projection 0 px
+mp4-505.pptx 24 items 0 native GLB worst projection 0 px
+mp4-529.pptx 24 items 0 native GLB worst projection 0 px
+mp4-553.pptx 24 items 0 native GLB worst projection 0 px
+mp4-577.pptx 24 items 0 native GLB worst projection 0 px
+mp4-601.pptx 24 items 0 native GLB worst projection 0 px
+mp4-625.pptx 24 items 0 native GLB worst projection 0 px
+mp4-649.pptx 15 items 0 native GLB worst projection 0 px
+steps-0001.pptx 24 items 0 native GLB worst projection 0 px
+steps-0025.pptx 24 items 0 native GLB worst projection 0 px
+steps-0049.pptx 24 items 0 native GLB worst projection 0 px
+steps-0073.pptx 4 items 0 native GLB worst projection 0 px
+steps-0077.pptx 24 items 0 native GLB worst projection 0 px
+steps-0101.pptx 24 items 0 native GLB worst projection 0 px
+steps-0125.pptx 24 items 0 native GLB worst projection 0 px
+steps-0149.pptx 24 items 0 native GLB worst projection 0 px
+steps-0173.pptx 24 items 0 native GLB worst projection 0 px
+steps-0197.pptx 24 items 0 native GLB worst projection 0 px
+steps-0221.pptx 24 items 0 native GLB worst projection 0 px
+steps-0245.pptx 24 items 0 native GLB worst projection 0 px
+steps-0269.pptx 24 items 0 native GLB worst projection 0 px
+steps-0293.pptx 24 items 0 native GLB worst projection 0 px
+steps-0317.pptx 24 items 0 native GLB worst projection 0 px
+steps-0341.pptx 24 items 0 native GLB worst projection 0 px
+steps-0365.pptx 24 items 0 native GLB worst projection 0 px
+steps-0389.pptx 24 items 0 native GLB worst projection 0 px
+steps-0413.pptx 24 items 0 native GLB worst projection 0 px
+steps-0437.pptx 24 items 0 native GLB worst projection 0 px
+steps-0461.pptx 24 items 0 native GLB worst projection 0 px
+steps-0485.pptx 24 items 0 native GLB worst projection 0 px
+steps-0509.pptx 24 items 0 native GLB worst projection 0 px
+steps-0533.pptx 24 items 0 native GLB worst projection 0 px
+steps-0557.pptx 24 items 0 native GLB worst projection 0 px
+steps-0581.pptx 24 items 0 native GLB worst projection 0 px
+steps-0605.pptx 24 items 0 native GLB worst projection 0 px
+steps-0629.pptx 24 items 0 native GLB worst projection 0 px
+steps-0653.pptx 24 items 0 native GLB worst projection 0 px
+steps-0677.pptx 24 items 0 native GLB worst projection 0 px
+steps-0701.pptx 24 items 0 native GLB worst projection 0 px
+steps-0725.pptx 13 items 0 native GLB worst projection 0 px
+steps-0738.pptx 24 items 0 native GLB worst projection 0 px
+steps-0762.pptx 24 items 0 native GLB worst projection 0 px
+steps-0786.pptx 24 items 0 native GLB worst projection 0 px
+steps-0810.pptx 24 items 0 native GLB worst projection 0 px
+steps-0834.pptx 24 items 0 native GLB worst projection 0 px
+steps-0858.pptx 24 items 0 native GLB worst projection 0 px
+steps-0882.pptx 24 items 0 native GLB worst projection 0 px
+steps-0906.pptx 24 items 0 native GLB worst projection 0 px
+steps-0930.pptx 6 items 0 native GLB worst projection 0 px
+steps-0936.pptx 24 items 0 native GLB worst projection 0 px
+steps-0960.pptx 24 items 0 native GLB worst projection 0 px
+steps-0984.pptx 24 items 0 native GLB worst projection 0 px
+steps-1008.pptx 9 items 0 native GLB worst projection 0 px
+steps-1017.pptx 24 items 0 native GLB worst projection 0 px
+steps-1041.pptx 24 items 0 native GLB worst projection 0 px
+steps-1065.pptx 24 items 0 native GLB worst projection 0 px
+steps-1089.pptx 24 items 0 native GLB worst projection 0 px
+steps-1113.pptx 4 items 0 native GLB worst projection 0 px
+steps-1117.pptx 24 items 0 native GLB worst projection 0 px
+steps-1141.pptx 24 items 0 native GLB worst projection 0 px
+steps-1165.pptx 24 items 0 native GLB worst projection 0 px
+steps-1189.pptx 16 items 0 native GLB worst projection 0 px
+steps-1205.pptx 24 items 0 native GLB worst projection 0 px
+steps-1229.pptx 24 items 0 native GLB worst projection 0 px
+steps-1253.pptx 24 items 0 native GLB worst projection 0 px
+steps-1277.pptx 24 items 0 native GLB worst projection 0 px
+steps-1301.pptx 6 items 0 native GLB worst projection 0 px
+steps-1307.pptx 24 items 0 native GLB worst projection 0 px
+steps-1331.pptx 24 items 0 native GLB worst projection 0 px
+steps-1355.pptx 24 items 0 native GLB worst projection 0 px
+steps-1379.pptx 10 items 0 native GLB worst projection 0 px
+steps-1389.pptx 24 items 0 native GLB worst projection 0 px
+steps-1413.pptx 24 items 0 native GLB worst projection 0 px
+steps-1437.pptx 24 items 0 native GLB worst projection 0 px
+steps-1461.pptx 19 items 0 native GLB worst projection 0 px
+steps-1480.pptx 24 items 0 native GLB worst projection 0 px
+steps-1504.pptx 24 items 0 native GLB worst projection 0 px
+steps-1528.pptx 24 items 0 native GLB worst projection 0 px
+steps-1552.pptx 17 items 0 native GLB worst projection 0 px
+steps-1569.pptx 24 items 0 native GLB worst projection 0 px
+steps-1593.pptx 24 items 0 native GLB worst projection 0 px
+steps-1617.pptx 24 items 0 native GLB worst projection 0 px
+steps-1641.pptx 7 items 0 native GLB worst projection 0 px
+steps-1648.pptx 24 items 0 native GLB worst projection 0 px
+steps-1672.pptx 24 items 0 native GLB worst projection 0 px
+steps-1696.pptx 24 items 0 native GLB worst projection 0 px
+steps-1720.pptx 24 items 0 native GLB worst projection 0 px
+steps-1744.pptx 11 items 0 native GLB worst projection 0 px
+steps-1755.pptx 24 items 0 native GLB worst projection 0 px
+steps-1779.pptx 24 items 0 native GLB worst projection 0 px
+steps-1803.pptx 24 items 0 native GLB worst projection 0 px
+steps-1827.pptx 24 items 0 native GLB worst projection 0 px
+steps-1851.pptx 8 items 0 native GLB worst projection 0 px
+steps-1859.pptx 24 items 0 native GLB worst projection 0 px
+steps-1883.pptx 24 items 0 native GLB worst projection 0 px
+steps-1907.pptx 24 items 0 native GLB worst projection 0 px
+steps-1931.pptx 24 items 0 native GLB worst projection 0 px
+steps-1955.pptx 1 items 0 native GLB worst projection 0 px
+steps-1956.pptx 24 items 0 native GLB worst projection 0 px
+steps-1980.pptx 24 items 0 native GLB worst projection 0 px
+steps-2004.pptx 24 items 0 native GLB worst projection 0 px
+steps-2028.pptx 24 items 0 native GLB worst projection 0 px
+steps-2052.pptx 20 items 0 native GLB worst projection 0 px
+steps-2072.pptx 24 items 0 native GLB worst projection 0 px
+steps-2096.pptx 24 items 0 native GLB worst projection 0 px
+steps-2120.pptx 24 items 0 native GLB worst projection 0 px
+steps-2144.pptx 24 items 0 native GLB worst projection 0 px
+steps-2168.pptx 17 items 0 native GLB worst projection 0 px
+steps-2185.pptx 24 items 0 native GLB worst projection 0 px
+steps-2209.pptx 24 items 0 native GLB worst projection 0 px
+steps-2233.pptx 24 items 0 native GLB worst projection 0 px
+steps-2257.pptx 23 items 0 native GLB worst projection 0 px
+steps-2280.pptx 24 items 0 native GLB worst projection 0 px
+steps-2304.pptx 24 items 0 native GLB worst projection 0 px
+steps-2328.pptx 24 items 0 native GLB worst projection 0 px
+steps-2352.pptx 18 items 0 native GLB worst projection 0 px
+steps-2370.pptx 24 items 0 native GLB worst projection 0 px
+steps-2394.pptx 24 items 0 native GLB worst projection 0 px
+steps-2418.pptx 24 items 0 native GLB worst projection 0 px
+steps-2442.pptx 11 items 0 native GLB worst projection 0 px
+steps-2453.pptx 24 items 0 native GLB worst projection 0 px
+steps-2477.pptx 24 items 0 native GLB worst projection 0 px
+steps-2501.pptx 24 items 0 native GLB worst projection 0 px
+steps-2525.pptx 16 items 0 native GLB worst projection 0 px
+steps-2541.pptx 24 items 0 native GLB worst projection 0 px
+steps-2565.pptx 24 items 0 native GLB worst projection 0 px
+steps-2589.pptx 24 items 0 native GLB worst projection 0 px
+steps-2613.pptx 17 items 0 native GLB worst projection 0 px
+steps-2630.pptx 24 items 0 native GLB worst projection 0 px
+steps-2654.pptx 24 items 0 native GLB worst projection 0 px
+steps-2678.pptx 24 items 0 native GLB worst projection 0 px
+steps-2702.pptx 17 items 0 native GLB worst projection 0 px
+steps-2719.pptx 24 items 0 native GLB worst projection 0 px
+steps-2743.pptx 24 items 0 native GLB worst projection 0 px
+steps-2767.pptx 24 items 0 native GLB worst projection 0 px
+steps-2791.pptx 11 items 0 native GLB worst projection 0 px
+steps-2802.pptx 24 items 0 native GLB worst projection 0 px
+steps-2826.pptx 24 items 0 native GLB worst projection 0 px
+steps-2850.pptx 24 items 0 native GLB worst projection 0 px
+steps-2874.pptx 18 items 0 native GLB worst projection 0 px
+steps-2892.pptx 24 items 0 native GLB worst projection 0 px
+steps-2916.pptx 24 items 0 native GLB worst projection 0 px
+steps-2940.pptx 24 items 0 native GLB worst projection 0 px
+steps-2964.pptx 14 items 0 native GLB worst projection 0 px
+steps-2978.pptx 24 items 0 native GLB worst projection 0 px
+steps-3002.pptx 24 items 0 native GLB worst projection 0 px
+steps-3026.pptx 24 items 0 native GLB worst projection 0 px
+steps-3050.pptx 24 items 0 native GLB worst projection 0 px
+steps-3074.pptx 8 items 0 native GLB worst projection 0 px
+steps-3082.pptx 24 items 0 native GLB worst projection 0 px
+steps-3106.pptx 24 items 0 native GLB worst projection 0 px
+steps-3130.pptx 24 items 0 native GLB worst projection 0 px
+steps-3154.pptx 24 items 0 native GLB worst projection 0 px
+steps-3178.pptx 4 items 0 native GLB worst projection 0 px
+steps-3182.pptx 24 items 0 native GLB worst projection 0 px
+steps-3206.pptx 24 items 0 native GLB worst projection 0 px
+steps-3230.pptx 24 items 0 native GLB worst projection 0 px
+steps-3254.pptx 16 items 0 native GLB worst projection 0 px
+steps-3270.pptx 24 items 0 native GLB worst projection 0 px
+steps-3294.pptx 24 items 0 native GLB worst projection 0 px
+steps-3318.pptx 24 items 0 native GLB worst projection 0 px
+steps-3342.pptx 24 items 0 native GLB worst projection 0 px
+steps-3366.pptx 10 items 0 native GLB worst projection 0 px
+steps-3376.pptx 24 items 0 native GLB worst projection 0 px
+steps-3400.pptx 24 items 0 native GLB worst projection 0 px
+steps-3424.pptx 24 items 0 native GLB worst projection 0 px
+steps-3448.pptx 24 items 0 native GLB worst projection 0 px
+steps-3472.pptx 6 items 0 native GLB worst projection 0 px
+steps-3478.pptx 24 items 0 native GLB worst projection 0 px
+steps-3502.pptx 24 items 0 native GLB worst projection 0 px
+steps-3526.pptx 10 items 0 native GLB worst projection 0 px
+MCP insertion checks passed
+Open XML SDK {'Office2010': 236, 'Office2016': 236, 'Office2019': 236, 'Microsoft365': 236, 'Raw': 236} all typed relationships and validators passed
+LibreOffice 235 decks, 5141 visible placements, 441 fallback previews, max RGB error 8.762
+Impress imported 2 appear effects and 3 internal links. Imported ODP paths ['#page2', '#page1', '#page9']
+QA complete in ./work/pptxqa/native-zl46mp47

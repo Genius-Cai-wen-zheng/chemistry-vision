@@ -5,8 +5,8 @@ from PIL import Image
 url=os.getenv('URL','http://127.0.0.1:3547/')
 def launch(p,gpu=True):
  return p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--enable-unsafe-swiftshader','--disable-dev-shm-usage']+([] if gpu else ['--disable-webgl']))
-def page(b,w=1440,h=900,force_webgl=False):
- pg=b.new_page(viewport={'width':w,'height':h},has_touch=True)
+def page(b,w=1440,h=900,force_webgl=False,dpr=1):
+ pg=b.new_page(viewport={'width':w,'height':h},has_touch=True,device_scale_factor=dpr)
  if force_webgl:pg.add_init_script("""try{if(!localStorage.getItem('chem1:renderer3D'))localStorage.setItem('chem1:renderer3D','"gpu"')}catch{}""")
  pg.on('pageerror',lambda e: print('ERROR',e))
  pg.on('console',lambda m: print('console',m.text[:180]) if m.type=='error' else None)

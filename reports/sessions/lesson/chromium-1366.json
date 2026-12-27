@@ -1,0 +1,485 @@
+{
+  "manifest": {
+    "components": {
+      "1": {
+        "file": "V01.html",
+        "id": "lab/mol/H2O/CO2",
+        "sha256": "f7b9033b58c41006a2e31e337654af2bcd7f6ce695248a5e92a109b360661cd3"
+      },
+      "2": {
+        "file": "V02.html",
+        "id": "lab/mol/CH4",
+        "sha256": "0ccd6b10b0ea84c67780f6cc144677fc1dca6487cc9e89652b9e4e56c539388f"
+      },
+      "3": {
+        "file": "V03.html",
+        "id": "lab/mol/CH4/NH3",
+        "sha256": "d6edf9206905e2a82b214e9938aa53893a7cf2845478c46456bc2d5ecfa4b3cc"
+      },
+      "4": {
+        "file": "V04.html",
+        "id": "lab/mol/H2O/NH3",
+        "sha256": "294e0103a56910b988388a9e13aea1661fedf9345e96fc4847a37aea6998b3f4"
+      },
+      "5": {
+        "file": "V05.html",
+        "id": "lab/mol/CCl4",
+        "sha256": "ecab4ccb9fba437e96f802d51086589d9375d22ca2d9bee693c59758bb0e2fcb"
+      },
+      "6": {
+        "file": "V06.html",
+        "id": "lab/mol/H2O",
+        "sha256": "0158a6f3e5322c14165a2960164918a3fa370614d7d0e1824fcbda4b9edaac78"
+      },
+      "8": {
+        "file": "V08.html",
+        "id": "lab/mol/CO2",
+        "sha256": "a0e247213a9b71e641988133e58ada8adfade5fd25760bbb5d4b73cf0731bd3a"
+      },
+      "9": {
+        "file": "V09.html",
+        "id": "explore/x4-vectors",
+        "sha256": "c401a0beb38e93874cd3a87cd5cdb5eb3223c9237a0e486b486b0942464a2d44"
+      },
+      "10": {
+        "file": "V10.html",
+        "id": "explore/x4-pairs",
+        "sha256": "865b71b5da6ef76b409c5ef14db9596f6be384f7357bceea65cb8c227096e0a2"
+      },
+      "11": {
+        "file": "V11.html",
+        "id": "explore/x4-centers",
+        "sha256": "39562aed45dd1340a8d703c717f4bb1f4949568829d99d822a9aadea0fb08abe"
+      }
+    },
+    "file": "Polarity-Live.html",
+    "sha256": "788a2c8c622043db4ba2d5d452bc7c13ad00babaf86c1a39d39a0f39054b6b4d"
+  },
+  "width": 1366,
+  "height": 768,
+  "engine": "chromium",
+  "version": "156.0.8078.79",
+  "errors": [],
+  "visits": [
+    {
+      "page": 1,
+      "issue": [],
+      "views": [
+        {
+          "width": 623,
+          "height": 509.75,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 3632,
+          "clip": 0,
+          "k": 821900630
+        }
+      ],
+      "id": "lab/mol/H2O",
+      "width": 623,
+      "height": 625,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 49–58 页\n\n本课共 35 分钟。先让学生凭结构式猜想，最后回到液流实验。\n\n所有三维图中的球和连杆用于识别原子与连接，不能把球的大小当成实验半径。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    },
+    {
+      "page": 2,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 58 页，图 2-2-20\n\n猜想，2 分钟。结构式用于说明原子之间的连接。这里特意将两式写成一行，不能把纸面排印误当作两种分子的空间形状。\n\n两种分子的中心原子都连着两个原子。请学生先各画一个可能的空间结构，在电子云偏移的一端标出部分负电荷。"
+    },
+    {
+      "page": 3,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 57 页，图 2-2-17\n\n观察，4 分钟。左边是四氯化碳，右边是水。先从管尖竖直向下作参考线，再比较液流偏离参考线的方向。\n\n教材条件下水流向橡胶棒偏转，四氯化碳液流未见明显偏转。先保留现象，不急于解释。\n\n四氯化碳有毒，只观察教材图片。液流偏转会受多种因素影响，不能单凭一次观察判定任意液体的分子极性。\n\n补充阅读　Ziaei-Moayyed 等，2000，液流偏转对照实验，doi.org/10.1021/ed077p1520。"
+    },
+    {
+      "page": 4,
+      "issue": [],
+      "views": [
+        {
+          "width": 760,
+          "height": 390,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 2367,
+          "clip": 0,
+          "k": 1997558668
+        }
+      ],
+      "id": "lab/mol/CH4",
+      "width": 760,
+      "height": 501,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 49 页\n\n转动模型，4 分钟。点“打开三维测量”，再点“测量”，依次轻点 H、C、H。\n\n清除读数，选择另一对氢重复测量。两次都约为 109.5°。教材用 109°28′ 表示正四面体角。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    },
+    {
+      "page": 5,
+      "issue": [],
+      "views": [
+        {
+          "width": 379.5,
+          "height": 390,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 4487,
+          "clip": 0,
+          "k": 1406005517
+        },
+        {
+          "width": 380.5,
+          "height": 390,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 3143,
+          "clip": 0,
+          "k": 813992
+        }
+      ],
+      "id": "lab/mol/CH4/NH3",
+      "width": 760,
+      "height": 501,
+      "overflow": 0,
+      "lonePairChange": true,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 51–52 页\n\n数电子对，5 分钟。观察并排的模型，点“显示孤电子对”，再点“隐藏孤电子对”比较分子形状。\n\n甲烷的中心碳有四个成键方向。氨的氮有三个成键方向，另有一对孤电子。标记仅表示大致取向。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    },
+    {
+      "page": 6,
+      "issue": [],
+      "views": [
+        {
+          "width": 379.5,
+          "height": 361.5,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 4448,
+          "clip": 0,
+          "k": -1407230357
+        },
+        {
+          "width": 380.5,
+          "height": 361.5,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 3167,
+          "clip": 0,
+          "k": -829293818
+        }
+      ],
+      "id": "lab/mol/H2O/NH3",
+      "width": 760,
+      "height": 501,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 51、53–54 页\n\n比较键角，5 分钟。按教材比较 CH₄ 的 109°28′、NH₃ 的 107.3° 和 H₂O 的 104.5°。\n\n对这三个分子，价电子对互斥理论可定性说明键角减小的趋势。孤电子对对成键电子对有较大的排斥，理论不能直接给出精确数值。\n\n模型直接由 NIST 参考坐标测量。氨的模型读数约 106.7°，与教材所列 107.3° 分别标明，课堂题若指定教材数据则按教材。交互中请按分子式认清两侧。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    },
+    {
+      "page": 7,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 52–54 页\n\n确定形状，4 分钟。先找出四个空间取向有哪些被孤电子对占据，再只看原子核的位置。\n\n紫色标记表示孤电子对的大致方向，不能把它当作原子或电子的运动轨迹。\n\n这张方向图的键角采用教材值。课件中其他气相模型的测量读数另有说明。"
+    },
+    {
+      "page": 8,
+      "issue": [],
+      "views": [
+        {
+          "width": 760,
+          "height": 390,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 2312,
+          "clip": 0,
+          "k": -1337410754
+        }
+      ],
+      "id": "lab/mol/H2O",
+      "width": 760,
+      "height": 501,
+      "overflow": 0,
+      "anchors": {
+        "initial": [
+          1313522620
+        ],
+        "afterSixRotations": [
+          1163981762
+        ],
+        "restored": [
+          1313522620
+        ],
+        "stroke": [
+          447.9932562620424,
+          396.8526312620424,
+          1038
+        ],
+        "resized": [
+          325.9046898638427,
+          302.00541319969744,
+          661
+        ],
+        "returned": [
+          447.9932562620424,
+          396.8526312620424,
+          1038
+        ]
+      },
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 58 页，图 2-2-20\n\n解释猜想，先用 2 分钟看水分子。两条 O—H 键的电子云都偏向氧。用平行四边形法则合成图中的两个方向。\n\n箭头约定从部分正电荷端指向部分负电荷端，只用于比较电子云偏移及抵消。每条箭头取单位长度，合量 1.22 没有偶极矩单位。\n\n两个箭头的横向分量抵消，沿角平分线的分量相加。\n\n先复位，再开启批注。收笔后笔迹与当前观察角度一同保留。想转动时点“隐藏批注，继续转动”，点“恢复批注”会回到绘图时的姿态。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    },
+    {
+      "page": 9,
+      "issue": [],
+      "views": [
+        {
+          "width": 760,
+          "height": 390,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 1811,
+          "clip": 0,
+          "k": 320812634
+        }
+      ],
+      "id": "lab/mol/CO2",
+      "width": 760,
+      "height": 501,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 58 页，图 2-2-20\n\n用 1 分钟对照二氧化碳。学生作答后，点击“看箭头图”查看两个箭头。\n\n两侧的 C=O 键等效，两个箭头等长反向，合量为零。不要把图中的单位长度当作键偶极矩的实测值。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    },
+    {
+      "page": 10,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 58 页，图 2-2-20\n\n解释猜想，后 2 分钟。水中氧带部分负电荷，两个氢带部分正电荷。二氧化碳中两个氧对称地分布在碳原子两侧。\n\n对于这里的中性分子，只要正、负电荷重心重合，分子就没有永久偶极矩。分子含有极性键，不能单凭这一点判定分子有极性。"
+    },
+    {
+      "page": 11,
+      "issue": [],
+      "views": [
+        {
+          "width": 760,
+          "height": 390,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 2055,
+          "clip": 0,
+          "k": 1198122319
+        }
+      ],
+      "id": "lab/mol/CCl4",
+      "width": 760,
+      "height": 501,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 53、57–58 页\n\n迁移，4 分钟。依次指出中心碳、四个氯和四条 C—Cl 键。可用三维模型转动后再次判断。\n\n四条等效键指向正四面体的四个顶点，沿键的极性作用在空间中相互抵消。正、负电荷重心重合，CCl₄ 是非极性分子。\n\n回看第 3 页。水有永久偶极，但不能只用分子取向解释水流偏转。屏蔽和接地对照实验显示，液滴能因感应带电而发生偏转。四氯化碳液流未见明显偏转，不等于完全不受电场作用。只看图片，不接触四氯化碳。\n\n补充阅读　Ziaei-Moayyed 等，2000，液流偏转对照实验，doi.org/10.1021/ed077p1520。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    },
+    {
+      "page": 12,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 52–54、57–58 页\n\n板书，2 分钟。请学生说明，极性键和极性分子分别描述什么。\n\n对照 CO₂ 与 H₂O，再迁移到 CCl₄。各键所连原子是否相同以及空间分布都需要考虑，不能只凭有无极性键，也不能只看是否有孤电子对。\n\n离开前请学生用一句话解释为什么含有极性键的分子也可能是非极性分子。"
+    }
+  ],
+  "steps": [
+    [
+      7,
+      "explore/x4-pairs",
+      1
+    ],
+    [
+      8,
+      "explore/x4-vectors",
+      1
+    ],
+    [
+      9,
+      "explore/x4-vectors",
+      2
+    ],
+    [
+      9,
+      "explore/x4-vectors",
+      3
+    ],
+    [
+      10,
+      "explore/x4-centers",
+      2
+    ]
+  ],
+  "jumps": [
+    "image/experiment",
+    "lab/2",
+    "lab/4",
+    "image/pairs",
+    "step/10/1",
+    "step/9/1",
+    "step/9/2",
+    "step/9/3",
+    "image/charge",
+    "lab/1",
+    "step/11/2"
+  ],
+  "external": [],
+  "taps": [
+    "H·#2　再选一点测距",
+    "H·#2 — C·#1　108.7 pm　再选一点测角",
+    "H·#2 — C·#1 — H·#3　109.5°"
+  ]
+}

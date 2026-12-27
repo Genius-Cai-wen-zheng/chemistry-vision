@@ -1,0 +1,403 @@
+{
+  "manifest": {
+    "components": {
+      "1": {
+        "file": "V01.html",
+        "id": "lab/mol/H2O/CO2",
+        "sha256": "f7b9033b58c41006a2e31e337654af2bcd7f6ce695248a5e92a109b360661cd3"
+      },
+      "2": {
+        "file": "V02.html",
+        "id": "lab/mol/CH4",
+        "sha256": "0ccd6b10b0ea84c67780f6cc144677fc1dca6487cc9e89652b9e4e56c539388f"
+      },
+      "3": {
+        "file": "V03.html",
+        "id": "lab/mol/CH4/NH3",
+        "sha256": "d6edf9206905e2a82b214e9938aa53893a7cf2845478c46456bc2d5ecfa4b3cc"
+      },
+      "4": {
+        "file": "V04.html",
+        "id": "lab/mol/H2O/NH3",
+        "sha256": "294e0103a56910b988388a9e13aea1661fedf9345e96fc4847a37aea6998b3f4"
+      },
+      "5": {
+        "file": "V05.html",
+        "id": "lab/mol/CCl4",
+        "sha256": "ecab4ccb9fba437e96f802d51086589d9375d22ca2d9bee693c59758bb0e2fcb"
+      },
+      "6": {
+        "file": "V06.html",
+        "id": "lab/mol/H2O",
+        "sha256": "0158a6f3e5322c14165a2960164918a3fa370614d7d0e1824fcbda4b9edaac78"
+      },
+      "8": {
+        "file": "V08.html",
+        "id": "lab/mol/CO2",
+        "sha256": "a0e247213a9b71e641988133e58ada8adfade5fd25760bbb5d4b73cf0731bd3a"
+      },
+      "9": {
+        "file": "V09.html",
+        "id": "explore/x4-vectors",
+        "sha256": "c401a0beb38e93874cd3a87cd5cdb5eb3223c9237a0e486b486b0942464a2d44"
+      },
+      "10": {
+        "file": "V10.html",
+        "id": "explore/x4-pairs",
+        "sha256": "865b71b5da6ef76b409c5ef14db9596f6be384f7357bceea65cb8c227096e0a2"
+      },
+      "11": {
+        "file": "V11.html",
+        "id": "explore/x4-centers",
+        "sha256": "39562aed45dd1340a8d703c717f4bb1f4949568829d99d822a9aadea0fb08abe"
+      }
+    },
+    "file": "Polarity-Live.html",
+    "sha256": "788a2c8c622043db4ba2d5d452bc7c13ad00babaf86c1a39d39a0f39054b6b4d"
+  },
+  "width": 1920,
+  "height": 1080,
+  "engine": "chromium",
+  "version": "156.0.8078.79",
+  "errors": [],
+  "visits": [
+    {
+      "page": 1,
+      "issue": [],
+      "views": [
+        {
+          "width": 875,
+          "height": 746.4375,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 3773,
+          "clip": 0,
+          "k": 1877564972
+        }
+      ],
+      "id": "lab/mol/H2O",
+      "width": 875,
+      "height": 870,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 2,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 3,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 4,
+      "issue": [],
+      "views": [
+        {
+          "width": 1064,
+          "height": 580.28125,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 2508,
+          "clip": 0,
+          "k": -2108225963
+        }
+      ],
+      "id": "lab/mol/CH4",
+      "width": 1064,
+      "height": 698,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 5,
+      "issue": [],
+      "views": [
+        {
+          "width": 531.5,
+          "height": 580.28125,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 4205,
+          "clip": 0,
+          "k": -527481115
+        },
+        {
+          "width": 532.5,
+          "height": 580.28125,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 2937,
+          "clip": 0,
+          "k": 1563511866
+        }
+      ],
+      "id": "lab/mol/CH4/NH3",
+      "width": 1064,
+      "height": 698,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 6,
+      "issue": [],
+      "views": [
+        {
+          "width": 531.5,
+          "height": 551,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 4488,
+          "clip": 0,
+          "k": -1854364848
+        },
+        {
+          "width": 532.5,
+          "height": 551,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 3186,
+          "clip": 0,
+          "k": -1138892029
+        }
+      ],
+      "id": "lab/mol/H2O/NH3",
+      "width": 1064,
+      "height": 698,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 7,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 8,
+      "issue": [],
+      "views": [
+        {
+          "width": 1064,
+          "height": 580.28125,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 2436,
+          "clip": 0,
+          "k": 41313548
+        }
+      ],
+      "id": "lab/mol/H2O",
+      "width": 1064,
+      "height": 698,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 9,
+      "issue": [],
+      "views": [
+        {
+          "width": 1064,
+          "height": 580.28125,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 1917,
+          "clip": 0,
+          "k": -1977705279
+        }
+      ],
+      "id": "lab/mol/CO2",
+      "width": 1064,
+      "height": 698,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 10,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 11,
+      "issue": [],
+      "views": [
+        {
+          "width": 1064,
+          "height": 580.28125,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 2172,
+          "clip": 0,
+          "k": 2024284006
+        }
+      ],
+      "id": "lab/mol/CCl4",
+      "width": 1064,
+      "height": 698,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    },
+    {
+      "page": 12,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      }
+    }
+  ],
+  "steps": [],
+  "jumps": [],
+  "external": []
+}

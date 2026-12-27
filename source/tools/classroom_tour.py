@@ -246,7 +246,7 @@ def encode():
              f"ass={subs.as_posix()},trim=start={start:.2f},setpts=PTS-STARTPTS,format=yuv420p")
     name=folder/'tour.mp4'
     subprocess.run(['ffmpeg','-nostdin','-y','-loglevel','error','-i',str(raw),'-an','-vf',filters,
-        '-c:v','libx264','-profile:v','high','-crf','17','-preset','medium','-threads','2',
+        '-c:v','libx264','-profile:v','high','-r','25','-fps_mode','cfr','-crf','17','-preset','medium','-threads','2',
         '-movflags','+faststart','-metadata','comment=Annotated local Chromium touch simulation. No physical device measurement.',str(name)],check=True)
     meta=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(name)]))['streams']
     assert len(meta)==1 and meta[0]['width']==width and meta[0]['height']==height+90

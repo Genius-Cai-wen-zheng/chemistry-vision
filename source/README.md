@@ -69,6 +69,8 @@ source .venv/bin/activate
 python tools/mcpcheck.py --all
 python tools/stepqa.py
 python tools/entryqa.py --all
+python tools/entryqa.py --pages --all
+python tools/entryqa.py --open-pages --all
 python tools/inlineqa.py
 python tools/inkqa.py
 python tools/portable3d.py --export
@@ -78,13 +80,17 @@ python tools/site_models.py
 python tools/organic_index.py
 ```
 
-`entryqa.py` 用 MCP 实际导出的单文件课件复现指定步骤和父窗口控制。另开终端运行 `npm run serve` 供下列纯网页检查，默认只监听 127.0.0.1 的 3547 端口。与教师导出、下载有关的 GUI 测试请改用上方本机服务打印的地址，将其不带井号的根地址赋给环境变量 `URL`。
+`entryqa.py` 用 MCP 实际导出的单文件课件复现指定步骤和父窗口控制。加 `--pages` 会把无分步的单文件也纳入，逐项比对内嵌原图的摘要和当前演示各步能看到的页码按钮。`--strict-pages` 使只有定位提示、缺少当前所指原图的情况返回失败。`--open-pages` 包含严格检查，还在每个演示首次出现相应按钮时通过网页事件打开不同的直接入口和教学参考入口，核对 PDF 页码、图像来源与解码。屏幕触摸与跨演示切换另测。可用 `ENTRY_LOG` 指定输出文件的主文件名。
+
+另开终端运行 `npm run serve` 供下列纯网页检查，默认只监听 127.0.0.1 的 3547 端口。与教师导出、下载有关的 GUI 测试请改用上方本机服务打印的地址，将其不带井号的根地址赋给环境变量 `URL`。
 
 ```bash
 source env.sh
 source .venv/bin/activate
 python tools/measurementqa.py
 python tools/angle_controls.py
+python tools/frameqa.py --sizes 1366x768 1920x1080 --trials 3
+python tools/frameqa.py --sizes 1920x1080 --dpr 2 --out work/frames-dpr2.json
 python tools/boardqa.py
 python tools/companionqa.py --all
 python tools/gallery.py
@@ -101,13 +107,15 @@ CPU=1 OUT=galleryCPU python tools/gallery.py
 
 运行 `python tools/coverage_report.py --zip output/Course-index.zip` 从数据库、教材和导出清单生成离线 HTML 目录及四份 CSV。生成过程会逐一核对主题、关联、原书、分步文件、课堂讲评插图上的页码和数据库定位。运行 `python tools/coverageqa.py` 验证浏览器缩放、条目切换与给 Kimi 的取材要求。发布时复制 `work/coverage/` 到仓库的 `reports/coverage/`。
 
-启动本机站点后，`python tools/classroom_tour.py` 录制真实网页操作并在原画面下方附字幕。需要安装 Playwright 的 FFmpeg、带 libass 的系统 FFmpeg 和 Noto Sans CJK SC。脚本使用模拟触摸，拒绝访问本机站点之外的资源。可用 `--gpu` 指定 WebGL，`--quick` 只检验流程。记录不要当作设备性能实测。
+启动本机站点后，`python tools/classroom_tour.py` 录制真实网页操作并在原画面下方附字幕。需要安装 Playwright 的 FFmpeg、带 libass 的系统 FFmpeg 和 Noto Sans CJK SC。脚本使用模拟触摸，拒绝访问本机站点之外的资源。可用 `--gpu` 指定 WebGL，`--quick` 只检验流程。录屏不能替代设备性能实测。可用 `python tools/classroom_tour_qa.py --raw-dir ../reports/classroom/tour --movie ../reports/classroom/Classroom-tour.mp4` 解码复核每帧。`frameqa.py` 的 DPR 是模拟值，记录的是浏览器回调间隔。
 
 ### PowerPoint 文件验证
 
 从已构建的源码目录执行 `python tools/pptxqa.py`。脚本先构造带备注和预设对象的九页母稿，再经真实 MCP 插入原生 GLB、图片、矢量图、视频和内部跳转。需要 LibreOffice、FFmpeg、.NET 8 SDK 与 Python 检查依赖。首次运行会通过 NuGet 还原 Open XML SDK。仅在无法使用 SDK 时才传 `--skip-sdk`，并保留该项未验证记录。
 
 `python tools/pptxqa.py --full` 扩大到全部模型、矢量图、视频与分步图，耗时和存储需求显著增加。`--wine` 运行 Windows 构建，`--rerender work/pptxqa/某次输出目录` 复核既有批次。用 `--template` 指定自有且受信任的兼容测试模板。Office 的实际旋转、自动播放和跳转需要在现场放映软件另测。
+
+要逐项核对全量 PowerPoint 插入与发行媒体的关系，执行 `python tools/pptx_inventory.py work/pptxqa/某次输出目录 --repo ..`。需要保留本次输出和匹配的分卷清单、媒体。脚本逐项反查幻灯片关系并给出对象编号、源文件、SHA-256 和变换后图像的比较表。
 
 若要核对导出后的立体化学，用 NumPy 和 RDKit 运行 `python tools/native_stereo.py`。在全量 PPTX 验证后，再运行 `python tools/native_stereo.py --pptx-dir work/pptxqa/某次输出目录 --out work/native-stereo-pptx.json`。这一步解析每页模型对象的实际关系，定位 GLB，检查显示变换，重新根据三维原子中心和配套键表分配立体标记，对照目录中的结构标识，并执行镜像与双键位置错误的负对照。限有明确立体标记的条目。模型球心与化学键表分别来自 GLB 和同版配套数据。
 
@@ -133,7 +141,7 @@ python tools/model_pack_qa.py
 python tools/coverage_report.py
 python tools/field_sheet.py
 python tools/classroom_pack.py
-python tools/classroom_pack_qa.py
+python tools/classroom_pack_qa.py --pages
 ```
 
 程序从课程索引、同版模型库和本机 MCP 取材，把五册演示选集与示范课写入 `output/ChemistryVision-Classroom.zip`。测试独立解压、检查每个文件、核对原生 PPTX 关系，使用 Firefox 在离线状态打开本机文件，再用 Chromium 检查 WebGL 路径。记录在 `work/classroom-pack/qa/status.json`。PDF 生成时间可能随环境改变，请按同一包的校验表检查。
@@ -144,8 +152,9 @@ python tools/classroom_pack_qa.py
 
 - `python tools/scopeqa.py server/testdata/scope.json` 同时检查宿主正则、实际范围判断和文本或数组两种提示事件。`python tools/personalqa.py` 在隔离用户目录中核对个人版本启用和禁用，检查三种检索都能跳过个人库。
 - [独立安装验收](acceptance/installer/README.md) 可从新的发行目录模拟全新配置、跨页资料、代码版或 Work 插件入口、引用校验、插入课件、断开与修复。包含从五册 PDF 复核引文的独立命令。
-- 需要在 Linux 验证真实 Kimi Code 2 的工具发现时，先为测试进程指定 `KIMI_TEST_CLI` 为本机官方客户端路径，`TEST_REPO` 为本发行仓库的根目录。运行 `python tools/kimi_smoke.py --installed --build`。用 `python tools/kimi_smoke.py --plugin --build` 改走插件宿主，需要 Python 的 pexpect、pyte 和交互终端支持。临时 HOME 和回环模型服务隔离真实用户。测试按固定请求检查接线，不检验云端模型质量或 Work 桌面客户端。
+- 需要在 Linux 验证真实 Kimi Code 2 的工具发现时，先为测试进程指定 `KIMI_TEST_CLI` 为本机官方客户端路径，`TEST_REPO` 为本发行仓库的根目录。运行 `python tools/kimi_smoke.py --installed --build`。验证默认版本识别时用 `python tools/kimi_smoke.py --installed --autodetect --trace-version --build`，会跟踪安装器调用的 `kimi --version`。可以用 `KIMI_TEST_TMPDIR` 指定有数 GB 空间且允许运行程序的临时目录。用 `python tools/kimi_smoke.py --plugin --build` 改走插件宿主，需要 Python 的 pexpect、pyte 和交互终端支持。临时 HOME 和回环模型服务隔离真实用户。测试按固定请求检查接线，不检验云端模型质量或 Work 桌面客户端。
 - 生成 Windows 便携包后，可运行 `python tools/portableqa.py`。加 `--wine` 可在独立 WINEPREFIX 中执行已信任的 Windows 程序，Windows 测试机用 `--native`。在其他目录验证时以 `--repo` 指定同版发行根目录。
+- 用 `python tools/win_install_qa.py --repo .. --wine` 独立执行 CMD 安装、复装、诊断与断开。要求 Linux 的专用测试用 WINEPREFIX，已安装 `wine64`，仓库及可选的 `--tmpdir` 的绝对路径为 ASCII。只对已验证来源的程序执行。Wine 的 PowerShell 可能仅有占位程序，另执行 `python tools/win_install_qa.py --repo .. --pwsh /path/to/pwsh --out work/windows-installer/expression.json` 验证校验命令。两项均需在真实 Windows 机上复核。
 
 ## 生成发行文件
 

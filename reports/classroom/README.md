@@ -23,3 +23,23 @@
 Firefox 153 直接从文件系统打开，浏览器上下文断网。在 320 × 640 到 3840 × 2160 的 9 种视口检查入口和按钮。依次打开样课、三维库、6 个演示、索引，检查返回和复制。Chromium 156 的 WebGL 复测使用同一份首页字节，测试拦截器只响应这一份文件。未在真实希沃设备上执行。
 
 在[已构建的源码目录](../../source/README.md)运行 `python tools/classroom_pack.py` 和 `python tools/classroom_pack_qa.py`。原 PDF 重新生成会带来时间戳差异。同一份随堂包可用内附的 `SHA256SUMS.txt` 核对。
+
+## 实际操作录屏
+
+[带字幕的 MP4](Classroom-tour.mp4) · [原始浏览器 WebM](tour/page@c1cdc626e85af574aac3f087c469c1b3.webm) · [时间与操作](tour/checks.json) · [逐帧回查](tour/replay.json)
+
+这段录屏展示完整版主程序。Chromium 在 Linux 上向本机回环服务请求页面，以模拟触摸完成拖动、H–O–H 测角、苯与 C₆₀ 的转动、氯化钠晶格、碰撞暂停与逐帧查看、智能黑板配平、知识图谱、原图和备课入口。橙色触点和画面下方的字幕用于指示操作，保留实际播放速度。原始录屏为 1,882 帧，去掉开机位空白的前 40 帧。带字幕版本共 1,842 帧，73.68 秒。
+
+第一版 MP4 在结尾有一个不可显示的数据包。明确指定 25 帧每秒重新编码后，全部 1,842 帧都可解码，与原片对应时间相符。以应用画面的前 800 行按面积缩小后比较亮度，平均绝对差最大为每帧 0.295 以内，范围 0 至 255。此差值用于检查录屏转换，不能证明分子科学准确性或触摸响应。
+
+在已安装 Python 测试依赖和 FFmpeg 的源码目录执行以下命令即可重新核对原始录屏和成片。
+
+```bash
+python tools/classroom_tour_qa.py --raw-dir ../reports/classroom/tour --movie ../reports/classroom/Classroom-tour.mp4
+```
+
+## 早期观察
+
+[窄屏布局](before/classroom-width-issue.json)曾记录 390 × 844 时模型区和文字范围轻微重叠。重排后再次检查 [390 像素](firefox-width-390x844.png) 与 [320 像素](firefox-width-320x640.png)。[复制测试](before/classroom-copy-before.json)曾在异步剪贴板写入结束前检查，查看[当时的截图](before/copy-before.png)后改为等待提示并确认写入成功或已选中可手动复制的文本。
+
+本阶段随堂包的「氯化银沉淀」保留了必修一第 61 页原图，讲的是离子方程式。侧栏第 58 页指向混合溶液讨论，旧版只给出纸书和 PDF 定位，可在完整版打开对应页。

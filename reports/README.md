@@ -12,6 +12,9 @@
 | 动态演示 | [十项演示的原片与分帧](motion/README.md) · [200 个有机反应示意](organic/README.md) | 结合对应的模型、方程式、反应条件和步骤复查，避免以元素守恒替代化学可行性。 |
 | 教师入口 | [随堂包与离线试用](classroom/README.md) | 直接打开样课，比较 PPTX 中的模型与网页版可做的操作。 |
 | Kimi 使用范围 | [触发与跳过](scope/README.md) · [安装及检索独立复验](../source/acceptance/installer/results/741d29b7e8/README.md) | 两套样本有交集，340 条来自版本库，独立去重后合计 347 条。 |
+| 安装与连接 | [Kimi Code 默认识别、Work 插件宿主和 Windows 兼容测试](installation/README.md) · [干净重建](build/README.md) | 区分真实客户端、本机固定工具请求和待验证的桌面宿主。 |
+| 在课件中使用 | [PowerPoint 逐对象](pptx/README.md) · [单文件交互、教学步和批注](sessions/README.md) | 可按模型编号核对 PPTX 内部对象与出处。 |
+| 现场准备 | [74 秒操作录屏](classroom/Classroom-tour.mp4) · [浏览器帧间隔](performance/README.md) | 保留未达标的长帧、测试条件与真实设备待测项。 |
 
 ## 如何读这些数字
 

@@ -1,5 +1,7 @@
 """Run genuine CLI against an isolated local OpenAI-protocol stub, with no paid traffic.
 A deterministic mock can request only specific project tools. No account files are used.
+--installed --autodetect tests the ordinary install command with KIMI_CODE_HOME
+unset. Add --trace-version on Linux to check exec and exit in this test profile.
 """
 import socket,os,sys,json,subprocess,threading,tempfile,shutil,time
 from pathlib import Path
@@ -53,7 +55,7 @@ class Mock(BaseHTTPRequestHandler):
   if d.get('stream'):
    self.wfile.write(('data: '+data(delta)+'\n\ndata: '+data({},why)+'\n\ndata: [DONE]\n\n').encode())
   else:self.wfile.write(data(delta,why).encode())
-with tempfile.TemporaryDirectory(prefix='localcli-',dir=base/'work') as folder:
+with tempfile.TemporaryDirectory(prefix='localcli-',dir=os.getenv('KIMI_TEST_TMPDIR') or base/'work') as folder:
  home=Path(folder)/'教师主目录 甲';home.mkdir();cfg=home/'.kimi-code';cfg.mkdir()
  srv=ThreadingHTTPServer(('127.0.0.1',0),Mock)
  threading.Thread(target=srv.serve_forever,daemon=True).start()
@@ -95,7 +97,23 @@ capabilities = ["tool_use"]
    fixture=install_fixture(home,cli,env,outside,repo)
   elif '--installed' in sys.argv:
    env['PATH']=str(cli.parent)+os.pathsep+env['PATH']
-   install=subprocess.run(['sh','install.sh','--v2'],cwd=repo,env=env,capture_output=True,text=True,timeout=360,check=True)
+   autoroute='--autodetect' in sys.argv
+   install_args=['sh','install.sh']
+   if autoroute:
+    env.pop('KIMI_CODE_HOME',None)
+    assert shutil.which('kimi',path=env['PATH'])==str(cli)
+   else:install_args.append('--v2')
+   if '--trace-version'in sys.argv:
+    assert autoroute and sys.platform.startswith('linux')and shutil.which('strace')
+    # Trace only this clean install and descendants. Keep no trace files.
+    logs=Path(folder)/'exec-logs';logs.mkdir()
+    install_args=['strace','-qq','-ff','-e','trace=execve,exit_group','-s','256','-o',str(logs/'process'),*install_args]
+   install=subprocess.run(install_args,cwd=repo,env=env,capture_output=True,text=True,timeout=360,check=True)
+   if '--trace-version'in sys.argv:
+    reads=[log.read_text(errors='replace')for log in logs.iterdir()]
+    invocations=[s for s in reads if ('execve("'+str(cli)+'"') in s and '"--version"'in s]
+    assert invocations and any('exit_group(0)'in s for s in invocations)
+    print('Default install: genuine kimi --version executed successfully with KIMI_CODE_HOME unset',flush=True)
    result=json.loads(install.stdout.splitlines()[-1])
    project=Path(result['app']).resolve()
    assert project.is_relative_to(home/'ChemistryVision')

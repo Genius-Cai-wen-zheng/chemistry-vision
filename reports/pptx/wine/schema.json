@@ -1,0 +1,112 @@
+{
+  "type": "object",
+  "properties": {
+    "batch": {
+      "type": "string",
+      "description": "export_materials 返回的 folder 或其末级目录名，限当前工作区备课素材内的一个批次"
+    },
+    "template": {
+      "type": "string",
+      "description": "本批次或教案目录中已完成排版的普通 .pptx 文件名，勿带路径。原件不改动"
+    },
+    "output": {
+      "type": "string",
+      "description": "本批次内的新 .pptx 文件名，省略时自动命名。禁止覆盖"
+    },
+    "placements": {
+      "type": [
+        "null",
+        "array"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "filename": {
+            "type": "string",
+            "description": "本批 materials.json 内 files、parts 或 steps 的实际文件名。例如 F-B4-P57-1.png、V01-1.glb、V02.mp4、V03.svg 或 V03.html。HTML 是带本地链接的预览图"
+          },
+          "slide": {
+            "type": "integer",
+            "description": "演示文稿中的页序，从 1 起，按幻灯片列表顺序计入隐藏页"
+          },
+          "left": {
+            "type": "number",
+            "description": "区域左边缘距幻灯片左边缘，占全页宽度的千分数。默认 0"
+          },
+          "top": {
+            "type": "number",
+            "description": "区域上边缘距幻灯片上边缘，占全页高度的千分数。默认 0"
+          },
+          "width": {
+            "type": "number",
+            "description": "区域宽度，占全页宽度的千分数。使用坐标时必填，left + width 不超过 1000"
+          },
+          "height": {
+            "type": "number",
+            "description": "区域高度，占全页高度的千分数。使用坐标时必填，top + height 不超过 1000"
+          },
+          "alt": {
+            "type": "string",
+            "description": "给读屏软件的简短替代文字，默认用素材名称"
+          },
+          "shapeName": {
+            "type": "string",
+            "description": "可替代坐标，填写 Kimi 预留的空白矩形对象名。仅支持本页未旋转、未组合且有明确位置的唯一空矩形"
+          },
+          "jumpToSlide": {
+            "type": "integer",
+            "description": "仅 PNG 或 SVG 可选。放映时单击该图跳到指定的另一页。填目标页序，从 1 起，计入隐藏页"
+          },
+          "revealOnClick": {
+            "type": "boolean",
+            "description": "仅 PNG 或 SVG 可选。在原本无动画的页面，按本页 placements 顺序每次单击出现一个素材。默认直接显示"
+          }
+        },
+        "required": [
+          "filename",
+          "slide"
+        ],
+        "additionalProperties": false
+      },
+      "description": "按数组顺序插入素材。逐项指定位置，或用 shapeName 指定空白矩形。在边界框内按原比例居中完整显示。placements 和 jumps 合计 1 至 120 项"
+    },
+    "jumps": {
+      "type": [
+        "null",
+        "array"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "slide": {
+            "type": "integer",
+            "description": "已有按钮所在页序，从 1 起，计入隐藏页"
+          },
+          "shapeName": {
+            "type": "string",
+            "description": "该页上唯一的独立形状、文本框或普通图片对象名。可带文字。保留原样，不能已有动作、链接或分组"
+          },
+          "jumpToSlide": {
+            "type": "integer",
+            "description": "放映时单击该按钮跳到的另一页页序，从 1 起，计入隐藏页。与 openHTML 二选一"
+          },
+          "openHTML": {
+            "type": "string",
+            "description": "在浏览器打开本批次中已核验的离线演示文件，如 V01.html。仅填文件名，与 jumpToSlide 二选一"
+          }
+        },
+        "required": [
+          "slide",
+          "shapeName"
+        ],
+        "additionalProperties": false
+      },
+      "description": "给已有文字按钮、形状或图片加单击跳转，可选文稿内某一页或本批导出的离线 HTML。保留文字和外观。允许只给 jumps"
+    }
+  },
+  "required": [
+    "batch",
+    "template"
+  ],
+  "additionalProperties": false
+}

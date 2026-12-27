@@ -1,0 +1,7 @@
+webgl 3840 1 model-static {'count': 68, 'p50': 16.7, 'p95': 16.8, 'maximum': 83.4, 'elapsed': 1200.0, 'meanFPS': 56.67, 'above33ms': 1, 'atLeast50ms': 1} 
+webgl 3840 1 model-spin {'count': 17, 'p50': 83.4, 'p95': 700.0, 'maximum': 700.0, 'elapsed': 2283.2, 'meanFPS': 7.45, 'above33ms': 17, 'atLeast50ms': 17} 
+webgl 3840 1 collision-static {'count': 72, 'p50': 16.7, 'p95': 16.8, 'maximum': 16.8, 'elapsed': 1200.0, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} [0, 0]
+webgl 3840 1 collision-active {'count': 36, 'p50': 58.35, 'p95': 100.1, 'maximum': 133.4, 'elapsed': 2250.0, 'meanFPS': 16.0, 'above33ms': 35, 'atLeast50ms': 33} [1, 112]
+webgl 3840 1 collision-paused {'count': 67, 'p50': 16.7, 'p95': 16.8, 'maximum': 116.7, 'elapsed': 1216.6, 'meanFPS': 55.07, 'above33ms': 1, 'atLeast50ms': 1} [143, 143]
+webgl 3840 1 collision-resumed {'count': 34, 'p50': 66.6, 'p95': 116.6, 'maximum': 233.3, 'elapsed': 2249.9, 'meanFPS': 15.11, 'above33ms': 34, 'atLeast50ms': 32} [152, 259]
+webgl 3840 1 empty {'count': 66, 'p50': 16.7, 'p95': 33.3, 'maximum': 50.0, 'elapsed': 1200.0, 'meanFPS': 55.0, 'above33ms': 3, 'atLeast50ms': 2} 

@@ -1,0 +1,65 @@
+== 07:39:18 node -v
+v24.22.3
+-- 07:39:18 complete
+== 07:39:18 go version
+go version go1.26.12 linux/amd64
+-- 07:39:18 complete
+== 07:39:18 python -V
+Python 3.12.14
+-- 07:39:18 complete
+== 07:39:18 python tools/restore.py --from ../repo
+17215 resources verified 741d29b7e8
+-- 07:39:43 complete
+== 07:39:43 npm ci --no-audit --no-fund
+
+added 5 packages in 6s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.25.10 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+-- 07:39:50 complete
+== 07:39:50 bash build.sh
+册次 5 页 778 图表定位 4874 活动 1369 章节链接 138
+SQLite 30 MiB
+-- 07:40:03 complete
+== 07:40:03 python tools/restore.py --from ../repo --verify
+17215 resources verified 741d29b7e8
+-- 07:40:07 complete
+== 07:40:07 npm test
+
+> chemistry-vision@1.0.0 test
+> node tools/model_classes.cjs && node tools/boardcheck.cjs && node tools/glbcheck.cjs
+
+414 models, 379 source entries, 4 invalid variants rejected
+{ correct: 12, unbalanced: 8, rejected: 10, solvedAndRechecked: 17 }
+{ count: 438, pairs: 78393, bad: 0 }
+-- 07:40:13 complete
+== 07:40:13 python tools/model_pack.py
+{ mol: 414, solid: 24, cloud: 7 } 8682489 94fd25079d80972c95db35938bb68f4ac320b59167a27a148b307d2cc0cb8da9
+ZIP ChemistryVision-3D.zip 446 10857015 75b1470a5f9f57239b37730f4a37c6f3599eba28b9a0eb4f3b5e38f92aa341ba
+-- 07:40:16 complete
+== 07:40:16 cmp output/ChemistryVision-3D.html ./output/ChemistryVision-3D.html
+-- 07:40:16 complete
+== 07:40:16 bash tools/server.sh
+-- 07:41:26 complete
+== 07:41:26 sha256sum work/chemview dist/chemview.exe
+cccdc329ebb7f3abadd9ff8faa817991bb8ddb332561b98faf528267315af6f3  work/chemview
+b117ffa4d105d086600717adee61a2144e9815498eab53a16e8e7f39affd7a51  dist/chemview.exe
+-- 07:41:26 complete
+== 07:41:26 cmp dist/chemview.exe ./dist/chemview.exe
+-- 07:41:26 complete
+== 07:41:26 npm run test:server
+
+> chemistry-vision@1.0.0 test:server
+> cd server && go test -count=1 ./...
+
+ok  	chemview	30.344s
+?   	chemview/cmd/workbridge	[no test files]
+-- 07:43:29 complete
+== 07:43:29 work/chemview --root ./work/clean-source/dist verify
+5 册 · 778 页 · 65 课 · 195 引文 · 4874 图表索引 · 1369 演示入口 · 28 条主题串讲
+-- 07:43:30 complete
+== 07:43:30 python tools/restore.py --from ../repo --verify
+17215 resources verified 741d29b7e8
+-- 07:43:32 complete
+Finished

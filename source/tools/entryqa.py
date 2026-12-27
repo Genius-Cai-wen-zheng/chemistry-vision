@@ -6,11 +6,77 @@ from tools.personalqa import prepare
 from playwright.async_api import async_playwright
 from tempfile import TemporaryDirectory
 from pathlib import Path
-import json,os,shutil,asyncio,hashlib,sys,secrets,time
+import json,os,shutil,asyncio,hashlib,sys,secrets,time,re,functools
 folder=Path('work/step-entry');folder.mkdir(exist_ok=True)
 store=Path('dist/data')
 library=json.loads((store/'library.json').read_bytes())
-items=[a for a in library['assets'] if a.get('stepCount')]
+open_pages='--open-pages' in sys.argv
+strict_pages='--strict-pages' in sys.argv or open_pages
+scan_pages='--pages' in sys.argv or strict_pages
+pages={p['id']:p for p in library['pages']}
+items=[a for a in library['assets'] if a.get('stepCount') or scan_pages and 'html' in a.get('formats',[])]
+@functools.lru_cache(maxsize=1024)
+def image_hash(ref):
+ p=pages[ref]
+ key='%s/%s'%(p['book'],p['pdf'])
+ text=Path('dist/pages',key+'.js').read_bytes()
+ prefix=('window.chemPage("'+key+'","').encode()
+ assert text.startswith(prefix+b'data:image/webp;base64,')and text.endswith(b'");')
+ return hashlib.sha256(text[len(prefix):-3]).hexdigest()
+def image_data(a,body):
+ prefix=re.search(br'<script[^>]+id="visual-data"[^>]*>',body)
+ assert prefix,a['id']
+ d=json.loads(body[prefix.end():body.index(b'</script>',prefix.end())])
+ assert d['asset']['id']==a['id']
+ out={k:hashlib.sha256(v.encode()).hexdigest() for k,v in d['images'].items()}
+ assert set(out)==set([a['source']]+a.get('additional',[]))
+ assert all(image_hash(ref)==value for ref,value in out.items())
+ return out
+links="""()=>Array.from(document.querySelectorAll('[data-act^="page:"],[data-act^="source:"]')).filter(el=>el.getClientRects().length&&!el.disabled).map(el=>el.dataset.act)"""
+def location(action):
+ code,*keys=action.split(':')
+ if code=='source':return keys[0]
+ book,paper=map(int,keys[:2])
+ assert code=='page' and 0<=book<len(library['books'])
+ info=library['books'][book]
+ if 1<=paper<=info['last']:return 'B%d-P%d'%(book+1,paper)
+ return 'B%d-D%d'%(book+1,paper+info['offset'])
+# Dispatch the same DOM actions as the player. This verifies the actual
+# resource and decoded pixels, not hit testing or physical touch latency.
+open_image="""async ({act,ref,pdf,guide})=>{
+ const $=(sel)=>document.querySelector(sel)
+ const visible=(el)=>el&&el.getClientRects().length&&!el.disabled
+ const byAction=(value)=>Array.from(document.querySelectorAll('[data-act]')).find(b=>b.dataset.act===value&&visible(b))
+ if(guide){
+   const opt=byAction('visualGuide')
+   if(!opt)return {error:'no guide'}
+   opt.click()
+ }
+ const button=byAction(act)
+ const dlg=$('#modal')
+ const close=async ()=>{
+   if(!dlg?.open)return
+   const closed=new Promise(resolve=>dlg.addEventListener('close',resolve,{once:true}))
+   dlg.querySelector('[data-act=close]').click()
+   await closed
+ }
+ try{
+   if(!button)return {error:'button missing'}
+   button.click()
+   if(!dlg?.open)return {error:'page dialog did not open'}
+   const title=dlg.querySelector('h2')?.textContent
+   const img=dlg.querySelector('.standImg img')
+   if(!img)return {error:'locator only',title}
+   await img.decode()
+   const [w,h]=[img.naturalWidth,img.naturalHeight]
+   if(!w||!h||!visible(img))return {error:'no decoded image',title}
+   if(!title?.endsWith('PDF 第 '+pdf+' 页'))return {error:'PDF number mismatch',title}
+   const payload=window.verifiedImages??=JSON.parse($('#visual-data').textContent).images
+   if(img.src!==payload[ref])return {error:'wrong image',title}
+   return {size:[w,h],title}
+ }catch(e){return {error:String(e).slice(0,96)}}
+ finally{await close()}
+}"""
 observer='''()=>{
  const state='''+Path('tools/state.js').read_text()+'''
  const result=state(null)
@@ -33,7 +99,7 @@ async def main():
  repeat=int(os.getenv('ENTRY_REPEAT','1'))
  assert 1<=repeat<=30
  selected=selected*repeat
- run='all' if full else 'sample'
+ run=('pages-' if scan_pages else '')+('all' if full else 'sample')
  if out:=os.getenv('ENTRY_LOG'):
   assert Path(out).name==out and out not in ('.','..')
   run=out
@@ -82,8 +148,31 @@ async def main():
     for i,a in enumerate(batch):
      record=next(x for x in manifest if x['id']==a['id'])
      body=(path/record['files']['html']).read_bytes()
-     rows=json.loads((store/'media'/(a['key']+'.steps.json')).read_bytes())
+     rows=json.loads((store/'media'/(a['key']+'.steps.json')).read_bytes()) if a.get('stepCount') else []
      count=len(rows)
+     images=image_data(a,body) if scan_pages else {}
+     links_by_step={};local_gaps={};opened={};guide_checked=False
+     async def click_page(act,ref,step,guide):
+      key=('guide/' if guide else 'direct/')+act
+      if key in opened:return
+      payload=dict(act=act,ref=ref,pdf=pages[ref]['pdf'],guide=guide)
+      try:
+       result=await asyncio.wait_for(p.frame(name='live').evaluate(open_image,payload),10)
+      except Exception as exc:
+       result=dict(error=type(exc).__name__)
+      opened[key]=dict(step=step,ref=ref,pdf=payload['pdf'],**result)
+      if 'error' in result:errors.append([a['id'],step,key,result])
+     async def check_links(step):
+      nonlocal guide_checked
+      for act in await p.frame(name='live').evaluate(links):
+       ref=location(act)
+       links_by_step.setdefault(ref,set()).add(step)
+       if ref not in images:
+        local_gaps.setdefault(ref,set()).add(act)
+       elif open_pages:await click_page(act,ref,step,False)
+      if open_pages and not guide_checked:
+       for ref in images:await click_page('source:'+ref,ref,step,True)
+       guide_checked=True
      unit='/'+secrets.token_hex(16)+'/unit.html'
      before=len(errors)
      start=time.perf_counter()
@@ -91,10 +180,15 @@ async def main():
       window.since=performance.now();window.trace=[];window.messages=[];document.querySelector("main").innerHTML=''
       const el=document.createElement('iframe');el.width=1278;el.height=718;el.name='live'
       el.onload=()=>{if(el.isConnected)trace.push(['load',null,Math.round(performance.now()-since)])}
-      el.setAttribute('sandbox','allow-scripts');el.src=url+'#step='+n;document.querySelector("main").appendChild(el)
+      el.setAttribute('sandbox','allow-scripts');el.src=n?url+'#step='+n:url;document.querySelector("main").appendChild(el)
      }""",[origin+unit,count])
      confirmed=0
-     for j in [count]+list(range(1,count)):
+     if scan_pages and not count:
+      await p.wait_for_function('trace.some(x=>x[0]==="load")')
+      view=p.frame(name='live')
+      await view.wait_for_function("()=>document.querySelector('main')?.dataset.visual")
+      await check_links(0)
+     for j in ([count]+list(range(1,count)) if count else []):
       if j!=count:await p.evaluate("""step=>{window.messages=[];document.querySelector('iframe').contentWindow.postMessage({type:'chemistry-vision/v1',action:'step',step},'*')}""",j)
       try:await p.wait_for_function('messages.length>0',polling=20,timeout=16000)
       except Exception as exc:
@@ -108,6 +202,7 @@ async def main():
       actual=await p.evaluate('messages[0]')
       if actual.get('step')!=j:errors.append([a['id'],j,actual]);continue
       confirmed+=1
+      if scan_pages:await check_links(j)
       v=await p.frame(name='live').evaluate(observer)
       row=rows[j-1]
       if a['kind']=='extra':
@@ -116,21 +211,36 @@ async def main():
        if (v.get('source')or a['source'])!=(row.get('source')or a['source']):errors.append([a['id'],j,'source',v.get('source'),row.get('source')])
       else:
        if v.get('slider',v.get('organic'))!=row['input'][0][1]:errors.append([a['id'],j,'slider or selector',v.get('slider',v.get('organic')),row['input']])
-     if not i:
+     if not i and count:
       for val in [0,count+1,1.5,'1',None]:
        await p.evaluate("""step=>{window.messages=[];document.querySelector('iframe').contentWindow.postMessage({type:'chemistry-vision/v1',action:'step',step},'*')}""",val)
        await p.wait_for_function('messages.length',polling=20)
        if await p.evaluate('messages[0].event')!='invalidStep':errors.append([a['id'],'invalid step accepted',val])
        extra+=1
+     if strict_pages and local_gaps:errors.append([a['id'],'locator only',sorted(local_gaps)])
      checks.append(dict(id=a['id'],sha256=hashlib.sha256(body).hexdigest(),bytes=len(body),length=count,confirmed=confirmed,errors=len(errors)-before,
       elapsedMs=round(1000*(time.perf_counter()-start)),events=await p.evaluate('window.trace')))
+     if scan_pages:
+      checks[-1].update(images=images,buttons={k:sorted(v)for k,v in links_by_step.items()},gaps={k:sorted(v)for k,v in local_gaps.items()})
+      if open_pages:checks[-1]['opened']=opened
+      if local_gaps:print('Locator only',a['id'],local_gaps,flush=True)
      if len(errors)>before:print('problem',str(errors[before:])[:330],flush=True)
     await p.close()
     shutil.rmtree(path)
     res=dict(snapshot=stamp,browser=b.version,resources=len(checks),steps=sum(x['confirmed']for x in checks),requested=sum(x['length']for x in checks),injections=extra,checks=checks,errors=errors)
+    if scan_pages:
+     res['pages']=dict(
+      strict=strict_pages,open=open_pages,
+      images=sum(len(c['images'])for c in checks),
+      unique=len(set(ref for c in checks for ref in c['images'])),
+      direct=sum(len(c['buttons'])for c in checks),
+      directStates=sum(len(steps)for c in checks for steps in c['buttons'].values()),
+      gaps=sum(len(c['gaps'])for c in checks),
+      opened=sum(len(c.get('opened',{}))for c in checks))
     (folder/(run+'.json')).write_text(json.dumps(res,ensure_ascii=False,indent=1))
     print(len(checks),res['steps'],extra,len(errors),flush=True)
    server.close();await server.wait_closed()
    await b.close()
+ if scan_pages:print('pages',res['pages'],flush=True)
  assert not errors,errors[:4]
 if __name__=='__main__':asyncio.run(main())

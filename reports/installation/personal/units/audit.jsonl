@@ -1,0 +1,11 @@
+{"test": "build", "suite": "units", "sha256": "cccdc329ebb7f3abadd9ff8faa817991bb8ddb332561b98faf528267315af6f3", "web": "b2385fbaca0dc04bba49ac896dcfcf8e027bb6a0eb3bab24e3404a5a66493b39", "stage": "904069e94a7dfb8941618f6761c72bbee3aec9c1dc48ad0989bdaa4c61ab2118", "fresh": true}
+{"test": "unit-pair", "finding": "表 2-2-4 在 298 K 时平衡常数为 6.80 L/mol。", "expected": true, "matched": true, "id": "CV-2ca3268b22b4555270a6", "status": "草稿", "family": "CV-2ca3268b22b4555270a6"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 333 K 时平衡常数为 0.601 mol⁻¹·L。", "expected": true, "matched": true, "id": "CV-958df07b019e330030ee", "status": "草稿", "family": "CV-958df07b019e330030ee"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 298 ℃ 时平衡常数为 6.80 L·mol⁻¹。", "expected": false, "matched": true, "error": "B3-P66#2 的表列温度和 K 值不匹配。请按教材逐行核对温度、数值与单位，独立计算结果另写一段"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 333 °C 时平衡常数为 0.601 L/mol。", "expected": false, "matched": true, "error": "B3-P66#2 的表列温度和 K 值不匹配。请按教材逐行核对温度、数值与单位，独立计算结果另写一段"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 298 K 时平衡常数为 6.80 mol/L。", "expected": false, "matched": true, "error": "B3-P66#2 的表列温度和 K 值不匹配。请按教材逐行核对温度、数值与单位，独立计算结果另写一段"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 333 K 时平衡常数为 0.601 mol·L⁻¹。", "expected": false, "matched": true, "error": "B3-P66#2 的表列温度和 K 值不匹配。请按教材逐行核对温度、数值与单位，独立计算结果另写一段"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 298 K 时平衡常数为 6.80 kPa。", "expected": false, "matched": true, "error": "B3-P66#2 的表列温度和 K 值不匹配。请按教材逐行核对温度、数值与单位，独立计算结果另写一段"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 298 K 时平衡常数为 0.601 L。", "expected": false, "matched": true, "error": "B3-P66#2 的表列温度和 K 值不匹配。请按教材逐行核对温度、数值与单位，独立计算结果另写一段"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 298 K 时平衡常数为 0.601 L / mol。", "expected": false, "matched": true, "error": "B3-P66#2 的表列温度和 K 值不匹配。请按教材逐行核对温度、数值与单位，独立计算结果另写一段"}
+{"test": "unit-done", "active": []}

@@ -69,7 +69,7 @@ def series(t,duration):
         info['steps']=[series[0][2],series[-1][2]]
     return info
 
-def record(pc,engine,width,height,duration,index):
+def record(pc,engine,width,height,duration,index,dpr=1):
     errors=[];external=[];requests=[]
     info=dict(requested=engine,viewport=[width,height],run=index,utc=time.strftime('%F %T UTC',time.gmtime()),
               start=usage(),external=external,errors=errors,requests=requests,metrics={})
@@ -79,7 +79,7 @@ def record(pc,engine,width,height,duration,index):
     b=pc.firefox.launch()if engine=='firefox'else launch(pc,engine!='software')
     info['browser']=b.version
     try:
-        t=page(b,width,height,force_webgl=engine=='webgl')
+        t=page(b,width,height,force_webgl=engine=='webgl',dpr=dpr)
         t.set_default_timeout(45000)
         t.on('pageerror',lambda e:errors.append(str(e)))
         def local(r):
@@ -97,6 +97,16 @@ def record(pc,engine,width,height,duration,index):
         info['engine']=t.locator('#scene0').get_attribute('data-engine')
         info['pipeline']=t.locator('#scene0').get_attribute('data-pipeline')
         info['dpr']=t.evaluate('devicePixelRatio')
+        assert abs(info['dpr']-dpr)<.01,info['dpr']
+        info['backingScalePx']=[round(v*info['dpr'])for v in (width,height)]
+        info['screenCalibration']='Browser viewport and DPR only'
+        if engine=='webgl': assert info['engine']=='WebGL'
+        if engine=='software': assert info['pipeline']=='raycast-zbuffer'
+        info['softwareWebGL']=t.evaluate("""()=>{const g=document.querySelector('#scene0 canvas').getContext('webgl2')
+          if(!g)return null
+          const e=g.getExtension('WEBGL_debug_renderer_info')
+          if(!e)return null
+          return /SwiftShader|llvmpipe|softpipe|Software Rasterizer|WARP|Basic Render Driver/i.test(g.getParameter(e.UNMASKED_RENDERER_WEBGL))}""")
         info['assets']=t.evaluate('''()=>performance.getEntriesByType('resource').map(r=>[new URL(r.name).pathname,r.transferSize,r.duration])''')
         assert not errors and not external
         tap=lambda m:t.locator('[data-act="'+m+'"]:visible').first.tap()
@@ -107,7 +117,7 @@ def record(pc,engine,width,height,duration,index):
             return s
         capture('model-static',1200)
         def read():
-            return t.locator('#scene0 canvas').first.evaluate("e=>e.toDataURL().slice(0,50000)")
+            return hashlib.sha256(t.locator('#scene0 canvas').first.evaluate("e=>e.toDataURL()").encode()).digest()
         first=read()
         tap('mv:spin')
         capture('model-spin',duration)
@@ -147,10 +157,12 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--trials',type=int,default=1)
     p.add_argument('--duration',type=int,default=2200)
+    p.add_argument('--dpr',type=float,default=1,help='Emulated CSS to device pixel scale, independent of actual hardware')
     p.add_argument('--sizes',nargs='+',default=['1366x768'])
     p.add_argument('--engines',nargs='+',choices=['firefox','auto','webgl','software'],default=['auto'])
     p.add_argument('--out',type=Path,default=Path('work/playback.json'))
     opt=p.parse_args()
+    assert .75<=opt.dpr<=3
     assert 1<=opt.trials<=12 and 1200<=opt.duration<=3200
     assert urlparse(url).hostname in ['localhost','127.0.0.1','::1'] and url.endswith('/')
     data=dict(app=sha('dist/app.js'),style=sha('dist/app.css'),
@@ -162,7 +174,7 @@ def main():
             for size in opt.sizes:
                 w,h=map(int,size.split('x'))
                 for engine in opt.engines:
-                    data['trials'].append(record(pc,engine,w,h,opt.duration,n+1))
+                    data['trials'].append(record(pc,engine,w,h,opt.duration,n+1,opt.dpr))
                     opt.out.write_text(json.dumps(data,indent=1)+'\n')
 if __name__=='__main__':
     main()

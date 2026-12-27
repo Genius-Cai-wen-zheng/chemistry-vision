@@ -1,7 +1,7 @@
 """Exercise the exact files in a classroom selection, including touch and external file links.
 Windows PowerPoint native interactivity and a physical panel still require local validation.
 """
-import json
+import json, sys
 from zipfile import ZipFile
 from pathlib import Path
 from urllib.parse import urlparse,unquote
@@ -177,6 +177,40 @@ def run(browser,engine):
                         result.update(start=v0,paused=frozen)
                 p.wait_for_timeout(180)
                 result['shot']=shot(p,'open-'+id.replace('/','-'))
+                if '--pages' in sys.argv and id.startswith('demos/'):
+                    entry=next(a for a in info['entries']if a['id']==id)
+                    included=[entry['source'],*entry['pages']]
+                    byid={v['id']:v for v in json.loads(Path('dist/data/library.json').read_bytes())['pages']}
+                    result['references']=[]
+                    def original(ref,action):
+                        row=byid[ref]
+                        p.locator(f'[data-act="{action}"]:visible').first.tap()
+                        dialog=p.locator('#modal[open]')
+                        p.wait_for_function("""()=>document.querySelector('#modal[open] .standImg img')?.naturalWidth>0""",timeout=7500)
+                        img=dialog.locator('.standImg img')
+                        locator=f'{row["book"]}/{row["pdf"]}'
+                        prefix=f'window.chemPage("{locator}","'
+                        js=Path('dist/pages',locator+'.js').read_text()
+                        assert js.startswith(prefix) and js.endswith('");')
+                        expected=js[len(prefix):-3]
+                        actual=img.get_attribute('src')
+                        assert expected==actual and f'PDF 第 {row["pdf"]} 页' in dialog.inner_text()
+                        item=dict(ref=ref,via=action,pdf=row['pdf'],uriSHA=sha(actual.encode()))
+                        if id=='demos/ions'and action in ('page:0:58','source:B1-P61'):
+                            item['shot']=shot(p,'ions-'+ref)
+                        result['references'].append(item)
+                        dialog.locator('[data-act=close]').first.tap()
+                        dialog.wait_for(state='hidden')
+                    for ref in included:
+                        p.locator('[data-act=visualGuide]').tap()
+                        original(ref,'source:'+ref)
+                    actions=p.locator('[data-act^="page:"]:visible').evaluate_all('xs=>xs.map(x=>x.dataset.act)')
+                    for act in sorted(set(actions)):
+                        _,book,paper=act.split(':')
+                        ref=f'B{int(book)+1}-P{paper}'
+                        assert ref in included,(id,act,ref)
+                        original(ref,act)
+                    if id=='demos/ions':assert 'page:0:58'in actions
                 records.append(result)
                 print(id,resource,flush=True)
                 p.close()

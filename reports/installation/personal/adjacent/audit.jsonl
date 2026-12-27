@@ -1,0 +1,20 @@
+{"test": "build", "suite": "adjacent", "sha256": "cccdc329ebb7f3abadd9ff8faa817991bb8ddb332561b98faf528267315af6f3", "web": "b2385fbaca0dc04bba49ac896dcfcf8e027bb6a0eb3bab24e3404a5a66493b39", "stage": "904069e94a7dfb8941618f6761c72bbee3aec9c1dc48ad0989bdaa4c61ab2118", "fresh": true}
+{"test": "unit-pair", "finding": "表 2-2-4 在 298 K 时平衡常数为 6.80 L / mol。", "expected": true, "matched": true, "id": "CV-e63469db206120c56335", "status": "草稿", "family": "CV-e63469db206120c56335"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 333 K 时平衡常数为 0.601 L / mol。", "expected": true, "matched": true, "id": "CV-fbb51c4916daa1a61a8e", "status": "草稿", "family": "CV-fbb51c4916daa1a61a8e"}
+{"test": "unit-pair", "finding": "表中 333 K 时平衡常数为 0.601 L·mol⁻¹。", "expected": true, "matched": true, "id": "CV-a377f9ddda6d872b5f54", "status": "草稿", "family": "CV-a377f9ddda6d872b5f54"}
+{"test": "unit-pair", "finding": "原表列出 298 K 对应 6.80 L mol^-1。", "expected": true, "matched": true, "id": "CV-ca99a05d61595ae7fbc8", "status": "草稿", "family": "CV-ca99a05d61595ae7fbc8"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 333 K 时平衡常数为 0.601 mol⁻¹ · L。", "expected": true, "matched": true, "id": "CV-d247748696b634ecc516", "status": "草稿", "family": "CV-d247748696b634ecc516"}
+{"test": "unit-pair", "finding": "表 2-2-4 在 298 K 时平衡常数为 6.80 升/摩尔。", "expected": true, "matched": true, "id": "CV-b1957a4782c27dbc1546", "status": "草稿", "family": "CV-b1957a4782c27dbc1546"}
+{"test": "unit-pair", "finding": "表中 298、333 K 时平衡常数分别为 6.80、0.601 L/mol。", "expected": true, "matched": true, "id": "CV-b209aa91de90b3cb4ef4", "status": "草稿", "family": "CV-b209aa91de90b3cb4ef4"}
+{"test": "unit-pair", "finding": "表中 333 K 对应 0.601 L/mol，298 K 对应 6.80 L/mol。", "expected": true, "matched": true, "id": "CV-e58bab7bd6ae78f57787", "status": "草稿", "family": "CV-e58bab7bd6ae78f57787"}
+{"test": "unit-pair", "finding": "据教材表列值，298 K，气体体积从 1 L 变为 0.5 L。", "expected": true, "matched": true, "id": "CV-2522fc68b2fcc2cd4ed0", "status": "草稿", "family": "CV-2522fc68b2fcc2cd4ed0"}
+{"test": "unit-pair", "finding": "采用教材表值，298 K，气体体积由 1000 mL 减至 500 mL。", "expected": true, "matched": true, "id": "CV-e74508e66a5b8456964c", "status": "草稿", "family": "CV-e74508e66a5b8456964c"}
+{"test": "unit-pair", "finding": "按教材表列条件，298 K，容积为 1 L。", "expected": true, "matched": true, "id": "CV-33fcab4a180eb99daa7e", "status": "草稿", "family": "CV-33fcab4a180eb99daa7e"}
+{"test": "unit-pair", "equation": "2H2O(l) -> 2H2(g) + O2(g)", "finding": "常温常压，接通直流电源电解，使用合适电解质和惰性电极。", "expected": true, "matched": true, "id": "CV-00ea19f56e8dfd045ef4", "status": "草稿", "family": "CV-00ea19f56e8dfd045ef4"}
+{"test": "unit-pair", "equation": "2H₂O(l) → O₂(g) + 2H₂(g)", "finding": "室温，电解水，使用直流电源和惰性电极。", "expected": true, "matched": true, "id": "CV-8d89f9eee476c4657918", "status": "草稿", "family": "CV-8d89f9eee476c4657918"}
+{"test": "unit-pair", "equation": "2H2O -> 2H2↑ + O2↑", "finding": "在合适电解质中通电，使用惰性电极。", "expected": true, "matched": true, "id": "CV-52f1bf2af8d510269fe1", "status": "草稿", "family": "CV-52f1bf2af8d510269fe1"}
+{"test": "unit-pair", "equation": "2H2O(l) -> 2H2(g) + O2(g)", "finding": "常温下水不会自发分解，须接通直流电源进行电解。", "expected": true, "matched": true, "id": "CV-43aa701a36e5b6d32a89", "status": "草稿", "family": "CV-43aa701a36e5b6d32a89"}
+{"test": "unit-pair", "equation": "2H2O(l) -> 2H2(g) + O2(g)", "finding": "常温避光静置，纯水自行分解。", "expected": false, "matched": true, "error": "第 1 个反应，水在常温下不会自行分解成氢气和氧气。请核查能量来源并说明实际条件，如通电电解"}
+{"test": "unit-pair", "equation": "2H2O(l) -> 2H2(g) + O2(g)", "finding": "常温，纯水静置，不通电，避光。", "expected": false, "matched": true, "error": "第 1 个反应，水在常温下不会自行分解成氢气和氧气。请核查能量来源并说明实际条件，如通电电解"}
+{"test": "unit-pair", "equation": "2H2O(l) -> O2(g) + 2H2(g)", "finding": "常温，不需要能量输入。", "expected": false, "matched": true, "error": "第 1 个反应，水在常温下不会自行分解成氢气和氧气。请核查能量来源并说明实际条件，如通电电解"}
+{"test": "unit-done", "active": []}
