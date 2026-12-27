@@ -1,0 +1,605 @@
+{
+ "started": "2026-12-27T09:40:21.637910+00:00",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "files": {
+  "work/chemview": "cccdc329ebb7f3abadd9ff8faa817991bb8ddb332561b98faf528267315af6f3",
+  "work/build/scene-version.json": "1056f9dba5d8b05070e471b083e688407d87fce3038f2d69ab7113c41f344b4e",
+  "dist/app.js": "f7d64d12756145ea4543f1f52b63a47034bda0f8b70b24596cc37440979ae123",
+  "dist/app.css": "e2f77838a63a6e8d92abca5ac55753a544be85ab98c1ea1852db9966a927d418",
+  "dist/index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+  "dist/data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "dist/data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "dist/data/stage.html": "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c",
+  "dist/data/chemistry.sqlite": "10a7368a1786c2f18d49f0eaf0a6245e703c44bf17f2daffe3fe1c9331409f98",
+  "dist/data/media/786b0d551b054dfb9d.steps.json": "f00767d8c6a0839ff5904807b6098c60476faa34ed038abd0deb481307074d7a",
+  "dist/data/media/123ca283249b731e78.steps.json": "e7e7676b7acbbfc4741b144f9bea2a4f7ab41bbdae0639472990c6509dc7195b",
+  "dist/data/media/c9173fb83788a532a4.steps.json": "a35d2bffe8ba781279628f8561afc2b358631f4bb869ead7473016d0ebcdc2ac",
+  "dist/data/media/d8e599eb073c332e75.steps.json": "a0e05a3a120e4d20d75025faafbe56dddd80f31f1740b14e2b1517012e637e4f",
+  "dist/data/media/48a8299f9b2cb5cec1.steps.json": "1dbc5e7f2d558f68f081bd466a8f7eb996b902836a5f4ce340d49065e5a3b2d3",
+  "dist/data/media/19ba7aee77b5f2884e.steps.json": "1d580fb8a8c16da0df2f703de1aab6052182c8d50271f8420e3e5ae61e17fcdf",
+  "dist/data/media/ae87cd775a8d0d1350.steps.json": "a85a78adff5b76473f0c9381e81742628126afbd0961c3f5f39f9fbca089416d",
+  "dist/data/media/4950417a77d3af485a.steps.json": "0353494b728a39717a4b1e6596bec3b5d69d0d8cabad2f78cfb0fbb5e11f3d5a",
+  "dist/pages/1/64.js": "c0aeb705b251d95a5e43bd2b5cd284d5560c28ed1eca05a4a188620e2172b12d",
+  "dist/pages/1/67.js": "10b57ed598d974eef0f0d3be95660e9bf3e5be8dd0ea6f9fa3aab5910aef20a1",
+  "dist/pages/2/117.js": "745c9426128114e1cc18f9e1b7b14d23d09c36081d822e3c272f0efd7f48c3a7",
+  "dist/pages/3/84.js": "a4d14a3fdd8deacf28c0dc8036bb63a668abf48e9179badb65a34f20091a28b5",
+  "dist/pages/3/85.js": "0f4976aa89d2d9b5947bb7b1f5b920e283e06f602c623549965add5715ec8de4",
+  "dist/pages/3/126.js": "0e8169cac68955c6dec6857ccb9b399e5bcd452695e6517c248a9e0c9124a463",
+  "dist/pages/3/141.js": "7244db48b821d85e8b64d82488411694e3e40f06369c994e21306de1d162f3e6",
+  "dist/pages/4/45.js": "edb7545b15c8b71f026442b47747e567539d99c4d9497a8db1c8f9a591c1f1cf",
+  "dist/pages/4/50.js": "e36f81498386ee166ef7f1b12720c0ad1123a13bacd68757b8ebe1112a43aabf",
+  "dist/pages/4/55.js": "4bd5005c9dfe0dba6fa99d313b1888d48d80e140939694ee2f518e1dd79c8d90",
+  "dist/pages/4/56.js": "90c6ba3566d78e97515d01d2e9380459397696199e0d0740cb8456991ee787b1",
+  "dist/pages/4/57.js": "8f56421c34d41d5b72e3e8b08c76b38ccbcd60b210141838b69ecd93e40379a3",
+  "dist/pages/4/58.js": "c76fa3d2c95090a6cf1d8585f1580f6b34bde086a088de26dcb2b70f41b2a698",
+  "dist/pages/4/59.js": "f9952a477cbe9cbd8487c152cf429673ca708a971b150beb9ec55301042dc348",
+  "dist/pages/4/60.js": "fe9663a1612f7d70fdbb3e9a0980de5f9ae524d2f3af246100452fd08c3b9d07",
+  "dist/pages/4/63.js": "60ae0b3a298f96b707c63be4f5998d825edcb498eb08acb0ba4d23a5c49ad12a",
+  "dist/pages/4/64.js": "670bd0f8533042d9c8d4da86b252c0d7ca356332223b1526746a6e08a22a9d21",
+  "dist/pages/5/55.js": "6087d55f440061bcdc0674af510325c7c30bb6a5ce4668adc1ee76b1ce906719",
+  "dist/pages/5/59.js": "c8567d4fb6ae61d586eec9563c36b106af94a129b3cd5b216d69f49895a96641",
+  "dist/pages/5/61.js": "284c5d7e7a612565f546e9f0c8a521f8981a524460a985e1b68e904a6cdf570a",
+  "dist/pages/5/63.js": "3033c33ca0a9db140abba08aa49d5fb3bbc2f156d4af802e40465af3a4d66734",
+  "dist/pages/5/71.js": "18241d4e2bc1bdc0f4635ad1a30c37c9064bc414b3b2b2faac33fe6804ece22c",
+  "dist/pages/5/77.js": "945cd163a25222355ffd0500270dc5c060cfc46dd860592dc5176106b12ac939",
+  "dist/pages/5/124.js": "e084d04a06e8d8862cd119029c02a457585267a8de906a77e35dd4e9f568087f",
+  "dist/pages/5/137.js": "e81b999a98bbf38194f31ee93969e3f98d73153d8c0d06774b1615f0bab679fc"
+ },
+ "script": "1a59c29984bdad3c1c41a93138b76e851992d222e434b1154ef201c57a8a9a5b",
+ "release": "R48",
+ "materials": {
+  "demos/ions": {
+   "file": "V01.html",
+   "key": "c9173fb83788a532a4",
+   "name": "氯化银沉淀",
+   "size": 4226566,
+   "sha256": "8a316868e9e213128b333aa797b867e869655cb1b69df908c313492a43df26c0",
+   "primary": "B1-P61",
+   "additional": [
+    "B1-P58",
+    "B3-P120"
+   ],
+   "images": {
+    "B1-P58": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+    "B1-P61": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "B3-P120": "583f266f04a452e1037de0a9b5bba7a668508babd6fdd52ea996947305758ca2"
+   },
+   "steps": 5,
+   "tip": "改变混合比例，隐藏旁观离子，核对净离子反应中的配比。",
+   "question": null,
+   "guide": null,
+   "origin": "微观示意 · 演示计量关系与晶格，运动路径及时间仅供讲解。"
+  },
+  "demos/organic/2": {
+   "file": "V02.html",
+   "key": "d8e599eb073c332e75",
+   "name": "乙醇氧化",
+   "size": 5235558,
+   "sha256": "938a7222b02cfe36955ad3ca6d1d1bad122cbd42c6217814f404817a25d6e4b9",
+   "primary": "B2-P110",
+   "additional": [
+    "B5-P48",
+    "B5-P64",
+    "B5-P117",
+    "B5-P70",
+    "B5-P130",
+    "B4-P53",
+    "B4-P39",
+    "B4-P57"
+   ],
+   "images": {
+    "B2-P110": "802905913f27879935f94fc58d609b17efef99678d6989535440bc974dbf7c89",
+    "B4-P39": "3cecc62c23eda3774b987ef7c8701f95d836af6019a6ba68040d6672652cb9fc",
+    "B4-P53": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "B4-P57": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "B5-P117": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+    "B5-P130": "83b36d3d98b98b84f29786fe13372775b68dbef6f8d4a8f0766c95efb11f4405",
+    "B5-P48": "0b966a2677334847988072d645ed68acb760f82c8589169f82d254256bb7d3db",
+    "B5-P64": "9e7d1945ffc67fd5afd1c09e23fb569967b0382bd6616b9937133ad4101adecd",
+    "B5-P70": "47803660077ae99d9126080cce1df0153309bb5f398d43a4b1e50eaf3080bd37"
+   },
+   "steps": 3,
+   "tip": "2CH₃CH₂OH + O₂ → 2CH₃CHO + 2H₂O　铜或银催化，加热。每个乙醇分子的羟基和与羟基相连的碳各失去一个氢，形成醛基。",
+   "question": "羟基所在碳和羟基各失去几个氢？",
+   "guide": "以生成乙醛为例。乙醛还能进一步氧化，完全燃烧则会破坏原碳骨架。",
+   "origin": "微观示意 · 分步表征，不代表实际机理或时间尺度。"
+  },
+  "demos/motion": {
+   "file": "V03.html",
+   "key": "786b0d551b054dfb9d",
+   "name": "氯原子与氢分子碰撞",
+   "size": 4056960,
+   "sha256": "b6b16fbc7df6329d12c95703fdfa2f078f427b1c94fad8bcdd288e15e26638fe",
+   "primary": "B3-P78",
+   "additional": [
+    "B3-P79"
+   ],
+   "images": {
+    "B3-P78": "e64ccc404095ab691b4c0970bee3e2a8ddae50e3eb41aa84f424c879493dd957",
+    "B3-P79": "33ab7d9be48ac1ebf116ba163c978b4b4c89f90d0bb07f73b8e9e0cf4a7c1876"
+   },
+   "steps": 6,
+   "tip": "跟踪氢核，比较不同入射条件下的交换和反弹。观察势能、动能和总能量的变化。",
+   "question": null,
+   "guide": null,
+   "origin": "微观示意 · 经典力学计算轨迹，G3 势能面（Allison 等，1996）。时间为模拟时间。"
+  },
+  "demos/ph": {
+   "file": "V04.html",
+   "key": "123ca283249b731e78",
+   "name": "强酸强碱滴定",
+   "size": 3771326,
+   "sha256": "829d9e544c69337fac69d2d8fa22b9d5130aa6b404628c755828e09419a36c40",
+   "primary": "B3-P135",
+   "additional": [],
+   "images": {
+    "B3-P135": "09bcf424ef9908fcbd3df0265226dee0171511fa9760eeb463615da3d51427f5"
+   },
+   "steps": 9,
+   "tip": "逐滴加入 NaOH，比较等量点前后各 0.01 mL 的 pH 变化。",
+   "question": null,
+   "guide": null,
+   "origin": ""
+  },
+  "demos/organic/56": {
+   "file": "V05.html",
+   "key": "48a8299f9b2cb5cec1",
+   "name": "溴乙烷的消去",
+   "size": 4928819,
+   "sha256": "e977ecbde3d8604c2fba46ba8910974752ebee45c644f2d45afebb227dd5bd62",
+   "primary": "B5-P117",
+   "additional": [
+    "B5-P52",
+    "B5-P56",
+    "B5-P54",
+    "B4-P50",
+    "B4-P57"
+   ],
+   "images": {
+    "B4-P50": "cf0c9c2646b7f39f0d6ed24b6b64ba6b51349d1fc3c49605ff0aecdcf00fcd28",
+    "B4-P57": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "B5-P117": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+    "B5-P52": "6df394b3408650dd50648949db61fadca291a2394d9d1bb38923b51fb4a47f92",
+    "B5-P54": "36dea2cc4649c5863babbe842f5eca69ae80d81b68ab148853676f2345d49f84",
+    "B5-P56": "8e7a45bb81c6b88973712326b8c1f089225ecf33887b584f45d30b32b4109477"
+   },
+   "steps": 3,
+   "tip": "CH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O　氢氧化钾的乙醇溶液，加热。取图 3-1-4 中的 X 为 Br。溴和相邻碳上的氢被消去，形成乙烯的双键。",
+   "question": "能否从溴乙烷重新得到乙烯？",
+   "guide": "形式上相当于脱去 HBr。总式还要写出强碱与这部分氢和溴形成的水、溴化钾。",
+   "origin": "微观示意 · 分步表征，不代表实际机理或时间尺度。"
+  },
+  "lab/mol/H2O/CO2": {
+   "file": "V06.html",
+   "key": "0b445880b8f15ea2a1",
+   "name": "水和二氧化碳",
+   "size": 4677525,
+   "sha256": "983a5f90faacef1c07bf319373f65b381a9876a803c7628e2a398bf0fa13999e",
+   "primary": "B4-P58",
+   "additional": [
+    "B4-P44",
+    "B4-P57",
+    "B4-P53",
+    "B4-P54"
+   ],
+   "images": {
+    "B4-P44": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "B4-P53": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "B4-P54": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e",
+    "B4-P57": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "B4-P58": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b"
+   },
+   "steps": 0,
+   "tip": "比较键的方向，判断两个键的偶极矩能否相互抵消。",
+   "question": null,
+   "guide": null,
+   "origin": "NIST CCCBDB"
+  },
+  "lab/mol/CH4": {
+   "file": "V07.html",
+   "key": "52bfd5074e79df033c",
+   "name": "甲烷 · CH4",
+   "size": 3824679,
+   "sha256": "3a245a02d21d692a94a0c68903976e5529f5b5475e0d3eb2a079fe8f89d5d33c",
+   "primary": "B4-P49",
+   "additional": [],
+   "images": {
+    "B4-P49": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b"
+   },
+   "steps": 0,
+   "tip": "四个氢位于正四面体的顶点，碳位于中心。比较任意两个碳氢键之间的夹角。",
+   "question": null,
+   "guide": null,
+   "origin": "NIST CCCBDB"
+  },
+  "lab/mol/CH4/NH3": {
+   "file": "V08.html",
+   "key": "badcbf81655f649d9e",
+   "name": "甲烷和氨",
+   "size": 4770801,
+   "sha256": "706019b4c59ff3e827e6bb5cf1bfeeb5a2aefcb045a757de490c8d8573ac0a38",
+   "primary": "B4-P51",
+   "additional": [
+    "B4-P49",
+    "B4-P44",
+    "B4-P53",
+    "B4-P54"
+   ],
+   "images": {
+    "B4-P44": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "B4-P49": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b",
+    "B4-P51": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "B4-P53": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "B4-P54": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e"
+   },
+   "steps": 0,
+   "tip": "比较四个成键方向和三个成键方向，说明分子形状与价层电子对的空间分布有何区别。",
+   "question": null,
+   "guide": null,
+   "origin": "NIST CCCBDB"
+  },
+  "lab/mol/H2O/NH3": {
+   "file": "V09.html",
+   "key": "26e7d903c3e6ce1bca",
+   "name": "水和氨",
+   "size": 4719144,
+   "sha256": "5f1d168ec5fa014a2b6ed258f22bf1143963680ffa308e2ab7aadf135a58961e",
+   "primary": "B4-P44",
+   "additional": [
+    "B4-P57",
+    "B4-P51",
+    "B4-P53",
+    "B4-P54"
+   ],
+   "images": {
+    "B4-P44": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "B4-P51": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "B4-P53": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "B4-P54": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e",
+    "B4-P57": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9"
+   },
+   "steps": 0,
+   "tip": "绕轴旋转模型，比较中心原子周围的成键方向、键角以及孤电子对数。",
+   "question": null,
+   "guide": null,
+   "origin": "NIST CCCBDB"
+  },
+  "lab/mol/CCl4": {
+   "file": "V10.html",
+   "key": "0f0ec1108bf5ddf5f0",
+   "name": "四氯化碳 · CCl4",
+   "size": 3981970,
+   "sha256": "32b68aee972411c84b922b2ab19299a714bc38a653864239bd9d3cb6cf55d995",
+   "primary": "B4-P57",
+   "additional": [
+    "B4-P53"
+   ],
+   "images": {
+    "B4-P53": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "B4-P57": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9"
+   },
+   "steps": 0,
+   "tip": "四个氯等价，碳氯键有极性，四个键的偶极矩矢量和为零。",
+   "question": null,
+   "guide": null,
+   "origin": "NIST CCCBDB"
+  },
+  "explore/x4-vectors": {
+   "file": "V11.html",
+   "key": "ae87cd775a8d0d1350",
+   "name": "极性键的方向怎样合成",
+   "size": 3851604,
+   "sha256": "a762746a50cc0f1de17a2a61bacff07445d9570edf3d5583926190bd7cf7366c",
+   "primary": "B4-P58",
+   "additional": [],
+   "images": {
+    "B4-P58": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b"
+   },
+   "steps": 3,
+   "tip": "切换水与二氧化碳，再把等键模型的键角拉到 180°，观察合箭头。",
+   "question": "水和二氧化碳都含极性共价键，为什么分子的极性不同？",
+   "guide": "CO₂ 中两条 C=O 键等效，表示电子云偏移的两根箭头等长、反向，正、负电荷重心重合。水分子呈角形，两根箭头沿对称轴的分量同向，因此水分子有极性。",
+   "origin": ""
+  },
+  "explore/x4-pairs": {
+   "file": "V12.html",
+   "key": "19ba7aee77b5f2884e",
+   "name": "孤电子对与分子形状",
+   "size": 5036322,
+   "sha256": "3a2f9083f61163b4a7e4144a5e65cae9de6040013f5d8fce7c4b1e65febff71c",
+   "primary": "B4-P53",
+   "additional": [
+    "B4-P44",
+    "B4-P49",
+    "B4-P51",
+    "B4-P52",
+    "B4-P54"
+   ],
+   "images": {
+    "B4-P44": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "B4-P49": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b",
+    "B4-P51": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "B4-P52": "99f271cf603e7c99c845384e2780da265606d6f96fd895d7469badfca2600f7d",
+    "B4-P53": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "B4-P54": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e"
+   },
+   "steps": 6,
+   "tip": "切换甲烷、氨和水，隐藏孤电子对后比较分子形状和键角。",
+   "question": "三个中心原子周围都是四个取向，分子形状和键角为什么不同？",
+   "guide": "分子形状只看原子的位置。孤电子对占据空间，对成键电子对的排斥较强，氨和水的键角都小于理想四面体角。",
+   "origin": ""
+  },
+  "lab/mol/H2O": {
+   "file": "V13.html",
+   "key": "8b29e13e4e0de2a503",
+   "name": "水 · H2O",
+   "size": 4401417,
+   "sha256": "9c7c164b9a1dd8dec4e00d1539f13744b772dc243ab41bb24d7497e4964f1fa9",
+   "primary": "B4-P57",
+   "additional": [
+    "B4-P44",
+    "B4-P53",
+    "B4-P54"
+   ],
+   "images": {
+    "B4-P44": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "B4-P53": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "B4-P54": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e",
+    "B4-P57": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9"
+   },
+   "steps": 0,
+   "tip": "氧有两对孤电子对。两条 O—H 键的极性作用不能相互抵消。键角约 104.5°，见教材第 44 页图 2-1-10。",
+   "question": null,
+   "guide": null,
+   "origin": "NIST CCCBDB"
+  },
+  "lab/mol/CO2": {
+   "file": "V14.html",
+   "key": "274f5d08a7c9ff9e0b",
+   "name": "二氧化碳 · CO2",
+   "size": 3851133,
+   "sha256": "706b49bcb6c6e6f1e6ed76ed303cc1ee0cc2ee3e8564f7b1032621dd4955b477",
+   "primary": "B4-P58",
+   "additional": [],
+   "images": {
+    "B4-P58": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b"
+   },
+   "steps": 0,
+   "tip": "两个双键各占一个空间取向。两条碳氧键的偶极矩大小相等、方向相反。",
+   "question": null,
+   "guide": null,
+   "origin": "NIST CCCBDB"
+  },
+  "explore/x4-centers": {
+   "file": "V15.html",
+   "key": "4950417a77d3af485a",
+   "name": "从电荷重心到相似相溶",
+   "size": 4049399,
+   "sha256": "b5a24226ce877a252944ed1f35ab63011c11ca4042e3ff73a38eef868342ea59",
+   "primary": "B4-P58",
+   "additional": [
+    "B4-P57"
+   ],
+   "images": {
+    "B4-P57": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "B4-P58": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b"
+   },
+   "steps": 4,
+   "tip": "先比较分子内正、负电荷重心，再判断能从极性推出哪些性质。",
+   "question": "两个重心重合，分子里的每个原子就都没有部分电荷了吗？",
+   "guide": "不能这样推断。重合给出的是整个中性分子的永久偶极矩为零，局部电子仍然可以分布不均。",
+   "origin": ""
+  }
+ },
+ "sources": {
+  "B1-P58": {
+   "book": 1,
+   "paper": 58,
+   "pdf": 64,
+   "file": "dist/pages/1/64.js",
+   "sha256": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366"
+  },
+  "B1-P61": {
+   "book": 1,
+   "paper": 61,
+   "pdf": 67,
+   "file": "dist/pages/1/67.js",
+   "sha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870"
+  },
+  "B2-P110": {
+   "book": 2,
+   "paper": 110,
+   "pdf": 117,
+   "file": "dist/pages/2/117.js",
+   "sha256": "802905913f27879935f94fc58d609b17efef99678d6989535440bc974dbf7c89"
+  },
+  "B3-P78": {
+   "book": 3,
+   "paper": 78,
+   "pdf": 84,
+   "file": "dist/pages/3/84.js",
+   "sha256": "e64ccc404095ab691b4c0970bee3e2a8ddae50e3eb41aa84f424c879493dd957"
+  },
+  "B3-P79": {
+   "book": 3,
+   "paper": 79,
+   "pdf": 85,
+   "file": "dist/pages/3/85.js",
+   "sha256": "33ab7d9be48ac1ebf116ba163c978b4b4c89f90d0bb07f73b8e9e0cf4a7c1876"
+  },
+  "B3-P120": {
+   "book": 3,
+   "paper": 120,
+   "pdf": 126,
+   "file": "dist/pages/3/126.js",
+   "sha256": "583f266f04a452e1037de0a9b5bba7a668508babd6fdd52ea996947305758ca2"
+  },
+  "B3-P135": {
+   "book": 3,
+   "paper": 135,
+   "pdf": 141,
+   "file": "dist/pages/3/141.js",
+   "sha256": "09bcf424ef9908fcbd3df0265226dee0171511fa9760eeb463615da3d51427f5"
+  },
+  "B4-P39": {
+   "book": 4,
+   "paper": 39,
+   "pdf": 45,
+   "file": "dist/pages/4/45.js",
+   "sha256": "3cecc62c23eda3774b987ef7c8701f95d836af6019a6ba68040d6672652cb9fc"
+  },
+  "B4-P44": {
+   "book": 4,
+   "paper": 44,
+   "pdf": 50,
+   "file": "dist/pages/4/50.js",
+   "sha256": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef"
+  },
+  "B4-P49": {
+   "book": 4,
+   "paper": 49,
+   "pdf": 55,
+   "file": "dist/pages/4/55.js",
+   "sha256": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b"
+  },
+  "B4-P50": {
+   "book": 4,
+   "paper": 50,
+   "pdf": 56,
+   "file": "dist/pages/4/56.js",
+   "sha256": "cf0c9c2646b7f39f0d6ed24b6b64ba6b51349d1fc3c49605ff0aecdcf00fcd28"
+  },
+  "B4-P51": {
+   "book": 4,
+   "paper": 51,
+   "pdf": 57,
+   "file": "dist/pages/4/57.js",
+   "sha256": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257"
+  },
+  "B4-P52": {
+   "book": 4,
+   "paper": 52,
+   "pdf": 58,
+   "file": "dist/pages/4/58.js",
+   "sha256": "99f271cf603e7c99c845384e2780da265606d6f96fd895d7469badfca2600f7d"
+  },
+  "B4-P53": {
+   "book": 4,
+   "paper": 53,
+   "pdf": 59,
+   "file": "dist/pages/4/59.js",
+   "sha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9"
+  },
+  "B4-P54": {
+   "book": 4,
+   "paper": 54,
+   "pdf": 60,
+   "file": "dist/pages/4/60.js",
+   "sha256": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e"
+  },
+  "B4-P57": {
+   "book": 4,
+   "paper": 57,
+   "pdf": 63,
+   "file": "dist/pages/4/63.js",
+   "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9"
+  },
+  "B4-P58": {
+   "book": 4,
+   "paper": 58,
+   "pdf": 64,
+   "file": "dist/pages/4/64.js",
+   "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b"
+  },
+  "B5-P48": {
+   "book": 5,
+   "paper": 48,
+   "pdf": 55,
+   "file": "dist/pages/5/55.js",
+   "sha256": "0b966a2677334847988072d645ed68acb760f82c8589169f82d254256bb7d3db"
+  },
+  "B5-P52": {
+   "book": 5,
+   "paper": 52,
+   "pdf": 59,
+   "file": "dist/pages/5/59.js",
+   "sha256": "6df394b3408650dd50648949db61fadca291a2394d9d1bb38923b51fb4a47f92"
+  },
+  "B5-P54": {
+   "book": 5,
+   "paper": 54,
+   "pdf": 61,
+   "file": "dist/pages/5/61.js",
+   "sha256": "36dea2cc4649c5863babbe842f5eca69ae80d81b68ab148853676f2345d49f84"
+  },
+  "B5-P56": {
+   "book": 5,
+   "paper": 56,
+   "pdf": 63,
+   "file": "dist/pages/5/63.js",
+   "sha256": "8e7a45bb81c6b88973712326b8c1f089225ecf33887b584f45d30b32b4109477"
+  },
+  "B5-P64": {
+   "book": 5,
+   "paper": 64,
+   "pdf": 71,
+   "file": "dist/pages/5/71.js",
+   "sha256": "9e7d1945ffc67fd5afd1c09e23fb569967b0382bd6616b9937133ad4101adecd"
+  },
+  "B5-P70": {
+   "book": 5,
+   "paper": 70,
+   "pdf": 77,
+   "file": "dist/pages/5/77.js",
+   "sha256": "47803660077ae99d9126080cce1df0153309bb5f398d43a4b1e50eaf3080bd37"
+  },
+  "B5-P117": {
+   "book": 5,
+   "paper": 117,
+   "pdf": 124,
+   "file": "dist/pages/5/124.js",
+   "sha256": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1"
+  },
+  "B5-P130": {
+   "book": 5,
+   "paper": 130,
+   "pdf": 137,
+   "file": "dist/pages/5/137.js",
+   "sha256": "83b36d3d98b98b84f29786fe13372775b68dbef6f8d4a8f0766c95efb11f4405"
+  }
+ },
+ "mcp": "1.29.0",
+ "request": {
+  "visuals": [
+   "demos/ions",
+   "demos/organic/2",
+   "demos/motion",
+   "demos/ph",
+   "demos/organic/56",
+   "lab/mol/H2O/CO2",
+   "lab/mol/CH4",
+   "lab/mol/CH4/NH3",
+   "lab/mol/H2O/NH3",
+   "lab/mol/CCl4",
+   "explore/x4-vectors",
+   "explore/x4-pairs",
+   "lab/mol/H2O",
+   "lab/mol/CO2",
+   "explore/x4-centers"
+  ],
+  "visualFormats": [
+   "html"
+  ],
+  "title": "离线原书核验"
+ },
+ "server": [
+  "chemview",
+  "1.0.0"
+ ],
+ "manifestSHA": "e59cce9b9cb961dedc1bc93bef1e6250ef57a62535bc5321fc3d7e897bac7018",
+ "finished": "2026-12-27T09:40:30.477620+00:00"
+}

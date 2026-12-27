@@ -20,7 +20,16 @@ def digest(blob):
 def pptx_bytes(folder,ids):
     # Parse each slide's actual model relationships, not merely ppt/media.
     out={}
-    for presentation in sorted(folder.rglob('glb-*.pptx')):
+    if (folder/'decks.json').is_file():
+        decks=[]
+        for file in load(folder/'decks.json')['files']:
+            deck=folder/'decks'/file['name']
+            assert deck.parent==folder/'decks' and deck.name.startswith('objects-') and deck.suffix=='.pptx'
+            assert digest(deck.read_bytes())==file['sha256']
+            decks.append(deck)
+        assert len(decks)==19
+    else:decks=sorted(folder.rglob('glb-*.pptx'))
+    for presentation in decks:
         with ZipFile(presentation)as z:
             for slide in z.namelist():
                 if not slide.startswith('ppt/slides/slide') or not slide.endswith('.xml'):continue
@@ -155,6 +164,6 @@ def check(args):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--pptx-dir',type=Path,help='directory from a trusted full QA run')
+    parser.add_argument('--pptx-dir',type=Path,help='directory from a trusted full QA run or work/native-round')
     parser.add_argument('--out',type=Path,default=Path('work/native-stereo.json'))
     check(parser.parse_args())

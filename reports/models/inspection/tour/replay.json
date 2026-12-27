@@ -1,0 +1,79 @@
+{
+ "source": "12bf34c2680146c89d9307bc9df96bcc24bf3d0b21c6347933591f153dd61fd3",
+ "mp4": "17b720a0db576d3a868845cc0f6766a102855aabe90b61b847b3bd31109b125e",
+ "rawFrames": 1470,
+ "omitted": 81,
+ "frames": 1389,
+ "firstPTS": 0.0,
+ "lastPTS": 55.52,
+ "stepSeconds": 0.04,
+ "comparison": "Upper 1440x800, 288x160 luma, area resampling",
+ "meanAbs": 0.07660548093652508,
+ "maxMeanAbs": 0.22126736111111112,
+ "minFrameStd": 24.460964122394792,
+ "segments": [
+  {
+   "chapter": 1,
+   "title": "三维模型库",
+   "start": 0,
+   "end": 6.219,
+   "frames": 156,
+   "changes": 42,
+   "changesInside": 41
+  },
+  {
+   "chapter": 2,
+   "title": "查看网格",
+   "start": 6.219,
+   "end": 14.713,
+   "frames": 212,
+   "changes": 50,
+   "changesInside": 49
+  },
+  {
+   "chapter": 3,
+   "title": "打开课件",
+   "start": 14.713,
+   "end": 18.615,
+   "frames": 98,
+   "changes": 7,
+   "changesInside": 2
+  },
+  {
+   "chapter": 4,
+   "title": "水分子",
+   "start": 18.615,
+   "end": 29.349,
+   "frames": 268,
+   "changes": 42,
+   "changesInside": 41
+  },
+  {
+   "chapter": 5,
+   "title": "氨分子",
+   "start": 29.349,
+   "end": 37.033,
+   "frames": 192,
+   "changes": 49,
+   "changesInside": 46
+  },
+  {
+   "chapter": 6,
+   "title": "四氯化碳",
+   "start": 37.033,
+   "end": 49.719,
+   "frames": 317,
+   "changes": 66,
+   "changesInside": 64
+  },
+  {
+   "chapter": 7,
+   "title": "带回课堂",
+   "start": 49.719,
+   "end": 55.56,
+   "frames": 146,
+   "changes": 79,
+   "changesInside": 78
+  }
+ ]
+}

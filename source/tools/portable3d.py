@@ -1,15 +1,24 @@
 """Exercise an actual exported single-file scene with no server or network."""
 from tools.screens import *
 from tools.session import chem
-import asyncio,json,shutil,hashlib
+import asyncio,json,shutil,hashlib,tempfile
+from tools.personalqa import prepare
 out=Path('output')
 async def export():
- async with chem() as tool:
-  a=await tool('export_materials',title='甲烷与分子模型',visuals=['lab/mol/CH4'],visualFormats=['html','glb'])
-  d=Path('dist/备课素材')/Path(a['folder']).name
-  out.mkdir(exist_ok=True)
-  for suffix in ('html','glb'):
-   f=next(d.rglob('*.'+suffix));shutil.copy(f,out/('Methane-3D.'+suffix))
+ with tempfile.TemporaryDirectory(dir='work') as tmp:
+  profile=Path(tmp).resolve()
+  prepare(profile)
+  async with chem(profile) as tool:
+   a=await tool('export_materials',title='甲烷与分子模型',visuals=['lab/mol/CH4'],visualFormats=['html','glb'])
+   d=Path(a['folder']).resolve()
+   assert d.is_relative_to(profile)
+   out.mkdir(exist_ok=True)
+   for suffix in ('html','glb'):
+    f,=d.rglob('*.'+suffix)
+    if suffix=='glb':
+     item=next(x for x in json.loads(Path('dist/data/library.json').read_bytes())['assets'] if x['id']=='lab/mol/CH4')
+     assert f.read_bytes()==Path('dist/data/media',item['key']+'.glb').read_bytes()
+    shutil.copy(f,out/('Methane-3D.'+suffix))
 if __name__=='__main__':
  if '--export' in sys.argv:asyncio.run(export())
  with sync_playwright()as p:
@@ -39,6 +48,16 @@ if __name__=='__main__':
   assert t.locator('.libitem').count()==len(json.loads(Path('src/models.json').read_bytes()))
   t.locator('.libitem[data-act="model:C6H6"]').tap()
   t.wait_for_function('document.querySelector("main").dataset.visual==="lab/mol/C6H6"');shoot(t,'newrigid-file')
+  t.locator('button[data-act="visualGuide"]').tap()
+  title=t.locator('#modal .prose h3').first.inner_text()
+  assert '苯' in title and '甲烷' not in title
+  assert t.locator('#modal [data-act="originalGuide"]').count()==1
+  t.locator('#modal [data-act="originalGuide"]').tap()
+  assert '甲烷' in t.locator('#modal .prose h3').first.inner_text()
+  t.locator('#modal [data-act=close]').tap()
+  t.locator('[data-act=initial]').first.tap()
+  t.wait_for_function('document.querySelector("main").dataset.visual==="lab/mol/CH4"')
+  assert canvas()==initial
   assert not errors and all(x in ['file','data','blob']for x in requests),(errors,requests)
   print(t.locator('.chemTitle').text_content(),b.version,requests,hashlib.sha256(f.read_bytes()).hexdigest())
   b.close()

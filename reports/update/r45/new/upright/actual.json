@@ -1,0 +1,166 @@
+{
+ "start": "2026-12-27T08:51:14.591041+00:00",
+ "script": "78f9211e8fedae8ecea03ebeecdc8e08a6b54ac1066f0431504b33b081d03571",
+ "build": {
+  "version": "1.0.0",
+  "build": "d628440b6f6aef3d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "checks": [
+  {
+   "asset": "demos/ions",
+   "file": "V01.html",
+   "key": "B1-P61",
+   "open": [
+    "visualGuide",
+    "source:B1-P61"
+   ],
+   "offline": true,
+   "original": {
+    "transform": "matrix(1, 0, 0, 1, -214.733, -303.5)",
+    "w": 429.4666748046875,
+    "h": 607,
+    "x": 468.25,
+    "y": 87.48333740234375,
+    "sha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "image": "B1-P61-original.jpg"
+   },
+   "reset": {
+    "transform": "matrix(0, 1, -1, 0, -303.5, -428.967)",
+    "w": 857.933349609375,
+    "h": 607,
+    "x": 254.01666259765625,
+    "y": 87.48333740234375,
+    "sha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "image": "B1-P61-reset.jpg"
+   },
+   "cycle": {
+    "transform": "matrix(1, 0, 0, 1, -214.733, -303.5)",
+    "w": 429.4666748046875,
+    "h": 607,
+    "x": 468.25,
+    "y": 87.48333740234375,
+    "sha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "image": "B1-P61-cycle.jpg"
+   },
+   "reopen": {
+    "transform": "matrix(1, 0, 0, 1, -214.733, -303.5)",
+    "w": 429.4666748046875,
+    "h": 607,
+    "x": 468.25,
+    "y": 87.48333740234375,
+    "sha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "image": "B1-P61-reopen.jpg"
+   },
+   "sameAsOriginal": {
+    "reset": false,
+    "cycle": true,
+    "reopen": true
+   }
+  },
+  {
+   "asset": "demos/cell",
+   "file": "V02.html",
+   "key": "B3-P14",
+   "open": [
+    "page:2:14"
+   ],
+   "offline": true,
+   "original": {
+    "transform": "matrix(1, 0, 0, 1, -214.733, -303.5)",
+    "w": 429.4666748046875,
+    "h": 607,
+    "x": 468.25,
+    "y": 87.48333740234375,
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "image": "B3-P14-original.jpg"
+   },
+   "reset": {
+    "transform": "matrix(0, 1, -1, 0, -303.5, -428.967)",
+    "w": 857.933349609375,
+    "h": 607,
+    "x": 254.01666259765625,
+    "y": 87.48333740234375,
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "image": "B3-P14-reset.jpg"
+   },
+   "cycle": {
+    "transform": "matrix(1, 0, 0, 1, -214.733, -303.5)",
+    "w": 429.4666748046875,
+    "h": 607,
+    "x": 468.25,
+    "y": 87.48333740234375,
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "image": "B3-P14-cycle.jpg"
+   },
+   "reopen": {
+    "transform": "matrix(1, 0, 0, 1, -214.733, -303.5)",
+    "w": 429.4666748046875,
+    "h": 607,
+    "x": 468.25,
+    "y": 87.48333740234375,
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "image": "B3-P14-reopen.jpg"
+   },
+   "sameAsOriginal": {
+    "reset": false,
+    "cycle": true,
+    "reopen": true
+   }
+  },
+  {
+   "asset": "demos/cell/electrolysis",
+   "file": "V03.html",
+   "key": "B3-P24",
+   "open": [
+    "page:2:24"
+   ],
+   "offline": true,
+   "original": {
+    "transform": "matrix(1, 0, 0, 1, -214.733, -303.5)",
+    "w": 429.4666748046875,
+    "h": 607,
+    "x": 468.25,
+    "y": 87.48333740234375,
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "image": "B3-P24-original.jpg"
+   },
+   "reset": {
+    "transform": "matrix(0, 1, -1, 0, -303.5, -428.967)",
+    "w": 857.933349609375,
+    "h": 607,
+    "x": 254.01666259765625,
+    "y": 87.48333740234375,
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "image": "B3-P24-reset.jpg"
+   },
+   "cycle": {
+    "transform": "matrix(1, 0, 0, 1, -214.733, -303.5)",
+    "w": 429.4666748046875,
+    "h": 607,
+    "x": 468.25,
+    "y": 87.48333740234375,
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "image": "B3-P24-cycle.jpg"
+   },
+   "reopen": {
+    "transform": "matrix(1, 0, 0, 1, -214.733, -303.5)",
+    "w": 429.4666748046875,
+    "h": 607,
+    "x": 468.25,
+    "y": 87.48333740234375,
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "image": "B3-P24-reopen.jpg"
+   },
+   "sameAsOriginal": {
+    "reset": false,
+    "cycle": true,
+    "reopen": true
+   }
+  }
+ ],
+ "external": [],
+ "errors": [],
+ "browser": "Firefox 153.0",
+ "finish": "2026-12-27T08:51:30.090773+00:00"
+}

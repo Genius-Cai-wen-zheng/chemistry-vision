@@ -1,0 +1,4 @@
+playwright._impl._errors.TimeoutError: Locator.scroll_into_view_if_needed: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("#info").locator("button[data-ref]").filter(has=get_by_text("必修一 · 第 61 页", exact=True)).first
+

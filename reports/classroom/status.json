@@ -1,5 +1,5 @@
 {
- "zip": "168dc574d2f474cd26ad5b6185de11cfd13fe94b50fc57529b1125d040195f43",
+ "zip": "67da851033eaafaec02e2b547446253efad603524da9af9b6f65c349655ae17c",
  "browser": [
   {
    "engine": "firefox",
@@ -192,27 +192,982 @@
      "link": "演示/01-氯化银沉淀.html",
      "id": "demos/ions",
      "start": "0",
-     "paused": "1",
-     "shot": "firefox-open-demos-ions.png"
+     "paused": "6",
+     "shot": "firefox-open-demos-ions.png",
+     "references": [
+      {
+       "ref": "B1-P61",
+       "via": "source:B1-P61",
+       "pdf": 67,
+       "uriSHA": "b935ec8d75d11b0246fb24dd0bd73e2ed4300218b4cd419fcde05fe7e689d2f1",
+       "elapsedMs": 154,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 4288,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 464,
+         "y": 477,
+         "target": "source:B1-P61",
+         "t": 4403,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 464,
+         "y": 477,
+         "target": "source:B1-P61",
+         "t": 4404,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 464,
+         "y": 477,
+         "target": "source:B1-P61",
+         "t": 4408,
+         "prevented": false,
+         "open": true
+        }
+       ],
+       "shot": "firefox-ions-B1-P61.png"
+      },
+      {
+       "ref": "B1-P58",
+       "via": "source:B1-P58",
+       "pdf": 64,
+       "uriSHA": "6761f8cf5ae07b09e0b80765969f54967e6a319d99af61476acd4aad07769ec3",
+       "elapsedMs": 193,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 5649,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 639,
+         "y": 477,
+         "target": "source:B1-P58",
+         "t": 5770,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 639,
+         "y": 477,
+         "target": "source:B1-P58",
+         "t": 5770,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 639,
+         "y": 477,
+         "target": "source:B1-P58",
+         "t": 5772,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B3-P120",
+       "via": "source:B3-P120",
+       "pdf": 126,
+       "uriSHA": "c1b91b1c34787faaf2c98598f02e905c1bc44a236d6217859490d6d9f43061fe",
+       "elapsedMs": 144,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 6896,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 838,
+         "y": 477,
+         "target": "source:B3-P120",
+         "t": 7050,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 838,
+         "y": 477,
+         "target": "source:B3-P120",
+         "t": 7050,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 838,
+         "y": 477,
+         "target": "source:B3-P120",
+         "t": 7052,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B1-P58",
+       "via": "page:0:58",
+       "pdf": 64,
+       "uriSHA": "6761f8cf5ae07b09e0b80765969f54967e6a319d99af61476acd4aad07769ec3",
+       "elapsedMs": 186,
+       "events": [
+        {
+         "type": "close",
+         "x": null,
+         "y": null,
+         "target": "DIALOG",
+         "t": 7654,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 1107,
+         "y": 712,
+         "target": "page:0:58",
+         "t": 7764,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerup",
+         "x": 1107,
+         "y": 712,
+         "target": "page:0:58",
+         "t": 7765,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "click",
+         "x": 1107,
+         "y": 712,
+         "target": "page:0:58",
+         "t": 7766,
+         "prevented": false,
+         "open": false
+        }
+       ],
+       "shot": "firefox-ions-B1-P58.png"
+      }
+     ]
     },
     {
      "link": "演示/02-乙醇氧化.html",
      "id": "demos/organic/2",
-     "shot": "firefox-open-demos-organic-2.png"
+     "shot": "firefox-open-demos-organic-2.png",
+     "references": [
+      {
+       "ref": "B2-P110",
+       "via": "source:B2-P110",
+       "pdf": 117,
+       "uriSHA": "4e40091f53a69ab8666ec770ebc2a9e0a99b620e2a4f5f6fe66273aa34058c1e",
+       "elapsedMs": 373,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 4698,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 468,
+         "y": 691,
+         "target": "source:B2-P110",
+         "t": 4994,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 468,
+         "y": 691,
+         "target": "source:B2-P110",
+         "t": 4999,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 468,
+         "y": 691,
+         "target": "source:B2-P110",
+         "t": 5001,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B5-P48",
+       "via": "source:B5-P48",
+       "pdf": 55,
+       "uriSHA": "15f44c6c2cd745b786d3c286574ac74bcf54e9ba3ca8042db1ca47410d1aa03d",
+       "elapsedMs": 403,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 6594,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 667,
+         "y": 691,
+         "target": "source:B5-P48",
+         "t": 7024,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 667,
+         "y": 691,
+         "target": "source:B5-P48",
+         "t": 7024,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 667,
+         "y": 691,
+         "target": "source:B5-P48",
+         "t": 7030,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B5-P64",
+       "via": "source:B5-P64",
+       "pdf": 71,
+       "uriSHA": "3de63f75694a8447b696e40f9171a2a5a24d41b54e22adf6ea85ed61983f94de",
+       "elapsedMs": 850,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 7742,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 484,
+         "y": 502,
+         "target": "source:B5-P64",
+         "t": 8226,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 484,
+         "y": 502,
+         "target": "source:B5-P64",
+         "t": 8227,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 484,
+         "y": 502,
+         "target": "source:B5-P64",
+         "t": 8235,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B5-P117",
+       "via": "source:B5-P117",
+       "pdf": 124,
+       "uriSHA": "b5e3357d4c149e4da37835be8d7064981bb6cd9342c14f84c7377f626de94eaf",
+       "elapsedMs": 585,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 9480,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 703,
+         "y": 502,
+         "target": "source:B5-P117",
+         "t": 9981,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 703,
+         "y": 502,
+         "target": "source:B5-P117",
+         "t": 9981,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 703,
+         "y": 502,
+         "target": "source:B5-P117",
+         "t": 9983,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B5-P70",
+       "via": "source:B5-P70",
+       "pdf": 77,
+       "uriSHA": "45d40a5c3641b616013585ae8b90e33f7ec67d65340674c79dd01f8ec616ecd5",
+       "elapsedMs": 259,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 11512,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 484,
+         "y": 553,
+         "target": "source:B5-P70",
+         "t": 11726,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 484,
+         "y": 553,
+         "target": "source:B5-P70",
+         "t": 11727,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 484,
+         "y": 553,
+         "target": "source:B5-P70",
+         "t": 11732,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B5-P130",
+       "via": "source:B5-P130",
+       "pdf": 137,
+       "uriSHA": "0ae9c2c05f536be5639585dcde1e3d8fe84eb7a452e1e50d6e2f3e6bab71a3c9",
+       "elapsedMs": 346,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 12334,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 703,
+         "y": 553,
+         "target": "source:B5-P130",
+         "t": 12694,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 703,
+         "y": 553,
+         "target": "source:B5-P130",
+         "t": 12695,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 703,
+         "y": 553,
+         "target": "source:B5-P130",
+         "t": 12697,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B4-P53",
+       "via": "source:B4-P53",
+       "pdf": 59,
+       "uriSHA": "82689b740882c8aa2edec812a38761d6a5479421283944e9b55b6baff315c374",
+       "elapsedMs": 200,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 13645,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 484,
+         "y": 603,
+         "target": "source:B4-P53",
+         "t": 13823,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 484,
+         "y": 603,
+         "target": "source:B4-P53",
+         "t": 13823,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 484,
+         "y": 603,
+         "target": "source:B4-P53",
+         "t": 13825,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B4-P39",
+       "via": "source:B4-P39",
+       "pdf": 45,
+       "uriSHA": "1a5b70ef77caed29bc39a8173c00c60a053d01ce3f02b24d9f052be64249abd3",
+       "elapsedMs": 291,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 14298,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 699,
+         "y": 603,
+         "target": "source:B4-P39",
+         "t": 14511,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 699,
+         "y": 603,
+         "target": "source:B4-P39",
+         "t": 14512,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 699,
+         "y": 603,
+         "target": "source:B4-P39",
+         "t": 14517,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B4-P57",
+       "via": "source:B4-P57",
+       "pdf": 63,
+       "uriSHA": "0dd577c747c426dc2430264167cce4938a032eb649144b43e543f61923a17623",
+       "elapsedMs": 249,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 15530,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 484,
+         "y": 654,
+         "target": "source:B4-P57",
+         "t": 15770,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 484,
+         "y": 654,
+         "target": "source:B4-P57",
+         "t": 15776,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 484,
+         "y": 654,
+         "target": "source:B4-P57",
+         "t": 15777,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B2-P110",
+       "via": "page:1:110",
+       "pdf": 117,
+       "uriSHA": "4e40091f53a69ab8666ec770ebc2a9e0a99b620e2a4f5f6fe66273aa34058c1e",
+       "elapsedMs": 144,
+       "events": [
+        {
+         "type": "close",
+         "x": null,
+         "y": null,
+         "target": "DIALOG",
+         "t": 16315,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 1094,
+         "y": 666,
+         "target": "page:1:110",
+         "t": 16434,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerup",
+         "x": 1094,
+         "y": 666,
+         "target": "page:1:110",
+         "t": 16434,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "click",
+         "x": 1094,
+         "y": 666,
+         "target": "page:1:110",
+         "t": 16443,
+         "prevented": false,
+         "open": false
+        }
+       ]
+      },
+      {
+       "ref": "B5-P48",
+       "via": "page:4:48",
+       "pdf": 55,
+       "uriSHA": "15f44c6c2cd745b786d3c286574ac74bcf54e9ba3ca8042db1ca47410d1aa03d",
+       "elapsedMs": 99,
+       "events": [
+        {
+         "type": "close",
+         "x": null,
+         "y": null,
+         "target": "DIALOG",
+         "t": 16721,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 1254,
+         "y": 666,
+         "target": "page:4:48",
+         "t": 16795,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerup",
+         "x": 1254,
+         "y": 666,
+         "target": "page:4:48",
+         "t": 16796,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "click",
+         "x": 1254,
+         "y": 666,
+         "target": "page:4:48",
+         "t": 16797,
+         "prevented": false,
+         "open": false
+        }
+       ]
+      },
+      {
+       "ref": "B5-P64",
+       "via": "page:4:64",
+       "pdf": 71,
+       "uriSHA": "3de63f75694a8447b696e40f9171a2a5a24d41b54e22adf6ea85ed61983f94de",
+       "elapsedMs": 175,
+       "events": [
+        {
+         "type": "close",
+         "x": null,
+         "y": null,
+         "target": "DIALOG",
+         "t": 16982,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 1094,
+         "y": 716,
+         "target": "page:4:64",
+         "t": 17073,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerup",
+         "x": 1094,
+         "y": 716,
+         "target": "page:4:64",
+         "t": 17074,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "click",
+         "x": 1094,
+         "y": 716,
+         "target": "page:4:64",
+         "t": 17076,
+         "prevented": false,
+         "open": false
+        }
+       ]
+      }
+     ]
     },
     {
      "link": "演示/03-分子碰撞.html",
      "id": "demos/motion",
      "start": "0",
-     "paused": "6",
-     "shot": "firefox-open-demos-motion.png"
+     "paused": "17",
+     "shot": "firefox-open-demos-motion.png",
+     "references": [
+      {
+       "ref": "B3-P78",
+       "via": "source:B3-P78",
+       "pdf": 84,
+       "uriSHA": "d56d304119896c121df0d3f6b9bbf4577c613d656a3798e7339bfc3c02af3e90",
+       "elapsedMs": 180,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 3724,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 484,
+         "y": 477,
+         "target": "source:B3-P78",
+         "t": 4093,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 484,
+         "y": 477,
+         "target": "source:B3-P78",
+         "t": 4094,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 484,
+         "y": 477,
+         "target": "source:B3-P78",
+         "t": 4095,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B3-P79",
+       "via": "source:B3-P79",
+       "pdf": 85,
+       "uriSHA": "53498de0d581265633726884e3215011e16492a10adcfc7252355ef88c17c055",
+       "elapsedMs": 132,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 4631,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 699,
+         "y": 477,
+         "target": "source:B3-P79",
+         "t": 4732,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 699,
+         "y": 477,
+         "target": "source:B3-P79",
+         "t": 4733,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 699,
+         "y": 477,
+         "target": "source:B3-P79",
+         "t": 4735,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B3-P78",
+       "via": "page:2:78",
+       "pdf": 84,
+       "uriSHA": "d56d304119896c121df0d3f6b9bbf4577c613d656a3798e7339bfc3c02af3e90",
+       "elapsedMs": 409,
+       "events": [
+        {
+         "type": "close",
+         "x": null,
+         "y": null,
+         "target": "DIALOG",
+         "t": 5085,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 1174,
+         "y": 605,
+         "target": "page:2:78",
+         "t": 5348,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerup",
+         "x": 1174,
+         "y": 605,
+         "target": "page:2:78",
+         "t": 5351,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "click",
+         "x": 1174,
+         "y": 605,
+         "target": "page:2:78",
+         "t": 5394,
+         "prevented": false,
+         "open": false
+        }
+       ]
+      }
+     ]
     },
     {
      "link": "演示/04-强酸强碱滴定.html",
      "id": "demos/ph",
      "start": "0",
-     "paused": "0.3",
-     "shot": "firefox-open-demos-ph.png"
+     "paused": "1.02",
+     "shot": "firefox-open-demos-ph.png",
+     "references": [
+      {
+       "ref": "B3-P135",
+       "via": "source:B3-P135",
+       "pdf": 141,
+       "uriSHA": "7a19dc53219c10467f8644f2798f7014572a512badb57d7e8dc67b66f02315af",
+       "elapsedMs": 211,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 4048,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 488,
+         "y": 459,
+         "target": "source:B3-P135",
+         "t": 4225,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 488,
+         "y": 459,
+         "target": "source:B3-P135",
+         "t": 4235,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 488,
+         "y": 459,
+         "target": "source:B3-P135",
+         "t": 4249,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B3-P135",
+       "via": "page:2:135",
+       "pdf": 141,
+       "uriSHA": "7a19dc53219c10467f8644f2798f7014572a512badb57d7e8dc67b66f02315af",
+       "elapsedMs": 267,
+       "events": [
+        {
+         "type": "close",
+         "x": null,
+         "y": null,
+         "target": "DIALOG",
+         "t": 4669,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 1131,
+         "y": 662,
+         "target": "page:2:135",
+         "t": 4864,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerup",
+         "x": 1131,
+         "y": 662,
+         "target": "page:2:135",
+         "t": 4866,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "click",
+         "x": 1131,
+         "y": 662,
+         "target": "page:2:135",
+         "t": 4903,
+         "prevented": false,
+         "open": false
+        }
+       ]
+      }
+     ]
     },
     {
      "link": "三维/ChemistryVision-3D.html#lab/mol/H2O/NH3",
@@ -222,7 +1177,414 @@
     {
      "link": "演示/06-溴乙烷消去.html",
      "id": "demos/organic/56",
-     "shot": "firefox-open-demos-organic-56.png"
+     "shot": "firefox-open-demos-organic-56.png",
+     "references": [
+      {
+       "ref": "B5-P117",
+       "via": "source:B5-P117",
+       "pdf": 124,
+       "uriSHA": "b5e3357d4c149e4da37835be8d7064981bb6cd9342c14f84c7377f626de94eaf",
+       "elapsedMs": 715,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 4589,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 488,
+         "y": 621,
+         "target": "source:B5-P117",
+         "t": 5261,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 488,
+         "y": 621,
+         "target": "source:B5-P117",
+         "t": 5261,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 488,
+         "y": 621,
+         "target": "source:B5-P117",
+         "t": 5266,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B5-P52",
+       "via": "source:B5-P52",
+       "pdf": 59,
+       "uriSHA": "664e7b70bc9c82324c3eb6360b0075992ff621f83184b6d0e02b3234614a92df",
+       "elapsedMs": 286,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 6166,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 707,
+         "y": 621,
+         "target": "source:B5-P52",
+         "t": 6372,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 707,
+         "y": 621,
+         "target": "source:B5-P52",
+         "t": 6376,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 707,
+         "y": 621,
+         "target": "source:B5-P52",
+         "t": 6377,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B5-P56",
+       "via": "source:B5-P56",
+       "pdf": 63,
+       "uriSHA": "507b4e9e7fe81065a7e59a6c0064f7848e596b0beb024baf5ebb63cd36497805",
+       "elapsedMs": 595,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 7220,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 484,
+         "y": 671,
+         "target": "source:B5-P56",
+         "t": 7783,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 484,
+         "y": 671,
+         "target": "source:B5-P56",
+         "t": 7790,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 484,
+         "y": 671,
+         "target": "source:B5-P56",
+         "t": 7794,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B5-P54",
+       "via": "source:B5-P54",
+       "pdf": 61,
+       "uriSHA": "e50e4bf112863d3b81b2bd3495f5fa11c46aa9e7b0d22936f94b47e94343076d",
+       "elapsedMs": 704,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 9005,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 699,
+         "y": 671,
+         "target": "source:B5-P54",
+         "t": 9565,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 699,
+         "y": 671,
+         "target": "source:B5-P54",
+         "t": 9603,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 699,
+         "y": 671,
+         "target": "source:B5-P54",
+         "t": 9628,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B4-P50",
+       "via": "source:B4-P50",
+       "pdf": 56,
+       "uriSHA": "559930b86857047417da372f0775140f7f12fa1aa1de4ff5a26443e6bfdb409d",
+       "elapsedMs": 250,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 10470,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 484,
+         "y": 654,
+         "target": "source:B4-P50",
+         "t": 10768,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 484,
+         "y": 654,
+         "target": "source:B4-P50",
+         "t": 10770,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 484,
+         "y": 654,
+         "target": "source:B4-P50",
+         "t": 10774,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B4-P57",
+       "via": "source:B4-P57",
+       "pdf": 63,
+       "uriSHA": "0dd577c747c426dc2430264167cce4938a032eb649144b43e543f61923a17623",
+       "elapsedMs": 313,
+       "events": [
+        {
+         "type": "click",
+         "x": 1138,
+         "y": 29,
+         "target": "visualGuide",
+         "t": 12091,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 699,
+         "y": 654,
+         "target": "source:B4-P57",
+         "t": 12349,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "pointerup",
+         "x": 699,
+         "y": 654,
+         "target": "source:B4-P57",
+         "t": 12362,
+         "prevented": false,
+         "open": true
+        },
+        {
+         "type": "click",
+         "x": 699,
+         "y": 654,
+         "target": "source:B4-P57",
+         "t": 12373,
+         "prevented": false,
+         "open": true
+        }
+       ]
+      },
+      {
+       "ref": "B5-P117",
+       "via": "page:4:117",
+       "pdf": 124,
+       "uriSHA": "b5e3357d4c149e4da37835be8d7064981bb6cd9342c14f84c7377f626de94eaf",
+       "elapsedMs": 150,
+       "events": [
+        {
+         "type": "close",
+         "x": null,
+         "y": null,
+         "target": "DIALOG",
+         "t": 12912,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 1094,
+         "y": 666,
+         "target": "page:4:117",
+         "t": 13062,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerup",
+         "x": 1094,
+         "y": 666,
+         "target": "page:4:117",
+         "t": 13062,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "click",
+         "x": 1094,
+         "y": 666,
+         "target": "page:4:117",
+         "t": 13064,
+         "prevented": false,
+         "open": false
+        }
+       ]
+      },
+      {
+       "ref": "B5-P52",
+       "via": "page:4:52",
+       "pdf": 59,
+       "uriSHA": "664e7b70bc9c82324c3eb6360b0075992ff621f83184b6d0e02b3234614a92df",
+       "elapsedMs": 143,
+       "events": [
+        {
+         "type": "close",
+         "x": null,
+         "y": null,
+         "target": "DIALOG",
+         "t": 13292,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 1254,
+         "y": 666,
+         "target": "page:4:52",
+         "t": 13393,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerup",
+         "x": 1254,
+         "y": 666,
+         "target": "page:4:52",
+         "t": 13394,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "click",
+         "x": 1254,
+         "y": 666,
+         "target": "page:4:52",
+         "t": 13396,
+         "prevented": false,
+         "open": false
+        }
+       ]
+      },
+      {
+       "ref": "B5-P56",
+       "via": "page:4:56",
+       "pdf": 63,
+       "uriSHA": "507b4e9e7fe81065a7e59a6c0064f7848e596b0beb024baf5ebb63cd36497805",
+       "elapsedMs": 860,
+       "events": [
+        {
+         "type": "close",
+         "x": null,
+         "y": null,
+         "target": "DIALOG",
+         "t": 13694,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerdown",
+         "x": 1094,
+         "y": 716,
+         "target": "page:4:56",
+         "t": 14490,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "pointerup",
+         "x": 1094,
+         "y": 716,
+         "target": "page:4:56",
+         "t": 14491,
+         "prevented": false,
+         "open": false
+        },
+        {
+         "type": "click",
+         "x": 1094,
+         "y": 716,
+         "target": "page:4:56",
+         "t": 14493,
+         "prevented": false,
+         "open": false
+        }
+       ]
+      }
+     ]
     },
     {
      "link": "课程总表.html",

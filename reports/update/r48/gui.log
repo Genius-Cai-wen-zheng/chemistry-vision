@@ -1,0 +1,34 @@
+完成 ff-1024x600 {'通过': 26}
+完成 ff-3840x2160 {'通过': 26}
+运行中断 Locator.tap: Timeout 18000ms exceeded.
+Call log:
+  - waiting for get_by_text("查看网格", exact=True).first
+
+Traceback (most recent call last):
+  File "mesh_gui.py", line 185, in <module>
+    w,h=map(int,v.split('x'));run(*(Path(s)for s in sys.argv[1:5]),'ff-'+v,'firefox',[w,h])
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "mesh_gui.py", line 175, in run
+    actor(p,client,root,expected,record,env).run(url,model,ppt,glb,not local)
+  File "mesh_gui.py", line 122, in run
+    self.tap('fileInfo');p.get_by_text('查看网格',exact=True).first.tap()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "playwright/sync_api/_generated.py", line 20248, in tap
+    self._sync(
+  File "playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "playwright/_impl/_locator.py", line 676, in tap
+    return await self._frame.tap(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "playwright/_impl/_frame.py", line 625, in tap
+    await self._channel.send("tap", self._timeout, locals_to_params(locals()))
+  File "playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.tap: Timeout 18000ms exceeded.
+Call log:
+  - waiting for get_by_text("查看网格", exact=True).first
+

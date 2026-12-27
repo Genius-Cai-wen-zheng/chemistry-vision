@@ -1,0 +1,6352 @@
+{
+ "mode": "gpu",
+ "nice": 7,
+ "started": "2026-12-27T11:30:59+00:00",
+ "requests": [
+  "index.html",
+  "app.css",
+  "app.js"
+ ],
+ "external": 0,
+ "pageErrors": [],
+ "browser": "156.0.8078.79",
+ "offlineAfterLoad": true,
+ "cases": [
+  {
+   "config": {
+    "path": "lab/mol/C2H2",
+    "first": 0,
+    "bond": [
+     1,
+     2
+    ],
+    "n": 3,
+    "drag": [
+     -11,
+     -124
+    ],
+    "estimatedRobust": 230,
+    "projectedGapBefore": 21.3301,
+    "projectedGapAfter": 0.03246
+   },
+   "control": {
+    "region": 1237,
+    "different": 368,
+    "robust": 230,
+    "rigidMatch": 230,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 12,
+    "checks": [
+     [
+      342,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      343,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      344,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      338,
+      144,
+      0,
+      0,
+      1
+     ],
+     [
+      339,
+      144,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "be33bd311808bc0021e3ec9cff12df07b7fc685c510eb65b2954659d2cc9c11d",
+     "pixel_sha256": "4c872afc0b723e96b54bc89194d42610c139132a1706dbd759f360f440619dbd",
+     "occupied": 11261,
+     "eye": null,
+     "scale": 72.3544730392,
+     "R": [
+      [
+       0.169279240494,
+       -0.089878549198,
+       0.981461351828
+      ],
+      [
+       0.015276400215,
+       0.995952733012,
+       0.088570792039
+      ],
+      [
+       -0.985449729988,
+       0.0,
+       0.1699671429
+      ]
+     ],
+     "n": 1237,
+     "sphere": 140,
+     "rod": 21,
+     "guides": 0,
+     "fg": 161,
+     "expected": "eNpjYCAXcDAwPDjAz85g/+fjwQf//9vb/P8/v/3///8JHz62yzPI1D0AqmEi2/QH/+UBx2YUhw==",
+     "actual": "eNpjYCAXcDAwPDjAz85g/+fjwQf//9vb/P8/v/3///8JHz62yzPI1D0AqmEi2/QH/+UBx2YUhw==",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.430798757,
+      "next": null,
+      "uv": [
+       0.5901527108541395,
+       0.05325761725301132
+      ],
+      "point": [
+       409.184563,
+       290.537198
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-C2H2-3-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "d2ea3301a806984b35ea53de0320d39cc4489b854aecee765bec1e994b1c9ade",
+     "pixel_sha256": "c6171f69d4280076417504b1be4293d44b77d7d84daa33aed6860af007470cbf",
+     "occupied": 10923,
+     "eye": null,
+     "scale": 72.3544730392,
+     "R": [
+      [
+       0.256379075309,
+       -0.001514481631,
+       0.966575126976
+      ],
+      [
+       -0.966576283157,
+       -0.000151301379,
+       0.256379144913
+      ],
+      [
+       -0.000242037356,
+       -0.999998841726,
+       -0.001502652533
+      ]
+     ],
+     "n": 1233,
+     "sphere": 136,
+     "rod": 13,
+     "guides": 0,
+     "fg": 149,
+     "expected": "eNpjYCAHHGBkYLCrYWB48J6fQebPf8YH/fUMDH/+szMcsP/H8OE/OzvDv39AVe38DAwFZFnA8OA/IwBRaRL+",
+     "actual": "eNpjYCAHHGBkYLCrYWB48J6fQebPf8YH/fUMDH/+szMcsP/H8OE/OzvDv39AVe38DAwFZFnA8OA/IwBRaRL+",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.533903545,
+      "next": null,
+      "uv": [
+       0.5812016238507977,
+       0.15416077983613705
+      ],
+      "point": [
+       408.536912,
+       283.236403
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-C2H2-3-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 6922,
+    "gridMovedExpected": 88,
+    "gridMovedActual": 88,
+    "gridMovedVerified": 88
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/C2H4",
+    "first": 0,
+    "bond": [
+     1,
+     2
+    ],
+    "n": 2,
+    "drag": [
+     -23,
+     122
+    ],
+    "estimatedRobust": 305,
+    "projectedGapBefore": 13.64365,
+    "projectedGapAfter": 0.07154
+   },
+   "control": {
+    "region": 1219,
+    "different": 565,
+    "robust": 305,
+    "rigidMatch": 305,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 8,
+    "checks": [
+     [
+      328,
+      142,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      142,
+      0,
+      0,
+      1
+     ],
+     [
+      328,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      330,
+      143,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "e09444bdf4631a5c53e9e07bd4b46743ef530b308d31ebf9408afc64b418467a",
+     "pixel_sha256": "492f2768c8e092d455390acdcf60c9d5bfd85d2a838e6fbd62aa15c44bbebd6c",
+     "occupied": 16895,
+     "eye": null,
+     "scale": 77.1350489312,
+     "R": [
+      [
+       0.311980051837,
+       0.138177824282,
+       0.93998688083
+      ],
+      [
+       0.090629802377,
+       0.980527719155,
+       -0.174217194585
+      ],
+      [
+       -0.945756145196,
+       0.139543114644,
+       0.293382059742
+      ]
+     ],
+     "n": 1245,
+     "sphere": 201,
+     "rod": 35,
+     "guides": 0,
+     "fg": 236,
+     "expected": "eNp1jcEJgDAQBCcEzEfI15e2YAFiZWJSWqzElKC/PIS44lfv2F0Ojln4Hi8dVrZK0ZG1zHQkR0N5wnOZkRT0VkKAeg6kveraAtEcjp6FbGkV2OhfyCRgevDFyPqf/lzrcAN4Bx3k",
+     "actual": "eNp1jUEKhDAQBCsEzEXI1VP8wj5g8WVi8rT4kzzBveWwMLZ41Rm6m4GhGp4nSoeXbVIJNC0LEzUw0K+I/N2HmvXWLYP9ZqqZrj1T3BFIrDTPqMCXeEO+AtYL350svfQ3s/kErAcehA==",
+     "raw": 2,
+     "far": 0,
+     "edge": [
+      [
+       575,
+       354,
+       149,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       645,
+       320,
+       167,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      575,
+      645
+     ],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.336580711,
+      "next": null,
+      "uv": [
+       0.6293212167155837,
+       -0.11663841177457193
+      ],
+      "point": [
+       415.027098,
+       303.387535
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-C2H4-2-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "6314218535264e1fbc51881c2f82476c044867f30c0e0cddda1a3a3ceceee00c",
+     "pixel_sha256": "53587aaf29c58ce1815d87690009499b0871775a9fe82b301a2478855dfd1ed9",
+     "occupied": 12477,
+     "eye": null,
+     "scale": 77.1350489312,
+     "R": [
+      [
+       0.46009861781,
+       -0.070147344184,
+       0.885092431328
+      ],
+      [
+       0.876302195797,
+       -0.124501435316,
+       -0.465396448467
+      ],
+      [
+       0.14284160294,
+       0.989736703729,
+       0.004187333433
+      ]
+     ],
+     "n": 1241,
+     "sphere": 172,
+     "rod": 11,
+     "guides": 0,
+     "fg": 183,
+     "expected": "eNpjYCAGMAPxBxDjPyOQUQ9k/JNnYDjwnxnK+yAvx8Dw5x07AwM/SMUBEPEDJPGfH8r7AFTP8ADIYJAgysYH//8zAgBEuxbK",
+     "actual": "eNpjYCAGMAPxBxDjPyOQUQ9k/JNnYDjwnxnK+yAvx8Dw5x07AwM/SMUBEPEDJPGfH8r7AFTP8ADIYJAgysYH//8zAgBEuxbK",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 3,
+      "expected": 3,
+      "spheres": 2,
+      "margin": 2.6,
+      "depth": 118.781474362,
+      "next": 120.787899463,
+      "uv": [
+       1.0253625166263223,
+       -0.6890643474205794
+      ],
+      "point": [
+       445.575763,
+       347.541637
+      ],
+      "alpha": 255,
+      "actual": 3
+     },
+     "file": "gpu-C2H4-2-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 14134,
+    "gridMovedExpected": 179,
+    "gridMovedActual": 181,
+    "gridMovedVerified": 179
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/acrylonitrile",
+    "first": 0,
+    "bond": [
+     1,
+     4
+    ],
+    "n": 3,
+    "drag": [
+     -38,
+     119
+    ],
+    "estimatedRobust": 85,
+    "projectedGapBefore": 15.3905,
+    "projectedGapAfter": 0.0967
+   },
+   "control": {
+    "region": 642,
+    "different": 180,
+    "robust": 85,
+    "rigidMatch": 85,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 4,
+    "checks": [
+     [
+      258,
+      108,
+      0,
+      0,
+      1
+     ],
+     [
+      258,
+      109,
+      0,
+      0,
+      1
+     ],
+     [
+      259,
+      109,
+      0,
+      0,
+      1
+     ],
+     [
+      260,
+      109,
+      0,
+      0,
+      1
+     ],
+     [
+      257,
+      110,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "47cde0f71b4c11af6eec0d815f3dca841ac5c70efc6fe7abe1eb5ee2999f4784",
+     "pixel_sha256": "da42292dc325f0507355228c4678fb12d6a94e5f45fb2507c057ce2332ca8767",
+     "occupied": 10981,
+     "eye": null,
+     "scale": 52.2065759176,
+     "R": [
+      [
+       0.989633883902,
+       -0.052337559609,
+       0.133736889775
+      ],
+      [
+       -0.026454447465,
+       -0.981728780314,
+       -0.188437692919
+      ],
+      [
+       0.141155722667,
+       0.182946390392,
+       -0.972936627022
+      ]
+     ],
+     "n": 1255,
+     "sphere": 146,
+     "rod": 30,
+     "guides": 0,
+     "fg": 176,
+     "expected": "eNpjYCAILEAEOxA/ADE4QARzAzPDB4YfDAz2DPbsD9gf/Gf8I7/D/kY/84H//AUMFX8YGUBSQB3MQMIApIMFiBtAwhUgHj8QO+C19MH////rAWpbFQs=",
+     "actual": "eNpjYCAILEAEOxA/ADE4QARzAzPDB4YfDAz2DPbsD9gf/Gf8I7/H/kY/84H//AUMFX8YGUBSQB3MQMIApIMFiBtAwhUgHj8QO+C19MH////rAWunFQ8=",
+     "raw": 1,
+     "far": 0,
+     "edge": [
+      [
+       594,
+       205,
+       158,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      594
+     ],
+     "pick": {
+      "centre": 2,
+      "expected": 2,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.418663952,
+      "next": null,
+      "uv": [
+       0.1998681759916009,
+       -0.44848766196420137
+      ],
+      "point": [
+       376.918808,
+       317.80463
+      ],
+      "alpha": 255,
+      "actual": 2
+     },
+     "file": "gpu-acrylonitrile-3-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "543861934a3321d287c18480f9a652de45944c2d579cf580e67fbbe42e0d5925",
+     "pixel_sha256": "2fd3e7a33d27ee3189819ffa2f285997fde0b175c1fb7671e02343206ad3bc93",
+     "occupied": 8650,
+     "eye": null,
+     "scale": 52.2065759176,
+     "R": [
+      [
+       0.862326518882,
+       0.182925056514,
+       0.472156116695
+      ],
+      [
+       -0.425127511608,
+       -0.244985324563,
+       0.871348833489
+      ],
+      [
+       0.275062854102,
+       -0.952113761295,
+       -0.133490868021
+      ]
+     ],
+     "n": 1249,
+     "sphere": 129,
+     "rod": 10,
+     "guides": 0,
+     "fg": 139,
+     "expected": "eNpjYCACJIAIeSB+wA4k/vAAifdgFhA3gMXPMwPJf0DiwH8g44c9iAdS8Y8fSBxgBBIWDCSBB////2cEAI9rEZI=",
+     "actual": "eNpjYCACJIAIeSB+wA4k/vAAifdgFhA3gMXB3H/MDAwH/gMZP+xBPLAQP5A4wAgkLBhIAg/+///PCACbfxG2",
+     "raw": 2,
+     "far": 0,
+     "edge": [
+      [
+       573,
+       337,
+       149,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       578,
+       378,
+       149,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      573,
+      578
+     ],
+     "pick": {
+      "centre": 5,
+      "expected": 3,
+      "spheres": 2,
+      "margin": 2.6,
+      "depth": 118.922489457,
+      "next": 121.020126104,
+      "uv": [
+       0.6678737910823315,
+       -0.5632239477973806
+      ],
+      "point": [
+       401.351779,
+       323.794619
+      ],
+      "alpha": 255,
+      "actual": 3
+     },
+     "file": "gpu-acrylonitrile-3-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 14669,
+    "gridMovedExpected": 187,
+    "gridMovedActual": 188,
+    "gridMovedVerified": 186
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/dichloroetheneE",
+    "first": 2,
+    "bond": [
+     3,
+     4
+    ],
+    "n": 2,
+    "drag": [
+     -4,
+     124
+    ],
+    "estimatedRobust": 92,
+    "projectedGapBefore": 9.40049,
+    "projectedGapAfter": 0.05423
+   },
+   "control": {
+    "region": 602,
+    "different": 269,
+    "robust": 92,
+    "rigidMatch": 92,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 3,
+    "checks": [
+     [
+      328,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      330,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      331,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      332,
+      151,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "90b99bb70432e1c310822bbaf61919bef7dc4b01e295d8fe867f02b6ac36492c",
+     "pixel_sha256": "9d7ab173557a78b88b3ec1b36c2f12d758c94209a0be7b155293b2fac0effea0",
+     "occupied": 11920,
+     "eye": null,
+     "scale": 53.1461604494,
+     "R": [
+      [
+       -0.752368386268,
+       0.658742598649,
+       -8.345267e-06
+      ],
+      [
+       0.658742575067,
+       0.752368355821,
+       -0.000277404317
+      ],
+      [
+       -0.000176459326,
+       -0.000214207621,
+       -0.999999961489
+      ]
+     ],
+     "n": 1245,
+     "sphere": 146,
+     "rod": 22,
+     "guides": 0,
+     "fg": 168,
+     "expected": "eNpjYMAO2IH4AyOQqAfiB/xA4gdIWI7BgIGBjYGfoYHhAQODApDJYFPBwHCgXx6o4CMzA4N9HZDXDNTN0wDUB1QB1MLD0MDIADLiAVABwz8gPiAPM14Gh/0P/v+XBwBnpRRt",
+     "actual": "eNpjYMAO2IH4AzOQqAfiB/xA4gdIWI7BgoGBjYGfoYHhAQODAZDJYFPBwHCgXx6o4CNQvX0dkNcM1M3TwAhUogDSwsMAZIOMeAAy8B8QH5AHGcgIJGRw2P/g/395AHM0FJA=",
+     "raw": 5,
+     "far": 0,
+     "edge": [
+      [
+       233,
+       279,
+       65,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       395,
+       395,
+       102,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       492,
+       279,
+       130,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       728,
+       395,
+       186,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       987,
+       395,
+       251,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      233,
+      395,
+      492,
+      728,
+      987
+     ],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.480200089,
+      "next": null,
+      "uv": [
+       -1.545900285399845,
+       1.48876586811527
+      ],
+      "point": [
+       284.32571,
+       215.268435
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-dichloroetheneE-2-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "bb01a904dcb0ff45d6f5241b20bbdbdfc6f47e5efd878d71f001f82a56e34110",
+     "pixel_sha256": "e2e568b762bbc7b5a1b53f597d25f82f095d1808e55df22f687f41026d3ef4bf",
+     "occupied": 8824,
+     "eye": null,
+     "scale": 53.1461604494,
+     "R": [
+      [
+       -0.772699639808,
+       0.633952489733,
+       0.032241392686
+      ],
+      [
+       0.028473715334,
+       -0.016125020579,
+       0.999464472228
+      ],
+      [
+       0.634132883689,
+       0.773203869929,
+       -0.005591185135
+      ]
+     ],
+     "n": 1239,
+     "sphere": 121,
+     "rod": 10,
+     "guides": 0,
+     "fg": 131,
+     "expected": "eNpjYKAAsAPxB1sLOYb//f/ZH/z//5/hj/0/eYb+5u+MQBkZSox+8L8eAN/NDtg=",
+     "actual": "eNpjYKAAsAPxB1sLOYb//f/ZH/z//5/hj/0/eYb+5u+MQBkZSox+8L8eAN/NDtg=",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 5,
+      "expected": 1,
+      "spheres": 2,
+      "margin": 2.6,
+      "depth": 118.146876596,
+      "next": 120.597632966,
+      "uv": [
+       -1.27951101299366,
+       0.03638741850502686
+      ],
+      "point": [
+       298.483277,
+       292.456773
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-dichloroetheneE-2-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 12744,
+    "gridMovedExpected": 157,
+    "gridMovedActual": 162,
+    "gridMovedVerified": 157
+   },
+   "issues": [],
+   "symbols": {
+    "file": "gpu-dichloroetheneE-2-1-symbols.png",
+    "sha256": "ae9f50527866f11aa282639f7f77d4cbdad3e2bb364fd551296a7f46340b7f42",
+    "id": "lab/mol/dichloroetheneE",
+    "step": 1,
+    "size": [
+     675,
+     317
+    ],
+    "cfg": [
+     -4,
+     124,
+     false
+    ],
+    "labels": [
+     {
+      "atom": 2,
+      "symbol": "Cl",
+      "x": 422.1391365157,
+      "y": 161.6683421296587,
+      "size": 22.108802746938977,
+      "state": "visible",
+      "front": 2,
+      "depth": -1.4374305680981077
+     },
+     {
+      "atom": 5,
+      "symbol": "H",
+      "x": 269.49890240669976,
+      "y": 156.56614841779339,
+      "size": 12.499976937692422,
+      "state": "ball",
+      "front": 1,
+      "depth": -0.8916329659128125
+     },
+     {
+      "atom": 3,
+      "symbol": "C",
+      "x": 302.1587443995969,
+      "y": 157.34970075411144,
+      "size": 19.85540554388558,
+      "state": "visible",
+      "front": 3,
+      "depth": -0.001337045960658866
+     },
+     {
+      "atom": 4,
+      "symbol": "C",
+      "x": 372.8214079933764,
+      "y": 159.62829553188493,
+      "size": 19.85540554388558,
+      "state": "visible",
+      "front": 4,
+      "depth": 0.0016518759284496942
+     },
+     {
+      "atom": 6,
+      "symbol": "H",
+      "x": 405.47269408122054,
+      "y": 160.42216875431512,
+      "size": 12.499976937692422,
+      "state": "visible",
+      "front": 6,
+      "depth": 0.8920757406943679
+     },
+     {
+      "atom": 1,
+      "symbol": "Cl",
+      "x": 252.89050100847146,
+      "y": 155.35367623466095,
+      "size": 22.108802746938977,
+      "state": "visible",
+      "front": 1,
+      "depth": 1.4381286880550976
+     }
+    ],
+    "afterClear": 0,
+    "masks": {
+     "visible": "eNrt1TFugzAUxvFHPXiDjgyIXCMDKlep1AvQjamy1DVSL9DDUEVqr4HE0BWpS4co1DiAMnTzG6rq/2OALF+cz89BBAAAAAAAAAAAAAAAAAAAAAAA/B1doh7Z21R/mVOj/9unF6OeuR+L+fatWmgyzLdxpxlq/eV7/Vr232mE7/3lZev+ny/9jnEDGkZ0v35u70K/zzYmNJX0evb7t/mpr6uYzEaaS/RWsEh+nIaYA+bsqwnRW8F+1XlZZfEj6sz1P8B727Vx5zOMaHG7Fey3/SPpog7YKbNhc8xasF91nUoZk+l2YZLKpUFnbkQOj3Ejuk5RvTxU/ivuD8ZZhdCnteD5oD4UUmn+B5z8CvMh+dR8B3Sh2cgR/dU4teqZcj7qvwP6rBQAAAAAAAAAAAAAAAAAAAAAAIB/6wdGqT8c",
+     "rod": "eNrtwQENAAAAwqD3T20ON6AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgCMDaHsAAQ==",
+     "ball": "eNrt0kEJgEAARNGVBU8GMMbayCYawFCezOTRDrKDCO8F+MxhSgEAAAAAAAAAAAAAAOBz+xKIHkP/5joFhm6B5l37N885MPQKNNv4k4sCAAAAAAAAAAAAAAAAbz31gAWq"
+    },
+    "stats": {
+     "visibleLabels": 5,
+     "byRod": 0,
+     "bySphere": 1,
+     "visiblePixels": 513,
+     "observedPixels": 493,
+     "binaryMismatch": 20,
+     "rodOnlyPixels": 0,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 42,
+     "sphereLeaks": 0
+    }
+   }
+  },
+  {
+   "config": {
+    "path": "lab/mol/acrylonitrile",
+    "first": 3,
+    "bond": [
+     2,
+     3
+    ],
+    "n": 2,
+    "drag": [
+     -79,
+     -96
+    ],
+    "estimatedRobust": 87,
+    "projectedGapBefore": 9.2343,
+    "projectedGapAfter": 0.02378
+   },
+   "control": {
+    "region": 587,
+    "different": 258,
+    "robust": 87,
+    "rigidMatch": 87,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 15,
+    "checks": [
+     [
+      359,
+      125,
+      0,
+      0,
+      1
+     ],
+     [
+      357,
+      126,
+      0,
+      0,
+      1
+     ],
+     [
+      358,
+      126,
+      0,
+      0,
+      1
+     ],
+     [
+      359,
+      126,
+      0,
+      0,
+      1
+     ],
+     [
+      356,
+      127,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "47cde0f71b4c11af6eec0d815f3dca841ac5c70efc6fe7abe1eb5ee2999f4784",
+     "pixel_sha256": "da42292dc325f0507355228c4678fb12d6a94e5f45fb2507c057ce2332ca8767",
+     "occupied": 10981,
+     "eye": null,
+     "scale": 52.2065759176,
+     "R": [
+      [
+       0.989633883902,
+       -0.052337559609,
+       0.133736889775
+      ],
+      [
+       -0.026454447465,
+       -0.981728780314,
+       -0.188437692919
+      ],
+      [
+       0.141155722667,
+       0.182946390392,
+       -0.972936627022
+      ]
+     ],
+     "n": 1255,
+     "sphere": 146,
+     "rod": 30,
+     "guides": 0,
+     "fg": 176,
+     "expected": "eNpjYCAILEAEOxA/ADE4QARzAzPDB4YfDAz2DPbsD9gf/Gf8I7/D/kY/84H//AUMFX8YGUBSQB3MQMIApIMFiBtAwhUgHj8QO+C19MH////rAWpbFQs=",
+     "actual": "eNpjYCAILEAEOxA/ADE4QARzAzPDB4YfDAz2DPbsD9gf/Gf8I7/H/kY/84H//AUMFX8YGUBSQB3MQMIApIMFiBtAwhUgHj8QO+C19MH////rAWunFQ8=",
+     "raw": 1,
+     "far": 0,
+     "edge": [
+      [
+       594,
+       205,
+       158,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      594
+     ],
+     "pick": {
+      "centre": 2,
+      "expected": 2,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.418663952,
+      "next": null,
+      "uv": [
+       0.1998681759916009,
+       -0.44848766196420137
+      ],
+      "point": [
+       376.918808,
+       317.80463
+      ],
+      "alpha": 255,
+      "actual": 2
+     },
+     "file": "gpu-acrylonitrile-2-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "3d714533ff46bc07f22c6010b968e3538359aadd45a61f6a647a6663413526a9",
+     "pixel_sha256": "aa50bfba7e042bd8f485a7ab767fc64f9c8ddaa83a6dc206f933ab740f180818",
+     "occupied": 8588,
+     "eye": null,
+     "scale": 52.2065759176,
+     "R": [
+      [
+       0.48821036488,
+       -0.628214195297,
+       0.605803239056
+      ],
+      [
+       0.582870335143,
+       -0.281929324287,
+       -0.762087940147
+      ],
+      [
+       0.649548159903,
+       0.725163968309,
+       0.228526600274
+      ]
+     ],
+     "n": 1252,
+     "sphere": 129,
+     "rod": 10,
+     "guides": 0,
+     "fg": 139,
+     "expected": "eNpjYCAIDEAEPxB/YGZgaPgPYoB4dUB8gB2IWYGMGpjoP0agGnkg4weQwWAP1QVmPGCGKmRgJ2zpg/////MDADC5EJA=",
+     "actual": "eNpjYCAIDEAEPxB/YGZgaPgPYoB4dUB8gB2IWYGMGpjoP0agGnkg4weQwWAP1QVmPGCGKmRgJ2zpg/////MDADC5EJA=",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 2,
+      "expected": 2,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.059464367,
+      "next": null,
+      "uv": [
+       -0.172929648140208,
+       0.00453247875293354
+      ],
+      "point": [
+       357.45631,
+       294.154
+      ],
+      "alpha": 255,
+      "actual": 2
+     },
+     "file": "gpu-acrylonitrile-2-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 14477,
+    "gridMovedExpected": 184,
+    "gridMovedActual": 185,
+    "gridMovedVerified": 184
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/dichloroetheneZ",
+    "first": 2,
+    "bond": [
+     3,
+     4
+    ],
+    "n": 2,
+    "drag": [
+     -4,
+     124
+    ],
+    "estimatedRobust": 108,
+    "projectedGapBefore": 10.05229,
+    "projectedGapAfter": 0.05799
+   },
+   "control": {
+    "region": 678,
+    "different": 304,
+    "robust": 108,
+    "rigidMatch": 108,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 9,
+    "checks": [
+     [
+      327,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      328,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      330,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      331,
+      151,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "1ec96d3661c3e97c4aa60e92c3c4c5fd7625a006c7cc180c4846e7ef64e1c5e2",
+     "pixel_sha256": "d9ea7cf0593df1164e6b0488d972e7ac40baa2c3cb685297c2027dd4f7c1aa42",
+     "occupied": 13611,
+     "eye": null,
+     "scale": 56.8311524582,
+     "R": [
+      [
+       -0.999550035997,
+       0.029995425295,
+       0.0
+      ],
+      [
+       0.029995425295,
+       0.999550035997,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0
+      ]
+     ],
+     "n": 1245,
+     "sphere": 169,
+     "rod": 32,
+     "guides": 0,
+     "fg": 201,
+     "expected": "eNqFjLENgCAUBe9L4rejpZJRXMUx7PyjMQojYEdBRBzAeK+75B58U2BhI2lRmtzYZpGiWWjsmBLGmExIboV6CfQTcvfQqmB+6MBMEnMc76EyFCP5IfceH+MMGgM=",
+     "actual": "eNqFjLENgCAUBe9L4rejpZJRXMVBTPyjMQojYEdBRBzAeK+75B58U2BhI2lRmtzYZpGiRWjsmBLGmExIboV6Oegn5O6hVcH80IGZJOY43kNlKEbyQ+49Pur+Ghk=",
+     "raw": 3,
+     "far": 0,
+     "edge": [
+      [
+       412,
+       229,
+       111,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       617,
+       395,
+       158,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       858,
+       246,
+       223,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      412,
+      617,
+      858
+     ],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.47995,
+      "next": null,
+      "uv": [
+       -1.5543318582385715,
+       1.2157698978279696
+      ],
+      "point": [
+       278.149904,
+       225.297021
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-dichloroetheneZ-2-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "c5e3bb4268f8a387b968015ee8b85b220a790abe7984292465437cb8a98987b1",
+     "pixel_sha256": "e01f4d65f57bdd4a73320382cc949c96d56d2ee699d9e256cd2179116ebfa37c",
+     "occupied": 10093,
+     "eye": null,
+     "scale": 56.8311524582,
+     "R": [
+      [
+       -0.999477976191,
+       -0.002074468481,
+       0.032240838842
+      ],
+      [
+       0.03222927927,
+       0.005383328946,
+       0.999466004088
+      ],
+      [
+       -0.002246923764,
+       0.999983358037,
+       -0.005313660096
+      ]
+     ],
+     "n": 1240,
+     "sphere": 133,
+     "rod": 11,
+     "guides": 0,
+     "fg": 144,
+     "expected": "eNpjYCAfNDADiR+2FXYN//v/83/4//8/4z/7f/YN55u/g2QsKDCa4cH//wCsARHV",
+     "actual": "eNpjYCAfNDADiR+2FXYN//v/83/4//8/4z/7f/YN55u/g2QsKDCa4cH//wCsARHV",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 5,
+      "expected": 1,
+      "spheres": 2,
+      "margin": 2.6,
+      "depth": 118.428335938,
+      "next": 120.877337783,
+      "uv": [
+       -1.2684106182656882,
+       0.034739082018607474
+      ],
+      "point": [
+       294.399138,
+       292.416363
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-dichloroetheneZ-2-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 17386,
+    "gridMovedExpected": 224,
+    "gridMovedActual": 225,
+    "gridMovedVerified": 223
+   },
+   "issues": [],
+   "symbols": {
+    "file": "gpu-dichloroetheneZ-2-1-symbols.png",
+    "sha256": "df897fbb8f5d812db2910f4bfe6bc935ecb4fc95b9ec3b8ee79bfff800e0e9a1",
+    "id": "lab/mol/dichloroetheneZ",
+    "step": 1,
+    "size": [
+     675,
+     317
+    ],
+    "cfg": [
+     -4,
+     124,
+     false
+    ],
+    "labels": [
+     {
+      "atom": 5,
+      "symbol": "H",
+      "x": 265.41476277368184,
+      "y": 156.52573793354094,
+      "size": 13.366687058179972,
+      "state": "ball",
+      "front": 1,
+      "depth": -1.1713377831144023
+     },
+     {
+      "atom": 6,
+      "symbol": "H",
+      "x": 409.80396682391597,
+      "y": 161.1874446551996,
+      "size": 13.366687058179972,
+      "state": "ball",
+      "front": 2,
+      "depth": -1.165725569876495
+     },
+     {
+      "atom": 3,
+      "symbol": "C",
+      "x": 299.7250249882835,
+      "y": 157.36723088839204,
+      "size": 21.232118558401524,
+      "state": "visible",
+      "front": 3,
+      "depth": -0.27449074351818015
+     },
+     {
+      "atom": 4,
+      "symbol": "C",
+      "x": 375.2937209563492,
+      "y": 159.80402756071868,
+      "size": 21.232118558401524,
+      "state": "visible",
+      "front": 4,
+      "depth": -0.27150143614275707
+     },
+     {
+      "atom": 1,
+      "symbol": "Cl",
+      "x": 247.0420952638314,
+      "y": 155.23284740929404,
+      "size": 23.641759422631242,
+      "state": "visible",
+      "front": 1,
+      "depth": 1.1650079844075791
+     },
+     {
+      "atom": 2,
+      "symbol": "Cl",
+      "x": 427.6822257932547,
+      "y": 161.05791023760355,
+      "size": 23.641759422631242,
+      "state": "visible",
+      "front": 2,
+      "depth": 1.1717536580181533
+     }
+    ],
+    "afterClear": 0,
+    "masks": {
+     "visible": "eNrt1DtuwzAMgGEJHtTJvoDh5AgdNRT1lZytW7xlzJVS9CICegGPHgyoDf0I3G4lhw7/NzBABpqiSDkHAAAAAAAAAAAAAAAAAAAAAAD+5ObNUw6hNM+Zzp15zj5fCvOkr2+11BssG9p/ylVly8MXTkrM1c9OK5I2Lt5/4nZX0xy9ohvDPKLJr3c1HuTvNioOH5yM6FZWyl4a/KHYhhcnx36UFaS1VaPYhuT7Yrek9bN8Kp0Ut1QeZUTL/Y0vn9KN6GNJwxJrRaFVE+Sy1krjEjUjOp73Izq39jsGzUPyPo/P2sByiVGz9IVkmdb97KTSzuLB7g/bHlQSnywf7LHVj+jvDkuDL1fLB3uQZFNbO2u3nMxz6l5RAAAAAAAAAAAAAAAAAAAAAACAf+4LiSlCSA==",
+     "rod": "eNrtwQENAAAAwqD3T20ON6AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgCMDaHsAAQ==",
+     "ball": "eNrt1LEJgDAURdGIhY0DOIYbuIpuYuVcgktZOkDs8oMRzhng8cOFpAQAAAAAAAAAAAAAAMDnxj5+c50qHHpV2LyH+M1zqXDo0cV3m8f4bvtWoVv+1B93K5d3K/fSrc2vBQAAAAAAAAAAAAAAgCY8whUJ9w=="
+    },
+    "stats": {
+     "visibleLabels": 4,
+     "byRod": 0,
+     "bySphere": 2,
+     "visiblePixels": 531,
+     "observedPixels": 524,
+     "binaryMismatch": 7,
+     "rodOnlyPixels": 0,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 88,
+     "sphereLeaks": 0
+    }
+   }
+  },
+  {
+   "config": {
+    "path": "lab/mol/CO2",
+    "first": 0,
+    "bond": [
+     1,
+     2
+    ],
+    "n": 2,
+    "drag": [
+     -12,
+     -124
+    ],
+    "estimatedRobust": 294,
+    "projectedGapBefore": 15.7822,
+    "projectedGapAfter": 0.0587
+   },
+   "control": {
+    "region": 1398,
+    "different": 515,
+    "robust": 294,
+    "rigidMatch": 294,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 12,
+    "checks": [
+     [
+      393,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      394,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      395,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      396,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      397,
+      140,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "ea962cfd169f5fd18ddf516241520d752fab86ec853146aa95920e4c0cccad56",
+     "pixel_sha256": "8d2f4995a2e0124cad87f1fa7632c858b8c5bf214f387d3e8d15cc64b46dc346",
+     "occupied": 15861,
+     "eye": null,
+     "scale": 89.2254895787,
+     "R": [
+      [
+       0.000792348394,
+       -0.099833416647,
+       0.995003849794
+      ],
+      [
+       7.9500016e-05,
+       0.995004165278,
+       0.099833384993
+      ],
+      [
+       -0.999999682932,
+       0.0,
+       0.000796326711
+      ]
+     ],
+     "n": 1235,
+     "sphere": 193,
+     "rod": 22,
+     "guides": 0,
+     "fg": 215,
+     "expected": "eNpjYCAHJDAwfGC0Z2Co/8Bf92H+/4fy///X//n////x///l/3+w/3+Q/99BeYYG+Q+MDAfIsoDhwX92AJWUGoY=",
+     "actual": "eNpjYCAHJDAwfGC0Z2Co/8Bf9+H+/4fy///X//n////x///l/3+o/3+Q/99BeYYG+Q+MDAfIsoDhwX92AL1UGwY=",
+     "raw": 2,
+     "far": 0,
+     "edge": [
+      [
+       542,
+       387,
+       139,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       678,
+       287,
+       177,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      542,
+      678
+     ],
+     "pick": {
+      "centre": 2,
+      "expected": 2,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.533,
+      "next": null,
+      "uv": [
+       0.0,
+       0.0
+      ],
+      "point": [
+       366.484375,
+       294.390625
+      ],
+      "alpha": 255,
+      "actual": 2
+     },
+     "file": "gpu-CO2-2-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "38fb9a7e69c457232212228e7c8c16bb3224aa2f91f6b5f99b4e1d8f2cb22533",
+     "pixel_sha256": "8ab18e33690f09df922c09b4d49cee8b74d44a276aac9f33789f7e20d3d98c41",
+     "occupied": 15186,
+     "eye": null,
+     "scale": 89.2254895787,
+     "R": [
+      [
+       0.097116716211,
+       -0.003395954489,
+       0.995267205792
+      ],
+      [
+       -0.995272300757,
+       -0.001516277021,
+       0.097112039676
+      ],
+      [
+       0.001179312727,
+       -0.999993084175,
+       -0.003527155283
+      ]
+     ],
+     "n": 1229,
+     "sphere": 185,
+     "rod": 16,
+     "guides": 0,
+     "fg": 201,
+     "expected": "eNpjYCAHJDAwfGC0Z2Co/8Bf90H+30P5f//r//z+//v4///8/z/w/z/I/++gPEOD/AdGhgNkWcDwQB4AOeUY1Q==",
+     "actual": "eNpjYCAHJDAwfGC0Z2Co/8Bf90H+30P5f//r//z+//v4///8/z/w/z/I/++gPEOD/AdGhgNkWcDwQB4AOeUY1Q==",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 2,
+      "expected": 2,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.533,
+      "next": null,
+      "uv": [
+       0.0,
+       0.0
+      ],
+      "point": [
+       366.484375,
+       294.390625
+      ],
+      "alpha": 255,
+      "actual": 2
+     },
+     "file": "gpu-CO2-2-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 1103,
+    "gridMovedExpected": 8,
+    "gridMovedActual": 10,
+    "gridMovedVerified": 8
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/HCN",
+    "first": 0,
+    "bond": [
+     1,
+     2
+    ],
+    "n": 3,
+    "drag": [
+     1,
+     124
+    ],
+    "estimatedRobust": 366,
+    "projectedGapBefore": 26.84631,
+    "projectedGapAfter": 0.27108
+   },
+   "control": {
+    "region": 1846,
+    "different": 544,
+    "robust": 366,
+    "rigidMatch": 366,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 11,
+    "checks": [
+     [
+      375,
+      145,
+      0,
+      0,
+      1
+     ],
+     [
+      376,
+      146,
+      0,
+      0,
+      1
+     ],
+     [
+      377,
+      146,
+      0,
+      0,
+      1
+     ],
+     [
+      378,
+      146,
+      0,
+      0,
+      1
+     ],
+     [
+      379,
+      146,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "fd8ad2f69bea3d37dbedd94bd52e5c42a562c6046393baf04b5cb443bc6ef383",
+     "pixel_sha256": "9f06eadbc58299152d2397a9de9f62f52eb8be222422c4c31e8744783383dcf4",
+     "occupied": 14468,
+     "eye": null,
+     "scale": 91.0661953728,
+     "R": [
+      [
+       -0.119227748612,
+       -0.010759559257,
+       -0.992808630022
+      ],
+      [
+       -0.089878468793,
+       0.995952740268,
+       -5.08e-09
+      ],
+      [
+       0.988790475686,
+       0.089232118865,
+       -0.119712255657
+      ]
+     ],
+     "n": 1235,
+     "sphere": 180,
+     "rod": 26,
+     "guides": 0,
+     "fg": 206,
+     "expected": "eNpjYCAT/GCQY2io/8Be80P+/8H////b/wAS7ED8/0D7/4/yDA/k/zCCFZEHHvxnBwBrmhni",
+     "actual": "eNpjYCAT/GCQY2io/8Be80P+/8H////b/wAS/ED8/0D7/4/yDA/k/zAy/GCUI9P4B//ZAW4+Ges=",
+     "raw": 2,
+     "far": 0,
+     "edge": [
+      [
+       627,
+       478,
+       158,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       760,
+       354,
+       195,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      627,
+      760
+     ],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.538506764,
+      "next": null,
+      "uv": [
+       -0.045669196980995766,
+       -2.3366158967419413e-10
+      ],
+      "point": [
+       362.325455,
+       294.390625
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-HCN-3-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "9ca2f38d6fd310b58644a0eec08955fa56df17f52c2eb00ee3363396810b0f15",
+     "pixel_sha256": "3737bc6e120ff4baa5a4b09ffb1c173b486b4c728d066fab2ed710c1d99dd5c3",
+     "occupied": 13964,
+     "eye": null,
+     "scale": 91.0661953728,
+     "R": [
+      [
+       -0.111966706861,
+       -0.00205673566,
+       -0.993709830078
+      ],
+      [
+       -0.99024764594,
+       -0.08319738571,
+       0.111748801875
+      ],
+      [
+       -0.082903897763,
+       0.996530965324,
+       0.007278659652
+      ]
+     ],
+     "n": 1231,
+     "sphere": 180,
+     "rod": 14,
+     "guides": 0,
+     "fg": 194,
+     "expected": "eNpjYCAPsPxgZHjQXH+Ase6H/L8D//8/tv/x//8fdrs///8zNPz/KM/wQP4fM8OHBnug2gfMpJv/oB4AYbEZxQ==",
+     "actual": "eNpjYCAPsP1gZHjQXH+Ase6H/L8D//8/tv/x//8fdrs///8zNvz/KM/wQP4fM8OHhnqg2gfMpJv/oB4AcTwaCA==",
+     "raw": 3,
+     "far": 0,
+     "edge": [
+      [
+       449,
+       229,
+       121,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       664,
+       478,
+       167,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       774,
+       469,
+       195,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      449,
+      664,
+      774
+     ],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.532665182,
+      "next": null,
+      "uv": [
+       -0.04571065218357579,
+       0.0051404448862616406
+      ],
+      "point": [
+       362.32168,
+       293.922504
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-HCN-3-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 4100,
+    "gridMovedExpected": 44,
+    "gridMovedActual": 49,
+    "gridMovedVerified": 44
+   },
+   "issues": [],
+   "symbols": {
+    "file": "gpu-HCN-3-1-symbols.png",
+    "sha256": "e96025bc4c4de595efc942cd6678577764bf1398dcdba954cdfaac625a29789c",
+    "id": "lab/mol/HCN",
+    "step": 1,
+    "size": [
+     675,
+     317
+    ],
+    "cfg": [
+     1,
+     124,
+     false
+    ],
+    "labels": [
+     {
+      "atom": 2,
+      "symbol": "N",
+      "x": 437.94764461794693,
+      "y": 169.7959574289093,
+      "size": 25.0,
+      "state": "visible",
+      "front": 2,
+      "depth": -0.008079312213183625
+     },
+     {
+      "atom": 1,
+      "symbol": "C",
+      "x": 333.3373048176346,
+      "y": 158.03187924168483,
+      "size": 25.0,
+      "state": "visible",
+      "front": 1,
+      "depth": 0.0003348183439697714
+     },
+     {
+      "atom": 3,
+      "symbol": "H",
+      "x": 237.05235538205304,
+      "y": 147.2040425710907,
+      "size": 21.41876915167095,
+      "state": "visible",
+      "front": 3,
+      "depth": 0.008079312213183625
+     }
+    ],
+    "afterClear": 0,
+    "masks": {
+     "visible": "eNrt1jFOxEAMBdCgKdKg3QsscI1U7JVCt0UkQkXHmQZxkZwAItGkWCmUTI8tUbzXTWMpMz+2uw4AAAAAAAAAAAAAgL9Y6k180f4QX3MY42vWlxJf9HCKrzku8TXnvY8vej0nRHRPjuhW4iO6PsdHtEa9WBvRxyk+opcac6Nz+f3gWm4T/tWEjnpJqFkT+lR3n1BzzZhRfcYrzc2VrnOJeaXmSudjzByYtvYQMwfq3nzv0sfc7/XYHM5DTAN4aA7bR/wcqHcJLeDzKWEDeItvAfN3wqpy+krYAMaEFvCasKoMW0JE348Jg29KiOiSENGSMaUAAAAAAAAAAAAAAPiPfgDVIjGt",
+     "rod": "eNrtwQENAAAAwqD3T20ON6AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgCMDaHsAAQ==",
+     "ball": "eNrtwQENAAAAwqD3T20ON6AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgCMDaHsAAQ=="
+    },
+    "stats": {
+     "visibleLabels": 3,
+     "byRod": 0,
+     "bySphere": 0,
+     "visiblePixels": 397,
+     "observedPixels": 397,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 0,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 0,
+     "sphereLeaks": 0
+    }
+   }
+  }
+ ],
+ "app_sha256": "f7d64d12756145ea4543f1f52b63a47034bda0f8b70b24596cc37440979ae123",
+ "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+ "glSamples": {
+  "samples": 4,
+  "subpixelBits": 4,
+  "sampleBuffers": 1
+ },
+ "capabilities": {
+  "subpixelBits": 4,
+  "samples": 4,
+  "sampleBuffers": 1,
+  "attributes": {
+   "alpha": true,
+   "antialias": true,
+   "depth": true,
+   "desynchronized": false,
+   "failIfMajorPerformanceCaveat": false,
+   "powerPreference": "default",
+   "premultipliedAlpha": true,
+   "preserveDrawingBuffer": true,
+   "stencil": false,
+   "xrCompatible": false
+  }
+ },
+ "occlusion": [
+  {
+   "id": "lab/mol/C60",
+   "turn": 0,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    -65,
+    -43
+   ],
+   "file": "gpu-C60-occlusion-0.png",
+   "sha256": "427735e9e0155a766187fc7a2932854bb32dec17869950a2cddc59a6a86bcc67",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 58,
+    "rod": 40,
+    "nearestSphere": 58,
+    "rodDistance": 13.02015322,
+    "sphereDistance": 15.29417665,
+    "covered": [
+     291.318635,
+     261.950599
+    ],
+    "exposed": [
+     302.504206,
+     261.950599
+    ]
+   },
+   "covered": {
+    "point": [
+     320.30301,
+     397.841224
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     331.488581,
+     397.841224
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 58
+   },
+   "pass": true
+  },
+  {
+   "id": "lab/mol/C60",
+   "turn": 0,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    -65,
+    -43
+   ],
+   "file": "gpu-C60-occlusion-0.png",
+   "sha256": "427735e9e0155a766187fc7a2932854bb32dec17869950a2cddc59a6a86bcc67",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 56,
+    "rod": 39,
+    "nearestSphere": 25,
+    "rodDistance": 13.45571638,
+    "sphereDistance": 13.69312918,
+    "covered": [
+     251.205522,
+     239.91043
+    ],
+    "exposed": [
+     261.856512,
+     235.498645
+    ]
+   },
+   "covered": {
+    "point": [
+     280.189897,
+     375.801055
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     290.840887,
+     371.38927
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 56
+   },
+   "pass": true,
+   "symbols": {
+    "file": "gpu-C60-occlusion-0-symbols.png",
+    "sha256": "124d785f83fed9ef559deaba20aa5eed0dacf42922f8373130177decbf189fb1",
+    "id": "lab/mol/C60",
+    "step": 0,
+    "size": [
+     675,
+     317
+    ],
+    "cfg": [
+     -65,
+     -43,
+     true
+    ],
+    "labels": [
+     {
+      "atom": 47,
+      "symbol": "C",
+      "x": 331.57544779231836,
+      "y": 171.52781854378614,
+      "size": 12.0,
+      "state": "visible",
+      "front": 47,
+      "depth": -3.5232567747948615
+     },
+     {
+      "atom": 48,
+      "symbol": "C",
+      "x": 342.050021683085,
+      "y": 133.09468618267184,
+      "size": 12.0,
+      "state": "ball",
+      "front": 5,
+      "depth": -3.4354543200493604
+     },
+     {
+      "atom": 29,
+      "symbol": "C",
+      "x": 356.9095290607992,
+      "y": 199.6012480702692,
+      "size": 12.0,
+      "state": "visible",
+      "front": 29,
+      "depth": -3.1656460460118985
+     },
+     {
+      "atom": 50,
+      "symbol": "C",
+      "x": 292.46841594059777,
+      "y": 174.94680003805937,
+      "size": 12.0,
+      "state": "visible",
+      "front": 50,
+      "depth": -3.12033013540764
+     },
+     {
+      "atom": 40,
+      "symbol": "C",
+      "x": 378.2085113401872,
+      "y": 122.62867576751685,
+      "size": 12.0,
+      "state": "visible",
+      "front": 40,
+      "depth": -2.993473753516848
+     },
+     {
+      "atom": 46,
+      "symbol": "C",
+      "x": 309.5406246152331,
+      "y": 111.18046741808442,
+      "size": 12.0,
+      "state": "ball",
+      "front": 41,
+      "depth": -2.9782627941687814
+     },
+     {
+      "atom": 49,
+      "symbol": "C",
+      "x": 277.94535530764404,
+      "y": 137.30061006480125,
+      "size": 12.0,
+      "state": "visible",
+      "front": 49,
+      "depth": -2.783505310277136
+     },
+     {
+      "atom": 28,
+      "symbol": "C",
+      "x": 395.55363299126986,
+      "y": 190.28628275002617,
+      "size": 12.0,
+      "state": "visible",
+      "front": 28,
+      "depth": -2.70568338648689
+     },
+     {
+      "atom": 39,
+      "symbol": "C",
+      "x": 406.4031378429285,
+      "y": 151.71181366642543,
+      "size": 12.0,
+      "state": "ball",
+      "front": 2,
+      "depth": -2.6213135487373407
+     },
+     {
+      "atom": 30,
+      "symbol": "C",
+      "x": 344.84181405903837,
+      "y": 234.97899559583288,
+      "size": 12.0,
+      "state": "visible",
+      "front": 30,
+      "depth": -2.39055920184517
+     },
+     {
+      "atom": 59,
+      "symbol": "C",
+      "x": 278.0525724763366,
+      "y": 207.89637861671335,
+      "size": 12.0,
+      "state": "ball",
+      "front": 21,
+      "depth": -2.3755450432628815
+     },
+     {
+      "atom": 19,
+      "symbol": "C",
+      "x": 313.04637369337945,
+      "y": 76.84476519026482,
+      "size": 12.0,
+      "state": "ball",
+      "front": 41,
+      "depth": -2.0969644308263753
+     },
+     {
+      "atom": 38,
+      "symbol": "C",
+      "x": 385.61404753144933,
+      "y": 87.47770052141685,
+      "size": 12.0,
+      "state": "visible",
+      "front": 38,
+      "depth": -2.0763195681112605
+     },
+     {
+      "atom": 57,
+      "symbol": "C",
+      "x": 305.05914803681753,
+      "y": 239.95413758122345,
+      "size": 12.0,
+      "state": "visible",
+      "front": 57,
+      "depth": -2.0033848384833743
+     },
+     {
+      "atom": 54,
+      "symbol": "C",
+      "x": 247.14146777946263,
+      "y": 130.59791956618133,
+      "size": 12.0,
+      "state": "rod",
+      "front": 42,
+      "depth": -1.715063469292979
+     },
+     {
+      "atom": 26,
+      "symbol": "C",
+      "x": 410.8707650572391,
+      "y": 220.54077660302073,
+      "size": 12.0,
+      "state": "visible",
+      "front": 26,
+      "depth": -1.6463239935209648
+     },
+     {
+      "atom": 17,
+      "symbol": "C",
+      "x": 352.9829347079332,
+      "y": 63.465828134832606,
+      "size": 12.0,
+      "state": "visible",
+      "front": 17,
+      "depth": -1.637001771301367
+     },
+     {
+      "atom": 36,
+      "symbol": "C",
+      "x": 434.7439037993875,
+      "y": 136.56333620716202,
+      "size": 12.0,
+      "state": "visible",
+      "front": 36,
+      "depth": -1.474151701025914
+     },
+     {
+      "atom": 27,
+      "symbol": "C",
+      "x": 377.89236999380256,
+      "y": 250.13227300694402,
+      "size": 12.0,
+      "state": "rod",
+      "front": 9,
+      "depth": -1.4515665096293195
+     },
+     {
+      "atom": 60,
+      "symbol": "C",
+      "x": 245.09670245433347,
+      "y": 205.63910678418708,
+      "size": 12.0,
+      "state": "visible",
+      "front": 60,
+      "depth": -1.2636333739656487
+     },
+     {
+      "atom": 37,
+      "symbol": "C",
+      "x": 421.736568437259,
+      "y": 94.18959667985818,
+      "size": 12.0,
+      "state": "ball",
+      "front": 11,
+      "depth": -1.1373268758954103
+     },
+     {
+      "atom": 20,
+      "symbol": "C",
+      "x": 281.9851409973526,
+      "y": 65.26082807005118,
+      "size": 12.0,
+      "state": "visible",
+      "front": 20,
+      "depth": -0.9850527615291428
+     },
+     {
+      "atom": 55,
+      "symbol": "C",
+      "x": 228.5171805591462,
+      "y": 165.83727966786273,
+      "size": 12.0,
+      "state": "ball",
+      "front": 23,
+      "depth": -0.9399766251262501
+     },
+     {
+      "atom": 51,
+      "symbol": "C",
+      "x": 247.40427248795334,
+      "y": 93.01994580753251,
+      "size": 12.0,
+      "state": "rod",
+      "front": 71,
+      "depth": -0.7979092838873916
+     },
+     {
+      "atom": 58,
+      "symbol": "C",
+      "x": 291.31863477570437,
+      "y": 261.9505985771776,
+      "size": 12.092508900459414,
+      "state": "rod",
+      "front": 40,
+      "depth": -0.6614655068803026
+     },
+     {
+      "atom": 8,
+      "symbol": "C",
+      "x": 440.0874758840581,
+      "y": 210.07180772677276,
+      "size": 12.185644358623088,
+      "state": "visible",
+      "front": 8,
+      "depth": -0.5440100477156803
+     },
+     {
+      "atom": 10,
+      "symbol": "C",
+      "x": 453.2485677867227,
+      "y": 164.3101656940078,
+      "size": 12.256209181405303,
+      "state": "ball",
+      "front": 7,
+      "depth": -0.4562075929701791
+     },
+     {
+      "atom": 16,
+      "symbol": "C",
+      "x": 351.09324156979045,
+      "y": 41.01438624408517,
+      "size": 12.432824561433915,
+      "state": "visible",
+      "front": 16,
+      "depth": -0.2408175532049374
+     },
+     {
+      "atom": 56,
+      "symbol": "C",
+      "x": 251.20552235714715,
+      "y": 239.91042995596445,
+      "size": 12.463295837451831,
+      "state": "rod",
+      "front": 39,
+      "depth": -0.2042739809997233
+     },
+     {
+      "atom": 34,
+      "symbol": "C",
+      "x": 370.5620941608417,
+      "y": 272.8613717422807,
+      "size": 12.498640483333993,
+      "state": "ball",
+      "front": 31,
+      "depth": -0.16210908618228434
+     },
+     {
+      "atom": 18,
+      "symbol": "C",
+      "x": 303.70088044739344,
+      "y": 41.5892666110833,
+      "size": 12.777262138512368,
+      "state": "ball",
+      "front": 43,
+      "depth": 0.16210908618228434
+     },
+     {
+      "atom": 14,
+      "symbol": "C",
+      "x": 426.22557130084397,
+      "y": 74.79607009634026,
+      "size": 12.814412621465479,
+      "state": "ball",
+      "front": 11,
+      "depth": 0.2042739809997233
+     },
+     {
+      "atom": 35,
+      "symbol": "C",
+      "x": 323.45416048688963,
+      "y": 279.89739203798246,
+      "size": 12.846785484387562,
+      "state": "ball",
+      "front": 33,
+      "depth": 0.2408175532049374
+     },
+     {
+      "atom": 52,
+      "symbol": "C",
+      "x": 214.3401245157737,
+      "y": 152.31781306585805,
+      "size": 13.040966515212965,
+      "state": "visible",
+      "front": 52,
+      "depth": 0.4562075929701791
+     },
+     {
+      "atom": 53,
+      "symbol": "C",
+      "x": 227.03114532774617,
+      "y": 102.96613990782872,
+      "size": 13.121817884103828,
+      "state": "visible",
+      "front": 53,
+      "depth": 0.5440100477156803
+     },
+     {
+      "atom": 13,
+      "symbol": "C",
+      "x": 388.03139067461785,
+      "y": 45.30493556573592,
+      "size": 13.231555379916296,
+      "state": "ball",
+      "front": 15,
+      "depth": 0.6614655068803026
+     },
+     {
+      "atom": 9,
+      "symbol": "C",
+      "x": 437.9332229286007,
+      "y": 231.49317139327852,
+      "size": 13.3613606279579,
+      "state": "visible",
+      "front": 9,
+      "depth": 0.7979092838873916
+     },
+     {
+      "atom": 7,
+      "symbol": "C",
+      "x": 461.3658601668387,
+      "y": 150.16071806540378,
+      "size": 13.499250230627545,
+      "state": "visible",
+      "front": 7,
+      "depth": 0.9399766251262501
+     },
+     {
+      "atom": 32,
+      "symbol": "C",
+      "x": 400.9858019982831,
+      "y": 265.12665300737444,
+      "size": 13.543597543088296,
+      "state": "visible",
+      "front": 32,
+      "depth": 0.9850527615291428
+     },
+     {
+      "atom": 25,
+      "symbol": "C",
+      "x": 239.14216677314914,
+      "y": 233.59128211016014,
+      "size": 13.69558850187965,
+      "state": "visible",
+      "front": 25,
+      "depth": 1.1373268758954103
+     },
+     {
+      "atom": 12,
+      "symbol": "C",
+      "x": 447.2756160363133,
+      "y": 102.49848680640108,
+      "size": 13.82427281907978,
+      "state": "visible",
+      "front": 12,
+      "depth": 1.2636333739656487
+     },
+     {
+      "atom": 43,
+      "symbol": "C",
+      "x": 288.26054917322585,
+      "y": 46.79764627420393,
+      "size": 14.02028333875078,
+      "state": "visible",
+      "front": 43,
+      "depth": 1.4515665096293195
+     },
+     {
+      "atom": 24,
+      "symbol": "C",
+      "x": 218.58858991981577,
+      "y": 185.3245054151941,
+      "size": 14.044214013177962,
+      "state": "visible",
+      "front": 24,
+      "depth": 1.474151701025914
+     },
+     {
+      "atom": 33,
+      "symbol": "C",
+      "x": 318.13837636647196,
+      "y": 277.3415441056273,
+      "size": 14.2192139580958,
+      "state": "visible",
+      "front": 33,
+      "depth": 1.637001771301367
+     },
+     {
+      "atom": 45,
+      "symbol": "C",
+      "x": 245.63097975504132,
+      "y": 80.81748766270334,
+      "size": 14.229363757422883,
+      "state": "visible",
+      "front": 45,
+      "depth": 1.6463239935209648
+     },
+     {
+      "atom": 6,
+      "symbol": "C",
+      "x": 451.716513295869,
+      "y": 193.76925750712138,
+      "size": 14.304655270922476,
+      "state": "visible",
+      "front": 6,
+      "depth": 1.715063469292979
+     },
+     {
+      "atom": 15,
+      "symbol": "C",
+      "x": 380.17350294215896,
+      "y": 51.353203002552334,
+      "size": 14.629335437071564,
+      "state": "visible",
+      "front": 15,
+      "depth": 2.0033848384833743
+     },
+     {
+      "atom": 22,
+      "symbol": "C",
+      "x": 273.5662480192286,
+      "y": 252.87414461961026,
+      "size": 14.71381686686072,
+      "state": "visible",
+      "front": 22,
+      "depth": 2.0763195681112605
+     },
+     {
+      "atom": 31,
+      "symbol": "C",
+      "x": 370.0871192449956,
+      "y": 267.3144899393735,
+      "size": 14.737907605101265,
+      "state": "visible",
+      "front": 31,
+      "depth": 2.0969644308263753
+     },
+     {
+      "atom": 11,
+      "symbol": "C",
+      "x": 419.8530311992146,
+      "y": 90.07077305437406,
+      "size": 15.070875322622115,
+      "state": "visible",
+      "front": 11,
+      "depth": 2.3755450432628815
+     },
+     {
+      "atom": 42,
+      "symbol": "C",
+      "x": 327.30797223256053,
+      "y": 52.330592756702444,
+      "size": 15.089248489513267,
+      "state": "visible",
+      "front": 42,
+      "depth": 2.39055920184517
+     },
+     {
+      "atom": 23,
+      "symbol": "C",
+      "x": 238.70541224108013,
+      "y": 168.23302655657008,
+      "size": 15.377370551972533,
+      "state": "visible",
+      "front": 23,
+      "depth": 2.6213135487373407
+     },
+     {
+      "atom": 44,
+      "symbol": "C",
+      "x": 253.2682725790866,
+      "y": 112.38034535707837,
+      "size": 15.48548181721208,
+      "state": "visible",
+      "front": 44,
+      "depth": 2.70568338648689
+     },
+     {
+      "atom": 1,
+      "symbol": "C",
+      "x": 424.8623321841083,
+      "y": 189.59796314269659,
+      "size": 15.586559172842108,
+      "state": "visible",
+      "front": 1,
+      "depth": 2.783505310277136
+     },
+     {
+      "atom": 4,
+      "symbol": "C",
+      "x": 379.6597722094058,
+      "y": 229.8528355785817,
+      "size": 15.84539501315935,
+      "state": "visible",
+      "front": 4,
+      "depth": 2.9782627941687814
+     },
+     {
+      "atom": 21,
+      "symbol": "C",
+      "x": 275.98329809710077,
+      "y": 212.70698244726734,
+      "size": 15.865973020654838,
+      "state": "visible",
+      "front": 21,
+      "depth": 2.993473753516848
+     },
+     {
+      "atom": 2,
+      "symbol": "C",
+      "x": 406.7876729365715,
+      "y": 133.1941946259979,
+      "size": 16.03969390917916,
+      "state": "visible",
+      "front": 2,
+      "depth": 3.12033013540764
+     },
+     {
+      "atom": 41,
+      "symbol": "C",
+      "x": 307.4421200225588,
+      "y": 94.8500073830065,
+      "size": 16.102676684586115,
+      "state": "visible",
+      "front": 41,
+      "depth": 3.1656460460118985
+     },
+     {
+      "atom": 3,
+      "symbol": "C",
+      "x": 330.17616842679377,
+      "y": 199.3930445659778,
+      "size": 16.488157162697217,
+      "state": "visible",
+      "front": 3,
+      "depth": 3.4354543200493604
+     },
+     {
+      "atom": 5,
+      "symbol": "C",
+      "x": 347.157702013483,
+      "y": 137.26315627390696,
+      "size": 16.617613814947465,
+      "state": "visible",
+      "front": 5,
+      "depth": 3.5232567747948615
+     }
+    ],
+    "afterClear": 0,
+    "masks": {
+     "visible": "eNrtXDtu20AQJU1DTCFILlkIkY7AdCoMqchFaOQCKl0E8QIBnCbwmTYwkFyDuQFLFoIUUuJHlEjJ2X0PEOF5hSAX2czOzL43sx85jkAgEAgEAoFAILhmaI8w6JIw5pBgaMTwKMOhAXKwRRH5EDhmWsx67eLGjAsDtd+j6CxQ6zL/UOOGc60xyD+2DedaYzXJPuZDrHOfSg8AUz/JU9OvnQvD/MC5KCi3di6OQv3KuTj9mNbOheHrOxfl2MWPqaa4sZLyy0+coXpcfEHK0u/mcsKy/RC4iqovQKWvCGkDrJjKScdAIX0iLKHEdQSCK80kzeiQfhAMDQh2akaUBoQxQ4ahr4QOPPXxHbgan5SPLrgXKzpwheZ/r651UUXJbiGsMOZtq9HvYJXJpDJ0DatMotlhisaM/vsZUkU0m6RkDCnBm39i2noKSd0ReoXX46yMCSSlTElK+d1NzYupoRuCDgSDSw0+Vj2HhMSMGOr5x3D26uFMnWbK+Oe210ybZjV2KJBiFIyYESWfMCajGFWvhEFTwuxZy4n+f2wYmUAoI1RferIZw9AvjGXg9WcZUMbdEsa8HxEUYEbwJDT4W7eSv3vbscpIz0dVNZnYGrsuPRlV617bdiXhbVNLV6E9n1Q1d1FIqKwMtZbV4VFdnsmfdU9f1dyjus2xvv9Qav0qbNneMC1HvdNyD5aiKYOVpo6ACM0ofY32By/sWExuTAhk+bZl+38Ecp4tjJZ9SGikLrCafrBhzy5lMWHSC9pjlqKMQj72hDAESKwJYyYEGdZ/e9JuHhJpguoRDkhNo5x7SKSfUfy0P/DaHVDC9t42+9kvHeBBcOzXSgrOgqjRjIDglR4AIkCm6NuU9Ho4Sl+5ki4IYzI2mGLGLrNHcEs3Ha2N3dJNR/EcLEqx66jv5pzUOvvdJoF5lNq3656tHkm0n1aF+5yAVr+5pgboqySZN/UvxxkhDY0+ZL2nDzrNKTczvmXenIKukmy8KkXze9iQqyT5NfaPtn3y8WrNIpMezPgZMfvRPkDQ0jc8osApLt2xmMAqssea6CJQZMoaL8eLd/iXDeqDn2TaSFFMJQ6T/c4VY7PZ6nVYmFj4Nj+bbFNg9cki2ZcdCmxT6qdOuwKHuOi3Nnyw6AeWqtT2z7UlN7VSkuVjnpzn4ZgQtqnjKaEpOXEe5Wkt4a5ORLDz+p/WlpFHt1F5Ib0m5Cu6bz69OIpYrLe89LwnpKeNfi460tMmoxobBXnEtb1+RnfHpDS6sdZP75iUkrm1fgYnUS8aXYvzdH1idXEObqOfA7fuuxpWW+hnPK63BmCkVKbo7u0nmJRClG4Cq683l3nWqsGQIjm3fI+Qa+LoyTOi1Jc3i3JNXFDgkRCxGB217fmHQmakMsKLvmb0yT6hT87L8ADMVnlZptCSkr/6TdFRYlwZxf7CTW+Ol+cEQ3uzKdSXEgL7o1MF5DdeBAKBQCAQCAQCAQj/ALpS2qI=",
+     "rod": "eNrt27ENgkAYBWARo40JrZ0r4AJauIiJa5jIAA5F5RyOQGllLFyBp55+3wAvHPffheIxmQAAAAAAAAB8nVMgc1iMn9ltAg86C2S2iV2qApmrevzMfl3IiAIA8FFDILNvAqHXxId4YvGJXZoHMg/LQOg5MaKVYwoAAAAAAAAA8NIlijmPQGYbKLz0iTeaKOZE/mM4BjLvdSEj+g7FFOn2gcy/LtK1iSLdrpAR/UPbQq7SPnEqp4XcHl1i5y+BJuqtKWREAQAAAH7dE2UuFmU=",
+     "ball": "eNrt3DFqwzAUxnE5Lc1icEZNDb2Bu5cuuUhKLtGhtDpAD6Up5/ARNGYooUPBqRZBlfdBhf+/KcbwUCT5WZJlOwcAAABgQZ4EMU839jHjRlDQO0HMjaBuQzf/TGuroP3cSnG0ijkNgrq9VOMoaK9fdWunV1wBW0FB38iAAIAFCGtB0LNJlJQdeZPxUxyyI5u/exSMoX12ZDPOy/9uOAimDDYznX2fFXQwKeiHoKOnzgFo4rb0LojpV4KJraJGFUs7kuWHF0HQU9dIFwXIm+TNipZ/IG8CwJXuG8mk0QsKKnhQ5xTllNzsPwWtNA2Cgj5zlQL/nmI7QRIMoMOjoKC3jUydnGIV37PjBdZqhxKvhXNflb1/KqSh/AHeH9JQYRGjel9aX3muZF95rnrofaxNQyv7G0kopaGtoIsCAAAAmCleWUuC5QvJIlMzz+dZZAIAAAAAAABawqfCjCn2iWs+Z2Ua9OcDB8b7xM+CLjoKdnRG10jnlOw83TWSQoLiJQYAAABgsb4BjnI3sQ=="
+    },
+    "stats": {
+     "visibleLabels": 42,
+     "byRod": 5,
+     "bySphere": 13,
+     "visiblePixels": 1744,
+     "observedPixels": 1744,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 179,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 430,
+     "sphereLeaks": 0
+    }
+   }
+  },
+  {
+   "id": "lab/mol/C60",
+   "turn": 1,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    -65,
+    -43
+   ],
+   "file": "gpu-C60-occlusion-1.png",
+   "sha256": "46ccc3f1e9a8e5c5e688f0dda57ec48728fb2d07ae16ca2ee9d1f9bfcef2b104",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 25,
+    "rod": 40,
+    "nearestSphere": 22,
+    "rodDistance": 13.57494222,
+    "sphereDistance": 13.66285622,
+    "covered": [
+     235.985206,
+     218.148614
+    ],
+    "exposed": [
+     247.446588,
+     218.148614
+    ]
+   },
+   "covered": {
+    "point": [
+     264.969581,
+     354.039239
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     276.430963,
+     354.039239
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 25
+   },
+   "pass": true,
+   "symbols": {
+    "file": "gpu-C60-occlusion-1-symbols.png",
+    "sha256": "19748480518c6de5ed905b8e5654f01be50e23128e5df1e14c82090f973bba6c",
+    "id": "lab/mol/C60",
+    "step": 1,
+    "size": [
+     675,
+     317
+    ],
+    "cfg": [
+     -65,
+     -43,
+     true
+    ],
+    "labels": [
+     {
+      "atom": 54,
+      "symbol": "C",
+      "x": 318.90996441215805,
+      "y": 175.03867058634248,
+      "size": 12.0,
+      "state": "visible",
+      "front": 54,
+      "depth": -3.4444262457888164
+     },
+     {
+      "atom": 49,
+      "symbol": "C",
+      "x": 355.16034396127884,
+      "y": 187.8214381985107,
+      "size": 12.0,
+      "state": "visible",
+      "front": 49,
+      "depth": -3.3386395859916775
+     },
+     {
+      "atom": 51,
+      "symbol": "C",
+      "x": 310.8923226870312,
+      "y": 135.84473016898903,
+      "size": 12.0,
+      "state": "visible",
+      "front": 51,
+      "depth": -3.329105366692424
+     },
+     {
+      "atom": 46,
+      "symbol": "C",
+      "x": 385.706582187487,
+      "y": 161.78548781552385,
+      "size": 12.0,
+      "state": "visible",
+      "front": 46,
+      "depth": -3.113228105700854
+     },
+     {
+      "atom": 20,
+      "symbol": "C",
+      "x": 339.7074436058984,
+      "y": 110.19381732972126,
+      "size": 12.0,
+      "state": "visible",
+      "front": 20,
+      "depth": -3.112506257228587
+     },
+     {
+      "atom": 19,
+      "symbol": "C",
+      "x": 378.2782433595416,
+      "y": 123.34610154891129,
+      "size": 12.0,
+      "state": "ball",
+      "front": 6,
+      "depth": -3.002415656034156
+     },
+     {
+      "atom": 55,
+      "symbol": "C",
+      "x": 287.4835124235358,
+      "y": 196.42707089432616,
+      "size": 12.0,
+      "state": "ball",
+      "front": 31,
+      "depth": -2.7948011066544827
+     },
+     {
+      "atom": 53,
+      "symbol": "C",
+      "x": 273.6318857716815,
+      "y": 130.60001724621057,
+      "size": 12.0,
+      "state": "visible",
+      "front": 53,
+      "depth": -2.6082080011519633
+     },
+     {
+      "atom": 50,
+      "symbol": "C",
+      "x": 364.3180199292746,
+      "y": 223.92631757401637,
+      "size": 12.0,
+      "state": "visible",
+      "front": 50,
+      "depth": -2.578923845662913
+     },
+     {
+      "atom": 52,
+      "symbol": "C",
+      "x": 257.9997701103801,
+      "y": 169.0793142128867,
+      "size": 12.0,
+      "state": "ball",
+      "front": 4,
+      "depth": -2.277989831380782
+     },
+     {
+      "atom": 48,
+      "symbol": "C",
+      "x": 416.56635326714985,
+      "y": 180.33918350174133,
+      "size": 12.0,
+      "state": "visible",
+      "front": 48,
+      "depth": -2.214200382430647
+     },
+     {
+      "atom": 18,
+      "symbol": "C",
+      "x": 334.75637781842437,
+      "y": 75.18131565085781,
+      "size": 12.0,
+      "state": "visible",
+      "front": 18,
+      "depth": -2.1661974113973033
+     },
+     {
+      "atom": 60,
+      "symbol": "C",
+      "x": 293.60706283791643,
+      "y": 232.55860845717677,
+      "size": 12.0,
+      "state": "visible",
+      "front": 60,
+      "depth": -2.064786199555994
+     },
+     {
+      "atom": 17,
+      "symbol": "C",
+      "x": 400.9044044460881,
+      "y": 97.38160340049663,
+      "size": 12.0,
+      "state": "ball",
+      "front": 7,
+      "depth": -1.9880670536675564
+     },
+     {
+      "atom": 59,
+      "symbol": "C",
+      "x": 334.29877352321614,
+      "y": 247.34653089876093,
+      "size": 12.0,
+      "state": "ball",
+      "front": 32,
+      "depth": -1.9546955983615633
+     },
+     {
+      "atom": 47,
+      "symbol": "C",
+      "x": 403.40801965035837,
+      "y": 220.72237738287413,
+      "size": 12.0,
+      "state": "visible",
+      "front": 47,
+      "depth": -1.8839822126594652
+     },
+     {
+      "atom": 45,
+      "symbol": "C",
+      "x": 265.07636792694075,
+      "y": 97.12905994253771,
+      "size": 12.0,
+      "state": "visible",
+      "front": 45,
+      "depth": -1.6988947855587073
+     },
+     {
+      "atom": 43,
+      "symbol": "C",
+      "x": 297.4633192049922,
+      "y": 67.19095716902693,
+      "size": 12.0,
+      "state": "ball",
+      "front": 2,
+      "depth": -1.473483305267884
+     },
+     {
+      "atom": 16,
+      "symbol": "C",
+      "x": 373.5737665834809,
+      "y": 65.50591711188045,
+      "size": 12.0,
+      "state": "visible",
+      "front": 16,
+      "depth": -1.4712557783938554
+     },
+     {
+      "atom": 40,
+      "symbol": "C",
+      "x": 441.66899341518337,
+      "y": 157.70227575698294,
+      "size": 12.0,
+      "state": "ball",
+      "front": 10,
+      "depth": -1.2395074250375662
+     },
+     {
+      "atom": 38,
+      "symbol": "C",
+      "x": 433.4288947201278,
+      "y": 112.9229409670917,
+      "size": 12.0,
+      "state": "visible",
+      "front": 38,
+      "depth": -1.124186545941174
+     },
+     {
+      "atom": 24,
+      "symbol": "C",
+      "x": 231.68554981680566,
+      "y": 177.08151797370775,
+      "size": 12.0,
+      "state": "visible",
+      "front": 24,
+      "depth": -1.0513681929314993
+     },
+     {
+      "atom": 56,
+      "symbol": "C",
+      "x": 268.6907757972858,
+      "y": 246.25761884078625,
+      "size": 12.0,
+      "state": "ball",
+      "front": 33,
+      "depth": -0.7882591839535286
+     },
+     {
+      "atom": 57,
+      "symbol": "C",
+      "x": 340.02149568648707,
+      "y": 272.4448074373961,
+      "size": 12.133040222644503,
+      "state": "ball",
+      "front": 34,
+      "depth": -0.6101288262237818
+     },
+     {
+      "atom": 29,
+      "symbol": "C",
+      "x": 414.7501465983075,
+      "y": 242.61951599779604,
+      "size": 12.147433500981045,
+      "state": "ball",
+      "front": 26,
+      "depth": -0.5919808324103578
+     },
+     {
+      "atom": 44,
+      "symbol": "C",
+      "x": 237.1500807334471,
+      "y": 99.73200228693078,
+      "size": 12.283624146718825,
+      "state": "visible",
+      "front": 44,
+      "depth": -0.422367769956242
+     },
+     {
+      "atom": 25,
+      "symbol": "C",
+      "x": 235.98520566329643,
+      "y": 218.14861382363247,
+      "size": 12.390683644958958,
+      "state": "rod",
+      "front": 40,
+      "depth": -0.2916524526027347
+     },
+     {
+      "atom": 13,
+      "symbol": "C",
+      "x": 377.13976574945497,
+      "y": 45.74148677551783,
+      "size": 12.54194819158974,
+      "state": "visible",
+      "front": 13,
+      "depth": -0.11076853931667854
+     },
+     {
+      "atom": 23,
+      "symbol": "C",
+      "x": 219.14382367464407,
+      "y": 141.4702013401939,
+      "size": 12.546782662777739,
+      "state": "ball",
+      "front": 3,
+      "depth": -0.10505934710021532
+     },
+     {
+      "atom": 42,
+      "symbol": "C",
+      "x": 293.88881145758705,
+      "y": 46.70998841567497,
+      "size": 12.587077586940708,
+      "state": "ball",
+      "front": 2,
+      "depth": -0.05764430672397561
+     },
+     {
+      "atom": 30,
+      "symbol": "C",
+      "x": 381.454422969515,
+      "y": 271.16983581898353,
+      "size": 12.686142035969446,
+      "state": "ball",
+      "front": 27,
+      "depth": 0.05764430672397561
+     },
+     {
+      "atom": 39,
+      "symbol": "C",
+      "x": 457.559393974979,
+      "y": 175.77486786149416,
+      "size": 12.72733852678675,
+      "state": "visible",
+      "front": 39,
+      "depth": 0.10505934710021532
+     },
+     {
+      "atom": 58,
+      "symbol": "C",
+      "x": 297.2585593698645,
+      "y": 272.9700259871677,
+      "size": 12.732317005305044,
+      "state": "ball",
+      "front": 35,
+      "depth": 0.11076853931667854
+     },
+     {
+      "atom": 37,
+      "symbol": "C",
+      "x": 443.12274561117454,
+      "y": 96.43761387078126,
+      "size": 12.892091592474964,
+      "state": "visible",
+      "front": 37,
+      "depth": 0.2916524526027347
+     },
+     {
+      "atom": 28,
+      "symbol": "C",
+      "x": 443.7845594980133,
+      "y": 220.7435054772952,
+      "size": 13.01007106946741,
+      "state": "visible",
+      "front": 28,
+      "depth": 0.422367769956242
+     },
+     {
+      "atom": 41,
+      "symbol": "C",
+      "x": 253.76975716928092,
+      "y": 67.32415359128477,
+      "size": 13.166415878742672,
+      "state": "ball",
+      "front": 5,
+      "depth": 0.5919808324103578
+     },
+     {
+      "atom": 15,
+      "symbol": "C",
+      "x": 334.76022476510167,
+      "y": 34.69127677463118,
+      "size": 13.183367040512053,
+      "state": "ball",
+      "front": 11,
+      "depth": 0.6101288262237818
+     },
+     {
+      "atom": 14,
+      "symbol": "C",
+      "x": 414.1034339642541,
+      "y": 60.80183470859153,
+      "size": 13.352096407317049,
+      "state": "ball",
+      "front": 12,
+      "depth": 0.7882591839535286
+     },
+     {
+      "atom": 36,
+      "symbol": "C",
+      "x": 459.6090935414898,
+      "y": 137.05706557595744,
+      "size": 13.60937297205889,
+      "state": "ball",
+      "front": 10,
+      "depth": 1.0513681929314993
+     },
+     {
+      "atom": 22,
+      "symbol": "C",
+      "x": 225.69093788753236,
+      "y": 211.62193202247767,
+      "size": 13.682338247209415,
+      "state": "visible",
+      "front": 22,
+      "depth": 1.124186545941174
+     },
+     {
+      "atom": 21,
+      "symbol": "C",
+      "x": 214.15500421363475,
+      "y": 159.44457371783798,
+      "size": 13.799506174093773,
+      "state": "visible",
+      "front": 21,
+      "depth": 1.2395074250375662
+     },
+     {
+      "atom": 35,
+      "symbol": "C",
+      "x": 293.40596316752925,
+      "y": 272.1694308475205,
+      "size": 14.041141004913753,
+      "state": "visible",
+      "front": 35,
+      "depth": 1.4712557783938554
+     },
+     {
+      "atom": 27,
+      "symbol": "C",
+      "x": 386.4530022221146,
+      "y": 270.1439147263459,
+      "size": 14.043504625632904,
+      "state": "visible",
+      "front": 27,
+      "depth": 1.473483305267884
+     },
+     {
+      "atom": 26,
+      "symbol": "C",
+      "x": 428.8423161118659,
+      "y": 235.90241198005828,
+      "size": 14.286873860496877,
+      "state": "visible",
+      "front": 26,
+      "depth": 1.6988947855587073
+     },
+     {
+      "atom": 5,
+      "symbol": "C",
+      "x": 252.22404157807063,
+      "y": 77.99275832039471,
+      "size": 14.493104161590992,
+      "state": "visible",
+      "front": 5,
+      "depth": 1.8839822126594652
+     },
+     {
+      "atom": 11,
+      "symbol": "C",
+      "x": 341.6826706712123,
+      "y": 42.41456158311368,
+      "size": 14.573475856018014,
+      "state": "visible",
+      "front": 11,
+      "depth": 1.9546955983615633
+     },
+     {
+      "atom": 33,
+      "symbol": "C",
+      "x": 254.2730876548128,
+      "y": 238.7262158426297,
+      "size": 14.611715728929568,
+      "state": "visible",
+      "front": 33,
+      "depth": 1.9880670536675564
+     },
+     {
+      "atom": 12,
+      "symbol": "C",
+      "x": 395.7314991401695,
+      "y": 60.248571102195925,
+      "size": 14.700392698606215,
+      "state": "visible",
+      "front": 12,
+      "depth": 2.064786199555994
+     },
+     {
+      "atom": 34,
+      "symbol": "C",
+      "x": 341.19150846204633,
+      "y": 270.60422134172785,
+      "size": 14.819275440421245,
+      "state": "visible",
+      "front": 34,
+      "depth": 2.1661974113973033
+     },
+     {
+      "atom": 3,
+      "symbol": "C",
+      "x": 230.404608286906,
+      "y": 128.91882146871603,
+      "size": 14.876221628961401,
+      "state": "visible",
+      "front": 3,
+      "depth": 2.214200382430647
+     },
+     {
+      "atom": 10,
+      "symbol": "C",
+      "x": 446.143824433895,
+      "y": 144.04246751774562,
+      "size": 14.952576095169968,
+      "state": "visible",
+      "front": 10,
+      "depth": 2.277989831380782
+     },
+     {
+      "atom": 2,
+      "symbol": "C",
+      "x": 299.2759755969023,
+      "y": 65.2471362110489,
+      "size": 15.323620267238887,
+      "state": "visible",
+      "front": 2,
+      "depth": 2.578923845662913
+     },
+     {
+      "atom": 8,
+      "symbol": "C",
+      "x": 428.90688840960223,
+      "y": 198.42995003874248,
+      "size": 15.360712448921518,
+      "state": "visible",
+      "front": 8,
+      "depth": 2.6082080011519633
+     },
+     {
+      "atom": 7,
+      "symbol": "C",
+      "x": 410.9875600395501,
+      "y": 102.77501740880747,
+      "size": 15.601340245427563,
+      "state": "visible",
+      "front": 7,
+      "depth": 2.7948011066544827
+     },
+     {
+      "atom": 31,
+      "symbol": "C",
+      "x": 275.7996865071139,
+      "y": 211.6902891403422,
+      "size": 15.878094956213909,
+      "state": "visible",
+      "front": 31,
+      "depth": 3.002415656034156
+     },
+     {
+      "atom": 32,
+      "symbol": "C",
+      "x": 334.10730717686357,
+      "y": 232.74336405272405,
+      "size": 16.028869654877468,
+      "state": "visible",
+      "front": 32,
+      "depth": 3.112506257228587
+     },
+     {
+      "atom": 4,
+      "symbol": "C",
+      "x": 263.40210024071723,
+      "y": 153.44990651135143,
+      "size": 16.029867712948356,
+      "state": "visible",
+      "front": 4,
+      "depth": 3.113228105700854
+     },
+     {
+      "atom": 9,
+      "symbol": "C",
+      "x": 379.679333900965,
+      "y": 194.41385221561265,
+      "size": 16.334031252478834,
+      "state": "visible",
+      "front": 9,
+      "depth": 3.329105366692424
+     },
+     {
+      "atom": 1,
+      "symbol": "C",
+      "x": 309.46596978628304,
+      "y": 111.95514865571391,
+      "size": 16.34773101175497,
+      "state": "visible",
+      "front": 1,
+      "depth": 3.3386395859916775
+     },
+     {
+      "atom": 6,
+      "symbol": "C",
+      "x": 367.46164703617524,
+      "y": 131.8445475015849,
+      "size": 16.50129284675374,
+      "state": "visible",
+      "front": 6,
+      "depth": 3.4444262457888164
+     }
+    ],
+    "afterClear": 0,
+    "masks": {
+     "visible": "eNrtXL1u2zAQpqLA6iA4HjUIDfIG7uahqAPkRVz0BTRmKBJNztKHYhEgfQ0FfQGPHgynImlJtEw1NfldESP3DQa8HI7Hu+9+eLYQDAaDwWAwGAwG452hvCAQuo3wMqcpXqaksOhIWTUBH15bFXzzcf2RjbBClTy0VeV8Z1UkvjdWRcfTVwKh6/hEAp9xGlgTEHR1SaDoI4HMnEDmAslLDVBRv2pD/ULMUKTc8txGlM/A1Gny3bnYgE7fHriMYGlZtuEDLEpSuC/VMdme/oagulvh0lIVdy4KxYog2CVF6sRdUEchGc6MCb5m7igEWN2NCBoGq06cw8qviMBFCVoki0KQDSKFogRFMoPxPnHxanV6PDavpBavwtvJefKTP41ENje7U8vRZD93cbNMgkYQPyJHpVjeiyH1/zXTPR02TLWiuTe7KnUO77iY1Abw7xiVNS+dOdXfRWVGkFO3BN2iO9NRpL8ZqIJc27f0GzdvqBpXB3WLSrey8SvUhCw9F2JpfUfMSYr9slRsAAMdNRC2uWOBKCfzXgghBk+VUu4DuOxN6tPfdV+vETKLzHJRJ7V64AWZPhshvWuhGOUxGG+iqVM10j7uwoWOlaL2fHEdHpfTvnLVLWjukJ1ZdUM4JWsClj3WD8SiX3NXgKt/iBqz7iwJIE89XS+vlIZGGmJgoglYvdJowbVxf6KcP+kSZj4GRtWuppVzZKjGiLazB/STt7YqRcK8xXbfA5V5gpcpFwSKEtyaoBhtSoKnVZLB7iLo9Osj2t1jOjp0DYDqNveTPYEzFgR6lhQzAezzuWmyK6yK27ajA3LFuOnogFzh7ugQRNnr6AKfLN1jyrAnS/eYMtC+eTJsZu9buiTIR85cPj0niNc5gUyKV3UGChTrCQdvN9KTXa0e+cDdS19fvfsLq6SeBZnVI6cDzY4v4TtFeD/bWEz02I9RXzq1CN/e8tFpRE48b/7K7aI3IYXjwCZjBnJRYBr5f20NNI3cEqSR3aAEm0a+nUrfReFG8WBHFuBGI2tzFFXuz4V8Ritan3x0RhBGpzIdGO8FFdJLD0flYV6qCXkMVXSW4+/KHLvE3pXJVCfDKA8Es4MVRWVK0d+ExznBWBUcjJ/150eoomaaXEygppwSBGNCkN4zgmDc5QtsLKZa3Aw6yjKzW4mdtpohyYaAifrzMB2v6F9t3u+3phgnA/9qU13bNbi70ctIMba70ctIE3CqV3qWalUU+KvNtLXABkZZ1xQu+gQOKTXJX6HT3ouALiPpZazZGHtupV8FrsGWeNY3gWOTPmC5RqdlmzoQ7/9pnzqWUahjmn3BwuKOwLffbcvtvyJUdzdLGxe1X+XDvFXuU/0OgY+Nblp/DPfOgYIyyDsPEdaF5BQbExT7IxTrIgwGg8FgvDtgk7QZEcKaxC+64NEjB9iSkvnfoXQkgPO3Shd6i67QR0DrabbdYI2YMWIukJ2YtD5h/09gqvFlLIAj4kKfu9KVMuxh8b5zVBhWkWAwGAwGg8FgMBgMxhvFH4Qc03M=",
+     "rod": "eNrt00ENwCAAA0CWCeC7F1KmBTXoQgoy9pwJ+iF3ApomTUsBAAAAAAAAAAAAAAAAAAAAAOAILZD5Xfsz+xMoegcyEz1nYvkRWGnVQNHXSwEAAAAAAABglx9FQgQf",
+     "ball": "eNrtnDFOwzAUhlNStQyRYOzUihvAjtqBiwRxCQYEmTpxKEu9SI7QsUOFUI2cgCpFwn6/FMP3DR06PDnxs/3b74+LAgAAAAByYC+I6a4EQXeCmAvFwyt6aSaIeVsJgr4pUnTCMLWimQuCviqG5uw/D01Fzz8Kgh4mmaQoZMhakbGlfcxaoSME7cxH72wT5xXn3979j//aVFW68WKkNE3R6hTOXdumo2JdKgXrkk/HxnYJcb6NlW3Q48R+V+Pm5ykKAAAAv+ZZELMV7EabG0FDFad5taKXJBsbwSlMs8okRQEAYFy8CGLuFXLkTtDQqSCmoixSKIqLC4HGcatMUhTyohUka7NR7HAEDY2cUpaDDx83pQxXpuK2d8OVKRf39MPd8BH19MOVKRe16jnFaNkK1otW4ZdaFwDZohgSR4UmFQjdRqFJszkffFBsm8pMUnR8LAUxFbYxhwnHmHekDgAAQBRYEnLYckhk3oWgl7AkAAAAAADA3yObe0kU5ar0EoE729K69GYFU0/vGku33YcvNXtjY3pFNZwRfDM2pvuRwgudGqZo6GdLY2P3MbFl9SZUzi2NjSFFMTYCAIwUuzsK/Ezvz5vtrmHxdzN4W4HdNRr15en3yUbhBDHi1+PKRt516qmTO3aesbqXO3bXaGy9zJkVlg4QLxm/nObGKXpg0AMAAAAAAIyQT3t2Sl0="
+    },
+    "stats": {
+     "visibleLabels": 41,
+     "byRod": 1,
+     "bySphere": 18,
+     "visiblePixels": 1703,
+     "observedPixels": 1703,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 36,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 588,
+     "sphereLeaks": 0
+    }
+   }
+  },
+  {
+   "id": "lab/solid/blackP",
+   "turn": 0,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    47,
+    -34
+   ],
+   "file": "gpu-blackP-occlusion-0.png",
+   "sha256": "5c92f07073bd35f551d810dfb025143c5e09314b65573fa57f570a1dc216c7a2",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 70,
+    "rod": 68,
+    "nearestSphere": 70,
+    "rodDistance": 34.05761266,
+    "sphereDistance": 39.09929506,
+    "covered": [
+     340.467445,
+     131.99029
+    ],
+    "exposed": [
+     337.241368,
+     128.764212
+    ]
+   },
+   "covered": {
+    "point": [
+     369.45182,
+     267.88091499999996
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     366.225743,
+     264.654837
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 70
+   },
+   "pass": true
+  },
+  {
+   "id": "lab/solid/blackP",
+   "turn": 0,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    47,
+    -34
+   ],
+   "file": "gpu-blackP-occlusion-0.png",
+   "sha256": "5c92f07073bd35f551d810dfb025143c5e09314b65573fa57f570a1dc216c7a2",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 81,
+    "rod": 61,
+    "nearestSphere": 81,
+    "rodDistance": 38.04646168,
+    "sphereDistance": 43.42178303,
+    "covered": [
+     268.254156,
+     119.460966
+    ],
+    "exposed": [
+     272.413637,
+     119.460966
+    ]
+   },
+   "covered": {
+    "point": [
+     297.238531,
+     255.35159099999998
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     301.398012,
+     255.35159099999998
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 81
+   },
+   "pass": true
+  },
+  {
+   "id": "lab/solid/blackP",
+   "turn": 0,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    47,
+    -34
+   ],
+   "file": "gpu-blackP-occlusion-0.png",
+   "sha256": "5c92f07073bd35f551d810dfb025143c5e09314b65573fa57f570a1dc216c7a2",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 89,
+    "rod": 113,
+    "nearestSphere": 89,
+    "rodDistance": 31.76150614,
+    "sphereDistance": 40.21820505,
+    "covered": [
+     364.336056,
+     131.013282
+    ],
+    "exposed": [
+     368.779844,
+     131.013282
+    ]
+   },
+   "covered": {
+    "point": [
+     393.320431,
+     266.903907
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     397.764219,
+     266.903907
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 89
+   },
+   "pass": true,
+   "symbols": {
+    "file": "gpu-blackP-occlusion-0-symbols.png",
+    "sha256": "2794f1322acd65057002e221e99523c807a8ae2789df5e36f7cb55657c40ac2f",
+    "id": "lab/solid/blackP",
+    "step": 0,
+    "size": [
+     675,
+     317
+    ],
+    "cfg": [
+     47,
+     -34,
+     true
+    ],
+    "labels": [
+     {
+      "atom": 34,
+      "symbol": "P",
+      "x": 296.24210949193326,
+      "y": 182.06766645396303,
+      "size": 12.0,
+      "state": "rod",
+      "front": 7,
+      "depth": -6.292747610948274
+     },
+     {
+      "atom": 36,
+      "symbol": "P",
+      "x": 289.7991196252371,
+      "y": 157.4335803851239,
+      "size": 12.0,
+      "state": "visible",
+      "front": 36,
+      "depth": -6.019876512598908
+     },
+     {
+      "atom": 81,
+      "symbol": "P",
+      "x": 268.2541555219333,
+      "y": 119.4609658659748,
+      "size": 12.0,
+      "state": "rod",
+      "front": 61,
+      "depth": -5.988182144976481
+     },
+     {
+      "atom": 33,
+      "symbol": "P",
+      "x": 257.75527759782744,
+      "y": 181.80744024286318,
+      "size": 12.0,
+      "state": "visible",
+      "front": 33,
+      "depth": -5.685535569020985
+     },
+     {
+      "atom": 83,
+      "symbol": "P",
+      "x": 276.2754845970518,
+      "y": 95.76598781101305,
+      "size": 12.0,
+      "state": "rod",
+      "front": 98,
+      "depth": -5.267665450488669
+     },
+     {
+      "atom": 35,
+      "symbol": "P",
+      "x": 265.6552749601094,
+      "y": 159.00409916668173,
+      "size": 12.0,
+      "state": "rod",
+      "front": 38,
+      "depth": -4.965018874533174
+     },
+     {
+      "atom": 38,
+      "symbol": "P",
+      "x": 343.2790826279419,
+      "y": 189.66672746437956,
+      "size": 12.0,
+      "state": "visible",
+      "front": 38,
+      "depth": -4.90564549103489
+     },
+     {
+      "atom": 40,
+      "symbol": "P",
+      "x": 336.9288874185776,
+      "y": 164.26855245992482,
+      "size": 12.0,
+      "state": "visible",
+      "front": 40,
+      "depth": -4.632774392685525
+     },
+     {
+      "atom": 85,
+      "symbol": "P",
+      "x": 314.70752807231116,
+      "y": 125.0462428040053,
+      "size": 12.0,
+      "state": "visible",
+      "front": 85,
+      "depth": -4.601080025063097
+     },
+     {
+      "atom": 37,
+      "symbol": "P",
+      "x": 304.1965541585975,
+      "y": 189.50856741893594,
+      "size": 12.0,
+      "state": "ball",
+      "front": 8,
+      "depth": -4.298433449107601
+     },
+     {
+      "atom": 87,
+      "symbol": "P",
+      "x": 323.80988945647385,
+      "y": 100.65210547254088,
+      "size": 12.0,
+      "state": "visible",
+      "front": 87,
+      "depth": -3.880563330575285
+     },
+     {
+      "atom": 39,
+      "symbol": "P",
+      "x": 313.181250525315,
+      "y": 166.06832881936958,
+      "size": 12.0,
+      "state": "visible",
+      "front": 39,
+      "depth": -3.5779167546197894
+     },
+     {
+      "atom": 66,
+      "symbol": "P",
+      "x": 290.3686575781417,
+      "y": 125.8363094028318,
+      "size": 12.0,
+      "state": "rod",
+      "front": 80,
+      "depth": -3.5462223869973615
+     },
+     {
+      "atom": 42,
+      "symbol": "P",
+      "x": 393.50715554059235,
+      "y": 197.78132679021684,
+      "size": 12.0,
+      "state": "visible",
+      "front": 42,
+      "depth": -3.518543371121506
+     },
+     {
+      "atom": 68,
+      "symbol": "P",
+      "x": 283.4508808247931,
+      "y": 99.16018767424552,
+      "size": 12.0,
+      "state": "visible",
+      "front": 68,
+      "depth": -3.2733512886479965
+     },
+     {
+      "atom": 44,
+      "symbol": "P",
+      "x": 387.2775298994392,
+      "y": 171.5703402996148,
+      "size": 12.0,
+      "state": "visible",
+      "front": 44,
+      "depth": -3.245672272772141
+     },
+     {
+      "atom": 18,
+      "symbol": "P",
+      "x": 279.4033497079135,
+      "y": 191.9786640613325,
+      "size": 12.0,
+      "state": "ball",
+      "front": 7,
+      "depth": -3.2435758110418673
+     },
+     {
+      "atom": 89,
+      "symbol": "P",
+      "x": 364.336056306194,
+      "y": 131.01328155695043,
+      "size": 12.0,
+      "state": "rod",
+      "front": 113,
+      "depth": -3.2139779051497133
+     },
+     {
+      "atom": 20,
+      "symbol": "P",
+      "x": 272.3595133709361,
+      "y": 165.549788069464,
+      "size": 12.0,
+      "state": "visible",
+      "front": 20,
+      "depth": -2.9707047126925024
+     },
+     {
+      "atom": 65,
+      "symbol": "P",
+      "x": 249.17120703778858,
+      "y": 124.71135934928003,
+      "size": 12.0,
+      "state": "visible",
+      "front": 65,
+      "depth": -2.9390103450700744
+     },
+     {
+      "atom": 41,
+      "symbol": "P",
+      "x": 353.83600738249714,
+      "y": 197.74003241167227,
+      "size": 12.0,
+      "state": "visible",
+      "front": 41,
+      "depth": -2.9113313291942178
+     },
+     {
+      "atom": 17,
+      "symbol": "P",
+      "x": 237.72785211945708,
+      "y": 191.84902114574214,
+      "size": 12.0,
+      "state": "visible",
+      "front": 17,
+      "depth": -2.63636376911458
+     },
+     {
+      "atom": 91,
+      "symbol": "P",
+      "x": 374.6520604214822,
+      "y": 105.87823232186662,
+      "size": 12.0,
+      "state": "visible",
+      "front": 91,
+      "depth": -2.4934612106619007
+     },
+     {
+      "atom": 67,
+      "symbol": "P",
+      "x": 257.46301663376346,
+      "y": 99.28705967874919,
+      "size": 12.0,
+      "state": "rod",
+      "front": 75,
+      "depth": -2.2184936505822623
+     },
+     {
+      "atom": 43,
+      "symbol": "P",
+      "x": 364.0397039285084,
+      "y": 173.62789577928936,
+      "size": 12.0,
+      "state": "visible",
+      "front": 43,
+      "depth": -2.1908146347064053
+     },
+     {
+      "atom": 70,
+      "symbol": "P",
+      "x": 340.46744543577887,
+      "y": 131.99029007927226,
+      "size": 12.0,
+      "state": "rod",
+      "front": 68,
+      "depth": -2.1591202670839778
+     },
+     {
+      "atom": 46,
+      "symbol": "P",
+      "x": 447.26246815652104,
+      "y": 206.46576953744244,
+      "size": 12.0,
+      "state": "visible",
+      "front": 46,
+      "depth": -2.131441251208122
+     },
+     {
+      "atom": 19,
+      "symbol": "P",
+      "x": 245.87367660431335,
+      "y": 167.46010048420356,
+      "size": 12.0,
+      "state": "rod",
+      "front": 16,
+      "depth": -1.9158470746267677
+     },
+     {
+      "atom": 72,
+      "symbol": "P",
+      "x": 333.653461045383,
+      "y": 104.4144331066108,
+      "size": 12.0,
+      "state": "visible",
+      "front": 72,
+      "depth": -1.886249168734613
+     },
+     {
+      "atom": 48,
+      "symbol": "P",
+      "x": 441.18647102558856,
+      "y": 179.38845875067545,
+      "size": 12.0,
+      "state": "visible",
+      "front": 48,
+      "depth": -1.8585701528587573
+     },
+     {
+      "atom": 22,
+      "symbol": "P",
+      "x": 329.50091973786647,
+      "y": 200.51880478113281,
+      "size": 12.0,
+      "state": "visible",
+      "front": 22,
+      "depth": -1.8564736911284831
+     },
+     {
+      "atom": 93,
+      "symbol": "P",
+      "x": 417.4767992352398,
+      "y": 137.4026080935658,
+      "size": 12.0,
+      "state": "visible",
+      "front": 93,
+      "depth": -1.8268757852363293
+     },
+     {
+      "atom": 24,
+      "symbol": "P",
+      "x": 322.5571850913127,
+      "y": 173.20872084311273,
+      "size": 12.0,
+      "state": "visible",
+      "front": 24,
+      "depth": -1.5836025927791186
+     },
+     {
+      "atom": 69,
+      "symbol": "P",
+      "x": 298.5834362869817,
+      "y": 130.92125101109895,
+      "size": 12.0,
+      "state": "visible",
+      "front": 69,
+      "depth": -1.5519082251566907
+     },
+     {
+      "atom": 45,
+      "symbol": "P",
+      "x": 407.0157816107984,
+      "y": 206.5585713248109,
+      "size": 12.0,
+      "state": "rod",
+      "front": 15,
+      "depth": -1.5242292092808338
+     },
+     {
+      "atom": 21,
+      "symbol": "P",
+      "x": 287.11629583478083,
+      "y": 200.51877106937442,
+      "size": 12.0,
+      "state": "visible",
+      "front": 21,
+      "depth": -1.249261649201196
+     },
+     {
+      "atom": 95,
+      "symbol": "P",
+      "x": 429.15970865724324,
+      "y": 111.481137912475,
+      "size": 12.0,
+      "state": "visible",
+      "front": 95,
+      "depth": -1.1063590907485172
+     },
+     {
+      "atom": 71,
+      "symbol": "P",
+      "x": 308.10817923795275,
+      "y": 104.69098450639277,
+      "size": 12.0,
+      "state": "rod",
+      "front": 81,
+      "depth": -0.8313915306688784
+     },
+     {
+      "atom": 47,
+      "symbol": "P",
+      "x": 418.59387565097563,
+      "y": 181.73679187193102,
+      "size": 12.0,
+      "state": "visible",
+      "front": 47,
+      "depth": -0.8037125147930217
+     },
+     {
+      "atom": 74,
+      "symbol": "P",
+      "x": 394.20977403353817,
+      "y": 138.59183206941657,
+      "size": 12.0,
+      "state": "visible",
+      "front": 74,
+      "depth": -0.772018147170594
+     },
+     {
+      "atom": 23,
+      "symbol": "P",
+      "x": 296.4991038162642,
+      "y": 175.40210143546858,
+      "size": 12.0,
+      "state": "visible",
+      "front": 23,
+      "depth": -0.528744954713384
+     },
+     {
+      "atom": 76,
+      "symbol": "P",
+      "x": 387.5334365880816,
+      "y": 110.05355791149621,
+      "size": 12.0,
+      "state": "visible",
+      "front": 76,
+      "depth": -0.4991470488212293
+     },
+     {
+      "atom": 50,
+      "symbol": "P",
+      "x": 271.8357722929639,
+      "y": 131.93857535673072,
+      "size": 12.0,
+      "state": "rod",
+      "front": 63,
+      "depth": -0.49705058709095623
+     },
+     {
+      "atom": 26,
+      "symbol": "P",
+      "x": 383.271080376673,
+      "y": 209.68501260532713,
+      "size": 12.0,
+      "state": "visible",
+      "front": 26,
+      "depth": -0.46937157121509965
+     },
+     {
+      "atom": 52,
+      "symbol": "P",
+      "x": 264.2224560676706,
+      "y": 103.14330089850017,
+      "size": 12.0,
+      "state": "visible",
+      "front": 52,
+      "depth": -0.22417948874159122
+     },
+     {
+      "atom": 28,
+      "symbol": "P",
+      "x": 376.4615131867519,
+      "y": 181.43319841234003,
+      "size": 12.0,
+      "state": "visible",
+      "front": 28,
+      "depth": -0.19650047286573494
+     },
+     {
+      "atom": 2,
+      "symbol": "P",
+      "x": 259.8311687878327,
+      "y": 203.49850523479068,
+      "size": 12.0,
+      "state": "visible",
+      "front": 2,
+      "depth": -0.19440401113546182
+     },
+     {
+      "atom": 73,
+      "symbol": "P",
+      "x": 351.6474045441891,
+      "y": 137.5900756933781,
+      "size": 12.0,
+      "state": "visible",
+      "front": 73,
+      "depth": -0.16480610524330722
+     },
+     {
+      "atom": 4,
+      "symbol": "P",
+      "x": 252.06823818511256,
+      "y": 174.9931322130638,
+      "size": 12.0,
+      "state": "visible",
+      "front": 4,
+      "depth": 0.07846708721390316
+     },
+     {
+      "atom": 49,
+      "symbol": "P",
+      "x": 226.9652214748109,
+      "y": 130.82101069519751,
+      "size": 12.0,
+      "state": "visible",
+      "front": 49,
+      "depth": 0.1101614548363312
+     },
+     {
+      "atom": 25,
+      "symbol": "P",
+      "x": 340.1843873978169,
+      "y": 209.8344540139089,
+      "size": 12.0,
+      "state": "visible",
+      "front": 25,
+      "depth": 0.13784047071218733
+     },
+     {
+      "atom": 1,
+      "symbol": "P",
+      "x": 214.39598209286635,
+      "y": 203.54742245750833,
+      "size": 12.0,
+      "state": "visible",
+      "front": 1,
+      "depth": 0.4128080307918258
+     },
+     {
+      "atom": 75,
+      "symbol": "P",
+      "x": 362.56944621805434,
+      "y": 110.50209414935696,
+      "size": 12.0,
+      "state": "visible",
+      "front": 75,
+      "depth": 0.5557105892445057
+     },
+     {
+      "atom": 78,
+      "symbol": "P",
+      "x": 452.00811880432144,
+      "y": 145.69160258403232,
+      "size": 12.0,
+      "state": "visible",
+      "front": 78,
+      "depth": 0.61508397274279
+     },
+     {
+      "atom": 51,
+      "symbol": "P",
+      "x": 235.5110728128724,
+      "y": 103.39573760344784,
+      "size": 12.0,
+      "state": "rod",
+      "front": 100,
+      "depth": 0.8306781493241431
+     },
+     {
+      "atom": 27,
+      "symbol": "P",
+      "x": 350.97076495575226,
+      "y": 183.94749074696213,
+      "size": 12.0,
+      "state": "visible",
+      "front": 27,
+      "depth": 0.8583571652
+     },
+     {
+      "atom": 80,
+      "symbol": "P",
+      "x": 445.51022900176145,
+      "y": 116.1214591106826,
+      "size": 12.0,
+      "state": "visible",
+      "front": 80,
+      "depth": 0.8879550710921548
+     },
+     {
+      "atom": 54,
+      "symbol": "P",
+      "x": 325.41705071956216,
+      "y": 138.83889745071622,
+      "size": 12.0,
+      "state": "visible",
+      "front": 54,
+      "depth": 0.8900515328224279
+     },
+     {
+      "atom": 30,
+      "symbol": "P",
+      "x": 441.13304729539493,
+      "y": 219.54875129594365,
+      "size": 12.0,
+      "state": "visible",
+      "front": 30,
+      "depth": 0.9177305486982844
+     },
+     {
+      "atom": 3,
+      "symbol": "P",
+      "x": 222.76330234978968,
+      "y": 177.33904715119093,
+      "size": 12.0,
+      "state": "visible",
+      "front": 3,
+      "depth": 1.1333247252796377
+     },
+     {
+      "atom": 56,
+      "symbol": "P",
+      "x": 317.9158660944455,
+      "y": 108.99257026338876,
+      "size": 12.0,
+      "state": "visible",
+      "front": 56,
+      "depth": 1.1629226311717924
+     },
+     {
+      "atom": 32,
+      "symbol": "P",
+      "x": 434.49879266341486,
+      "y": 190.2882629331271,
+      "size": 12.0,
+      "state": "visible",
+      "front": 32,
+      "depth": 1.190601647047649
+     },
+     {
+      "atom": 6,
+      "symbol": "P",
+      "x": 313.4004125971375,
+      "y": 213.2000272143489,
+      "size": 12.0,
+      "state": "visible",
+      "front": 6,
+      "depth": 1.1926981087779223
+     },
+     {
+      "atom": 77,
+      "symbol": "P",
+      "x": 408.7834590849976,
+      "y": 144.77066062292755,
+      "size": 12.0,
+      "state": "visible",
+      "front": 77,
+      "depth": 1.2222960146700768
+     },
+     {
+      "atom": 8,
+      "symbol": "P",
+      "x": 305.74468769886107,
+      "y": 183.66722841637875,
+      "size": 12.0,
+      "state": "visible",
+      "front": 8,
+      "depth": 1.4655692071272868
+     },
+     {
+      "atom": 53,
+      "symbol": "P",
+      "x": 279.71851595833664,
+      "y": 137.79491330678232,
+      "size": 12.0,
+      "state": "visible",
+      "front": 53,
+      "depth": 1.4972635747497147
+     },
+     {
+      "atom": 29,
+      "symbol": "P",
+      "x": 397.3592624964955,
+      "y": 219.87105026459525,
+      "size": 12.0,
+      "state": "visible",
+      "front": 29,
+      "depth": 1.5249425906255714
+     },
+     {
+      "atom": 5,
+      "symbol": "P",
+      "x": 267.107975709912,
+      "y": 213.41644949445964,
+      "size": 12.0,
+      "state": "visible",
+      "front": 5,
+      "depth": 1.7999101507052093
+     },
+     {
+      "atom": 79,
+      "symbol": "P",
+      "x": 421.29501769765426,
+      "y": 116.76821232171558,
+      "size": 12.0,
+      "state": "visible",
+      "front": 79,
+      "depth": 1.9428127091578893
+     },
+     {
+      "atom": 55,
+      "symbol": "P",
+      "x": 289.6827363415404,
+      "y": 109.43047682717025,
+      "size": 12.0,
+      "state": "rod",
+      "front": 106,
+      "depth": 2.217780269237527
+     },
+     {
+      "atom": 31,
+      "symbol": "P",
+      "x": 409.7442908342303,
+      "y": 193.1677467357527,
+      "size": 12.0,
+      "state": "visible",
+      "front": 31,
+      "depth": 2.2454592851133834
+     },
+     {
+      "atom": 58,
+      "symbol": "P",
+      "x": 383.23369786453986,
+      "y": 146.284660213566,
+      "size": 12.0,
+      "state": "visible",
+      "front": 58,
+      "depth": 2.2771536527358114
+     },
+     {
+      "atom": 7,
+      "symbol": "P",
+      "x": 276.898022340902,
+      "y": 186.36903756853837,
+      "size": 12.0,
+      "state": "visible",
+      "front": 7,
+      "depth": 2.5204268451930214
+     },
+     {
+      "atom": 60,
+      "symbol": "P",
+      "x": 375.88676559894964,
+      "y": 115.30782210449259,
+      "size": 12.0,
+      "state": "visible",
+      "front": 60,
+      "depth": 2.550024751085176
+     },
+     {
+      "atom": 82,
+      "symbol": "P",
+      "x": 250.0571703343469,
+      "y": 139.1095484249056,
+      "size": 12.0,
+      "state": "visible",
+      "front": 82,
+      "depth": 2.5521212128154493
+     },
+     {
+      "atom": 10,
+      "symbol": "P",
+      "x": 371.2409062782147,
+      "y": 223.67508306454926,
+      "size": 12.0,
+      "state": "visible",
+      "front": 10,
+      "depth": 2.5798002286913055
+     },
+     {
+      "atom": 84,
+      "symbol": "P",
+      "x": 241.59990531802362,
+      "y": 107.82949762004452,
+      "size": 12.0,
+      "state": "visible",
+      "front": 84,
+      "depth": 2.8249923111648143
+     },
+     {
+      "atom": 12,
+      "symbol": "P",
+      "x": 363.7347648835159,
+      "y": 193.03840540170663,
+      "size": 12.0,
+      "state": "visible",
+      "front": 12,
+      "depth": 2.8526713270406705
+     },
+     {
+      "atom": 57,
+      "symbol": "P",
+      "x": 336.7151460569745,
+      "y": 145.32977821688866,
+      "size": 12.0,
+      "state": "visible",
+      "front": 57,
+      "depth": 2.8843656946630984
+     },
+     {
+      "atom": 9,
+      "symbol": "P",
+      "x": 324.09751899967637,
+      "y": 224.08634271906942,
+      "size": 12.0,
+      "state": "visible",
+      "front": 9,
+      "depth": 3.187012270618593
+     },
+     {
+      "atom": 59,
+      "symbol": "P",
+      "x": 348.3047995385177,
+      "y": 115.96099188072986,
+      "size": 12.0,
+      "state": "visible",
+      "front": 59,
+      "depth": 3.604882389150911
+     },
+     {
+      "atom": 62,
+      "symbol": "P",
+      "x": 445.8085594940847,
+      "y": 154.34319694336696,
+      "size": 12.0,
+      "state": "visible",
+      "front": 62,
+      "depth": 3.6642557726491956
+     },
+     {
+      "atom": 11,
+      "symbol": "P",
+      "x": 335.5203264644299,
+      "y": 196.1475834733698,
+      "size": 12.0,
+      "state": "visible",
+      "front": 11,
+      "depth": 3.9075289651064056
+     },
+     {
+      "atom": 64,
+      "symbol": "P",
+      "x": 438.66750939708294,
+      "y": 122.14705025595887,
+      "size": 12.0,
+      "state": "visible",
+      "front": 64,
+      "depth": 3.93712687099856
+     },
+     {
+      "atom": 86,
+      "symbol": "P",
+      "x": 307.62148401542436,
+      "y": 146.93668170202628,
+      "size": 12.0,
+      "state": "visible",
+      "front": 86,
+      "depth": 3.939223332728833
+     },
+     {
+      "atom": 14,
+      "symbol": "P",
+      "x": 433.8847018973991,
+      "y": 235.02002872489672,
+      "size": 12.0,
+      "state": "visible",
+      "front": 14,
+      "depth": 3.9669023486046897
+     },
+     {
+      "atom": 88,
+      "symbol": "P",
+      "x": 299.2841343943583,
+      "y": 114.41262481792575,
+      "size": 12.0,
+      "state": "visible",
+      "front": 88,
+      "depth": 4.212094431078198
+     },
+     {
+      "atom": 16,
+      "symbol": "P",
+      "x": 426.58022581241363,
+      "y": 203.19421076844014,
+      "size": 12.0,
+      "state": "visible",
+      "front": 16,
+      "depth": 4.239773446954055
+     },
+     {
+      "atom": 61,
+      "symbol": "P",
+      "x": 398.48855000857856,
+      "y": 153.49612512208734,
+      "size": 12.0,
+      "state": "visible",
+      "front": 61,
+      "depth": 4.271467814576482
+     },
+     {
+      "atom": 13,
+      "symbol": "P",
+      "x": 385.9073131677696,
+      "y": 235.65870961198175,
+      "size": 12.0,
+      "state": "visible",
+      "front": 13,
+      "depth": 4.574114390531977
+     },
+     {
+      "atom": 63,
+      "symbol": "P",
+      "x": 411.9491797914103,
+      "y": 123.05099452904024,
+      "size": 12.0,
+      "state": "visible",
+      "front": 63,
+      "depth": 4.991984509064294
+     },
+     {
+      "atom": 15,
+      "symbol": "P",
+      "x": 399.2123514873623,
+      "y": 206.77178871010068,
+      "size": 12.0,
+      "state": "visible",
+      "front": 15,
+      "depth": 5.294631085019789
+     },
+     {
+      "atom": 90,
+      "symbol": "P",
+      "x": 370.16894586644577,
+      "y": 155.44138346509965,
+      "size": 12.0,
+      "state": "visible",
+      "front": 90,
+      "depth": 5.326325452642217
+     },
+     {
+      "atom": 92,
+      "symbol": "P",
+      "x": 362.0047758743666,
+      "y": 121.57052512113,
+      "size": 12.0,
+      "state": "visible",
+      "front": 92,
+      "depth": 5.599196550991581
+     },
+     {
+      "atom": 94,
+      "symbol": "P",
+      "x": 438.37589138113435,
+      "y": 164.71561638528243,
+      "size": 12.0,
+      "state": "visible",
+      "front": 94,
+      "depth": 6.7134275725556005
+     },
+     {
+      "atom": 96,
+      "symbol": "P",
+      "x": 430.45153281923115,
+      "y": 129.38190986988383,
+      "size": 12.0,
+      "state": "visible",
+      "front": 96,
+      "depth": 6.986298670904966
+     }
+    ],
+    "afterClear": 0,
+    "masks": {
+     "visible": "eNrtWr2KI0cQ7qFhlMxp0jEszCuMODB7YHZeZUBwkQPDpUZqcCpwutk9itvJOFnwI1hguFihgmHs7q7q+dEpcVcJbFNfIM0KttRd/dVXPy2lBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCD4F8HUDzA6ZPw2u8K9nDe8Rvf+5chpsVWVdm/hhQtXbUv3ZitGm85Y7t/7K+NZ9arxb5ffaj5mNRvjV2h0z8Wsdlpa0eSRWeQjUmjlaHYTs8hH1KH1LOy70i3DESmN1s/en7a+kqkavIjWnbFzuQWqtiy61GhvbN+oHh2djmJtvfopC0snBVY3WSzw0MB4T/GojjrahdM/mLKAWLiQD8ux3dmwdaMGb9x8rg2dVcD23mRd4Rc4vFMncqC+auBWAda77xkCNeioMh+c9bC+vWYIVGD/EK27ddM1tUFuXcG6Lc0f9FQPq3LJJFivczVwpdPKn72n6k5131FkFB130bOuWHdUlEOyqCRAc/NNlEFSio7RDTQfUKim7yLJKNC8m4RqSznzD6sI1VEGG1J5Nye9cPawXPM5mfWmxO3a0mYrGSTk+yFud1T515VksnhWeFbNPQUkiKfzwu42qtIZ+pqtCHqrgATxvFeF51TxnFPejQISxNOX4vEBGWHS2eT+1W5CKe7+OCD3nUfOpSLhEMuPywYfRnLx6IWkj4zq8RNiR+JNgUA5RoUH9wm1I3mLquziCh7eMu8RCjw5n+KxP+EnDc2mJ2eHiQ4ftP2ZmOSrSHrrtoxKOoYmN/2k7FSM5pcQpNdf8dToNZ6TYlAol+TgoeIoRlGhenxgaHL3UeLdziE8P9ILHI1zAp9QN3OJQi1Gn2OqqhYVGrEYtbEvseumh6SnoNMa27KOqxgNrIckf1BsOEQGXPjmRd7U/m6aTs6jwRQEEbldGqcnZwq+gdwuzX19t40MoA7LFt5rY6Z+pp7NaUEmZJal2pwTu+WocwAbPlOrPOKEfj3hIqZQG1i6qhWpY6IjsrRfT7jIquxZ2uR3WrP0qVtgKTaKGAlEHfmCtc1wd8KVKEgaapvu7oSLoso6VuMDi9gXyNJqGVdENoU1WXDhC8u09ZLNdU5wLsMIH9Z3zUCKfcH8RF8olEk1bvpELpj9IiFVxKFIl5MLZu/E95hDQEZacnXjFxkGRD6H5Eiqgqh4+6jvA2YjS1c878S+BJbCpvPQMjtPJyueP/BmXEfOET2drHjbmOQrqGZ/jAQo0hWvmZI8dHTn2Nfu0xUvOBGSPLzuUeYrTVM8J0Yvkf3O1gWbepribYKdEJ22iAQgKl4VfAqMPCDrqTFqoVYMcvceJZWhA3HqEaLT/JItZ3HJaJe14undnQLtnyM4spp15RCFkJBIAssn9fiEvYcLT0oi6Ze14jWDwHILplROy2rJ/r4IKUIiWd0hjfkcUhSSLpNl860tj2FAXJNI2q17kfE5VKVbWuWkV+m56dWdAXGiQHnT5q+N2eV+vYblsj6c1aDh4E889/+QN54gKmk/04D/HmJ78Ce2TZo0IzhGyfiIq61i75Q+I4DA3qspb9hYQKTPCGDPzvKUN6Yi7ZSlJtA+Wl7njSEUpolXLFAxjLd5wwd+mzp6ACs/3DCh9S6ukrW5uMlrR0gAr9qf1KsmqEixZoKtfKWbU65YvmZCjxSgzQvqOHf6At1so+gFBNzVjsgEU4OLaQoFe3YJCswULI6crkIKjm4W01Gc2nUc3eyyW2T+iVtxsz4IW9qAqFvMnebkTxwQ6ZupHddtwG0HSR4Q4Z7LGFKfOAZEyzJ5jG1uzbdn34YrvpCaBuE5X0jBlfVbhrLEElIgxcwhlfOtb9U1L0OKhaI8g/D/AywvA16UUqwXVmr9kyc2BuyUYriwWgMahjdeYc4fEKftA+K0ekCcWvWAOM0l6AUCgUAgEAgEAoFAIBAIBAKBQCAQCP4j+Bu1OWvW",
+     "rod": "eNrt2TFug0AQheFBSLiJREsRyVcgXTpfBSnXiBwO4APkOFScgyp1SgoUBRsvbZr3JIj/T65HrJjdN2siAAAAAAAAAAAAAAAb0x4NRadMX7N5Mjzom7ziKT5zdc0x70p1za6KQr74PmrxU5ZRF624m35S07/ratZFLP05HHRb8yUaeZteslj6s9K16brmTrhH89QAZ13NKjWAsE271ACt/NCbG0B/6F0MZ/NQ6mvGwVCzMtTsyPkHzPkw5PztuNMrDC+/Nrz8+QDl5d+HSFnFZcgbs3mIlI1PS3p2x+sQqRqf7unZ336q9Fxns1oVJik95+KyTbWm5xS6vE8LbiINkcL0zNN4JkxPRzQDAP6zs6Hmt+H2uQ4kW7/OW6bwD0PN171c5/V/tZ4MTzk6LjWOua431KwLw453vKVnQ83G0fR54JENjn9wHTFS7eXc+3JMOobFt4ahJBxDScMuBYBNax3fxSZHoOzmA5Yhok1fLw13PUeLZmxTAAAAAAAAAAAAAAAA4A+/aixAYw==",
+     "ball": "eNrtz7ENwlAAQ0GjFDRIaTMGIyGxB2Q0RkmVOgNQ8IdwGnQ3gOWXAAAAAAAAAAAAAAAAAAAAtG3XE0bf7cFvskzt8jmfpX30meztzVF+tONH+XppH30lt/bmPXm0N/vlOaEcAAAAAAAAAAAA+Bs/HPAJnA=="
+    },
+    "stats": {
+     "visibleLabels": 80,
+     "byRod": 14,
+     "bySphere": 2,
+     "visiblePixels": 2983,
+     "observedPixels": 2983,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 520,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 65,
+     "sphereLeaks": 0
+    }
+   }
+  },
+  {
+   "id": "lab/solid/blackP",
+   "turn": 1,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    47,
+    -34
+   ],
+   "file": "gpu-blackP-occlusion-1.png",
+   "sha256": "b81d9fb3e9db4c591b8ac4b75504bf63c5d4b6517d8a397c483f482ef1609bb5",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 71,
+    "rod": 64,
+    "nearestSphere": 71,
+    "rodDistance": 34.96656065,
+    "sphereDistance": 38.18172488,
+    "covered": [
+     300.81989,
+     110.322351
+    ],
+    "exposed": [
+     299.021912,
+     105.981647
+    ]
+   },
+   "covered": {
+    "point": [
+     329.804265,
+     246.212976
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     328.006287,
+     241.872272
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 71
+   },
+   "pass": true,
+   "symbols": {
+    "file": "gpu-blackP-occlusion-1-symbols.png",
+    "sha256": "b7924057a51e0904746528e7dcd1b63dadb53af8084e759f8b7a398f5a3d6628",
+    "id": "lab/solid/blackP",
+    "step": 1,
+    "size": [
+     675,
+     317
+    ],
+    "cfg": [
+     47,
+     -34,
+     true
+    ],
+    "labels": [
+     {
+      "atom": 95,
+      "symbol": "P",
+      "x": 393.08803827213427,
+      "y": 135.36488028517348,
+      "size": 12.0,
+      "state": "visible",
+      "front": 95,
+      "depth": -6.087502628100087
+     },
+     {
+      "atom": 93,
+      "symbol": "P",
+      "x": 384.58980490080194,
+      "y": 158.1042642146872,
+      "size": 12.0,
+      "state": "visible",
+      "front": 93,
+      "depth": -5.423246375828007
+     },
+     {
+      "atom": 48,
+      "symbol": "P",
+      "x": 407.6218289635005,
+      "y": 196.2143590125588,
+      "size": 12.0,
+      "state": "rod",
+      "front": 35,
+      "depth": -5.1655325291252625
+     },
+     {
+      "atom": 91,
+      "symbol": "P",
+      "x": 344.6845914982977,
+      "y": 129.14780849187062,
+      "size": 12.0,
+      "state": "visible",
+      "front": 91,
+      "depth": -5.119329417959535
+     },
+     {
+      "atom": 80,
+      "symbol": "P",
+      "x": 416.35380137400824,
+      "y": 132.3562012779264,
+      "size": 12.0,
+      "state": "ball",
+      "front": 61,
+      "depth": -4.847268063238104
+     },
+     {
+      "atom": 46,
+      "symbol": "P",
+      "x": 414.85593064075584,
+      "y": 221.81062742916362,
+      "size": 12.0,
+      "state": "visible",
+      "front": 46,
+      "depth": -4.813725135229742
+     },
+     {
+      "atom": 78,
+      "symbol": "P",
+      "x": 423.7162641755647,
+      "y": 157.61046372740017,
+      "size": 12.0,
+      "state": "visible",
+      "front": 78,
+      "depth": -4.495460669342584
+     },
+     {
+      "atom": 89,
+      "symbol": "P",
+      "x": 335.22098498398447,
+      "y": 152.3147946194506,
+      "size": 12.0,
+      "state": "visible",
+      "front": 89,
+      "depth": -4.4550731656874545
+     },
+     {
+      "atom": 44,
+      "symbol": "P",
+      "x": 358.4833624882985,
+      "y": 191.27657396411786,
+      "size": 12.0,
+      "state": "visible",
+      "front": 44,
+      "depth": -4.19735931898471
+     },
+     {
+      "atom": 87,
+      "symbol": "P",
+      "x": 294.0240245785161,
+      "y": 122.64082598086583,
+      "size": 12.0,
+      "state": "rod",
+      "front": 97,
+      "depth": -4.151156207818983
+     },
+     {
+      "atom": 76,
+      "symbol": "P",
+      "x": 367.04116430454496,
+      "y": 125.88160426254589,
+      "size": 12.0,
+      "state": "visible",
+      "front": 76,
+      "depth": -3.879094853097552
+     },
+     {
+      "atom": 42,
+      "symbol": "P",
+      "x": 365.4679813473928,
+      "y": 217.43191748330278,
+      "size": 12.0,
+      "state": "visible",
+      "front": 42,
+      "depth": -3.845551925089189
+     },
+     {
+      "atom": 74,
+      "symbol": "P",
+      "x": 374.1537433110699,
+      "y": 151.67797756119737,
+      "size": 12.0,
+      "state": "visible",
+      "front": 74,
+      "depth": -3.527287459202031
+     },
+     {
+      "atom": 85,
+      "symbol": "P",
+      "x": 283.5126029026086,
+      "y": 146.2509651338885,
+      "size": 12.0,
+      "state": "visible",
+      "front": 85,
+      "depth": -3.4868999555469027
+     },
+     {
+      "atom": 47,
+      "symbol": "P",
+      "x": 398.194017560696,
+      "y": 191.52512749371638,
+      "size": 12.0,
+      "state": "visible",
+      "front": 47,
+      "depth": -3.2695736124992867
+     },
+     {
+      "atom": 40,
+      "symbol": "P",
+      "x": 307.00146971966444,
+      "y": 186.10330465774487,
+      "size": 12.0,
+      "state": "visible",
+      "front": 40,
+      "depth": -3.2291861088441585
+     },
+     {
+      "atom": 83,
+      "symbol": "P",
+      "x": 240.94468959434602,
+      "y": 115.82317024904859,
+      "size": 12.0,
+      "state": "visible",
+      "front": 83,
+      "depth": -3.182982997678431
+     },
+     {
+      "atom": 79,
+      "symbol": "P",
+      "x": 407.26213459624137,
+      "y": 124.62751930381805,
+      "size": 12.0,
+      "state": "ball",
+      "front": 90,
+      "depth": -2.9513091466121293
+     },
+     {
+      "atom": 72,
+      "symbol": "P",
+      "x": 315.35821492913664,
+      "y": 119.09579255872816,
+      "size": 12.0,
+      "state": "visible",
+      "front": 72,
+      "depth": -2.910921642957
+     },
+     {
+      "atom": 38,
+      "symbol": "P",
+      "x": 313.7041213980735,
+      "y": 212.842560532078,
+      "size": 12.0,
+      "state": "visible",
+      "front": 38,
+      "depth": -2.877378714948638
+     },
+     {
+      "atom": 45,
+      "symbol": "P",
+      "x": 389.18161671797066,
+      "y": 216.8004318356613,
+      "size": 12.0,
+      "state": "visible",
+      "front": 45,
+      "depth": -2.605317360227207
+     },
+     {
+      "atom": 70,
+      "symbol": "P",
+      "x": 322.18791056479887,
+      "y": 145.45782211903725,
+      "size": 12.0,
+      "state": "visible",
+      "front": 70,
+      "depth": -2.5591142490614796
+     },
+     {
+      "atom": 81,
+      "symbol": "P",
+      "x": 229.29431653199123,
+      "y": 139.8927997781557,
+      "size": 12.0,
+      "state": "visible",
+      "front": 81,
+      "depth": -2.518726745406351
+     },
+     {
+      "atom": 43,
+      "symbol": "P",
+      "x": 346.4772810323492,
+      "y": 186.2369478149572,
+      "size": 12.0,
+      "state": "visible",
+      "front": 43,
+      "depth": -2.301400402358735
+     },
+     {
+      "atom": 77,
+      "symbol": "P",
+      "x": 398.329289804588,
+      "y": 148.98521051558717,
+      "size": 12.0,
+      "state": "visible",
+      "front": 77,
+      "depth": -2.287052894340049
+     },
+     {
+      "atom": 36,
+      "symbol": "P",
+      "x": 253.00441774641467,
+      "y": 180.67729414054742,
+      "size": 12.0,
+      "state": "visible",
+      "front": 36,
+      "depth": -2.2610128987036067
+     },
+     {
+      "atom": 32,
+      "symbol": "P",
+      "x": 423.28437307504527,
+      "y": 190.0689721569005,
+      "size": 12.0,
+      "state": "rod",
+      "front": 37,
+      "depth": -2.029339047637305
+     },
+     {
+      "atom": 75,
+      "symbol": "P",
+      "x": 355.3502564593822,
+      "y": 117.65088906299967,
+      "size": 12.0,
+      "state": "visible",
+      "front": 75,
+      "depth": -1.9831359364715775
+     },
+     {
+      "atom": 68,
+      "symbol": "P",
+      "x": 261.12984392394003,
+      "y": 111.9757748528283,
+      "size": 12.0,
+      "state": "visible",
+      "front": 68,
+      "depth": -1.9427484328164484
+     },
+     {
+      "atom": 34,
+      "symbol": "P",
+      "x": 259.3886780079897,
+      "y": 208.02698151758426,
+      "size": 12.0,
+      "state": "visible",
+      "front": 34,
+      "depth": -1.9092055048080856
+     },
+     {
+      "atom": 64,
+      "symbol": "P",
+      "x": 432.844551896524,
+      "y": 121.03669957717884,
+      "size": 12.0,
+      "state": "visible",
+      "front": 64,
+      "depth": -1.7110745817501471
+     },
+     {
+      "atom": 30,
+      "symbol": "P",
+      "x": 431.24055135899914,
+      "y": 217.6655237335035,
+      "size": 12.0,
+      "state": "visible",
+      "front": 30,
+      "depth": -1.6775316537417841
+     },
+     {
+      "atom": 41,
+      "symbol": "P",
+      "x": 336.360595013654,
+      "y": 212.0494962173807,
+      "size": 12.0,
+      "state": "visible",
+      "front": 41,
+      "depth": -1.6371441500866548
+     },
+     {
+      "atom": 66,
+      "symbol": "P",
+      "x": 267.6396156668935,
+      "y": 138.92855364706978,
+      "size": 12.0,
+      "state": "visible",
+      "front": 66,
+      "depth": -1.5909410389209273
+     },
+     {
+      "atom": 62,
+      "symbol": "P",
+      "x": 440.9529405929445,
+      "y": 148.23299276818543,
+      "size": 12.0,
+      "state": "visible",
+      "front": 62,
+      "depth": -1.359267187854626
+     },
+     {
+      "atom": 39,
+      "symbol": "P",
+      "x": 292.1733493170108,
+      "y": 180.6842202561257,
+      "size": 12.0,
+      "state": "visible",
+      "front": 39,
+      "depth": -1.3332271922181829
+     },
+     {
+      "atom": 73,
+      "symbol": "P",
+      "x": 345.3026837093255,
+      "y": 142.4982957812673,
+      "size": 12.0,
+      "state": "visible",
+      "front": 73,
+      "depth": -1.318879684199497
+     },
+     {
+      "atom": 28,
+      "symbol": "P",
+      "x": 370.5308326659331,
+      "y": 184.5734686746434,
+      "size": 12.0,
+      "state": "visible",
+      "front": 28,
+      "depth": -1.0611658374967528
+     },
+     {
+      "atom": 71,
+      "symbol": "P",
+      "x": 300.81989044798013,
+      "y": 110.32235050473243,
+      "size": 12.0,
+      "state": "rod",
+      "front": 64,
+      "depth": -1.0149627263310252
+     },
+     {
+      "atom": 60,
+      "symbol": "P",
+      "x": 379.8933618117899,
+      "y": 113.741853689158,
+      "size": 12.0,
+      "state": "visible",
+      "front": 60,
+      "depth": -0.7429013716095951
+     },
+     {
+      "atom": 26,
+      "symbol": "P",
+      "x": 378.20194399645135,
+      "y": 212.8208371771584,
+      "size": 12.0,
+      "state": "visible",
+      "front": 26,
+      "depth": -0.7093584436012319
+     },
+     {
+      "atom": 37,
+      "symbol": "P",
+      "x": 280.8509953130846,
+      "y": 207.05673905622223,
+      "size": 12.0,
+      "state": "visible",
+      "front": 37,
+      "depth": -0.668970939946103
+     },
+     {
+      "atom": 58,
+      "symbol": "P",
+      "x": 387.7163420894255,
+      "y": 141.5674247861224,
+      "size": 12.0,
+      "state": "visible",
+      "front": 58,
+      "depth": -0.39109397771407406
+     },
+     {
+      "atom": 35,
+      "symbol": "P",
+      "x": 235.08310017406882,
+      "y": 174.84658401611424,
+      "size": 12.0,
+      "state": "rod",
+      "front": 17,
+      "depth": -0.36505398207763107
+     },
+     {
+      "atom": 69,
+      "symbol": "P",
+      "x": 289.5542645697436,
+      "y": 135.67841293072405,
+      "size": 12.0,
+      "state": "visible",
+      "front": 69,
+      "depth": -0.3507064740589452
+     },
+     {
+      "atom": 31,
+      "symbol": "P",
+      "x": 413.85997704425796,
+      "y": 184.6769940815651,
+      "size": 12.0,
+      "state": "visible",
+      "front": 31,
+      "depth": -0.13338013101133
+     },
+     {
+      "atom": 24,
+      "symbol": "P",
+      "x": 315.05086976708554,
+      "y": 178.79394512150105,
+      "size": 12.0,
+      "state": "visible",
+      "front": 24,
+      "depth": -0.09299262735620088
+     },
+     {
+      "atom": 67,
+      "symbol": "P",
+      "x": 243.4677918439218,
+      "y": 102.61458881596066,
+      "size": 12.0,
+      "state": "visible",
+      "front": 67,
+      "depth": -0.04678951619047342
+     },
+     {
+      "atom": 63,
+      "symbol": "P",
+      "x": 423.82690156457227,
+      "y": 112.07914384170856,
+      "size": 12.0,
+      "state": "visible",
+      "front": 63,
+      "depth": 0.18488433487582762
+     },
+     {
+      "atom": 56,
+      "symbol": "P",
+      "x": 324.1820882490768,
+      "y": 106.06676358797205,
+      "size": 12.0,
+      "state": "visible",
+      "front": 56,
+      "depth": 0.22527183853095686
+     },
+     {
+      "atom": 22,
+      "symbol": "P",
+      "x": 322.3961979339373,
+      "y": 207.7233928595163,
+      "size": 12.0,
+      "state": "visible",
+      "front": 22,
+      "depth": 0.2588147665393198
+     },
+     {
+      "atom": 33,
+      "symbol": "P",
+      "x": 222.44218502765585,
+      "y": 201.8032152080881,
+      "size": 12.0,
+      "state": "ball",
+      "front": 17,
+      "depth": 0.2992022701944487
+     },
+     {
+      "atom": 29,
+      "symbol": "P",
+      "x": 404.3628527159842,
+      "y": 211.98037320349152,
+      "size": 12.0,
+      "state": "visible",
+      "front": 29,
+      "depth": 0.5308761212607501
+     },
+     {
+      "atom": 54,
+      "symbol": "P",
+      "x": 331.67825192839007,
+      "y": 134.55109184876034,
+      "size": 12.0,
+      "state": "visible",
+      "front": 54,
+      "depth": 0.5770792324264777
+     },
+     {
+      "atom": 65,
+      "symbol": "P",
+      "x": 230.86894966240772,
+      "y": 128.49925020481444,
+      "size": 12.0,
+      "state": "visible",
+      "front": 65,
+      "depth": 0.6174667360816065
+     },
+     {
+      "atom": 27,
+      "symbol": "P",
+      "x": 358.1193745418529,
+      "y": 178.75346029318715,
+      "size": 12.0,
+      "state": "visible",
+      "front": 27,
+      "depth": 0.8347930791292217
+     },
+     {
+      "atom": 61,
+      "symbol": "P",
+      "x": 414.42828704605733,
+      "y": 138.3001214183847,
+      "size": 12.0,
+      "state": "visible",
+      "front": 61,
+      "depth": 0.849140587147908
+     },
+     {
+      "atom": 20,
+      "symbol": "P",
+      "x": 256.6275161362256,
+      "y": 172.7077992280954,
+      "size": 12.0,
+      "state": "visible",
+      "front": 20,
+      "depth": 0.8751805827843508
+     },
+     {
+      "atom": 16,
+      "symbol": "P",
+      "x": 441.65579452087104,
+      "y": 182.86072482052307,
+      "size": 12.0,
+      "state": "rod",
+      "front": 15,
+      "depth": 1.106854433850652
+     },
+     {
+      "atom": 59,
+      "symbol": "P",
+      "x": 367.8629287044924,
+      "y": 104.16301135759733,
+      "size": 12.0,
+      "state": "visible",
+      "front": 59,
+      "depth": 1.1530575450163794
+     },
+     {
+      "atom": 52,
+      "symbol": "P",
+      "x": 265.4891520585178,
+      "y": 97.98090331664633,
+      "size": 12.0,
+      "state": "visible",
+      "front": 52,
+      "depth": 1.1934450486715087
+     },
+     {
+      "atom": 18,
+      "symbol": "P",
+      "x": 263.6009614838156,
+      "y": 202.35288058984136,
+      "size": 12.0,
+      "state": "visible",
+      "front": 18,
+      "depth": 1.226987976679872
+     },
+     {
+      "atom": 96,
+      "symbol": "P",
+      "x": 452.2126711427048,
+      "y": 107.74212826897265,
+      "size": 12.0,
+      "state": "visible",
+      "front": 96,
+      "depth": 1.4251188997378095
+     },
+     {
+      "atom": 14,
+      "symbol": "P",
+      "x": 450.4866929245318,
+      "y": 212.7964911265015,
+      "size": 12.0,
+      "state": "visible",
+      "front": 14,
+      "depth": 1.4586618277461731
+     },
+     {
+      "atom": 25,
+      "symbol": "P",
+      "x": 347.3338381585719,
+      "y": 206.68401942812682,
+      "size": 12.0,
+      "state": "visible",
+      "front": 25,
+      "depth": 1.4990493314013023
+     },
+     {
+      "atom": 50,
+      "symbol": "P",
+      "x": 272.61155832034825,
+      "y": 127.15555808463253,
+      "size": 12.0,
+      "state": "visible",
+      "front": 50,
+      "depth": 1.5452524425670298
+     },
+     {
+      "atom": 94,
+      "symbol": "P",
+      "x": 461.2268616969884,
+      "y": 137.20313400777573,
+      "size": 12.0,
+      "state": "visible",
+      "front": 94,
+      "depth": 1.7769262936333305
+     },
+     {
+      "atom": 23,
+      "symbol": "P",
+      "x": 299.3444201648202,
+      "y": 172.5074670219859,
+      "size": 12.0,
+      "state": "visible",
+      "front": 23,
+      "depth": 1.802966289269774
+     },
+     {
+      "atom": 57,
+      "symbol": "P",
+      "x": 357.16287885326125,
+      "y": 130.950084014293,
+      "size": 12.0,
+      "state": "visible",
+      "front": 57,
+      "depth": 1.81731379728846
+     },
+     {
+      "atom": 12,
+      "symbol": "P",
+      "x": 384.71909454669,
+      "y": 176.67924591591787,
+      "size": 12.0,
+      "state": "visible",
+      "front": 12,
+      "depth": 2.0750276439912043
+     },
+     {
+      "atom": 55,
+      "symbol": "P",
+      "x": 308.8249397432364,
+      "y": 95.81205772924673,
+      "size": 12.0,
+      "state": "visible",
+      "front": 55,
+      "depth": 2.1212307551569314
+     },
+     {
+      "atom": 92,
+      "symbol": "P",
+      "x": 395.05012708435254,
+      "y": 99.4252864402828,
+      "size": 12.0,
+      "state": "visible",
+      "front": 92,
+      "depth": 2.3932921098783617
+     },
+     {
+      "atom": 10,
+      "symbol": "P",
+      "x": 393.22146500503555,
+      "y": 207.3821360093389,
+      "size": 12.0,
+      "state": "visible",
+      "front": 10,
+      "depth": 2.4268350378867254
+     },
+     {
+      "atom": 21,
+      "symbol": "P",
+      "x": 287.1412566793612,
+      "y": 201.09386135437262,
+      "size": 12.0,
+      "state": "visible",
+      "front": 21,
+      "depth": 2.467222541541854
+     },
+     {
+      "atom": 90,
+      "symbol": "P",
+      "x": 403.735600430615,
+      "y": 129.62549835129838,
+      "size": 12.0,
+      "state": "visible",
+      "front": 90,
+      "depth": 2.745099503773883
+     },
+     {
+      "atom": 19,
+      "symbol": "P",
+      "x": 237.2804096677172,
+      "y": 165.911946939368,
+      "size": 12.0,
+      "state": "rod",
+      "front": 1,
+      "depth": 2.771139499410326
+     },
+     {
+      "atom": 53,
+      "symbol": "P",
+      "x": 296.6915596906874,
+      "y": 123.18856669089779,
+      "size": 12.0,
+      "state": "visible",
+      "front": 53,
+      "depth": 2.785487007429012
+     },
+     {
+      "atom": 15,
+      "symbol": "P",
+      "x": 432.38486505195374,
+      "y": 176.57912400504824,
+      "size": 12.0,
+      "state": "visible",
+      "front": 15,
+      "depth": 3.0028133504766266
+     },
+     {
+      "atom": 8,
+      "symbol": "P",
+      "x": 324.5709574232887,
+      "y": 170.14910909822018,
+      "size": 12.0,
+      "state": "visible",
+      "front": 8,
+      "depth": 3.043200854131756
+     },
+     {
+      "atom": 51,
+      "symbol": "P",
+      "x": 246.45250563547637,
+      "y": 86.98944513546274,
+      "size": 12.0,
+      "state": "visible",
+      "front": 51,
+      "depth": 3.0894039652974836
+     },
+     {
+      "atom": 88,
+      "symbol": "P",
+      "x": 334.63323740698826,
+      "y": 90.63495487779832,
+      "size": 12.0,
+      "state": "visible",
+      "front": 88,
+      "depth": 3.3614653200189135
+     },
+     {
+      "atom": 6,
+      "symbol": "P",
+      "x": 332.6928271147752,
+      "y": 201.65922959295776,
+      "size": 12.0,
+      "state": "visible",
+      "front": 6,
+      "depth": 3.3950082480272767
+     },
+     {
+      "atom": 17,
+      "symbol": "P",
+      "x": 223.51436015971453,
+      "y": 195.18475427595178,
+      "size": 12.0,
+      "state": "visible",
+      "front": 17,
+      "depth": 3.435395751682406
+     },
+     {
+      "atom": 13,
+      "symbol": "P",
+      "x": 422.36915673824075,
+      "y": 206.26335245845416,
+      "size": 12.0,
+      "state": "visible",
+      "front": 13,
+      "depth": 3.667069602748707
+     },
+     {
+      "atom": 86,
+      "symbol": "P",
+      "x": 342.93706995106317,
+      "y": 121.61194807817631,
+      "size": 12.0,
+      "state": "visible",
+      "front": 86,
+      "depth": 3.713272713914434
+     },
+     {
+      "atom": 49,
+      "symbol": "P",
+      "x": 232.73736012976764,
+      "y": 114.98002031436747,
+      "size": 12.0,
+      "state": "visible",
+      "front": 49,
+      "depth": 3.7536602175695637
+     },
+     {
+      "atom": 11,
+      "symbol": "P",
+      "x": 371.9476509424567,
+      "y": 169.86470383310288,
+      "size": 12.0,
+      "state": "visible",
+      "front": 11,
+      "depth": 3.9709865606171784
+     },
+     {
+      "atom": 4,
+      "symbol": "P",
+      "x": 260.9317930827922,
+      "y": 163.23995995441888,
+      "size": 12.0,
+      "state": "visible",
+      "front": 4,
+      "depth": 4.0113740642723075
+     },
+     {
+      "atom": 84,
+      "symbol": "P",
+      "x": 270.67594751595016,
+      "y": 81.3295141809596,
+      "size": 12.0,
+      "state": "visible",
+      "front": 84,
+      "depth": 4.329638530159465
+     },
+     {
+      "atom": 2,
+      "symbol": "P",
+      "x": 268.6136364284645,
+      "y": 195.60062288516983,
+      "size": 12.0,
+      "state": "visible",
+      "front": 2,
+      "depth": 4.363181458167829
+     },
+     {
+      "atom": 9,
+      "symbol": "P",
+      "x": 360.40947495469044,
+      "y": 200.29055627345497,
+      "size": 12.0,
+      "state": "visible",
+      "front": 9,
+      "depth": 4.635242812889259
+     },
+     {
+      "atom": 82,
+      "symbol": "P",
+      "x": 278.537435339943,
+      "y": 113.12375427716874,
+      "size": 12.0,
+      "state": "visible",
+      "front": 82,
+      "depth": 4.681445924054986
+     },
+     {
+      "atom": 7,
+      "symbol": "P",
+      "x": 307.9022901143047,
+      "y": 162.74942777347243,
+      "size": 12.0,
+      "state": "visible",
+      "front": 7,
+      "depth": 4.939159770757731
+     },
+     {
+      "atom": 5,
+      "symbol": "P",
+      "x": 294.6734133120752,
+      "y": 193.95372420954135,
+      "size": 12.0,
+      "state": "visible",
+      "front": 5,
+      "depth": 5.603416023029811
+     },
+     {
+      "atom": 3,
+      "symbol": "P",
+      "x": 239.91572716802307,
+      "y": 155.19629422167267,
+      "size": 12.0,
+      "state": "visible",
+      "front": 3,
+      "depth": 5.907332980898282
+     },
+     {
+      "atom": 1,
+      "symbol": "P",
+      "x": 224.8048699957121,
+      "y": 187.21852872501228,
+      "size": 12.0,
+      "state": "visible",
+      "front": 1,
+      "depth": 6.5715892331703625
+     }
+    ],
+    "afterClear": 0,
+    "masks": {
+     "visible": "eNrtWrGO3EYMHWEAqRH2WgUIsL+gxRXxVfsrCgRcGwNuUhh7uirNfoA7f0rGjdLcR2x19aZTAGEvHHJGGq0vRURuZb7ibBdHS+Tj4xuOjFEoFAqFQqFQKBQKhUKhUCgUCoVCofiB0W1vEHTM5GM25Q0etL1BzMoKB3R3xolX6WLMRjpmnZtanJ8704mz6ThHHKVinor5r3dSQe0NqFrdgKou+Wt1A4W63EChPkqGCwolSVViEZRdUvjaq7J/lhK8RKGSTlhPKGTRRpD+Q2YOKFKC9IeXxnCx7EADx65Wv2SRp8FBQJnLtDit4Ss1KHPEU8gmn/7jFauqif7D6tjNFasuaf34yvzqf3xM68dX5rNNWEX1W499qBeGK6c8dw+cbrL4iAtt8kwdWT3f7ZN6nWxgarM2oH/EPh32IReeWmtbv9tDzxcLMzoxdfXkO/6TwZRrv9M/zthrXiqoztw18OaPV0xdMT56qIab2nGw3zF1BZXuLVQjj+0Ib75g6joqPW+j1PfhRxm99GrkZdqO27qIzGSUqZ7I7dtxeN6KdLyNxskPpKp8R7EZxsk/cd+856UZRzt44tracyZkoPdeOCpMwXTA5boSIHsVNS++NMPrnoNq0AyCN46a4hgjeR/ITsbpzZj7+D8xD0vT0a7OD771uz3/MO+LkxEvz38JUKldqMbxeZfz1waDTQ3E6e6445tRlyUGYsiKZjP9TwxxSlm1rXDQnb/xElovWOWQ7d02NxKIrEK2H3eGrc7AJmLVjpIB/xg56oyZhGNimy607oM0rVRnzGQTpvJpPpi0HHXGTLZBNgKJ3uLh5iVb358VTWUoO54/hiK4krXnu0/JiQny66O4D/Fws5L9mMnNcsD1kbkr1dkl3If4kamkVY7Rn12GwwhygC3v2VAK9CeSsw/e9meZPQESAF66IkOOoQeJ5QPYnMBUFDzHnfRI8zHqHxG0Z8bEhwqifwjhaq7s4e9b7B2gfu3/7H7iHuuJ5U9EfXI63IVm8PKYV6B+uTxB//9wd1eHGqB+w+n463d8DX7PMv1YahRQ+yuqleUyPs2ro1qxzNOXRNLxmfNYKybjF+sSqlXJZvzVaotrnqat1XZRK5Z5gsrQwWM6LFOtmAcbasd5HV6+n5MVw34WuGaRExbza9lrq/s5BWIY2HuB/xj2kEcyNSeZJORB4J7S/ZuE1kdhFrq5GYOdI5LK3NyQQX6KJH0Uefl4bUFqfBZ5+bi2C2dQkZsbSuFrJGlJuso0OZfwzk2g6oW7dDJhCwh+FJ/sc7Q3PJMT13aRVeTGeUsnMsy/BY1qowDyNgVjyF9kFVGWd20VDTNOZ38JVHBNTjTMu8CfQ7Q3vDbFB4RjIRXc7B0Kq+PR/g7zd6aCZ8PVhSDHMHdfMx+/5Dt7T6VgmJE+FwlnD2evYOwiATAci/SJ67pfOPuMSaVkikZnf2Ir6DxFT8WhQZ5ySJ/QhghwLqw/MbFIv5koQATA8jC34ZNZHMNe4JixhYleHiJHCuCfDe9DnT5GjhTY800J9Uw/U6DiCxPVw68EtwmpeMJEUu8jb1JS8Vx4EyKffnnn9LQWNkR+y8IoEvjkBesxXVs8CSwxZp6SHvs7/51MTM+m1+ihjkLf0cALk1nsZT5LCWz6Ex/vXAyZlWGAezMDztA/rF/ek8XlMuBi3O9Y+NIv72ntwGVAXZCeVG0IBZXiMqB7oFjeiz9E1XthMuCYhWuLbkvbok9DxmUA/L5frw5/2/FXrNHwbesbl3UeIV/vvmZNaX2NHCS4Yu6IKtKTvjRthbnI69wxp1MQ4vrRfME7sbKei8XvKGogqNFo2DuiaSznvjGhRg3Ou4GvKSdykBdfI+ul1QnoCX02VedQowqbQECkq5DXUKNe8Ltc4NDoPUpdiIX0jdX4qSK6L6KPfHrRfRF95FPnjfgGCnpA+rvx23yHfzI3gL1BzMooFAqFQqFQKBQKhUKhUCgUCoVCoVAoFAqFQrEO/wI/ipU9",
+     "rod": "eNrt2bGNwkAQBdBFSJAgXWokioCMjFaQKIEUgQugKEdXx5XgkIAA8kv3AyveK2C09uyMvTulAAAAAAAAAADA+4zT+jH7XWCh10n9mPtFYKGHQMxbIEtD4IWWWSDmWpXWdQrE/Js3UkpdopQSfeTcSCn1iT6yUKUAAPBC98Qh8eebD4krh8TPPyTeAjGHxLb/TWQ+cH3XLxtpTvtEFw30kdK9tBuMgYu9fhNYaDMDgksg5rZ+3qdD/bzvAgOCZvJ+THyuAg9fP+/PxlQ/7+O8/o/KdzemxNi2K01s0MzkEgAAAAAAAAAAAP57ACilICE=",
+     "ball": "eNrt2cEJwjAYhuGIUC9irz0UXEEncBWhe5QM0KEcxRE6QA9u4KkfGHmeAV4CSRv4UwoAAAAAAAAAAADwxRxorqf9m/UeWOhy2L/5vAQW+gg0h0DzlTii3RaIvvtAdEps0zGwTWMjf5JboFkDH305u0kAAAAA4I/VayC6JR4oErPKZibfibF/F2g2M/kGAAAAAAAAAAD4ER+mfgzL"
+    },
+    "stats": {
+     "visibleLabels": 86,
+     "byRod": 7,
+     "bySphere": 3,
+     "visiblePixels": 3207,
+     "observedPixels": 3207,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 253,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 99,
+     "sphereLeaks": 0
+    }
+   }
+  },
+  {
+   "id": "lab/mol/glucoseA",
+   "turn": 1,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    -62,
+    38
+   ],
+   "file": "gpu-glucoseA-occlusion-1.png",
+   "sha256": "f958fcb3bcbd2f7831a3f8f686e67f0a4e695555ee348a841451d2fbdf854573",
+   "projection": "orthographic",
+   "geometry": {
+    "atom": 8,
+    "rod": 2,
+    "nearestSphere": 8,
+    "rodDistance": 118.4854636,
+    "sphereDistance": 120.71282378,
+    "covered": [
+     371.732623,
+     179.939916
+    ],
+    "exposed": [
+     376.642882,
+     168.085502
+    ]
+   },
+   "covered": {
+    "point": [
+     400.716998,
+     315.83054100000004
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     405.627257,
+     303.976127
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 8
+   },
+   "pass": true,
+   "symbols": {
+    "file": "gpu-glucoseA-occlusion-1-symbols.png",
+    "sha256": "5217692397c5874db48cbc4687277d1e173d044f7768ba7cfbcd0ec2bbfdc60c",
+    "id": "lab/mol/glucoseA",
+    "step": 1,
+    "size": [
+     675,
+     317
+    ],
+    "cfg": [
+     -62,
+     38,
+     false
+    ],
+    "labels": [
+     {
+      "atom": 21,
+      "symbol": "H",
+      "x": 356.91871284445654,
+      "y": 188.6959544933576,
+      "size": 12.0,
+      "state": "ball",
+      "front": 8,
+      "depth": -3.0819186403076357
+     },
+     {
+      "atom": 20,
+      "symbol": "H",
+      "x": 296.2533678479971,
+      "y": 148.55517852216454,
+      "size": 12.0,
+      "state": "visible",
+      "front": 20,
+      "depth": -2.569388437436735
+     },
+     {
+      "atom": 3,
+      "symbol": "O",
+      "x": 368.3387214721225,
+      "y": 209.854246723769,
+      "size": 12.653647442745713,
+      "state": "visible",
+      "front": 3,
+      "depth": -2.3571191321661127
+     },
+     {
+      "atom": 2,
+      "symbol": "O",
+      "x": 300.81970554422026,
+      "y": 130.57565799907044,
+      "size": 12.653647442745713,
+      "state": "visible",
+      "front": 2,
+      "depth": -1.735816397628239
+     },
+     {
+      "atom": 14,
+      "symbol": "H",
+      "x": 394.1424204279966,
+      "y": 147.47949310981807,
+      "size": 12.0,
+      "state": "visible",
+      "front": 14,
+      "depth": -1.4516158268140578
+     },
+     {
+      "atom": 8,
+      "symbol": "C",
+      "x": 371.73262319307577,
+      "y": 179.93991628593233,
+      "size": 13.871486750615606,
+      "state": "rod",
+      "front": 2,
+      "depth": -1.1798237811485537
+     },
+     {
+      "atom": 13,
+      "symbol": "H",
+      "x": 294.84050459921696,
+      "y": 197.47878424664506,
+      "size": 12.0,
+      "state": "visible",
+      "front": 13,
+      "depth": -0.7795048516051954
+     },
+     {
+      "atom": 7,
+      "symbol": "C",
+      "x": 319.1752813489013,
+      "y": 164.7855131945763,
+      "size": 13.871486750615606,
+      "state": "visible",
+      "front": 7,
+      "depth": -0.766661992895567
+     },
+     {
+      "atom": 22,
+      "symbol": "H",
+      "x": 463.79819753556876,
+      "y": 186.01508143488317,
+      "size": 12.0,
+      "state": "visible",
+      "front": 22,
+      "depth": -0.4411779247735611
+     },
+     {
+      "atom": 4,
+      "symbol": "O",
+      "x": 447.33061350554414,
+      "y": 218.11687173707008,
+      "size": 12.653647442745713,
+      "state": "visible",
+      "front": 4,
+      "depth": -0.4078611469665172
+     },
+     {
+      "atom": 10,
+      "symbol": "C",
+      "x": 396.6328695695332,
+      "y": 209.9920858655471,
+      "size": 13.871486750615606,
+      "state": "ball",
+      "front": 17,
+      "depth": -0.07163643072042575
+     },
+     {
+      "atom": 16,
+      "symbol": "H",
+      "x": 378.73936962371585,
+      "y": 246.5102206719157,
+      "size": 12.0,
+      "state": "visible",
+      "front": 16,
+      "depth": -0.013228795115064392
+     },
+     {
+      "atom": 19,
+      "symbol": "H",
+      "x": 246.46257655289963,
+      "y": 105.34460646769347,
+      "size": 12.0,
+      "state": "visible",
+      "front": 19,
+      "depth": 0.4676073922413181
+     },
+     {
+      "atom": 23,
+      "symbol": "H",
+      "x": 424.0400019727519,
+      "y": 124.70898630147488,
+      "size": 12.0,
+      "state": "visible",
+      "front": 23,
+      "depth": 0.505751621562826
+     },
+     {
+      "atom": 15,
+      "symbol": "H",
+      "x": 338.7918351542019,
+      "y": 105.50955739928196,
+      "size": 12.0,
+      "state": "visible",
+      "front": 15,
+      "depth": 0.6173888770988382
+     },
+     {
+      "atom": 9,
+      "symbol": "C",
+      "x": 318.86698406002847,
+      "y": 141.07490161063328,
+      "size": 13.871486750615606,
+      "state": "visible",
+      "front": 9,
+      "depth": 0.6288609618674175
+     },
+     {
+      "atom": 12,
+      "symbol": "C",
+      "x": 266.2488648177183,
+      "y": 131.01582237404725,
+      "size": 13.871486750615606,
+      "state": "visible",
+      "front": 12,
+      "depth": 1.1265548533693177
+     },
+     {
+      "atom": 18,
+      "symbol": "H",
+      "x": 244.72957931659096,
+      "y": 165.37846837213363,
+      "size": 12.0,
+      "state": "visible",
+      "front": 18,
+      "depth": 1.209661214965843
+     },
+     {
+      "atom": 11,
+      "symbol": "C",
+      "x": 392.66022187643335,
+      "y": 183.96878524773325,
+      "size": 13.871486750615606,
+      "state": "visible",
+      "front": 11,
+      "depth": 1.2836300688625815
+     },
+     {
+      "atom": 5,
+      "symbol": "O",
+      "x": 423.5809335285211,
+      "y": 141.09054568485013,
+      "size": 12.653647442745713,
+      "state": "visible",
+      "front": 5,
+      "depth": 1.370430995140081
+     },
+     {
+      "atom": 1,
+      "symbol": "O",
+      "x": 341.97949414348284,
+      "y": 173.08853505223362,
+      "size": 12.653647442745713,
+      "state": "visible",
+      "front": 1,
+      "depth": 1.5882074382096476
+     },
+     {
+      "atom": 17,
+      "symbol": "H",
+      "x": 406.0950378209003,
+      "y": 209.2381138761995,
+      "size": 12.0,
+      "state": "visible",
+      "front": 17,
+      "depth": 2.0612728410176784
+     },
+     {
+      "atom": 6,
+      "symbol": "O",
+      "x": 269.5344640359537,
+      "y": 109.64903192804019,
+      "size": 12.653647442745713,
+      "state": "visible",
+      "front": 6,
+      "depth": 2.409597115477633
+     },
+     {
+      "atom": 24,
+      "symbol": "H",
+      "x": 286.97449700415933,
+      "y": 132.95817592500623,
+      "size": 12.0,
+      "state": "visible",
+      "front": 24,
+      "depth": 2.984944979350534
+     }
+    ],
+    "afterClear": 0,
+    "masks": {
+     "visible": "eNrtmT1Ow0AQhdcEORQrktIFUsQNTJciUopcJBEX4ACRYoSUikMZReIcPkJKFyjghMQ/4AKRNxJG31e5GnntNzNvZp0DAAAAAAAAAAAAAAAAAAAA+Hckd9VzdCEK+hyUj+lQFHPuq+e16vSr6nHbF8XMey4/fdypKGYauWxwfPaBKOirSxanj3slihmHzofH55lOovNYLdGCp0CfTlFokKJTg7zPKX1gytogvWJvkF4Lg8O/9fQxs5HBi27O/Xr7tjQRF8HdZxttdMD4zJhj7zZfg5wr0XR/VrXOw+KskVjnxbl3j2KdJ4HbDrxY5zf9ZFE6HZV5Gjnfm4jzZunmkVE6Tgzi5nV3m2l+WiObVCal4cJF6mr8qFjz29JGKrxoDn/dOLzGSlYy3Qiq6HG6e6+X+p1musuCmq4kEr2vtxRRla63pa2oUKUjAzfyqs+j/XTXoivdAuJsN9KygAD4oyyFw1ZZk/qymPHlqT7pnGNyW9lc3bAVVDZXNmwNKpsro9yICe19uRHLxjrHPKxPYmqJFr19a5BN6rFB2pCk43Gbf4oNXrQzGxyLBamFRA3JDP5VOrUU1UwXc/ytGAoHPNkNVr3pCevqg0HrL+te1a+FOwgv1Oqp6MtusFr7NfzelygL0tDgRdcGMZWpaNrlvEHb6EwqWkgUytE2jQ2SSuxJD++o9qRhr8jWldg379dt4lvFw9pafY1x2DWKx6bDglQ9NllItCZWCz/+Fy+AWwurwZCXzg1eNDS4preYcN2qIxIFAABgFP05uYERMbGLFtuS8qJROdvcdkSiAAAAAAAAAAAAANBpPgAXpXAH",
+     "rod": "eNrt00EJwDAQRNFADzVRqI3IaZ3EW41UQgTkEAO5ziHwnoAPy7ClAAAAAAAAAAAAAAAAAACw0APN/w5Ev0DzCjSfxEpHoFkDzfYGoiNwfTu9PgAAAAAAAAAAAABsYQJIdwXR",
+     "ball": "eNrt1rsNwkAQBNA1ICAgcEjmFijAkgMaoRRH1OVSXAgSbuImMLxXwGj2dL8qAAAAAAAAAAAAAAAAAACAqqUPhL4DmY9T+8x5ChT9dO0zX9dA0Wcg837YyRYF/tB8CYR+E1fpuX3mmljRY2L4xFcn8DDXLTD9OgSKjo4+AAAAAAAAAMAP2gCiCwmG"
+    },
+    "stats": {
+     "visibleLabels": 21,
+     "byRod": 1,
+     "bySphere": 2,
+     "visiblePixels": 865,
+     "observedPixels": 829,
+     "binaryMismatch": 36,
+     "rodOnlyPixels": 42,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 77,
+     "sphereLeaks": 0
+    }
+   }
+  }
+ ],
+ "recaptured": {
+  "lab/mol/HNO2": {
+   "files": [
+    "edge-HNO2-0.png",
+    "edge-HNO2-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "19bde1292bb9a920024856b9f3d06ecbc52d88faa8332fcf0377f635fdea27ce",
+    "5a600216226b1d6883bc08b989f1d71601056fdf0f7f8bb7a898ec1236f497cf"
+   ]
+  },
+  "lab/mol/butylcyanoacrylate": {
+   "files": [
+    "edge-butylcyanoacrylate-0.png",
+    "edge-butylcyanoacrylate-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "95db6f44cd9d935fe40c1d5728bcdeaf0f81dd4dc92035d7a76cb6c7dc17b59d",
+    "88f6cf6c8cf458fbb8c12c9b45d6ed8ed7ccfba601bb6e90e701427d51bf4d89"
+   ]
+  },
+  "lab/mol/divinylBenzeneO": {
+   "files": [
+    "edge-divinylBenzeneO-0.png",
+    "edge-divinylBenzeneO-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "7965bc7725f967b95fe76ec857f19db46acdfa211af84b3196ac0863260429d2",
+    "5a302e8006717611712e88d554e3e8d684af49421884bcaa779da92e64dd7472"
+   ]
+  },
+  "lab/mol/maleic": {
+   "files": [
+    "edge-maleic-0.png",
+    "edge-maleic-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "ba4d5619e2653433cc93166e5f8b7f52a745ea12ad929a3438c547a9ef709841",
+    "83193c7bab675684ed0747c7d5bdcb4e352eda1812f8ef8841abcb9f323a1ab2"
+   ]
+  },
+  "lab/mol/palmitic": {
+   "files": [
+    "edge-palmitic-0.png",
+    "edge-palmitic-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "a1190836fd6c10909d592ff94ad0502d699389723b8730ebd9f82f6bb17bbdbf",
+    "3001e89a33f4dd1d33125933ac3ea16d44498dc012efdb3bcffef09714780b24"
+   ]
+  },
+  "lab/mol/pentadieneZ": {
+   "files": [
+    "edge-pentadieneZ-0.png",
+    "edge-pentadieneZ-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "f4b1a21e70908e51205cf0a6b0b0303c3ec5a1cd83783834cd723e71edd2b74c",
+    "a8b6d4ce5e434e37d2a295f0cbe0b42a5bf2ccca6f00077d4f1298dc8cad97a2"
+   ]
+  },
+  "lab/solid/C": {
+   "files": [
+    "edge-C-0.png",
+    "edge-C-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "963fdcd29e1be083b45478e924be5ae624be1a9fdb570cf10fcc36aa42f9877e",
+    "96fa34b55e17747a74c17ce8720fd7a1fc2705c1e27061d89b85e7837f3bb8d4"
+   ]
+  },
+  "lab/solid/CO2-dry": {
+   "files": [
+    "edge-CO2-dry-0.png",
+    "edge-CO2-dry-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "a78e00cc4f58e3023f423efb03072029d2d2f2877af9617d8b0f0022eb8b9d47",
+    "b2b2934de46fb5ad80c0ee8c2a935bee73a27b9879dd409456ee1173d8cdfce1"
+   ]
+  },
+  "lab/solid/CaF2": {
+   "files": [
+    "edge-CaF2-0.png",
+    "edge-CaF2-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "d717e5b7ec118abaa7c4abe2c1cf263d59d2ac2f6b973e40952e7c2175421f1d",
+    "d06a2214cf27f8a20116a2b0c1dab2935ef0828c70b83b5620a5288a474b95e2"
+   ]
+  },
+  "lab/solid/CsCl": {
+   "files": [
+    "edge-CsCl-0.png",
+    "edge-CsCl-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "57b0b979f052b95ca103f4e62950a3aa1f7c0be9370d452bad05fc00701ae9e3",
+    "02839a7add3f2cffc796a080050331c530058461915325432d52c5c712adb9e9"
+   ]
+  },
+  "lab/solid/Fe": {
+   "files": [
+    "edge-Fe-0.png",
+    "edge-Fe-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "f57352993677aa4b27ae3359e6ad036c891cd2d5a9cdeeab8db5c014e60305b6",
+    "8cd0299cca6a41b5354a8f04173a72d4fa2d7c906ac18c89fbffb86805f59d90"
+   ]
+  },
+  "lab/solid/SiC": {
+   "files": [
+    "edge-SiC-0.png",
+    "edge-SiC-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "1895b21d89a0cb635a69085e98bf24826095b3911110fc160a64f12045dd3392",
+    "a6fbb4a1d3466170fc2d5b2dad255347cea6822c0def776c40c07958d7a806ec"
+   ]
+  }
+ },
+ "finished": "2026-12-27T11:33:03+00:00"
+}

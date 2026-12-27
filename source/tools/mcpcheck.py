@@ -11,6 +11,10 @@ from mcp.client.stdio import stdio_client
 base=Path(__file__).resolve().parents[1]
 app=base/'dist'
 wine='--wine' in sys.argv
+exe=app/'chemview.exe' if wine else base/'work/chemview'
+if '--release' in sys.argv:
+ from tools.session import release_binary
+ exe=release_binary(sys.argv[sys.argv.index('--release')+1],wine=wine)
 def setup(root):
  for name in ['data','pages','previews','books']:
   shutil.copytree(app/name,root/name,copy_function=os.link)
@@ -54,10 +58,10 @@ def setup(root):
  (root/'教案'/'隐藏.exe').write_text('hidden')
  if not wine:
   (root/'教案'/'外部.txt').symlink_to(root/'index.html')
- else:shutil.copyfile(app/'chemview.exe',root/'chemview.exe')
+ else:shutil.copyfile(exe,root/'chemview.exe')
 async def test(root):
  setup(root)
- cmd=StdioServerParameters(command=shutil.which('wine64') if wine else str(base/'work/chemview'),args=[str(root/'chemview.exe'),'mcp'] if wine else ['--root',str(root),'mcp'],env=dict(os.environ))
+ cmd=StdioServerParameters(command=shutil.which('wine64') if wine else str(exe),args=[str(root/'chemview.exe'),'mcp'] if wine else ['--root',str(root),'mcp'],env=dict(os.environ))
  async with stdio_client(cmd) as streams:
   async with ClientSession(*streams) as session:
    init=await session.initialize()

@@ -4,10 +4,21 @@ import {parseSource} from './refs'
 import {transferQuery,transferScore} from './reactionSearch'
 import {containsWord} from './lexicon'
 import files from '../work/build/visuals.json'
+import {nativeInspector,meshButtons} from './nativeReview'
+import digests from '../work/build/native-check.json'
 import './stock.css'
 
 const types={png:'配图',svg:'矢量图',glb:'三维模型',mp4:'视频',steps:'分步图',html:'互动网页',json:'结构数据'}
 const data=id=>files[id]||['',[],[]]
+nativeInspector(Object.fromEntries(Object.entries(digests).map(([id,sha256])=>[id,{
+ name:assetById(id).name,sha256,bytes:async()=>{
+  const url=new URL('data/media/'+data(id)[0]+'.glb',location.href)
+  if(url.protocol==='file:')throw new Error('静态浏览时请直接选择已保存的 GLB 文件。')
+  const result=await fetch(url,{mode:'same-origin',redirect:'error'})
+  if(!result.ok)throw new Error('无法打开模型文件。请检查安装文件是否完整。')
+  return new Uint8Array(await result.arrayBuffer())
+ }
+}])))
 export const mediaCount=id=>data(id)[2].length
 export const mediaStepSource=(id,n)=>data(id)[2][Number(n)-1]?.[5]
 export const mediaStepNames=id=>data(id)[2].map(x=>x[0])
@@ -159,9 +170,9 @@ export function labDownloads(type,models){
  const ids=models.map(m=>'lab/'+type+'/'+m.id)
  const video=pair?localFile(ids[0]+'/'+models[1].id,'mp4','保存并排旋转视频 · MP4'):''
  const rows=ids.map((id,i)=>{
-  const controls=localFile(id,'glb','保存 GLB')+(video?'':localFile(id,'mp4','保存 MP4'))
+  const controls=(digests[id]&&location.protocol!=='file:'?meshButtons(id):'')+localFile(id,'glb','保存 GLB')+(video?'':localFile(id,'mp4','保存 MP4'))
   return controls?`<div class="row gapSmall wrap"><b class="flex">${esc(models[i].name)}</b>${controls}</div>`:''
  }).join('')
- return rows?`<section class="labFiles col gapSmall"><h3>用于课件</h3>${rows}${video}
+ return rows?`<section class="labFiles col gapSmall"><div class="row between wrap gapSmall"><h3>用于课件</h3>${meshButtons()}</div>${rows}${video}
    <small>${type==='cloud'?'轨道点云可保存为旋转视频。':'GLB 保存原始三维模型，可用支持三维的 PowerPoint 打开。'}MP4 播放预设旋转。需要测量和触控时，请在素材夹导出互动网页。</small></section>`:''
 }

@@ -16,3 +16,6 @@
 
 .sceneCaution{color:#583b18;background:#fff5e4;font-size:.97rem;padding:.66rem 1rem;line-height:1.65;max-height:25vh;overflow:auto}
 .sceneCaution a{display:inline-block;color:#036c63;min-height:44px;padding:.47rem .28rem;text-decoration:underline;text-underline-offset:.2em}
+
+/* Seen before opening an unbundled reference in another demonstration. */
+button[data-act^="page:"]>.pageLocator{font-weight:600;font-size:.86em;line-height:1.35;flex:none;white-space:nowrap;background:#e3efed;color:#155a56;border-radius:.35em;padding:.14em .38em}

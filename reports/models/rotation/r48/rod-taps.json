@@ -1,0 +1,1162 @@
+{
+ "software": {
+  "scannedFrames": 876,
+  "testedFrames": 29,
+  "testedModels": 27,
+  "pairs": 34,
+  "excludedAtoms": 35,
+  "excluded": [
+   [
+    "lab/mol/C60",
+    0,
+    [
+     27
+    ]
+   ],
+   [
+    "lab/mol/aldolS",
+    1,
+    [
+     9
+    ]
+   ],
+   [
+    "lab/mol/artemether",
+    1,
+    [
+     5
+    ]
+   ],
+   [
+    "lab/mol/benzenesulfonic",
+    1,
+    [
+     11
+    ]
+   ],
+   [
+    "lab/mol/butanone",
+    1,
+    [
+     6
+    ]
+   ],
+   [
+    "lab/mol/cyclopropane",
+    1,
+    [
+     5
+    ]
+   ],
+   [
+    "lab/mol/glutathione",
+    0,
+    [
+     29
+    ]
+   ],
+   [
+    "lab/mol/glutathione",
+    1,
+    [
+     20
+    ]
+   ],
+   [
+    "lab/mol/halothaneS",
+    1,
+    [
+     8
+    ]
+   ],
+   [
+    "lab/mol/hexyne1",
+    1,
+    [
+     9
+    ]
+   ],
+   [
+    "lab/mol/jasmineE",
+    1,
+    [
+     21
+    ]
+   ],
+   [
+    "lab/mol/octylcyanoacrylate",
+    1,
+    [
+     17
+    ]
+   ],
+   [
+    "lab/mol/phenylacetic",
+    1,
+    [
+     14
+    ]
+   ],
+   [
+    "lab/mol/propylacetate",
+    1,
+    [
+     10
+    ]
+   ],
+   [
+    "lab/mol/secButylbenzeneS",
+    1,
+    [
+     13
+    ]
+   ],
+   [
+    "lab/mol/tegdA",
+    1,
+    [
+     31
+    ]
+   ],
+   [
+    "lab/solid/CaF2",
+    1,
+    [
+     6
+    ]
+   ],
+   [
+    "lab/solid/NaCl",
+    1,
+    [
+     11,
+     19,
+     20
+    ]
+   ],
+   [
+    "lab/solid/SiC",
+    1,
+    [
+     13
+    ]
+   ],
+   [
+    "lab/solid/blackP",
+    0,
+    [
+     19,
+     34,
+     35,
+     45,
+     50,
+     51,
+     55,
+     66,
+     67,
+     83
+    ]
+   ],
+   [
+    "lab/solid/blackP",
+    1,
+    [
+     16,
+     19,
+     35,
+     48
+    ]
+   ]
+  ],
+  "records": [
+   {
+    "id": "lab/mol/2chloropropane",
+    "turn": 1,
+    "png": "software-2chloropropane-1.png",
+    "checks": [
+     {
+      "rearAtom": 4,
+      "frontRod": 4,
+      "covered": null,
+      "exposed": 4
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/C60",
+    "turn": 0,
+    "png": "software-C60-0.png",
+    "checks": [
+     {
+      "rearAtom": 58,
+      "frontRod": 40,
+      "covered": null,
+      "exposed": 58
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/C6H12",
+    "turn": 1,
+    "png": "software-C6H12-1.png",
+    "checks": [
+     {
+      "rearAtom": 13,
+      "frontRod": 17,
+      "covered": null,
+      "exposed": 13
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/P4",
+    "turn": 1,
+    "png": "software-P4-1.png",
+    "checks": [
+     {
+      "rearAtom": 4,
+      "frontRod": 2,
+      "covered": null,
+      "exposed": 4
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/aspirin",
+    "turn": 1,
+    "png": "software-aspirin-1.png",
+    "checks": [
+     {
+      "rearAtom": 7,
+      "frontRod": 2,
+      "covered": null,
+      "exposed": 7
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/cyclohexene",
+    "turn": 1,
+    "png": "software-cyclohexene-1.png",
+    "checks": [
+     {
+      "rearAtom": 9,
+      "frontRod": 5,
+      "covered": null,
+      "exposed": 9
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glucoseA",
+    "turn": 1,
+    "png": "software-glucoseA-1.png",
+    "checks": [
+     {
+      "rearAtom": 8,
+      "frontRod": 2,
+      "covered": null,
+      "exposed": 8
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glyceraldehydeR",
+    "turn": 1,
+    "png": "software-glyceraldehydeR-1.png",
+    "checks": [
+     {
+      "rearAtom": 6,
+      "frontRod": 1,
+      "covered": null,
+      "exposed": 6
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glycerol",
+    "turn": 1,
+    "png": "software-glycerol-1.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 3,
+      "covered": null,
+      "exposed": 1
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/isoButanol",
+    "turn": 1,
+    "png": "software-isoButanol-1.png",
+    "checks": [
+     {
+      "rearAtom": 6,
+      "frontRod": 1,
+      "covered": null,
+      "exposed": 6
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/isobutyric",
+    "turn": 1,
+    "png": "software-isobutyric-1.png",
+    "checks": [
+     {
+      "rearAtom": 12,
+      "frontRod": 9,
+      "covered": null,
+      "exposed": 12
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/isooctane",
+    "turn": 1,
+    "png": "software-isooctane-1.png",
+    "checks": [
+     {
+      "rearAtom": 16,
+      "frontRod": 4,
+      "covered": null,
+      "exposed": 16
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/isoprene",
+    "turn": 1,
+    "png": "software-isoprene-1.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 5,
+      "covered": null,
+      "exposed": 1
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/mesoDibromobutane",
+    "turn": 1,
+    "png": "software-mesoDibromobutane-1.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 6,
+      "covered": null,
+      "exposed": 1
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/methylAcetate",
+    "turn": 1,
+    "png": "software-methylAcetate-1.png",
+    "checks": [
+     {
+      "rearAtom": 9,
+      "frontRod": 3,
+      "covered": null,
+      "exposed": 9
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/methylbutanal3",
+    "turn": 1,
+    "png": "software-methylbutanal3-1.png",
+    "checks": [
+     {
+      "rearAtom": 3,
+      "frontRod": 14,
+      "covered": null,
+      "exposed": 3
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/methylpentanoic4",
+    "turn": 1,
+    "png": "software-methylpentanoic4-1.png",
+    "checks": [
+     {
+      "rearAtom": 3,
+      "frontRod": 18,
+      "covered": null,
+      "exposed": 3
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ribose",
+    "turn": 1,
+    "png": "software-ribose-1.png",
+    "checks": [
+     {
+      "rearAtom": 18,
+      "frontRod": 16,
+      "covered": null,
+      "exposed": 18
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/secButylbenzeneS",
+    "turn": 0,
+    "png": "software-secButylbenzeneS-0.png",
+    "checks": [
+     {
+      "rearAtom": 20,
+      "frontRod": 14,
+      "covered": null,
+      "exposed": 20
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/tetramethylpentane2244",
+    "turn": 0,
+    "png": "software-tetramethylpentane2244-0.png",
+    "checks": [
+     {
+      "rearAtom": 23,
+      "frontRod": 26,
+      "covered": null,
+      "exposed": 23
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/vitaminc",
+    "turn": 1,
+    "png": "software-vitaminc-1.png",
+    "checks": [
+     {
+      "rearAtom": 13,
+      "frontRod": 16,
+      "covered": null,
+      "exposed": 13
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/C",
+    "turn": 0,
+    "png": "software-C-0.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 1,
+      "covered": null,
+      "exposed": 1
+     },
+     {
+      "rearAtom": 3,
+      "frontRod": 3,
+      "covered": null,
+      "exposed": 3
+     },
+     {
+      "rearAtom": 8,
+      "frontRod": 9,
+      "covered": null,
+      "exposed": 8
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/C",
+    "turn": 1,
+    "png": "software-C-1.png",
+    "checks": [
+     {
+      "rearAtom": 2,
+      "frontRod": 10,
+      "covered": null,
+      "exposed": 2
+     },
+     {
+      "rearAtom": 6,
+      "frontRod": 15,
+      "covered": null,
+      "exposed": 6
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/CsCl",
+    "turn": 0,
+    "png": "software-CsCl-0.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 2,
+      "covered": null,
+      "exposed": 1
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/Fe",
+    "turn": 0,
+    "png": "software-Fe-0.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 2,
+      "covered": null,
+      "exposed": 1
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/Si",
+    "turn": 1,
+    "png": "software-Si-1.png",
+    "checks": [
+     {
+      "rearAtom": 12,
+      "frontRod": 14,
+      "covered": null,
+      "exposed": 12
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/SiC",
+    "turn": 0,
+    "png": "software-SiC-0.png",
+    "checks": [
+     {
+      "rearAtom": 6,
+      "frontRod": 10,
+      "covered": null,
+      "exposed": 6
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/blackP",
+    "turn": 0,
+    "png": "software-blackP-0.png",
+    "checks": [
+     {
+      "rearAtom": 70,
+      "frontRod": 68,
+      "covered": null,
+      "exposed": 70
+     },
+     {
+      "rearAtom": 81,
+      "frontRod": 61,
+      "covered": null,
+      "exposed": 81
+     },
+     {
+      "rearAtom": 89,
+      "frontRod": 113,
+      "covered": null,
+      "exposed": 89
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/blackP",
+    "turn": 1,
+    "png": "software-blackP-1.png",
+    "checks": [
+     {
+      "rearAtom": 71,
+      "frontRod": 64,
+      "covered": null,
+      "exposed": 71
+     }
+    ]
+   }
+  ],
+  "matchingPairedPositionsAndResults": 34
+ },
+ "gpu": {
+  "scannedFrames": 876,
+  "testedFrames": 29,
+  "testedModels": 27,
+  "pairs": 34,
+  "excludedAtoms": 35,
+  "excluded": [
+   [
+    "lab/mol/C60",
+    0,
+    [
+     27
+    ]
+   ],
+   [
+    "lab/mol/aldolS",
+    1,
+    [
+     9
+    ]
+   ],
+   [
+    "lab/mol/artemether",
+    1,
+    [
+     5
+    ]
+   ],
+   [
+    "lab/mol/benzenesulfonic",
+    1,
+    [
+     11
+    ]
+   ],
+   [
+    "lab/mol/butanone",
+    1,
+    [
+     6
+    ]
+   ],
+   [
+    "lab/mol/cyclopropane",
+    1,
+    [
+     5
+    ]
+   ],
+   [
+    "lab/mol/glutathione",
+    0,
+    [
+     29
+    ]
+   ],
+   [
+    "lab/mol/glutathione",
+    1,
+    [
+     20
+    ]
+   ],
+   [
+    "lab/mol/halothaneS",
+    1,
+    [
+     8
+    ]
+   ],
+   [
+    "lab/mol/hexyne1",
+    1,
+    [
+     9
+    ]
+   ],
+   [
+    "lab/mol/jasmineE",
+    1,
+    [
+     21
+    ]
+   ],
+   [
+    "lab/mol/octylcyanoacrylate",
+    1,
+    [
+     17
+    ]
+   ],
+   [
+    "lab/mol/phenylacetic",
+    1,
+    [
+     14
+    ]
+   ],
+   [
+    "lab/mol/propylacetate",
+    1,
+    [
+     10
+    ]
+   ],
+   [
+    "lab/mol/secButylbenzeneS",
+    1,
+    [
+     13
+    ]
+   ],
+   [
+    "lab/mol/tegdA",
+    1,
+    [
+     31
+    ]
+   ],
+   [
+    "lab/solid/CaF2",
+    1,
+    [
+     6
+    ]
+   ],
+   [
+    "lab/solid/NaCl",
+    1,
+    [
+     11,
+     19,
+     20
+    ]
+   ],
+   [
+    "lab/solid/SiC",
+    1,
+    [
+     13
+    ]
+   ],
+   [
+    "lab/solid/blackP",
+    0,
+    [
+     19,
+     34,
+     35,
+     45,
+     50,
+     51,
+     55,
+     66,
+     67,
+     83
+    ]
+   ],
+   [
+    "lab/solid/blackP",
+    1,
+    [
+     16,
+     19,
+     35,
+     48
+    ]
+   ]
+  ],
+  "records": [
+   {
+    "id": "lab/mol/2chloropropane",
+    "turn": 1,
+    "png": "gpu-2chloropropane-1.png",
+    "checks": [
+     {
+      "rearAtom": 4,
+      "frontRod": 4,
+      "covered": null,
+      "exposed": 4
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/C60",
+    "turn": 0,
+    "png": "gpu-C60-0.png",
+    "checks": [
+     {
+      "rearAtom": 58,
+      "frontRod": 40,
+      "covered": null,
+      "exposed": 58
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/C6H12",
+    "turn": 1,
+    "png": "gpu-C6H12-1.png",
+    "checks": [
+     {
+      "rearAtom": 13,
+      "frontRod": 17,
+      "covered": null,
+      "exposed": 13
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/P4",
+    "turn": 1,
+    "png": "gpu-P4-1.png",
+    "checks": [
+     {
+      "rearAtom": 4,
+      "frontRod": 2,
+      "covered": null,
+      "exposed": 4
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/aspirin",
+    "turn": 1,
+    "png": "gpu-aspirin-1.png",
+    "checks": [
+     {
+      "rearAtom": 7,
+      "frontRod": 2,
+      "covered": null,
+      "exposed": 7
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/cyclohexene",
+    "turn": 1,
+    "png": "gpu-cyclohexene-1.png",
+    "checks": [
+     {
+      "rearAtom": 9,
+      "frontRod": 5,
+      "covered": null,
+      "exposed": 9
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glucoseA",
+    "turn": 1,
+    "png": "gpu-glucoseA-1.png",
+    "checks": [
+     {
+      "rearAtom": 8,
+      "frontRod": 2,
+      "covered": null,
+      "exposed": 8
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glyceraldehydeR",
+    "turn": 1,
+    "png": "gpu-glyceraldehydeR-1.png",
+    "checks": [
+     {
+      "rearAtom": 6,
+      "frontRod": 1,
+      "covered": null,
+      "exposed": 6
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glycerol",
+    "turn": 1,
+    "png": "gpu-glycerol-1.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 3,
+      "covered": null,
+      "exposed": 1
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/isoButanol",
+    "turn": 1,
+    "png": "gpu-isoButanol-1.png",
+    "checks": [
+     {
+      "rearAtom": 6,
+      "frontRod": 1,
+      "covered": null,
+      "exposed": 6
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/isobutyric",
+    "turn": 1,
+    "png": "gpu-isobutyric-1.png",
+    "checks": [
+     {
+      "rearAtom": 12,
+      "frontRod": 9,
+      "covered": null,
+      "exposed": 12
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/isooctane",
+    "turn": 1,
+    "png": "gpu-isooctane-1.png",
+    "checks": [
+     {
+      "rearAtom": 16,
+      "frontRod": 4,
+      "covered": null,
+      "exposed": 16
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/isoprene",
+    "turn": 1,
+    "png": "gpu-isoprene-1.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 5,
+      "covered": null,
+      "exposed": 1
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/mesoDibromobutane",
+    "turn": 1,
+    "png": "gpu-mesoDibromobutane-1.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 6,
+      "covered": null,
+      "exposed": 1
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/methylAcetate",
+    "turn": 1,
+    "png": "gpu-methylAcetate-1.png",
+    "checks": [
+     {
+      "rearAtom": 9,
+      "frontRod": 3,
+      "covered": null,
+      "exposed": 9
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/methylbutanal3",
+    "turn": 1,
+    "png": "gpu-methylbutanal3-1.png",
+    "checks": [
+     {
+      "rearAtom": 3,
+      "frontRod": 14,
+      "covered": null,
+      "exposed": 3
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/methylpentanoic4",
+    "turn": 1,
+    "png": "gpu-methylpentanoic4-1.png",
+    "checks": [
+     {
+      "rearAtom": 3,
+      "frontRod": 18,
+      "covered": null,
+      "exposed": 3
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ribose",
+    "turn": 1,
+    "png": "gpu-ribose-1.png",
+    "checks": [
+     {
+      "rearAtom": 18,
+      "frontRod": 16,
+      "covered": null,
+      "exposed": 18
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/secButylbenzeneS",
+    "turn": 0,
+    "png": "gpu-secButylbenzeneS-0.png",
+    "checks": [
+     {
+      "rearAtom": 20,
+      "frontRod": 14,
+      "covered": null,
+      "exposed": 20
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/tetramethylpentane2244",
+    "turn": 0,
+    "png": "gpu-tetramethylpentane2244-0.png",
+    "checks": [
+     {
+      "rearAtom": 23,
+      "frontRod": 26,
+      "covered": null,
+      "exposed": 23
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/vitaminc",
+    "turn": 1,
+    "png": "gpu-vitaminc-1.png",
+    "checks": [
+     {
+      "rearAtom": 13,
+      "frontRod": 16,
+      "covered": null,
+      "exposed": 13
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/C",
+    "turn": 0,
+    "png": "gpu-C-0.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 1,
+      "covered": null,
+      "exposed": 1
+     },
+     {
+      "rearAtom": 3,
+      "frontRod": 3,
+      "covered": null,
+      "exposed": 3
+     },
+     {
+      "rearAtom": 8,
+      "frontRod": 9,
+      "covered": null,
+      "exposed": 8
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/C",
+    "turn": 1,
+    "png": "gpu-C-1.png",
+    "checks": [
+     {
+      "rearAtom": 2,
+      "frontRod": 10,
+      "covered": null,
+      "exposed": 2
+     },
+     {
+      "rearAtom": 6,
+      "frontRod": 15,
+      "covered": null,
+      "exposed": 6
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/CsCl",
+    "turn": 0,
+    "png": "gpu-CsCl-0.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 2,
+      "covered": null,
+      "exposed": 1
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/Fe",
+    "turn": 0,
+    "png": "gpu-Fe-0.png",
+    "checks": [
+     {
+      "rearAtom": 1,
+      "frontRod": 2,
+      "covered": null,
+      "exposed": 1
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/Si",
+    "turn": 1,
+    "png": "gpu-Si-1.png",
+    "checks": [
+     {
+      "rearAtom": 12,
+      "frontRod": 14,
+      "covered": null,
+      "exposed": 12
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/SiC",
+    "turn": 0,
+    "png": "gpu-SiC-0.png",
+    "checks": [
+     {
+      "rearAtom": 6,
+      "frontRod": 10,
+      "covered": null,
+      "exposed": 6
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/blackP",
+    "turn": 0,
+    "png": "gpu-blackP-0.png",
+    "checks": [
+     {
+      "rearAtom": 70,
+      "frontRod": 68,
+      "covered": null,
+      "exposed": 70
+     },
+     {
+      "rearAtom": 81,
+      "frontRod": 61,
+      "covered": null,
+      "exposed": 81
+     },
+     {
+      "rearAtom": 89,
+      "frontRod": 113,
+      "covered": null,
+      "exposed": 89
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/blackP",
+    "turn": 1,
+    "png": "gpu-blackP-1.png",
+    "checks": [
+     {
+      "rearAtom": 71,
+      "frontRod": 64,
+      "covered": null,
+      "exposed": 71
+     }
+    ]
+   }
+  ],
+  "matchingPairedPositionsAndResults": 34
+ }
+}

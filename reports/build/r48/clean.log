@@ -1,0 +1,83 @@
+== 10:06:56 node -v
+v24.22.3
+-- 10:06:56 complete
+== 10:06:56 go version
+go version go1.26.12 linux/amd64
+-- 10:06:56 complete
+== 10:06:56 python -V
+Python 3.12.14
+-- 10:06:56 complete
+== 10:06:56 python tools/restore.py --from ../repo
+17215 resources verified cc62538037
+-- 10:10:10 complete
+== 10:10:10 npm ci --no-audit --no-fund
+
+added 5 packages in 22s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.25.10 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+-- 10:10:34 complete
+== 10:10:34 bash build.sh
+册次 5 页 778 图表定位 4874 活动 1369 章节链接 138
+SQLite 30 MiB
+-- 10:11:57 complete
+== 10:11:57 python tools/restore.py --from ../repo --verify
+17215 resources verified cc62538037
+-- 10:13:09 complete
+== 10:13:09 npm test
+
+> chemistry-vision@1.0.0 test
+> node tools/model_classes.cjs && node tools/boardcheck.cjs && node tools/glbcheck.cjs
+
+414 models, 379 source entries, 4 invalid variants rejected
+{ correct: 12, unbalanced: 8, rejected: 10, solvedAndRechecked: 17 }
+{ count: 438, pairs: 78393, bad: 0 }
+-- 10:13:33 complete
+== 10:13:33 python tools/model_pack.py
+{ mol: 414, solid: 24, cloud: 7 } 8716303 0b41f6b0cbe01867581647f89ade4c001472ccaeeef785342ac7873be7bea67d
+ZIP ChemistryVision-3D.zip 446 10868686 6e028626329bf4bb123765817971a892104dfa2030c614753da0b753d90da451
+-- 10:13:44 complete
+== 10:13:44 cmp output/ChemistryVision-3D.html $BUILD_ROOT/output/ChemistryVision-3D.html
+-- 10:13:44 complete
+== 10:13:44 bash tools/server.sh
+-- 10:21:41 complete
+== 10:21:41 sha256sum work/chemview dist/chemview.exe
+cccdc329ebb7f3abadd9ff8faa817991bb8ddb332561b98faf528267315af6f3  work/chemview
+b117ffa4d105d086600717adee61a2144e9815498eab53a16e8e7f39affd7a51  dist/chemview.exe
+-- 10:21:42 complete
+== 10:21:42 cmp dist/chemview.exe $BUILD_ROOT/dist/chemview.exe
+-- 10:21:43 complete
+== 10:21:43 npm run test:server
+
+> chemistry-vision@1.0.0 test:server
+> cd server && go test -count=1 ./...
+
+ok  	chemview	386.178s
+?   	chemview/cmd/workbridge	[no test files]
+-- 10:29:28 complete
+== 10:29:28 work/chemview --root $BUILD_ROOT/work/final-source/dist verify
+5 册 · 778 页 · 65 课 · 195 引文 · 4874 图表索引 · 1369 演示入口 · 28 条主题串讲
+-- 10:29:43 complete
+== 10:29:43 python tools/restore.py --from ../repo --verify
+17215 resources verified cc62538037
+-- 10:31:11 complete
+== 10:31:11 python -B ../ver48/hostcheck.py
+windows-amd64
+b117ffa4d105d086600717adee61a2144e9815498eab53a16e8e7f39affd7a51 and plugin identical
+linux-amd64
+f00447116dbb198306bdc84c9c01eb51d46bdc6ad18e07ebdc913e131a6628e6 and plugin identical
+windows-arm64
+478c9115f67f784ea588892aabc1b05f16d256b18b524b7dc86abca317716bd0 and plugin identical
+linux-arm64
+2d210e9e05a64502db1f258762d4088267bf6b01b82d28b78eb160391f0d7dd3 and plugin identical
+darwin-amd64
+3b5d709ba790c9f6e6aad61e051e0afe901fca81eb0e4800c54712a0558be3bb and plugin identical
+darwin-arm64
+fd5014760540cc72a5e7377183004ecb07ab1e5a9b4945f99aa0960e96204a46 and plugin identical
+6/6 main programs, 6/6 plugin bridges, 2/2 descriptors reproduced from exported source
+-- 11:02:46 complete
+== 11:02:46 python tools/restore.py --from ../repo --verify
+17215 resources verified cc62538037
+-- 11:04:48 complete
+Finished

@@ -1,0 +1,14 @@
+0.0 三维模型库 从甲烷开始。拖动模型，观察四个氢原子的前后位置
+11.244 查看网格 直接转动 GLB 文件中的三角面，切换到实体查看光照与遮挡
+19.092 打开课件 选取本地 PPTX，按页核对已嵌入的三维对象
+22.559 水分子 转向侧面，观察远处的氢原子被近处的氢原子遮住
+33.26 氨分子 选第 5 页的氨。转动三角锥，观察氮原子与三个氢原子的位置
+44.94 四氯化碳 第 11 页的四氯化碳有四个氯原子。试试双指缩放和复位
+Traceback (most recent call last):
+  File "tools/native_tour.py", line 191, in <module>
+    if '--encode' not in sys.argv:record('--quick' in sys.argv)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "tools/native_tour.py", line 159, in record
+    assert check('CCl4')==original
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

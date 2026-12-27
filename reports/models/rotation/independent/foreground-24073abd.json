@@ -1,0 +1,220 @@
+{
+ "html": "24073abd13f7dd7c85fc1a9258713eb1fbf06787aff1f328d678bf1cd9f078fa",
+ "geometry": [
+  {
+   "id": "lab/mol/H2O",
+   "filename": "水-H2O.geometry.json",
+   "rows": [
+    3,
+    2,
+    1
+   ],
+   "downloadIdentical": true,
+   "descriptor": "V形 · 3 个坐标点 · 坐标单位 Å"
+  },
+  {
+   "id": "lab/mol/NH3",
+   "filename": "氨-NH3.geometry.json",
+   "rows": [
+    4,
+    3,
+    3
+   ],
+   "downloadIdentical": true,
+   "descriptor": "三角锥形 · 4 个坐标点 · 坐标单位 Å"
+  },
+  {
+   "id": "lab/mol/CO2",
+   "filename": "二氧化碳-CO2.geometry.json",
+   "rows": [
+    3,
+    2,
+    1
+   ],
+   "downloadIdentical": true,
+   "descriptor": "直线形 · 3 个坐标点 · 坐标单位 Å"
+  },
+  {
+   "id": "lab/mol/HCl",
+   "filename": "氯化氢-HCl.geometry.json",
+   "rows": [
+    2,
+    1,
+    0
+   ],
+   "downloadIdentical": true,
+   "descriptor": "双原子分子 · 2 个坐标点 · 坐标单位 Å"
+  },
+  {
+   "id": "lab/mol/HCHO",
+   "filename": "甲醛-HCHO.geometry.json",
+   "rows": [
+    4,
+    3,
+    3
+   ],
+   "downloadIdentical": true,
+   "descriptor": "平面形 · 4 个坐标点 · 坐标单位 Å"
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "filename": "氯化钠-NaCl.geometry.json",
+   "rows": [
+    27,
+    0,
+    0
+   ],
+   "downloadIdentical": true,
+   "descriptor": "离子晶体 · 27 个坐标点 · 坐标单位 晶格常数 a = 1"
+  },
+  {
+   "id": "lab/solid/SO4-ion",
+   "filename": "硫酸根-SO4-ion.geometry.json",
+   "rows": [
+    5,
+    0,
+    0
+   ],
+   "downloadIdentical": true,
+   "descriptor": "四面体形 · 5 个坐标点 · 坐标单位 Å"
+  }
+ ],
+ "measurements": [
+  {
+   "id": "lab/mol/H2O",
+   "index": 0,
+   "insidePairs": 0,
+   "visibleCenterHits": [
+    3458,
+    1670,
+    1670
+   ],
+   "atomNames": [
+    "O 1",
+    "H 2",
+    "H 3"
+   ]
+  },
+  {
+   "id": "lab/mol/H2O",
+   "index": 48,
+   "insidePairs": 708,
+   "visibleCenterHits": [
+    3220,
+    2494,
+    0
+   ],
+   "atomNames": [
+    "O 1",
+    "H 2",
+    "H 3"
+   ]
+  },
+  {
+   "id": "lab/mol/H2O",
+   "index": 144,
+   "insidePairs": 708,
+   "visibleCenterHits": [
+    3220,
+    0,
+    2494
+   ],
+   "atomNames": [
+    "O 1",
+    "H 2",
+    "H 3"
+   ]
+  },
+  {
+   "id": "lab/mol/NH3",
+   "index": 64,
+   "insidePairs": 845,
+   "marked": "N",
+   "frontMarked": 0,
+   "meshCorrect": 845,
+   "meshRatio": 1.0,
+   "filmCorrect": 845,
+   "filmRatio": 1.0
+  },
+  {
+   "id": "lab/mol/NH3",
+   "index": 158,
+   "insidePairs": 462,
+   "marked": "N",
+   "frontMarked": 462,
+   "meshCorrect": 462,
+   "meshRatio": 1.0,
+   "filmCorrect": 462,
+   "filmRatio": 1.0
+  },
+  {
+   "id": "lab/mol/CO2",
+   "index": 48,
+   "insidePairs": 1227,
+   "marked": "O",
+   "frontMarked": 1227,
+   "meshCorrect": 1227,
+   "meshRatio": 1.0,
+   "filmCorrect": 1227,
+   "filmRatio": 1.0
+  },
+  {
+   "id": "lab/mol/CO2",
+   "index": 144,
+   "insidePairs": 1227,
+   "marked": "O",
+   "frontMarked": 1227,
+   "meshCorrect": 1227,
+   "meshRatio": 1.0,
+   "filmCorrect": 1227,
+   "filmRatio": 1.0
+  },
+  {
+   "id": "lab/mol/HCl",
+   "index": 55,
+   "insidePairs": 723,
+   "marked": "Cl",
+   "frontMarked": 723,
+   "meshCorrect": 723,
+   "meshRatio": 1.0,
+   "filmCorrect": 723,
+   "filmRatio": 1.0
+  },
+  {
+   "id": "lab/mol/HCl",
+   "index": 151,
+   "insidePairs": 1329,
+   "marked": "Cl",
+   "frontMarked": 0,
+   "meshCorrect": 1329,
+   "meshRatio": 1.0,
+   "filmCorrect": 1329,
+   "filmRatio": 1.0
+  },
+  {
+   "id": "lab/mol/HCHO",
+   "index": 48,
+   "insidePairs": 698,
+   "marked": "O",
+   "frontMarked": 0,
+   "meshCorrect": 698,
+   "meshRatio": 1.0,
+   "filmCorrect": 698,
+   "filmRatio": 1.0
+  },
+  {
+   "id": "lab/mol/HCHO",
+   "index": 144,
+   "insidePairs": 900,
+   "marked": "O",
+   "frontMarked": 900,
+   "meshCorrect": 900,
+   "meshRatio": 1.0,
+   "filmCorrect": 900,
+   "filmRatio": 1.0
+  }
+ ],
+ "complete": true,
+ "errors": [],
+ "engine": "153.0"
+}

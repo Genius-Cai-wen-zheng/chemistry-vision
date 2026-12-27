@@ -1,0 +1,3838 @@
+{
+ "start": "2026-12-27T09:43:53.278226+00:00",
+ "system": "Linux x86_64",
+ "playwright": "1.62.0",
+ "script": "b9ac9b3163507a42a3551b4b3ee7b27609a7854f4463af29582e81bdeb6efe28",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "sources": {
+  "ChemistryVision-3D.html": "0b41f6b0cbe01867581647f89ade4c001472ccaeeef785342ac7873be7bea67d",
+  "Polarity-3D.pptx": "f39db4ea7d94888ca3a61f2466e9ef5eebadd4ba72f49c4ad5648da997f91c41",
+  "bc0558825d3f9f2c31.glb": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+ },
+ "method": "local HTTP, external requests blocked",
+ "viewport": [
+  1920,
+  1080
+ ],
+ "expected": {
+  "slides": 12,
+  "rows": [
+   {
+    "number": 1,
+    "slide": "ppt/slides/slide1.xml",
+    "relation": "rId2",
+    "object": "ppt/media/chemview1.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "id": "lab/mol/H2O"
+   },
+   {
+    "number": 4,
+    "slide": "ppt/slides/slide4.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview4.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "id": "lab/mol/CH4"
+   },
+   {
+    "number": 5,
+    "slide": "ppt/slides/slide5.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview6.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "id": "lab/mol/CH4"
+   },
+   {
+    "number": 5,
+    "slide": "ppt/slides/slide5.xml",
+    "relation": "rId5",
+    "object": "ppt/media/chemview8.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "id": "lab/mol/NH3"
+   },
+   {
+    "number": 6,
+    "slide": "ppt/slides/slide6.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview10.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "id": "lab/mol/NH3"
+   },
+   {
+    "number": 6,
+    "slide": "ppt/slides/slide6.xml",
+    "relation": "rId5",
+    "object": "ppt/media/chemview12.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "id": "lab/mol/H2O"
+   },
+   {
+    "number": 11,
+    "slide": "ppt/slides/slide11.xml",
+    "relation": "rId4",
+    "object": "ppt/media/chemview21.glb",
+    "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+    "id": "lab/mol/CCl4"
+   }
+  ],
+  "glb": {
+   "id": "lab/mol/C6H6",
+   "sha256": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+  }
+ },
+ "external": [],
+ "errors": [],
+ "cases": [
+  {
+   "id": "start",
+   "steps": "在三维模型库点保存与取材，再点查看网格。",
+   "expected": "打开默认甲烷的可交互三维网格，比例为 100%。",
+   "actual": {
+    "id": "lab/mol/CH4",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1966,
+     728
+    ],
+    "control": "甲烷 · CH4 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 24185,
+    "pixelHash": 856986199
+   },
+   "severity": "P0",
+   "conclusion": "通过",
+   "image": "start.jpg"
+  },
+  {
+   "id": "ppt-file",
+   "steps": "通过“打开 PPTX 或 GLB”调用浏览器选取课件。",
+   "expected": "12 页，7 个原生对象均匹配。",
+   "actual": {
+    "note": "12 页　·　7 个三维对象　·　7 个匹配",
+    "rows": [
+     "第 1 页\n水 · H₂O",
+     "第 4 页\n甲烷 · CH₄",
+     "第 5 页\n甲烷 · CH₄",
+     "第 5 页\n氨 · NH₃",
+     "第 6 页\n氨 · NH₃",
+     "第 6 页\n水 · H₂O",
+     "第 11 页\n四氯化碳 · CCl₄"
+    ],
+    "title": "Polarity-3D.pptx"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "ppt-fit",
+   "steps": "首次打开，不滚动。核对画布、开文件、关闭、视图切换、四向旋转、加减、复位按钮。",
+   "expected": "画布与核心按钮在屏内可点，弹窗没有横向溢出。",
+   "actual": {
+    "dialog": [
+     277.5,
+     21.59375,
+     1365,
+     1036.796875
+    ],
+    "bodyWidth": 1920,
+    "pageWidth": 1920,
+    "scrollH": 0,
+    "scrollW": 0,
+    "stage": [
+     683.3125,
+     287.59375,
+     932.9375,
+     485.75
+    ],
+    "buttons": [
+     {
+      "key": "close",
+      "label": "关闭",
+      "box": [
+       1557.203125,
+       31.671875,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshReport",
+      "label": "保存核对记录",
+      "box": [
+       1147.359375,
+       117.703125,
+       205.03125,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshPick",
+      "label": "打开 PPTX 或 GLB",
+      "box": [
+       1364.984375,
+       117.703125,
+       251.265625,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:0",
+      "label": "第 1 页\n水 · H₂O",
+      "box": [
+       303.75,
+       208.578125,
+       354.375,
+       78.140625
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:1",
+      "label": "第 4 页\n甲烷 · CH₄",
+      "box": [
+       303.75,
+       293.765625,
+       354.375,
+       78.140625
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:2",
+      "label": "第 5 页\n甲烷 · CH₄",
+      "box": [
+       303.75,
+       378.953125,
+       354.375,
+       78.140625
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:3",
+      "label": "第 5 页\n氨 · NH₃",
+      "box": [
+       303.75,
+       464.140625,
+       354.375,
+       78.140625
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:4",
+      "label": "第 6 页\n氨 · NH₃",
+      "box": [
+       303.75,
+       549.328125,
+       354.375,
+       78.140625
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:5",
+      "label": "第 6 页\n水 · H₂O",
+      "box": [
+       303.75,
+       634.515625,
+       354.375,
+       78.140625
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:6",
+      "label": "第 11 页\n四氯化碳 · CCl₄",
+      "box": [
+       303.75,
+       719.703125,
+       354.375,
+       78.140625
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:solid",
+      "label": "实体",
+      "box": [
+       1378.0625,
+       212.578125,
+       116.09375,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:grid",
+      "label": "网格",
+      "box": [
+       1496.15625,
+       212.578125,
+       116.09375,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:left",
+      "label": "向左旋转",
+      "box": [
+       683.3125,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:right",
+      "label": "向右旋转",
+      "box": [
+       745.3125,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:up",
+      "label": "向上旋转",
+      "box": [
+       807.3125,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:down",
+      "label": "向下旋转",
+      "box": [
+       869.3125,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:near",
+      "label": "放大",
+      "box": [
+       1370.109375,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:far",
+      "label": "缩小",
+      "box": [
+       1432.109375,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:home",
+      "label": "复位",
+      "box": [
+       1494.109375,
+       781.734375,
+       122.140625,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshStudy",
+      "label": "打开模型",
+      "box": [
+       1465.84375,
+       922.484375,
+       150.40625,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "summary",
+      "label": "查看 SHA-256",
+      "box": [
+       683.3125,
+       983.84375,
+       932.9375,
+       53.546875
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     }
+    ],
+    "small": [],
+    "hidden": [],
+    "overflow": []
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "ppt-fit.jpg"
+  },
+  {
+   "id": "ppt-size",
+   "steps": "量取可见按钮、切换条与摘要的 CSS 边界。",
+   "expected": "建议交互目标至少 44 × 44 CSS px，文字无水平溢出。",
+   "actual": {
+    "small": [],
+    "overflow": []
+   },
+   "severity": "P2",
+   "conclusion": "通过"
+  },
+  {
+   "id": "ppt-drag",
+   "steps": "单指从画布中央向右下拖动，抬起并观察。",
+   "expected": "只改变旋转姿态，实际像素变化，抬起后没有残留运动。",
+   "actual": {
+    "initial": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24962,
+     "pixelHash": 521625376
+    },
+    "moving": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0.160269,
+      0.35677,
+      0.01514,
+      0.920217
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "true",
+     "dimensions": [
+      733,
+      382
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 6020,
+     "pixelHash": 570526681
+    },
+    "after": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0.160269,
+      0.35677,
+      0.01514,
+      0.920217
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 23666,
+     "pixelHash": 3215251374
+    },
+    "still": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0.160269,
+      0.35677,
+      0.01514,
+      0.920217
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 23666,
+     "pixelHash": 3215251374
+    },
+    "events": [
+     [
+      "pointerdown",
+      5,
+      "touch",
+      1150,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      5,
+      "touch",
+      1164,
+      537,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      5,
+      "touch",
+      1164,
+      537,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      5,
+      "touch",
+      1184,
+      546,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      5,
+      "touch",
+      1218,
+      561,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      5,
+      "touch",
+      1245,
+      573,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      5,
+      "touch",
+      1245,
+      573,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      5,
+      "touch",
+      1245,
+      573,
+      true,
+      false
+     ]
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "ppt-drag.jpg"
+  },
+  {
+   "id": "ppt-retouch",
+   "steps": "抬手后重新触屏，保持后再拖动。",
+   "expected": "重新按下无突跳，拖动仍有效。",
+   "actual": {
+    "first": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0.160269,
+      0.35677,
+      0.01514,
+      0.920217
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 23666,
+     "pixelHash": 3215251374
+    },
+    "second": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0.216078,
+      0.245572,
+      0.048789,
+      0.943729
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 23930,
+     "pixelHash": 104725486
+    },
+    "events": [
+     [
+      "pointerdown",
+      6,
+      "touch",
+      1150,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      6,
+      "touch",
+      1120,
+      546,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      6,
+      "touch",
+      1120,
+      546,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      6,
+      "touch",
+      1120,
+      546,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      6,
+      "touch",
+      1120,
+      546,
+      true,
+      false
+     ]
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "ppt-pinch",
+   "steps": "两指间距 90 增至 144 CSS px，抬起第二指，第一指移动 3 px 后继续拖动。",
+   "expected": "双指放大至约 160%，两指变一指无突跳，回到旋转且保持缩放。",
+   "actual": {
+    "pinched": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1.6,
+     "mesh": "grid",
+     "busy": "true",
+     "dimensions": [
+      733,
+      382
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "160%",
+     "paintedSamples": 16231,
+     "pixelHash": 1375777274
+    },
+    "one": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1.6,
+     "mesh": "grid",
+     "busy": "true",
+     "dimensions": [
+      733,
+      382
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "160%",
+     "paintedSamples": 16231,
+     "pixelHash": 1375777274
+    },
+    "small": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0.011574,
+      0,
+      0.999933
+     ],
+     "zoom": 1.6,
+     "mesh": "grid",
+     "busy": "true",
+     "dimensions": [
+      733,
+      382
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "160%",
+     "paintedSamples": 16233,
+     "pixelHash": 2873680154
+    },
+    "angleAt3px": 1.327,
+    "after": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      -0.064721,
+      0.157182,
+      -0.010324,
+      0.985393
+     ],
+     "zoom": 1.6,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "160%",
+     "paintedSamples": 63679,
+     "pixelHash": 1797273987
+    },
+    "events": [
+     [
+      "pointerdown",
+      8,
+      "touch",
+      1105,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointerdown",
+      9,
+      "touch",
+      1195,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      9,
+      "touch",
+      1202,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      9,
+      "touch",
+      1202,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      8,
+      "touch",
+      1098,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      8,
+      "touch",
+      1098,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      9,
+      "touch",
+      1210,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      8,
+      "touch",
+      1090,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      9,
+      "touch",
+      1222,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      8,
+      "touch",
+      1078,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      9,
+      "touch",
+      1222,
+      530,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      9,
+      "touch",
+      1222,
+      530,
+      true,
+      false
+     ],
+     [
+      "pointermove",
+      8,
+      "touch",
+      1081,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      8,
+      "touch",
+      1119,
+      513,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      8,
+      "touch",
+      1119,
+      513,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      8,
+      "touch",
+      1119,
+      513,
+      true,
+      false
+     ]
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "ppt-pinch.jpg"
+  },
+  {
+   "id": "ppt-leave",
+   "steps": "从画布拖到左边界外并抬手。",
+   "expected": "捕获画布外的触控并释放，不会切换对象或残留拖动。",
+   "actual": {
+    "canvas": {
+     "x": 683.3125,
+     "y": 287.59375,
+     "width": 932.9375,
+     "height": 485.75
+    },
+    "drag": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0.031746,
+      -0.954324,
+      0.150171,
+      -0.256332
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "true",
+     "dimensions": [
+      733,
+      382
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 6226,
+     "pixelHash": 3405720868
+    },
+    "released": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0.031746,
+      -0.954324,
+      0.150171,
+      -0.256332
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24606,
+     "pixelHash": 216703308
+    },
+    "events": [
+     [
+      "pointerdown",
+      11,
+      "touch",
+      1150,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      11,
+      "touch",
+      1096,
+      550,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      11,
+      "touch",
+      1096,
+      550,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      11,
+      "touch",
+      675,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      11,
+      "touch",
+      675,
+      530,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      11,
+      "touch",
+      675,
+      530,
+      true,
+      false
+     ]
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "ppt-cancel",
+   "steps": "拖动时发送系统触控取消，再次触屏拖旋。",
+   "expected": "取消后无残留，重按保持姿态，移动后正常响应。",
+   "actual": {
+    "cancelled": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0.057809,
+      -0.972892,
+      0.189558,
+      -0.119196
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 25034,
+     "pixelHash": 3745985585
+    },
+    "resumed": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0.057809,
+      -0.972892,
+      0.189558,
+      -0.119196
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 25034,
+     "pixelHash": 3745985585
+    },
+    "done": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0.026617,
+      -0.960908,
+      0.154199,
+      -0.228409
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24723,
+     "pixelHash": 2511606955
+    },
+    "events": [
+     [
+      "pointerdown",
+      12,
+      "touch",
+      1150,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      12,
+      "touch",
+      1186,
+      518,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      12,
+      "touch",
+      1186,
+      518,
+      true,
+      true
+     ],
+     [
+      "pointercancel",
+      12,
+      "touch",
+      1186,
+      518,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      12,
+      "touch",
+      1186,
+      518,
+      true,
+      false
+     ],
+     [
+      "pointerdown",
+      13,
+      "touch",
+      1150,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      13,
+      "touch",
+      1121,
+      541,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      13,
+      "touch",
+      1121,
+      541,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      13,
+      "touch",
+      1121,
+      541,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      13,
+      "touch",
+      1121,
+      541,
+      true,
+      false
+     ]
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "ppt-gesture-reset",
+   "steps": "旋转、缩放和取消后点复位。",
+   "expected": "回到初始画面和 100% 比例。",
+   "actual": {
+    "initial": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24962,
+     "pixelHash": 521625376
+    },
+    "after": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24962,
+     "pixelHash": 521625376
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "ppt-mode",
+   "steps": "点实体再点网格。",
+   "expected": "两种模式的画面不同，回到网格后保留初始姿态。",
+   "actual": {
+    "solid": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "solid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24962,
+     "pixelHash": 3906676210
+    },
+    "grid": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24962,
+     "pixelHash": 521625376
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "ppt-turn",
+   "steps": "依次触控左、右、上、下，不使用键盘。",
+   "expected": "四方向均能改变视角，反向可回到原始姿态。",
+   "actual": {
+    "left": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      -0.19509,
+      0,
+      0.980785
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24677,
+     "pixelHash": 3626384108
+    },
+    "right": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24962,
+     "pixelHash": 521625376
+    },
+    "up": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      -0.19509,
+      0,
+      0,
+      0.980785
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 25122,
+     "pixelHash": 2307119812
+    },
+    "down": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24962,
+     "pixelHash": 521625376
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "ppt-zoom",
+   "steps": "点放大、缩小。",
+   "expected": "初始 100%，放大到 122%，缩小回 100%，画面同步变化。",
+   "actual": {
+    "near": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1.22,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "122%",
+     "paintedSamples": 37148,
+     "pixelHash": 4139297895
+    },
+    "far": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24962,
+     "pixelHash": 521625376
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "ppt-reset",
+   "steps": "再次放大及向左旋转，然后点复位。",
+   "expected": "比例、姿态和画面采样指纹回到初始值。",
+   "actual": {
+    "initial": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24962,
+     "pixelHash": 521625376
+    },
+    "changed": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      -0.19509,
+      0,
+      0.980785
+     ],
+     "zoom": 1.22,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "122%",
+     "paintedSamples": 36741,
+     "pixelHash": 2432839274
+    },
+    "after": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1455,
+      758
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 24962,
+     "pixelHash": 521625376
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-1",
+   "steps": "实际点按左栏第 1 项，必要时滚动列表。",
+   "expected": "定位到课件第 1 页 lab/mol/H2O，正确回显网格。",
+   "actual": {
+    "id": "lab/mol/H2O",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1455,
+     758
+    ],
+    "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 24962,
+    "pixelHash": 521625376,
+    "label": "第 1 页\n水 · H₂O",
+    "active": "true",
+    "title": "水 · H₂O\n第 1 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "ref": {
+     "number": 1,
+     "slide": "ppt/slides/slide1.xml",
+     "relation": "rId2",
+     "object": "ppt/media/chemview1.glb",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "id": "lab/mol/H2O"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-2",
+   "steps": "实际点按左栏第 2 项，必要时滚动列表。",
+   "expected": "定位到课件第 4 页 lab/mol/CH4，正确回显网格。",
+   "actual": {
+    "id": "lab/mol/CH4",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1455,
+     758
+    ],
+    "control": "甲烷 · CH4 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 26239,
+    "pixelHash": 87336658,
+    "label": "第 4 页\n甲烷 · CH₄",
+    "active": "true",
+    "title": "甲烷 · CH₄\n第 4 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "ref": {
+     "number": 4,
+     "slide": "ppt/slides/slide4.xml",
+     "relation": "rId3",
+     "object": "ppt/media/chemview4.glb",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "id": "lab/mol/CH4"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-3",
+   "steps": "实际点按左栏第 3 项，必要时滚动列表。",
+   "expected": "定位到课件第 5 页 lab/mol/CH4，正确回显网格。",
+   "actual": {
+    "id": "lab/mol/CH4",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1455,
+     758
+    ],
+    "control": "甲烷 · CH4 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 26239,
+    "pixelHash": 87336658,
+    "label": "第 5 页\n甲烷 · CH₄",
+    "active": "true",
+    "title": "甲烷 · CH₄\n第 5 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "ref": {
+     "number": 5,
+     "slide": "ppt/slides/slide5.xml",
+     "relation": "rId3",
+     "object": "ppt/media/chemview6.glb",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "id": "lab/mol/CH4"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-4",
+   "steps": "实际点按左栏第 4 项，必要时滚动列表。",
+   "expected": "定位到课件第 5 页 lab/mol/NH3，正确回显网格。",
+   "actual": {
+    "id": "lab/mol/NH3",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1455,
+     758
+    ],
+    "control": "氨 · NH3 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 21408,
+    "pixelHash": 3950115235,
+    "label": "第 5 页\n氨 · NH₃",
+    "active": "true",
+    "title": "氨 · NH₃\n第 5 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "ref": {
+     "number": 5,
+     "slide": "ppt/slides/slide5.xml",
+     "relation": "rId5",
+     "object": "ppt/media/chemview8.glb",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "id": "lab/mol/NH3"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过",
+   "image": "slide-4.jpg"
+  },
+  {
+   "id": "slide-5",
+   "steps": "实际点按左栏第 5 项，必要时滚动列表。",
+   "expected": "定位到课件第 6 页 lab/mol/NH3，正确回显网格。",
+   "actual": {
+    "id": "lab/mol/NH3",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1455,
+     758
+    ],
+    "control": "氨 · NH3 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 21408,
+    "pixelHash": 3950115235,
+    "label": "第 6 页\n氨 · NH₃",
+    "active": "true",
+    "title": "氨 · NH₃\n第 6 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "ref": {
+     "number": 6,
+     "slide": "ppt/slides/slide6.xml",
+     "relation": "rId3",
+     "object": "ppt/media/chemview10.glb",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "id": "lab/mol/NH3"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-6",
+   "steps": "实际点按左栏第 6 项，必要时滚动列表。",
+   "expected": "定位到课件第 6 页 lab/mol/H2O，正确回显网格。",
+   "actual": {
+    "id": "lab/mol/H2O",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1455,
+     758
+    ],
+    "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 24962,
+    "pixelHash": 521625376,
+    "label": "第 6 页\n水 · H₂O",
+    "active": "true",
+    "title": "水 · H₂O\n第 6 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "ref": {
+     "number": 6,
+     "slide": "ppt/slides/slide6.xml",
+     "relation": "rId5",
+     "object": "ppt/media/chemview12.glb",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "id": "lab/mol/H2O"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-7",
+   "steps": "实际点按左栏第 7 项，必要时滚动列表。",
+   "expected": "定位到课件第 11 页 lab/mol/CCl4，正确回显网格。",
+   "actual": {
+    "id": "lab/mol/CCl4",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1455,
+     758
+    ],
+    "control": "四氯化碳 · CCl4 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 22294,
+    "pixelHash": 3711352662,
+    "label": "第 11 页\n四氯化碳 · CCl₄",
+    "active": "true",
+    "title": "四氯化碳 · CCl₄\n第 11 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "ref": {
+     "number": 11,
+     "slide": "ppt/slides/slide11.xml",
+     "relation": "rId4",
+     "object": "ppt/media/chemview21.glb",
+     "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+     "id": "lab/mol/CCl4"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过",
+   "image": "slide-7.jpg"
+  },
+  {
+   "id": "ppt-report",
+   "steps": "在窗口内向下滚动找到保存核对记录，触屏点按，读取下载文件。",
+   "expected": "有记录可下载，页序、文件和匹配结果与原始对象逐个一致。",
+   "actual": {
+    "button": {
+     "x": 1147.359375,
+     "y": 117.703125,
+     "width": 205.03125,
+     "height": 58
+    },
+    "file": "ppt-record.json",
+    "ids": [
+     "lab/mol/H2O",
+     "lab/mol/CH4",
+     "lab/mol/CH4",
+     "lab/mol/NH3",
+     "lab/mol/NH3",
+     "lab/mol/H2O",
+     "lab/mol/CCl4"
+    ],
+    "digestList": [
+     "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d"
+    ],
+    "expected": [
+     "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d"
+    ],
+    "kind": "pptx",
+    "matching": 7
+   },
+   "severity": "P2",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-file",
+   "steps": "再次打开文件，选择单个苯 GLB。",
+   "expected": "正确显示苯和 100% 视角，旧 PPTX 列表清除。",
+   "actual": {
+    "id": "lab/mol/C6H6",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1966,
+     728
+    ],
+    "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 21369,
+    "pixelHash": 329273447,
+    "label": "苯 · C₆H₆\n与库内 GLB 原件一致\n实体\n网格",
+    "title": "bc0558825d3f9f2c31.glb",
+    "listItems": 0
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-fit",
+   "steps": "首次打开，不滚动。核对画布、开文件、关闭、视图切换、四向旋转、加减、复位按钮。",
+   "expected": "画布与核心按钮在屏内可点，弹窗没有横向溢出。",
+   "actual": {
+    "dialog": [
+     277.5,
+     21.59375,
+     1365,
+     1036.796875
+    ],
+    "bodyWidth": 1920,
+    "pageWidth": 1920,
+    "scrollH": 0,
+    "scrollW": 0,
+    "stage": [
+     303.75,
+     287.59375,
+     1312.5,
+     485.75
+    ],
+    "buttons": [
+     {
+      "key": "close",
+      "label": "关闭",
+      "box": [
+       1557.203125,
+       31.671875,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshReport",
+      "label": "保存核对记录",
+      "box": [
+       1147.359375,
+       117.703125,
+       205.03125,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshPick",
+      "label": "打开 PPTX 或 GLB",
+      "box": [
+       1364.984375,
+       117.703125,
+       251.265625,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:solid",
+      "label": "实体",
+      "box": [
+       1378.0625,
+       212.578125,
+       116.09375,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:grid",
+      "label": "网格",
+      "box": [
+       1496.15625,
+       212.578125,
+       116.09375,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:left",
+      "label": "向左旋转",
+      "box": [
+       303.75,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:right",
+      "label": "向右旋转",
+      "box": [
+       365.75,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:up",
+      "label": "向上旋转",
+      "box": [
+       427.75,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:down",
+      "label": "向下旋转",
+      "box": [
+       489.75,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:near",
+      "label": "放大",
+      "box": [
+       1370.109375,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:far",
+      "label": "缩小",
+      "box": [
+       1432.109375,
+       781.734375,
+       58,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:home",
+      "label": "复位",
+      "box": [
+       1494.109375,
+       781.734375,
+       122.140625,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshStudy",
+      "label": "打开模型",
+      "box": [
+       1465.84375,
+       922.484375,
+       150.40625,
+       58
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "summary",
+      "label": "查看 SHA-256",
+      "box": [
+       303.75,
+       983.84375,
+       1312.5,
+       53.546875
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     }
+    ],
+    "small": [],
+    "hidden": [],
+    "overflow": []
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "glb-fit.jpg"
+  },
+  {
+   "id": "glb-size",
+   "steps": "量取可见按钮、切换条与摘要的 CSS 边界。",
+   "expected": "建议交互目标至少 44 × 44 CSS px，文字无水平溢出。",
+   "actual": {
+    "small": [],
+    "overflow": []
+   },
+   "severity": "P2",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-drag",
+   "steps": "单指从画布中央向右下拖动，抬起并观察。",
+   "expected": "只改变旋转姿态，实际像素变化，抬起后没有残留运动。",
+   "actual": {
+    "initial": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 21369,
+     "pixelHash": 329273447
+    },
+    "moving": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0.160269,
+      0.35677,
+      0.01514,
+      0.920217
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "true",
+     "dimensions": [
+      870,
+      322
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 3806,
+     "pixelHash": 1789466740
+    },
+    "after": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0.160269,
+      0.35677,
+      0.01514,
+      0.920217
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 19473,
+     "pixelHash": 2576326028
+    },
+    "still": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0.160269,
+      0.35677,
+      0.01514,
+      0.920217
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 19473,
+     "pixelHash": 2576326028
+    },
+    "events": [
+     [
+      "pointerdown",
+      35,
+      "touch",
+      960,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      35,
+      "touch",
+      974,
+      537,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      35,
+      "touch",
+      974,
+      537,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      35,
+      "touch",
+      994,
+      546,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      35,
+      "touch",
+      1028,
+      561,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      35,
+      "touch",
+      1055,
+      573,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      35,
+      "touch",
+      1055,
+      573,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      35,
+      "touch",
+      1055,
+      573,
+      true,
+      false
+     ]
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "glb-drag.jpg"
+  },
+  {
+   "id": "glb-retouch",
+   "steps": "抬手后重新触屏，保持后再拖动。",
+   "expected": "重新按下无突跳，拖动仍有效。",
+   "actual": {
+    "first": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0.160269,
+      0.35677,
+      0.01514,
+      0.920217
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 19473,
+     "pixelHash": 2576326028
+    },
+    "second": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0.216078,
+      0.245572,
+      0.048789,
+      0.943729
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 19271,
+     "pixelHash": 4025754917
+    },
+    "events": [
+     [
+      "pointerdown",
+      36,
+      "touch",
+      960,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      36,
+      "touch",
+      930,
+      546,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      36,
+      "touch",
+      930,
+      546,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      36,
+      "touch",
+      930,
+      546,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      36,
+      "touch",
+      930,
+      546,
+      true,
+      false
+     ]
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-pinch",
+   "steps": "两指间距 90 增至 144 CSS px，抬起第二指，第一指移动 3 px 后继续拖动。",
+   "expected": "双指放大至约 160%，两指变一指无突跳，回到旋转且保持缩放。",
+   "actual": {
+    "pinched": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1.6,
+     "mesh": "grid",
+     "busy": "true",
+     "dimensions": [
+      870,
+      322
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "160%",
+     "paintedSamples": 10206,
+     "pixelHash": 3795737602
+    },
+    "one": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1.6,
+     "mesh": "grid",
+     "busy": "true",
+     "dimensions": [
+      870,
+      322
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "160%",
+     "paintedSamples": 10206,
+     "pixelHash": 3795737602
+    },
+    "small": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0.011574,
+      0,
+      0.999933
+     ],
+     "zoom": 1.6,
+     "mesh": "grid",
+     "busy": "true",
+     "dimensions": [
+      870,
+      322
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "160%",
+     "paintedSamples": 10213,
+     "pixelHash": 3474237087
+    },
+    "angleAt3px": 1.327,
+    "after": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      -0.064721,
+      0.157182,
+      -0.010324,
+      0.985393
+     ],
+     "zoom": 1.6,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "160%",
+     "paintedSamples": 52079,
+     "pixelHash": 1689116987
+    },
+    "events": [
+     [
+      "pointerdown",
+      38,
+      "touch",
+      915,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointerdown",
+      39,
+      "touch",
+      1005,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      39,
+      "touch",
+      1012,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      39,
+      "touch",
+      1012,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      38,
+      "touch",
+      908,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      38,
+      "touch",
+      908,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      39,
+      "touch",
+      1020,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      38,
+      "touch",
+      900,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      39,
+      "touch",
+      1032,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      38,
+      "touch",
+      888,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      39,
+      "touch",
+      1032,
+      530,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      39,
+      "touch",
+      1032,
+      530,
+      true,
+      false
+     ],
+     [
+      "pointermove",
+      38,
+      "touch",
+      891,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      38,
+      "touch",
+      929,
+      513,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      38,
+      "touch",
+      929,
+      513,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      38,
+      "touch",
+      929,
+      513,
+      true,
+      false
+     ]
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "glb-pinch.jpg"
+  },
+  {
+   "id": "glb-leave",
+   "steps": "从画布拖到左边界外并抬手。",
+   "expected": "捕获画布外的触控并释放，不会切换对象或残留拖动。",
+   "actual": {
+    "canvas": {
+     "x": 303.75,
+     "y": 287.59375,
+     "width": 1312.5,
+     "height": 485.75
+    },
+    "drag": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0.022543,
+      -0.539666,
+      0.106636,
+      -0.834794
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "true",
+     "dimensions": [
+      870,
+      322
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 3928,
+     "pixelHash": 3459380793
+    },
+    "released": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0.022543,
+      -0.539666,
+      0.106636,
+      -0.834794
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 20091,
+     "pixelHash": 1731139973
+    },
+    "events": [
+     [
+      "pointerdown",
+      41,
+      "touch",
+      960,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      41,
+      "touch",
+      906,
+      550,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      41,
+      "touch",
+      906,
+      550,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      41,
+      "touch",
+      296,
+      530,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      41,
+      "touch",
+      296,
+      530,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      41,
+      "touch",
+      296,
+      530,
+      true,
+      false
+     ]
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-cancel",
+   "steps": "拖动时发送系统触控取消，再次触屏拖旋。",
+   "expected": "取消后无残留，重按保持姿态，移动后正常响应。",
+   "actual": {
+    "cancelled": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0.071853,
+      -0.644601,
+      0.132462,
+      -0.74952
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 19265,
+     "pixelHash": 1211285538
+    },
+    "resumed": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0.071853,
+      -0.644601,
+      0.132462,
+      -0.74952
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 19265,
+     "pixelHash": 1211285538
+    },
+    "done": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0.021911,
+      -0.562311,
+      0.115904,
+      -0.81847
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 19903,
+     "pixelHash": 2285574727
+    },
+    "events": [
+     [
+      "pointerdown",
+      42,
+      "touch",
+      960,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      42,
+      "touch",
+      996,
+      518,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      42,
+      "touch",
+      996,
+      518,
+      true,
+      true
+     ],
+     [
+      "pointercancel",
+      42,
+      "touch",
+      996,
+      518,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      42,
+      "touch",
+      996,
+      518,
+      true,
+      false
+     ],
+     [
+      "pointerdown",
+      43,
+      "touch",
+      960,
+      530,
+      true,
+      true
+     ],
+     [
+      "gotpointercapture",
+      43,
+      "touch",
+      931,
+      541,
+      true,
+      true
+     ],
+     [
+      "pointermove",
+      43,
+      "touch",
+      931,
+      541,
+      true,
+      true
+     ],
+     [
+      "pointerup",
+      43,
+      "touch",
+      931,
+      541,
+      true,
+      true
+     ],
+     [
+      "lostpointercapture",
+      43,
+      "touch",
+      931,
+      541,
+      true,
+      false
+     ]
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-gesture-reset",
+   "steps": "旋转、缩放和取消后点复位。",
+   "expected": "回到初始画面和 100% 比例。",
+   "actual": {
+    "initial": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 21369,
+     "pixelHash": 329273447
+    },
+    "after": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 21369,
+     "pixelHash": 329273447
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-mode",
+   "steps": "点实体再点网格。",
+   "expected": "两种模式的画面不同，回到网格后保留初始姿态。",
+   "actual": {
+    "solid": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "solid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 21369,
+     "pixelHash": 31302314
+    },
+    "grid": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 21369,
+     "pixelHash": 329273447
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-turn",
+   "steps": "依次触控左、右、上、下，不使用键盘。",
+   "expected": "四方向均能改变视角，反向可回到原始姿态。",
+   "actual": {
+    "left": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      -0.19509,
+      0,
+      0.980785
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 20813,
+     "pixelHash": 3089782879
+    },
+    "right": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 21369,
+     "pixelHash": 329273447
+    },
+    "up": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      -0.19509,
+      0,
+      0,
+      0.980785
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 22050,
+     "pixelHash": 1143958965
+    },
+    "down": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 21369,
+     "pixelHash": 329273447
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-zoom",
+   "steps": "点放大、缩小。",
+   "expected": "初始 100%，放大到 122%，缩小回 100%，画面同步变化。",
+   "actual": {
+    "near": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1.22,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "122%",
+     "paintedSamples": 31853,
+     "pixelHash": 988427030
+    },
+    "far": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 21369,
+     "pixelHash": 329273447
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-reset",
+   "steps": "再次放大及向左旋转，然后点复位。",
+   "expected": "比例、姿态和画面采样指纹回到初始值。",
+   "actual": {
+    "initial": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 21369,
+     "pixelHash": 329273447
+    },
+    "changed": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      -0.19509,
+      0,
+      0.980785
+     ],
+     "zoom": 1.22,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "122%",
+     "paintedSamples": 30961,
+     "pixelHash": 2542260769
+    },
+    "after": {
+     "id": "lab/mol/C6H6",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1966,
+      728
+     ],
+     "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 21369,
+     "pixelHash": 329273447
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "glb-report",
+   "steps": "在窗口内向下滚动找到保存核对记录，触屏点按，读取下载文件。",
+   "expected": "有记录可下载，页序、文件和匹配结果与原始对象逐个一致。",
+   "actual": {
+    "button": {
+     "x": 1147.359375,
+     "y": 117.703125,
+     "width": 205.03125,
+     "height": 58
+    },
+    "file": "glb-record.json",
+    "ids": [
+     "lab/mol/C6H6"
+    ],
+    "digestList": [
+     "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+    ],
+    "expected": [
+     "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+    ],
+    "kind": "glb",
+    "matching": 1
+   },
+   "severity": "P2",
+   "conclusion": "通过"
+  },
+  {
+   "id": "study",
+   "steps": "点打开模型，检查是否回到三维库的正确条目。",
+   "expected": "退出核对窗口，切到苯的主模型。",
+   "actual": {
+    "current": "lab/mol/C6H6",
+    "title": "苯 · C6H6 · 化学视界",
+    "canvas": 416
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "study.jpg"
+  },
+  {
+   "id": "return",
+   "steps": "从保存与取材点核对 PPTX 或 GLB，打开苯、放大、关闭，重新从查看网格打开。",
+   "expected": "再次打开时比例恢复 100%，条目和初始姿态正确。",
+   "actual": {
+    "id": "lab/mol/C6H6",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1966,
+     728
+    ],
+    "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 21369,
+    "pixelHash": 329273447
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  }
+ ],
+ "browser": "chromium 156.0.8078.79",
+ "offline": false,
+ "gestureScript": "6df9704041b82c3073f4ec47f6a05b88d2e361c7d2a7f6aa4b4bc3aea2c8f271",
+ "touchSequence": [
+  [
+   "Start",
+   [
+    [
+     1,
+     1150,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1164,
+     537
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1184,
+     546
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1218,
+     561
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1245,
+     573
+    ]
+   ]
+  ],
+  [
+   "End",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     1150,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1120,
+     546
+    ]
+   ]
+  ],
+  [
+   "End",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     1105,
+     530
+    ]
+   ]
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     1105,
+     530
+    ],
+    [
+     2,
+     1195,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1098,
+     530
+    ],
+    [
+     2,
+     1202,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1090,
+     530
+    ],
+    [
+     2,
+     1210,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1078,
+     530
+    ],
+    [
+     2,
+     1222,
+     530
+    ]
+   ]
+  ],
+  [
+   "End",
+   [
+    [
+     2,
+     1222,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1081,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1119,
+     513
+    ]
+   ]
+  ],
+  [
+   "End",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     1150,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1096,
+     550
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     675,
+     530
+    ]
+   ]
+  ],
+  [
+   "End",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     1150,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1186,
+     518
+    ]
+   ]
+  ],
+  [
+   "Cancel",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     1150,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1121,
+     541
+    ]
+   ]
+  ],
+  [
+   "End",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     960,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     974,
+     537
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     994,
+     546
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1028,
+     561
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     1055,
+     573
+    ]
+   ]
+  ],
+  [
+   "End",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     960,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     930,
+     546
+    ]
+   ]
+  ],
+  [
+   "End",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     915,
+     530
+    ]
+   ]
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     915,
+     530
+    ],
+    [
+     2,
+     1005,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     908,
+     530
+    ],
+    [
+     2,
+     1012,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     900,
+     530
+    ],
+    [
+     2,
+     1020,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     888,
+     530
+    ],
+    [
+     2,
+     1032,
+     530
+    ]
+   ]
+  ],
+  [
+   "End",
+   [
+    [
+     2,
+     1032,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     891,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     929,
+     513
+    ]
+   ]
+  ],
+  [
+   "End",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     960,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     906,
+     550
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     296,
+     530
+    ]
+   ]
+  ],
+  [
+   "End",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     960,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     996,
+     518
+    ]
+   ]
+  ],
+  [
+   "Cancel",
+   []
+  ],
+  [
+   "Start",
+   [
+    [
+     1,
+     960,
+     530
+    ]
+   ]
+  ],
+  [
+   "Move",
+   [
+    [
+     1,
+     931,
+     541
+    ]
+   ]
+  ],
+  [
+   "End",
+   []
+  ]
+ ],
+ "counts": {
+  "通过": 38
+ },
+ "finished": "2026-12-27T09:46:20.794884+00:00"
+}

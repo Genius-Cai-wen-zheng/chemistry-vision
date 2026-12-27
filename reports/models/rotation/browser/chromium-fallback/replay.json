@@ -1,0 +1,470 @@
+{
+ "engine": "chromium",
+ "version": "156.0.8078.79",
+ "delivery": "intercepted bytes",
+ "forcedNativeFallback": true,
+ "offline": true,
+ "document": "24073abd13f7dd7c85fc1a9258713eb1fbf06787aff1f328d678bf1cd9f078fa",
+ "errors": [],
+ "requests": [],
+ "script": "91af3a7e2376c3a4e84096dc0234e308b3f9231710eef7d886b92f40c6c4968f",
+ "layouts": [],
+ "screens": {
+  "H2O-frame-1.png": "087e8d73c4379b27b6fc70de591d621da1831c784d30b28294d92c6c2d33348c",
+  "H2O-frame-49.png": "13185f94b912f6fb53fd3bd60f17f7e1b1c170b09e58120511bab5cdd30c99ca"
+ },
+ "movies": [
+  {
+   "id": "lab/mol/H2O",
+   "frame": 0,
+   "leftPixels": 7396,
+   "dice": 0.974627,
+   "recorded": 0.976022,
+   "videoMeanAbsY": 0.016846,
+   "nearestOfSix": 0,
+   "time": 0,
+   "yaw": "0°",
+   "score": "97.60%",
+   "label": "1 / 192"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": 37,
+   "leftPixels": 6835,
+   "dice": 0.96717,
+   "recorded": 0.967252,
+   "videoMeanAbsY": 0.013672,
+   "nearestOfSix": 37,
+   "time": 1.552083,
+   "yaw": "69.375°",
+   "score": "96.73%",
+   "label": "38 / 192"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": 48,
+   "leftPixels": 5706,
+   "dice": 0.957936,
+   "recorded": 0.957336,
+   "videoMeanAbsY": 0.012939,
+   "nearestOfSix": 48,
+   "time": 2.010416,
+   "yaw": "90°",
+   "score": "95.73%",
+   "label": "49 / 192"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": 95,
+   "leftPixels": 7400,
+   "dice": 0.974733,
+   "recorded": 0.975418,
+   "videoMeanAbsY": 0.015842,
+   "nearestOfSix": 95,
+   "time": 3.96875,
+   "yaw": "178.125°",
+   "score": "97.54%",
+   "label": "96 / 192"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": 144,
+   "leftPixels": 5706,
+   "dice": 0.958031,
+   "recorded": 0.957431,
+   "videoMeanAbsY": 0.013346,
+   "nearestOfSix": 144,
+   "time": 6.010416,
+   "yaw": "270°",
+   "score": "95.74%",
+   "label": "145 / 192"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": 191,
+   "leftPixels": 7400,
+   "dice": 0.975029,
+   "recorded": 0.975714,
+   "videoMeanAbsY": 0.015842,
+   "nearestOfSix": 191,
+   "time": 7.96875,
+   "yaw": "358.125°",
+   "score": "97.57%",
+   "label": "192 / 192"
+  }
+ ],
+ "downloads": [],
+ "motions": [
+  {
+   "id": "lab/mol/H2O",
+   "liveOnly": false,
+   "count": 38,
+   "frames": [
+    {
+     "frame": 0,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 0,
+     "elapsedMs": 9706
+    },
+    {
+     "frame": 1,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 9821
+    },
+    {
+     "frame": 2,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 1.7178223864211528e-08,
+     "elapsedMs": 9899
+    },
+    {
+     "frame": 4,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 2.923014305600269e-08,
+     "elapsedMs": 9964
+    },
+    {
+     "frame": 6,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.032956060773252e-08,
+     "elapsedMs": 10043
+    },
+    {
+     "frame": 8,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 3.8626189580170944e-08,
+     "elapsedMs": 10117
+    },
+    {
+     "frame": 10,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 3.208487897587986e-08,
+     "elapsedMs": 10199
+    },
+    {
+     "frame": 12,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 2.2016128253810052e-08,
+     "elapsedMs": 10297
+    },
+    {
+     "frame": 14,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 3.6965626809548624e-08,
+     "elapsedMs": 10391
+    },
+    {
+     "frame": 16,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.510252071820986e-08,
+     "elapsedMs": 10466
+    },
+    {
+     "frame": 18,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 3.5732208858441084e-08,
+     "elapsedMs": 10605
+    },
+    {
+     "frame": 21,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.6607779968788066e-08,
+     "elapsedMs": 10698
+    },
+    {
+     "frame": 24,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 3.251128677383974e-08,
+     "elapsedMs": 10797
+    },
+    {
+     "frame": 26,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 2.980439472999308e-08,
+     "elapsedMs": 10929
+    },
+    {
+     "frame": 29,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 2.4578143964504306e-08,
+     "elapsedMs": 11099
+    },
+    {
+     "frame": 33,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.419322174875617e-08,
+     "elapsedMs": 11182
+    },
+    {
+     "frame": 35,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 1.942524829878778e-08,
+     "elapsedMs": 11319
+    },
+    {
+     "frame": 38,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 1.5408384790305263e-08,
+     "elapsedMs": 11472
+    },
+    {
+     "frame": 42,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.663726305143001e-08,
+     "elapsedMs": 11797
+    },
+    {
+     "frame": 50,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 2.7302164307130283e-08,
+     "elapsedMs": 11948
+    },
+    {
+     "frame": 54,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.663726305143001e-08,
+     "elapsedMs": 12101
+    },
+    {
+     "frame": 57,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 3.1480644868686625e-08,
+     "elapsedMs": 12285
+    },
+    {
+     "frame": 62,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.9349631936479454e-08,
+     "elapsedMs": 12501
+    },
+    {
+     "frame": 67,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 2.457814407552661e-08,
+     "elapsedMs": 12633
+    },
+    {
+     "frame": 70,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 2.980439472999308e-08,
+     "elapsedMs": 12816
+    },
+    {
+     "frame": 74,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.79212335924295e-08,
+     "elapsedMs": 13038
+    },
+    {
+     "frame": 80,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.510252071820986e-08,
+     "elapsedMs": 13213
+    },
+    {
+     "frame": 84,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 2.201612833707678e-08,
+     "elapsedMs": 13450
+    },
+    {
+     "frame": 90,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.0329560552221366e-08,
+     "elapsedMs": 14217
+    },
+    {
+     "frame": 108,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 2.20161281982989e-08,
+     "elapsedMs": 14559
+    },
+    {
+     "frame": 116,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 3.4696838402403785e-08,
+     "elapsedMs": 14903
+    },
+    {
+     "frame": 124,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.153268839957036e-08,
+     "elapsedMs": 15263
+    },
+    {
+     "frame": 133,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.5878898013995695e-08,
+     "elapsedMs": 15715
+    },
+    {
+     "frame": 144,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 1.8813452573596123e-08,
+     "elapsedMs": 16382
+    },
+    {
+     "frame": 160,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 3.784438762366449e-09,
+     "elapsedMs": 17077
+    },
+    {
+     "frame": 176,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.5102520995765616e-08,
+     "elapsedMs": 17614
+    },
+    {
+     "frame": 189,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 4.379482754224284e-08,
+     "elapsedMs": 18081
+    },
+    {
+     "frame": 191,
+     "id": "lab/mol/H2O",
+     "pts": null,
+     "timestamp": null,
+     "source": "HTMLVideoElement",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 18821
+    }
+   ],
+   "end": {
+    "id": "lab/mol/H2O",
+    "frame": "191",
+    "pose": "0.0000000 0.0163617 0.0000000 -0.9998661",
+    "zoom": "1.00000",
+    "grid": "true",
+    "free": "false",
+    "dragging": "0",
+    "triangles": "8376",
+    "digest": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "mode": "seek",
+    "notice": "",
+    "sheet": false,
+    "error": null,
+    "status": "按记录帧对齐",
+    "paused": true,
+    "ready": 4,
+    "time": 7.96875,
+    "seeking": false
+   }
+  }
+ ],
+ "inventory": [],
+ "complete": true
+}

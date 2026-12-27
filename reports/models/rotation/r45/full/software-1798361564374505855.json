@@ -1,0 +1,21 @@
+{
+ "id": "software-1798361564374505855",
+ "mode": "software",
+ "nice": 7,
+ "cpu_limit": 2,
+ "started": "2026-12-27T08:52:44+00:00",
+ "requests": [
+  "index.html",
+  "app.css",
+  "app.js"
+ ],
+ "external": 0,
+ "pageErrors": [],
+ "browser": "156.0.8078.79",
+ "offlineAfterLoad": true,
+ "app_sha256": "df4ee8faecffd5af669251e7e299437c47ee13800da85b55d376f6e076ae6641",
+ "renderer": "CPU ray",
+ "last": "lab/mol/hexane",
+ "n": 64,
+ "stopped": "2026-12-27T08:54:56+00:00"
+}

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+playwright._impl._errors.TimeoutError: Locator.tap: Timeout 12000ms exceeded.
+    - locator resolved to <button class="ref" type="button" data-act="page:2:14">…</button>
+      - <dialog open="" class="" id="modal">…</dialog> intercepts pointer events

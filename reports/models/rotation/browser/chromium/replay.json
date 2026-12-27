@@ -1,0 +1,6185 @@
+{
+ "engine": "chromium",
+ "version": "156.0.8078.79",
+ "delivery": "intercepted bytes",
+ "forcedNativeFallback": false,
+ "offline": true,
+ "document": "24073abd13f7dd7c85fc1a9258713eb1fbf06787aff1f328d678bf1cd9f078fa",
+ "errors": [],
+ "requests": [],
+ "script": "91af3a7e2376c3a4e84096dc0234e308b3f9231710eef7d886b92f40c6c4968f",
+ "layouts": [
+  {
+   "viewport": [
+    320,
+    640
+   ],
+   "dpr": 1,
+   "controls": 25,
+   "failTap": [],
+   "cut": [],
+   "horizontal": 0,
+   "height": 1204,
+   "playerBottom": 1128,
+   "model": [
+    7,
+    249,
+    305,
+    246
+   ],
+   "video": [
+    7,
+    626,
+    305,
+    246
+   ]
+  },
+  {
+   "viewport": [
+    390,
+    844
+   ],
+   "dpr": 1,
+   "controls": 25,
+   "failTap": [],
+   "cut": [],
+   "horizontal": 0,
+   "height": 1285,
+   "playerBottom": 1209,
+   "model": [
+    9,
+    223,
+    372,
+    300
+   ],
+   "video": [
+    9,
+    654,
+    372,
+    300
+   ]
+  },
+  {
+   "viewport": [
+    800,
+    600
+   ],
+   "dpr": 1,
+   "controls": 25,
+   "failTap": [],
+   "cut": [],
+   "horizontal": 0,
+   "height": 600,
+   "playerBottom": 553,
+   "model": [
+    17,
+    206,
+    377,
+    197
+   ],
+   "video": [
+    406,
+    206,
+    377,
+    198
+   ]
+  },
+  {
+   "viewport": [
+    1024,
+    600
+   ],
+   "dpr": 1,
+   "controls": 25,
+   "failTap": [],
+   "cut": [],
+   "horizontal": 0,
+   "height": 600,
+   "playerBottom": 553,
+   "model": [
+    21,
+    213,
+    484,
+    186
+   ],
+   "video": [
+    518,
+    213,
+    484,
+    186
+   ]
+  },
+  {
+   "viewport": [
+    1280,
+    720
+   ],
+   "dpr": 1,
+   "controls": 25,
+   "failTap": [],
+   "cut": [],
+   "horizontal": 0,
+   "height": 720,
+   "playerBottom": 673,
+   "model": [
+    27,
+    233,
+    606,
+    283
+   ],
+   "video": [
+    647,
+    233,
+    606,
+    283
+   ]
+  },
+  {
+   "viewport": [
+    1920,
+    1080
+   ],
+   "dpr": 1,
+   "controls": 25,
+   "failTap": [],
+   "cut": [],
+   "horizontal": 0,
+   "height": 1080,
+   "playerBottom": 1020,
+   "model": [
+    39,
+    302,
+    910,
+    511
+   ],
+   "video": [
+    971,
+    302,
+    910,
+    511
+   ]
+  },
+  {
+   "viewport": [
+    3840,
+    2160
+   ],
+   "dpr": 1,
+   "controls": 25,
+   "failTap": [],
+   "cut": [],
+   "horizontal": 0,
+   "height": 2160,
+   "playerBottom": 2040,
+   "model": [
+    78,
+    598,
+    1822,
+    1035
+   ],
+   "video": [
+    1940,
+    598,
+    1822,
+    1035
+   ]
+  },
+  {
+   "viewport": [
+    1366,
+    768
+   ],
+   "dpr": 1,
+   "controls": 25,
+   "failTap": [],
+   "cut": [],
+   "horizontal": 0,
+   "height": 768,
+   "playerBottom": 721,
+   "model": [
+    28,
+    234,
+    647,
+    329
+   ],
+   "video": [
+    691,
+    234,
+    647,
+    329
+   ]
+  }
+ ],
+ "screens": {
+  "screen-320.png": "3f246f70efda21a83b428c7124a5422931ce804a6fd20ffccb228bef1738ffba",
+  "screen-1024.png": "807598933072d434cec9d871170411cb569d8a1409ee14a91967556c7eaf7207",
+  "screen-1920.png": "3cf885a66a6f152a07e1b5bafe8acdf72fe97f74ea54386fe7bbaa1462e6a8f3",
+  "screen-3840.png": "05b4dd581648205629f39bebecea7f5b43bc9e1d3767b23bd289cc5af16d6f0c",
+  "screen-1366.png": "6ed8b22129a73b234ae50b884d908fdd8b9aeaa3a3bb65572988be7b8f9621cc",
+  "chart.png": "39ae1f537f61bdf163dc9e7ee4837bea13abeb403b5d2ef0ff2d0a54855b7657",
+  "water-coordinates.png": "2f45754d0e66f7267bf4974ef5c8713b8f577c289e1233d3417f2a86e06c766c",
+  "H2O-frame-1.png": "0530f0b6c1b3c465e211ec6d0c5bd6ba7c9945272181ea322e6981de5562558e",
+  "H2O-frame-49.png": "ac4abe38d26530370de0fff4008806f9ec7c7b3b41b4efecb68b09964fc9d6b0",
+  "C6H6-frame-38.png": "8edd2ea014f7d4e2bd6784d9a2c845bf6e4334bef7ad6957a17b65e529016137",
+  "NaCl-frame-145.png": "c93f10173e5b2a34bbdcfea9e0363aa42f94b5194c8d9b83e8e4c34bc91a87eb",
+  "salt-coordinates.png": "edebb09820d523bf02db160f0bd706f6fe6f5a7d8b358a51fe38b9aa39b2c58c",
+  "search.png": "05a547b2d117eee50ce7d7c4a6a09ca9cefe94eb2a6e4161238ffe88080357c1"
+ },
+ "movies": [
+  {
+   "id": "lab/mol/H2O",
+   "frame": 0,
+   "leftPixels": 7396,
+   "dice": 0.974627,
+   "recorded": 0.976022,
+   "videoMeanAbsY": 0.016846,
+   "nearestOfSix": 0,
+   "time": 0.010416,
+   "yaw": "0°",
+   "score": "97.60%",
+   "label": "1 / 192"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": 37,
+   "leftPixels": 6835,
+   "dice": 0.96717,
+   "recorded": 0.967252,
+   "videoMeanAbsY": 0.013672,
+   "nearestOfSix": 37,
+   "time": 1.552083,
+   "yaw": "69.375°",
+   "score": "96.73%",
+   "label": "38 / 192"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": 48,
+   "leftPixels": 5706,
+   "dice": 0.957936,
+   "recorded": 0.957336,
+   "videoMeanAbsY": 0.012939,
+   "nearestOfSix": 48,
+   "time": 2.010416,
+   "yaw": "90°",
+   "score": "95.73%",
+   "label": "49 / 192"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": 95,
+   "leftPixels": 7400,
+   "dice": 0.974733,
+   "recorded": 0.975418,
+   "videoMeanAbsY": 0.015842,
+   "nearestOfSix": 95,
+   "time": 3.96875,
+   "yaw": "178.125°",
+   "score": "97.54%",
+   "label": "96 / 192"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": 144,
+   "leftPixels": 5706,
+   "dice": 0.958031,
+   "recorded": 0.957431,
+   "videoMeanAbsY": 0.013346,
+   "nearestOfSix": 144,
+   "time": 6.010416,
+   "yaw": "270°",
+   "score": "95.74%",
+   "label": "145 / 192"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": 191,
+   "leftPixels": 7400,
+   "dice": 0.975029,
+   "recorded": 0.975714,
+   "videoMeanAbsY": 0.015842,
+   "nearestOfSix": 191,
+   "time": 7.96875,
+   "yaw": "358.125°",
+   "score": "97.57%",
+   "label": "192 / 192"
+  },
+  {
+   "id": "lab/mol/NH3",
+   "frame": 0,
+   "leftPixels": 5302,
+   "dice": 0.963883,
+   "recorded": 0.963797,
+   "videoMeanAbsY": 0.037977,
+   "nearestOfSix": 0,
+   "time": 0,
+   "yaw": "0°",
+   "score": "96.38%",
+   "label": "1 / 192"
+  },
+  {
+   "id": "lab/mol/NH3",
+   "frame": 37,
+   "leftPixels": 5569,
+   "dice": 0.966102,
+   "recorded": 0.966922,
+   "videoMeanAbsY": 0.036106,
+   "nearestOfSix": 37,
+   "time": 1.552083,
+   "yaw": "69.375°",
+   "score": "96.69%",
+   "label": "38 / 192"
+  },
+  {
+   "id": "lab/mol/NH3",
+   "frame": 48,
+   "leftPixels": 5608,
+   "dice": 0.968084,
+   "recorded": 0.968882,
+   "videoMeanAbsY": 0.032118,
+   "nearestOfSix": 48,
+   "time": 2.010416,
+   "yaw": "90°",
+   "score": "96.89%",
+   "label": "49 / 192"
+  },
+  {
+   "id": "lab/mol/NH3",
+   "frame": 95,
+   "leftPixels": 6517,
+   "dice": 0.960304,
+   "recorded": 0.961177,
+   "videoMeanAbsY": 0.040826,
+   "nearestOfSix": 95,
+   "time": 3.96875,
+   "yaw": "178.125°",
+   "score": "96.12%",
+   "label": "96 / 192"
+  },
+  {
+   "id": "lab/mol/NH3",
+   "frame": 144,
+   "leftPixels": 5497,
+   "dice": 0.958184,
+   "recorded": 0.95807,
+   "videoMeanAbsY": 0.038818,
+   "nearestOfSix": 144,
+   "time": 6.010416,
+   "yaw": "270°",
+   "score": "95.81%",
+   "label": "145 / 192"
+  },
+  {
+   "id": "lab/mol/NH3",
+   "frame": 191,
+   "leftPixels": 5302,
+   "dice": 0.962259,
+   "recorded": 0.963631,
+   "videoMeanAbsY": 0.039008,
+   "nearestOfSix": 191,
+   "time": 7.96875,
+   "yaw": "358.125°",
+   "score": "96.36%",
+   "label": "192 / 192"
+  },
+  {
+   "id": "lab/mol/CH4",
+   "frame": 0,
+   "leftPixels": 7605,
+   "dice": 0.958464,
+   "recorded": 0.959384,
+   "videoMeanAbsY": 0.009928,
+   "nearestOfSix": 0,
+   "time": 0,
+   "yaw": "0°",
+   "score": "95.94%",
+   "label": "1 / 192"
+  },
+  {
+   "id": "lab/mol/CH4",
+   "frame": 37,
+   "leftPixels": 7377,
+   "dice": 0.951985,
+   "recorded": 0.952965,
+   "videoMeanAbsY": 0.008952,
+   "nearestOfSix": 37,
+   "time": 1.552083,
+   "yaw": "69.375°",
+   "score": "95.30%",
+   "label": "38 / 192"
+  },
+  {
+   "id": "lab/mol/CH4",
+   "frame": 48,
+   "leftPixels": 7556,
+   "dice": 0.951712,
+   "recorded": 0.9516,
+   "videoMeanAbsY": 0.007894,
+   "nearestOfSix": 48,
+   "time": 2.010416,
+   "yaw": "90°",
+   "score": "95.16%",
+   "label": "49 / 192"
+  },
+  {
+   "id": "lab/mol/CH4",
+   "frame": 95,
+   "leftPixels": 7602,
+   "dice": 0.958801,
+   "recorded": 0.959505,
+   "videoMeanAbsY": 0.008735,
+   "nearestOfSix": 95,
+   "time": 3.96875,
+   "yaw": "178.125°",
+   "score": "95.95%",
+   "label": "96 / 192"
+  },
+  {
+   "id": "lab/mol/CH4",
+   "frame": 144,
+   "leftPixels": 7550,
+   "dice": 0.959874,
+   "recorded": 0.95903,
+   "videoMeanAbsY": 0.009684,
+   "nearestOfSix": 144,
+   "time": 6.010416,
+   "yaw": "270°",
+   "score": "95.90%",
+   "label": "145 / 192"
+  },
+  {
+   "id": "lab/mol/CH4",
+   "frame": 191,
+   "leftPixels": 7599,
+   "dice": 0.958719,
+   "recorded": 0.958893,
+   "videoMeanAbsY": 0.00963,
+   "nearestOfSix": 191,
+   "time": 7.96875,
+   "yaw": "358.125°",
+   "score": "95.89%",
+   "label": "192 / 192"
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "frame": 0,
+   "leftPixels": 6598,
+   "dice": 0.975461,
+   "recorded": 0.979222,
+   "videoMeanAbsY": 0.024116,
+   "nearestOfSix": 0,
+   "time": 0,
+   "yaw": "0°",
+   "score": "97.92%",
+   "label": "1 / 192"
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "frame": 37,
+   "leftPixels": 5861,
+   "dice": 0.973952,
+   "recorded": 0.975265,
+   "videoMeanAbsY": 0.013184,
+   "nearestOfSix": 37,
+   "time": 1.552083,
+   "yaw": "69.375°",
+   "score": "97.53%",
+   "label": "38 / 192"
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "frame": 48,
+   "leftPixels": 4427,
+   "dice": 0.969641,
+   "recorded": 0.972098,
+   "videoMeanAbsY": 0.008789,
+   "nearestOfSix": 48,
+   "time": 2.010416,
+   "yaw": "90°",
+   "score": "97.21%",
+   "label": "49 / 192"
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "frame": 95,
+   "leftPixels": 6606,
+   "dice": 0.967722,
+   "recorded": 0.971131,
+   "videoMeanAbsY": 0.02086,
+   "nearestOfSix": 95,
+   "time": 3.96875,
+   "yaw": "178.125°",
+   "score": "97.11%",
+   "label": "96 / 192"
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "frame": 144,
+   "leftPixels": 4427,
+   "dice": 0.973264,
+   "recorded": 0.974794,
+   "videoMeanAbsY": 0.007433,
+   "nearestOfSix": 144,
+   "time": 6.010416,
+   "yaw": "270°",
+   "score": "97.48%",
+   "label": "145 / 192"
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "frame": 191,
+   "leftPixels": 6606,
+   "dice": 0.974971,
+   "recorded": 0.977737,
+   "videoMeanAbsY": 0.022244,
+   "nearestOfSix": 191,
+   "time": 7.96875,
+   "yaw": "358.125°",
+   "score": "97.77%",
+   "label": "192 / 192"
+  },
+  {
+   "id": "lab/mol/CO2",
+   "frame": 0,
+   "leftPixels": 5844,
+   "dice": 0.994874,
+   "recorded": 0.997177,
+   "videoMeanAbsY": 0.019613,
+   "nearestOfSix": 0,
+   "time": 0,
+   "yaw": "0°",
+   "score": "99.72%",
+   "label": "1 / 192"
+  },
+  {
+   "id": "lab/mol/CO2",
+   "frame": 37,
+   "leftPixels": 4192,
+   "dice": 0.996312,
+   "recorded": 0.997502,
+   "videoMeanAbsY": 0.01397,
+   "nearestOfSix": 37,
+   "time": 1.552083,
+   "yaw": "69.375°",
+   "score": "99.75%",
+   "label": "38 / 192"
+  },
+  {
+   "id": "lab/mol/CO2",
+   "frame": 48,
+   "leftPixels": 2776,
+   "dice": 0.995867,
+   "recorded": 0.99604,
+   "videoMeanAbsY": 0.009956,
+   "nearestOfSix": 48,
+   "time": 2.010416,
+   "yaw": "90°",
+   "score": "99.60%",
+   "label": "49 / 192"
+  },
+  {
+   "id": "lab/mol/CO2",
+   "frame": 95,
+   "leftPixels": 5846,
+   "dice": 0.994963,
+   "recorded": 0.996837,
+   "videoMeanAbsY": 0.018365,
+   "nearestOfSix": 95,
+   "time": 3.96875,
+   "yaw": "178.125°",
+   "score": "99.68%",
+   "label": "96 / 192"
+  },
+  {
+   "id": "lab/mol/CO2",
+   "frame": 144,
+   "leftPixels": 2776,
+   "dice": 0.995688,
+   "recorded": 0.995861,
+   "videoMeanAbsY": 0.010932,
+   "nearestOfSix": 144,
+   "time": 6.010416,
+   "yaw": "270°",
+   "score": "99.59%",
+   "label": "145 / 192"
+  },
+  {
+   "id": "lab/mol/CO2",
+   "frame": 191,
+   "leftPixels": 5846,
+   "dice": 0.994709,
+   "recorded": 0.996411,
+   "videoMeanAbsY": 0.019504,
+   "nearestOfSix": 191,
+   "time": 7.96875,
+   "yaw": "358.125°",
+   "score": "99.64%",
+   "label": "192 / 192"
+  },
+  {
+   "id": "lab/mol/C60",
+   "frame": 0,
+   "leftPixels": 16931,
+   "dice": 0.992247,
+   "recorded": 0.993716,
+   "videoMeanAbsY": 0.055149,
+   "nearestOfSix": 0,
+   "time": 0,
+   "yaw": "0°",
+   "score": "99.37%",
+   "label": "1 / 192"
+  },
+  {
+   "id": "lab/mol/C60",
+   "frame": 37,
+   "leftPixels": 16571,
+   "dice": 0.991096,
+   "recorded": 0.992955,
+   "videoMeanAbsY": 0.0507,
+   "nearestOfSix": 37,
+   "time": 1.552083,
+   "yaw": "69.375°",
+   "score": "99.30%",
+   "label": "38 / 192"
+  },
+  {
+   "id": "lab/mol/C60",
+   "frame": 48,
+   "leftPixels": 16933,
+   "dice": 0.991895,
+   "recorded": 0.993215,
+   "videoMeanAbsY": 0.048286,
+   "nearestOfSix": 48,
+   "time": 2.010416,
+   "yaw": "90°",
+   "score": "99.32%",
+   "label": "49 / 192"
+  },
+  {
+   "id": "lab/mol/C60",
+   "frame": 95,
+   "leftPixels": 16947,
+   "dice": 0.991581,
+   "recorded": 0.993106,
+   "videoMeanAbsY": 0.044189,
+   "nearestOfSix": 95,
+   "time": 3.96875,
+   "yaw": "178.125°",
+   "score": "99.31%",
+   "label": "96 / 192"
+  },
+  {
+   "id": "lab/mol/C60",
+   "frame": 144,
+   "leftPixels": 16932,
+   "dice": 0.992221,
+   "recorded": 0.993745,
+   "videoMeanAbsY": 0.047445,
+   "nearestOfSix": 144,
+   "time": 6.010416,
+   "yaw": "270°",
+   "score": "99.37%",
+   "label": "145 / 192"
+  },
+  {
+   "id": "lab/mol/C60",
+   "frame": 191,
+   "leftPixels": 16947,
+   "dice": 0.991383,
+   "recorded": 0.992613,
+   "videoMeanAbsY": 0.050076,
+   "nearestOfSix": 191,
+   "time": 7.96875,
+   "yaw": "358.125°",
+   "score": "99.26%",
+   "label": "192 / 192"
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "frame": 0,
+   "leftPixels": 10279,
+   "dice": 0.986217,
+   "recorded": 0.988814,
+   "videoMeanAbsY": 0.08846,
+   "nearestOfSix": 0,
+   "time": 0,
+   "yaw": "0°",
+   "score": "98.88%",
+   "label": "1 / 192"
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "frame": 37,
+   "leftPixels": 9387,
+   "dice": 0.987949,
+   "recorded": 0.98903,
+   "videoMeanAbsY": 0.073269,
+   "nearestOfSix": 37,
+   "time": 1.552083,
+   "yaw": "69.375°",
+   "score": "98.90%",
+   "label": "38 / 192"
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "frame": 48,
+   "leftPixels": 9389,
+   "dice": 0.987734,
+   "recorded": 0.990748,
+   "videoMeanAbsY": 0.067763,
+   "nearestOfSix": 48,
+   "time": 2.010416,
+   "yaw": "90°",
+   "score": "99.07%",
+   "label": "49 / 192"
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "frame": 95,
+   "leftPixels": 10261,
+   "dice": 0.985653,
+   "recorded": 0.988842,
+   "videoMeanAbsY": 0.079454,
+   "nearestOfSix": 95,
+   "time": 3.96875,
+   "yaw": "178.125°",
+   "score": "98.88%",
+   "label": "96 / 192"
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "frame": 144,
+   "leftPixels": 9389,
+   "dice": 0.987968,
+   "recorded": 0.990344,
+   "videoMeanAbsY": 0.062174,
+   "nearestOfSix": 144,
+   "time": 6.010416,
+   "yaw": "270°",
+   "score": "99.03%",
+   "label": "145 / 192"
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "frame": 191,
+   "leftPixels": 10261,
+   "dice": 0.986055,
+   "recorded": 0.989241,
+   "videoMeanAbsY": 0.087348,
+   "nearestOfSix": 191,
+   "time": 7.96875,
+   "yaw": "358.125°",
+   "score": "98.92%",
+   "label": "192 / 192"
+  }
+ ],
+ "downloads": [
+  {
+   "button": "json",
+   "file": "水-H2O.json",
+   "bytes": 28910,
+   "sha256": "c3617648b3a4b4d30463a13e03c2b68008c617c1df5e8946b7762fa58fb1e308"
+  },
+  {
+   "button": "saveGeometry",
+   "file": "水-H2O.geometry.json",
+   "bytes": 1298,
+   "sha256": "1826628040325247e1bcaa18ee500e7277d539b465364db3f0ab4924c0686a1b"
+  },
+  {
+   "button": "saveGLB",
+   "file": "水-H2O.glb",
+   "bytes": 59052,
+   "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6"
+  },
+  {
+   "button": "saveFilm",
+   "file": "水-H2O.mp4",
+   "bytes": 232460,
+   "sha256": "185d95939210d9e7e76136eb9c0b70b226327f22f421fb24486e9e26bae13da6"
+  },
+  {
+   "button": "saveGeometry",
+   "file": "氯化钠-NaCl.geometry.json",
+   "bytes": 5894,
+   "sha256": "3251e9501be720b942eb1e2f8dab152774abb20a921661cdd6abba06ed07b6cc"
+  },
+  {
+   "button": "saveFilm",
+   "file": "乙醇-CH3CH2OH.mp4",
+   "bytes": 419956,
+   "sha256": "610ac9466e4ad6a95b40d01fa65149429c1f960c991f65244e203d6f0fff1dcf"
+  }
+ ],
+ "motions": [
+  {
+   "id": "lab/mol/H2O",
+   "liveOnly": false,
+   "count": 151,
+   "frames": [
+    {
+     "frame": 0,
+     "id": "lab/mol/H2O",
+     "pts": 0,
+     "timestamp": 0,
+     "source": "VideoFrame",
+     "orientationError": 0,
+     "elapsedMs": 43263
+    },
+    {
+     "frame": 2,
+     "id": "lab/mol/H2O",
+     "pts": 2,
+     "timestamp": 83333,
+     "source": "VideoFrame",
+     "orientationError": 1.7178223864211528e-08,
+     "elapsedMs": 43697
+    },
+    {
+     "frame": 4,
+     "id": "lab/mol/H2O",
+     "pts": 4,
+     "timestamp": 166667,
+     "source": "VideoFrame",
+     "orientationError": 2.923014305600269e-08,
+     "elapsedMs": 43775
+    },
+    {
+     "frame": 5,
+     "id": "lab/mol/H2O",
+     "pts": 5,
+     "timestamp": 208333,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 43824
+    },
+    {
+     "frame": 7,
+     "id": "lab/mol/H2O",
+     "pts": 7,
+     "timestamp": 291667,
+     "source": "VideoFrame",
+     "orientationError": 3.503315361419457e-08,
+     "elapsedMs": 43903
+    },
+    {
+     "frame": 8,
+     "id": "lab/mol/H2O",
+     "pts": 8,
+     "timestamp": 333333,
+     "source": "VideoFrame",
+     "orientationError": 3.8626189580170944e-08,
+     "elapsedMs": 43931
+    },
+    {
+     "frame": 9,
+     "id": "lab/mol/H2O",
+     "pts": 9,
+     "timestamp": 375000,
+     "source": "VideoFrame",
+     "orientationError": 2.5544638265762032e-08,
+     "elapsedMs": 43950
+    },
+    {
+     "frame": 10,
+     "id": "lab/mol/H2O",
+     "pts": 10,
+     "timestamp": 416667,
+     "source": "VideoFrame",
+     "orientationError": 3.208487897587986e-08,
+     "elapsedMs": 43975
+    },
+    {
+     "frame": 11,
+     "id": "lab/mol/H2O",
+     "pts": 11,
+     "timestamp": 458333,
+     "source": "VideoFrame",
+     "orientationError": 3.872336734600523e-08,
+     "elapsedMs": 44001
+    },
+    {
+     "frame": 12,
+     "id": "lab/mol/H2O",
+     "pts": 12,
+     "timestamp": 500000,
+     "source": "VideoFrame",
+     "orientationError": 2.2016128253810052e-08,
+     "elapsedMs": 44028
+    },
+    {
+     "frame": 13,
+     "id": "lab/mol/H2O",
+     "pts": 13,
+     "timestamp": 541667,
+     "source": "VideoFrame",
+     "orientationError": 4.764103483934079e-08,
+     "elapsedMs": 44113
+    },
+    {
+     "frame": 17,
+     "id": "lab/mol/H2O",
+     "pts": 17,
+     "timestamp": 708333,
+     "source": "VideoFrame",
+     "orientationError": 1.8184932337739212e-08,
+     "elapsedMs": 44174
+    },
+    {
+     "frame": 18,
+     "id": "lab/mol/H2O",
+     "pts": 18,
+     "timestamp": 750000,
+     "source": "VideoFrame",
+     "orientationError": 3.5732208858441084e-08,
+     "elapsedMs": 44192
+    },
+    {
+     "frame": 19,
+     "id": "lab/mol/H2O",
+     "pts": 19,
+     "timestamp": 791667,
+     "source": "VideoFrame",
+     "orientationError": 2.2286075762600888e-08,
+     "elapsedMs": 44210
+    },
+    {
+     "frame": 20,
+     "id": "lab/mol/H2O",
+     "pts": 20,
+     "timestamp": 833333,
+     "source": "VideoFrame",
+     "orientationError": 3.4696838402403785e-08,
+     "elapsedMs": 44230
+    },
+    {
+     "frame": 21,
+     "id": "lab/mol/H2O",
+     "pts": 21,
+     "timestamp": 875000,
+     "source": "VideoFrame",
+     "orientationError": 4.6607779968788066e-08,
+     "elapsedMs": 44241
+    },
+    {
+     "frame": 23,
+     "id": "lab/mol/H2O",
+     "pts": 23,
+     "timestamp": 958333,
+     "source": "VideoFrame",
+     "orientationError": 3.659470348971183e-08,
+     "elapsedMs": 44261
+    },
+    {
+     "frame": 24,
+     "id": "lab/mol/H2O",
+     "pts": 24,
+     "timestamp": 1000000,
+     "source": "VideoFrame",
+     "orientationError": 3.251128677383974e-08,
+     "elapsedMs": 44282
+    },
+    {
+     "frame": 25,
+     "id": "lab/mol/H2O",
+     "pts": 25,
+     "timestamp": 1041667,
+     "source": "VideoFrame",
+     "orientationError": 2.54729889404004e-08,
+     "elapsedMs": 44306
+    },
+    {
+     "frame": 26,
+     "id": "lab/mol/H2O",
+     "pts": 26,
+     "timestamp": 1083333,
+     "source": "VideoFrame",
+     "orientationError": 2.980439472999308e-08,
+     "elapsedMs": 44377
+    },
+    {
+     "frame": 27,
+     "id": "lab/mol/H2O",
+     "pts": 27,
+     "timestamp": 1125000,
+     "source": "VideoFrame",
+     "orientationError": 6.876556657431365e-09,
+     "elapsedMs": 44406
+    },
+    {
+     "frame": 28,
+     "id": "lab/mol/H2O",
+     "pts": 28,
+     "timestamp": 1166667,
+     "source": "VideoFrame",
+     "orientationError": 4.153268839957036e-08,
+     "elapsedMs": 44446
+    },
+    {
+     "frame": 29,
+     "id": "lab/mol/H2O",
+     "pts": 29,
+     "timestamp": 1208333,
+     "source": "VideoFrame",
+     "orientationError": 2.4578143964504306e-08,
+     "elapsedMs": 44484
+    },
+    {
+     "frame": 30,
+     "id": "lab/mol/H2O",
+     "pts": 30,
+     "timestamp": 1250000,
+     "source": "VideoFrame",
+     "orientationError": 3.682599758469962e-08,
+     "elapsedMs": 44514
+    },
+    {
+     "frame": 31,
+     "id": "lab/mol/H2O",
+     "pts": 31,
+     "timestamp": 1291667,
+     "source": "VideoFrame",
+     "orientationError": 4.162675892871448e-08,
+     "elapsedMs": 44545
+    },
+    {
+     "frame": 32,
+     "id": "lab/mol/H2O",
+     "pts": 32,
+     "timestamp": 1333333,
+     "source": "VideoFrame",
+     "orientationError": 3.784438762366449e-09,
+     "elapsedMs": 44590
+    },
+    {
+     "frame": 33,
+     "id": "lab/mol/H2O",
+     "pts": 33,
+     "timestamp": 1375000,
+     "source": "VideoFrame",
+     "orientationError": 4.419322174875617e-08,
+     "elapsedMs": 44643
+    },
+    {
+     "frame": 34,
+     "id": "lab/mol/H2O",
+     "pts": 34,
+     "timestamp": 1416667,
+     "source": "VideoFrame",
+     "orientationError": 4.934963204750176e-08,
+     "elapsedMs": 44682
+    },
+    {
+     "frame": 35,
+     "id": "lab/mol/H2O",
+     "pts": 35,
+     "timestamp": 1458333,
+     "source": "VideoFrame",
+     "orientationError": 1.942524829878778e-08,
+     "elapsedMs": 44738
+    },
+    {
+     "frame": 36,
+     "id": "lab/mol/H2O",
+     "pts": 36,
+     "timestamp": 1500000,
+     "source": "VideoFrame",
+     "orientationError": 3.3019602163619766e-08,
+     "elapsedMs": 44778
+    },
+    {
+     "frame": 37,
+     "id": "lab/mol/H2O",
+     "pts": 37,
+     "timestamp": 1541667,
+     "source": "VideoFrame",
+     "orientationError": 4.58788982360403e-08,
+     "elapsedMs": 44815
+    },
+    {
+     "frame": 38,
+     "id": "lab/mol/H2O",
+     "pts": 38,
+     "timestamp": 1583333,
+     "source": "VideoFrame",
+     "orientationError": 1.5408384790305263e-08,
+     "elapsedMs": 44860
+    },
+    {
+     "frame": 39,
+     "id": "lab/mol/H2O",
+     "pts": 39,
+     "timestamp": 1625000,
+     "source": "VideoFrame",
+     "orientationError": 3.148064497970893e-08,
+     "elapsedMs": 44883
+    },
+    {
+     "frame": 40,
+     "id": "lab/mol/H2O",
+     "pts": 40,
+     "timestamp": 1666667,
+     "source": "VideoFrame",
+     "orientationError": 4.029123512605537e-08,
+     "elapsedMs": 44959
+    },
+    {
+     "frame": 41,
+     "id": "lab/mol/H2O",
+     "pts": 41,
+     "timestamp": 1708333,
+     "source": "VideoFrame",
+     "orientationError": 4.922865048939684e-08,
+     "elapsedMs": 45007
+    },
+    {
+     "frame": 42,
+     "id": "lab/mol/H2O",
+     "pts": 42,
+     "timestamp": 1750000,
+     "source": "VideoFrame",
+     "orientationError": 4.663726305143001e-08,
+     "elapsedMs": 45028
+    },
+    {
+     "frame": 43,
+     "id": "lab/mol/H2O",
+     "pts": 43,
+     "timestamp": 1791667,
+     "source": "VideoFrame",
+     "orientationError": 4.746514270514979e-08,
+     "elapsedMs": 45047
+    },
+    {
+     "frame": 44,
+     "id": "lab/mol/H2O",
+     "pts": 44,
+     "timestamp": 1833333,
+     "source": "VideoFrame",
+     "orientationError": 1.5100068861961802e-08,
+     "elapsedMs": 45093
+    },
+    {
+     "frame": 45,
+     "id": "lab/mol/H2O",
+     "pts": 45,
+     "timestamp": 1875000,
+     "source": "VideoFrame",
+     "orientationError": 4.51529815759244e-08,
+     "elapsedMs": 45126
+    },
+    {
+     "frame": 46,
+     "id": "lab/mol/H2O",
+     "pts": 46,
+     "timestamp": 1916667,
+     "source": "VideoFrame",
+     "orientationError": 2.7302164307130283e-08,
+     "elapsedMs": 45179
+    },
+    {
+     "frame": 47,
+     "id": "lab/mol/H2O",
+     "pts": 47,
+     "timestamp": 1958333,
+     "source": "VideoFrame",
+     "orientationError": 3.500961165414651e-08,
+     "elapsedMs": 45221
+    },
+    {
+     "frame": 48,
+     "id": "lab/mol/H2O",
+     "pts": 48,
+     "timestamp": 2000000,
+     "source": "VideoFrame",
+     "orientationError": 1.8813452573596123e-08,
+     "elapsedMs": 45269
+    },
+    {
+     "frame": 49,
+     "id": "lab/mol/H2O",
+     "pts": 49,
+     "timestamp": 2041667,
+     "source": "VideoFrame",
+     "orientationError": 3.500961165414651e-08,
+     "elapsedMs": 45313
+    },
+    {
+     "frame": 50,
+     "id": "lab/mol/H2O",
+     "pts": 50,
+     "timestamp": 2083333,
+     "source": "VideoFrame",
+     "orientationError": 2.7302164307130283e-08,
+     "elapsedMs": 45412
+    },
+    {
+     "frame": 52,
+     "id": "lab/mol/H2O",
+     "pts": 52,
+     "timestamp": 2166667,
+     "source": "VideoFrame",
+     "orientationError": 1.5100068861961802e-08,
+     "elapsedMs": 45495
+    },
+    {
+     "frame": 54,
+     "id": "lab/mol/H2O",
+     "pts": 54,
+     "timestamp": 2250000,
+     "source": "VideoFrame",
+     "orientationError": 4.663726305143001e-08,
+     "elapsedMs": 45595
+    },
+    {
+     "frame": 56,
+     "id": "lab/mol/H2O",
+     "pts": 56,
+     "timestamp": 2333333,
+     "source": "VideoFrame",
+     "orientationError": 4.029123512605537e-08,
+     "elapsedMs": 45681
+    },
+    {
+     "frame": 58,
+     "id": "lab/mol/H2O",
+     "pts": 58,
+     "timestamp": 2416667,
+     "source": "VideoFrame",
+     "orientationError": 1.5408384790305263e-08,
+     "elapsedMs": 45739
+    },
+    {
+     "frame": 59,
+     "id": "lab/mol/H2O",
+     "pts": 59,
+     "timestamp": 2458333,
+     "source": "VideoFrame",
+     "orientationError": 4.58788982360403e-08,
+     "elapsedMs": 45800
+    },
+    {
+     "frame": 61,
+     "id": "lab/mol/H2O",
+     "pts": 61,
+     "timestamp": 2541667,
+     "source": "VideoFrame",
+     "orientationError": 1.942524829878778e-08,
+     "elapsedMs": 45842
+    },
+    {
+     "frame": 62,
+     "id": "lab/mol/H2O",
+     "pts": 62,
+     "timestamp": 2583333,
+     "source": "VideoFrame",
+     "orientationError": 4.9349631936479454e-08,
+     "elapsedMs": 45875
+    },
+    {
+     "frame": 63,
+     "id": "lab/mol/H2O",
+     "pts": 63,
+     "timestamp": 2625000,
+     "source": "VideoFrame",
+     "orientationError": 4.419322163773387e-08,
+     "elapsedMs": 45904
+    },
+    {
+     "frame": 64,
+     "id": "lab/mol/H2O",
+     "pts": 64,
+     "timestamp": 2666667,
+     "source": "VideoFrame",
+     "orientationError": 3.784438651344146e-09,
+     "elapsedMs": 46810
+    },
+    {
+     "frame": 68,
+     "id": "lab/mol/H2O",
+     "pts": 68,
+     "timestamp": 2833333,
+     "source": "VideoFrame",
+     "orientationError": 4.153268839957036e-08,
+     "elapsedMs": 46878
+    },
+    {
+     "frame": 69,
+     "id": "lab/mol/H2O",
+     "pts": 69,
+     "timestamp": 2875000,
+     "source": "VideoFrame",
+     "orientationError": 6.876556657431365e-09,
+     "elapsedMs": 46911
+    },
+    {
+     "frame": 70,
+     "id": "lab/mol/H2O",
+     "pts": 70,
+     "timestamp": 2916667,
+     "source": "VideoFrame",
+     "orientationError": 2.980439472999308e-08,
+     "elapsedMs": 46967
+    },
+    {
+     "frame": 71,
+     "id": "lab/mol/H2O",
+     "pts": 71,
+     "timestamp": 2958333,
+     "source": "VideoFrame",
+     "orientationError": 2.54729890514227e-08,
+     "elapsedMs": 46982
+    },
+    {
+     "frame": 72,
+     "id": "lab/mol/H2O",
+     "pts": 72,
+     "timestamp": 3000000,
+     "source": "VideoFrame",
+     "orientationError": 3.251128677383974e-08,
+     "elapsedMs": 47002
+    },
+    {
+     "frame": 73,
+     "id": "lab/mol/H2O",
+     "pts": 73,
+     "timestamp": 3041667,
+     "source": "VideoFrame",
+     "orientationError": 3.659470371175644e-08,
+     "elapsedMs": 47026
+    },
+    {
+     "frame": 75,
+     "id": "lab/mol/H2O",
+     "pts": 75,
+     "timestamp": 3125000,
+     "source": "VideoFrame",
+     "orientationError": 4.6607779968788066e-08,
+     "elapsedMs": 47072
+    },
+    {
+     "frame": 76,
+     "id": "lab/mol/H2O",
+     "pts": 76,
+     "timestamp": 3166667,
+     "source": "VideoFrame",
+     "orientationError": 3.469683829138148e-08,
+     "elapsedMs": 47106
+    },
+    {
+     "frame": 77,
+     "id": "lab/mol/H2O",
+     "pts": 77,
+     "timestamp": 3208333,
+     "source": "VideoFrame",
+     "orientationError": 2.2286075762600888e-08,
+     "elapsedMs": 47131
+    },
+    {
+     "frame": 78,
+     "id": "lab/mol/H2O",
+     "pts": 78,
+     "timestamp": 3250000,
+     "source": "VideoFrame",
+     "orientationError": 3.5732208858441084e-08,
+     "elapsedMs": 47161
+    },
+    {
+     "frame": 79,
+     "id": "lab/mol/H2O",
+     "pts": 79,
+     "timestamp": 3291667,
+     "source": "VideoFrame",
+     "orientationError": 1.8184932393250364e-08,
+     "elapsedMs": 47194
+    },
+    {
+     "frame": 80,
+     "id": "lab/mol/H2O",
+     "pts": 80,
+     "timestamp": 3333333,
+     "source": "VideoFrame",
+     "orientationError": 4.510252071820986e-08,
+     "elapsedMs": 47225
+    },
+    {
+     "frame": 81,
+     "id": "lab/mol/H2O",
+     "pts": 81,
+     "timestamp": 3375000,
+     "source": "VideoFrame",
+     "orientationError": 4.6805456066500994e-08,
+     "elapsedMs": 47258
+    },
+    {
+     "frame": 82,
+     "id": "lab/mol/H2O",
+     "pts": 82,
+     "timestamp": 3416667,
+     "source": "VideoFrame",
+     "orientationError": 3.6965626559748443e-08,
+     "elapsedMs": 47293
+    },
+    {
+     "frame": 83,
+     "id": "lab/mol/H2O",
+     "pts": 83,
+     "timestamp": 3458333,
+     "source": "VideoFrame",
+     "orientationError": 4.764103492260752e-08,
+     "elapsedMs": 47313
+    },
+    {
+     "frame": 84,
+     "id": "lab/mol/H2O",
+     "pts": 84,
+     "timestamp": 3500000,
+     "source": "VideoFrame",
+     "orientationError": 2.201612833707678e-08,
+     "elapsedMs": 47329
+    },
+    {
+     "frame": 85,
+     "id": "lab/mol/H2O",
+     "pts": 85,
+     "timestamp": 3541667,
+     "source": "VideoFrame",
+     "orientationError": 3.872336737376081e-08,
+     "elapsedMs": 47351
+    },
+    {
+     "frame": 86,
+     "id": "lab/mol/H2O",
+     "pts": 86,
+     "timestamp": 3583333,
+     "source": "VideoFrame",
+     "orientationError": 3.208487897587986e-08,
+     "elapsedMs": 47370
+    },
+    {
+     "frame": 87,
+     "id": "lab/mol/H2O",
+     "pts": 87,
+     "timestamp": 3625000,
+     "source": "VideoFrame",
+     "orientationError": 2.5544638043717427e-08,
+     "elapsedMs": 47392
+    },
+    {
+     "frame": 88,
+     "id": "lab/mol/H2O",
+     "pts": 88,
+     "timestamp": 3666667,
+     "source": "VideoFrame",
+     "orientationError": 3.8626189580170944e-08,
+     "elapsedMs": 47417
+    },
+    {
+     "frame": 90,
+     "id": "lab/mol/H2O",
+     "pts": 90,
+     "timestamp": 3750000,
+     "source": "VideoFrame",
+     "orientationError": 4.0329560552221366e-08,
+     "elapsedMs": 47437
+    },
+    {
+     "frame": 91,
+     "id": "lab/mol/H2O",
+     "pts": 91,
+     "timestamp": 3791667,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 47457
+    },
+    {
+     "frame": 94,
+     "id": "lab/mol/H2O",
+     "pts": 94,
+     "timestamp": 3916667,
+     "source": "VideoFrame",
+     "orientationError": 1.7178223836455953e-08,
+     "elapsedMs": 47495
+    },
+    {
+     "frame": 95,
+     "id": "lab/mol/H2O",
+     "pts": 95,
+     "timestamp": 3958333,
+     "source": "VideoFrame",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 47543
+    },
+    {
+     "frame": 96,
+     "id": "lab/mol/H2O",
+     "pts": 96,
+     "timestamp": 4000000,
+     "source": "VideoFrame",
+     "orientationError": 6.123233995736766e-17,
+     "elapsedMs": 47582
+    },
+    {
+     "frame": 97,
+     "id": "lab/mol/H2O",
+     "pts": 97,
+     "timestamp": 4041667,
+     "source": "VideoFrame",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 47628
+    },
+    {
+     "frame": 98,
+     "id": "lab/mol/H2O",
+     "pts": 98,
+     "timestamp": 4083333,
+     "source": "VideoFrame",
+     "orientationError": 1.7178223961356043e-08,
+     "elapsedMs": 47669
+    },
+    {
+     "frame": 99,
+     "id": "lab/mol/H2O",
+     "pts": 99,
+     "timestamp": 4125000,
+     "source": "VideoFrame",
+     "orientationError": 4.379482754224284e-08,
+     "elapsedMs": 47698
+    },
+    {
+     "frame": 100,
+     "id": "lab/mol/H2O",
+     "pts": 100,
+     "timestamp": 4166667,
+     "source": "VideoFrame",
+     "orientationError": 2.9230143139269416e-08,
+     "elapsedMs": 47726
+    },
+    {
+     "frame": 101,
+     "id": "lab/mol/H2O",
+     "pts": 101,
+     "timestamp": 4208333,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 47758
+    },
+    {
+     "frame": 102,
+     "id": "lab/mol/H2O",
+     "pts": 102,
+     "timestamp": 4250000,
+     "source": "VideoFrame",
+     "orientationError": 4.0329560427321276e-08,
+     "elapsedMs": 47788
+    },
+    {
+     "frame": 105,
+     "id": "lab/mol/H2O",
+     "pts": 105,
+     "timestamp": 4375000,
+     "source": "VideoFrame",
+     "orientationError": 2.554463815473973e-08,
+     "elapsedMs": 47812
+    },
+    {
+     "frame": 106,
+     "id": "lab/mol/H2O",
+     "pts": 106,
+     "timestamp": 4416667,
+     "source": "VideoFrame",
+     "orientationError": 3.208487897587986e-08,
+     "elapsedMs": 47840
+    },
+    {
+     "frame": 107,
+     "id": "lab/mol/H2O",
+     "pts": 107,
+     "timestamp": 4458333,
+     "source": "VideoFrame",
+     "orientationError": 3.872336748478311e-08,
+     "elapsedMs": 47870
+    },
+    {
+     "frame": 108,
+     "id": "lab/mol/H2O",
+     "pts": 108,
+     "timestamp": 4500000,
+     "source": "VideoFrame",
+     "orientationError": 2.20161281982989e-08,
+     "elapsedMs": 47898
+    },
+    {
+     "frame": 109,
+     "id": "lab/mol/H2O",
+     "pts": 109,
+     "timestamp": 4541667,
+     "source": "VideoFrame",
+     "orientationError": 4.764103503362982e-08,
+     "elapsedMs": 47926
+    },
+    {
+     "frame": 111,
+     "id": "lab/mol/H2O",
+     "pts": 111,
+     "timestamp": 4625000,
+     "source": "VideoFrame",
+     "orientationError": 4.6805456066500994e-08,
+     "elapsedMs": 47963
+    },
+    {
+     "frame": 112,
+     "id": "lab/mol/H2O",
+     "pts": 112,
+     "timestamp": 4666667,
+     "source": "VideoFrame",
+     "orientationError": 4.510252060718756e-08,
+     "elapsedMs": 47992
+    },
+    {
+     "frame": 113,
+     "id": "lab/mol/H2O",
+     "pts": 113,
+     "timestamp": 4708333,
+     "source": "VideoFrame",
+     "orientationError": 1.818493228222806e-08,
+     "elapsedMs": 48019
+    },
+    {
+     "frame": 114,
+     "id": "lab/mol/H2O",
+     "pts": 114,
+     "timestamp": 4750000,
+     "source": "VideoFrame",
+     "orientationError": 3.5732208969463386e-08,
+     "elapsedMs": 48077
+    },
+    {
+     "frame": 115,
+     "id": "lab/mol/H2O",
+     "pts": 115,
+     "timestamp": 4791667,
+     "source": "VideoFrame",
+     "orientationError": 2.228607587362319e-08,
+     "elapsedMs": 48104
+    },
+    {
+     "frame": 116,
+     "id": "lab/mol/H2O",
+     "pts": 116,
+     "timestamp": 4833333,
+     "source": "VideoFrame",
+     "orientationError": 3.4696838402403785e-08,
+     "elapsedMs": 48131
+    },
+    {
+     "frame": 117,
+     "id": "lab/mol/H2O",
+     "pts": 117,
+     "timestamp": 4875000,
+     "source": "VideoFrame",
+     "orientationError": 4.660778007981037e-08,
+     "elapsedMs": 48163
+    },
+    {
+     "frame": 118,
+     "id": "lab/mol/H2O",
+     "pts": 118,
+     "timestamp": 4916667,
+     "source": "VideoFrame",
+     "orientationError": 4.79212334814072e-08,
+     "elapsedMs": 48189
+    },
+    {
+     "frame": 119,
+     "id": "lab/mol/H2O",
+     "pts": 119,
+     "timestamp": 4958333,
+     "source": "VideoFrame",
+     "orientationError": 3.659470337868953e-08,
+     "elapsedMs": 48233
+    },
+    {
+     "frame": 120,
+     "id": "lab/mol/H2O",
+     "pts": 120,
+     "timestamp": 5000000,
+     "source": "VideoFrame",
+     "orientationError": 3.2511286884862045e-08,
+     "elapsedMs": 48286
+    },
+    {
+     "frame": 121,
+     "id": "lab/mol/H2O",
+     "pts": 121,
+     "timestamp": 5041667,
+     "source": "VideoFrame",
+     "orientationError": 2.54729889404004e-08,
+     "elapsedMs": 48323
+    },
+    {
+     "frame": 122,
+     "id": "lab/mol/H2O",
+     "pts": 122,
+     "timestamp": 5083333,
+     "source": "VideoFrame",
+     "orientationError": 2.9804394618970775e-08,
+     "elapsedMs": 48359
+    },
+    {
+     "frame": 123,
+     "id": "lab/mol/H2O",
+     "pts": 123,
+     "timestamp": 5125000,
+     "source": "VideoFrame",
+     "orientationError": 6.876556546409063e-09,
+     "elapsedMs": 48396
+    },
+    {
+     "frame": 124,
+     "id": "lab/mol/H2O",
+     "pts": 124,
+     "timestamp": 5166667,
+     "source": "VideoFrame",
+     "orientationError": 4.153268839957036e-08,
+     "elapsedMs": 48439
+    },
+    {
+     "frame": 125,
+     "id": "lab/mol/H2O",
+     "pts": 125,
+     "timestamp": 5208333,
+     "source": "VideoFrame",
+     "orientationError": 2.4578143964504306e-08,
+     "elapsedMs": 48487
+    },
+    {
+     "frame": 126,
+     "id": "lab/mol/H2O",
+     "pts": 126,
+     "timestamp": 5250000,
+     "source": "VideoFrame",
+     "orientationError": 3.6825997695721924e-08,
+     "elapsedMs": 48580
+    },
+    {
+     "frame": 128,
+     "id": "lab/mol/H2O",
+     "pts": 128,
+     "timestamp": 5333333,
+     "source": "VideoFrame",
+     "orientationError": 3.784438762366449e-09,
+     "elapsedMs": 48653
+    },
+    {
+     "frame": 134,
+     "id": "lab/mol/H2O",
+     "pts": 134,
+     "timestamp": 5583333,
+     "source": "VideoFrame",
+     "orientationError": 1.5408384790305263e-08,
+     "elapsedMs": 48874
+    },
+    {
+     "frame": 135,
+     "id": "lab/mol/H2O",
+     "pts": 135,
+     "timestamp": 5625000,
+     "source": "VideoFrame",
+     "orientationError": 3.148064497970893e-08,
+     "elapsedMs": 48893
+    },
+    {
+     "frame": 136,
+     "id": "lab/mol/H2O",
+     "pts": 136,
+     "timestamp": 5666667,
+     "source": "VideoFrame",
+     "orientationError": 4.029123512605537e-08,
+     "elapsedMs": 48931
+    },
+    {
+     "frame": 137,
+     "id": "lab/mol/H2O",
+     "pts": 137,
+     "timestamp": 5708333,
+     "source": "VideoFrame",
+     "orientationError": 4.9228650267352236e-08,
+     "elapsedMs": 48982
+    },
+    {
+     "frame": 138,
+     "id": "lab/mol/H2O",
+     "pts": 138,
+     "timestamp": 5750000,
+     "source": "VideoFrame",
+     "orientationError": 4.663726294040771e-08,
+     "elapsedMs": 49076
+    },
+    {
+     "frame": 140,
+     "id": "lab/mol/H2O",
+     "pts": 140,
+     "timestamp": 5833333,
+     "source": "VideoFrame",
+     "orientationError": 1.5100068861961802e-08,
+     "elapsedMs": 49170
+    },
+    {
+     "frame": 142,
+     "id": "lab/mol/H2O",
+     "pts": 142,
+     "timestamp": 5916667,
+     "source": "VideoFrame",
+     "orientationError": 2.7302164418152586e-08,
+     "elapsedMs": 49206
+    },
+    {
+     "frame": 143,
+     "id": "lab/mol/H2O",
+     "pts": 143,
+     "timestamp": 5958333,
+     "source": "VideoFrame",
+     "orientationError": 3.500961154312421e-08,
+     "elapsedMs": 49249
+    },
+    {
+     "frame": 144,
+     "id": "lab/mol/H2O",
+     "pts": 144,
+     "timestamp": 6000000,
+     "source": "VideoFrame",
+     "orientationError": 1.8813452573596123e-08,
+     "elapsedMs": 49285
+    },
+    {
+     "frame": 145,
+     "id": "lab/mol/H2O",
+     "pts": 145,
+     "timestamp": 6041667,
+     "source": "VideoFrame",
+     "orientationError": 3.500961165414651e-08,
+     "elapsedMs": 49319
+    },
+    {
+     "frame": 146,
+     "id": "lab/mol/H2O",
+     "pts": 146,
+     "timestamp": 6083333,
+     "source": "VideoFrame",
+     "orientationError": 2.730216464019719e-08,
+     "elapsedMs": 49348
+    },
+    {
+     "frame": 147,
+     "id": "lab/mol/H2O",
+     "pts": 147,
+     "timestamp": 6125000,
+     "source": "VideoFrame",
+     "orientationError": 4.5152981797969005e-08,
+     "elapsedMs": 49378
+    },
+    {
+     "frame": 148,
+     "id": "lab/mol/H2O",
+     "pts": 148,
+     "timestamp": 6166667,
+     "source": "VideoFrame",
+     "orientationError": 1.5100068972984104e-08,
+     "elapsedMs": 49436
+    },
+    {
+     "frame": 149,
+     "id": "lab/mol/H2O",
+     "pts": 149,
+     "timestamp": 6208333,
+     "source": "VideoFrame",
+     "orientationError": 4.7465142594127485e-08,
+     "elapsedMs": 49479
+    },
+    {
+     "frame": 150,
+     "id": "lab/mol/H2O",
+     "pts": 150,
+     "timestamp": 6250000,
+     "source": "VideoFrame",
+     "orientationError": 4.663726305143001e-08,
+     "elapsedMs": 49519
+    },
+    {
+     "frame": 151,
+     "id": "lab/mol/H2O",
+     "pts": 151,
+     "timestamp": 6291667,
+     "source": "VideoFrame",
+     "orientationError": 4.9228650156329934e-08,
+     "elapsedMs": 49585
+    },
+    {
+     "frame": 152,
+     "id": "lab/mol/H2O",
+     "pts": 152,
+     "timestamp": 6333333,
+     "source": "VideoFrame",
+     "orientationError": 4.029123501503307e-08,
+     "elapsedMs": 49636
+    },
+    {
+     "frame": 153,
+     "id": "lab/mol/H2O",
+     "pts": 153,
+     "timestamp": 6375000,
+     "source": "VideoFrame",
+     "orientationError": 3.1480644868686625e-08,
+     "elapsedMs": 49681
+    },
+    {
+     "frame": 154,
+     "id": "lab/mol/H2O",
+     "pts": 154,
+     "timestamp": 6416667,
+     "source": "VideoFrame",
+     "orientationError": 1.5408384901327565e-08,
+     "elapsedMs": 49730
+    },
+    {
+     "frame": 156,
+     "id": "lab/mol/H2O",
+     "pts": 156,
+     "timestamp": 6500000,
+     "source": "VideoFrame",
+     "orientationError": 3.301960249668667e-08,
+     "elapsedMs": 49784
+    },
+    {
+     "frame": 157,
+     "id": "lab/mol/H2O",
+     "pts": 157,
+     "timestamp": 6541667,
+     "source": "VideoFrame",
+     "orientationError": 1.9425248076743173e-08,
+     "elapsedMs": 49815
+    },
+    {
+     "frame": 158,
+     "id": "lab/mol/H2O",
+     "pts": 158,
+     "timestamp": 6583333,
+     "source": "VideoFrame",
+     "orientationError": 4.9349631936479454e-08,
+     "elapsedMs": 49841
+    },
+    {
+     "frame": 159,
+     "id": "lab/mol/H2O",
+     "pts": 159,
+     "timestamp": 6625000,
+     "source": "VideoFrame",
+     "orientationError": 4.419322174875617e-08,
+     "elapsedMs": 49878
+    },
+    {
+     "frame": 160,
+     "id": "lab/mol/H2O",
+     "pts": 160,
+     "timestamp": 6666667,
+     "source": "VideoFrame",
+     "orientationError": 3.784438762366449e-09,
+     "elapsedMs": 49924
+    },
+    {
+     "frame": 161,
+     "id": "lab/mol/H2O",
+     "pts": 161,
+     "timestamp": 6708333,
+     "source": "VideoFrame",
+     "orientationError": 4.1626758706669875e-08,
+     "elapsedMs": 49959
+    },
+    {
+     "frame": 162,
+     "id": "lab/mol/H2O",
+     "pts": 162,
+     "timestamp": 6750000,
+     "source": "VideoFrame",
+     "orientationError": 3.682599786225538e-08,
+     "elapsedMs": 50017
+    },
+    {
+     "frame": 163,
+     "id": "lab/mol/H2O",
+     "pts": 163,
+     "timestamp": 6791667,
+     "source": "VideoFrame",
+     "orientationError": 2.457814407552661e-08,
+     "elapsedMs": 50041
+    },
+    {
+     "frame": 164,
+     "id": "lab/mol/H2O",
+     "pts": 164,
+     "timestamp": 6833333,
+     "source": "VideoFrame",
+     "orientationError": 4.1532688177525756e-08,
+     "elapsedMs": 50104
+    },
+    {
+     "frame": 165,
+     "id": "lab/mol/H2O",
+     "pts": 165,
+     "timestamp": 6875000,
+     "source": "VideoFrame",
+     "orientationError": 6.87655687947597e-09,
+     "elapsedMs": 50156
+    },
+    {
+     "frame": 166,
+     "id": "lab/mol/H2O",
+     "pts": 166,
+     "timestamp": 6916667,
+     "source": "VideoFrame",
+     "orientationError": 2.9804394618970775e-08,
+     "elapsedMs": 50208
+    },
+    {
+     "frame": 167,
+     "id": "lab/mol/H2O",
+     "pts": 167,
+     "timestamp": 6958333,
+     "source": "VideoFrame",
+     "orientationError": 2.5472989162445003e-08,
+     "elapsedMs": 50229
+    },
+    {
+     "frame": 168,
+     "id": "lab/mol/H2O",
+     "pts": 168,
+     "timestamp": 7000000,
+     "source": "VideoFrame",
+     "orientationError": 3.251128677383974e-08,
+     "elapsedMs": 50269
+    },
+    {
+     "frame": 169,
+     "id": "lab/mol/H2O",
+     "pts": 169,
+     "timestamp": 7041667,
+     "source": "VideoFrame",
+     "orientationError": 3.6594703600734135e-08,
+     "elapsedMs": 50354
+    },
+    {
+     "frame": 171,
+     "id": "lab/mol/H2O",
+     "pts": 171,
+     "timestamp": 7125000,
+     "source": "VideoFrame",
+     "orientationError": 4.660777969123231e-08,
+     "elapsedMs": 50438
+    },
+    {
+     "frame": 172,
+     "id": "lab/mol/H2O",
+     "pts": 172,
+     "timestamp": 7166667,
+     "source": "VideoFrame",
+     "orientationError": 3.469683823587033e-08,
+     "elapsedMs": 50491
+    },
+    {
+     "frame": 173,
+     "id": "lab/mol/H2O",
+     "pts": 173,
+     "timestamp": 7208333,
+     "source": "VideoFrame",
+     "orientationError": 2.2286075762600888e-08,
+     "elapsedMs": 50525
+    },
+    {
+     "frame": 174,
+     "id": "lab/mol/H2O",
+     "pts": 174,
+     "timestamp": 7250000,
+     "source": "VideoFrame",
+     "orientationError": 3.573220874741878e-08,
+     "elapsedMs": 50561
+    },
+    {
+     "frame": 175,
+     "id": "lab/mol/H2O",
+     "pts": 175,
+     "timestamp": 7291667,
+     "source": "VideoFrame",
+     "orientationError": 1.818493267080612e-08,
+     "elapsedMs": 50648
+    },
+    {
+     "frame": 178,
+     "id": "lab/mol/H2O",
+     "pts": 178,
+     "timestamp": 7416667,
+     "source": "VideoFrame",
+     "orientationError": 3.69656267262819e-08,
+     "elapsedMs": 50724
+    },
+    {
+     "frame": 179,
+     "id": "lab/mol/H2O",
+     "pts": 179,
+     "timestamp": 7458333,
+     "source": "VideoFrame",
+     "orientationError": 4.7641034867096366e-08,
+     "elapsedMs": 50763
+    },
+    {
+     "frame": 180,
+     "id": "lab/mol/H2O",
+     "pts": 180,
+     "timestamp": 7500000,
+     "source": "VideoFrame",
+     "orientationError": 2.2016128170543325e-08,
+     "elapsedMs": 51093
+    },
+    {
+     "frame": 185,
+     "id": "lab/mol/H2O",
+     "pts": 185,
+     "timestamp": 7708333,
+     "source": "VideoFrame",
+     "orientationError": 3.503315328112766e-08,
+     "elapsedMs": 51192
+    },
+    {
+     "frame": 187,
+     "id": "lab/mol/H2O",
+     "pts": 187,
+     "timestamp": 7791667,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 51285
+    },
+    {
+     "frame": 188,
+     "id": "lab/mol/H2O",
+     "pts": 188,
+     "timestamp": 7833333,
+     "source": "VideoFrame",
+     "orientationError": 2.923014311151384e-08,
+     "elapsedMs": 51330
+    },
+    {
+     "frame": 191,
+     "id": "lab/mol/H2O",
+     "pts": 191,
+     "timestamp": 7958333,
+     "source": "VideoFrame",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 51357
+    }
+   ],
+   "end": {
+    "id": "lab/mol/H2O",
+    "frame": "191",
+    "pose": "0.0000000 0.0163617 0.0000000 -0.9998661",
+    "zoom": "1.00000",
+    "grid": "true",
+    "free": "false",
+    "dragging": "0",
+    "triangles": "8376",
+    "digest": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "mode": "pts",
+    "notice": "",
+    "sheet": false,
+    "error": null,
+    "status": "按记录帧对齐",
+    "paused": true,
+    "ready": 4,
+    "time": 7.96875,
+    "seeking": false
+   }
+  },
+  {
+   "id": "lab/mol/NH3",
+   "liveOnly": false,
+   "count": 7,
+   "frames": [
+    {
+     "frame": 0,
+     "id": "lab/mol/NH3",
+     "pts": 0,
+     "timestamp": 0,
+     "source": "VideoFrame",
+     "orientationError": 0,
+     "elapsedMs": 56562
+    },
+    {
+     "frame": 1,
+     "id": "lab/mol/NH3",
+     "pts": 1,
+     "timestamp": 41667,
+     "source": "VideoFrame",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 56637
+    },
+    {
+     "frame": 2,
+     "id": "lab/mol/NH3",
+     "pts": 2,
+     "timestamp": 83333,
+     "source": "VideoFrame",
+     "orientationError": 1.7178223864211528e-08,
+     "elapsedMs": 56708
+    },
+    {
+     "frame": 4,
+     "id": "lab/mol/NH3",
+     "pts": 4,
+     "timestamp": 166667,
+     "source": "VideoFrame",
+     "orientationError": 2.923014305600269e-08,
+     "elapsedMs": 56770
+    },
+    {
+     "frame": 5,
+     "id": "lab/mol/NH3",
+     "pts": 5,
+     "timestamp": 208333,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 56799
+    },
+    {
+     "frame": 6,
+     "id": "lab/mol/NH3",
+     "pts": 6,
+     "timestamp": 250000,
+     "source": "VideoFrame",
+     "orientationError": 4.032956060773252e-08,
+     "elapsedMs": 56824
+    },
+    {
+     "frame": 7,
+     "id": "lab/mol/NH3",
+     "pts": 7,
+     "timestamp": 291667,
+     "source": "VideoFrame",
+     "orientationError": 3.503315361419457e-08,
+     "elapsedMs": 56864
+    }
+   ],
+   "end": {
+    "frame": "7",
+    "pose": "0.0000000 0.1142870 0.0000000 0.9934478",
+    "zoom": "1.00000",
+    "grid": "true",
+    "free": "false",
+    "dragging": "0",
+    "triangles": "11200",
+    "id": "lab/mol/NH3",
+    "digest": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "mode": "pts",
+    "notice": "",
+    "sheet": false,
+    "error": null,
+    "status": "按记录帧对齐",
+    "paused": true,
+    "ready": 4,
+    "time": 0.302083,
+    "seeking": false
+   }
+  },
+  {
+   "id": "lab/mol/CH4",
+   "liveOnly": false,
+   "count": 7,
+   "frames": [
+    {
+     "frame": 0,
+     "id": "lab/mol/CH4",
+     "pts": 0,
+     "timestamp": 0,
+     "source": "VideoFrame",
+     "orientationError": 0,
+     "elapsedMs": 62201
+    },
+    {
+     "frame": 1,
+     "id": "lab/mol/CH4",
+     "pts": 1,
+     "timestamp": 41667,
+     "source": "VideoFrame",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 62267
+    },
+    {
+     "frame": 2,
+     "id": "lab/mol/CH4",
+     "pts": 2,
+     "timestamp": 83333,
+     "source": "VideoFrame",
+     "orientationError": 1.7178223864211528e-08,
+     "elapsedMs": 62318
+    },
+    {
+     "frame": 3,
+     "id": "lab/mol/CH4",
+     "pts": 3,
+     "timestamp": 125000,
+     "source": "VideoFrame",
+     "orientationError": 4.379482754224284e-08,
+     "elapsedMs": 62340
+    },
+    {
+     "frame": 4,
+     "id": "lab/mol/CH4",
+     "pts": 4,
+     "timestamp": 166667,
+     "source": "VideoFrame",
+     "orientationError": 2.923014305600269e-08,
+     "elapsedMs": 62384
+    },
+    {
+     "frame": 5,
+     "id": "lab/mol/CH4",
+     "pts": 5,
+     "timestamp": 208333,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 62430
+    },
+    {
+     "frame": 6,
+     "id": "lab/mol/CH4",
+     "pts": 6,
+     "timestamp": 250000,
+     "source": "VideoFrame",
+     "orientationError": 4.032956060773252e-08,
+     "elapsedMs": 62464
+    }
+   ],
+   "end": {
+    "frame": "6",
+    "pose": "0.0000000 0.0980171 0.0000000 0.9951847",
+    "zoom": "1.00000",
+    "grid": "true",
+    "free": "false",
+    "dragging": "0",
+    "triangles": "14024",
+    "id": "lab/mol/CH4",
+    "digest": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "mode": "pts",
+    "notice": "",
+    "sheet": false,
+    "error": null,
+    "status": "按记录帧对齐",
+    "paused": true,
+    "ready": 4,
+    "time": 0.260415,
+    "seeking": false
+   }
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "liveOnly": false,
+   "count": 12,
+   "frames": [
+    {
+     "frame": 0,
+     "id": "lab/mol/C6H6",
+     "pts": 0,
+     "timestamp": 0,
+     "source": "VideoFrame",
+     "orientationError": 0,
+     "elapsedMs": 68103
+    },
+    {
+     "frame": 1,
+     "id": "lab/mol/C6H6",
+     "pts": 1,
+     "timestamp": 41667,
+     "source": "VideoFrame",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 68154
+    },
+    {
+     "frame": 2,
+     "id": "lab/mol/C6H6",
+     "pts": 2,
+     "timestamp": 83333,
+     "source": "VideoFrame",
+     "orientationError": 1.7178223864211528e-08,
+     "elapsedMs": 68213
+    },
+    {
+     "frame": 3,
+     "id": "lab/mol/C6H6",
+     "pts": 3,
+     "timestamp": 125000,
+     "source": "VideoFrame",
+     "orientationError": 4.379482754224284e-08,
+     "elapsedMs": 68253
+    },
+    {
+     "frame": 4,
+     "id": "lab/mol/C6H6",
+     "pts": 4,
+     "timestamp": 166667,
+     "source": "VideoFrame",
+     "orientationError": 2.923014305600269e-08,
+     "elapsedMs": 68301
+    },
+    {
+     "frame": 5,
+     "id": "lab/mol/C6H6",
+     "pts": 5,
+     "timestamp": 208333,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 68321
+    },
+    {
+     "frame": 6,
+     "id": "lab/mol/C6H6",
+     "pts": 6,
+     "timestamp": 250000,
+     "source": "VideoFrame",
+     "orientationError": 4.032956060773252e-08,
+     "elapsedMs": 68373
+    },
+    {
+     "frame": 7,
+     "id": "lab/mol/C6H6",
+     "pts": 7,
+     "timestamp": 291667,
+     "source": "VideoFrame",
+     "orientationError": 3.503315361419457e-08,
+     "elapsedMs": 68433
+    },
+    {
+     "frame": 8,
+     "id": "lab/mol/C6H6",
+     "pts": 8,
+     "timestamp": 333333,
+     "source": "VideoFrame",
+     "orientationError": 3.8626189580170944e-08,
+     "elapsedMs": 68499
+    },
+    {
+     "frame": 9,
+     "id": "lab/mol/C6H6",
+     "pts": 9,
+     "timestamp": 375000,
+     "source": "VideoFrame",
+     "orientationError": 2.5544638265762032e-08,
+     "elapsedMs": 68524
+    },
+    {
+     "frame": 10,
+     "id": "lab/mol/C6H6",
+     "pts": 10,
+     "timestamp": 416667,
+     "source": "VideoFrame",
+     "orientationError": 3.208487897587986e-08,
+     "elapsedMs": 68543
+    },
+    {
+     "frame": 11,
+     "id": "lab/mol/C6H6",
+     "pts": 11,
+     "timestamp": 458333,
+     "source": "VideoFrame",
+     "orientationError": 3.872336734600523e-08,
+     "elapsedMs": 68580
+    }
+   ],
+   "end": {
+    "frame": "11",
+    "pose": "0.0000000 0.1790169 0.0000000 0.9838460",
+    "zoom": "1.00000",
+    "grid": "true",
+    "free": "false",
+    "dragging": "0",
+    "triangles": "39648",
+    "id": "lab/mol/C6H6",
+    "digest": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e",
+    "mode": "pts",
+    "notice": "",
+    "sheet": false,
+    "error": null,
+    "status": "按记录帧对齐",
+    "paused": true,
+    "ready": 4,
+    "time": 0.46875,
+    "seeking": false
+   }
+  },
+  {
+   "id": "lab/mol/CO2",
+   "liveOnly": false,
+   "count": 9,
+   "frames": [
+    {
+     "frame": 0,
+     "id": "lab/mol/CO2",
+     "pts": 0,
+     "timestamp": 0,
+     "source": "VideoFrame",
+     "orientationError": 0,
+     "elapsedMs": 73967
+    },
+    {
+     "frame": 1,
+     "id": "lab/mol/CO2",
+     "pts": 1,
+     "timestamp": 41667,
+     "source": "VideoFrame",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 74005
+    },
+    {
+     "frame": 2,
+     "id": "lab/mol/CO2",
+     "pts": 2,
+     "timestamp": 83333,
+     "source": "VideoFrame",
+     "orientationError": 1.7178223864211528e-08,
+     "elapsedMs": 74100
+    },
+    {
+     "frame": 4,
+     "id": "lab/mol/CO2",
+     "pts": 4,
+     "timestamp": 166667,
+     "source": "VideoFrame",
+     "orientationError": 2.923014305600269e-08,
+     "elapsedMs": 74127
+    },
+    {
+     "frame": 5,
+     "id": "lab/mol/CO2",
+     "pts": 5,
+     "timestamp": 208333,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 74172
+    },
+    {
+     "frame": 6,
+     "id": "lab/mol/CO2",
+     "pts": 6,
+     "timestamp": 250000,
+     "source": "VideoFrame",
+     "orientationError": 4.032956060773252e-08,
+     "elapsedMs": 74213
+    },
+    {
+     "frame": 7,
+     "id": "lab/mol/CO2",
+     "pts": 7,
+     "timestamp": 291667,
+     "source": "VideoFrame",
+     "orientationError": 3.503315361419457e-08,
+     "elapsedMs": 74247
+    },
+    {
+     "frame": 8,
+     "id": "lab/mol/CO2",
+     "pts": 8,
+     "timestamp": 333333,
+     "source": "VideoFrame",
+     "orientationError": 3.8626189580170944e-08,
+     "elapsedMs": 74285
+    },
+    {
+     "frame": 9,
+     "id": "lab/mol/CO2",
+     "pts": 9,
+     "timestamp": 375000,
+     "source": "VideoFrame",
+     "orientationError": 2.5544638265762032e-08,
+     "elapsedMs": 74312
+    }
+   ],
+   "end": {
+    "frame": "9",
+    "pose": "0.0000000 0.1467305 0.0000000 0.9891765",
+    "zoom": "1.00000",
+    "grid": "true",
+    "free": "false",
+    "dragging": "0",
+    "triangles": "8568",
+    "id": "lab/mol/CO2",
+    "digest": "1f5d73d9769650d16fc878ffdf8a471defeadc2bd7f9007fd787258e698ac6a7",
+    "mode": "pts",
+    "notice": "",
+    "sheet": false,
+    "error": null,
+    "status": "按记录帧对齐",
+    "paused": true,
+    "ready": 4,
+    "time": 0.385416,
+    "seeking": false
+   }
+  },
+  {
+   "id": "lab/mol/C60",
+   "liveOnly": false,
+   "count": 16,
+   "frames": [
+    {
+     "frame": 0,
+     "id": "lab/mol/C60",
+     "pts": 0,
+     "timestamp": 0,
+     "source": "VideoFrame",
+     "orientationError": 0,
+     "elapsedMs": 84435
+    },
+    {
+     "frame": 1,
+     "id": "lab/mol/C60",
+     "pts": 1,
+     "timestamp": 41667,
+     "source": "VideoFrame",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 84487
+    },
+    {
+     "frame": 2,
+     "id": "lab/mol/C60",
+     "pts": 2,
+     "timestamp": 83333,
+     "source": "VideoFrame",
+     "orientationError": 1.7178223864211528e-08,
+     "elapsedMs": 84519
+    },
+    {
+     "frame": 3,
+     "id": "lab/mol/C60",
+     "pts": 3,
+     "timestamp": 125000,
+     "source": "VideoFrame",
+     "orientationError": 4.379482754224284e-08,
+     "elapsedMs": 84584
+    },
+    {
+     "frame": 4,
+     "id": "lab/mol/C60",
+     "pts": 4,
+     "timestamp": 166667,
+     "source": "VideoFrame",
+     "orientationError": 2.923014305600269e-08,
+     "elapsedMs": 84623
+    },
+    {
+     "frame": 5,
+     "id": "lab/mol/C60",
+     "pts": 5,
+     "timestamp": 208333,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 84678
+    },
+    {
+     "frame": 6,
+     "id": "lab/mol/C60",
+     "pts": 6,
+     "timestamp": 250000,
+     "source": "VideoFrame",
+     "orientationError": 4.032956060773252e-08,
+     "elapsedMs": 84723
+    },
+    {
+     "frame": 7,
+     "id": "lab/mol/C60",
+     "pts": 7,
+     "timestamp": 291667,
+     "source": "VideoFrame",
+     "orientationError": 3.503315361419457e-08,
+     "elapsedMs": 84769
+    },
+    {
+     "frame": 8,
+     "id": "lab/mol/C60",
+     "pts": 8,
+     "timestamp": 333333,
+     "source": "VideoFrame",
+     "orientationError": 3.8626189580170944e-08,
+     "elapsedMs": 84806
+    },
+    {
+     "frame": 9,
+     "id": "lab/mol/C60",
+     "pts": 9,
+     "timestamp": 375000,
+     "source": "VideoFrame",
+     "orientationError": 2.5544638265762032e-08,
+     "elapsedMs": 84846
+    },
+    {
+     "frame": 10,
+     "id": "lab/mol/C60",
+     "pts": 10,
+     "timestamp": 416667,
+     "source": "VideoFrame",
+     "orientationError": 3.208487897587986e-08,
+     "elapsedMs": 84879
+    },
+    {
+     "frame": 11,
+     "id": "lab/mol/C60",
+     "pts": 11,
+     "timestamp": 458333,
+     "source": "VideoFrame",
+     "orientationError": 3.872336734600523e-08,
+     "elapsedMs": 84917
+    },
+    {
+     "frame": 12,
+     "id": "lab/mol/C60",
+     "pts": 12,
+     "timestamp": 500000,
+     "source": "VideoFrame",
+     "orientationError": 2.2016128253810052e-08,
+     "elapsedMs": 84953
+    },
+    {
+     "frame": 13,
+     "id": "lab/mol/C60",
+     "pts": 13,
+     "timestamp": 541667,
+     "source": "VideoFrame",
+     "orientationError": 4.764103483934079e-08,
+     "elapsedMs": 84991
+    },
+    {
+     "frame": 14,
+     "id": "lab/mol/C60",
+     "pts": 14,
+     "timestamp": 583333,
+     "source": "VideoFrame",
+     "orientationError": 3.6965626809548624e-08,
+     "elapsedMs": 85024
+    },
+    {
+     "frame": 15,
+     "id": "lab/mol/C60",
+     "pts": 15,
+     "timestamp": 625000,
+     "source": "VideoFrame",
+     "orientationError": 4.6805456066500994e-08,
+     "elapsedMs": 85058
+    }
+   ],
+   "end": {
+    "frame": "15",
+    "pose": "0.0000000 0.2429802 0.0000000 0.9700313",
+    "zoom": "1.00000",
+    "grid": "true",
+    "free": "false",
+    "dragging": "0",
+    "triangles": "172320",
+    "id": "lab/mol/C60",
+    "digest": "6902d4df14acf09994c354b925e04e72a30cda66b42f0eee8b2f738cd0802ba9",
+    "mode": "pts",
+    "notice": "",
+    "sheet": false,
+    "error": null,
+    "status": "按记录帧对齐",
+    "paused": true,
+    "ready": 4,
+    "time": 0.635416,
+    "seeking": false
+   }
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "liveOnly": false,
+   "count": 11,
+   "frames": [
+    {
+     "frame": 0,
+     "id": "lab/solid/NaCl",
+     "pts": 0,
+     "timestamp": 0,
+     "source": "VideoFrame",
+     "orientationError": 0,
+     "elapsedMs": 91811
+    },
+    {
+     "frame": 1,
+     "id": "lab/solid/NaCl",
+     "pts": 1,
+     "timestamp": 41667,
+     "source": "VideoFrame",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 91897
+    },
+    {
+     "frame": 2,
+     "id": "lab/solid/NaCl",
+     "pts": 2,
+     "timestamp": 83333,
+     "source": "VideoFrame",
+     "orientationError": 1.7178223864211528e-08,
+     "elapsedMs": 91942
+    },
+    {
+     "frame": 3,
+     "id": "lab/solid/NaCl",
+     "pts": 3,
+     "timestamp": 125000,
+     "source": "VideoFrame",
+     "orientationError": 4.379482754224284e-08,
+     "elapsedMs": 92005
+    },
+    {
+     "frame": 4,
+     "id": "lab/solid/NaCl",
+     "pts": 4,
+     "timestamp": 166667,
+     "source": "VideoFrame",
+     "orientationError": 2.923014305600269e-08,
+     "elapsedMs": 92051
+    },
+    {
+     "frame": 5,
+     "id": "lab/solid/NaCl",
+     "pts": 5,
+     "timestamp": 208333,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 92096
+    },
+    {
+     "frame": 6,
+     "id": "lab/solid/NaCl",
+     "pts": 6,
+     "timestamp": 250000,
+     "source": "VideoFrame",
+     "orientationError": 4.032956060773252e-08,
+     "elapsedMs": 92120
+    },
+    {
+     "frame": 7,
+     "id": "lab/solid/NaCl",
+     "pts": 7,
+     "timestamp": 291667,
+     "source": "VideoFrame",
+     "orientationError": 3.503315361419457e-08,
+     "elapsedMs": 92142
+    },
+    {
+     "frame": 8,
+     "id": "lab/solid/NaCl",
+     "pts": 8,
+     "timestamp": 333333,
+     "source": "VideoFrame",
+     "orientationError": 3.8626189580170944e-08,
+     "elapsedMs": 92163
+    },
+    {
+     "frame": 9,
+     "id": "lab/solid/NaCl",
+     "pts": 9,
+     "timestamp": 375000,
+     "source": "VideoFrame",
+     "orientationError": 2.5544638265762032e-08,
+     "elapsedMs": 92185
+    },
+    {
+     "frame": 10,
+     "id": "lab/solid/NaCl",
+     "pts": 10,
+     "timestamp": 416667,
+     "source": "VideoFrame",
+     "orientationError": 3.208487897587986e-08,
+     "elapsedMs": 92231
+    }
+   ],
+   "end": {
+    "frame": "10",
+    "pose": "0.0000000 0.1628955 0.0000000 0.9866433",
+    "zoom": "1.00000",
+    "grid": "true",
+    "free": "false",
+    "dragging": "0",
+    "triangles": "79992",
+    "id": "lab/solid/NaCl",
+    "digest": "0b484beb77a25d46d20f3591bec769b868a7cb233ced22239bce7654519f37c0",
+    "mode": "pts",
+    "notice": "",
+    "sheet": false,
+    "error": null,
+    "status": "按记录帧对齐",
+    "paused": true,
+    "ready": 4,
+    "time": 0.427083,
+    "seeking": false
+   }
+  },
+  {
+   "id": "lab/mol/CH3CH2OH",
+   "liveOnly": true,
+   "count": 0,
+   "frames": [],
+   "end": {
+    "frame": "7",
+    "pose": "0.0000000 0.1142870 0.0000000 0.9934478",
+    "zoom": "1.00000",
+    "grid": "true",
+    "free": "false",
+    "dragging": "0",
+    "triangles": "25320",
+    "id": "lab/mol/CH3CH2OH",
+    "digest": "b2e28fd1876e3ada38692f9f3785e1a086956d2143d9dfbb9e88d50481836bfc",
+    "mode": null,
+    "notice": "",
+    "sheet": true,
+    "error": null,
+    "status": "仅模型与记录",
+    "paused": true,
+    "ready": 0,
+    "time": 0,
+    "seeking": false
+   }
+  },
+  {
+   "id": "lab/mol/CH3CH2OH",
+   "liveOnly": false,
+   "count": 6,
+   "frames": [
+    {
+     "frame": 0,
+     "id": "lab/mol/CH3CH2OH",
+     "pts": 0,
+     "timestamp": 0,
+     "source": "VideoFrame",
+     "orientationError": 0,
+     "elapsedMs": 95535
+    },
+    {
+     "frame": 1,
+     "id": "lab/mol/CH3CH2OH",
+     "pts": 1,
+     "timestamp": 41667,
+     "source": "VideoFrame",
+     "orientationError": 3.7909561823035176e-08,
+     "elapsedMs": 95585
+    },
+    {
+     "frame": 2,
+     "id": "lab/mol/CH3CH2OH",
+     "pts": 2,
+     "timestamp": 83333,
+     "source": "VideoFrame",
+     "orientationError": 1.7178223864211528e-08,
+     "elapsedMs": 95622
+    },
+    {
+     "frame": 3,
+     "id": "lab/mol/CH3CH2OH",
+     "pts": 3,
+     "timestamp": 125000,
+     "source": "VideoFrame",
+     "orientationError": 4.379482754224284e-08,
+     "elapsedMs": 95656
+    },
+    {
+     "frame": 4,
+     "id": "lab/mol/CH3CH2OH",
+     "pts": 4,
+     "timestamp": 166667,
+     "source": "VideoFrame",
+     "orientationError": 2.923014305600269e-08,
+     "elapsedMs": 95709
+    },
+    {
+     "frame": 5,
+     "id": "lab/mol/CH3CH2OH",
+     "pts": 5,
+     "timestamp": 208333,
+     "source": "VideoFrame",
+     "orientationError": 3.930918035521813e-08,
+     "elapsedMs": 95741
+    }
+   ],
+   "end": {
+    "frame": "5",
+    "pose": "0.0000000 0.0817211 0.0000000 0.9966552",
+    "zoom": "1.00000",
+    "grid": "true",
+    "free": "false",
+    "dragging": "0",
+    "triangles": "25320",
+    "id": "lab/mol/CH3CH2OH",
+    "digest": "b2e28fd1876e3ada38692f9f3785e1a086956d2143d9dfbb9e88d50481836bfc",
+    "mode": "pts",
+    "notice": "文件与原视频一致，可以对照播放。",
+    "sheet": false,
+    "error": null,
+    "status": "按记录帧对齐",
+    "paused": true,
+    "ready": 4,
+    "time": 0.21875,
+    "seeking": false
+   }
+  }
+ ],
+ "inventory": [
+  {
+   "id": "lab/mol/H2O",
+   "glb": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+   "triangles": 8376,
+   "alpha": 3104,
+   "name": "水"
+  },
+  {
+   "id": "lab/mol/NH3",
+   "glb": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+   "triangles": 11200,
+   "alpha": 2227,
+   "name": "氨"
+  },
+  {
+   "id": "lab/mol/CH4",
+   "glb": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+   "triangles": 14024,
+   "alpha": 3188,
+   "name": "甲烷"
+  },
+  {
+   "id": "lab/mol/CO2",
+   "glb": "1f5d73d9769650d16fc878ffdf8a471defeadc2bd7f9007fd787258e698ac6a7",
+   "triangles": 8568,
+   "alpha": 2458,
+   "name": "二氧化碳"
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "glb": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e",
+   "triangles": 39648,
+   "alpha": 2768,
+   "name": "苯"
+  },
+  {
+   "id": "lab/mol/CH3CH2OH",
+   "glb": "b2e28fd1876e3ada38692f9f3785e1a086956d2143d9dfbb9e88d50481836bfc",
+   "triangles": 25320,
+   "alpha": 2215,
+   "name": "乙醇"
+  },
+  {
+   "id": "lab/mol/C2H4",
+   "glb": "c6560c96cf3c9206820a5e891a7d3a3dbc2eff67c351aa4c2334175b83f7eed3",
+   "triangles": 16944,
+   "alpha": 2616,
+   "name": "乙烯"
+  },
+  {
+   "id": "lab/mol/C2H2",
+   "glb": "c32eae1a6c2a2324a1d497eb8dc08de5b495d120bd2724d251d28180f93a6d86",
+   "triangles": 11392,
+   "alpha": 1726,
+   "name": "乙炔"
+  },
+  {
+   "id": "lab/mol/BF3",
+   "glb": "cc23ebf431534ed2ff104b35ad4b9aff3ba1720e72963738e4be883df757eb5f",
+   "triangles": 11200,
+   "alpha": 2026,
+   "name": "三氟化硼"
+  },
+  {
+   "id": "lab/mol/CCl4",
+   "glb": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+   "triangles": 14024,
+   "alpha": 2756,
+   "name": "四氯化碳"
+  },
+  {
+   "id": "lab/mol/PCl5",
+   "glb": "3bd139f80f9972aabde1b50cfaf423b1d3bdf17b2962a034bcb93296ef2376b4",
+   "triangles": 16848,
+   "alpha": 2161,
+   "name": "五氯化磷"
+  },
+  {
+   "id": "lab/mol/SF6",
+   "glb": "ad36f73fa5b1ef1f70fceb63861fc573a2c264a989d4e79bfc2535c978f59d0b",
+   "triangles": 19672,
+   "alpha": 3618,
+   "name": "六氟化硫"
+  },
+  {
+   "id": "lab/mol/C2H6",
+   "glb": "1da3ee3803bd1a484bed131691e9867a3f19b3f50163aa479220457075e4febf",
+   "triangles": 22496,
+   "alpha": 3144,
+   "name": "乙烷"
+  },
+  {
+   "id": "lab/mol/C3H8",
+   "glb": "228a8ca2cc624f9fc73d51b67e7805424783359c9c81b74469d65843d1f85259",
+   "triangles": 30968,
+   "alpha": 2434,
+   "name": "丙烷"
+  },
+  {
+   "id": "lab/mol/C6H12",
+   "glb": "46802b673621a606eff562d474b6615df81984017b5d0ec55b1e7e22bca359dd",
+   "triangles": 50832,
+   "alpha": 3360,
+   "name": "环己烷"
+  },
+  {
+   "id": "lab/mol/C6H5OH",
+   "glb": "c63facab13ce61e0bffe81011b850f2b6eda63388c696ca2b058f3d13c416524",
+   "triangles": 42472,
+   "alpha": 2386,
+   "name": "苯酚"
+  },
+  {
+   "id": "lab/mol/CH3OH",
+   "glb": "3a6af8fcb70caf42e254220ca57598ff7162d8bc3bcd2d3a90f796daa135bdf8",
+   "triangles": 16848,
+   "alpha": 2598,
+   "name": "甲醇"
+  },
+  {
+   "id": "lab/mol/CH3OCH3",
+   "glb": "ea75ff0222b9087806152527e38ece6b3bfd14191a07c4481305a7a703bc7367",
+   "triangles": 25320,
+   "alpha": 2109,
+   "name": "二甲醚"
+  },
+  {
+   "id": "lab/mol/HCHO",
+   "glb": "f34e8a9e8e7a8dfce6807e8f3240414eef1b051cc3825f19280cdf326d9e687f",
+   "triangles": 11296,
+   "alpha": 2487,
+   "name": "甲醛"
+  },
+  {
+   "id": "lab/mol/CH3CHO",
+   "glb": "7e9784ef21cca232b9ddccbdb5e4f04e4147c9ad27ce15943835633cf5ef658a",
+   "triangles": 19768,
+   "alpha": 2544,
+   "name": "乙醛"
+  },
+  {
+   "id": "lab/mol/CH3COCH3",
+   "glb": "8537be6bc7938a88e92ec887c967ebdb3a4ab640a74ec04175f0dddb0fe18aff",
+   "triangles": 28240,
+   "alpha": 2492,
+   "name": "丙酮"
+  },
+  {
+   "id": "lab/mol/HCOOH",
+   "glb": "9a39ae8621828d9b0e08ec4cfa782c879842f4a47702422e1fbc1a4727357c83",
+   "triangles": 14120,
+   "alpha": 2414,
+   "name": "甲酸"
+  },
+  {
+   "id": "lab/mol/CH3COOH",
+   "glb": "e8369281d78eb206d36a157b50b02b07554b9fbb706322a89f060ecfb1f171c2",
+   "triangles": 22592,
+   "alpha": 2360,
+   "name": "乙酸"
+  },
+  {
+   "id": "lab/mol/CH3COOCH2CH3",
+   "glb": "e4c1cee3fa4e480fca9a47e54f79910c7265528cf08c9779a0838015dba32a91",
+   "triangles": 39536,
+   "alpha": 1755,
+   "name": "乙酸乙酯"
+  },
+  {
+   "id": "lab/mol/CH3Cl",
+   "glb": "d62db081f5f0a3974c368035cd1bfe6bdb54f51e44054ec28414acdcba86d6ad",
+   "triangles": 14024,
+   "alpha": 2313,
+   "name": "氯甲烷"
+  },
+  {
+   "id": "lab/mol/C2H5Cl",
+   "glb": "0e64269741a843954e61502b1eecccad4df2b490781677f1d586ecd160963cb6",
+   "triangles": 22496,
+   "alpha": 2140,
+   "name": "氯乙烷"
+  },
+  {
+   "id": "lab/mol/H2",
+   "glb": "c06a0fdc860a1e6ecdfed7ed38b4a997c7bcbe35bfe05651235e0f72af16e3fd",
+   "triangles": 5552,
+   "alpha": 4114,
+   "name": "氢气"
+  },
+  {
+   "id": "lab/mol/N2",
+   "glb": "38a838966aff1e6023e3082d2198c254b8a8d5dad901dc34262788bcd33ce9f7",
+   "triangles": 5744,
+   "alpha": 4221,
+   "name": "氮气"
+  },
+  {
+   "id": "lab/mol/O2",
+   "glb": "99a8fef13b92a5cf8c9e16f3e7742c0f85027fb63cc3361490162bb10c48934b",
+   "triangles": 5648,
+   "alpha": 3673,
+   "name": "氧气"
+  },
+  {
+   "id": "lab/mol/Cl2",
+   "glb": "cc007f81d1ac47d8719617587efa2f3136d664e143b8978c939e5fd4f3d101bf",
+   "triangles": 5552,
+   "alpha": 2601,
+   "name": "氯气"
+  },
+  {
+   "id": "lab/mol/HCl",
+   "glb": "5d1f6484f22a3716834558db036360637d57089b0a46b8a6b48445abc27bfd7e",
+   "triangles": 5552,
+   "alpha": 2770,
+   "name": "氯化氢"
+  },
+  {
+   "id": "lab/mol/HF",
+   "glb": "e074e12443f8e169fc46c42b30c53879f2cf7ceaccd9d3c130da360756a12187",
+   "triangles": 5552,
+   "alpha": 3429,
+   "name": "氟化氢"
+  },
+  {
+   "id": "lab/mol/H2S",
+   "glb": "bf604adcd1af8cfb5c475b1ac25a094087724ffaf1e6ce948474895a24bb8ab8",
+   "triangles": 8376,
+   "alpha": 2817,
+   "name": "硫化氢"
+  },
+  {
+   "id": "lab/mol/H2O2",
+   "glb": "9c0f2f68486f67e495c2c58fd9a4791157a3d0f4e333864b21b4fdcd351435a2",
+   "triangles": 11200,
+   "alpha": 2634,
+   "name": "过氧化氢"
+  },
+  {
+   "id": "lab/mol/CO",
+   "glb": "56ce36bc9245738b1a15dd3762ab6d7f0fb0339f388441a9accfa5eaa685ab73",
+   "triangles": 5744,
+   "alpha": 3940,
+   "name": "一氧化碳"
+  },
+  {
+   "id": "lab/mol/CS2",
+   "glb": "b652706bec810bd6ba32db1f89a5d360fd364ab749d1785529b741f32ae29b81",
+   "triangles": 8568,
+   "alpha": 2007,
+   "name": "二硫化碳"
+  },
+  {
+   "id": "lab/mol/SO2",
+   "glb": "e5424611c48b2132bd2576c1cc69638a6bec114569fda0ecd29f328d3ea164d0",
+   "triangles": 8376,
+   "alpha": 2396,
+   "name": "二氧化硫"
+  },
+  {
+   "id": "lab/mol/SO3",
+   "glb": "64de28e9cd271ccf4a8014c3135bfc9579b9dd2a5d1770248681d2af9c44660a",
+   "triangles": 11200,
+   "alpha": 2202,
+   "name": "三氧化硫"
+  },
+  {
+   "id": "lab/mol/O3",
+   "glb": "c962a8ba5941d0feca6cb6c3c93d224786596dd12d6b211d4a3c464531b5fd04",
+   "triangles": 8376,
+   "alpha": 2427,
+   "name": "臭氧"
+  },
+  {
+   "id": "lab/mol/NO",
+   "glb": "7de34d9f1fe8ce33a3cb80dc3586f20e9f2e5324401bd9790dfadf16e69c3b95",
+   "triangles": 5552,
+   "alpha": 3799,
+   "name": "一氧化氮"
+  },
+  {
+   "id": "lab/mol/NO2",
+   "glb": "10ed5b7103062433d810554a4f49cd9de69bdd5b4a99a9d423cfac4eeb2feaf2",
+   "triangles": 8376,
+   "alpha": 2495,
+   "name": "二氧化氮"
+  },
+  {
+   "id": "lab/mol/ClO",
+   "glb": "8a988f99158d648efb8f7f626459e4df8f9790088f49f84bea810a39be5b6745",
+   "triangles": 5552,
+   "alpha": 2894,
+   "name": "一氧化氯自由基"
+  },
+  {
+   "id": "lab/mol/N2O4",
+   "glb": "246a5ac0538ac3a397f347bb3219d3efc60b5f5018a8f236cc46c6e32dd8ea6d",
+   "triangles": 16848,
+   "alpha": 2667,
+   "name": "四氧化二氮"
+  },
+  {
+   "id": "lab/mol/F2",
+   "glb": "a1507779e2cd5999024fa45268e6c8559a0250190a017e84458b4e918ffd4cea",
+   "triangles": 5552,
+   "alpha": 2859,
+   "name": "氟气"
+  },
+  {
+   "id": "lab/mol/Br2",
+   "glb": "3b29b81b03f54b58fd921da3263b292489a97e8ba08f5c9b5655af9432cbb0db",
+   "triangles": 5552,
+   "alpha": 2454,
+   "name": "溴分子"
+  },
+  {
+   "id": "lab/mol/I2",
+   "glb": "027776836d88959eb9d390ddfe26e8da6bcc0138c824b973641443fd91362c79",
+   "triangles": 5552,
+   "alpha": 2335,
+   "name": "碘分子"
+  },
+  {
+   "id": "lab/mol/HClO",
+   "glb": "12be66ae02b95a4e45ecb3a3bd510a3baaedfc4f7c4016efefe9b05004147c46",
+   "triangles": 8376,
+   "alpha": 2290,
+   "name": "次氯酸"
+  },
+  {
+   "id": "lab/mol/HNO3",
+   "glb": "372c65a66cea9e502a6c195eaef859c0d5e8732547e4a1a3ee0b75dacd3f2286",
+   "triangles": 14024,
+   "alpha": 2109,
+   "name": "硝酸"
+  },
+  {
+   "id": "lab/mol/H2SO4",
+   "glb": "bb16d6e46e37d8a7d6c6912ca7c513c6dc33ccd021c7db54c5060de72c90375e",
+   "triangles": 19672,
+   "alpha": 2325,
+   "name": "硫酸"
+  },
+  {
+   "id": "lab/mol/nButane",
+   "glb": "e2ebca422f9063d7193189e8ee1242b453b86ea58a120403a221d58d23387ae8",
+   "triangles": 39440,
+   "alpha": 1993,
+   "name": "正丁烷"
+  },
+  {
+   "id": "lab/mol/iButane",
+   "glb": "9772fd89cbe9d2e6c8565681dfadd95cc409a4bae11d7b4dd18bd387927837a7",
+   "triangles": 39440,
+   "alpha": 3012,
+   "name": "异丁烷"
+  },
+  {
+   "id": "lab/mol/nPentane",
+   "glb": "53e3bfb8ca3e13ccf7cc36aeeee848e583c6a6cc7b1de8a15c485ba165ca36be",
+   "triangles": 47912,
+   "alpha": 1644,
+   "name": "正戊烷"
+  },
+  {
+   "id": "lab/mol/iPentane",
+   "glb": "36d77853a62b02714f649776bc8e0ee6a5eb693baed1afa32d8fe81b054235b1",
+   "triangles": 47912,
+   "alpha": 2470,
+   "name": "异戊烷"
+  },
+  {
+   "id": "lab/mol/neoPentane",
+   "glb": "c2a34a0e3574aaa905cc66590374079253e3d318a799ec2c163d899961a10dc7",
+   "triangles": 47912,
+   "alpha": 3540,
+   "name": "新戊烷"
+  },
+  {
+   "id": "lab/mol/C3H6",
+   "glb": "87210ed884e4d3d6137f8f80f8a0d03b25439695a0a916491a4da13267e0c94c",
+   "triangles": 25416,
+   "alpha": 1996,
+   "name": "丙烯"
+  },
+  {
+   "id": "lab/mol/but1ene",
+   "glb": "05ba4681c11ac3a7cbda87da46bdd12247b0d6faa8e5215a0028174f0449f55a",
+   "triangles": 33888,
+   "alpha": 1955,
+   "name": "1-丁烯"
+  },
+  {
+   "id": "lab/mol/cis2butene",
+   "glb": "e7aa8419753fc0904816cc3de8bd1c35ca7a5d19fa9b15011f029bfc551f9a81",
+   "triangles": 33888,
+   "alpha": 2115,
+   "name": "顺-2-丁烯"
+  },
+  {
+   "id": "lab/mol/trans2butene",
+   "glb": "72a6fa4a9b3de117022bd4a6474a3947e0bc5d804de48cc7637c308b7fd11f62",
+   "triangles": 33888,
+   "alpha": 1951,
+   "name": "反-2-丁烯"
+  },
+  {
+   "id": "lab/mol/butadiene",
+   "glb": "c65b579872573d409f639f4ade3f53f00e2aed65f0308f422967e3971a0e173f",
+   "triangles": 28336,
+   "alpha": 1715,
+   "name": "1,3-丁二烯"
+  },
+  {
+   "id": "lab/mol/isoprene",
+   "glb": "f0b2af43e6b6c764282618ecb5496fb1d19cc8c6567fea9151587ec11d45201b",
+   "triangles": 36808,
+   "alpha": 1854,
+   "name": "异戊二烯"
+  },
+  {
+   "id": "lab/mol/cyclohexene",
+   "glb": "d75d759e039f15167e4c80b0eb9e41f1158fb3757dfe9ecdabe03be6079d6900",
+   "triangles": 45280,
+   "alpha": 3038,
+   "name": "环己烯"
+  },
+  {
+   "id": "lab/mol/toluene",
+   "glb": "fa54ca7860b8b19bbf63eba6e85657ccf5ac6249fe30e1e1aabfa356dbcf8b99",
+   "triangles": 48120,
+   "alpha": 2313,
+   "name": "甲苯"
+  },
+  {
+   "id": "lab/mol/ethylbenzene",
+   "glb": "976759cc335bee2b5d4c04c8c2ceb61799d677e7b606dfce4e57f15b3215b22a",
+   "triangles": 56592,
+   "alpha": 1957,
+   "name": "乙苯"
+  },
+  {
+   "id": "lab/mol/oXylene",
+   "glb": "dd6efaa4214882bd4b5acaae7ee6537372cf2328af50932e35dd2cbd294d55d8",
+   "triangles": 56592,
+   "alpha": 2497,
+   "name": "邻二甲苯"
+  },
+  {
+   "id": "lab/mol/mXylene",
+   "glb": "f7c3100956f81f6d312edc364a3b6f6c2b4886aca19ffa29de4698ae1531aa23",
+   "triangles": 56592,
+   "alpha": 2030,
+   "name": "间二甲苯"
+  },
+  {
+   "id": "lab/mol/pXylene",
+   "glb": "2f667df46dd8fe95904b4e07738d8837bbc566d58e03ab13f0de4003fe41d090",
+   "triangles": 56592,
+   "alpha": 2107,
+   "name": "对二甲苯"
+  },
+  {
+   "id": "lab/mol/styrene",
+   "glb": "da761487084b7030cebcc4f0b0f6665d78b6f641733774984d5d5716ba25074a",
+   "triangles": 51040,
+   "alpha": 1830,
+   "name": "苯乙烯"
+  },
+  {
+   "id": "lab/mol/naphthalene",
+   "glb": "71be715d209c4163f6d4f9b233842b51c0bd88166f22a56d1a75dd0d591c4750",
+   "triangles": 51408,
+   "alpha": 2229,
+   "name": "萘"
+  },
+  {
+   "id": "lab/mol/chloroethene",
+   "glb": "66218b699caf6d08997d3d166f27e94b539d52b34114ed3a55f16de30b6e08ee",
+   "triangles": 16944,
+   "alpha": 1863,
+   "name": "氯乙烯"
+  },
+  {
+   "id": "lab/mol/C2H5Br",
+   "glb": "7e0c5724e7d3ee3bfebf9847e5aae660c83bf6ec751aa813dc91757a34d66d01",
+   "triangles": 22496,
+   "alpha": 1995,
+   "name": "溴乙烷"
+  },
+  {
+   "id": "lab/mol/pr1Br",
+   "glb": "3540c2515d0dabdf1ddeb2f5d2e87de47ce62a1ac56a4f37b995402a59abc98f",
+   "triangles": 30968,
+   "alpha": 1805,
+   "name": "1-溴丙烷"
+  },
+  {
+   "id": "lab/mol/CH2Cl2",
+   "glb": "f55a0c1f9ba76fa2894586154b8f72b375056b2cb53e5c039fdd2b86773fd46d",
+   "triangles": 14024,
+   "alpha": 2284,
+   "name": "二氯甲烷"
+  },
+  {
+   "id": "lab/mol/CCl3H",
+   "glb": "0b3777f021f43674cb6ec620aa085357e63b0950e78ed60b434ab3b5870cd4ff",
+   "triangles": 14024,
+   "alpha": 1805,
+   "name": "三氯甲烷"
+  },
+  {
+   "id": "lab/mol/C2H4Br2",
+   "glb": "67e782b54805a8db0c9105f91b2772ec82b01ecf66bb8e19ed16b7aba3c79dcc",
+   "triangles": 22496,
+   "alpha": 1914,
+   "name": "1,2-二溴乙烷"
+  },
+  {
+   "id": "lab/mol/dichloroethane",
+   "glb": "0533fbc94d1d8d5c5763dab6978eeab445d325f2b11894adbd63434e90d6e22a",
+   "triangles": 22496,
+   "alpha": 2335,
+   "name": "1,2-二氯乙烷"
+  },
+  {
+   "id": "lab/mol/tetrafluoroethylene",
+   "glb": "bddfddeb684e59deb3a38580e661aaeb237d9744a960463508307b5620be4175",
+   "triangles": 16944,
+   "alpha": 2446,
+   "name": "四氟乙烯"
+  },
+  {
+   "id": "lab/mol/pr1OH",
+   "glb": "d03a7dd9f9c95e3a6b092bf4aefec57e0f9b940006bdc2c4f17c00462788626a",
+   "triangles": 33792,
+   "alpha": 2048,
+   "name": "1-丙醇"
+  },
+  {
+   "id": "lab/mol/pr2OH",
+   "glb": "2c47d04a855712c1d50daaadf698f14476111665a6221dfd624c1d65773cd638",
+   "triangles": 33792,
+   "alpha": 2874,
+   "name": "2-丙醇"
+  },
+  {
+   "id": "lab/mol/glycol",
+   "glb": "9397b4d2fd0708c836cf560e7e97fcd54f30cf34be6eb593bc26ca25baf8e0fc",
+   "triangles": 28144,
+   "alpha": 3010,
+   "name": "乙二醇"
+  },
+  {
+   "id": "lab/mol/glycerol",
+   "glb": "e52108be6f9cf2c7af109c81fe2dd77a859a98092af0365f9c1e1261fb9cec5d",
+   "triangles": 39440,
+   "alpha": 1939,
+   "name": "丙三醇"
+  },
+  {
+   "id": "lab/mol/ether",
+   "glb": "eb597936bf01e532c91a42797e370311532c3fddcfdb9307372937720eb595ca",
+   "triangles": 42264,
+   "alpha": 1575,
+   "name": "乙醚"
+  },
+  {
+   "id": "lab/mol/benzaldehyde",
+   "glb": "53d75815d6cf0c647bfe9cb935a9a6588387336aae5bdbd3264b64de8c89bc20",
+   "triangles": 45392,
+   "alpha": 2142,
+   "name": "苯甲醛"
+  },
+  {
+   "id": "lab/mol/propanal",
+   "glb": "c563bc6c9c17fb1641a253c88b82896d75e348c81c7db802c48f7b0cf0aa0cac",
+   "triangles": 28240,
+   "alpha": 2165,
+   "name": "丙醛"
+  },
+  {
+   "id": "lab/mol/oxalic",
+   "glb": "d593047ce9eaedd47396c85cefe008b78b56be285753d4f1d33ed8b44e8518d6",
+   "triangles": 22688,
+   "alpha": 1844,
+   "name": "乙二酸"
+  },
+  {
+   "id": "lab/mol/benzoic",
+   "glb": "5348287618c6701077981c19c91de44d96ccbfab73638380d5e75b110d2679e2",
+   "triangles": 48216,
+   "alpha": 1856,
+   "name": "苯甲酸"
+  },
+  {
+   "id": "lab/mol/methylformate",
+   "glb": "7133f4077d724c8c38930648f3ad154e9665f625c535d96dff136ff6442c8b96",
+   "triangles": 22592,
+   "alpha": 2121,
+   "name": "甲酸甲酯"
+  },
+  {
+   "id": "lab/mol/methylAcetate",
+   "glb": "e8915c04b0d4b57e20d83be88966287ee3da8f8d5c357c99efd7ab81ae26e20e",
+   "triangles": 31064,
+   "alpha": 1810,
+   "name": "乙酸甲酯"
+  },
+  {
+   "id": "lab/mol/propanoic",
+   "glb": "92ce1f767bd46cfd37603bb2dab0403ed90e78203192e1e487e2b4bff12e53e6",
+   "triangles": 31064,
+   "alpha": 1916,
+   "name": "丙酸"
+  },
+  {
+   "id": "lab/mol/chloropropanoic",
+   "glb": "925ba6397fbb6ca25f65acc8a73d0bd180f72f6c13515043addad5719297bcdd",
+   "triangles": 31064,
+   "alpha": 1566,
+   "name": "β-氯丙酸"
+  },
+  {
+   "id": "lab/mol/methylpropanoate",
+   "glb": "49c2fd4d7a6f6fd6552e80031e0fd919e7c119304aaf62eab0933bcc70a2761e",
+   "triangles": 39536,
+   "alpha": 1593,
+   "name": "丙酸甲酯"
+  },
+  {
+   "id": "lab/mol/aceticAnhydride",
+   "glb": "cc4d7892af627552df5f93cd623a5a82e08a3c5bcf51756b29dfadc872194bf7",
+   "triangles": 36808,
+   "alpha": 1683,
+   "name": "乙酸酐"
+  },
+  {
+   "id": "lab/mol/acetamide",
+   "glb": "7fe6db0a565be103bbffc481c3e12ab52b7ea49258bfa00419f429df2e455306",
+   "triangles": 25416,
+   "alpha": 2159,
+   "name": "乙酰胺"
+  },
+  {
+   "id": "lab/mol/urea",
+   "glb": "e5cac09be69de99b1459f93a900fde621d721cabaf7a6a0e898b47792a3d8296",
+   "triangles": 22592,
+   "alpha": 2297,
+   "name": "尿素"
+  },
+  {
+   "id": "lab/mol/CH3NH2",
+   "glb": "163e3ec38f5154c0942a56aedc402a67084c0d6aa961b73e599c15720530ef67",
+   "triangles": 19672,
+   "alpha": 2535,
+   "name": "甲胺"
+  },
+  {
+   "id": "lab/mol/aniline",
+   "glb": "b71eb275f07fd89176133ecce657be6ca6771952cd13b12f85ede8c68542b89a",
+   "triangles": 45296,
+   "alpha": 2200,
+   "name": "苯胺"
+  },
+  {
+   "id": "lab/mol/halogenS",
+   "glb": "0429fc457905ed993e50fd403cf3eab6932f0bd464da0c7e706ea1f307637e86",
+   "triangles": 14024,
+   "alpha": 1945,
+   "name": "S-溴氯氟甲烷"
+  },
+  {
+   "id": "lab/mol/halogenR",
+   "glb": "331469d3760bb248861717a4341a24e44008e5cc49769d67c08a719e88de22d7",
+   "triangles": 14024,
+   "alpha": 1952,
+   "name": "R-溴氯氟甲烷"
+  },
+  {
+   "id": "lab/mol/glyceraldehydeR",
+   "glb": "cfc7e5168a92ef33e2ea6617d0ed65b6057240091669f0eaebe50bfda39b211a",
+   "triangles": 33888,
+   "alpha": 2676,
+   "name": "D-甘油醛"
+  },
+  {
+   "id": "lab/mol/glyceraldehydeS",
+   "glb": "cdf0772ef02cf8d63427d3f099a3b8a3ddb9fb670e9514d2c26c59cf8b063a42",
+   "triangles": 33888,
+   "alpha": 2676,
+   "name": "L-甘油醛"
+  },
+  {
+   "id": "lab/mol/lacticS",
+   "glb": "5676ad792667a0f5074db39317c3a29bd40b4ef697bf76b7892fdf2059d9afea",
+   "triangles": 33888,
+   "alpha": 2202,
+   "name": "L-乳酸"
+  },
+  {
+   "id": "lab/mol/lacticR",
+   "glb": "6aef60c46b0e373ec06a69a8073bbd1171e05b441d70f1b21e2ccb45929441ad",
+   "triangles": 33888,
+   "alpha": 2206,
+   "name": "D-乳酸"
+  },
+  {
+   "id": "lab/mol/alanineS",
+   "glb": "c8698de838887e3ff85297bc84dce07aad4a1fe76122f0dfbe93327575cf184f",
+   "triangles": 36712,
+   "alpha": 1923,
+   "name": "L-丙氨酸"
+  },
+  {
+   "id": "lab/mol/alanineR",
+   "glb": "d07a11c373715877d237397b2cd21db4f15628f89ed424398d59dd21331540ec",
+   "triangles": 36712,
+   "alpha": 1921,
+   "name": "D-丙氨酸"
+  },
+  {
+   "id": "lab/mol/glycine",
+   "glb": "10be537896d8193d4a91ef85103007731b985569eee35ed0338d54db41c8614a",
+   "triangles": 28240,
+   "alpha": 2265,
+   "name": "甘氨酸"
+  },
+  {
+   "id": "lab/mol/glyala",
+   "glb": "be56e50d29dbcac325ce6efcb48a9faf4185f50949b1474ee2d7921c7dc7016f",
+   "triangles": 56576,
+   "alpha": 1637,
+   "name": "甘氨酰-L-丙氨酸"
+  },
+  {
+   "id": "lab/mol/alagly",
+   "glb": "5cfb4474937e09be2e6a3020143b69128d4c2bcb0bfbf604c73252f8dd565ae0",
+   "triangles": 56576,
+   "alpha": 1610,
+   "name": "L-丙氨酰甘氨酸"
+  },
+  {
+   "id": "lab/mol/glucoseLin",
+   "glb": "fc5aed85095ed9572b0a18f6bf00d435d82be453061c6c6f07e4d3339acd8c3d",
+   "triangles": 67776,
+   "alpha": 1784,
+   "name": "链状D-葡萄糖"
+  },
+  {
+   "id": "lab/mol/fructoseLin",
+   "glb": "54294b48ef5944bf93e0d24a6f3aa60a0d00958001db6adb3002f9400cab2196",
+   "triangles": 67776,
+   "alpha": 1515,
+   "name": "链状D-果糖"
+  },
+  {
+   "id": "lab/mol/glucoseA",
+   "glb": "50659217d275f0de862a1326279edc36b3f2216f5b96e3499639ea4e1b5b530e",
+   "triangles": 67776,
+   "alpha": 2525,
+   "name": "α-D-吡喃葡萄糖"
+  },
+  {
+   "id": "lab/mol/glucoseB",
+   "glb": "f5bcb9181cadfc05eb364c24134dcfb577e1fd64860c89a0fec5d6aa7876a36b",
+   "triangles": 67776,
+   "alpha": 2651,
+   "name": "β-D-吡喃葡萄糖"
+  },
+  {
+   "id": "lab/mol/fructoseB",
+   "glb": "2e56eeec88147e3a73a0b6ca8379b1f947464f0ab5ffed91fd7b709a5ee3a3b6",
+   "triangles": 67776,
+   "alpha": 2313,
+   "name": "β-D-呋喃果糖"
+  },
+  {
+   "id": "lab/mol/alphamaltose",
+   "glb": "693206a983f5b6d0e10addc94965fb8c45440cf7d62c267b09d93710f66fc7cc",
+   "triangles": 127176,
+   "alpha": 2118,
+   "name": "α-麦芽糖"
+  },
+  {
+   "id": "lab/mol/sucrose",
+   "glb": "6e590837a4eaf6d3ff2fa94686ccc1a9523c38f32d8e943e2a85fdb18f8045f3",
+   "triangles": 127176,
+   "alpha": 2432,
+   "name": "蔗糖"
+  },
+  {
+   "id": "lab/mol/ribose",
+   "glb": "f783f0619a4242dab62534bd7bad6a07bba01880a732a1bb0401f9f1b5aa09d7",
+   "triangles": 56480,
+   "alpha": 2520,
+   "name": "β-D-呋喃核糖"
+  },
+  {
+   "id": "lab/mol/deoxyribose",
+   "glb": "718b5bf2d383d9ac2f5a187adad84db237bb55ad9f3547a2d401a59644961b90",
+   "triangles": 53656,
+   "alpha": 1682,
+   "name": "β-D-2-脱氧核糖"
+  },
+  {
+   "id": "lab/mol/adenine",
+   "glb": "1e91d4c425907c077a30c26b01e8bbf22c8ddb433e65ac469f581a11839a8ceb",
+   "triangles": 42840,
+   "alpha": 1689,
+   "name": "腺嘌呤"
+  },
+  {
+   "id": "lab/mol/guanine",
+   "glb": "b786d20d492296353a38253026b4341d9397c1c79808db5a48513eacdaa241b9",
+   "triangles": 45664,
+   "alpha": 1864,
+   "name": "鸟嘌呤"
+  },
+  {
+   "id": "lab/mol/thymine",
+   "glb": "feed1f6213d8016b06a27a897e01e6b0200ca179634f170615e656bac3f29d78",
+   "triangles": 42648,
+   "alpha": 2199,
+   "name": "胸腺嘧啶"
+  },
+  {
+   "id": "lab/mol/cytosine",
+   "glb": "fa12a5ccfe05d2af3b375a9c7c6d84d7f976977fb07befec096c98fc02477dd3",
+   "triangles": 37000,
+   "alpha": 2301,
+   "name": "胞嘧啶"
+  },
+  {
+   "id": "lab/mol/uracil",
+   "glb": "994dd7617cd6f7dea9d29fc8ba031b32bb442617cb8008dfe8d5112a4ee95b92",
+   "triangles": 34176,
+   "alpha": 2320,
+   "name": "尿嘧啶"
+  },
+  {
+   "id": "lab/mol/artemisinin",
+   "glb": "983a8d4935a75b2dd9e4dfce70cd75929210966776f3796e1824ef67a33dc81a",
+   "triangles": 118992,
+   "alpha": 2203,
+   "name": "青蒿素"
+  },
+  {
+   "id": "lab/mol/aspirin",
+   "glb": "3359e1e6cdfa16062dad7622f70b8b86599c80777ea830a84183c45f5be87bf7",
+   "triangles": 65256,
+   "alpha": 1637,
+   "name": "阿司匹林"
+  },
+  {
+   "id": "lab/mol/salicylic",
+   "glb": "a4d996c43a46755f61ddc59bd8ea7e88bd8097af9311625f8bc8e9a7a0e7c155",
+   "triangles": 51040,
+   "alpha": 1815,
+   "name": "水杨酸"
+  },
+  {
+   "id": "lab/mol/caffeine",
+   "glb": "05e6248f1538b54ffe67469275fbc0adf68af8760a362b28aae408552324aab9",
+   "triangles": 68256,
+   "alpha": 2028,
+   "name": "咖啡因"
+  },
+  {
+   "id": "lab/mol/oNitroPhenol",
+   "glb": "acf471ae4a2c3dcb0e4f584b441dc1a2d823a0b6557e8be05d9e14fa812b4611",
+   "triangles": 48120,
+   "alpha": 2310,
+   "name": "邻硝基苯酚"
+  },
+  {
+   "id": "lab/mol/mNitroPhenol",
+   "glb": "2da3b81cfbc81ae7a7f44930069f60b76b1a090ac7f42fb065c083b0d9de6148",
+   "triangles": 48120,
+   "alpha": 1978,
+   "name": "间硝基苯酚"
+  },
+  {
+   "id": "lab/mol/pNitroPhenol",
+   "glb": "e100bfc9ea209bc2c1353f2d153d0a70609b6d6f52119fd8e1a734805a25f247",
+   "triangles": 48120,
+   "alpha": 1981,
+   "name": "对硝基苯酚"
+  },
+  {
+   "id": "lab/mol/nitrobenzene",
+   "glb": "95fdd10d196aba3c8d731bc59dac6d3bff92932ec799fd17c9d4a9a36efa33e0",
+   "triangles": 45296,
+   "alpha": 2126,
+   "name": "硝基苯"
+  },
+  {
+   "id": "lab/mol/acrylic",
+   "glb": "bdf2ecebf528f32e47f46c89b6b2088682a9cc2caa685bd40bd1f50a67197976",
+   "triangles": 25512,
+   "alpha": 1746,
+   "name": "丙烯酸"
+  },
+  {
+   "id": "lab/mol/ethylcyanoacrylate",
+   "glb": "397947b49dfcfadc7faee0044543986491b2dfc1d09f83536403d92711750afc",
+   "triangles": 45472,
+   "alpha": 1531,
+   "name": "α-氰基丙烯酸乙酯"
+  },
+  {
+   "id": "lab/mol/hexamethylene",
+   "glb": "5fb668ba0d7b7248bf914a9453495c3022921ae655bdd9644e614e1e0711914e",
+   "triangles": 67680,
+   "alpha": 1193,
+   "name": "己二胺"
+  },
+  {
+   "id": "lab/mol/adipic",
+   "glb": "626ff0ae598bf837f3e8f12a8974d59405a0da0235bc0f3aca6ece07ec905413",
+   "triangles": 56576,
+   "alpha": 1104,
+   "name": "己二酸"
+  },
+  {
+   "id": "lab/mol/terephthalic",
+   "glb": "0effd374ea93b9d967b1e08067461e4c23496873201fc67f5c5d511cc9187fcd",
+   "triangles": 56784,
+   "alpha": 1493,
+   "name": "对苯二甲酸"
+  },
+  {
+   "id": "lab/mol/acrylonitrile",
+   "glb": "8f1dd5187efc3177b3c3414d213500d97cc27be91e6492b6bc558ce16fbbb77b",
+   "triangles": 19960,
+   "alpha": 1666,
+   "name": "丙烯腈"
+  },
+  {
+   "id": "lab/mol/vinylAcetate",
+   "glb": "e320439ce9a68382078f2e935cd0ac241440f4b8724bb3fa043d94fcc23388e1",
+   "triangles": 33984,
+   "alpha": 1590,
+   "name": "乙酸乙烯酯"
+  },
+  {
+   "id": "lab/mol/methylmethacrylate",
+   "glb": "85214e17c5fa337defe46d1d217c701eff37251e24b67a8fe74acd857f6cbae0",
+   "triangles": 42456,
+   "alpha": 1741,
+   "name": "甲基丙烯酸甲酯"
+  },
+  {
+   "id": "lab/mol/phenylacetic",
+   "glb": "474cb99857f027d556cc6d265850e632e82528a49d4ee6103c66b93f89d0f663",
+   "triangles": 56688,
+   "alpha": 1576,
+   "name": "苯乙酸"
+  },
+  {
+   "id": "lab/mol/chloroacetic",
+   "glb": "5763690a7b4f4f945cdb966a32dff3855ad14c1a7639781ca9dde84f51cd36ed",
+   "triangles": 22592,
+   "alpha": 1864,
+   "name": "氯乙酸"
+  },
+  {
+   "id": "lab/mol/glutamic",
+   "glb": "d417dc64e94c55311ec169cb465421e3be53b8636d4a3810bdd57b2ffb95a921",
+   "triangles": 53752,
+   "alpha": 1777,
+   "name": "L-谷氨酸"
+  },
+  {
+   "id": "lab/mol/lysine",
+   "glb": "df9d0f63a8c8b0a29a86f78e912332315242c87d14cdcd96d2e4a9906242be0f",
+   "triangles": 67776,
+   "alpha": 1215,
+   "name": "L-赖氨酸"
+  },
+  {
+   "id": "lab/mol/cysteine",
+   "glb": "8dcf855a24f5a870ab5d079689a932ce8ae605d5dff92491cd29411c771a5c9c",
+   "triangles": 39536,
+   "alpha": 1902,
+   "name": "L-半胱氨酸"
+  },
+  {
+   "id": "lab/mol/phenylalanine",
+   "glb": "5905737267b42f9dd645b716a69024951d5ff881db6aab9af131f07919229b7c",
+   "triangles": 70808,
+   "alpha": 2203,
+   "name": "L-苯丙氨酸"
+  },
+  {
+   "id": "lab/mol/methionine",
+   "glb": "9d3d50a31fe3db92c70c177f2607f9c2dd69d62760b7a8c02c50a39875746a36",
+   "triangles": 56480,
+   "alpha": 1900,
+   "name": "L-甲硫氨酸"
+  },
+  {
+   "id": "lab/mol/methylButanolS",
+   "glb": "c857e2085700b5f39eb1f8f9c4fd7b1fce93a27575700199e9ed0607832b2f19",
+   "triangles": 50736,
+   "alpha": 2475,
+   "name": "(2S)-3-甲基-2-丁醇"
+  },
+  {
+   "id": "lab/mol/methylButanolR",
+   "glb": "1fc864acde0bc30abc2e36f8b00149e93e9aaf3b926ebeeedba73c44dd97fba2",
+   "triangles": 50736,
+   "alpha": 2472,
+   "name": "(2R)-3-甲基-2-丁醇"
+  },
+  {
+   "id": "lab/mol/methylcyanoacrylate",
+   "glb": "1380d7838b949d66a2ba8133c0c71414c22222e849556388c37c25dcb6ba9239",
+   "triangles": 37000,
+   "alpha": 1725,
+   "name": "α-氰基丙烯酸甲酯"
+  },
+  {
+   "id": "lab/mol/butylcyanoacrylate",
+   "glb": "9edc9ea98e947b73d9e5b86597cddba5864f22fe2a6d74081472de1435edfe48",
+   "triangles": 62416,
+   "alpha": 1244,
+   "name": "α-氰基丙烯酸正丁酯"
+  },
+  {
+   "id": "lab/mol/octylcyanoacrylate",
+   "glb": "f2b7a56aa7ec3c9818adb5cec46369b23774da81b9fef0ea00d2cbcb86133e6b",
+   "triangles": 96304,
+   "alpha": 838,
+   "name": "α-氰基丙烯酸正辛酯"
+  },
+  {
+   "id": "lab/mol/dichloro11",
+   "glb": "30f14ddf72de9fb982da7823f3df075f117e71d632618e72c435b38da6ceca8b",
+   "triangles": 22496,
+   "alpha": 2161,
+   "name": "1,1-二氯乙烷"
+  },
+  {
+   "id": "lab/mol/benzylalcohol",
+   "glb": "f985ce03b95f12d65121c18b34b769836270a69c1cc483f215a02b7dc980f887",
+   "triangles": 50944,
+   "alpha": 2227,
+   "name": "苯甲醇"
+  },
+  {
+   "id": "lab/mol/2chloropropane",
+   "glb": "8f1ebf73ba8c2f75d31a4208569123df99fad76916baf2ca5685424d99584942",
+   "triangles": 30968,
+   "alpha": 2638,
+   "name": "2-氯丙烷"
+  },
+  {
+   "id": "lab/mol/but1anol",
+   "glb": "8d2dd277f215cb7195829bf2e70db2c3b2b8231c234863e0516bd6623e71747d",
+   "triangles": 42264,
+   "alpha": 1784,
+   "name": "1-丁醇"
+  },
+  {
+   "id": "lab/mol/2butanolS",
+   "glb": "d6dc244c4dc6e009acfaa9619bc622b6c5c655940f2656fdd47691ef30c1af01",
+   "triangles": 42264,
+   "alpha": 2152,
+   "name": "(S)-2-丁醇"
+  },
+  {
+   "id": "lab/mol/2butanolR",
+   "glb": "d69d2a9a7e9c743789057a0a11de6c5f15b59ee8c60e15b43e75cc8e3f8dbf6f",
+   "triangles": 42264,
+   "alpha": 2146,
+   "name": "(R)-2-丁醇"
+  },
+  {
+   "id": "lab/mol/isoButanol",
+   "glb": "812cf76539e1806d8f2ba14f66dc7e33d44f252a8d37a933ec0b34325f25ad32",
+   "triangles": 42264,
+   "alpha": 2340,
+   "name": "2-甲基-1-丙醇"
+  },
+  {
+   "id": "lab/mol/tertbutanol",
+   "glb": "b9823bde49b8031d7a6e8d3bd6c04bd4adc2bd8106fcbf0abd54a25be36e04bb",
+   "triangles": 42264,
+   "alpha": 3335,
+   "name": "2-甲基-2-丙醇"
+  },
+  {
+   "id": "lab/mol/prMethoxy",
+   "glb": "287e8e9d300682bf0c1728031bd1fb545e52b9ff5ef2fed4a505a07e7c0eb123",
+   "triangles": 42264,
+   "alpha": 1531,
+   "name": "1-甲氧基丙烷"
+  },
+  {
+   "id": "lab/mol/iprMethoxy",
+   "glb": "702dce67d96ecd842c44599acb42192e137cf1f0701c2f80a2de2c64bca791ea",
+   "triangles": 42264,
+   "alpha": 2140,
+   "name": "2-甲氧基丙烷"
+  },
+  {
+   "id": "lab/mol/isobutylcyanoacrylate",
+   "glb": "8b7b28e1415b02b39aed6808697a8e8badefcca46ea7feab702b4d9c13821d00",
+   "triangles": 62416,
+   "alpha": 1464,
+   "name": "α-氰基丙烯酸异丁酯"
+  },
+  {
+   "id": "lab/mol/PH3",
+   "glb": "502a4128bad3c643ee80ebb4f4d8ff8164bb861360e3477355b29215720dd978",
+   "triangles": 11200,
+   "alpha": 2317,
+   "name": "磷化氢"
+  },
+  {
+   "id": "lab/mol/PCl3",
+   "glb": "e73807b0e837b4b77c0ba28b91df57f2f6020637e518c850fcf991f3fb3c7e41",
+   "triangles": 11200,
+   "alpha": 1968,
+   "name": "三氯化磷"
+  },
+  {
+   "id": "lab/mol/P4",
+   "glb": "fb853497c1a725cc1f17ecc0ab8730c2ee689a19f58bfc492fa5054473977155",
+   "triangles": 11488,
+   "alpha": 2492,
+   "name": "白磷分子"
+  },
+  {
+   "id": "lab/mol/HBr",
+   "glb": "7d9cf58ed6c338ae496543f018d574687dd79329ae2803c1947eeabe10a2c77a",
+   "triangles": 5552,
+   "alpha": 2682,
+   "name": "溴化氢"
+  },
+  {
+   "id": "lab/mol/HI",
+   "glb": "833e7ad11419c0381a056841bcd8cea37d7dff35bd8d8540580a4ddeaa5dcdbb",
+   "triangles": 5552,
+   "alpha": 2539,
+   "name": "碘化氢"
+  },
+  {
+   "id": "lab/mol/ClO2",
+   "glb": "9333b0064753f430188b3f03439b94f9a81248820450ad60a7519fd876b26269",
+   "triangles": 8376,
+   "alpha": 2259,
+   "name": "二氧化氯"
+  },
+  {
+   "id": "lab/mol/NOCl",
+   "glb": "e2f0851a6372cf50ba609e70703a2758f1cf1f933c254e5c31fc9a7688c5c036",
+   "triangles": 8472,
+   "alpha": 2169,
+   "name": "亚硝酰氯"
+  },
+  {
+   "id": "lab/mol/HNO2",
+   "glb": "fadbb15331e5593389d7999091acc3d514bac56119c59250671f5a1f3027c839",
+   "triangles": 11296,
+   "alpha": 2047,
+   "name": "亚硝酸"
+  },
+  {
+   "id": "lab/mol/H2CO3",
+   "glb": "d3838d33d040398d21467d5913161081952771103356ebdb7271877294dd9f1b",
+   "triangles": 16944,
+   "alpha": 2019,
+   "name": "碳酸"
+  },
+  {
+   "id": "lab/mol/H3PO4",
+   "glb": "aaae24a1c2870f8e1a731587337ca084152df4e9282934c81b1b3046b69e8dca",
+   "triangles": 22496,
+   "alpha": 1886,
+   "name": "磷酸"
+  },
+  {
+   "id": "lab/mol/HCN",
+   "glb": "3dfe8fad672e5df621e246b101d088c9969470288fcc6fffe9f50973246be40d",
+   "triangles": 8568,
+   "alpha": 2252,
+   "name": "氰化氢"
+  },
+  {
+   "id": "lab/mol/COCl2",
+   "glb": "2f327267debfa3838e384f033bea9907830f4ae9fa34c655208f566628c82c11",
+   "triangles": 11296,
+   "alpha": 1909,
+   "name": "二氯甲醛"
+  },
+  {
+   "id": "lab/mol/CF4",
+   "glb": "31202a7549ec8016d5957d7b8a56df5f72b878d39ce87f05fa6da8dd0b323c59",
+   "triangles": 14024,
+   "alpha": 3110,
+   "name": "四氟化碳"
+  },
+  {
+   "id": "lab/mol/CBr4",
+   "glb": "5c04c57bbb047fb6c5dc6a98cf69d77ffb9e0266fa0bf2469d3e01fe1bcaa7a9",
+   "triangles": 14024,
+   "alpha": 2694,
+   "name": "四溴化碳"
+  },
+  {
+   "id": "lab/mol/cyclopropane",
+   "glb": "24a9ecd4e4388361877b4e701bdce330304bbe4df4d91b81e062e99cb58ad047",
+   "triangles": 25416,
+   "alpha": 2272,
+   "name": "环丙烷"
+  },
+  {
+   "id": "lab/mol/cyclobutane",
+   "glb": "051ebe12e6d5fd3c902be76e264e411d8a27d33f6083438fe18ff050759d9776",
+   "triangles": 33888,
+   "alpha": 3162,
+   "name": "环丁烷"
+  },
+  {
+   "id": "lab/mol/cyclopentane",
+   "glb": "c97c68037d139c2167043341622bdf2450b18fb771f869d3e94b2ea7792a23af",
+   "triangles": 42360,
+   "alpha": 3109,
+   "name": "环戊烷"
+  },
+  {
+   "id": "lab/mol/methylcyclohexane",
+   "glb": "4ea134e20af3f99086205b84abe8e4ac92a3072dafdbfa0173f13a1eac18f721",
+   "triangles": 59304,
+   "alpha": 2618,
+   "name": "甲基环己烷"
+  },
+  {
+   "id": "lab/mol/ethylcyclohexane",
+   "glb": "5876b060161b227d308cde0aa53ff700383d0f8c835456d8d7d87c993f4b1a5a",
+   "triangles": 67776,
+   "alpha": 2122,
+   "name": "乙基环己烷"
+  },
+  {
+   "id": "lab/mol/cyclopentadiene",
+   "glb": "96607b2d8ff2ed5a4cd413dc016c38461aa3af30f12177db07d6d6b25177b20f",
+   "triangles": 31256,
+   "alpha": 2696,
+   "name": "1,3-环戊二烯"
+  },
+  {
+   "id": "lab/mol/propyne",
+   "glb": "8445ae58993cf7f8cad8f3960ff0ee2d3dfb0dfd9811998788a061c843ec9426",
+   "triangles": 19864,
+   "alpha": 1557,
+   "name": "丙炔"
+  },
+  {
+   "id": "lab/mol/but1yne",
+   "glb": "bad1c9864ad6be27bd810d75edcc71f99f01a6360427ef8d13da203c09bffe11",
+   "triangles": 28336,
+   "alpha": 1482,
+   "name": "1-丁炔"
+  },
+  {
+   "id": "lab/mol/but2yne",
+   "glb": "4481aa54193f545aa3d46552711dfbc55c790eb162b37f8ecf4dcfbde882d4c0",
+   "triangles": 28336,
+   "alpha": 1732,
+   "name": "2-丁炔"
+  },
+  {
+   "id": "lab/mol/methylbutyne31",
+   "glb": "f9a512acab38dd8afb78fef05109d88d48ac0b94439e2e9eb0a41c79aacb0b2d",
+   "triangles": 36808,
+   "alpha": 1870,
+   "name": "3-甲基-1-丁炔"
+  },
+  {
+   "id": "lab/mol/pent1ene",
+   "glb": "2fd0fed0e7dc12173b37315f2952665e73506826afd29c11485c2a2ac8e2d07e",
+   "triangles": 42360,
+   "alpha": 1580,
+   "name": "1-戊烯"
+  },
+  {
+   "id": "lab/mol/pent1yne",
+   "glb": "d30f481f738406cfbd6f694be0cfc8ed61a71f5ddacbc07d8d8ea13340944f52",
+   "triangles": 36808,
+   "alpha": 1378,
+   "name": "1-戊炔"
+  },
+  {
+   "id": "lab/mol/imethylpropene",
+   "glb": "d48569a46384f83fdc9121362882f3d3d04ca4048520f3e6bde39444371fd803",
+   "triangles": 33888,
+   "alpha": 2538,
+   "name": "2-甲基丙烯"
+  },
+  {
+   "id": "lab/mol/methylbutene22",
+   "glb": "90fb6ab5370bed10090fdcb16d7856ad8bcba8ea447ae9f7ce5aaee9e810e622",
+   "triangles": 42360,
+   "alpha": 2308,
+   "name": "2-甲基-2-丁烯"
+  },
+  {
+   "id": "lab/mol/hexene2Z",
+   "glb": "76fe121d258feb23e01ae5adfb545005cc326ea6d0ec43759e86dfd91b37930c",
+   "triangles": 50832,
+   "alpha": 1806,
+   "name": "顺-2-己烯"
+  },
+  {
+   "id": "lab/mol/hexene2E",
+   "glb": "012e500b4c6c6db728bd2a4be3fcf613fb775881a5746dd4dc2765a272fd27e9",
+   "triangles": 50832,
+   "alpha": 1411,
+   "name": "反-2-己烯"
+  },
+  {
+   "id": "lab/mol/methylpentene42Z",
+   "glb": "55c31e81f70cf2778b358b49e1c2588fb7b8372cea5a5ebd618614083e6dbdf0",
+   "triangles": 50832,
+   "alpha": 2217,
+   "name": "顺-4-甲基-2-戊烯"
+  },
+  {
+   "id": "lab/mol/methylpentene42E",
+   "glb": "f97412e7bcd6ca3aeffdf179569725fd97af5738f5f4e718f51d870463fce676",
+   "triangles": 50832,
+   "alpha": 1896,
+   "name": "反-4-甲基-2-戊烯"
+  },
+  {
+   "id": "lab/mol/ethylhexene32Z",
+   "glb": "c0b40f8fe2ac90938964cf60dbfbe5e63976cae58ddaae3474d680c465dc8b37",
+   "triangles": 67776,
+   "alpha": 1460,
+   "name": "(Z)-3-乙基-2-己烯"
+  },
+  {
+   "id": "lab/mol/ethylhexene32E",
+   "glb": "6cf20581e3c9e8a5971e2ebb075e8648f0459c5641a14c2e9d00390522fc4348",
+   "triangles": 67776,
+   "alpha": 1600,
+   "name": "(E)-3-乙基-2-己烯"
+  },
+  {
+   "id": "lab/mol/hexadieneEE",
+   "glb": "1cacaeaada2054cbf73a98602c7eff5a4617abdcf61ba3109949fef610379458",
+   "triangles": 45280,
+   "alpha": 1408,
+   "name": "(2E,4E)-2,4-己二烯"
+  },
+  {
+   "id": "lab/mol/hexadieneEZ",
+   "glb": "ffa4f158fa62263cb6e62d3482e3910012b14b272719539f5c6e05d43088f3d9",
+   "triangles": 45280,
+   "alpha": 1500,
+   "name": "(2E,4Z)-2,4-己二烯"
+  },
+  {
+   "id": "lab/mol/hexadieneZZ",
+   "glb": "9fc67d258c9e905b7781b375a9324083c7993c980881a6ae65c20fdd0ae97b16",
+   "triangles": 45280,
+   "alpha": 1496,
+   "name": "(2Z,4Z)-2,4-己二烯"
+  },
+  {
+   "id": "lab/mol/methylpentane3",
+   "glb": "e42695acf50c2d311057804ce5d3224e8da65a375b9c0aeb04c4fbe9f0250a8f",
+   "triangles": 56384,
+   "alpha": 1910,
+   "name": "3-甲基戊烷"
+  },
+  {
+   "id": "lab/mol/dimethylbutane22",
+   "glb": "9333deda7721d3964a5631ad374962941a7d0ce2972393ed92416322d7d51eee",
+   "triangles": 56384,
+   "alpha": 2536,
+   "name": "2,2-二甲基丁烷"
+  },
+  {
+   "id": "lab/mol/dimethylbutane23",
+   "glb": "ea2dcb7e4c77bb4fcfcfd9e282d2f812738949307f211190ad4b43b0797bc2bc",
+   "triangles": 56384,
+   "alpha": 2572,
+   "name": "2,3-二甲基丁烷"
+  },
+  {
+   "id": "lab/mol/trimethylbutane223",
+   "glb": "07ef0271505c5575832d228f7590ca59a0339caaaae9730ca486cc2677ea7d7b",
+   "triangles": 64856,
+   "alpha": 3129,
+   "name": "2,2,3-三甲基丁烷"
+  },
+  {
+   "id": "lab/mol/trimethylpentane223S",
+   "glb": "fc0aee10c9d01466ebd75669106a24c0942e13794192f83aebf106ddde36363d",
+   "triangles": 73328,
+   "alpha": 2333,
+   "name": "(3S)-2,2,3-三甲基戊烷"
+  },
+  {
+   "id": "lab/mol/trimethylpentane223R",
+   "glb": "ce024e750a2016cd84d00c8ce9b502223ead5f25c80da0319394ba8a5ba902f9",
+   "triangles": 73328,
+   "alpha": 2351,
+   "name": "(3R)-2,2,3-三甲基戊烷"
+  },
+  {
+   "id": "lab/mol/tetramethylbutane2233",
+   "glb": "2c83b8dd79caaeb67801401f6a70f75409952d766e3c999706f71972aa69e479",
+   "triangles": 73328,
+   "alpha": 3555,
+   "name": "2,2,3,3-四甲基丁烷"
+  },
+  {
+   "id": "lab/mol/tetramethylpentane2233",
+   "glb": "4909633a7350dccc3228e0f457b935d53219a88e517b82b4d45f21b54836af55",
+   "triangles": 81800,
+   "alpha": 2565,
+   "name": "2,2,3,3-四甲基戊烷"
+  },
+  {
+   "id": "lab/mol/tetramethylpentane2244",
+   "glb": "9b742d397c9506c5d27b60938669d23a75f48956e32700cfe65b08db18af794e",
+   "triangles": 81800,
+   "alpha": 2630,
+   "name": "2,2,4,4-四甲基戊烷"
+  },
+  {
+   "id": "lab/mol/heptane",
+   "glb": "8371580c3112aff3ef9be93a6afdc0bca3ce1fbf1acd2c5caeaafad17fd30680",
+   "triangles": 64856,
+   "alpha": 1247,
+   "name": "正庚烷"
+  },
+  {
+   "id": "lab/mol/octane",
+   "glb": "fb3b2e6d1af12232bb382e1623fc0536f50dbc3046ac3d997e77c7cb9d6d2576",
+   "triangles": 73328,
+   "alpha": 1118,
+   "name": "正辛烷"
+  },
+  {
+   "id": "lab/mol/isooctane",
+   "glb": "3f6e471e51c2c244cc56ee3099af6fe28fba33a87df8ad602f4b999267771bc0",
+   "triangles": 73328,
+   "alpha": 2400,
+   "name": "异辛烷"
+  },
+  {
+   "id": "lab/mol/octene1",
+   "glb": "16bcd5319d4535f2270748b6bf93c6fe5581931ab064a7f7085401f0ba39530e",
+   "triangles": 67776,
+   "alpha": 1081,
+   "name": "1-辛烯"
+  },
+  {
+   "id": "lab/mol/hexadecane",
+   "glb": "834951f11752ba30330781307572197975b2e897fa4cead9c469a88d738e94bd",
+   "triangles": 141104,
+   "alpha": 611,
+   "name": "十六烷"
+  },
+  {
+   "id": "lab/mol/propylbenzene",
+   "glb": "3a85eec4915604d8ba18dc9a08d3578ef917a011975a85759d966d7790434d90",
+   "triangles": 65064,
+   "alpha": 1665,
+   "name": "正丙苯"
+  },
+  {
+   "id": "lab/mol/butylbenzene",
+   "glb": "b1248c8dc9c21bb6a418db783884dbd4c6c259c063a2dc961dfb4dd0a91bd985",
+   "triangles": 73536,
+   "alpha": 1401,
+   "name": "正丁苯"
+  },
+  {
+   "id": "lab/mol/secButylbenzeneS",
+   "glb": "c10344ab624d37d403cbe48c280449837b3513b9be390a5a0c8700ec83d4d3a7",
+   "triangles": 73536,
+   "alpha": 2016,
+   "name": "(S)-仲丁苯"
+  },
+  {
+   "id": "lab/mol/secButylbenzeneR",
+   "glb": "dfe5e1b4b510abea94ff161c21f954b061e8d5cf935882cdd34acb955ec79d8e",
+   "triangles": 73536,
+   "alpha": 2004,
+   "name": "(R)-仲丁苯"
+  },
+  {
+   "id": "lab/mol/isoButylbenzene",
+   "glb": "5affd732d20ecd5917e0438d9a6f19a3a8d3780a4e4f474dd097e8a253212309",
+   "triangles": 73536,
+   "alpha": 2141,
+   "name": "异丁苯"
+  },
+  {
+   "id": "lab/mol/tertButylbenzene",
+   "glb": "a9e5e071102fb9d04a8af034567e1f505e3bb6dd5bfa938685bfece8a6dde729",
+   "triangles": 73536,
+   "alpha": 2231,
+   "name": "叔丁苯"
+  },
+  {
+   "id": "lab/mol/biphenyl",
+   "glb": "9833a1cf74a976bbf0c5d65e83ed24d927cd0146873e99c6047cbccc70e15a76",
+   "triangles": 73744,
+   "alpha": 1726,
+   "name": "联苯"
+  },
+  {
+   "id": "lab/mol/diphenylmethane",
+   "glb": "4081bf1e0387620d0bfac91fc1c58e2780e0a60666ea0916d1d29fb346732b6e",
+   "triangles": 82216,
+   "alpha": 1801,
+   "name": "二苯甲烷"
+  },
+  {
+   "id": "lab/mol/anthracene",
+   "glb": "76920563c67aa544bd5581cb5c864bfac6b519d9e55fe44af818c89dcd7d1d98",
+   "triangles": 68640,
+   "alpha": 1775,
+   "name": "蒽"
+  },
+  {
+   "id": "lab/mol/benzoapyrene",
+   "glb": "8ece7655052cef124cb5d352e9accd5a079cf0c78fdfd2b54ddf54a179125560",
+   "triangles": 91712,
+   "alpha": 1730,
+   "name": "苯并[a]芘"
+  },
+  {
+   "id": "lab/mol/dimethylnaphthalene26",
+   "glb": "6bcef591f6339e17effde0e7f35ca2e82e0d7d210bffa631b290d8448337ec71",
+   "triangles": 68352,
+   "alpha": 1708,
+   "name": "2,6-二甲基萘"
+  },
+  {
+   "id": "lab/mol/diphenylbutadiene",
+   "glb": "47d6d2d2794adf1c7cbaa349b9972a2f139c237e0fa4fce8f4a767dc655ab2fa",
+   "triangles": 96528,
+   "alpha": 1095,
+   "name": "(1E,3E)-1,4-二苯基-1,3-丁二烯"
+  },
+  {
+   "id": "lab/mol/pentadieneZ",
+   "glb": "833694ef47bf851e15fd04f7da111b57d93e9b989c272d99652e58a9dc61e3b7",
+   "triangles": 36808,
+   "alpha": 1655,
+   "name": "(Z)-1,3-戊二烯"
+  },
+  {
+   "id": "lab/mol/pentadieneE",
+   "glb": "8d88f9dfd42e14845127d7104792fa8421c89f0d2f7f39ed3a26961fed6df38f",
+   "triangles": 36808,
+   "alpha": 1447,
+   "name": "(E)-1,3-戊二烯"
+  },
+  {
+   "id": "lab/mol/CH3I",
+   "glb": "df23832e87fa31718c9797b338d751d53ad054cf8b99b0bdf5503097a74a8cf1",
+   "triangles": 14024,
+   "alpha": 2450,
+   "name": "碘甲烷"
+  },
+  {
+   "id": "lab/mol/pr2Br",
+   "glb": "c3bc13d5c4ccebf240665e4c579527c289e0ade8c381c3b2d2b8ccc82414b630",
+   "triangles": 30968,
+   "alpha": 2876,
+   "name": "2-溴丙烷"
+  },
+  {
+   "id": "lab/mol/dichloroetheneZ",
+   "glb": "c3cfd0a8b31d3856fea925c0793211536f5e32a7421886881db64e2617bf7b39",
+   "triangles": 16944,
+   "alpha": 2097,
+   "name": "顺-1,2-二氯乙烯"
+  },
+  {
+   "id": "lab/mol/dichloroetheneE",
+   "glb": "90abccf5f2b224b399c4cfad5a90c37345133b1270925eb26e815fd391a16de2",
+   "triangles": 16944,
+   "alpha": 1836,
+   "name": "反-1,2-二氯乙烯"
+  },
+  {
+   "id": "lab/mol/dichloroethene11",
+   "glb": "13f237a7f64aa53bd331e3521504425caae6a45442b8fa26497618341c959c1b",
+   "triangles": 16944,
+   "alpha": 1947,
+   "name": "1,1-二氯乙烯"
+  },
+  {
+   "id": "lab/mol/dibromoetheneZ",
+   "glb": "e57f316e25991bd6a3a23ac51b1fb0f757d3e3017472189c854ffebeb4052bc2",
+   "triangles": 16944,
+   "alpha": 1988,
+   "name": "顺-1,2-二溴乙烯"
+  },
+  {
+   "id": "lab/mol/dibromoetheneE",
+   "glb": "c3c06ad0c352d1e14bb7ef72c7a6b5b43428126a3710cf70eedd1b6ce37be7e5",
+   "triangles": 16944,
+   "alpha": 1737,
+   "name": "反-1,2-二溴乙烯"
+  },
+  {
+   "id": "lab/mol/tetrabromoethane",
+   "glb": "431c1a67cff4129ae4ec66a6a55370e599c8f78680ecb7ed20b861fdf1829a73",
+   "triangles": 22496,
+   "alpha": 2427,
+   "name": "1,1,2,2-四溴乙烷"
+  },
+  {
+   "id": "lab/mol/dibromopropaneS",
+   "glb": "86e3ab1672d718c27d79da8b79f0685cd8913af98a5dbf3920efd6b7cc1f7f8a",
+   "triangles": 30968,
+   "alpha": 2056,
+   "name": "(S)-1,2-二溴丙烷"
+  },
+  {
+   "id": "lab/mol/dibromopropaneR",
+   "glb": "7b048e4ea3e2d90d70081ba468d8820ec33179e581ee8d288362a92f67cebf3f",
+   "triangles": 30968,
+   "alpha": 2059,
+   "name": "(R)-1,2-二溴丙烷"
+  },
+  {
+   "id": "lab/mol/mesoDibromobutane",
+   "glb": "87edfd885fb1c6bd167da772b9bdc96acd57fccdf9dbff920cd8c195da2a473f",
+   "triangles": 39440,
+   "alpha": 2487,
+   "name": "内消旋-2,3-二溴丁烷"
+  },
+  {
+   "id": "lab/mol/allylChloride",
+   "glb": "0bc026214ff213a804378176b9c41d762b34a0e56d9b460787c162250f175886",
+   "triangles": 25416,
+   "alpha": 1801,
+   "name": "3-氯丙烯"
+  },
+  {
+   "id": "lab/mol/dichloropropaneS",
+   "glb": "e26238e5230a70330ae5951c9a64de95bb5449800afdaac1a98661f80d9b8a0f",
+   "triangles": 30968,
+   "alpha": 2494,
+   "name": "(S)-1,2-二氯丙烷"
+  },
+  {
+   "id": "lab/mol/dichloropropaneR",
+   "glb": "826ccbdf410d00bd637d2d3bdef1a827fcc3e5c46423bb298decd3658a3a5ec8",
+   "triangles": 30968,
+   "alpha": 2484,
+   "name": "(R)-1,2-二氯丙烷"
+  },
+  {
+   "id": "lab/mol/trichloropropane",
+   "glb": "607e67f7fd781efa45d35f8abe7fe9be6daeb84782f0d9cc6ca31dee3ec65295",
+   "triangles": 30968,
+   "alpha": 2131,
+   "name": "1,2,3-三氯丙烷"
+  },
+  {
+   "id": "lab/mol/butenediClZ",
+   "glb": "979ed8ecad10259216a9514b57b8c949311540e8d3887c9e61b61016681b5226",
+   "triangles": 33888,
+   "alpha": 2024,
+   "name": "顺-1,4-二氯-2-丁烯"
+  },
+  {
+   "id": "lab/mol/butenediClE",
+   "glb": "fc5c336248078f8a871dbb3b4e84245e5390988f6da8fbc55ac3cd4b877795d5",
+   "triangles": 33888,
+   "alpha": 1641,
+   "name": "反-1,4-二氯-2-丁烯"
+  },
+  {
+   "id": "lab/mol/halothaneS",
+   "glb": "21400bae09eac92feee3d80091e0f4ddff5fe91115db68b37ba09b447aecedec",
+   "triangles": 22496,
+   "alpha": 2234,
+   "name": "(S)-氟烷"
+  },
+  {
+   "id": "lab/mol/halothaneR",
+   "glb": "4530c1f81cdcb4effd6e97b58866f73c638fb9bfdc6e7b3ce4a55b496d731110",
+   "triangles": 22496,
+   "alpha": 2240,
+   "name": "(R)-氟烷"
+  },
+  {
+   "id": "lab/mol/chloroBenzene",
+   "glb": "d2aec4a2225ba7fdbfc61ed986cc38779a813d38e364d22c3f81cd2d8d4cc009",
+   "triangles": 39648,
+   "alpha": 2122,
+   "name": "氯苯"
+  },
+  {
+   "id": "lab/mol/bromoBenzene",
+   "glb": "c2c3d2bafac16b324e56945ef6a44fd8054fd7e8be2aed57c61a3907073871b7",
+   "triangles": 39648,
+   "alpha": 2024,
+   "name": "溴苯"
+  },
+  {
+   "id": "lab/mol/benzylchloride",
+   "glb": "1407287ac69b7092aa82773d498d130f8cb472d4b3b2ca99ba312d5d75648ea4",
+   "triangles": 48120,
+   "alpha": 1982,
+   "name": "氯甲基苯"
+  },
+  {
+   "id": "lab/mol/benzalchloride",
+   "glb": "c1a54118578b2c039fa26d1d35e9a0adeef9b259a073753585e30d3d5d5b62b8",
+   "triangles": 48120,
+   "alpha": 1989,
+   "name": "二氯甲基苯"
+  },
+  {
+   "id": "lab/mol/benzenesulfonic",
+   "glb": "a5d62ff52d7cf0d8154fe116f56e64f2145ccdda6671d29f0910a521d0a42ee6",
+   "triangles": 50944,
+   "alpha": 2178,
+   "name": "苯磺酸"
+  },
+  {
+   "id": "lab/mol/oNitrotoluene",
+   "glb": "e0b80d2e886f23f091096b0d3037d845299abf3d2805fcea41761a13d0ec57d6",
+   "triangles": 53768,
+   "alpha": 2110,
+   "name": "邻硝基甲苯"
+  },
+  {
+   "id": "lab/mol/pNitrotoluene",
+   "glb": "5cad84c02db6adb088b8b35b105df2831cfcea0414b6798339d8990d91abfecc",
+   "triangles": 53768,
+   "alpha": 2023,
+   "name": "对硝基甲苯"
+  },
+  {
+   "id": "lab/mol/TNT",
+   "glb": "91d01aeeafdd52b695f936faba22b894c0f610cb6cee6139b412945c6eed5270",
+   "triangles": 65064,
+   "alpha": 2591,
+   "name": "2,4,6-三硝基甲苯"
+  },
+  {
+   "id": "lab/mol/oHydroxybenzaldehyde",
+   "glb": "f4479a0dc0e20694c75ca3db914e3a4edbea19df7a74c09c6c502bb50a93477a",
+   "triangles": 48216,
+   "alpha": 2275,
+   "name": "邻羟基苯甲醛"
+  },
+  {
+   "id": "lab/mol/pHydroxybenzaldehyde",
+   "glb": "f3b12ef203874a54993df5867e2cd4105bc711ae2a0a3b8632c98e19024de068",
+   "triangles": 48216,
+   "alpha": 1900,
+   "name": "对羟基苯甲醛"
+  },
+  {
+   "id": "lab/mol/anisole",
+   "glb": "aca7f7bd89f96f7db88fd5964e17adc915cf397dac82980d2cbcd21b9c2cde7d",
+   "triangles": 50944,
+   "alpha": 1801,
+   "name": "苯甲醚"
+  },
+  {
+   "id": "lab/mol/naphthol1",
+   "glb": "1e0e4c0e3cebd2cdea8c650b0de19af0679af54be43e08a80449c25db7adcc83",
+   "triangles": 54232,
+   "alpha": 2344,
+   "name": "1-萘酚"
+  },
+  {
+   "id": "lab/mol/oCresol",
+   "glb": "ccb5b14403688a836df364abcb98b1a1c8c35eaf8ea105ec92d826df44290aee",
+   "triangles": 50944,
+   "alpha": 2335,
+   "name": "邻甲基苯酚"
+  },
+  {
+   "id": "lab/mol/mCresol",
+   "glb": "6f18b86af124f8948ecf2753f56daa81382257a8597cd6817c7245076d64dd77",
+   "triangles": 50944,
+   "alpha": 1973,
+   "name": "间甲基苯酚"
+  },
+  {
+   "id": "lab/mol/pCresol",
+   "glb": "92a6d2a905d324a827d968d6f91396de8e280bb6b5e8cf606d6f050bcbecc075",
+   "triangles": 50944,
+   "alpha": 1991,
+   "name": "对甲基苯酚"
+  },
+  {
+   "id": "lab/mol/tribromoPhenol",
+   "glb": "1139bfed20eb8a4d715db6a44f5f700a4a291e6f951ea53acd7a87cf1433de59",
+   "triangles": 42472,
+   "alpha": 2100,
+   "name": "2,4,6-三溴苯酚"
+  },
+  {
+   "id": "lab/mol/eugenol",
+   "glb": "5d5068c3618eeb26abfd3abbfd91cd34dc204b9550f6abd5ff99fc2945159c8c",
+   "triangles": 73632,
+   "alpha": 1670,
+   "name": "丁香酚"
+  },
+  {
+   "id": "lab/mol/thymol",
+   "glb": "03d578171b2ff030baff97949b671f7524f9f3f0d267899afbc08260760a38a5",
+   "triangles": 76360,
+   "alpha": 2013,
+   "name": "麝香草酚"
+  },
+  {
+   "id": "lab/mol/sesamol",
+   "glb": "851e890e35e5b5b6698526acd02454d39f1f93fbf25401eb779d4a601be5d97b",
+   "triangles": 51040,
+   "alpha": 1849,
+   "name": "芝麻酚"
+  },
+  {
+   "id": "lab/mol/bisphenolA",
+   "glb": "e39c3a1cd25e5b19dac88d413deb32047a2b934cfbe8c34e29448650a0d69b6c",
+   "triangles": 104808,
+   "alpha": 1598,
+   "name": "双酚A"
+  },
+  {
+   "id": "lab/mol/bisDemethoxycurcumin",
+   "glb": "24e92dc3268c6cef74566d452d9e3b98e84eb059529ef619b649d4ebb362d7c5",
+   "triangles": 122136,
+   "alpha": 855,
+   "name": "双去甲氧基姜黄素"
+  },
+  {
+   "id": "lab/mol/tertAmylAlcohol",
+   "glb": "858cc5aef103caac5dd55b8654462789b0a3025bcabb9b71888d53708ddafae1",
+   "triangles": 50736,
+   "alpha": 2395,
+   "name": "2-甲基-2-丁醇"
+  },
+  {
+   "id": "lab/mol/vinylOH",
+   "glb": "fc9d0e56cb9a8c14738cd64a22e148b57166195846eb72492409863c03c7d79e",
+   "triangles": 19768,
+   "alpha": 1998,
+   "name": "乙烯醇"
+  },
+  {
+   "id": "lab/mol/ethyleneoxide",
+   "glb": "6b706970c1f148893851e634accec7c1aa64776cfb08bc7375021c21a52f1534",
+   "triangles": 19768,
+   "alpha": 2823,
+   "name": "环氧乙烷"
+  },
+  {
+   "id": "lab/mol/ethylenechlorohydrin",
+   "glb": "dee3294e38ac98935e9bd40a184147dc639fc612d0d8ae017ddb2f9a8ecac4b8",
+   "triangles": 25320,
+   "alpha": 2760,
+   "name": "2-氯乙醇"
+  },
+  {
+   "id": "lab/mol/buteneDiolZ",
+   "glb": "8cc668abcb7f0ce2626e081fbf18d9691cceec3f0d55f8aeac4e253177e3c392",
+   "triangles": 39536,
+   "alpha": 1814,
+   "name": "顺-2-丁烯-1,4-二醇"
+  },
+  {
+   "id": "lab/mol/buteneDiolE",
+   "glb": "e629a390e8d6d2aa5f49483f077e5d4e81be527ae6b90eca77ece12e4eb0dede",
+   "triangles": 39536,
+   "alpha": 2026,
+   "name": "反-2-丁烯-1,4-二醇"
+  },
+  {
+   "id": "lab/mol/diethyleneGlycol",
+   "glb": "2011cb29412700daeb5771b6ae3e5ab94603d9ca762ce3a8303c038302e15cc2",
+   "triangles": 47912,
+   "alpha": 1521,
+   "name": "一缩二乙二醇"
+  },
+  {
+   "id": "lab/mol/triethyleneglycol",
+   "glb": "8933f7f3ecbdf77e4be34827b2c2f122b557de9a2d299bc540fa3fdaac189959",
+   "triangles": 67680,
+   "alpha": 951,
+   "name": "二缩三乙二醇"
+  },
+  {
+   "id": "lab/mol/pentadecylcatechol4",
+   "glb": "9e16a814e50a12d9663e48c30362632703e2c33e16f431422e9b4ea4592eb51e",
+   "triangles": 172376,
+   "alpha": 680,
+   "name": "4-十五烷基邻苯二酚"
+  },
+  {
+   "id": "lab/mol/butanal",
+   "glb": "0ede703e6e4f4fafe5ea1b0e86093cbae22a69403f0a34bf1b16365d7772eb12",
+   "triangles": 36712,
+   "alpha": 2001,
+   "name": "丁醛"
+  },
+  {
+   "id": "lab/mol/isobutyraldehyde",
+   "glb": "560b2a4cfb234e815bde23018a33e0d6850a035ece31d0696633fa13fadc339f",
+   "triangles": 36712,
+   "alpha": 2725,
+   "name": "2-甲基丙醛"
+  },
+  {
+   "id": "lab/mol/butanone",
+   "glb": "cf8869c471358b02aa835be07ca239a5438fadc026a11a5a81e35c08e8292af0",
+   "triangles": 36712,
+   "alpha": 1969,
+   "name": "2-丁酮"
+  },
+  {
+   "id": "lab/mol/cyclohexanone",
+   "glb": "50a5ca3092d7552b324ff53b70369fb74ce40e7e6d5ccd3f8b37c55fad72d0f0",
+   "triangles": 48104,
+   "alpha": 2941,
+   "name": "环己酮"
+  },
+  {
+   "id": "lab/mol/heptanone2",
+   "glb": "51a8c8cb7959380293692e1f2d3de801fab6433f8d6d8faeeb22417b78dab896",
+   "triangles": 62128,
+   "alpha": 1295,
+   "name": "2-庚酮"
+  },
+  {
+   "id": "lab/mol/pentanal",
+   "glb": "c7e55c7d37b430478b0d667e46af63d6ba4fea40d1502507173a78ae6bf8de07",
+   "triangles": 45184,
+   "alpha": 1673,
+   "name": "戊醛"
+  },
+  {
+   "id": "lab/mol/methylbutanal2S",
+   "glb": "fa7dd5b04958dbb4018e553d05e2cc5ae3c45dd544b6aa1c2b7f6c695cb4bbaa",
+   "triangles": 45184,
+   "alpha": 2083,
+   "name": "(S)-2-甲基丁醛"
+  },
+  {
+   "id": "lab/mol/methylbutanal2R",
+   "glb": "dbdab62632e59125bccc0901b7d470b92531496d932f0356d7406a4a68369adb",
+   "triangles": 45184,
+   "alpha": 2087,
+   "name": "(R)-2-甲基丁醛"
+  },
+  {
+   "id": "lab/mol/methylbutanal3",
+   "glb": "6604363be36c6066c468a6ee40930d673f0b2af197961f190db0ec543502dcbd",
+   "triangles": 45184,
+   "alpha": 2494,
+   "name": "3-甲基丁醛"
+  },
+  {
+   "id": "lab/mol/dimethylpropanal",
+   "glb": "f5cf019c9167a0786070ad4b6d33f625e8f107a23b9aac742f534a451acb1ace",
+   "triangles": 45184,
+   "alpha": 3037,
+   "name": "2,2-二甲基丙醛"
+  },
+  {
+   "id": "lab/mol/pentanone2",
+   "glb": "ab8e5e4f0ebc0c76c6cff47e319513c29da602c05dbf3982c5929a9d825b7008",
+   "triangles": 45184,
+   "alpha": 1698,
+   "name": "2-戊酮"
+  },
+  {
+   "id": "lab/mol/pentanone3",
+   "glb": "5e8969a310b32a2d6777e0700f24276d084fb2d9f13ca12a702ca568bb8f3f29",
+   "triangles": 45184,
+   "alpha": 1659,
+   "name": "3-戊酮"
+  },
+  {
+   "id": "lab/mol/methylbutanone3",
+   "glb": "ab9c33b80b392601513a380743b24d09e24b32410129eb1625a7cd6f437139e1",
+   "triangles": 45184,
+   "alpha": 2227,
+   "name": "3-甲基-2-丁酮"
+  },
+  {
+   "id": "lab/mol/glyoxal",
+   "glb": "d67224dae1659925260aaa46bba96bb039fc869c0441250c1603e448cdb8e666",
+   "triangles": 17040,
+   "alpha": 2338,
+   "name": "乙二醛"
+  },
+  {
+   "id": "lab/mol/lactonitrileS",
+   "glb": "9eb1e42e063f03ae9b80a2fb9c2484cfd71196bfb85079cee63594ffca8cfe8d",
+   "triangles": 28336,
+   "alpha": 2128,
+   "name": "(S)-2-羟基丙腈"
+  },
+  {
+   "id": "lab/mol/lactonitrileR",
+   "glb": "987a7f909fe05355e8495db943be0110e4cd2af808164e5de8127f2239ae2c1e",
+   "triangles": 28336,
+   "alpha": 2124,
+   "name": "(R)-2-羟基丙腈"
+  },
+  {
+   "id": "lab/mol/acetoneCyanohydrin",
+   "glb": "db34a20f3bf07deaf3d73043521ec6326e66c1379e7f9cd689f29ffa755c7a0a",
+   "triangles": 36808,
+   "alpha": 2468,
+   "name": "丙酮氰醇"
+  },
+  {
+   "id": "lab/mol/aldolS",
+   "glb": "d0269e411bf29639e606e68acab111573fc77234788bfaa122db5e6caf9e07ab",
+   "triangles": 39536,
+   "alpha": 2093,
+   "name": "(S)-3-羟基丁醛"
+  },
+  {
+   "id": "lab/mol/aldolR",
+   "glb": "f41057acbf1e0b2799c20b174a49a78d861bc7dcf69d5c9330f01674fdee2658",
+   "triangles": 39536,
+   "alpha": 2092,
+   "name": "(R)-3-羟基丁醛"
+  },
+  {
+   "id": "lab/mol/crotonaldehydeZ",
+   "glb": "9167103de0f48e6fad68546ceb7a4bf47c7ce1e6562353ca3b8dfb781fc9b994",
+   "triangles": 31160,
+   "alpha": 1801,
+   "name": "顺-2-丁烯醛"
+  },
+  {
+   "id": "lab/mol/crotonaldehydeE",
+   "glb": "b6a71bcbdb916eca144c0fba576280ab4eb1ccd9d9df38b175ea627eaa6a969e",
+   "triangles": 31160,
+   "alpha": 1742,
+   "name": "反-2-丁烯醛"
+  },
+  {
+   "id": "lab/mol/acrolein",
+   "glb": "701afddc049af5616936aa64e8c20db22a1ad3a9a8c8342e10eaf6b183fb0379",
+   "triangles": 22688,
+   "alpha": 1910,
+   "name": "丙烯醛"
+  },
+  {
+   "id": "lab/mol/retinol",
+   "glb": "576dca66b51d241288d8539d70bfe08a5ac6a9b6a6a5ee5ae664706be4d59c5d",
+   "triangles": 144504,
+   "alpha": 1165,
+   "name": "全反式维生素A"
+  },
+  {
+   "id": "lab/mol/retinal",
+   "glb": "110a148ba28371520b53c812772232a8203a4e118c8acc9046f83f3b4f5e362b",
+   "triangles": 138952,
+   "alpha": 1103,
+   "name": "全反式视黄醛"
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicS",
+   "glb": "d60cf01ad79316b7a3cbad1eef28dbcf26b436898b49a31be0378670d8cde448",
+   "triangles": 31064,
+   "alpha": 2108,
+   "name": "(S)-2-氯丙酸"
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicR",
+   "glb": "ac054aa871d44e49edd906deff0259af5be3befa083e6e7410c68be8af2a2f81",
+   "triangles": 31064,
+   "alpha": 2105,
+   "name": "(R)-2-氯丙酸"
+  },
+  {
+   "id": "lab/mol/methylpentanoic4",
+   "glb": "301049f8be2b5f6c4860ea9b864f71319f79d7e75a4147dfc09046348729e14f",
+   "triangles": 56480,
+   "alpha": 1675,
+   "name": "4-甲基戊酸"
+  },
+  {
+   "id": "lab/mol/isobutyric",
+   "glb": "1d3ad6735fdd396685a312ff7ced75d262c47ad3e32290553cc3df0515398953",
+   "triangles": 39536,
+   "alpha": 1964,
+   "name": "2-甲基丙酸"
+  },
+  {
+   "id": "lab/mol/succinic",
+   "glb": "c773a7487d86552f95b97479d2303efb50ef9f6059ec75753fb9bd4e34fa2902",
+   "triangles": 39632,
+   "alpha": 1377,
+   "name": "琥珀酸"
+  },
+  {
+   "id": "lab/mol/maleic",
+   "glb": "6e0ce83397fd5e2a6948f487ee6ebfd99c52d72d7d80d18881b5126004d672bd",
+   "triangles": 34080,
+   "alpha": 1539,
+   "name": "顺丁烯二酸"
+  },
+  {
+   "id": "lab/mol/fumaric",
+   "glb": "8345eca9dd7c65e6cbae095ad9ff63a4117388a0b6a566a770892af7c120257c",
+   "triangles": 34080,
+   "alpha": 1404,
+   "name": "反丁烯二酸"
+  },
+  {
+   "id": "lab/mol/malicS",
+   "glb": "511899398d7f9dedcf4fa4d0035d285ca9759ac409bcf25f30aafa7f76c528a3",
+   "triangles": 42456,
+   "alpha": 1458,
+   "name": "L-苹果酸"
+  },
+  {
+   "id": "lab/mol/tartaric",
+   "glb": "f290cd6a4d0f3002541225275a6d37687086362aa5b929371278ab0d751b860d",
+   "triangles": 45280,
+   "alpha": 1671,
+   "name": "(2R,3R)-酒石酸"
+  },
+  {
+   "id": "lab/mol/citric",
+   "glb": "e145ffae6913cd896483464b955d9f54f81cb0a637ae2fc177929e28fe5ff539",
+   "triangles": 59496,
+   "alpha": 1570,
+   "name": "柠檬酸"
+  },
+  {
+   "id": "lab/mol/gallic",
+   "glb": "7cb879493b70dcbb970e0edc74506538fe00ae2fb1dba9a739fa2b64fe169913",
+   "triangles": 56688,
+   "alpha": 1814,
+   "name": "没食子酸"
+  },
+  {
+   "id": "lab/mol/chlorogenic",
+   "glb": "cb91d0f21d810638efa8c2d5f2d2dae23da284e286001da63a317d67ec21467e",
+   "triangles": 127576,
+   "alpha": 1316,
+   "name": "绿原酸"
+  },
+  {
+   "id": "lab/mol/palmitic",
+   "glb": "d604bf18a4aef8bc835df642bf2083633af47b3ea7077e71ab9db370eb3a69f3",
+   "triangles": 141200,
+   "alpha": 504,
+   "name": "软脂酸"
+  },
+  {
+   "id": "lab/mol/stearic",
+   "glb": "cbb38895aaa711b32676a078a633cc35770db080e91d59f5bc62d7224db2dd2f",
+   "triangles": 158144,
+   "alpha": 477,
+   "name": "硬脂酸"
+  },
+  {
+   "id": "lab/mol/oleic",
+   "glb": "9fddeb61441a0d1a4b1bf7e3b308c392cb81561f3b38047692cc8920ae703c1e",
+   "triangles": 152592,
+   "alpha": 584,
+   "name": "油酸"
+  },
+  {
+   "id": "lab/mol/elaidic",
+   "glb": "15945fe9ed631f174cc4402766d5f2aba719e1c2eed38639d0eaea699a71ff0d",
+   "triangles": 152592,
+   "alpha": 474,
+   "name": "反油酸"
+  },
+  {
+   "id": "lab/mol/linoleic",
+   "glb": "a92e17a764fc95265e647caaff7a4875ddf5fd767cc301aae4fe4aaec59c89b4",
+   "triangles": 147040,
+   "alpha": 892,
+   "name": "亚油酸"
+  },
+  {
+   "id": "lab/mol/ethylformate",
+   "glb": "bbe28a90656402bbed98c61d5357def28bf8f8c79f3858ff30974beefe9dc3c8",
+   "triangles": 31064,
+   "alpha": 1916,
+   "name": "甲酸乙酯"
+  },
+  {
+   "id": "lab/mol/propylacetate",
+   "glb": "84a2951531e0016d9e5831aefa68b7285d13a61b0c122a8403370f643f43dabd",
+   "triangles": 48008,
+   "alpha": 1436,
+   "name": "乙酸正丙酯"
+  },
+  {
+   "id": "lab/mol/methylbenzoate",
+   "glb": "13e796c8ba407a0d84e24d9f56d0d06b4307c9f22da52f350d9da40b69948e47",
+   "triangles": 56688,
+   "alpha": 1546,
+   "name": "苯甲酸甲酯"
+  },
+  {
+   "id": "lab/mol/benzylbenzoate",
+   "glb": "5fff6cd83e190d8a4c7cd008837e6da96c9461857e7b0c80b29b6b6cd66d30e3",
+   "triangles": 90784,
+   "alpha": 1361,
+   "name": "苯甲酸苄酯"
+  },
+  {
+   "id": "lab/mol/benzylacetate",
+   "glb": "d27dc477c10adc82245082c9f5fa9aa51633bbaa3937d4a1b61701a0586cd270",
+   "triangles": 65160,
+   "alpha": 1497,
+   "name": "乙酸苯甲酯"
+  },
+  {
+   "id": "lab/mol/phenylacetate",
+   "glb": "9cfc3c394682e18b86f2814e4f735d19db488a56d1cc2940d5bb4d1459ff79bb",
+   "triangles": 56688,
+   "alpha": 1712,
+   "name": "乙酸苯酯"
+  },
+  {
+   "id": "lab/mol/methylSalicylate",
+   "glb": "44917b243234949e11124aad630e5b7bceeb1194e9fa9e1aa6a7d5de8afba6c2",
+   "triangles": 59512,
+   "alpha": 1648,
+   "name": "水杨酸甲酯"
+  },
+  {
+   "id": "lab/mol/mHydroxybenzoic",
+   "glb": "a1457baff8504ee26918abcf2da965e2f370902f14d5c331ed10d87e2b2c4e5f",
+   "triangles": 51040,
+   "alpha": 1696,
+   "name": "间羟基苯甲酸"
+  },
+  {
+   "id": "lab/mol/mHydroxybenzoate",
+   "glb": "c9d5b4ff0db66bfbbdcd02fb0597e0f5219cdf959630a6cc1ef64c8b64237aa8",
+   "triangles": 59512,
+   "alpha": 1562,
+   "name": "间羟基苯甲酸甲酯"
+  },
+  {
+   "id": "lab/mol/mHydroxymethylbenzoate",
+   "glb": "a2bc72aa7f975996e5ba99264b67f3b14cd19e9771e651208f3f67dc49a91612",
+   "triangles": 67984,
+   "alpha": 1526,
+   "name": "3-羟甲基苯甲酸甲酯"
+  },
+  {
+   "id": "lab/mol/mMethylphthalate",
+   "glb": "3b2f37382b278fb59d1ac49ee92eb81f245992ab899e57620aca9f2730588785",
+   "triangles": 65256,
+   "alpha": 1342,
+   "name": "间苯二甲酸单甲酯"
+  },
+  {
+   "id": "lab/mol/CH3COCl",
+   "glb": "13ae49e6baea1bd1e52ecf871de0827553d1c9ea636876bddbcbb3c61f45f70b",
+   "triangles": 19768,
+   "alpha": 2414,
+   "name": "乙酰氯"
+  },
+  {
+   "id": "lab/mol/formamide",
+   "glb": "967f6426a511c9868aab5519a72b10bead65b53586fe79604eaf4ac77ea0874f",
+   "triangles": 16944,
+   "alpha": 2252,
+   "name": "甲酰胺"
+  },
+  {
+   "id": "lab/mol/propionamide",
+   "glb": "933d09342f1e46f707286afe5d0e527cf45a26dc4903e59168ac8b0f937664ff",
+   "triangles": 33888,
+   "alpha": 1919,
+   "name": "丙酰胺"
+  },
+  {
+   "id": "lab/mol/ethylamine",
+   "glb": "20dde30d3beb2a8de26ce666ae25baa379bb34adca9c62e0f5cc18b09ef02539",
+   "triangles": 28144,
+   "alpha": 2203,
+   "name": "乙胺"
+  },
+  {
+   "id": "lab/mol/ethylenediamine",
+   "glb": "0517a2663c340fb4e0f3f5425f539ca4aee2e5a2b2400c4732c4ba338d56f314",
+   "triangles": 33792,
+   "alpha": 1877,
+   "name": "乙二胺"
+  },
+  {
+   "id": "lab/mol/pBenzenediamine",
+   "glb": "f25e078e63800b6354a73d690bc040b4dae70f9ca5181119b386c26dce9681e4",
+   "triangles": 50944,
+   "alpha": 2040,
+   "name": "对苯二胺"
+  },
+  {
+   "id": "lab/mol/phenanthroline",
+   "glb": "03362610637085e5beccf18d41cbd74c6e415ba5ac69dd0781e4032e53303032",
+   "triangles": 62992,
+   "alpha": 1804,
+   "name": "邻二氮菲"
+  },
+  {
+   "id": "lab/mol/crown12",
+   "glb": "49cfde20ee6b77265fa620b45e8e328f512d1c4c8ebd5857616b0d4962dc6878",
+   "triangles": 79072,
+   "alpha": 2902,
+   "name": "12-冠-4"
+  },
+  {
+   "id": "lab/mol/crown15",
+   "glb": "2234426ef19ac08bcfeeedf56f5f5e992fad5fb4a84e9f420fb3b550de27cb7d",
+   "triangles": 98840,
+   "alpha": 2669,
+   "name": "15-冠-5"
+  },
+  {
+   "id": "lab/mol/crown18",
+   "glb": "b2c113d8dd2413921c89803f383c8216e32070f27cd0a4690331dc643460ee6e",
+   "triangles": 118608,
+   "alpha": 2653,
+   "name": "18-冠-6"
+  },
+  {
+   "id": "lab/mol/valine",
+   "glb": "cea6bdb78ed3907d86d2370fb4ec541fe3dac2f05b0f981ab2fbe3adf27644e8",
+   "triangles": 53656,
+   "alpha": 2337,
+   "name": "L-缬氨酸"
+  },
+  {
+   "id": "lab/mol/leucine",
+   "glb": "97dd32e0331c0c6914b0a2571a4852bac4902a25312788ffe1b24ff89e53b3cb",
+   "triangles": 62128,
+   "alpha": 2360,
+   "name": "L-亮氨酸"
+  },
+  {
+   "id": "lab/mol/ile",
+   "glb": "b7180c94cca34c60d66c6ca1debb78f11440578a240c6d05191a4c20816e8934",
+   "triangles": 62128,
+   "alpha": 2024,
+   "name": "L-异亮氨酸"
+  },
+  {
+   "id": "lab/mol/thr",
+   "glb": "99bd11b66c5115519110dbafc3f64e4314c013c3a814ac48c486ea0ee159d3e6",
+   "triangles": 48008,
+   "alpha": 2326,
+   "name": "L-苏氨酸"
+  },
+  {
+   "id": "lab/mol/trp",
+   "glb": "194a3a3d598dd3499dcd94a70c644b83e4053bfa6ce3085c4b8089620d6a95c6",
+   "triangles": 76824,
+   "alpha": 1836,
+   "name": "L-色氨酸"
+  },
+  {
+   "id": "lab/mol/alanineDipep",
+   "glb": "7af449691e2c1381f55f1b710820773863ec90566d81dbe01e00ce4f8585c7b2",
+   "triangles": 65048,
+   "alpha": 1892,
+   "name": "L-丙氨酰-L-丙氨酸"
+  },
+  {
+   "id": "lab/mol/glutathione",
+   "glb": "85a5b5c97290bad3605e98e98f487d78dbdb4ffffcbac8b07ce153a0366ababa",
+   "triangles": 104776,
+   "alpha": 1131,
+   "name": "还原型谷胱甘肽"
+  },
+  {
+   "id": "lab/mol/vitaminc",
+   "glb": "83e0f8c852be489741807942dd6930ead9882b539f2a228a514ab1af53a66db4",
+   "triangles": 56672,
+   "alpha": 1652,
+   "name": "维生素C"
+  },
+  {
+   "id": "lab/mol/butylchloroacetate",
+   "glb": "25831d6e79d9fa9f049e8cf9abdf668b29f46aa48524e7ce891535108bfba76e",
+   "triangles": 56480,
+   "alpha": 1109,
+   "name": "氯乙酸正丁酯"
+  },
+  {
+   "id": "lab/mol/butylcyanoacetate",
+   "glb": "7699d5d925ba3dc922955160f758a83944954d4270fcc4c52bdbfd1ae9b24b59",
+   "triangles": 59496,
+   "alpha": 1015,
+   "name": "氰乙酸正丁酯"
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeE",
+   "glb": "5595d5a038763bf84e3f425884fd7b5bdc83628c7219ef5e45a851b65c20427e",
+   "triangles": 59608,
+   "alpha": 1560,
+   "name": "反式邻羟基肉桂醛"
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeZ",
+   "glb": "37e1077e282240b1df1ad55a07aafb0bbe9ab7ae99ea1d18c568a112da486cd6",
+   "triangles": 59608,
+   "alpha": 1613,
+   "name": "顺式邻羟基肉桂醛"
+  },
+  {
+   "id": "lab/mol/oCoumaricE",
+   "glb": "ec42200b38000b009115189fbd08df6cd73ed5ab79d84bab1f4bdb213ff34e2d",
+   "triangles": 62432,
+   "alpha": 1442,
+   "name": "反式邻羟基肉桂酸"
+  },
+  {
+   "id": "lab/mol/oCoumaricZ",
+   "glb": "0e5664a87aa43ca7a58ed67001ae68764917214c61f007e3be3623172c2a13ac",
+   "triangles": 62432,
+   "alpha": 1711,
+   "name": "顺式邻羟基肉桂酸"
+  },
+  {
+   "id": "lab/mol/coumarin",
+   "glb": "d70c8e09807c5d807caa2d340105a584b59fddb3b54c81e8b37d211c905281b1",
+   "triangles": 48584,
+   "alpha": 1968,
+   "name": "香豆素"
+  },
+  {
+   "id": "lab/mol/mesalazine",
+   "glb": "1f205f55397ba8bf51c97748f14dce4d4da23a6a7a3036aa11ed2037b6a50cc5",
+   "triangles": 56688,
+   "alpha": 1546,
+   "name": "5-氨基水杨酸"
+  },
+  {
+   "id": "lab/mol/aminocaproic",
+   "glb": "47eee581960b093181e07176eb73dc277f39efb2a89916917d01e44db60d60ec",
+   "triangles": 62128,
+   "alpha": 1192,
+   "name": "6-氨基己酸"
+  },
+  {
+   "id": "lab/mol/chloroDiene",
+   "glb": "49528650a280f360088370358328ed67cdd8274889ab10646502b4a4ab61c909",
+   "triangles": 28336,
+   "alpha": 1846,
+   "name": "氯丁二烯"
+  },
+  {
+   "id": "lab/mol/divinylBenzeneM",
+   "glb": "e6c714554fc44e5996f223b01a976d0535db56d325b65ce76a33360e0a3b959e",
+   "triangles": 62432,
+   "alpha": 1380,
+   "name": "间二乙烯基苯"
+  },
+  {
+   "id": "lab/mol/divinylBenzeneP",
+   "glb": "4cfd5deb974b4f384890d134b158a58af9126f763d174cbcbafc0e25a0599ccd",
+   "triangles": 62432,
+   "alpha": 1389,
+   "name": "对二乙烯基苯"
+  },
+  {
+   "id": "lab/mol/divinylBenzeneO",
+   "glb": "5887a5d847e76c44c8382c46217cdc3601b7f3ad1a9cdf36abde202dd22be889",
+   "triangles": 62432,
+   "alpha": 1660,
+   "name": "邻二乙烯基苯"
+  },
+  {
+   "id": "lab/mol/dibutylphthalate",
+   "glb": "187e2f370853f202c4298fb9f7d38371600c2061edcc525695cb18aa8309684e",
+   "triangles": 124560,
+   "alpha": 1622,
+   "name": "邻苯二甲酸二丁酯"
+  },
+  {
+   "id": "lab/mol/epichlorohydrinS",
+   "glb": "31a58717a0e48ce2aa3b95ba861a9549b9b9164da9df8523d96c9c3e60d60362",
+   "triangles": 28240,
+   "alpha": 1854,
+   "name": "(S)-环氧氯丙烷"
+  },
+  {
+   "id": "lab/mol/epichlorohydrinR",
+   "glb": "c832b132343759f64eff6f0cc77a3e1c518b8f774347a7e0bf807f878caa14a9",
+   "triangles": 28240,
+   "alpha": 1852,
+   "name": "(R)-环氧氯丙烷"
+  },
+  {
+   "id": "lab/mol/furandioic",
+   "glb": "420d819f0f22f51462a39e8e6d574dc5e15ed8012bcc8daf9e677a95ade23ef0",
+   "triangles": 42744,
+   "alpha": 1411,
+   "name": "2,5-呋喃二甲酸"
+  },
+  {
+   "id": "lab/mol/dimethylTerephthalate",
+   "glb": "80e317dfae1063be514a2ed6757f8ca7a8187c0636edea679695ed2aaccbc72a",
+   "triangles": 73728,
+   "alpha": 1215,
+   "name": "对苯二甲酸二甲酯"
+  },
+  {
+   "id": "lab/mol/BHET",
+   "glb": "be2095046f83b29da6f548584b022a3025cd74bba63ec9efcf88519e90225615",
+   "triangles": 96320,
+   "alpha": 1027,
+   "name": "对苯二甲酸双羟乙酯"
+  },
+  {
+   "id": "lab/mol/alphaHydroxyIsobutyric",
+   "glb": "9bb372879c5a56c7189f58c981df03426fcb780aa7799c66ba5c52f876140f89",
+   "triangles": 42360,
+   "alpha": 2559,
+   "name": "2-羟基-2-甲基丙酸"
+  },
+  {
+   "id": "lab/mol/methylmethacrylic",
+   "glb": "44a1227d7fef8733f774bc5f793340a01e57e40ff36d55bce6dcddfeb2648ada",
+   "triangles": 33984,
+   "alpha": 1945,
+   "name": "甲基丙烯酸"
+  },
+  {
+   "id": "lab/mol/butenoicZ",
+   "glb": "da57b05422154591830ad0887372502feee4aa0d605d7c1b19f2bc5ea9dcc913",
+   "triangles": 33984,
+   "alpha": 1801,
+   "name": "顺-2-丁烯酸"
+  },
+  {
+   "id": "lab/mol/butenoicE",
+   "glb": "f258040ba057afd4b64a9a2f0ba97b28c34ed538438390ebb4fca7f35006783f",
+   "triangles": 33984,
+   "alpha": 1548,
+   "name": "反-2-丁烯酸"
+  },
+  {
+   "id": "lab/mol/benzoylAcetaldehyde",
+   "glb": "fcf4f3bf92522ffde1337f574798e3274a1dd82f71abefa3a28ee0548b5afb80",
+   "triangles": 59608,
+   "alpha": 1520,
+   "name": "3-氧代-3-苯基丙醛"
+  },
+  {
+   "id": "lab/mol/benzoylAcetic",
+   "glb": "a5b675552066e770d6a43cf89c82e8a9b5799015b9fb7e704827190da7855413",
+   "triangles": 62432,
+   "alpha": 1416,
+   "name": "3-氧代-3-苯基丙酸"
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicS",
+   "glb": "f383f34f46ca1e3d026774c55e40b922c95930f8aea14fac25ef1fc643da5738",
+   "triangles": 67984,
+   "alpha": 1511,
+   "name": "(S)-3-羟基-3-苯基丙酸"
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicR",
+   "glb": "85f4437b0acbab67d905c74e6c2232500217f61420b2541977395cc57c44a664",
+   "triangles": 67984,
+   "alpha": 1493,
+   "name": "(R)-3-羟基-3-苯基丙酸"
+  },
+  {
+   "id": "lab/mol/cinnamicE",
+   "glb": "e453e12b440335e92d0ced2abb6bf41200fe88129f0ae2c08f401b99f7accfe9",
+   "triangles": 59608,
+   "alpha": 1398,
+   "name": "反式肉桂酸"
+  },
+  {
+   "id": "lab/mol/DMC",
+   "glb": "e3183d3d1a3c5c50beb0644e481f02efc783905df266d5e70a10e936d826912f",
+   "triangles": 33888,
+   "alpha": 1437,
+   "name": "碳酸二甲酯"
+  },
+  {
+   "id": "lab/mol/EMC",
+   "glb": "b3e93c05e76f943ad8d749a486e89eabcb6a71d0bebe1354e552406c6b5a2aa5",
+   "triangles": 42360,
+   "alpha": 1274,
+   "name": "碳酸甲乙酯"
+  },
+  {
+   "id": "lab/mol/DEC",
+   "glb": "40efee3b24c2750ee9bbd7f62c1ee74c92dd5e0f435b0c89e6b249ffd6eccad7",
+   "triangles": 50832,
+   "alpha": 1215,
+   "name": "碳酸二乙酯"
+  },
+  {
+   "id": "lab/mol/ethyleneCarbonate",
+   "glb": "3110c54d6f116f9a06deef07451936e10bc6d037db4dde88cf23a14d3b6d8910",
+   "triangles": 28336,
+   "alpha": 2230,
+   "name": "碳酸乙烯酯"
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateS",
+   "glb": "12eb165acb83b5d54a177c74803ab5640e1637386ea4b4e8d963836178bc6ce9",
+   "triangles": 36808,
+   "alpha": 1867,
+   "name": "(S)-碳酸丙烯酯"
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateR",
+   "glb": "730e452c134ea3b242c1524c2f3abb9db07f504214dc4a2a91f694adfe1c3ff3",
+   "triangles": 36808,
+   "alpha": 1864,
+   "name": "(R)-碳酸丙烯酯"
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateS",
+   "glb": "e1914dabb56baba967bc78afbf1ec26e452ab396ed130107deee722a1fb65694",
+   "triangles": 45280,
+   "alpha": 1722,
+   "name": "(S)-碳酸丁烯酯"
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateR",
+   "glb": "1c501dc28c4c711ce667a39adb6cf9198a15c095d6f46879f081a28819ee284c",
+   "triangles": 45280,
+   "alpha": 1727,
+   "name": "(R)-碳酸丁烯酯"
+  },
+  {
+   "id": "lab/mol/acrylatebutyl",
+   "glb": "abbcb2b28778d359d86844abec7bd62e43c9e3a01855a96c6b5cfeeb13d7c591",
+   "triangles": 59400,
+   "alpha": 1084,
+   "name": "丙烯酸丁酯"
+  },
+  {
+   "id": "lab/mol/tegdA",
+   "glb": "e5beff97ce33b3c8c3ed651462c57f2d232315d4b8b0cb7df16be62c572a3566",
+   "triangles": 101952,
+   "alpha": 1942,
+   "name": "二缩三乙二醇二丙烯酸酯"
+  },
+  {
+   "id": "lab/mol/NF3",
+   "glb": "b9bcae74cc8e22134de8b208b8478c5fa66b6a9cea9518c57d5372ca529fa137",
+   "triangles": 11200,
+   "alpha": 2392,
+   "name": "三氟化氮"
+  },
+  {
+   "id": "lab/mol/SiH4",
+   "glb": "ddc5556e0d3fc78f43bffdb6355b3b043011a88530ede0de51ea36a312e4a80b",
+   "triangles": 14024,
+   "alpha": 2393,
+   "name": "硅烷"
+  },
+  {
+   "id": "lab/mol/GeH4",
+   "glb": "c6848e23258b8fb2dde38c894087e949ea09a9d35b8d9930d0c3ddd7a754b3a5",
+   "triangles": 14024,
+   "alpha": 2343,
+   "name": "锗烷"
+  },
+  {
+   "id": "lab/mol/SnH4",
+   "glb": "5eca42865082a24e25a09833e26548e7c1631eac26f77159f97c5c2f0318baad",
+   "triangles": 14024,
+   "alpha": 2181,
+   "name": "锡烷"
+  },
+  {
+   "id": "lab/mol/AsH3",
+   "glb": "90d36a4ba7f577582ce829c745d841679ba0e632befe02d9d5f81e5cd089d022",
+   "triangles": 11200,
+   "alpha": 2258,
+   "name": "砷化氢"
+  },
+  {
+   "id": "lab/mol/SbH3",
+   "glb": "985d66b9be039565b4cddada7a9f6be0358dd489c64430c4911803e948bbcfd8",
+   "triangles": 11200,
+   "alpha": 2076,
+   "name": "锑化氢"
+  },
+  {
+   "id": "lab/mol/H2Se",
+   "glb": "f03f491a8c67224b9701f6ad80f5aa155fade8e956381e28ce250c6562ebe7a9",
+   "triangles": 8376,
+   "alpha": 2673,
+   "name": "硒化氢"
+  },
+  {
+   "id": "lab/mol/H2Te",
+   "glb": "6f549f30db1caa4f59a44db57451cbfccdc684541a2390b80ab304028008039b",
+   "triangles": 8376,
+   "alpha": 2489,
+   "name": "碲化氢"
+  },
+  {
+   "id": "lab/mol/HgCl2",
+   "glb": "90102ff2f0464f55737070eac69126a6f267aa5460e6a03a18bd4159978eaa11",
+   "triangles": 8376,
+   "alpha": 1379,
+   "name": "气态二氯化汞"
+  },
+  {
+   "id": "lab/mol/S8",
+   "glb": "cf5c80c883f9185e78976c56c6295dbbd24fe90988ee1e2834cd9aefbb138e4f",
+   "triangles": 22592,
+   "alpha": 3225,
+   "name": "环八硫"
+  },
+  {
+   "id": "lab/mol/chloropropane1",
+   "glb": "885b3544461aa778a9532c392eceb449f310b908430f610d5ddc98f3696ecf9f",
+   "triangles": 30968,
+   "alpha": 2203,
+   "name": "1-氯丙烷"
+  },
+  {
+   "id": "lab/mol/ethoxypropane",
+   "glb": "fb0430bf24b092289e9855d97a58adfe0fa92eae2da370ce198de6a6956ae5eb",
+   "triangles": 50736,
+   "alpha": 1361,
+   "name": "1-乙氧基丙烷"
+  },
+  {
+   "id": "lab/mol/butanenitrile",
+   "glb": "24891980dcffedea1690ea150393f8ae5d04a34d4764a65248ce625d18644ce7",
+   "triangles": 33984,
+   "alpha": 1660,
+   "name": "丁腈"
+  },
+  {
+   "id": "lab/mol/ethylpropionate",
+   "glb": "c58403e9c5b1656a161aa1de3ed8d8fd7fb828b96ef4ecdbe33a7142881e52e0",
+   "triangles": 48008,
+   "alpha": 1370,
+   "name": "丙酸乙酯"
+  },
+  {
+   "id": "lab/mol/ethylbenzoate",
+   "glb": "7e4d79aaf9d068fa4c0f4305429f56d663a317cfe969c794072aa3cf113862a0",
+   "triangles": 65160,
+   "alpha": 1515,
+   "name": "苯甲酸乙酯"
+  },
+  {
+   "id": "lab/mol/aminobutyricS",
+   "glb": "48cf3113202ccf7205ee2e44b2b39459ac866df7e4acfae0715664cf9f06ccbd",
+   "triangles": 45184,
+   "alpha": 1673,
+   "name": "L-2-氨基丁酸"
+  },
+  {
+   "id": "lab/mol/methoxyethylcyanoacrylate",
+   "glb": "80c0b9a727d71e3926915c5e205e933e2b4cf3f38e84eabc36126a9acf43ce92",
+   "triangles": 56768,
+   "alpha": 1458,
+   "name": "2-甲氧基乙基α-氰基丙烯酸酯"
+  },
+  {
+   "id": "lab/mol/methoxyethanol",
+   "glb": "d45208c3d7f2aac0e5d62aba973ef84d9a7bbe6c33e27ff4d0dfd3aa0cf7ea63",
+   "triangles": 36616,
+   "alpha": 1589,
+   "name": "2-甲氧基乙醇"
+  },
+  {
+   "id": "lab/mol/methoxyethane",
+   "glb": "ed57132f85aab2f92291e590e688fe216b69c4dde9dc09f1d3b468b6c02111df",
+   "triangles": 33792,
+   "alpha": 1761,
+   "name": "甲氧基乙烷"
+  },
+  {
+   "id": "lab/mol/hexene1",
+   "glb": "718a75fab58f7adc01a3ffd383b140fb195cefa6a6c77ecd6627246b290c4ce8",
+   "triangles": 50832,
+   "alpha": 1344,
+   "name": "1-己烯"
+  },
+  {
+   "id": "lab/mol/hexene3Z",
+   "glb": "a656a13ea6cae006a80e26430944460362bcc627644ab9105ca5bd8bf87e99e3",
+   "triangles": 50832,
+   "alpha": 1978,
+   "name": "顺-3-己烯"
+  },
+  {
+   "id": "lab/mol/hexene3E",
+   "glb": "42a498bde1610bacae5a31c27dd650a5f96b3dae2592e88289781e997ac765fd",
+   "triangles": 50832,
+   "alpha": 1593,
+   "name": "反-3-己烯"
+  },
+  {
+   "id": "lab/mol/butyric",
+   "glb": "c324c87f2664583b1d5a3a3bb2039d17cc153161cf6df9d43bb22b40601689e9",
+   "triangles": 39536,
+   "alpha": 1644,
+   "name": "正丁酸"
+  },
+  {
+   "id": "lab/mol/pentanoic",
+   "glb": "a7c4b3eaeb12cc67ada01e934969823cc5bbe1822b730134c3c1d4829a40ecef",
+   "triangles": 48008,
+   "alpha": 1404,
+   "name": "正戊酸"
+  },
+  {
+   "id": "lab/mol/dimethylethylheptaneRR",
+   "glb": "67aa638cefa8f2acaf8f996f477644467d0e462fd313ad236d8da097aee0ca75",
+   "triangles": 98744,
+   "alpha": 1825,
+   "name": "2,4-二甲基-3-乙基庚烷"
+  },
+  {
+   "id": "lab/mol/jasmineE",
+   "glb": "8e30ca316d728869cc51231fdfb7304f965665db1caeb29125ff77228a89c7b0",
+   "triangles": 99144,
+   "alpha": 1192,
+   "name": "题图茉莉醛（E）"
+  },
+  {
+   "id": "lab/mol/jasmineZ",
+   "glb": "e18cb3fb0f7057d5cc72cd4c1aa71be4a786f3697b7b16e3af4d009f05b11663",
+   "triangles": 99144,
+   "alpha": 1236,
+   "name": "题图茉莉醛（Z）"
+  },
+  {
+   "id": "lab/mol/artemether",
+   "glb": "fd67e699d353bbda60063ddee73dd60c65987cf39bd943cbfa00cea32aaa0a9f",
+   "triangles": 133016,
+   "alpha": 2477,
+   "name": "蒿甲醚"
+  },
+  {
+   "id": "lab/mol/hexane",
+   "glb": "023390ac9b4f39b14ec62844d7af133b7a1f6d4d99270fdfa863606ca7aaa202",
+   "triangles": 56384,
+   "alpha": 1425,
+   "name": "正己烷"
+  },
+  {
+   "id": "lab/mol/heptene1",
+   "glb": "0140429b60d6d4d12c76bcb12748006b4e49de56ef61e8f65dd465bcb2c7e913",
+   "triangles": 59304,
+   "alpha": 1217,
+   "name": "1-庚烯"
+  },
+  {
+   "id": "lab/mol/hexyne1",
+   "glb": "fa19aaa162cc9e8b01100bd0774cb0e3d24a5fb42507bd947c377268c17fa580",
+   "triangles": 45280,
+   "alpha": 1238,
+   "name": "1-己炔"
+  },
+  {
+   "id": "lab/mol/heptyne1",
+   "glb": "920a9b57ccecb9e352d5f7ede57e30aff75a86c94de6d14ae7e5b0ce8b4fcfb3",
+   "triangles": 53752,
+   "alpha": 1133,
+   "name": "1-庚炔"
+  },
+  {
+   "id": "lab/mol/C60",
+   "glb": "6902d4df14acf09994c354b925e04e72a30cda66b42f0eee8b2f738cd0802ba9",
+   "triangles": 172320,
+   "alpha": 7095,
+   "name": "足球烯"
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "glb": "0b484beb77a25d46d20f3591bec769b868a7cb233ced22239bce7654519f37c0",
+   "triangles": 79992,
+   "alpha": 4327,
+   "name": "氯化钠"
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "glb": "6a6cbc8c7fe948119b6ef478ce682fbafaf8569cd2316d82b6fe9516e294ac25",
+   "triangles": 26472,
+   "alpha": 2573,
+   "name": "氯化铯"
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "glb": "c95097e9315809b5be83576691272410b955591af89a41c717524e83105de7bc",
+   "triangles": 64240,
+   "alpha": 2549,
+   "name": "氟化钙"
+  },
+  {
+   "id": "lab/solid/C",
+   "glb": "bccfb5cea97dfc74615033a98c857e2440f78be7817002578b19847fcd4f9257",
+   "triangles": 51792,
+   "alpha": 2136,
+   "name": "金刚石"
+  },
+  {
+   "id": "lab/solid/Cu",
+   "glb": "e5e1aec3cc3b67171493645879e0ef8ae954c99bced134db1019dd7fafd79696",
+   "triangles": 42800,
+   "alpha": 3808,
+   "name": "铜"
+  },
+  {
+   "id": "lab/solid/Fe",
+   "glb": "5cb66597321434a1292350430370df3f23890c3d79470d67415b1c545140596f",
+   "triangles": 26472,
+   "alpha": 2705,
+   "name": "α-铁"
+  },
+  {
+   "id": "lab/solid/graphite",
+   "glb": "7f3a28f7acf1cfd5be2b1a4970107a959de7a8ba8a83b13efa3d23fb1d9897fc",
+   "triangles": 167864,
+   "alpha": 3057,
+   "name": "石墨"
+  },
+  {
+   "id": "lab/solid/Si",
+   "glb": "5358c8443d71c95a6c813a55f299c6afd6195bc755023d1721cc69668b967d4d",
+   "triangles": 51792,
+   "alpha": 2187,
+   "name": "晶体硅"
+  },
+  {
+   "id": "lab/solid/Mg",
+   "glb": "f3ba82a9f77f846a06302d4eae1d23ac2cc572193971fc20b2dcc97f16eb891e",
+   "triangles": 27240,
+   "alpha": 2584,
+   "name": "镁"
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "glb": "027fea2e38243d460ec71993c27f3dbf0681b7e142bd092088e580b2e84c149f",
+   "triangles": 121104,
+   "alpha": 1504,
+   "name": "干冰"
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "glb": "723f0353312d316b60704167ae3c8835d84b23161e6fd917a4c9a61d813b8ff3",
+   "triangles": 42648,
+   "alpha": 2855,
+   "name": "钛酸钡"
+  },
+  {
+   "id": "lab/solid/ice-Ih",
+   "glb": "1e52688afa7c21567e0dcf2cc06dc34c27c1574d1eca5cc0edf96f549cb43318",
+   "triangles": 52560,
+   "alpha": 1648,
+   "name": "六方冰 Ih"
+  },
+  {
+   "id": "lab/solid/quartz",
+   "glb": "fc2129d01894227a62bef7c7ff34bfcd2a54ff3d1117b5e77824ea2fbfa60b70",
+   "triangles": 59208,
+   "alpha": 1676,
+   "name": "α-石英"
+  },
+  {
+   "id": "lab/solid/SO4-ion",
+   "glb": "d2098ef635af7b59816a0626e7c1b2f1003c467e8b8b90f1da1ecf0ca315f29a",
+   "triangles": 14024,
+   "alpha": 2575,
+   "name": "硫酸根"
+  },
+  {
+   "id": "lab/solid/PO4-ion",
+   "glb": "fe633ca276d89d0b320f1f46365c09c06ff16069c59417b200d0396f72728843",
+   "triangles": 14024,
+   "alpha": 2463,
+   "name": "磷酸根"
+  },
+  {
+   "id": "lab/solid/ClO4-ion",
+   "glb": "da31e64aaf34b324c0dd4350312a47eaa801415c12134679d777749f19d88ad7",
+   "triangles": 14024,
+   "alpha": 2652,
+   "name": "高氯酸根"
+  },
+  {
+   "id": "lab/solid/SO3-ion",
+   "glb": "2a10200ae1e9b4fd0611511bebbcfcf2da4b2817b6f0b9b2d1dfebe2112a4800",
+   "triangles": 11200,
+   "alpha": 1938,
+   "name": "亚硫酸根"
+  },
+  {
+   "id": "lab/solid/ClO3-ion",
+   "glb": "59b8beaddf07d3627bdb92e8f86462fbf41ca6f57913fa59393d10e35e1b36b0",
+   "triangles": 11200,
+   "alpha": 2009,
+   "name": "氯酸根"
+  },
+  {
+   "id": "lab/solid/CO3-ion",
+   "glb": "2f405887bda93602d0b0558574570c97273739bb760d235b259cc61a24b7e82d",
+   "triangles": 11200,
+   "alpha": 2470,
+   "name": "碳酸根"
+  },
+  {
+   "id": "lab/solid/NO3-ion",
+   "glb": "70dfadc5a5ba0b227825108f3fbef624f1167b27f28d1c591fcca6406dc64ff6",
+   "triangles": 11200,
+   "alpha": 2543,
+   "name": "硝酸根"
+  },
+  {
+   "id": "lab/solid/MgO",
+   "glb": "dfdd7465abb7ee683b0121a662639d8160cab77d3e1b00d85a97cf1ec6903771",
+   "triangles": 79992,
+   "alpha": 4151,
+   "name": "氧化镁"
+  },
+  {
+   "id": "lab/solid/SiC",
+   "glb": "0389f07db625f0b40a11d8eb38ffe5f912730b077e4ff0434f44566ea36af3e9",
+   "triangles": 51792,
+   "alpha": 2405,
+   "name": "立方碳化硅"
+  },
+  {
+   "id": "lab/solid/I2-crystal",
+   "glb": "02824b9a20cece0a7f07c351eb7834c2d4fbd91b8fc4b00f6fe387b778466c22",
+   "triangles": 78880,
+   "alpha": 2519,
+   "name": "正交晶体碘"
+  },
+  {
+   "id": "lab/solid/blackP",
+   "glb": "648e55407160f47a0757a44042ed4b2a7ec83f7c23107c6a88fb7f1ce05f9a38",
+   "triangles": 273216,
+   "alpha": 2724,
+   "name": "正交黑磷"
+  }
+ ],
+ "twoFinger": {
+  "id": "lab/mol/H2O",
+  "frame": "0",
+  "pose": "0.1777656 -0.1948620 -0.0359364 0.9639174",
+  "zoom": "1.93333",
+  "grid": "true",
+  "free": "true",
+  "dragging": "2",
+  "triangles": "8376",
+  "digest": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+  "mode": null,
+  "notice": "",
+  "sheet": false,
+  "error": null,
+  "status": "已暂停 · 左侧可自由转动",
+  "paused": true,
+  "ready": 4,
+  "time": 0,
+  "seeking": false
+ },
+ "gestures": [
+  {
+   "id": "lab/mol/H2O",
+   "frame": "0",
+   "pose": "0.1913417 0.1913417 0.0380602 0.9619398",
+   "zoom": "1.00000",
+   "grid": "true",
+   "free": "true",
+   "dragging": "0",
+   "triangles": "8376",
+   "digest": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+   "mode": null,
+   "notice": "",
+   "sheet": false,
+   "error": null,
+   "status": "已暂停 · 左侧可自由转动",
+   "paused": true,
+   "ready": 4,
+   "time": 0,
+   "seeking": false
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": "0",
+   "pose": "0.0000000 0.0000000 0.0000000 1.0000000",
+   "zoom": "1.00000",
+   "grid": "true",
+   "free": "false",
+   "dragging": "0",
+   "triangles": "8376",
+   "digest": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+   "mode": null,
+   "notice": "",
+   "sheet": false,
+   "error": null,
+   "status": "按记录帧对齐",
+   "paused": true,
+   "ready": 4,
+   "time": 0,
+   "seeking": false
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frame": "0",
+   "pose": "-0.1494276 0.8304983 -0.1513195 -0.5148266",
+   "zoom": "1.93333",
+   "grid": "true",
+   "free": "true",
+   "dragging": "0",
+   "triangles": "8376",
+   "digest": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+   "mode": null,
+   "notice": "",
+   "sheet": false,
+   "error": null,
+   "status": "已暂停 · 左侧可自由转动",
+   "paused": true,
+   "ready": 4,
+   "time": 0,
+   "seeking": false
+  }
+ ],
+ "attachment": [
+  "bad-size",
+  "bad-digest",
+  "good"
+ ],
+ "complete": true
+}

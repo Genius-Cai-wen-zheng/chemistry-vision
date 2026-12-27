@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>三维转动核对 · 化学视界</title>
+<style>/*STYLES*/</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand"><span data-icon="box"></span>化学视界</div>
+  <h1>转动核对</h1><span class="push"></span>
+  <button id="about" class="flat"><span data-icon="info"></span>核对说明</button>
+  <button id="saveGLB" class="main"><span data-icon="save"></span>保存 GLB</button>
+</div></header>
+<main>
+  <nav aria-label="常用模型">
+    <button id="catalog"><span data-icon="search"></span>全部模型 <span>438</span></button>
+    <div id="samples"></div>
+  </nav>
+  <div class="namebar"><h2 id="title">正在读取本机模型…</h2><button id="metadata" class="link"><span id="book"></span><span data-icon="next"></span></button></div>
+  <div class="twins">
+    <section class="pane">
+      <div class="heading"><div class="eyebrow"><span class="dot"></span>实时三维</div><span id="phase">GLB</span>
+       <span class="push"></span><button class="tiny" id="grid" aria-pressed="true"><span data-icon="mesh"></span>网格</button></div>
+      <div class="stage physical"><canvas id="object" aria-label="实时三角网格，单指拖动、双指缩放，也可用下方按钮调整" tabindex="0"></canvas>
+       <span id="operation" aria-hidden="true">拖动看背面</span>
+      </div>
+      <div id="controls" class="controls">
+       <button id="tilt" title="向上旋转 22.5°"><span data-icon="up"></span>俯看</button>
+       <button id="yaw" title="向右旋转 22.5°"><span data-icon="turn"></span>转动</button>
+       <button id="out" title="缩小" aria-label="缩小"><span data-icon="minus"></span></button>
+       <button id="in" title="放大" aria-label="放大"><span data-icon="plus"></span></button>
+       <button id="sync"><span data-icon="reset"></span>复位</button>
+      </div>
+    </section>
+    <section class="pane">
+      <div class="heading"><div class="eyebrow"><span data-icon="film"></span>配套录像</div><span id="format">MP4 · 24 帧/秒</span>
+       <span class="push"></span><button class="tiny" id="saveFilm"><span data-icon="save"></span>视频</button></div>
+      <div class="stage recording" id="recording">
+        <video preload="auto" muted playsinline disablepictureinpicture aria-label="已核对的八秒转动录像"></video>
+        <canvas id="pair" width="960" height="960" hidden aria-label="原视频解码帧"></canvas>
+        <div id="locating" hidden aria-live="off"></div>
+        <div id="sheet" hidden>
+         <h3 id="sheetTitle">已收录逐帧记录</h3>
+         <p id="sheetNote"></p>
+         <div class="row"><button id="pick" class="main">选择 MP4</button><button id="showCmd">怎样取视频</button></div>
+        </div>
+      </div>
+      <div class="meters">
+        <div><small>记录帧</small><strong id="time"></strong></div>
+        <div><small>绕竖轴转角</small><strong id="angle"></strong></div>
+        <div><small>轮廓重合度</small><strong id="score"></strong></div>
+      </div>
+    </section>
+  </div>
+  <section class="player" aria-label="逐帧对照">
+    <div class="row buttons">
+     <button id="play" class="main">播放</button>
+     <button id="prev" title="上一帧" aria-label="上一帧"><span data-icon="prev"></span></button>
+     <button id="next" title="下一帧" aria-label="下一帧"><span data-icon="next"></span></button>
+    </div>
+    <div class="timeline">
+     <div class="lineinfo"><span id="elapsed"></span><span id="status"></span><span>8 秒</span></div>
+     <input id="seek" type="range" min="0" max="191" step="1" value="0" aria-label="跳到指定帧">
+    </div>
+    <div class="row buttons">
+     <button id="start">回起点</button><button id="low">重合度最低帧</button>
+    </div>
+  </section>
+  <div id="footer"><span id="footText"></span><button class="link" id="report">查看 192 帧<span data-icon="next"></span></button></div>
+  <noscript>请在本机浏览器中启用 JavaScript 后打开。</noscript>
+</main>
+<dialog id="choice" aria-labelledby="listTitle">
+  <div class="dialogHead"><h2 id="listTitle">模型目录</h2><small id="count"></small><button class="close" aria-label="关闭"><span data-icon="x"></span></button></div>
+  <input id="query" type="search" placeholder="输入名称、化学式、页码或编号" aria-label="查模型" autocomplete="off">
+  <div id="options"></div>
+</dialog>
+<dialog id="details" aria-labelledby="detailTitle">
+ <div class="dialogHead"><h2 id="detailTitle">核对说明</h2><button class="close" aria-label="关闭"><span data-icon="x"></span></button></div>
+ <div class="scroll">
+  <div id="figures">
+    <h3 id="selected"></h3>
+    <p id="summary"></p>
+    <p id="followup" hidden></p>
+    <div id="plot"></div>
+    <div class="bars"><span>第 1 帧</span><span>第 192 帧</span></div>
+    <p class="muted">纵轴从 85% 到 100%，虚线对应 90%。橙点为重合度最低的一帧。重合度衡量轮廓，与几何参数的误差是两项检查。</p>
+    <div class="row"><button id="worst" class="main">看最低帧</button><button id="json">保存帧记录</button></div>
+    <h3>课堂说明</h3>
+    <p id="guide"></p><p id="credit"></p><p id="source"></p>
+    <h3>模型数据</h3>
+    <p id="descriptor"></p>
+    <p class="muted" id="note"></p>
+    <details id="geometry"><summary>查看坐标与连接数据</summary>
+     <div class="table" id="points"></div>
+     <div id="bondTable"></div>
+     <div id="angleTable"></div>
+    </details>
+    <div class="row"><button id="saveGeometry"><span data-icon="save"></span>保存模型数据 JSON</button></div>
+    <h3>从本机库取录像</h3>
+    <p>用 Kimi 调用本机化学视界，导出与当前模型对应的原视频。可以复制下面的请求。</p>
+    <pre id="instruction" tabindex="0"></pre>
+    <div class="row"><button id="copy">复制请求</button><button id="choose">选择本机 MP4</button></div>
+    <details><summary>文件编号与摘要</summary><pre id="digests"></pre></details>
+  </div>
+  <div id="help">
+   <h3>从水分子试起</h3>
+   <p>选择水，拖动时间条或点「下一帧」，观察两个氢原子何时相互遮挡。左侧是文件中的三角网格，右侧是同一模型的转动录像。颜色和光照可以不同。点「网格」显示或隐藏曲面的分片边线。</p>
+   <p>可在画布内单指拖动、双指缩放，或用转动和缩放按钮。自由观察会暂停录像并解除视角同步。按「复位」恢复到记录帧的视角，「回起点」回到第一帧。左右方向键也能逐帧查看。</p>
+   <h3>记录怎么读</h3>
+   <p>每段 8 秒，每帧相隔 1.875°。程序对原始 GLB 的三角面逐帧投射 192 × 192 条视线，另从已编码的录像提取同一位置的轮廓，以两轮廓交集像素数的两倍除以两者各自的像素数之和，得到 Dice 系数。</p>
+   <p>数值来自独立离线核算。拖动模型不会改变记录。色彩、光照、压缩和网格分片都会影响比较。该检查用于发现倒放、停帧和角度错位，不验证原子连接与反应规律。对称物体的不同朝向可能具有相同轮廓。</p>
+   <p>本页含 438 个完整 GLB、84,096 帧的记录和顶部七段视频。其余视频允许选择本机原件，核对 SHA-256 后载入。文件只在当前页面读取，关闭后需重新选择。浏览器支持逐帧解码时，同一轮绘制会按视频帧的时间戳更新两侧。兼容播放会等待视频定位完成后再同时更新两侧，可暂停逐帧核对。性能不足时可能跳过显示帧，记录仍包含全部帧。</p>
+   <p>点教材页码或「查看 192 帧」，可以查看科学依据、坐标单位，分别保存完整模型 JSON 和逐帧记录。每个对象使用的长度单位请看它的数据说明。转动、缩放不会写入原坐标。</p>
+   <p>晶体模型只显示选定范围。离子晶体不能当成单个分子。杆段数也不能直接当成化学键数。教材页说明教学关联，模型参数另见数据来源。</p>
+   <details><summary>构建记录和开源许可</summary><pre id="licenses"></pre></details>
+  </div>
+ </div>
+</dialog>
+<input type="file" hidden id="local" accept=".mp4,video/mp4">
+<div id="notice" role="status" hidden></div>
+<script type="application/json" id="evidence">/*DATA*/</script>
+<script>/*CODE*/</script>
+</body>
+</html>

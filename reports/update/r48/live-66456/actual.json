@@ -1,0 +1,2819 @@
+{
+ "start": "2026-12-27T09:51:13.364946+00:00",
+ "script": "a52a783c704d2af57a9d2e4d56f957535c12ec13db946320458336c80578902b",
+ "file": "课件/互动课件.html",
+ "sha256": "324a85b77cd9de96c8cedd3e8ad43f7f944c5a6e9b25ee249423950d02035204",
+ "errors": [],
+ "external": [],
+ "checks": [
+  {
+   "id": "1-page6",
+   "paper": 6,
+   "path": "#p6",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "ms": 7023,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 7024,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 7024,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 7024,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 7051,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 7052,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 7405,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 7405,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 7405,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 7424,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 7425,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 7431,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 7432,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": 227,
+     "y": 729,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 7741,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 7741,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 7742,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 7742,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 7743,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 7743,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 7744,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "close",
+     "ms": 7752,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 8121,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 8122,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 8122,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 8122,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 8124,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 8124,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 8133,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 12350,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "touchstart",
+     "ms": 12350,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "pointerup",
+     "ms": 12351,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "touchend",
+     "ms": 12351,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "click",
+     "ms": 12352,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "focusin",
+     "ms": 12364,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 1
+    },
+    {
+     "kind": "close",
+     "ms": 12370,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 1
+    }
+   ],
+   "targets": [
+    {
+     "ms": 5893,
+     "text": "看答案",
+     "act": "show",
+     "box": [
+      879.7166748046875,
+      417.1166687011719,
+      110.81668090820312,
+      60.09999084472656
+     ],
+     "center": "show",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin"
+     ]
+    },
+    {
+     "ms": 7300,
+     "text": "讲稿",
+     "act": "notes",
+     "box": [
+      177.48333740234375,
+      699.7333374023438,
+      99.68333435058594,
+      60.09999084472656
+     ],
+     "center": "notes",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend"
+     ]
+    },
+    {
+     "ms": 7639,
+     "text": "返回",
+     "act": "close",
+     "box": [
+      1061.36669921875,
+      139.06666564941406,
+      123.93333435058594,
+      60.100006103515625
+     ],
+     "center": "close",
+     "hit": true,
+     "shown": "visible",
+     "open": true,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin",
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "click"
+     ]
+    },
+    {
+     "ms": 7964,
+     "text": "并排测量",
+     "act": "lab/4",
+     "box": [
+      1023.7000122070312,
+      485.58331298828125,
+      161.1666717529297,
+      60.100006103515625
+     ],
+     "center": "lab/4",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin"
+     ]
+    },
+    {
+     "ms": 12246,
+     "text": "返回",
+     "act": "close",
+     "box": [
+      1215.63330078125,
+      11.533340454101562,
+      123.93333435058594,
+      60.09999084472656
+     ],
+     "center": "close",
+     "hit": true,
+     "shown": "visible",
+     "open": true,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "click"
+     ]
+    }
+   ],
+   "passed": true,
+   "offline": true,
+   "startModel": {
+    "id": "lab/mol/H2O/NH3",
+    "views": [
+     "raycast-zbuffer",
+     "raycast-zbuffer"
+    ]
+   },
+   "answer": "教材值为水 104.5°、氨 107.3°。可用价电子对之间的排斥定性解释这一趋势。",
+   "notes": "鲁科版选择性必修 2　第 51、53–54 页\n\n比较键角，5 分钟。按教材比较 CH₄ 的 109°28′、NH₃ 的 107.3° 和 H₂O 的 104.5°。\n\n对这三个分子，价电子对互斥理论可定性说明键角减小的趋势。孤电子对对成键电子对有较大的排斥，理论不能直接给出精确数值。\n\n模型直接由 NIST 参考坐标测量。氨的模型读数约 106.7°，与教材所列 107.3° 分别标明，课堂题若指定教材数据则按教材。交互中请按分子式认清两侧。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。",
+   "expanded": {
+    "id": "lab/mol/H2O/NH3",
+    "views": [
+     "raycast-zbuffer",
+     "raycast-zbuffer"
+    ]
+   },
+   "openImage": "1-page6-open.jpg",
+   "returned": "#p6",
+   "resultImage": "1-page6-after.jpg"
+  },
+  {
+   "id": "2-page6",
+   "paper": 6,
+   "path": "#p6",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "ms": 2948,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 2949,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 2949,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 2949,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 2994,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 2994,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 3227,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3227,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3228,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3252,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3252,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3254,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3254,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": 227,
+     "y": 729,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 3510,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3510,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3510,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3510,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3512,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3514,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3516,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "close",
+     "ms": 3516,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 3697,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3699,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3699,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3699,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3699,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3700,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3703,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 6189,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "touchstart",
+     "ms": 6189,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "pointerup",
+     "ms": 6189,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "touchend",
+     "ms": 6190,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "click",
+     "ms": 6191,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "focusin",
+     "ms": 6198,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 1
+    },
+    {
+     "kind": "close",
+     "ms": 6201,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 1
+    }
+   ],
+   "targets": [
+    {
+     "ms": 2853,
+     "text": "看答案",
+     "act": "show",
+     "box": [
+      879.7166748046875,
+      417.1166687011719,
+      110.81668090820312,
+      60.09999084472656
+     ],
+     "center": "show",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin"
+     ]
+    },
+    {
+     "ms": 3127,
+     "text": "讲稿",
+     "act": "notes",
+     "box": [
+      177.48333740234375,
+      699.7333374023438,
+      99.68333435058594,
+      60.09999084472656
+     ],
+     "center": "notes",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend"
+     ]
+    },
+    {
+     "ms": 3417,
+     "text": "返回",
+     "act": "close",
+     "box": [
+      1061.36669921875,
+      139.06666564941406,
+      123.93333435058594,
+      60.100006103515625
+     ],
+     "center": "close",
+     "hit": true,
+     "shown": "visible",
+     "open": true,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin",
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "click"
+     ]
+    },
+    {
+     "ms": 3607,
+     "text": "并排测量",
+     "act": "lab/4",
+     "box": [
+      1023.7000122070312,
+      485.58331298828125,
+      161.1666717529297,
+      60.100006103515625
+     ],
+     "center": "lab/4",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin"
+     ]
+    },
+    {
+     "ms": 6091,
+     "text": "返回",
+     "act": "close",
+     "box": [
+      1215.63330078125,
+      11.533340454101562,
+      123.93333435058594,
+      60.09999084472656
+     ],
+     "center": "close",
+     "hit": true,
+     "shown": "visible",
+     "open": true,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "click"
+     ]
+    }
+   ],
+   "passed": true,
+   "offline": true,
+   "startModel": {
+    "id": "lab/mol/H2O/NH3",
+    "views": [
+     "raycast-zbuffer",
+     "raycast-zbuffer"
+    ]
+   },
+   "answer": "教材值为水 104.5°、氨 107.3°。可用价电子对之间的排斥定性解释这一趋势。",
+   "notes": "鲁科版选择性必修 2　第 51、53–54 页\n\n比较键角，5 分钟。按教材比较 CH₄ 的 109°28′、NH₃ 的 107.3° 和 H₂O 的 104.5°。\n\n对这三个分子，价电子对互斥理论可定性说明键角减小的趋势。孤电子对对成键电子对有较大的排斥，理论不能直接给出精确数值。\n\n模型直接由 NIST 参考坐标测量。氨的模型读数约 106.7°，与教材所列 107.3° 分别标明，课堂题若指定教材数据则按教材。交互中请按分子式认清两侧。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。",
+   "expanded": {
+    "id": "lab/mol/H2O/NH3",
+    "views": [
+     "raycast-zbuffer",
+     "raycast-zbuffer"
+    ]
+   },
+   "openImage": "2-page6-open.jpg",
+   "returned": "#p6",
+   "resultImage": "2-page6-after.jpg"
+  },
+  {
+   "id": "3-page4",
+   "paper": 4,
+   "path": "#p4",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "ms": 3162,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 581,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3163,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 581,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3163,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 581,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3163,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 581,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3191,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3191,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 581,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 3408,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3408,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3408,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3413,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3414,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3414,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3414,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": 227,
+     "y": 729,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 3663,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 223,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3664,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 223,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3664,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 223,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3664,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 223,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3666,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3666,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 223,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3668,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "close",
+     "ms": 3670,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 3902,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/2",
+     "x": 983,
+     "y": 453,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3903,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/2",
+     "x": 983,
+     "y": 453,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3903,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/2",
+     "x": 983,
+     "y": 453,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3903,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/2",
+     "x": 983,
+     "y": 453,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3904,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/2",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3904,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/2",
+     "x": 983,
+     "y": 453,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3907,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 6117,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "touchstart",
+     "ms": 6119,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "pointerup",
+     "ms": 6120,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "touchend",
+     "ms": 6120,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "click",
+     "ms": 6123,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "focusin",
+     "ms": 6130,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/2",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 1
+    },
+    {
+     "kind": "close",
+     "ms": 6135,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 1
+    }
+   ],
+   "targets": [
+    {
+     "ms": 3048,
+     "text": "看答案",
+     "act": "show",
+     "box": [
+      879.7166748046875,
+      551.7999877929688,
+      110.81668090820312,
+      60.09999084472656
+     ],
+     "center": "show",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin"
+     ]
+    },
+    {
+     "ms": 3312,
+     "text": "讲稿",
+     "act": "notes",
+     "box": [
+      177.48333740234375,
+      699.7333374023438,
+      99.68333435058594,
+      60.09999084472656
+     ],
+     "center": "notes",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend"
+     ]
+    },
+    {
+     "ms": 3592,
+     "text": "返回",
+     "act": "close",
+     "box": [
+      1061.36669921875,
+      193.6999969482422,
+      123.93333435058594,
+      60.100006103515625
+     ],
+     "center": "close",
+     "hit": true,
+     "shown": "visible",
+     "open": true,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin",
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "click"
+     ]
+    },
+    {
+     "ms": 3812,
+     "text": "打开三维测量",
+     "act": "lab/2",
+     "box": [
+      879.7166748046875,
+      423.2166748046875,
+      208.53334045410156,
+      60.100006103515625
+     ],
+     "center": "lab/2",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin"
+     ]
+    },
+    {
+     "ms": 5948,
+     "text": "返回",
+     "act": "close",
+     "box": [
+      1215.63330078125,
+      11.533340454101562,
+      123.93333435058594,
+      60.09999084472656
+     ],
+     "center": "close",
+     "hit": true,
+     "shown": "visible",
+     "open": true,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "click"
+     ]
+    }
+   ],
+   "passed": true,
+   "offline": true,
+   "startModel": {
+    "id": "lab/mol/CH4",
+    "views": [
+     "raycast-zbuffer"
+    ]
+   },
+   "answer": "任取两条 C—H 键，夹角都约为 109.5°。教材写作 109°28′。",
+   "notes": "鲁科版选择性必修 2　第 49 页\n\n转动模型，4 分钟。点“打开三维测量”，再点“测量”，依次轻点 H、C、H。\n\n清除读数，选择另一对氢重复测量。两次都约为 109.5°。教材用 109°28′ 表示正四面体角。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。",
+   "expanded": {
+    "id": "lab/mol/CH4",
+    "views": [
+     "raycast-zbuffer"
+    ]
+   },
+   "openImage": "3-page4-open.jpg",
+   "returned": "#p4",
+   "resultImage": "3-page4-after.jpg"
+  },
+  {
+   "id": "4-page5",
+   "paper": 5,
+   "path": "#p5",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "ms": 3262,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 463,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3262,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 463,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3262,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 463,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3263,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 463,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3282,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3283,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 463,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 3807,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3807,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3807,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3814,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3815,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3816,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3816,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": 227,
+     "y": 729,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 4027,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 201,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 4027,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 201,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 4027,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 201,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 4027,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 201,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 4031,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 4031,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 201,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 4058,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "close",
+     "ms": 4061,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 4269,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": 1108,
+     "y": 511,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 4270,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": 1108,
+     "y": 511,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 4270,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": 1108,
+     "y": 511,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 4270,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": 1108,
+     "y": 511,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 4271,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 4272,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": 1108,
+     "y": 511,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 4533,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": 1108,
+     "y": 511,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 4533,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": 1108,
+     "y": 511,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 4534,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": 1108,
+     "y": 511,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 4534,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": 1108,
+     "y": 511,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 4534,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "pairs",
+     "x": 1108,
+     "y": 511,
+     "dialog": false,
+     "frames": 0
+    }
+   ],
+   "targets": [
+    {
+     "ms": 3170,
+     "text": "看答案",
+     "act": "show",
+     "box": [
+      879.7166748046875,
+      432.95001220703125,
+      110.81668090820312,
+      60.100006103515625
+     ],
+     "center": "show",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin"
+     ]
+    },
+    {
+     "ms": 3411,
+     "text": "讲稿",
+     "act": "notes",
+     "box": [
+      177.48333740234375,
+      699.7333374023438,
+      99.68333435058594,
+      60.09999084472656
+     ],
+     "center": "notes",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend"
+     ]
+    },
+    {
+     "ms": 3920,
+     "text": "返回",
+     "act": "close",
+     "box": [
+      1061.36669921875,
+      171.89999389648438,
+      123.93333435058594,
+      60.100006103515625
+     ],
+     "center": "close",
+     "hit": true,
+     "shown": "visible",
+     "open": true,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click"
+     ]
+    },
+    {
+     "ms": 4181,
+     "text": "显示孤电子对",
+     "act": "pairs",
+     "box": [
+      1023.7000122070312,
+      481.8500061035156,
+      169.1999969482422,
+      60.09999084472656
+     ],
+     "center": "pairs",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "click"
+     ]
+    },
+    {
+     "ms": 4435,
+     "text": "隐藏孤电子对",
+     "act": "pairs",
+     "box": [
+      1023.7000122070312,
+      481.8500061035156,
+      169.1999969482422,
+      60.09999084472656
+     ],
+     "center": "pairs",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "click"
+     ]
+    }
+   ],
+   "passed": true,
+   "offline": true,
+   "startModel": {
+    "id": "lab/mol/CH4/NH3",
+    "views": [
+     "raycast-zbuffer",
+     "raycast-zbuffer"
+    ]
+   },
+   "answer": "氮上还有一对孤电子。氨分子呈三角锥形。",
+   "notes": "鲁科版选择性必修 2　第 51–52 页\n\n数电子对，5 分钟。观察并排的模型，点“显示孤电子对”，再点“隐藏孤电子对”比较分子形状。\n\n甲烷的中心碳有四个成键方向。氨的氮有三个成键方向，另有一对孤电子。标记仅表示大致取向。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。",
+   "after": "隐藏孤电子对",
+   "back": "显示孤电子对",
+   "resultImage": "4-page5-after.jpg"
+  },
+  {
+   "id": "5-page6",
+   "paper": 6,
+   "path": "#p6",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "ms": 2867,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 2867,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 2867,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 2868,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 2883,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 2884,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": 935,
+     "y": 447,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 3096,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3096,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3097,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3109,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3109,
+     "trusted": true,
+     "tag": "SPAN",
+     "id": "",
+     "action": "notes",
+     "x": 227,
+     "y": 729,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3110,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3111,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": 227,
+     "y": 729,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 3291,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3291,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3291,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3291,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3293,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3293,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1123,
+     "y": 169,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3295,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "show",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "close",
+     "ms": 3298,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 3460,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchstart",
+     "ms": 3461,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "pointerup",
+     "ms": 3461,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "touchend",
+     "ms": 3461,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3464,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "click",
+     "ms": 3464,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": 1104,
+     "y": 515,
+     "dialog": false,
+     "frames": 0
+    },
+    {
+     "kind": "focusin",
+     "ms": 3469,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": null,
+     "y": null,
+     "dialog": true,
+     "frames": 0
+    },
+    {
+     "kind": "pointerdown",
+     "ms": 4755,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "touchstart",
+     "ms": 4755,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "pointerup",
+     "ms": 4756,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "touchend",
+     "ms": 4756,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "click",
+     "ms": 4757,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "done",
+     "action": "close",
+     "x": 1277,
+     "y": 41,
+     "dialog": true,
+     "frames": 1
+    },
+    {
+     "kind": "focusin",
+     "ms": 4764,
+     "trusted": true,
+     "tag": "BUTTON",
+     "id": "",
+     "action": "lab/4",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 1
+    },
+    {
+     "kind": "close",
+     "ms": 4764,
+     "trusted": true,
+     "tag": "DIALOG",
+     "id": "dialog",
+     "action": "",
+     "x": null,
+     "y": null,
+     "dialog": false,
+     "frames": 1
+    }
+   ],
+   "targets": [
+    {
+     "ms": 2805,
+     "text": "看答案",
+     "act": "show",
+     "box": [
+      879.7166748046875,
+      417.1166687011719,
+      110.81668090820312,
+      60.09999084472656
+     ],
+     "center": "show",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin"
+     ]
+    },
+    {
+     "ms": 3018,
+     "text": "讲稿",
+     "act": "notes",
+     "box": [
+      177.48333740234375,
+      699.7333374023438,
+      99.68333435058594,
+      60.09999084472656
+     ],
+     "center": "notes",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend"
+     ]
+    },
+    {
+     "ms": 3244,
+     "text": "返回",
+     "act": "close",
+     "box": [
+      1061.36669921875,
+      139.06666564941406,
+      123.93333435058594,
+      60.100006103515625
+     ],
+     "center": "close",
+     "hit": true,
+     "shown": "visible",
+     "open": true,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin",
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "click"
+     ]
+    },
+    {
+     "ms": 3390,
+     "text": "并排测量",
+     "act": "lab/4",
+     "box": [
+      1023.7000122070312,
+      485.58331298828125,
+      161.1666717529297,
+      60.100006103515625
+     ],
+     "center": "lab/4",
+     "hit": true,
+     "shown": "visible",
+     "open": false,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "focusin",
+      "click",
+      "focusin"
+     ]
+    },
+    {
+     "ms": 4692,
+     "text": "返回",
+     "act": "close",
+     "box": [
+      1215.63330078125,
+      11.533340454101562,
+      123.93333435058594,
+      60.09999084472656
+     ],
+     "center": "close",
+     "hit": true,
+     "shown": "visible",
+     "open": true,
+     "events": [
+      "pointerdown",
+      "touchstart",
+      "pointerup",
+      "touchend",
+      "click"
+     ]
+    }
+   ],
+   "passed": true,
+   "offline": true,
+   "startModel": {
+    "id": "lab/mol/H2O/NH3",
+    "views": [
+     "raycast-zbuffer",
+     "raycast-zbuffer"
+    ]
+   },
+   "answer": "教材值为水 104.5°、氨 107.3°。可用价电子对之间的排斥定性解释这一趋势。",
+   "notes": "鲁科版选择性必修 2　第 51、53–54 页\n\n比较键角，5 分钟。按教材比较 CH₄ 的 109°28′、NH₃ 的 107.3° 和 H₂O 的 104.5°。\n\n对这三个分子，价电子对互斥理论可定性说明键角减小的趋势。孤电子对对成键电子对有较大的排斥，理论不能直接给出精确数值。\n\n模型直接由 NIST 参考坐标测量。氨的模型读数约 106.7°，与教材所列 107.3° 分别标明，课堂题若指定教材数据则按教材。交互中请按分子式认清两侧。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。",
+   "expanded": {
+    "id": "lab/mol/H2O/NH3",
+    "views": [
+     "raycast-zbuffer",
+     "raycast-zbuffer"
+    ]
+   },
+   "openImage": "5-page6-open.jpg",
+   "returned": "#p6",
+   "resultImage": "5-page6-after.jpg"
+  }
+ ],
+ "viewport": [
+  1366,
+  768
+ ],
+ "browser": "Firefox 153.0",
+ "finish": "2026-12-27T09:52:01.188509+00:00"
+}

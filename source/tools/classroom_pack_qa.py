@@ -1,7 +1,7 @@
 """Exercise the exact files in a classroom selection, including touch and external file links.
 Windows PowerPoint native interactivity and a physical panel still require local validation.
 """
-import json, sys
+import json, sys, time
 from zipfile import ZipFile
 from pathlib import Path
 from urllib.parse import urlparse,unquote
@@ -54,6 +54,9 @@ def run(browser,engine):
     attach(t)
     c.on('page',attach)
     c.set_offline(True)
+    if '--pages' in sys.argv:
+        from tools.ref_taps import init
+        c.add_init_script(init)
     c.route('http**://**/*',block)
     def shot(p,fn):
         path=out/f'{engine}-{fn}.png'
@@ -184,9 +187,15 @@ def run(browser,engine):
                     result['references']=[]
                     def original(ref,action):
                         row=byid[ref]
-                        p.locator(f'[data-act="{action}"]:visible').first.tap()
-                        dialog=p.locator('#modal[open]')
-                        p.wait_for_function("""()=>document.querySelector('#modal[open] .standImg img')?.naturalWidth>0""",timeout=7500)
+                        started=time.monotonic()
+                        try:
+                            p.locator(f'[data-act="{action}"]:visible').first.tap()
+                            dialog=p.locator('#modal[open]')
+                            p.wait_for_function("""()=>document.querySelector('#modal[open] .standImg img')?.naturalWidth>0""",timeout=7500)
+                        except Exception:
+                            q['failedReference']=dict(id=id,action=action,ref=ref,events=p.evaluate('window.refTrace?.slice(-24)'))
+                            raise
+                        elapsed=round((time.monotonic()-started)*1000)
                         img=dialog.locator('.standImg img')
                         locator=f'{row["book"]}/{row["pdf"]}'
                         prefix=f'window.chemPage("{locator}","'
@@ -195,7 +204,8 @@ def run(browser,engine):
                         expected=js[len(prefix):-3]
                         actual=img.get_attribute('src')
                         assert expected==actual and f'PDF 第 {row["pdf"]} 页' in dialog.inner_text()
-                        item=dict(ref=ref,via=action,pdf=row['pdf'],uriSHA=sha(actual.encode()))
+                        item=dict(ref=ref,via=action,pdf=row['pdf'],uriSHA=sha(actual.encode()),elapsedMs=elapsed,
+                                  events=p.evaluate('window.refTrace?.slice(-4)'))
                         if id=='demos/ions'and action in ('page:0:58','source:B1-P61'):
                             item['shot']=shot(p,'ions-'+ref)
                         result['references'].append(item)

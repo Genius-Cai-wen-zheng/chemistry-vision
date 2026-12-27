@@ -1,0 +1,624 @@
+{
+ "browser": "156.0.8078.79",
+ "stamp": {
+  "app": "f7d64d12756145ea4543f1f52b63a47034bda0f8b70b24596cc37440979ae123",
+  "css": "e2f77838a63a6e8d92abca5ac55753a544be85ab98c1ea1852db9966a927d418",
+  "shelf": "0b41f6b0cbe01867581647f89ade4c001472ccaeeef785342ac7873be7bea67d",
+  "library": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b"
+ },
+ "cases": [
+  {
+   "case": "sample",
+   "sha256": "f39db4ea7d94888ca3a61f2466e9ef5eebadd4ba72f49c4ad5648da997f91c41",
+   "testInput": false,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "pptx",
+   "slides": 12,
+   "supported": 438,
+   "found": 7,
+   "identical": 7,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [
+    {
+     "slide": 1,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/H2O",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "name": "水 · H2O",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 4,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/H2O",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "name": "水 · H2O",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 11,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CCl4",
+     "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+     "name": "四氯化碳 · CCl4",
+     "conclusion": "原件一致"
+    }
+   ],
+   "screenshot": "sample.png"
+  },
+  {
+   "case": "short",
+   "sha256": "80651ad63e3c167d3fd052016bf0985203f00059a1773fdefb1b7273ee3e1217",
+   "testInput": true,
+   "rejected": "请选择未加密的 .pptx 课件或单独的 .glb 文件。",
+   "screenshot": "short.png"
+  },
+  {
+   "case": "other",
+   "sha256": "629b9a477622a8ec61827c456ef3f2d30b69b0f5d5e8192e0a6953cdf2adbad4",
+   "testInput": true,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "pptx",
+   "slides": 12,
+   "supported": 438,
+   "found": 7,
+   "identical": 6,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [
+    {
+     "slide": 1,
+     "hidden": false,
+     "state": "other",
+     "sha256": "588d41235458f8b6a22f0c59b1131199dc4930d957af011c15c741be6c4b9130",
+     "conclusion": "与库内原件不匹配"
+    },
+    {
+     "slide": 4,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/H2O",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "name": "水 · H2O",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 11,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CCl4",
+     "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+     "name": "四氯化碳 · CCl4",
+     "conclusion": "原件一致"
+    }
+   ],
+   "screenshot": "other.png"
+  },
+  {
+   "case": "external",
+   "sha256": "d7e4319831953ed7ec91f01b235772ca872e0b4730683565158c7f07a05345e9",
+   "testInput": true,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "pptx",
+   "slides": 12,
+   "supported": 438,
+   "found": 7,
+   "identical": 6,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [
+    {
+     "slide": 1,
+     "hidden": false,
+     "state": "external",
+     "conclusion": "外部链接，未读取"
+    },
+    {
+     "slide": 4,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/H2O",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "name": "水 · H2O",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 11,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CCl4",
+     "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+     "name": "四氯化碳 · CCl4",
+     "conclusion": "原件一致"
+    }
+   ],
+   "screenshot": "external.png"
+  },
+  {
+   "case": "broken",
+   "sha256": "27c2384cfa59864f3c61f3987a7015ac3b56b30f84bce41d748f04b60e79af8d",
+   "testInput": true,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "pptx",
+   "slides": 12,
+   "supported": 438,
+   "found": 7,
+   "identical": 6,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [
+    {
+     "slide": 1,
+     "hidden": false,
+     "state": "broken",
+     "conclusion": "未找到内嵌文件"
+    },
+    {
+     "slide": 4,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/H2O",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "name": "水 · H2O",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 11,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CCl4",
+     "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+     "name": "四氯化碳 · CCl4",
+     "conclusion": "原件一致"
+    }
+   ]
+  },
+  {
+   "case": "invalid",
+   "sha256": "edd3d33a32f9abd121d3228f843e90f2b75d58cac2b4ea0731931e8c7c8bd703",
+   "testInput": true,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "pptx",
+   "slides": 12,
+   "supported": 438,
+   "found": 7,
+   "identical": 6,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [
+    {
+     "slide": 1,
+     "hidden": false,
+     "state": "invalid",
+     "conclusion": "GLB 文件异常"
+    },
+    {
+     "slide": 4,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/H2O",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "name": "水 · H2O",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 11,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CCl4",
+     "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+     "name": "四氯化碳 · CCl4",
+     "conclusion": "原件一致"
+    }
+   ]
+  },
+  {
+   "case": "unused",
+   "sha256": "03ae01791f4beb06a6bb903c6734452b45dcf2a4c5c3a147043465e16cc1271d",
+   "testInput": true,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "pptx",
+   "slides": 12,
+   "supported": 438,
+   "found": 7,
+   "identical": 6,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [
+    {
+     "slide": 1,
+     "hidden": false,
+     "state": "broken",
+     "conclusion": "未找到内嵌文件"
+    },
+    {
+     "slide": 4,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 5,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 6,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/H2O",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "name": "水 · H2O",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 11,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CCl4",
+     "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+     "name": "四氯化碳 · CCl4",
+     "conclusion": "原件一致"
+    }
+   ]
+  },
+  {
+   "case": "order",
+   "sha256": "de0121da9fac1ae799e3bd4fe02608ccd778581d6157bffb9634718ab030c96e",
+   "testInput": true,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "pptx",
+   "slides": 12,
+   "supported": 438,
+   "found": 7,
+   "identical": 7,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [
+    {
+     "slide": 2,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CCl4",
+     "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+     "name": "四氯化碳 · CCl4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 7,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 7,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/H2O",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "name": "水 · H2O",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 8,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 8,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/NH3",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "name": "氨 · NH3",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 9,
+     "hidden": false,
+     "state": "same",
+     "id": "lab/mol/CH4",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "name": "甲烷 · CH4",
+     "conclusion": "原件一致"
+    },
+    {
+     "slide": 12,
+     "hidden": true,
+     "state": "same",
+     "id": "lab/mol/H2O",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "name": "水 · H2O",
+     "conclusion": "原件一致"
+    }
+   ],
+   "screenshot": "order.png"
+  },
+  {
+   "case": "blank",
+   "sha256": "28e59265bbcedc5994e892a7df038f155902ac51f56b45df7f8414e5477014c7",
+   "testInput": true,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "pptx",
+   "slides": 9,
+   "supported": 438,
+   "found": 0,
+   "identical": 0,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [],
+   "screenshot": "blank.png"
+  },
+  {
+   "case": "badFile",
+   "sha256": "17c317334a8fc8eff780880db54aacb5b38f22f8810e2db7a0383727ef71d3f9",
+   "testInput": true,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "glb",
+   "supported": 438,
+   "found": 1,
+   "identical": 0,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [
+    {
+     "slide": null,
+     "state": "invalid",
+     "conclusion": "GLB 文件异常"
+    }
+   ]
+  },
+  {
+   "case": "otherFile",
+   "sha256": "588d41235458f8b6a22f0c59b1131199dc4930d957af011c15c741be6c4b9130",
+   "testInput": true,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "glb",
+   "supported": 438,
+   "found": 1,
+   "identical": 0,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [
+    {
+     "slide": null,
+     "state": "other",
+     "sha256": "588d41235458f8b6a22f0c59b1131199dc4930d957af011c15c741be6c4b9130",
+     "conclusion": "与库内原件不匹配"
+    }
+   ]
+  },
+  {
+   "case": "original",
+   "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+   "testInput": false,
+   "format": "chemistry-vision/model-check/v1",
+   "kind": "glb",
+   "supported": 438,
+   "found": 1,
+   "identical": 1,
+   "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+   "rows": [
+    {
+     "slide": null,
+     "state": "same",
+     "id": "lab/mol/H2O",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "name": "水 · H2O",
+     "conclusion": "原件一致"
+    }
+   ]
+  }
+ ],
+ "requests": [
+  "http"
+ ],
+ "errors": [],
+ "returnToLab": true
+}

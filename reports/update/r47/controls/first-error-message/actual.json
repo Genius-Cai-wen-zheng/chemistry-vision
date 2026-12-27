@@ -1,0 +1,94 @@
+{
+ "start": "2026-12-27T09:25:50.431197+00:00",
+ "system": "Linux x86_64",
+ "playwright": "1.62.0",
+ "script": "b9ac9b3163507a42a3551b4b3ee7b27609a7854f4463af29582e81bdeb6efe28",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "0686ebc454fe5127",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "sources": {
+  "ChemistryVision-3D.html": "3870c04c76a9610001093e59e079239724f649f025176026751a600e54b82f4d",
+  "Polarity-3D.pptx": "f39db4ea7d94888ca3a61f2466e9ef5eebadd4ba72f49c4ad5648da997f91c41",
+  "bc0558825d3f9f2c31.glb": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+ },
+ "method": "offline file",
+ "viewport": [
+  1024,
+  600
+ ],
+ "expected": {
+  "slides": 12,
+  "rows": [
+   {
+    "number": 1,
+    "slide": "ppt/slides/slide1.xml",
+    "relation": "rId2",
+    "object": "ppt/media/chemview1.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "id": "lab/mol/H2O"
+   },
+   {
+    "number": 4,
+    "slide": "ppt/slides/slide4.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview4.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "id": "lab/mol/CH4"
+   },
+   {
+    "number": 5,
+    "slide": "ppt/slides/slide5.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview6.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "id": "lab/mol/CH4"
+   },
+   {
+    "number": 5,
+    "slide": "ppt/slides/slide5.xml",
+    "relation": "rId5",
+    "object": "ppt/media/chemview8.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "id": "lab/mol/NH3"
+   },
+   {
+    "number": 6,
+    "slide": "ppt/slides/slide6.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview10.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "id": "lab/mol/NH3"
+   },
+   {
+    "number": 6,
+    "slide": "ppt/slides/slide6.xml",
+    "relation": "rId5",
+    "object": "ppt/media/chemview12.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "id": "lab/mol/H2O"
+   },
+   {
+    "number": 11,
+    "slide": "ppt/slides/slide11.xml",
+    "relation": "rId4",
+    "object": "ppt/media/chemview21.glb",
+    "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+    "id": "lab/mol/CCl4"
+   }
+  ],
+  "glb": {
+   "id": "lab/mol/C6H6",
+   "sha256": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+  }
+ },
+ "external": [],
+ "errors": [],
+ "cases": [],
+ "browser": "firefox 153.0",
+ "recoveryScript": "571f85d730ecffe34db0db2b6205641624d264ac0f9d866ead6a5251d142e8a6",
+ "gestureScript": "b132745e611f3fe50372e215583fb26e8d7bd655433be39e61f4e5b7e3b4ec67",
+ "offline": true,
+ "exception": "Page.wait_for_selector: Timeout 18000ms exceeded.\nCall log:\n  - waiting for locator(\"#meshStatus.meshError\") to be visible\n"
+}

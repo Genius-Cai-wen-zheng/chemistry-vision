@@ -1,0 +1,214 @@
+old verified install recorded 2026-12-27T09:36:37.323082+00:00
+
+upgraded verified install recorded 2026-12-27T09:38:44.648307+00:00
+
+[baseline]
+installed old 1.0.0-741d29b7e8 17215
+temporary bytes 1665220608
+OLD COPY SECURED
+
+[seed]
+verified synthetic record 1 None True
+verified synthetic record 2 demos/ions True
+verified synthetic record 3 demos/cell True
+verified synthetic record 4 demos/cell/electrolysis True
+verified synthetic record 5 demos/balance True
+verified synthetic record 6 table True
+verified synthetic record 7 demos/ph True
+verified synthetic record 8 B3-P14 True
+temporary bytes 1666404352
+TEACHER PROFILE READY 28 1666404352
+
+[upgrade]
+installed upgraded 1.0.0-cc62538037 17215
+temporary bytes 3331796992
+UPGRADED COPY SECURED 3331796992
+
+[control]
+1.0.0-741d29b7e8 [(None, '已选用'), ('demos/ions', '已选用'), ('demos/cell', '已选用'), ('demos/cell/electrolysis', '已选用'), ('demos/balance', '已选用'), ('table', '已选用'), ('demos/ph', '已选用'), ('B3-P14', '已选用')]
+1.0.0-cc62538037 [(None, '已选用'), ('demos/ions', '底稿有更新'), ('demos/cell', '底稿有更新'), ('demos/cell/electrolysis', '底稿有更新'), ('demos/balance', '底稿有更新'), ('table', '底稿有更新'), ('demos/ph', '底稿有更新'), ('B3-P14', '已选用')]
+
+[inspect]
+Guide guides/使用指南.md bee4dd0c64 8d489338c3
+Guide guides/个人资料.md 60a7024dbf c13488b6ef
+Guide skill/references/extension.md 5e31a97746 e45008348e
+Guide skill/references/pptx.md fe4664b237 c62cb6cdb4
+Preserved None 已选用
+Preserved demos/ions 底稿有更新
+Preserved demos/cell 底稿有更新
+Preserved demos/cell/electrolysis 底稿有更新
+Preserved demos/balance 底稿有更新
+Preserved table 底稿有更新
+Preserved demos/ph 底稿有更新
+Preserved B3-P14 已选用
+Refused stale export demos/ions
+Refused stale export demos/cell
+Refused stale export demos/cell/electrolysis
+Refused stale export demos/balance
+Refused stale export table
+Refused stale export demos/ph
+Direct re-selection declined demos/ions
+Direct re-selection declined demos/cell
+Direct re-selection declined demos/cell/electrolysis
+Direct re-selection declined demos/balance
+Direct re-selection declined table
+Direct re-selection declined demos/ph
+Code 1.0.0-cc62538037 application 1.0.0-cc62538037 read_visual demos/ions ['guide', 'location', 'reference', 'steps', 'visual']
+Work 1.0.0-cc62538037 application 1.0.0-cc62538037 read_visual demos/cell ['guide', 'location', 'reference', 'steps', 'visual']
+Work 1.0.0-741d29b7e8 application 1.0.0-cc62538037 read_visual demos/cell/electrolysis ['guide', 'location', 'reference', 'steps', 'visual']
+Code 1.0.0-cc62538037 application 1.0.0-cc62538037 read_visual demos/balance ['guide', 'location', 'reference', 'steps', 'visual']
+Work 1.0.0-cc62538037 application 1.0.0-cc62538037 read_visual table ['guide', 'location', 'reference', 'visual']
+temporary bytes 3353997312
+
+[consistency]
+Verified installed files 1.0.0-741d29b7e8 17215
+Verified installed files 1.0.0-cc62538037 17215
+Database delta ['metadata', 'visual_sources']
+Page match B2-P14 [True, True, True, True]
+Page match B3-P120 [True, True, True, True]
+Page match B3-P84 [True, True, True, True]
+Page match B3-P85 [True, True, True, True]
+Page match B3-P87 [True, True, True, True]
+Page match B3-P88 [True, True, True, True]
+Page match B4-P16 [True, True, True, True]
+Page match B4-P18 [True, True, True, True]
+Page match B4-P21 [True, True, True, True]
+Page match B4-P23 [True, True, True, True]
+Page match B4-P26 [True, True, True, True]
+Page match B1-P58 [True, True, True, True]
+Page match B1-P61 [True, True, True, True]
+Page match B3-P14 [True, True, True, True]
+Page match B3-P24 [True, True, True, True]
+Page match B3-P25 [True, True, True, True]
+
+[restore]
+Entered via named review action demos/ions
+Draft absent from default demos/ions
+Selected via real local UI demos/ions
+Entered via named review action demos/cell
+Draft absent from default demos/cell
+Selected via real local UI demos/cell
+Entered via named review action demos/cell/electrolysis
+Draft absent from default demos/cell/electrolysis
+Selected via real local UI demos/cell/electrolysis
+Entered via named review action demos/balance
+Draft absent from default demos/balance
+Selected via real local UI demos/balance
+Entered via named review action table
+Draft absent from default table
+Selected via real local UI table
+Entered via named review action demos/ph
+Draft absent from default demos/ph
+Selected via real local UI demos/ph
+Code 1.0.0-cc62538037 demos/ions search_chemistry found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/ions prepare_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/ions get_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/cell search_chemistry found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/cell prepare_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/cell get_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/cell/electrolysis search_chemistry found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/cell/electrolysis prepare_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/cell/electrolysis get_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/balance search_chemistry found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/balance prepare_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/balance get_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 table search_chemistry found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 table prepare_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 table get_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/ph search_chemistry found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/ph prepare_lesson found True all stale absent True opt-out True
+Code 1.0.0-cc62538037 demos/ph get_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/ions search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/ions prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/ions get_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/cell search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/cell prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/cell get_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/cell/electrolysis search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/cell/electrolysis prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/cell/electrolysis get_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/balance search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/balance prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/balance get_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 table search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 table prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 table get_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/ph search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/ph prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-741d29b7e8 demos/ph get_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/ions search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/ions prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/ions get_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/cell search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/cell prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/cell get_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/cell/electrolysis search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/cell/electrolysis prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/cell/electrolysis get_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/balance search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/balance prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/balance get_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 table search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 table prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 table get_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/ph search_chemistry found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/ph prepare_lesson found True all stale absent True opt-out True
+Work 1.0.0-cc62538037 demos/ph get_lesson found True all stale absent True opt-out True
+Selected table revision exported; earlier stale versions still refused.
+temporary bytes 3362074624
+
+[html]
+Original PDF correlations [('B1-P58', 0.98751), ('B1-P61', 0.99176), ('B2-P14', 0.98781), ('B3-P120', 0.9853), ('B3-P14', 0.98208), ('B3-P24', 0.98441), ('B3-P25', 0.99137), ('B3-P84', 0.98744), ('B3-P85', 0.98339), ('B3-P87', 0.98495), ('B3-P88', 0.99081), ('B4-P16', 0.98698), ('B4-P18', 0.98562), ('B4-P21', 0.99005), ('B4-P23', 0.98606), ('B4-P26', 0.99377)]
+Loaded offline demos/ions
+Decoded and zoomed demos/ions B1-P61
+Decoded and zoomed demos/ions B1-P58
+Decoded and zoomed demos/ions B3-P120
+Direct route precipHelp B3-P120 选择性必修 1 · 第 120 页　·　PDF 第 126 页
+Loaded offline demos/cell
+Decoded and zoomed demos/cell B3-P14
+Decoded and zoomed demos/cell B3-P24
+Decoded and zoomed demos/cell B3-P25
+Direct route cell teaching note B3-P25 选择性必修 1 · 第 25 页　·　PDF 第 31 页
+Switched and returned demos/cell demos/cell/electrolysis demos/cell
+Loaded offline demos/cell/electrolysis
+Decoded and zoomed demos/cell/electrolysis B3-P24
+Decoded and zoomed demos/cell/electrolysis B3-P14
+Decoded and zoomed demos/cell/electrolysis B3-P25
+Direct route cell teaching note B3-P25 选择性必修 1 · 第 25 页　·　PDF 第 31 页
+Switched and returned demos/cell/electrolysis demos/cell demos/cell/electrolysis
+Loaded offline demos/balance
+Decoded and zoomed demos/balance B3-P84
+Decoded and zoomed demos/balance B3-P87
+Decoded and zoomed demos/balance B3-P88
+Decoded and zoomed demos/balance B3-P85
+Direct route eqNote B3-P85 选择性必修 1 · 第 85 页　·　PDF 第 91 页
+Loaded offline table
+Decoded and zoomed table B4-P16
+Decoded and zoomed table B4-P18
+Decoded and zoomed table B4-P21
+Decoded and zoomed table B4-P23
+Decoded and zoomed table B4-P26
+Decoded and zoomed table B2-P14
+Direct route eInfo B2-P14 必修二 · 第 14 页　·　PDF 第 21 页
+
+[disconnect]
+Synthetic hook Code three cases matched
+Synthetic hook 1.0.0-741d29b7e8 three cases matched
+Synthetic hook 1.0.0-cc62538037 three cases matched
+Style-only branch declined demos/ions
+Style-only branch declined demos/cell
+Style-only branch declined demos/cell/electrolysis
+Style-only branch declined demos/balance
+Style-only branch declined table
+Style-only branch declined demos/ph
+Repeated disconnect preserved classroom data and left the independent Work bridge functional.
+temporary bytes 3362000896
+
+[preserve]
+Checked public table revision and classroom copy 6 files
+Table visual read, unsupported step declined 1.0.0-741d29b7e8
+Control source confirmed 1.0.0-741d29b7e8 B3-P14 20
+Control source confirmed 1.0.0-741d29b7e8 B3-P135 141
+Table visual read, unsupported step declined 1.0.0-cc62538037
+Control source confirmed 1.0.0-cc62538037 B3-P14 20
+Control source confirmed 1.0.0-cc62538037 B3-P135 141

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>化学视界 · 课件三维核验记录</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#173449;background:#eff4f7;font:clamp(16px,1.08vw,34px)/1.5 "Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC",system-ui,sans-serif}
+:root{--light:#e2eaef;--accent:#00786d;--dim:#4e6779;--ink:#173449;--radius:.9rem}
+button,a,input{font:inherit}button,a{cursor:pointer;text-decoration:none;touch-action:manipulation}
+button{border:0;background:none;padding:.5em;color:inherit}button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:3px solid #e29322;outline-offset:2px}header{background:white;border-bottom:1px solid var(--light)}
+header>div,main{margin:auto;width:min(96vw,112em)}
+@media(max-height:660px) and (min-width:950px){article #meta div{padding:.4em .7em}article #intro{margin-top:.52em;font-size:.92em}article .split{margin:.5em 0 .4em}article figcaption{margin-top:.3em}article #meta{margin:.6em 0}}
+header>div,.bar,.heading,.split,.group,nav{display:flex;align-items:center;gap:.75em}
+header>div{padding:.85em 0;flex-wrap:wrap}header strong{display:flex;align-items:center;gap:.43em;font-size:1.15em}
+header svg{width:2em;height:2em}h1,h2,p{margin:0}h1{font-size:1.1em;border-left:1px solid var(--light);padding-left:1em}
+#total{margin-left:auto;color:var(--dim);font-size:.94em}.link,#live{min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.6em 1.05em;border-radius:.54em}
+.link{color:var(--accent);background:#e3f5ef;font-weight:600}
+main{display:grid;grid-template-columns:clamp(17em,24vw,31em) minmax(0,1fr);gap:1em;margin-top:1.1em;margin-bottom:1em}
+aside,article{border:1px solid #d9e4ea;border-radius:var(--radius);background:white;min-width:0}
+aside{padding:1em;display:flex;flex-direction:column;gap:.7em;position:sticky;top:1em;max-height:calc(100vh - 7.8em);align-self:start}
+input{border:1px solid #c2d3db;border-radius:.48em;width:100%;padding:.62em;color:var(--ink);min-height:48px}
+nav{gap:.14em;border-radius:.55em;background:#edf3f7;padding:3px}
+nav button{font-size:.9em;flex:auto;min-height:44px;font-weight:600;border-radius:.4em}
+nav button[aria-pressed=true]{background:white;color:var(--accent);box-shadow:0 1px 4px #14273518}
+#matches,.soft,footer{color:var(--dim);font-size:.9em}
+#list{overflow:auto;overscroll-behavior:contain;min-height:6em;padding:0 .18em .16em}
+#list button{width:100%;min-height:64px;border-bottom:1px solid var(--light);text-align:left;padding:.64em .8em;overflow-wrap:anywhere}
+#list button b{display:block;font-weight:600}#list button small{color:var(--dim)}
+#list button[aria-pressed=true]{background:#dbf2ec;color:#05685e;box-shadow:inset 4px 0 var(--accent);border-radius:.48em}
+article{padding:1.2em;overflow-wrap:anywhere}
+.heading{justify-content:space-between;flex-wrap:wrap}.heading h2{font-size:1.44em}
+#live{background:var(--accent);color:white;font-weight:650}.group{gap:.45em}.group button{font-size:1.15em;min-width:46px;min-height:46px;padding:.4em;background:#edf4f7;border-radius:.5em}
+#intro{margin-top:.92em;font-size:.98em}
+.split{margin:1.1em 0 .6em;gap:.84em}figure{flex:1;margin:0;min-width:0}
+figure img{width:100%;aspect-ratio:1125/527;display:block;object-fit:contain;
+background:radial-gradient(ellipse at 46% 38%,#2b4a65,#0c2337);border-radius:.67em}
+figcaption{text-align:center;margin-top:.56em;font-weight:600;font-size:.92em}
+#meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:1.1em 0;border:1px solid var(--light);border-radius:.67em}
+#meta div{padding:.85em 1em}#meta div:not(:nth-child(3n)){border-right:1px solid var(--light)}
+#meta div:nth-child(-n+3){border-bottom:1px solid var(--light)}
+dt{color:var(--dim);font-size:.9em}dd{margin:0;font-size:1.25em;font-weight:650;font-variant-numeric:tabular-nums}
+#origin{color:var(--accent);margin:.34em 0}.method{border-top:1px solid var(--light);padding-top:.5em}
+summary{cursor:pointer;font-weight:650;min-height:46px;line-height:46px}
+details p{font-size:.9em;margin-bottom:.72em}code{user-select:all;font-size:.85em;overflow-wrap:anywhere}
+footer{padding-top:.85em;line-height:1.75}#empty{padding:2em;align-self:start}#empty[hidden],article[hidden]{display:none}
+@media (min-width:1650px){:root{--radius:1.2em}}
+@media (max-width:1130px){main{grid-template-columns:16.5em minmax(0,1fr)}.heading h2{font-size:1.28em}#total{display:none}header .link{margin-left:auto}article,aside{padding:.9em}}
+@media (max-width:850px){main{grid-template-columns:100%}aside{position:static;width:100%;max-height:none}#list{display:flex;min-height:initial;gap:.35em;overflow:auto;scroll-snap-type:x proximity}#list button{min-width:13.7em;background:#f1f6f8;border-radius:.5em;border:0;scroll-snap-align:start}h1{font-size:1em}}
+@media (max-width:590px){.split{display:block}figure{margin-bottom:1em}h1{order:3;flex-basis:100%;border:0;padding:0}#meta{grid-template-columns:repeat(2,minmax(0,1fr))}#meta div:nth-child(n){border:0;border-bottom:1px solid var(--light);padding:.6em .7em}#meta div:nth-child(odd){border-right:1px solid var(--light)}#meta div:nth-child(n+5){border-bottom:0}#meta dd{font-size:1.1em}.group{width:100%}#live{flex:1}.group button{width:48px}}
+</style>
+</head>
+<body>
+<header><div>
+<strong><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#00786d"/><path d="M20 6 32 13 32 27 20 34 8 27 8 13Z M8 13 20 20 32 13 M20 20V34" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>化学视界</strong>
+<h1>课件三维核验记录</h1><span id="total"></span>
+<a class="link" href="views.csv" download>下载核对表 ↓</a>
+</div></header>
+<main>
+<aside>
+<input id="q" type="search" aria-label="查找模型" placeholder="名称、化学式、页码或编号" autocomplete="off">
+<nav aria-label="模型分类"><button data-type="" aria-pressed="true">全部</button><button data-type="分子" aria-pressed="false">分子</button><button data-type="晶体" aria-pressed="false">晶体与离子</button></nav>
+<p id="matches" aria-live="polite"></p><div id="list" aria-label="核查对象"></div>
+</aside>
+<article>
+<div class="heading">
+<div><h2 id="name"></h2><p class="soft" id="id"></p></div>
+<div class="group">
+<button id="prev" aria-label="上一个模型">←</button><button id="next" aria-label="下一个模型">→</button>
+<a id="live" target="_blank" rel="noopener">打开三维模型 ↗</a>
+</div></div>
+<p id="origin"></p><p id="intro"></p>
+<div class="split">
+<figure><img id="grid" alt="初始网格实测截图"><figcaption>初始网格</figcaption></figure>
+<figure><img id="solid" alt="旋转后实体实测截图"><figcaption>旋转 22.5° 后的实体</figcaption></figure>
+</div>
+<p id="pictureError" role="status" hidden>截图未能打开。请核对是否已完整解压并保留 chromium 子目录。</p><p class="soft">以上两幅为本机核对器的画布截图。点「打开三维模型」可在离线库中自由转动、缩放或测量。</p>
+<dl id="meta"></dl>
+<details class="method" open><summary>查看核对依据</summary>
+<p id="deck"></p><p id="compare"></p><p>GLB 文件摘要　<code id="digest"></code></p></details>
+<footer>从测试 PPTX 内取回三维文件，用独立导入器和射线求交核对前后遮挡及轮廓。杆段数不可直接当作化学键数。晶体图中的连线也可表示近邻或晶胞边界。测试覆盖指定视角和抽样点，课堂播放仍需在目标设备确认。</footer>
+</article>
+<article id="empty" hidden>没有找到匹配项。可换用教材页码、化学式或模型名称。</article>
+</main>
+<script type="application/json" id="data">@@EVIDENCE@@</script>
+<script>
+'use strict'
+const data=JSON.parse(document.querySelector('#data').textContent)
+const $=id=>document.getElementById(id)
+const summary=document.querySelector('article')
+const fmt=n=>n.toLocaleString('zh-CN')
+const norm=v=>v.normalize('NFKC').replace(/\s/g,'').toLowerCase()
+const text=(id,s)=>{$(id).textContent=s}
+const rows=data.rows
+const base='../ChemistryVision-3D.html#'
+text('total',(data.pilot?'试跑 · ':'')+data.deckCount+' 份测试 PPTX　·　'+rows.length+' 个三维对象')
+let first=rows.find(x=>x.id===location.hash.slice(1))||rows.find(x=>x.id==='lab/mol/H2O')||rows[0], shown=rows, pick=-1,kind=''
+for(const [i,r] of rows.entries()){
+ const b=document.createElement('button')
+ const h=document.createElement('b')
+ const foot=document.createElement('small')
+ h.textContent=r.name
+ foot.textContent=r.source+'　·　'+fmt(r.counts[2])+' 个三角面'
+ b.append(h,foot);b.setAttribute('aria-pressed','false')
+ r.key=norm([r.name,r.id,r.source,...r.additional,r.origin].join(' '))
+ b.onclick=()=>choose(shown.indexOf(r),false)
+ r.node=b
+ $('list').append(b)
+}
+function choose(n,focus){
+ if(n<0||n>=shown.length)return
+ pick=n
+ const r=shown[n]
+ for(const item of rows)item.node.setAttribute('aria-pressed',item===r?'true':'false')
+ if(focus)r.node.scrollIntoView({block:'nearest',inline:'nearest'})
+ $('prev').disabled=n===0;$('next').disabled=n===shown.length-1
+ text('name',r.name);text('id',r.id+'　·　'+[r.source,...r.additional].join(' / '))
+ text('intro',r.tip)
+ text('origin','结构来源　'+r.origin)
+ $('live').href=base+r.id
+ $('pictureError').hidden=true
+ for(const k of ['grid','solid']){
+  const old=$(k),image=new Image()
+  image.alt=old.alt
+  image.id=k
+  image.onerror=()=>{if(image.isConnected)$('pictureError').hidden=false}
+  old.replaceWith(image)
+  image.src=r[k]
+ }
+ $('meta').replaceChildren()
+ const groups=[['球体',r.counts[0]],['杆段',r.counts[1]],['三角面',r.counts[2]],['抽样视线',r.samples],['物体命中',r.hits],['材质检查',r.surfaceColors]]
+ for(const [name,value]of groups){
+  const wrap=document.createElement('div'),t=document.createElement('dt'),d=document.createElement('dd')
+  t.textContent=name;d.textContent=fmt(value);wrap.append(t,d);$('meta').append(wrap)
+ }
+ text('deck','课件 '+r.deck+' 第 '+r.slide+' 页。按载入对象的文件摘要核对，原件一致。采集浏览器为 Chromium '+data.browser+'。')
+ text('compare','在两幅画面上每隔 '+data.step+' 像素取样。原始轮廓差异 '+r.rawOff+' 处，排除一像素边界后的差异 '+r.interiorOff+' 处。可判断的实体表面材质不符 '+r.offColor+' 处。')
+ text('digest',r.sha256)
+}
+function render(){
+ const query=norm($('q').value)
+ shown=rows.filter(r=>{const ok=(!kind||kind===r.category)&&r.key.includes(query);r.node.hidden=!ok;return ok})
+ text('matches','找到 '+shown.length+' 个对象')
+ summary.hidden=!shown.length;$('empty').hidden=!!shown.length
+ choose(Math.max(0,shown.indexOf(first)),true)
+ first=null
+}
+$('prev').onclick=()=>choose(pick-1,true)
+$('next').onclick=()=>choose(pick+1,true)
+$('q').oninput=render
+for(const b of document.querySelectorAll('nav button')){
+ b.onclick=()=>{kind=b.dataset.type;for(const other of document.querySelectorAll('nav button'))other.setAttribute('aria-pressed',String(other===b));render()}
+}
+render()
+</script></body></html>

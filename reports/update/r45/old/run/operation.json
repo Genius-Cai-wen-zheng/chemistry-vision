@@ -1,0 +1,4038 @@
+{
+ "start": "2026-12-27T08:51:35.981828+00:00",
+ "materials": {
+  "demos/ions": {
+   "file": "V01.html",
+   "key": "c9173fb83788a532a4",
+   "name": "氯化银沉淀",
+   "size": 3287584,
+   "sha256": "161cf8865da9f54b3e1675733e8542dc2ceafc0b68abda6d9504998128e59580",
+   "primary": "B1-P61",
+   "additional": [],
+   "images": {
+    "B1-P61": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870"
+   },
+   "steps": 5
+  },
+  "demos/cell": {
+   "file": "V02.html",
+   "key": "ecc3e15cc394543855",
+   "name": "双液铜锌原电池",
+   "size": 3521633,
+   "sha256": "22e137276a2f319921b6190a18b29fb22c29c3902fffa5aa08170e6725c2747c",
+   "primary": "B3-P14",
+   "additional": [
+    "B3-P24"
+   ],
+   "images": {
+    "B3-P14": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "B3-P24": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890"
+   },
+   "steps": 5
+  },
+  "demos/cell/electrolysis": {
+   "file": "V03.html",
+   "key": "ef9c09c7a5f33c95c9",
+   "name": "电解熔融氯化钠",
+   "size": 3521619,
+   "sha256": "8c938d9ec3e49e988793d3149b2c1503f9c5ea5a4d4663ff65920b62f9c3faab",
+   "primary": "B3-P24",
+   "additional": [
+    "B3-P14"
+   ],
+   "images": {
+    "B3-P14": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "B3-P24": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890"
+   },
+   "steps": 5
+  }
+ },
+ "script": "a017d73ccd031ede8d6b1252c9773384275391dd99d237eab50ea74f397132cc",
+ "build": {
+  "version": "1.0.0",
+  "build": "fb37c21bd6369d8c",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "platform": "Linux x86_64",
+ "python": "3.12.14",
+ "playwright": "1.62.0",
+ "external": [],
+ "errors": [],
+ "steps": [
+  {
+   "file": "V01.html",
+   "open": "demos/ions"
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "input": "cl",
+   "value": 3
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "mixPlay",
+   "text": "开始混合",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 690.6166381835938,
+    "width": 120.3833236694336,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "mixPlay",
+   "text": "暂停",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 690.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "mixPlay",
+   "text": "开始混合",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 690.6166381835938,
+    "width": 120.3833236694336,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "mixPlay",
+   "text": "暂停",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 690.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "input": "mixProgress",
+   "value": 100
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "page:0:58",
+   "text": "必修一 · 第 58 页",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 690.9833374023438,
+    "width": 168.933349609375,
+    "height": 44
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 305.6833190917969,
+    "width": 44.38336181640625,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 227.8333282470703,
+    "width": 44.38336181640625,
+    "height": 44.38334655761719
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "source:B1-P61",
+   "text": "必修一 · 第 61 页",
+   "box": {
+    "x": 379.6000061035156,
+    "y": 455.75,
+    "width": 168.93331909179688,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "paperZoom:in",
+   "text": "",
+   "box": {
+    "x": 588.066650390625,
+    "y": 701.2999877929688,
+    "width": 44.38336181640625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "paperZoom:rot",
+   "text": "旋转",
+   "box": {
+    "x": 743.566650390625,
+    "y": 701.2999877929688,
+    "width": 89.51666259765625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "paperZoom:reset",
+   "text": "复位",
+   "box": {
+    "x": 643.25,
+    "y": 701.2999877929688,
+    "width": 89.51666259765625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "mixReset",
+   "text": "复原",
+   "box": {
+    "x": 139.46665954589844,
+    "y": 690.6166381835938,
+    "width": 89.51667785644531,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V01.html",
+   "mode": "demos/ions",
+   "tap": "initial",
+   "text": "复位",
+   "box": {
+    "x": 21.16666603088379,
+    "y": 6.949999809265137,
+    "width": 89.51666831970215,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V02.html",
+   "open": "demos/cell"
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "cellPlay",
+   "text": "播放",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "cellPlay",
+   "text": "暂停",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "cellPlay",
+   "text": "播放",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "cellPlay",
+   "text": "暂停",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "switchCell",
+   "text": "断开电路",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 201.56666564941406,
+    "width": 148.1500244140625,
+    "height": 44
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "switchCell",
+   "text": "接通电路",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 201.56666564941406,
+    "width": 148.1500244140625,
+    "height": 44
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "bridge",
+   "text": "移除盐桥",
+   "box": {
+    "x": 1177.1666259765625,
+    "y": 201.56666564941406,
+    "width": 148.1500244140625,
+    "height": 44
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "bridge",
+   "text": "放回盐桥",
+   "box": {
+    "x": 1177.1666259765625,
+    "y": 201.56666564941406,
+    "width": 148.1500244140625,
+    "height": 44
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "input": "cellProgress",
+   "value": 1000
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "page:2:14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 590.6666870117188,
+    "width": 208.933349609375,
+    "height": 44
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "paperZoom:in",
+   "text": "",
+   "box": {
+    "x": 588.066650390625,
+    "y": 701.2999877929688,
+    "width": 44.38336181640625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "paperZoom:rot",
+   "text": "旋转",
+   "box": {
+    "x": 743.566650390625,
+    "y": 701.2999877929688,
+    "width": 89.51666259765625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "paperZoom:reset",
+   "text": "复位",
+   "box": {
+    "x": 643.25,
+    "y": 701.2999877929688,
+    "width": 89.51666259765625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 227.8333282470703,
+    "width": 44.38336181640625,
+    "height": 44.38334655761719
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "source:B3-P14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 379.6000061035156,
+    "y": 455.75,
+    "width": 208.93331909179688,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "source:B3-P24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 594.7000122070312,
+    "y": 455.75,
+    "width": 208.933349609375,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 238.78334045410156,
+    "width": 44.38336181640625,
+    "height": 44.38334655761719
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "page:2:14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 379.6000061035156,
+    "y": 476.6499938964844,
+    "width": 208.93331909179688,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "page:2:24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 591.9833374023438,
+    "y": 476.6499938964844,
+    "width": 208.933349609375,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "cellReset",
+   "text": "复原",
+   "box": {
+    "x": 139.46665954589844,
+    "y": 691.6166381835938,
+    "width": 89.51667785644531,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "cellTab:electrolysis",
+   "text": "熔融 NaCl 电解",
+   "box": {
+    "x": 149.48333740234375,
+    "y": 163.9166717529297,
+    "width": 131.566650390625,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellPlay",
+   "text": "播放",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellPlay",
+   "text": "暂停",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellPlay",
+   "text": "播放",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellPlay",
+   "text": "暂停",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "switchCell",
+   "text": "断开电路",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 201.56666564941406,
+    "width": 302.4666748046875,
+    "height": 44
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "switchCell",
+   "text": "接通电路",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 201.56666564941406,
+    "width": 302.4666748046875,
+    "height": 44
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "input": "cellProgress",
+   "value": 1000
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "page:2:24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 590.6666870117188,
+    "width": 208.933349609375,
+    "height": 44
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "paperZoom:in",
+   "text": "",
+   "box": {
+    "x": 588.066650390625,
+    "y": 701.2999877929688,
+    "width": 44.38336181640625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "paperZoom:rot",
+   "text": "旋转",
+   "box": {
+    "x": 743.566650390625,
+    "y": 701.2999877929688,
+    "width": 89.51666259765625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "paperZoom:reset",
+   "text": "复位",
+   "box": {
+    "x": 643.25,
+    "y": 701.2999877929688,
+    "width": 89.51666259765625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "page:2:25",
+   "text": "选择性必修 1 · 第 25 页",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 640.8333129882812,
+    "width": 208.933349609375,
+    "height": 44
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 305.6833190917969,
+    "width": 44.38336181640625,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 227.8333282470703,
+    "width": 44.38336181640625,
+    "height": 44.38334655761719
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "source:B3-P14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 379.6000061035156,
+    "y": 455.75,
+    "width": 208.93331909179688,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "source:B3-P24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 594.7000122070312,
+    "y": 455.75,
+    "width": 208.933349609375,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 238.78334045410156,
+    "width": 44.38336181640625,
+    "height": 44.38334655761719
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "page:2:14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 379.6000061035156,
+    "y": 476.6499938964844,
+    "width": 208.93331909179688,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "page:2:24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 591.9833374023438,
+    "y": 476.6499938964844,
+    "width": 208.933349609375,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellReset",
+   "text": "复原",
+   "box": {
+    "x": 139.46665954589844,
+    "y": 691.6166381835938,
+    "width": 89.51667785644531,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellTab:battery",
+   "text": "铜锌原电池",
+   "box": {
+    "x": 43.150001525878906,
+    "y": 163.9166717529297,
+    "width": 104.33333587646484,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "page:2:14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 590.6666870117188,
+    "width": 208.933349609375,
+    "height": 44
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell",
+   "tap": "cellTab:electrolysis",
+   "text": "熔融 NaCl 电解",
+   "box": {
+    "x": 149.48333740234375,
+    "y": 163.9166717529297,
+    "width": 131.566650390625,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V02.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "initial",
+   "text": "复位",
+   "box": {
+    "x": 21.16666603088379,
+    "y": 6.949999809265137,
+    "width": 89.51666831970215,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V03.html",
+   "open": "demos/cell/electrolysis"
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellPlay",
+   "text": "播放",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellPlay",
+   "text": "暂停",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellPlay",
+   "text": "播放",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellPlay",
+   "text": "暂停",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "switchCell",
+   "text": "断开电路",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 201.56666564941406,
+    "width": 302.4666748046875,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "switchCell",
+   "text": "接通电路",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 201.56666564941406,
+    "width": 302.4666748046875,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "input": "cellProgress",
+   "value": 1000
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "page:2:24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 590.6666870117188,
+    "width": 208.933349609375,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "paperZoom:in",
+   "text": "",
+   "box": {
+    "x": 588.066650390625,
+    "y": 701.2999877929688,
+    "width": 44.38336181640625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "paperZoom:rot",
+   "text": "旋转",
+   "box": {
+    "x": 743.566650390625,
+    "y": 701.2999877929688,
+    "width": 89.51666259765625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "paperZoom:reset",
+   "text": "复位",
+   "box": {
+    "x": 643.25,
+    "y": 701.2999877929688,
+    "width": 89.51666259765625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "page:2:25",
+   "text": "选择性必修 1 · 第 25 页",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 640.8333129882812,
+    "width": 208.933349609375,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 305.6833190917969,
+    "width": 44.38336181640625,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 227.8333282470703,
+    "width": 44.38336181640625,
+    "height": 44.38334655761719
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "source:B3-P24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 379.6000061035156,
+    "y": 455.75,
+    "width": 208.93331909179688,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "source:B3-P14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 594.7000122070312,
+    "y": 455.75,
+    "width": 208.933349609375,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 238.78334045410156,
+    "width": 44.38336181640625,
+    "height": 44.38334655761719
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "page:2:14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 379.6000061035156,
+    "y": 476.6499938964844,
+    "width": 208.93331909179688,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "page:2:24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 591.9833374023438,
+    "y": 476.6499938964844,
+    "width": 208.933349609375,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellReset",
+   "text": "复原",
+   "box": {
+    "x": 139.46665954589844,
+    "y": 691.6166381835938,
+    "width": 89.51667785644531,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellTab:battery",
+   "text": "铜锌原电池",
+   "box": {
+    "x": 43.150001525878906,
+    "y": 163.9166717529297,
+    "width": 104.33333587646484,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "cellPlay",
+   "text": "播放",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "cellPlay",
+   "text": "暂停",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "cellPlay",
+   "text": "播放",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "cellPlay",
+   "text": "暂停",
+   "box": {
+    "x": 39.150001525878906,
+    "y": 691.6166381835938,
+    "width": 89.51667022705078,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "switchCell",
+   "text": "断开电路",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 201.56666564941406,
+    "width": 148.1500244140625,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "switchCell",
+   "text": "接通电路",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 201.56666564941406,
+    "width": 148.1500244140625,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "bridge",
+   "text": "移除盐桥",
+   "box": {
+    "x": 1177.1666259765625,
+    "y": 201.56666564941406,
+    "width": 148.1500244140625,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "bridge",
+   "text": "放回盐桥",
+   "box": {
+    "x": 1177.1666259765625,
+    "y": 201.56666564941406,
+    "width": 148.1500244140625,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "input": "cellProgress",
+   "value": 1000
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "page:2:14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 590.6666870117188,
+    "width": 208.933349609375,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "paperZoom:in",
+   "text": "",
+   "box": {
+    "x": 588.066650390625,
+    "y": 701.2999877929688,
+    "width": 44.38336181640625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "paperZoom:rot",
+   "text": "旋转",
+   "box": {
+    "x": 743.566650390625,
+    "y": 701.2999877929688,
+    "width": 89.51666259765625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "paperZoom:reset",
+   "text": "复位",
+   "box": {
+    "x": 643.25,
+    "y": 701.2999877929688,
+    "width": 89.51666259765625,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 227.8333282470703,
+    "width": 44.38336181640625,
+    "height": 44.38334655761719
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "source:B3-P24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 379.6000061035156,
+    "y": 455.75,
+    "width": 208.93331909179688,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "visualGuide",
+   "text": "教学参考",
+   "box": {
+    "x": 1078.2166748046875,
+    "y": 6.949999809265137,
+    "width": 120.38330078125,
+    "height": 44.38333606719971
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "source:B3-P14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 594.7000122070312,
+    "y": 455.75,
+    "width": 208.933349609375,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 238.78334045410156,
+    "width": 44.38336181640625,
+    "height": 44.38334655761719
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "page:2:14",
+   "text": "选择性必修 1 · 第 14 页",
+   "box": {
+    "x": 379.6000061035156,
+    "y": 476.6499938964844,
+    "width": 208.93331909179688,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "cellExplain",
+   "text": "模型说明",
+   "box": {
+    "x": 847.9000244140625,
+    "y": 163.9166717529297,
+    "width": 120.38330078125,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "page:2:24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 591.9833374023438,
+    "y": 476.6499938964844,
+    "width": 208.933349609375,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "cellReset",
+   "text": "复原",
+   "box": {
+    "x": 139.46665954589844,
+    "y": 691.6166381835938,
+    "width": 89.51667785644531,
+    "height": 44.38336181640625
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "cellTab:electrolysis",
+   "text": "熔融 NaCl 电解",
+   "box": {
+    "x": 149.48333740234375,
+    "y": 163.9166717529297,
+    "width": 131.566650390625,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "page:2:24",
+   "text": "选择性必修 1 · 第 24 页",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 590.6666870117188,
+    "width": 208.933349609375,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 1273.449951171875,
+    "y": 28.799999237060547,
+    "width": 44.38330078125,
+    "height": 44.38333511352539
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "page:2:25",
+   "text": "选择性必修 1 · 第 25 页",
+   "box": {
+    "x": 1022.8499755859375,
+    "y": 640.8333129882812,
+    "width": 208.933349609375,
+    "height": 44
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "close",
+   "text": "",
+   "box": {
+    "x": 942.7833251953125,
+    "y": 305.6833190917969,
+    "width": 44.38336181640625,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell/electrolysis",
+   "tap": "cellTab:battery",
+   "text": "铜锌原电池",
+   "box": {
+    "x": 43.150001525878906,
+    "y": 163.9166717529297,
+    "width": 104.33333587646484,
+    "height": 44.383331298828125
+   }
+  },
+  {
+   "file": "V03.html",
+   "mode": "demos/cell",
+   "tap": "initial",
+   "text": "复位",
+   "box": {
+    "x": 21.16666603088379,
+    "y": 6.949999809265137,
+    "width": 89.51666831970215,
+    "height": 44.38333606719971
+   }
+  }
+ ],
+ "cases": [
+  {
+   "id": "V01-entry",
+   "severity": "P0",
+   "file": "V01.html",
+   "entry": "demos/ions",
+   "mode": "demos/ions",
+   "expected": "本地 file 路径直接进入目标演示。",
+   "steps": "退出上一页后用全新断网上下文打开独立 HTML。",
+   "actual": {
+    "offline": true,
+    "local": true,
+    "asset": "demos/ions"
+   },
+   "traceEnd": 1,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V01-ions-play",
+   "severity": "P0",
+   "file": "V01.html",
+   "entry": "demos/ions",
+   "mode": "demos/ions",
+   "expected": "暂停后进度不变，继续后进度上升。",
+   "steps": "氯化银 → 播放 → 暂停 → 继续 → 暂停。",
+   "actual": {
+    "paused": 7,
+    "button": "开始混合",
+    "later": 7,
+    "resumed": 14
+   },
+   "traceEnd": 6,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V01-ions-mass",
+   "severity": "P0",
+   "file": "V01.html",
+   "entry": "demos/ions",
+   "mode": "demos/ions",
+   "expected": "Ag⁺、NO₃⁻、Na⁺、Cl⁻、AgCl 依次为 1、4、3、0、3 份，白色沉淀。",
+   "steps": "氯化银，硝酸银 4 份、氯化钠 3 份，滑块至末态。",
+   "actual": {
+    "tally": "溶液中剩余份数\nAg⁺　1\nNO₃⁻　4\nNa⁺　3\nCl⁻　0\nAgCl 固体　3 份",
+    "formula": true,
+    "illustration": true,
+    "white": true
+   },
+   "traceEnd": 7,
+   "conclusion": "通过",
+   "image": "V01-ions-mass.jpg"
+  },
+  {
+   "id": "V01-ions-sidebar-B1-P58",
+   "severity": "P2",
+   "file": "V01.html",
+   "entry": "demos/ions",
+   "mode": "demos/ions",
+   "expected": "B1-P58 对应 PDF 第 64 页，解码图与原书资源字节相同。放大、旋转生效。",
+   "steps": "氯化银 → 侧栏 → page:0:58 → 放大、旋转、复位（有图时）",
+   "actual": {
+    "ref": "B1-P58",
+    "via": "sidebar",
+    "caption": "教材定位\n必修一 · 第 58 页　·　PDF 第 64 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+    "images": 0,
+    "progress": 100
+   },
+   "traceEnd": 8,
+   "conclusion": "失败",
+   "image": "V01-ions-sidebar-B1-P58.jpg"
+  },
+  {
+   "id": "V01-ions-sidebar-B1-P58-return",
+   "severity": "P1",
+   "file": "V01.html",
+   "entry": "demos/ions",
+   "mode": "demos/ions",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 100,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 9,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V01-ions-sources",
+   "severity": "P2",
+   "file": "V01.html",
+   "entry": "demos/ions",
+   "mode": "demos/ions",
+   "expected": "链接与所导出文件的原书清单一致。",
+   "steps": "氯化银 → 教学参考。",
+   "actual": {
+    "title": "氯化银沉淀 · 化学视界",
+    "text": "教学参考\n氯化银沉淀\n\n改变混合比例，隐藏旁观离子，核对净离子反应中的配比。\n\n微观示意 · 演示计量关系与晶格，运动路径及时间仅供讲解。\n\n关联教材\n必修一 · 第 61 页\n\n数值、模型或推演的适用范围见演示说明。",
+    "links": [
+     "B1-P61"
+    ]
+   },
+   "traceEnd": 10,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V01-ions-guide-B1-P61",
+   "severity": "P2",
+   "file": "V01.html",
+   "entry": "demos/ions",
+   "mode": "demos/ions",
+   "expected": "B1-P61 对应 PDF 第 67 页，解码图与原书资源字节相同。放大、旋转生效。",
+   "steps": "氯化银 → 教学参考 → source:B1-P61 → 放大、旋转、复位（有图时）",
+   "actual": {
+    "ref": "B1-P61",
+    "via": "guide",
+    "caption": "必修一 · 第 61 页　·　PDF 第 67 页\n复位\n旋转",
+    "images": 1,
+    "progress": 100,
+    "format": "data:image/webp;base64",
+    "sha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ],
+    "zoomed": [
+     390.95,
+     -21.767,
+     584.067,
+     825.517
+    ],
+    "rotated": [
+     99.6,
+     -21.783,
+     1166.783,
+     825.517
+    ],
+    "reset": [
+     254.017,
+     87.483,
+     857.933,
+     607
+    ]
+   },
+   "traceEnd": 16,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V01-ions-guide-B1-P61-orientation",
+   "severity": "P2",
+   "file": "V01.html",
+   "entry": "demos/ions",
+   "mode": "demos/ions",
+   "expected": "按“复位”通常含义，页面恢复到初始正向。",
+   "steps": "放大、旋转一次，然后在原书窗口点复位。",
+   "actual": {
+    "ref": "B1-P61",
+    "initial": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ],
+    "after": [
+     254.017,
+     87.483,
+     857.933,
+     607
+    ]
+   },
+   "traceEnd": 16,
+   "conclusion": "失败",
+   "image": "V01-ions-guide-B1-P61-orientation.jpg"
+  },
+  {
+   "id": "V01-ions-guide-B1-P61-return",
+   "severity": "P1",
+   "file": "V01.html",
+   "entry": "demos/ions",
+   "mode": "demos/ions",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 100,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 17,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V01-ions-reset",
+   "severity": "P1",
+   "file": "V01.html",
+   "entry": "demos/ions",
+   "mode": "demos/ions",
+   "expected": "实验保留 4∶3 的配比重播，顶栏恢复默认 4∶4。",
+   "steps": "实验复原 → 顶栏复位。",
+   "actual": {
+    "experiment": [
+     4,
+     3,
+     0
+    ],
+    "initial": [
+     4,
+     4,
+     0
+    ]
+   },
+   "traceEnd": 19,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-entry",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "本地 file 路径直接进入目标演示。",
+   "steps": "退出上一页后用全新断网上下文打开独立 HTML。",
+   "actual": {
+    "offline": true,
+    "local": true,
+    "asset": "demos/cell"
+   },
+   "traceEnd": 20,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-mode",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "应显示 阳极·氧化、阴极·还原、微观示意、Zn→Zn²⁺+2e⁻、Cu²⁺+2e⁻→Cu、KCl盐桥、电子从锌极沿导线流向铜极、阴离子移向锌半电池，阳离子移向铜半电池，进度置零。",
+   "steps": "打开或切到原电池，检查半反应式、介质、极性、迁移方向。",
+   "actual": {
+    "title": "双液铜锌原电池 · 化学视界",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\n铜锌原电池\n熔融 NaCl 电解\n微观示意 · 迁移方向\n模型说明\nAZnSO₄ 溶液CuSO₄ 溶液KCl 盐桥Zn（−）Cu（+）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻K⁺↓↓Zn²⁺Cu²⁺\n转移电子　0.00000 mol\n锌极减轻　0.000 g\n铜极增重　0.000 g\n播放\n复原\n已暂停\n控制电路\n断开电路\n移除盐桥\n隐藏迁移方向\n阳极 · 氧化\n\nZn → Zn²⁺ + 2e⁻\n\n阴极 · 还原\n\nCu²⁺ + 2e⁻ → Cu\n\n观察要点\n\n电子从锌极沿导线流向铜极。盐桥中的阴离子移向锌半电池，阳离子移向铜半电池。移除盐桥后观察变化。\n\n选择性必修 1 · 第 14 页\n板书",
+    "missing": [],
+    "progress": 0
+   },
+   "traceEnd": 20,
+   "conclusion": "通过",
+   "image": "V02-battery-mode.jpg"
+  },
+  {
+   "id": "V02-battery-play",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "暂停后进度不变，继续后进度上升。",
+   "steps": "原电池 → 播放 → 暂停 → 继续 → 暂停。",
+   "actual": {
+    "paused": 30,
+    "button": "播放",
+    "later": 30,
+    "resumed": 63
+   },
+   "traceEnd": 24,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-switchCell",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "断开显示持续电流为零，阻止播放和拖动，恢复后可继续。",
+   "steps": "原电池断开外电路再接通。",
+   "actual": {
+    "playDisabled": true,
+    "sliderDisabled": true,
+    "text": "外电路断开，持续电流为零",
+    "enabled": true
+   },
+   "traceEnd": 26,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-bridge",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "断开显示持续电流为零，阻止播放和拖动，恢复后可继续。",
+   "steps": "原电池移除盐桥再放回。",
+   "actual": {
+    "playDisabled": true,
+    "sliderDisabled": true,
+    "text": "盐桥移除，持续电流为零",
+    "enabled": true
+   },
+   "traceEnd": 28,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-mass",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "转移 0.04000 mol 电子，锌减轻 1.308 g，铜增重 1.271 g。",
+   "steps": "原电池，滑块至 100%。",
+   "actual": {
+    "text": "转移电子　0.04000 mol\n锌极减轻　1.308 g\n铜极增重　1.271 g",
+    "status": "本段演示结束"
+   },
+   "traceEnd": 29,
+   "conclusion": "通过",
+   "image": "V02-battery-mass.jpg"
+  },
+  {
+   "id": "V02-battery-sidebar-B3-P14",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。放大、旋转生效。",
+   "steps": "原电池 → 侧栏 → page:2:14 → 放大、旋转、复位（有图时）",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "sidebar",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "beforeZoom": "V02-battery-sidebar-B3-P14-decoded.jpg",
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ],
+    "zoomed": [
+     390.95,
+     -21.767,
+     584.067,
+     825.517
+    ],
+    "rotated": [
+     99.6,
+     -21.783,
+     1166.783,
+     825.517
+    ],
+    "reset": [
+     254.017,
+     87.483,
+     857.933,
+     607
+    ]
+   },
+   "traceEnd": 33,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-sidebar-B3-P14-orientation",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "按“复位”通常含义，页面恢复到初始正向。",
+   "steps": "放大、旋转一次，然后在原书窗口点复位。",
+   "actual": {
+    "ref": "B3-P14",
+    "initial": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ],
+    "after": [
+     254.017,
+     87.483,
+     857.933,
+     607
+    ]
+   },
+   "traceEnd": 33,
+   "conclusion": "失败",
+   "image": "V02-battery-sidebar-B3-P14-orientation.jpg"
+  },
+  {
+   "id": "V02-battery-sidebar-B3-P14-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 34,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-sources",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "链接与所导出文件的原书清单一致。",
+   "steps": "原电池 → 教学参考。",
+   "actual": {
+    "title": "双液铜锌原电池 · 化学视界",
+    "text": "教学参考\n双液铜锌原电池\n\n切换外电路与盐桥，观察电子和离子的运动方向。\n\n微观示意 · 粒子仅标迁移方向，电量与产物按计量关系计算。\n\n关联教材\n选择性必修 1 · 第 14 页\n选择性必修 1 · 第 24 页\n\n数值、模型或推演的适用范围见演示说明。",
+    "links": [
+     "B3-P14",
+     "B3-P24"
+    ]
+   },
+   "traceEnd": 35,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-guide-B3-P14",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。",
+   "steps": "原电池 → 教学参考 → source:B3-P14",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "guide",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 38,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-guide-B3-P14-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 39,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-guide-B3-P24",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。",
+   "steps": "原电池 → 教学参考 → source:B3-P24",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "guide",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 41,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-guide-B3-P24-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 42,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-explain",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "说明时间、数目、尺度和电流效率假设，区分教学示意和操作。",
+   "steps": "原电池 → 模型说明。",
+   "actual": {
+    "text": "电路与物质变化\n\n按每转移 2 mol 电子计，原电池消耗 1 mol 锌并析出 1 mol 铜。熔盐电解生成 2 mol 钠与 1 mol 氯气。以电流效率 100% 为例，假定反应物足量，锌、铜的摩尔质量分别取 65.38、63.55 g/mol。\n\n粒子符号循环标记迁移方向，未按真实数目、时间和尺度绘制。回路断开时忽略瞬态电流。盐桥采用 KCl 举例。图中装置为原理示意，不是实验操作方案。\n\n选择性必修 1 · 第 14 页\n \n选择性必修 1 · 第 24 页"
+   },
+   "traceEnd": 43,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-help-B3-P14",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。",
+   "steps": "原电池 → 模型说明 → page:2:14",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "help",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 46,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-help-B3-P14-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 47,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-help-B3-P24",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。",
+   "steps": "原电池 → 模型说明 → page:2:24",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "help",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 49,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-help-B3-P24-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 50,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-battery-reset",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "进度、电子与产物恢复至零，保持所选电池。",
+   "steps": "原电池 → 实验复原。",
+   "actual": {
+    "progress": 0,
+    "text": "转移电子　0.00000 mol\n锌极减轻　0.000 g\n铜极增重　0.000 g"
+   },
+   "traceEnd": 51,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-mode",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "应显示 阳极·氧化、阴极·还原、微观示意、熔融NaCl、石墨（+）、铁（−）、2Cl⁻→Cl₂↑+2e⁻、2Na⁺+2e⁻→2Na、这里没有水参与，进度置零。",
+   "steps": "打开或切到熔融电解，检查半反应式、介质、极性、迁移方向。",
+   "actual": {
+    "title": "双液铜锌原电池 · 化学视界",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\n铜锌原电池\n熔融 NaCl 电解\n微观示意 · 迁移方向\n模型说明\n+ DC −熔融 NaCl（隔离产物）石墨（+）铁（−）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻Na⁺←→\n转移电子　0.00000 mol\n生成 Cl₂　0.00000 mol\n生成 Na　0.00000 mol\n播放\n复原\n已暂停\n控制电路\n断开电路\n隐藏迁移方向\n阳极 · 氧化\n\n2Cl⁻ → Cl₂↑ + 2e⁻\n\n阴极 · 还原\n\n2Na⁺ + 2e⁻ → 2Na\n\n观察要点\n\n电源正极连接阳极，负极连接阴极。熔盐中只有离子迁移，电子在外电路传递。这里没有水参与。\n\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 25 页",
+    "missing": [],
+    "progress": 0
+   },
+   "traceEnd": 52,
+   "conclusion": "通过",
+   "image": "V02-electrolysis-mode.jpg"
+  },
+  {
+   "id": "V02-electrolysis-play",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "暂停后进度不变，继续后进度上升。",
+   "steps": "熔融电解 → 播放 → 暂停 → 继续 → 暂停。",
+   "actual": {
+    "paused": 35,
+    "button": "播放",
+    "later": 35,
+    "resumed": 52
+   },
+   "traceEnd": 56,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-switchCell",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "断开显示持续电流为零，阻止播放和拖动，恢复后可继续。",
+   "steps": "熔融电解断开外电路再接通。",
+   "actual": {
+    "playDisabled": true,
+    "sliderDisabled": true,
+    "text": "外电路断开，持续电流为零",
+    "enabled": true
+   },
+   "traceEnd": 58,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-mass",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "转移 0.04000 mol 电子，生成氯气 0.02000 mol、钠 0.04000 mol。",
+   "steps": "熔融电解，滑块至 100%。",
+   "actual": {
+    "text": "转移电子　0.04000 mol\n生成 Cl₂　0.02000 mol\n生成 Na　0.04000 mol",
+    "status": "本段演示结束"
+   },
+   "traceEnd": 59,
+   "conclusion": "通过",
+   "image": "V02-electrolysis-mass.jpg"
+  },
+  {
+   "id": "V02-electrolysis-sidebar-B3-P24",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。放大、旋转生效。",
+   "steps": "熔融电解 → 侧栏 → page:2:24 → 放大、旋转、复位（有图时）",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "sidebar",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "beforeZoom": "V02-electrolysis-sidebar-B3-P24-decoded.jpg",
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ],
+    "zoomed": [
+     390.95,
+     -21.767,
+     584.067,
+     825.517
+    ],
+    "rotated": [
+     99.6,
+     -21.783,
+     1166.783,
+     825.517
+    ],
+    "reset": [
+     254.017,
+     87.483,
+     857.933,
+     607
+    ]
+   },
+   "traceEnd": 63,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-sidebar-B3-P24-orientation",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "按“复位”通常含义，页面恢复到初始正向。",
+   "steps": "放大、旋转一次，然后在原书窗口点复位。",
+   "actual": {
+    "ref": "B3-P24",
+    "initial": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ],
+    "after": [
+     254.017,
+     87.483,
+     857.933,
+     607
+    ]
+   },
+   "traceEnd": 63,
+   "conclusion": "失败",
+   "image": "V02-electrolysis-sidebar-B3-P24-orientation.jpg"
+  },
+  {
+   "id": "V02-electrolysis-sidebar-B3-P24-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 64,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-sidebar-B3-P25",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P25 对应 PDF 第 31 页，解码图与原书资源字节相同。放大、旋转生效。",
+   "steps": "熔融电解 → 侧栏 → page:2:25 → 放大、旋转、复位（有图时）",
+   "actual": {
+    "ref": "B3-P25",
+    "via": "sidebar",
+    "caption": "教材定位\n选择性必修 1 · 第 25 页　·　PDF 第 31 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+    "images": 0,
+    "progress": 1000
+   },
+   "traceEnd": 65,
+   "conclusion": "失败",
+   "image": "V02-electrolysis-sidebar-B3-P25.jpg"
+  },
+  {
+   "id": "V02-electrolysis-sidebar-B3-P25-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 66,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-sources",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "链接与所导出文件的原书清单一致。",
+   "steps": "熔融电解 → 教学参考。",
+   "actual": {
+    "title": "双液铜锌原电池 · 化学视界",
+    "text": "教学参考\n双液铜锌原电池\n\n切换外电路与盐桥，观察电子和离子的运动方向。\n\n微观示意 · 粒子仅标迁移方向，电量与产物按计量关系计算。\n\n关联教材\n选择性必修 1 · 第 14 页\n选择性必修 1 · 第 24 页\n\n数值、模型或推演的适用范围见演示说明。",
+    "links": [
+     "B3-P14",
+     "B3-P24"
+    ]
+   },
+   "traceEnd": 67,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-guide-B3-P14",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。",
+   "steps": "熔融电解 → 教学参考 → source:B3-P14",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "guide",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 70,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-guide-B3-P14-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 71,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-guide-B3-P24",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。",
+   "steps": "熔融电解 → 教学参考 → source:B3-P24",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "guide",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 73,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-guide-B3-P24-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 74,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-explain",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "说明时间、数目、尺度和电流效率假设，区分教学示意和操作。",
+   "steps": "熔融电解 → 模型说明。",
+   "actual": {
+    "text": "电路与物质变化\n\n按每转移 2 mol 电子计，原电池消耗 1 mol 锌并析出 1 mol 铜。熔盐电解生成 2 mol 钠与 1 mol 氯气。以电流效率 100% 为例，假定反应物足量，锌、铜的摩尔质量分别取 65.38、63.55 g/mol。\n\n粒子符号循环标记迁移方向，未按真实数目、时间和尺度绘制。回路断开时忽略瞬态电流。盐桥采用 KCl 举例。图中装置为原理示意，不是实验操作方案。\n\n选择性必修 1 · 第 14 页\n \n选择性必修 1 · 第 24 页"
+   },
+   "traceEnd": 75,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-help-B3-P14",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。",
+   "steps": "熔融电解 → 模型说明 → page:2:14",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "help",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 78,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-help-B3-P14-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 79,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-help-B3-P24",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。",
+   "steps": "熔融电解 → 模型说明 → page:2:24",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "help",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 81,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-help-B3-P24-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 82,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-electrolysis-reset",
+   "severity": "P0",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell/electrolysis",
+   "expected": "进度、电子与产物恢复至零，保持所选电池。",
+   "steps": "熔融电解 → 实验复原。",
+   "actual": {
+    "progress": 0,
+    "text": "转移电子　0.00000 mol\n生成 Cl₂　0.00000 mol\n生成 Na　0.00000 mol"
+   },
+   "traceEnd": 83,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-returned-sidebar-B3-P14",
+   "severity": "P2",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。",
+   "steps": "原电池 → 侧栏 → page:2:14",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "sidebar",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 0,
+    "beforeZoom": "V02-returned-sidebar-B3-P14-decoded.jpg",
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 85,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-returned-sidebar-B3-P14-return",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 0,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 86,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V02-initial",
+   "severity": "P1",
+   "file": "V02.html",
+   "entry": "demos/cell",
+   "mode": "demos/cell",
+   "expected": "返回初始文件的装置和起始步骤，仍在同一文件。",
+   "steps": "再切换到另一装置，点顶栏复位。",
+   "actual": {
+    "mode": "demos/cell",
+    "progress": 0,
+    "sameFile": true
+   },
+   "traceEnd": 88,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-entry",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "本地 file 路径直接进入目标演示。",
+   "steps": "退出上一页后用全新断网上下文打开独立 HTML。",
+   "actual": {
+    "offline": true,
+    "local": true,
+    "asset": "demos/cell/electrolysis"
+   },
+   "traceEnd": 89,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-mode",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "应显示 阳极·氧化、阴极·还原、微观示意、熔融NaCl、石墨（+）、铁（−）、2Cl⁻→Cl₂↑+2e⁻、2Na⁺+2e⁻→2Na、这里没有水参与，进度置零。",
+   "steps": "打开或切到熔融电解，检查半反应式、介质、极性、迁移方向。",
+   "actual": {
+    "title": "电解熔融氯化钠 · 化学视界",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\n铜锌原电池\n熔融 NaCl 电解\n微观示意 · 迁移方向\n模型说明\n+ DC −熔融 NaCl（隔离产物）石墨（+）铁（−）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻Na⁺←→\n转移电子　0.00000 mol\n生成 Cl₂　0.00000 mol\n生成 Na　0.00000 mol\n播放\n复原\n已暂停\n控制电路\n断开电路\n隐藏迁移方向\n阳极 · 氧化\n\n2Cl⁻ → Cl₂↑ + 2e⁻\n\n阴极 · 还原\n\n2Na⁺ + 2e⁻ → 2Na\n\n观察要点\n\n电源正极连接阳极，负极连接阴极。熔盐中只有离子迁移，电子在外电路传递。这里没有水参与。\n\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 25 页",
+    "missing": [],
+    "progress": 0
+   },
+   "traceEnd": 89,
+   "conclusion": "通过",
+   "image": "V03-electrolysis-mode.jpg"
+  },
+  {
+   "id": "V03-electrolysis-play",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "暂停后进度不变，继续后进度上升。",
+   "steps": "熔融电解 → 播放 → 暂停 → 继续 → 暂停。",
+   "actual": {
+    "paused": 24,
+    "button": "播放",
+    "later": 24,
+    "resumed": 45
+   },
+   "traceEnd": 93,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-switchCell",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "断开显示持续电流为零，阻止播放和拖动，恢复后可继续。",
+   "steps": "熔融电解断开外电路再接通。",
+   "actual": {
+    "playDisabled": true,
+    "sliderDisabled": true,
+    "text": "外电路断开，持续电流为零",
+    "enabled": true
+   },
+   "traceEnd": 95,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-mass",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "转移 0.04000 mol 电子，生成氯气 0.02000 mol、钠 0.04000 mol。",
+   "steps": "熔融电解，滑块至 100%。",
+   "actual": {
+    "text": "转移电子　0.04000 mol\n生成 Cl₂　0.02000 mol\n生成 Na　0.04000 mol",
+    "status": "本段演示结束"
+   },
+   "traceEnd": 96,
+   "conclusion": "通过",
+   "image": "V03-electrolysis-mass.jpg"
+  },
+  {
+   "id": "V03-electrolysis-sidebar-B3-P24",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。放大、旋转生效。",
+   "steps": "熔融电解 → 侧栏 → page:2:24 → 放大、旋转、复位（有图时）",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "sidebar",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "beforeZoom": "V03-electrolysis-sidebar-B3-P24-decoded.jpg",
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ],
+    "zoomed": [
+     390.95,
+     -21.767,
+     584.067,
+     825.517
+    ],
+    "rotated": [
+     99.6,
+     -21.783,
+     1166.783,
+     825.517
+    ],
+    "reset": [
+     254.017,
+     87.483,
+     857.933,
+     607
+    ]
+   },
+   "traceEnd": 100,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-sidebar-B3-P24-orientation",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "按“复位”通常含义，页面恢复到初始正向。",
+   "steps": "放大、旋转一次，然后在原书窗口点复位。",
+   "actual": {
+    "ref": "B3-P24",
+    "initial": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ],
+    "after": [
+     254.017,
+     87.483,
+     857.933,
+     607
+    ]
+   },
+   "traceEnd": 100,
+   "conclusion": "失败",
+   "image": "V03-electrolysis-sidebar-B3-P24-orientation.jpg"
+  },
+  {
+   "id": "V03-electrolysis-sidebar-B3-P24-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 101,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-sidebar-B3-P25",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P25 对应 PDF 第 31 页，解码图与原书资源字节相同。放大、旋转生效。",
+   "steps": "熔融电解 → 侧栏 → page:2:25 → 放大、旋转、复位（有图时）",
+   "actual": {
+    "ref": "B3-P25",
+    "via": "sidebar",
+    "caption": "教材定位\n选择性必修 1 · 第 25 页　·　PDF 第 31 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+    "images": 0,
+    "progress": 1000
+   },
+   "traceEnd": 102,
+   "conclusion": "失败",
+   "image": "V03-electrolysis-sidebar-B3-P25.jpg"
+  },
+  {
+   "id": "V03-electrolysis-sidebar-B3-P25-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 103,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-sources",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "链接与所导出文件的原书清单一致。",
+   "steps": "熔融电解 → 教学参考。",
+   "actual": {
+    "title": "电解熔融氯化钠 · 化学视界",
+    "text": "教学参考\n电解熔融氯化钠\n\n区分导线和熔融电解质中的载流粒子，观察阴极和阳极产物。\n\n微观示意 · 粒子仅标迁移方向，电量与产物按计量关系计算。\n\n关联教材\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 14 页\n\n数值、模型或推演的适用范围见演示说明。",
+    "links": [
+     "B3-P24",
+     "B3-P14"
+    ]
+   },
+   "traceEnd": 104,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-guide-B3-P24",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。",
+   "steps": "熔融电解 → 教学参考 → source:B3-P24",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "guide",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 107,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-guide-B3-P24-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 108,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-guide-B3-P14",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。",
+   "steps": "熔融电解 → 教学参考 → source:B3-P14",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "guide",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 110,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-guide-B3-P14-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 111,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-explain",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "说明时间、数目、尺度和电流效率假设，区分教学示意和操作。",
+   "steps": "熔融电解 → 模型说明。",
+   "actual": {
+    "text": "电路与物质变化\n\n按每转移 2 mol 电子计，原电池消耗 1 mol 锌并析出 1 mol 铜。熔盐电解生成 2 mol 钠与 1 mol 氯气。以电流效率 100% 为例，假定反应物足量，锌、铜的摩尔质量分别取 65.38、63.55 g/mol。\n\n粒子符号循环标记迁移方向，未按真实数目、时间和尺度绘制。回路断开时忽略瞬态电流。盐桥采用 KCl 举例。图中装置为原理示意，不是实验操作方案。\n\n选择性必修 1 · 第 14 页\n \n选择性必修 1 · 第 24 页"
+   },
+   "traceEnd": 112,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-help-B3-P14",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。",
+   "steps": "熔融电解 → 模型说明 → page:2:14",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "help",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 115,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-help-B3-P14-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 116,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-help-B3-P24",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。",
+   "steps": "熔融电解 → 模型说明 → page:2:24",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "help",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 118,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-help-B3-P24-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 119,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-electrolysis-reset",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "进度、电子与产物恢复至零，保持所选电池。",
+   "steps": "熔融电解 → 实验复原。",
+   "actual": {
+    "progress": 0,
+    "text": "转移电子　0.00000 mol\n生成 Cl₂　0.00000 mol\n生成 Na　0.00000 mol"
+   },
+   "traceEnd": 120,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-mode",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "应显示 阳极·氧化、阴极·还原、微观示意、Zn→Zn²⁺+2e⁻、Cu²⁺+2e⁻→Cu、KCl盐桥、电子从锌极沿导线流向铜极、阴离子移向锌半电池，阳离子移向铜半电池，进度置零。",
+   "steps": "打开或切到原电池，检查半反应式、介质、极性、迁移方向。",
+   "actual": {
+    "title": "电解熔融氯化钠 · 化学视界",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\n铜锌原电池\n熔融 NaCl 电解\n微观示意 · 迁移方向\n模型说明\nAZnSO₄ 溶液CuSO₄ 溶液KCl 盐桥Zn（−）Cu（+）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻K⁺↓↓Zn²⁺Cu²⁺\n转移电子　0.00000 mol\n锌极减轻　0.000 g\n铜极增重　0.000 g\n播放\n复原\n已暂停\n控制电路\n断开电路\n移除盐桥\n隐藏迁移方向\n阳极 · 氧化\n\nZn → Zn²⁺ + 2e⁻\n\n阴极 · 还原\n\nCu²⁺ + 2e⁻ → Cu\n\n观察要点\n\n电子从锌极沿导线流向铜极。盐桥中的阴离子移向锌半电池，阳离子移向铜半电池。移除盐桥后观察变化。\n\n选择性必修 1 · 第 14 页\n板书",
+    "missing": [],
+    "progress": 0
+   },
+   "traceEnd": 121,
+   "conclusion": "通过",
+   "image": "V03-battery-mode.jpg"
+  },
+  {
+   "id": "V03-battery-play",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "暂停后进度不变，继续后进度上升。",
+   "steps": "原电池 → 播放 → 暂停 → 继续 → 暂停。",
+   "actual": {
+    "paused": 17,
+    "button": "播放",
+    "later": 17,
+    "resumed": 39
+   },
+   "traceEnd": 125,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-switchCell",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "断开显示持续电流为零，阻止播放和拖动，恢复后可继续。",
+   "steps": "原电池断开外电路再接通。",
+   "actual": {
+    "playDisabled": true,
+    "sliderDisabled": true,
+    "text": "外电路断开，持续电流为零",
+    "enabled": true
+   },
+   "traceEnd": 127,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-bridge",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "断开显示持续电流为零，阻止播放和拖动，恢复后可继续。",
+   "steps": "原电池移除盐桥再放回。",
+   "actual": {
+    "playDisabled": true,
+    "sliderDisabled": true,
+    "text": "盐桥移除，持续电流为零",
+    "enabled": true
+   },
+   "traceEnd": 129,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-mass",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "转移 0.04000 mol 电子，锌减轻 1.308 g，铜增重 1.271 g。",
+   "steps": "原电池，滑块至 100%。",
+   "actual": {
+    "text": "转移电子　0.04000 mol\n锌极减轻　1.308 g\n铜极增重　1.271 g",
+    "status": "本段演示结束"
+   },
+   "traceEnd": 130,
+   "conclusion": "通过",
+   "image": "V03-battery-mass.jpg"
+  },
+  {
+   "id": "V03-battery-sidebar-B3-P14",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。放大、旋转生效。",
+   "steps": "原电池 → 侧栏 → page:2:14 → 放大、旋转、复位（有图时）",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "sidebar",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "beforeZoom": "V03-battery-sidebar-B3-P14-decoded.jpg",
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ],
+    "zoomed": [
+     390.95,
+     -21.767,
+     584.067,
+     825.517
+    ],
+    "rotated": [
+     99.6,
+     -21.783,
+     1166.783,
+     825.517
+    ],
+    "reset": [
+     254.017,
+     87.483,
+     857.933,
+     607
+    ]
+   },
+   "traceEnd": 134,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-sidebar-B3-P14-orientation",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "按“复位”通常含义，页面恢复到初始正向。",
+   "steps": "放大、旋转一次，然后在原书窗口点复位。",
+   "actual": {
+    "ref": "B3-P14",
+    "initial": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ],
+    "after": [
+     254.017,
+     87.483,
+     857.933,
+     607
+    ]
+   },
+   "traceEnd": 134,
+   "conclusion": "失败",
+   "image": "V03-battery-sidebar-B3-P14-orientation.jpg"
+  },
+  {
+   "id": "V03-battery-sidebar-B3-P14-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 135,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-sources",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "链接与所导出文件的原书清单一致。",
+   "steps": "原电池 → 教学参考。",
+   "actual": {
+    "title": "电解熔融氯化钠 · 化学视界",
+    "text": "教学参考\n电解熔融氯化钠\n\n区分导线和熔融电解质中的载流粒子，观察阴极和阳极产物。\n\n微观示意 · 粒子仅标迁移方向，电量与产物按计量关系计算。\n\n关联教材\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 14 页\n\n数值、模型或推演的适用范围见演示说明。",
+    "links": [
+     "B3-P24",
+     "B3-P14"
+    ]
+   },
+   "traceEnd": 136,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-guide-B3-P24",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。",
+   "steps": "原电池 → 教学参考 → source:B3-P24",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "guide",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 139,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-guide-B3-P24-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 140,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-guide-B3-P14",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。",
+   "steps": "原电池 → 教学参考 → source:B3-P14",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "guide",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 142,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-guide-B3-P14-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 143,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-explain",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "说明时间、数目、尺度和电流效率假设，区分教学示意和操作。",
+   "steps": "原电池 → 模型说明。",
+   "actual": {
+    "text": "电路与物质变化\n\n按每转移 2 mol 电子计，原电池消耗 1 mol 锌并析出 1 mol 铜。熔盐电解生成 2 mol 钠与 1 mol 氯气。以电流效率 100% 为例，假定反应物足量，锌、铜的摩尔质量分别取 65.38、63.55 g/mol。\n\n粒子符号循环标记迁移方向，未按真实数目、时间和尺度绘制。回路断开时忽略瞬态电流。盐桥采用 KCl 举例。图中装置为原理示意，不是实验操作方案。\n\n选择性必修 1 · 第 14 页\n \n选择性必修 1 · 第 24 页"
+   },
+   "traceEnd": 144,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-help-B3-P14",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "B3-P14 对应 PDF 第 20 页，解码图与原书资源字节相同。",
+   "steps": "原电池 → 模型说明 → page:2:14",
+   "actual": {
+    "ref": "B3-P14",
+    "via": "help",
+    "caption": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 147,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-help-B3-P14-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 148,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-help-B3-P24",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。",
+   "steps": "原电池 → 模型说明 → page:2:24",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "help",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 1000,
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 150,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-help-B3-P24-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 1000,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 151,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-battery-reset",
+   "severity": "P0",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell",
+   "expected": "进度、电子与产物恢复至零，保持所选电池。",
+   "steps": "原电池 → 实验复原。",
+   "actual": {
+    "progress": 0,
+    "text": "转移电子　0.00000 mol\n锌极减轻　0.000 g\n铜极增重　0.000 g"
+   },
+   "traceEnd": 152,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-returned-sidebar-B3-P24",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P24 对应 PDF 第 30 页，解码图与原书资源字节相同。",
+   "steps": "熔融电解 → 侧栏 → page:2:24",
+   "actual": {
+    "ref": "B3-P24",
+    "via": "sidebar",
+    "caption": "选择性必修 1 · 第 24 页　·　PDF 第 30 页\n复位\n旋转",
+    "images": 1,
+    "progress": 0,
+    "beforeZoom": "V03-returned-sidebar-B3-P24-decoded.jpg",
+    "format": "data:image/webp;base64",
+    "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "decoded": [
+     1449,
+     2048
+    ],
+    "box": [
+     468.25,
+     87.483,
+     429.467,
+     607
+    ]
+   },
+   "traceEnd": 154,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-returned-sidebar-B3-P24-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 0,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 155,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-returned-sidebar-B3-P25",
+   "severity": "P2",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "B3-P25 对应 PDF 第 31 页，解码图与原书资源字节相同。",
+   "steps": "熔融电解 → 侧栏 → page:2:25",
+   "actual": {
+    "ref": "B3-P25",
+    "via": "sidebar",
+    "caption": "教材定位\n选择性必修 1 · 第 25 页　·　PDF 第 31 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+    "images": 0,
+    "progress": 0
+   },
+   "traceEnd": 156,
+   "conclusion": "失败",
+   "image": "V03-returned-sidebar-B3-P25.jpg"
+  },
+  {
+   "id": "V03-returned-sidebar-B3-P25-return",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "不跳页、不换装置、不改进度。",
+   "steps": "关闭原页，继续当前演示。",
+   "actual": {
+    "noModal": true,
+    "progress": 0,
+    "sameMode": true,
+    "sameFile": true
+   },
+   "traceEnd": 157,
+   "conclusion": "通过"
+  },
+  {
+   "id": "V03-initial",
+   "severity": "P1",
+   "file": "V03.html",
+   "entry": "demos/cell/electrolysis",
+   "mode": "demos/cell/electrolysis",
+   "expected": "返回初始文件的装置和起始步骤，仍在同一文件。",
+   "steps": "再切换到另一装置，点顶栏复位。",
+   "actual": {
+    "mode": "demos/cell/electrolysis",
+    "progress": 0,
+    "sameFile": true
+   },
+   "traceEnd": 159,
+   "conclusion": "通过"
+  }
+ ],
+ "options": {
+  "offline": true,
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "has_touch": true,
+  "locale": "zh-CN"
+ },
+ "browser": "Firefox 153.0",
+ "finished": "2026-12-27T08:52:55.246654+00:00",
+ "counts": {
+  "通过": 89,
+  "失败": 9
+ }
+}

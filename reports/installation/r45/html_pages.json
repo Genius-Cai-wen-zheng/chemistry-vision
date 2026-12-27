@@ -1,0 +1,162 @@
+{
+  "manifest": "df934a09d14b40f64604d77e9913c5d0da6258a94c3233122be15480d64c3676",
+  "browser": "156.0.8078.79",
+  "offlineInMemory": true,
+  "externalRequests": 0,
+  "pageErrors": 0,
+  "referenceImages": [
+    {
+      "source": "B1-P58",
+      "paper": 58,
+      "pdf": 64,
+      "pixels": [
+        1449,
+        2048
+      ],
+      "sha256": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+      "correlationWithOriginalPdf": 0.98751
+    },
+    {
+      "source": "B1-P61",
+      "paper": 61,
+      "pdf": 67,
+      "pixels": [
+        1449,
+        2048
+      ],
+      "sha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+      "correlationWithOriginalPdf": 0.99176
+    },
+    {
+      "source": "B3-P14",
+      "paper": 14,
+      "pdf": 20,
+      "pixels": [
+        1449,
+        2048
+      ],
+      "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+      "correlationWithOriginalPdf": 0.98208
+    },
+    {
+      "source": "B3-P24",
+      "paper": 24,
+      "pdf": 30,
+      "pixels": [
+        1449,
+        2048
+      ],
+      "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+      "correlationWithOriginalPdf": 0.98441
+    },
+    {
+      "source": "B3-P25",
+      "paper": 25,
+      "pdf": 31,
+      "pixels": [
+        1449,
+        2048
+      ],
+      "sha256": "9f16cd8b38004d2fe95426a2cf9eff7d70eaa55ae311e44c9203db94124a9b02",
+      "correlationWithOriginalPdf": 0.99137
+    }
+  ],
+  "exports": [
+    {
+      "visual": "demos/ions",
+      "primary": "B1-P61",
+      "additional": [
+        "B1-P58"
+      ],
+      "htmlSha256": "73746ce334b24068e33c5529ad92e34e050bf0e1797238fd69e5d659886b8d37",
+      "embeddedPages": 2,
+      "standaloneStates": 5,
+      "opened": [
+        {
+          "source": "B1-P61",
+          "title": "必修一 · 第 61 页　·　PDF 第 67 页",
+          "imageDecoded": true,
+          "exactImageMatch": true,
+          "zoom": true
+        },
+        {
+          "source": "B1-P58",
+          "title": "必修一 · 第 58 页　·　PDF 第 64 页",
+          "imageDecoded": true,
+          "exactImageMatch": true,
+          "zoom": true
+        }
+      ]
+    },
+    {
+      "visual": "demos/cell",
+      "primary": "B3-P14",
+      "additional": [
+        "B3-P24",
+        "B3-P25"
+      ],
+      "htmlSha256": "2e70ddddb3c7bb9f6f64604ee48d6add9f51ae94d7c8ade5688f202e0c8351e6",
+      "embeddedPages": 3,
+      "standaloneStates": 5,
+      "opened": [
+        {
+          "source": "B3-P14",
+          "title": "选择性必修 1 · 第 14 页　·　PDF 第 20 页",
+          "imageDecoded": true,
+          "exactImageMatch": true,
+          "zoom": true
+        },
+        {
+          "source": "B3-P24",
+          "title": "选择性必修 1 · 第 24 页　·　PDF 第 30 页",
+          "imageDecoded": true,
+          "exactImageMatch": true,
+          "zoom": true
+        },
+        {
+          "source": "B3-P25",
+          "title": "选择性必修 1 · 第 25 页　·　PDF 第 31 页",
+          "imageDecoded": true,
+          "exactImageMatch": true,
+          "zoom": true
+        }
+      ]
+    },
+    {
+      "visual": "demos/cell/electrolysis",
+      "primary": "B3-P24",
+      "additional": [
+        "B3-P14",
+        "B3-P25"
+      ],
+      "htmlSha256": "adb7422a94870ccc1c14d06a2b5cfa8544bd85fd64a0329dbc28bafdf5e52555",
+      "embeddedPages": 3,
+      "standaloneStates": 5,
+      "opened": [
+        {
+          "source": "B3-P24",
+          "title": "选择性必修 1 · 第 24 页　·　PDF 第 30 页",
+          "imageDecoded": true,
+          "exactImageMatch": true,
+          "zoom": true
+        },
+        {
+          "source": "B3-P14",
+          "title": "选择性必修 1 · 第 14 页　·　PDF 第 20 页",
+          "imageDecoded": true,
+          "exactImageMatch": true,
+          "zoom": true
+        },
+        {
+          "source": "B3-P25",
+          "title": "选择性必修 1 · 第 25 页　·　PDF 第 31 页",
+          "imageDecoded": true,
+          "exactImageMatch": true,
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "imagesOpened": 8,
+  "ok": true
+}

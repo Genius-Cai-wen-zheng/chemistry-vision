@@ -1,0 +1,1029 @@
+{
+ "original": "463ad63e5c6fec2f324e4e914928f0cf72f3976112b4dcf35e4c8b914f238328",
+ "script": "b6097a855a7391128785b29137780ed649a249503791ea7d4755f5cff559f40e",
+ "python": "3.12.14",
+ "versions": {
+  "trimesh": "5.2.6",
+  "numpy": "2.3.5",
+  "embreex": "4.4.0.post1"
+ },
+ "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+ "size": 960,
+ "offsets": [
+  -2,
+  -1,
+  0,
+  1,
+  2
+ ],
+ "frameBase": 0,
+ "assets": [
+  {
+   "id": "lab/mol/HCHO",
+   "glb": "f34e8a9e8e7a8dfce6807e8f3240414eef1b051cc3825f19280cdf326d9e687f",
+   "mp4": "0778fad8d163db1e30e0c54090bc1a87f9aca07472937f9359a93d9e7b461a99",
+   "rays": 6451200,
+   "measurements": [
+    {
+     "frame": 188,
+     "angles": [
+      186,
+      187,
+      188,
+      189,
+      190
+     ],
+     "originalAlternative": 187,
+     "original": 0.978201,
+     "centered": 0.97820117,
+     "centerChange": 1.7e-07,
+     "full": [
+      0.97395226,
+      0.97894726,
+      0.97942082,
+      0.97434525,
+      0.9678264
+     ],
+     "nativeNominalMaximum": true,
+     "nativeGap": 0.0,
+     "gridNominalMaxima": 18,
+     "gridBeatsOriginalAlternative": 18,
+     "centeredGap": 0.00074168
+    },
+    {
+     "frame": 190,
+     "angles": [
+      188,
+      189,
+      190,
+      191,
+      0
+     ],
+     "originalAlternative": 189,
+     "original": 0.978636,
+     "centered": 0.97863613,
+     "centerChange": 1.3e-07,
+     "full": [
+      0.97470068,
+      0.97847397,
+      0.97928317,
+      0.97532125,
+      0.96997337
+     ],
+     "nativeNominalMaximum": true,
+     "nativeGap": 0.0,
+     "gridNominalMaxima": 23,
+     "gridBeatsOriginalAlternative": 23,
+     "centeredGap": 0.00032744
+    }
+   ],
+   "nominalAtNative": 2
+  },
+  {
+   "id": "lab/mol/H2",
+   "glb": "c06a0fdc860a1e6ecdfed7ed38b4a997c7bcbe35bfe05651235e0f72af16e3fd",
+   "mp4": "c1504db9fae430a5ca2696f25ed66a25a6928827018664842632764fae5fbf61",
+   "rays": 12902400,
+   "measurements": [
+    {
+     "frame": 0,
+     "angles": [
+      190,
+      191,
+      0,
+      1,
+      2
+     ],
+     "originalAlternative": 191,
+     "original": 0.921565,
+     "centered": 0.9215654,
+     "centerChange": 4e-07,
+     "full": [
+      0.91928538,
+      0.92206477,
+      0.92226422,
+      0.91798011,
+      0.91302355
+     ],
+     "nativeNominalMaximum": true,
+     "nativeGap": 0.0,
+     "gridNominalMaxima": 19,
+     "gridBeatsOriginalAlternative": 19,
+     "centeredGap": 0.00017755
+    },
+    {
+     "frame": 4,
+     "angles": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "originalAlternative": 3,
+     "original": 0.927661,
+     "centered": 0.92766097,
+     "centerChange": -3e-08,
+     "full": [
+      0.92542432,
+      0.92804461,
+      0.92815287,
+      0.92425166,
+      0.91970428
+     ],
+     "nativeNominalMaximum": true,
+     "nativeGap": 0.0,
+     "gridNominalMaxima": 16,
+     "gridBeatsOriginalAlternative": 16,
+     "centeredGap": 7.872e-05
+    },
+    {
+     "frame": 97,
+     "angles": [
+      95,
+      96,
+      97,
+      98,
+      99
+     ],
+     "originalAlternative": 96,
+     "original": 0.920218,
+     "centered": 0.92021774,
+     "centerChange": -2.6e-07,
+     "full": [
+      0.91742958,
+      0.9203539,
+      0.92055336,
+      0.91656399,
+      0.91167217
+     ],
+     "nativeNominalMaximum": true,
+     "nativeGap": 0.0,
+     "gridNominalMaxima": 14,
+     "gridBeatsOriginalAlternative": 14,
+     "centeredGap": 2.429e-05
+    }
+   ],
+   "nominalAtNative": 3
+  },
+  {
+   "id": "lab/mol/HCl",
+   "glb": "5d1f6484f22a3716834558db036360637d57089b0a46b8a6b48445abc27bfd7e",
+   "mp4": "99061aa11ae8875167a090c8b599cdec602267caffe3c7191273c97908e0d1e2",
+   "rays": 9216000,
+   "measurements": [
+    {
+     "frame": 96,
+     "angles": [
+      94,
+      95,
+      96,
+      97,
+      98
+     ],
+     "originalAlternative": 95,
+     "original": 0.978409,
+     "centered": 0.97840893,
+     "centerChange": -7e-08,
+     "full": [
+      0.9751565,
+      0.97891619,
+      0.97874536,
+      0.97325489,
+      0.96746191
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00017082,
+     "gridNominalMaxima": 8,
+     "gridBeatsOriginalAlternative": 8,
+     "centeredGap": 0.00040371
+    },
+    {
+     "frame": 97,
+     "angles": [
+      95,
+      96,
+      97,
+      98,
+      99
+     ],
+     "originalAlternative": 96,
+     "original": 0.978921,
+     "centered": 0.97892135,
+     "centerChange": 3.5e-07,
+     "full": [
+      0.9753728,
+      0.97936495,
+      0.97906138,
+      0.97375753,
+      0.96777473
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00030356,
+     "gridNominalMaxima": 9,
+     "gridBeatsOriginalAlternative": 9,
+     "centeredGap": 0.00061717
+    },
+    {
+     "frame": 98,
+     "angles": [
+      96,
+      97,
+      98,
+      99,
+      100
+     ],
+     "originalAlternative": 97,
+     "original": 0.979127,
+     "centered": 0.97912713,
+     "centerChange": 1.3e-07,
+     "full": [
+      0.97635285,
+      0.98021553,
+      0.97974539,
+      0.97422412,
+      0.96814274
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00047014,
+     "gridNominalMaxima": 5,
+     "gridBeatsOriginalAlternative": 5,
+     "centeredGap": 0.00099374
+    },
+    {
+     "frame": 99,
+     "angles": [
+      97,
+      98,
+      99,
+      100,
+      101
+     ],
+     "originalAlternative": 98,
+     "original": 0.980742,
+     "centered": 0.98074248,
+     "centerChange": 4.8e-07,
+     "full": [
+      0.97690768,
+      0.98072107,
+      0.98051368,
+      0.97493784,
+      0.96934927
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00020739,
+     "gridNominalMaxima": 10,
+     "gridBeatsOriginalAlternative": 10,
+     "centeredGap": 3.659e-05
+    },
+    {
+     "frame": 100,
+     "angles": [
+      98,
+      99,
+      100,
+      101,
+      102
+     ],
+     "originalAlternative": 99,
+     "original": 0.981021,
+     "centered": 0.98102104,
+     "centerChange": 4e-08,
+     "full": [
+      0.97733033,
+      0.98135644,
+      0.98060188,
+      0.97550656,
+      0.97038607
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00075456,
+     "gridNominalMaxima": 1,
+     "gridBeatsOriginalAlternative": 1,
+     "centeredGap": 0.00011934
+    },
+    {
+     "frame": 101,
+     "angles": [
+      99,
+      100,
+      101,
+      102,
+      103
+     ],
+     "originalAlternative": 100,
+     "original": 0.981029,
+     "centered": 0.98102901,
+     "centerChange": 1e-08,
+     "full": [
+      0.97729926,
+      0.98095982,
+      0.98064951,
+      0.97593603,
+      0.97085547
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00031031,
+     "gridNominalMaxima": 6,
+     "gridBeatsOriginalAlternative": 6,
+     "centeredGap": 3.634e-05
+    }
+   ],
+   "nominalAtNative": 0
+  },
+  {
+   "id": "lab/mol/HF",
+   "glb": "e074e12443f8e169fc46c42b30c53879f2cf7ceaccd9d3c130da360756a12187",
+   "mp4": "1fb18424a514db4ba89140613d77b86bf57656c50c3ba91c67eb4a7511aafa80",
+   "rays": 9216000,
+   "measurements": [
+    {
+     "frame": 96,
+     "angles": [
+      94,
+      95,
+      96,
+      97,
+      98
+     ],
+     "originalAlternative": 95,
+     "original": 0.970802,
+     "centered": 0.97080204,
+     "centerChange": 4e-08,
+     "full": [
+      0.96821444,
+      0.97135349,
+      0.97108838,
+      0.96570545,
+      0.96011468
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.0002651,
+     "gridNominalMaxima": 9,
+     "gridBeatsOriginalAlternative": 9,
+     "centeredGap": 0.0004432
+    },
+    {
+     "frame": 97,
+     "angles": [
+      95,
+      96,
+      97,
+      98,
+      99
+     ],
+     "originalAlternative": 96,
+     "original": 0.97095,
+     "centered": 0.97095033,
+     "centerChange": 3.3e-07,
+     "full": [
+      0.96847392,
+      0.9717837,
+      0.97127237,
+      0.96620595,
+      0.96061159
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00051133,
+     "gridNominalMaxima": 4,
+     "gridBeatsOriginalAlternative": 4,
+     "centeredGap": 0.00050594
+    },
+    {
+     "frame": 98,
+     "angles": [
+      96,
+      97,
+      98,
+      99,
+      100
+     ],
+     "originalAlternative": 97,
+     "original": 0.971671,
+     "centered": 0.97167122,
+     "centerChange": 2.2e-07,
+     "full": [
+      0.96957004,
+      0.97284108,
+      0.97228109,
+      0.96734936,
+      0.96147623
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00055999,
+     "gridNominalMaxima": 4,
+     "gridBeatsOriginalAlternative": 4,
+     "centeredGap": 0.00105606
+    },
+    {
+     "frame": 100,
+     "angles": [
+      98,
+      99,
+      100,
+      101,
+      102
+     ],
+     "originalAlternative": 99,
+     "original": 0.972792,
+     "centered": 0.97279201,
+     "centerChange": 1e-08,
+     "full": [
+      0.97004757,
+      0.97331679,
+      0.97274488,
+      0.96788796,
+      0.96294235
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00057191,
+     "gridNominalMaxima": 3,
+     "gridBeatsOriginalAlternative": 3,
+     "centeredGap": 0.00105863
+    },
+    {
+     "frame": 101,
+     "angles": [
+      99,
+      100,
+      101,
+      102,
+      103
+     ],
+     "originalAlternative": 100,
+     "original": 0.972597,
+     "centered": 0.97259689,
+     "centerChange": -1.1e-07,
+     "full": [
+      0.96991712,
+      0.97299921,
+      0.97259083,
+      0.96828936,
+      0.96345827
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00040838,
+     "gridNominalMaxima": 6,
+     "gridBeatsOriginalAlternative": 6,
+     "centeredGap": 0.00015864
+    }
+   ],
+   "nominalAtNative": 0
+  },
+  {
+   "id": "lab/mol/HBr",
+   "glb": "7d9cf58ed6c338ae496543f018d574687dd79329ae2803c1947eeabe10a2c77a",
+   "mp4": "a839ee9f92d10170dc347b62eb4a467cb74d8db4a2ac81ef12d5133e2e332490",
+   "rays": 10137600,
+   "measurements": [
+    {
+     "frame": 183,
+     "angles": [
+      181,
+      182,
+      183,
+      184,
+      185
+     ],
+     "originalAlternative": 182,
+     "original": 0.982214,
+     "centered": 0.98221449,
+     "centerChange": 4.9e-07,
+     "full": [
+      0.97820224,
+      0.9822546,
+      0.9817112,
+      0.97600053,
+      0.97015457
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00054341,
+     "gridNominalMaxima": 4,
+     "gridBeatsOriginalAlternative": 4,
+     "centeredGap": 4.297e-05
+    },
+    {
+     "frame": 184,
+     "angles": [
+      182,
+      183,
+      184,
+      185,
+      186
+     ],
+     "originalAlternative": 183,
+     "original": 0.982976,
+     "centered": 0.98297614,
+     "centerChange": 1.4e-07,
+     "full": [
+      0.97980201,
+      0.9838921,
+      0.98305054,
+      0.97759883,
+      0.97160479
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00084156,
+     "gridNominalMaxima": 0,
+     "gridBeatsOriginalAlternative": 0,
+     "centeredGap": 0.00080929
+    },
+    {
+     "frame": 185,
+     "angles": [
+      183,
+      184,
+      185,
+      186,
+      187
+     ],
+     "originalAlternative": 184,
+     "original": 0.983576,
+     "centered": 0.9835765,
+     "centerChange": 5e-07,
+     "full": [
+      0.98018815,
+      0.9843859,
+      0.98356483,
+      0.97797087,
+      0.97219428
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00082107,
+     "gridNominalMaxima": 0,
+     "gridBeatsOriginalAlternative": 0,
+     "centeredGap": 0.00080207
+    },
+    {
+     "frame": 186,
+     "angles": [
+      184,
+      185,
+      186,
+      187,
+      188
+     ],
+     "originalAlternative": 185,
+     "original": 0.983433,
+     "centered": 0.98343304,
+     "centerChange": 4e-08,
+     "full": [
+      0.98028406,
+      0.98417544,
+      0.98334182,
+      0.97805062,
+      0.97253599
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00083363,
+     "gridNominalMaxima": 1,
+     "gridBeatsOriginalAlternative": 1,
+     "centeredGap": 0.00057002
+    },
+    {
+     "frame": 187,
+     "angles": [
+      185,
+      186,
+      187,
+      188,
+      189
+     ],
+     "originalAlternative": 186,
+     "original": 0.98374,
+     "centered": 0.98374046,
+     "centerChange": 4.6e-07,
+     "full": [
+      0.98008139,
+      0.98393315,
+      0.98343165,
+      0.97831857,
+      0.9730314
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.0005015,
+     "gridNominalMaxima": 4,
+     "gridBeatsOriginalAlternative": 4,
+     "centeredGap": 0.00026938
+    },
+    {
+     "frame": 188,
+     "angles": [
+      186,
+      187,
+      188,
+      189,
+      190
+     ],
+     "originalAlternative": 187,
+     "original": 0.982975,
+     "centered": 0.98297477,
+     "centerChange": -2.3e-07,
+     "full": [
+      0.97994686,
+      0.98344487,
+      0.98301493,
+      0.97826593,
+      0.9730652
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00042994,
+     "gridNominalMaxima": 6,
+     "gridBeatsOriginalAlternative": 6,
+     "centeredGap": 0.00088748
+    },
+    {
+     "frame": 189,
+     "angles": [
+      187,
+      188,
+      189,
+      190,
+      191
+     ],
+     "originalAlternative": 188,
+     "original": 0.982961,
+     "centered": 0.98296118,
+     "centerChange": 1.8e-07,
+     "full": [
+      0.97971968,
+      0.98304358,
+      0.98303333,
+      0.97828686,
+      0.97310902
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 1.026e-05,
+     "gridNominalMaxima": 13,
+     "gridBeatsOriginalAlternative": 13,
+     "centeredGap": 4.232e-05
+    }
+   ],
+   "nominalAtNative": 0
+  },
+  {
+   "id": "lab/mol/HI",
+   "glb": "833e7ad11419c0381a056841bcd8cea37d7dff35bd8d8540580a4ddeaa5dcdbb",
+   "mp4": "4768a0ce7954480276293974a459c81d9092bed15eb6a3006a12bad1cfa0bb5c",
+   "rays": 10137600,
+   "measurements": [
+    {
+     "frame": 184,
+     "angles": [
+      182,
+      183,
+      184,
+      185,
+      186
+     ],
+     "originalAlternative": 183,
+     "original": 0.983863,
+     "centered": 0.98386324,
+     "centerChange": 2.4e-07,
+     "full": [
+      0.98125468,
+      0.98559964,
+      0.98471569,
+      0.97935524,
+      0.97329725
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00088395,
+     "gridNominalMaxima": 3,
+     "gridBeatsOriginalAlternative": 3,
+     "centeredGap": 0.00156554
+    },
+    {
+     "frame": 185,
+     "angles": [
+      183,
+      184,
+      185,
+      186,
+      187
+     ],
+     "originalAlternative": 184,
+     "original": 0.986198,
+     "centered": 0.98619804,
+     "centerChange": 4e-08,
+     "full": [
+      0.98252228,
+      0.98684122,
+      0.98591441,
+      0.98032231,
+      0.9746478
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00092681,
+     "gridNominalMaxima": 1,
+     "gridBeatsOriginalAlternative": 1,
+     "centeredGap": 0.00043447
+    },
+    {
+     "frame": 187,
+     "angles": [
+      185,
+      186,
+      187,
+      188,
+      189
+     ],
+     "originalAlternative": 186,
+     "original": 0.985486,
+     "centered": 0.98548609,
+     "centerChange": 9e-08,
+     "full": [
+      0.98204342,
+      0.98607599,
+      0.98558583,
+      0.9803993,
+      0.97523658
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00049017,
+     "gridNominalMaxima": 6,
+     "gridBeatsOriginalAlternative": 6,
+     "centeredGap": 0.00076653
+    },
+    {
+     "frame": 188,
+     "angles": [
+      186,
+      187,
+      188,
+      189,
+      190
+     ],
+     "originalAlternative": 187,
+     "original": 0.985647,
+     "centered": 0.98564671,
+     "centerChange": -2.9e-07,
+     "full": [
+      0.98210487,
+      0.98576488,
+      0.98540401,
+      0.98058633,
+      0.97522347
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00036087,
+     "gridNominalMaxima": 6,
+     "gridBeatsOriginalAlternative": 6,
+     "centeredGap": 0.00069031
+    },
+    {
+     "frame": 190,
+     "angles": [
+      188,
+      189,
+      190,
+      191,
+      0
+     ],
+     "originalAlternative": 189,
+     "original": 0.98522,
+     "centered": 0.98522005,
+     "centerChange": 5e-08,
+     "full": [
+      0.98116749,
+      0.98450867,
+      0.98527689,
+      0.9805995,
+      0.97535378
+     ],
+     "nativeNominalMaximum": true,
+     "nativeGap": 0.0,
+     "gridNominalMaxima": 24,
+     "gridBeatsOriginalAlternative": 24,
+     "centeredGap": 0.00012251
+    }
+   ],
+   "nominalAtNative": 1
+  },
+  {
+   "id": "lab/mol/HCN",
+   "glb": "3dfe8fad672e5df621e246b101d088c9969470288fcc6fffe9f50973246be40d",
+   "mp4": "09ad71fe688c5c8b22778424ca08a17c5991d5025ae7e78b556d5bc21fc0967c",
+   "rays": 15667200,
+   "measurements": [
+    {
+     "frame": 49,
+     "angles": [
+      47,
+      48,
+      49,
+      50,
+      51
+     ],
+     "originalAlternative": 51,
+     "original": 0.945249,
+     "centered": 0.9452492,
+     "centerChange": 2e-07,
+     "full": [
+      0.89946863,
+      0.92852119,
+      0.94523027,
+      0.94538933,
+      0.94533984
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.00015906,
+     "gridNominalMaxima": 6,
+     "gridBeatsOriginalAlternative": 10,
+     "centeredGap": 0.00064357
+    },
+    {
+     "frame": 50,
+     "angles": [
+      48,
+      49,
+      50,
+      51,
+      52
+     ],
+     "originalAlternative": 52,
+     "original": 0.945733,
+     "centered": 0.94573261,
+     "centerChange": -3.9e-07,
+     "full": [
+      0.92719346,
+      0.94422942,
+      0.94564971,
+      0.9452647,
+      0.94452395
+     ],
+     "nativeNominalMaximum": true,
+     "nativeGap": 0.0,
+     "gridNominalMaxima": 21,
+     "gridBeatsOriginalAlternative": 22,
+     "centeredGap": 0.00129868
+    },
+    {
+     "frame": 51,
+     "angles": [
+      49,
+      50,
+      51,
+      52,
+      53
+     ],
+     "originalAlternative": 52,
+     "original": 0.945859,
+     "centered": 0.94585909,
+     "centerChange": 9e-08,
+     "full": [
+      0.94246624,
+      0.9449296,
+      0.94456399,
+      0.94455358,
+      0.94400095
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.0003656,
+     "gridNominalMaxima": 7,
+     "gridBeatsOriginalAlternative": 15,
+     "centeredGap": 0.00078123
+    },
+    {
+     "frame": 53,
+     "angles": [
+      51,
+      52,
+      53,
+      54,
+      55
+     ],
+     "originalAlternative": 52,
+     "original": 0.944979,
+     "centered": 0.94497903,
+     "centerChange": 3e-08,
+     "full": [
+      0.94285573,
+      0.94373432,
+      0.94410981,
+      0.9440692,
+      0.93325927
+     ],
+     "nativeNominalMaximum": true,
+     "nativeGap": 0.0,
+     "gridNominalMaxima": 13,
+     "gridBeatsOriginalAlternative": 21,
+     "centeredGap": 0.00078034
+    },
+    {
+     "frame": 54,
+     "angles": [
+      52,
+      53,
+      54,
+      55,
+      56
+     ],
+     "originalAlternative": 52,
+     "original": 0.942744,
+     "centered": 0.94274432,
+     "centerChange": 3.2e-07,
+     "full": [
+      0.94367923,
+      0.94441042,
+      0.94438957,
+      0.93404033,
+      0.90730555
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 2.085e-05,
+     "gridNominalMaxima": 12,
+     "gridBeatsOriginalAlternative": 19,
+     "centeredGap": 0.00081003
+    },
+    {
+     "frame": 188,
+     "angles": [
+      186,
+      187,
+      188,
+      189,
+      190
+     ],
+     "originalAlternative": 187,
+     "original": 0.982656,
+     "centered": 0.98265573,
+     "centerChange": -2.7e-07,
+     "full": [
+      0.97931461,
+      0.98353517,
+      0.9838129,
+      0.97824724,
+      0.97238097
+     ],
+     "nativeNominalMaximum": true,
+     "nativeGap": 0.0,
+     "gridNominalMaxima": 16,
+     "gridBeatsOriginalAlternative": 16,
+     "centeredGap": 9.807e-05
+    },
+    {
+     "frame": 189,
+     "angles": [
+      187,
+      188,
+      189,
+      190,
+      191
+     ],
+     "originalAlternative": 188,
+     "original": 0.983864,
+     "centered": 0.98386345,
+     "centerChange": -5.5e-07,
+     "full": [
+      0.98118088,
+      0.98501507,
+      0.98475017,
+      0.97930149,
+      0.97341342
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.0002649,
+     "gridNominalMaxima": 9,
+     "gridBeatsOriginalAlternative": 9,
+     "centeredGap": 0.00028722
+    },
+    {
+     "frame": 190,
+     "angles": [
+      188,
+      189,
+      190,
+      191,
+      0
+     ],
+     "originalAlternative": 189,
+     "original": 0.9832,
+     "centered": 0.98319955,
+     "centerChange": -4.5e-07,
+     "full": [
+      0.98054004,
+      0.98435183,
+      0.98403323,
+      0.97857707,
+      0.97281139
+     ],
+     "nativeNominalMaximum": false,
+     "nativeGap": 0.0003186,
+     "gridNominalMaxima": 5,
+     "gridBeatsOriginalAlternative": 5,
+     "centeredGap": 0.00065787
+    }
+   ],
+   "nominalAtNative": 3
+  }
+ ],
+ "summary": {
+  "frames": 36,
+  "nativeNominalMaxima": 9,
+  "rays": 73728000,
+  "largestNativeGap": 0.00092681,
+  "largestGridDeviation": 5.5e-07,
+  "gridDependent": 34
+ }
+}

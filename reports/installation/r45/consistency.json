@@ -1,0 +1,181 @@
+{
+  "old": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "new": "df934a09d14b40f64604d77e9913c5d0da6258a94c3233122be15480d64c3676",
+  "changes": {
+    "files": [
+      "app.js",
+      "data/chemistry.sqlite",
+      "data/library.json"
+    ],
+    "binaries": [],
+    "payload": [
+      "payload/viewer-01.zip",
+      "payload/viewer-02.zip"
+    ]
+  },
+  "installedFilesVerifiedPerBuild": 17215,
+  "unchangedLogicalTablesAndViews": [
+    "angles",
+    "annotations",
+    "atoms",
+    "bonds",
+    "books",
+    "cells",
+    "chapters",
+    "figures",
+    "fulltext",
+    "lesson_steps",
+    "lesson_visuals",
+    "lessons",
+    "media_files",
+    "models",
+    "pages",
+    "path_steps",
+    "paths",
+    "reaction_species",
+    "reactions",
+    "related_models",
+    "relations",
+    "source_credits",
+    "states",
+    "table_data",
+    "topic_guide",
+    "topic_visuals",
+    "topics",
+    "visual_lessons",
+    "visual_parts",
+    "visuals",
+    "vocabulary"
+  ],
+  "modifiedLogicalTables": {
+    "metadata": {
+      "old": {
+        "rows": 6,
+        "sha256": "1d40c64c964e8a3d2bc5566f7f4c6478d4e8bc0267a0e67006f5b9669f846e3c"
+      },
+      "new": {
+        "rows": 6,
+        "sha256": "5f3fb7289ab4e66fdaee5a635b0f40dec363d53bdf1616f781d75f9470f20d9f"
+      }
+    },
+    "visual_sources": {
+      "old": {
+        "rows": 2827,
+        "sha256": "203d14cc4286bed0cf95d82e33216f9edd6dabad9915953f3a2d0d7f2626a36a"
+      },
+      "new": {
+        "rows": 2830,
+        "sha256": "6bda37646fdf7afe027c40decc57b182a7d5c0ae6f26c2a7dc37cb81e07a129c"
+      }
+    }
+  },
+  "metadataOnlyUpdatedKey": "library_sha256",
+  "visualSourcesAdded": [
+    {
+      "visual": "demos/cell",
+      "source": "B3-P25",
+      "primary": false
+    },
+    {
+      "visual": "demos/cell/electrolysis",
+      "source": "B3-P25",
+      "primary": false
+    },
+    {
+      "visual": "demos/ions",
+      "source": "B1-P58",
+      "primary": false
+    }
+  ],
+  "referenceSetsChecked": 1369,
+  "sourceChecks": [
+    {
+      "source": "B1-P58",
+      "book": 1,
+      "paper": 58,
+      "pdf": 64,
+      "quoteSha256": "e2b0aa04b9eccf686267d7509cf1d957d716d2d0a3ea3d84a491da1890c86636",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "交流研讨第4组明确列出两种混合溶液。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2"
+    },
+    {
+      "source": "B1-P61",
+      "book": 1,
+      "paper": 61,
+      "pdf": 67,
+      "quoteSha256": "763a9895c3a95c0e804b633d31ac90bd9ad023d9ed1e54a145a731b4bbf9a602",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "列出氯离子检验与生成氯化银沉淀的离子方程式。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2"
+    },
+    {
+      "source": "B3-P14",
+      "book": 3,
+      "paper": 14,
+      "pdf": 20,
+      "quoteSha256": "2ee3d6e3c0ddd65adb579d401c3476ee5260ec99913d528af093ee5602a15268",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "双液铜锌原电池的盐桥迁移和两极反应。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    },
+    {
+      "source": "B3-P24",
+      "book": 3,
+      "paper": 24,
+      "pdf": 30,
+      "quoteSha256": "f91d7f73ffc29530256c1395861821a39276d01e28fbedf6251896941e5eb63f",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "熔融氯化钠的阳极、阴极与总反应。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    },
+    {
+      "source": "B3-P25",
+      "book": 3,
+      "paper": 25,
+      "pdf": 31,
+      "quoteSha256": "f4df2882acfec9bc6f45717aa2a1571fca827d5a4f37b58461f4da86447b3435",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "首段比较原电池与电解池，说明两极反应和铜锌电池的阴阳极。下方为食盐水电解。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    }
+  ],
+  "correctAccepted": 5,
+  "incorrectRejected": 2,
+  "ok": true
+}

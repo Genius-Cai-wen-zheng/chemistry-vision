@@ -1,0 +1,1190 @@
+[
+ {
+  "id": "F01",
+  "case": "H2O",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "H2O",
+   "unit": "Å",
+   "referenceAngle": 104.48,
+   "referenceLength_A": 0.958,
+   "O-H": {
+    "values": [
+     0.9577755948028744,
+     0.9577755948028744
+    ],
+    "mean": 0.9577755948028744,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 0.958
+   },
+   "angles_deg": [
+    104.47983881836642
+   ]
+  }
+ },
+ {
+  "id": "F02",
+  "case": "H2O 旋转平移",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "H2O",
+   "unit": "Å",
+   "referenceAngle": 104.48,
+   "referenceLength_A": 0.958,
+   "O-H": {
+    "values": [
+     0.9577755948028739,
+     0.9577755948028739
+    ],
+    "mean": 0.9577755948028739,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 0.958
+   },
+   "angles_deg": [
+    104.47983881836636
+   ]
+  }
+ },
+ {
+  "id": "F03",
+  "case": "NH3",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "NH3",
+   "unit": "Å",
+   "referenceAngle": 106.67,
+   "referenceLength_A": 1.012,
+   "N-H": {
+    "values": [
+     1.0123733747980534,
+     1.0124189745357404,
+     1.0124189745357404
+    ],
+    "mean": 1.012403774623178,
+    "maxRelativeDeviation": 3.002737236523778e-05,
+    "reference_A": 1.012
+   },
+   "angles_deg": [
+    106.67315208538832,
+    106.67315208538832,
+    106.66955905866924
+   ]
+  }
+ },
+ {
+  "id": "F04",
+  "case": "NH3 旋转平移",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "NH3",
+   "unit": "Å",
+   "referenceAngle": 106.67,
+   "referenceLength_A": 1.012,
+   "N-H": {
+    "values": [
+     1.012373374798053,
+     1.0124189745357401,
+     1.0124189745357401
+    ],
+    "mean": 1.0124037746231778,
+    "maxRelativeDeviation": 3.0027372365459826e-05,
+    "reference_A": 1.012
+   },
+   "angles_deg": [
+    106.6731520853883,
+    106.6731520853883,
+    106.66955905866925
+   ]
+  }
+ },
+ {
+  "id": "F05",
+  "case": "CH4",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "CH4",
+   "unit": "Å",
+   "referenceAngle": 109.47,
+   "referenceLength_A": 1.087,
+   "C-H": {
+    "values": [
+     1.087,
+     1.087,
+     1.087,
+     1.087
+    ],
+    "mean": 1.087,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 1.087
+   },
+   "angles_deg": [
+    109.47122063449069,
+    109.47122063449069,
+    109.47122063449069,
+    109.47122063449069,
+    109.47122063449069,
+    109.47122063449069
+   ]
+  }
+ },
+ {
+  "id": "F06",
+  "case": "CH4 旋转平移",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "CH4",
+   "unit": "Å",
+   "referenceAngle": 109.47,
+   "referenceLength_A": 1.087,
+   "C-H": {
+    "values": [
+     1.0870000000000004,
+     1.0870000000000004,
+     1.0870000000000004,
+     1.0870000000000004
+    ],
+    "mean": 1.0870000000000004,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 1.087
+   },
+   "angles_deg": [
+    109.47122063449069,
+    109.47122063449069,
+    109.47122063449069,
+    109.47122063449069,
+    109.47122063449069,
+    109.47122063449069
+   ]
+  }
+ },
+ {
+  "id": "F07",
+  "case": "CO2",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "CO2",
+   "unit": "Å",
+   "referenceAngle": 180.0,
+   "referenceLength_A": 1.162,
+   "C-O": {
+    "values": [
+     1.1621,
+     1.1621
+    ],
+    "mean": 1.1621,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 1.162
+   },
+   "angles_deg": [
+    180.0
+   ]
+  }
+ },
+ {
+  "id": "F08",
+  "case": "CO2 旋转平移",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "CO2",
+   "unit": "Å",
+   "referenceAngle": 180.0,
+   "referenceLength_A": 1.162,
+   "C-O": {
+    "values": [
+     1.1620999999999997,
+     1.1621
+    ],
+    "mean": 1.1620999999999997,
+    "maxRelativeDeviation": 2.220446049250313e-16,
+    "reference_A": 1.162
+   },
+   "angles_deg": [
+    180.0
+   ]
+  }
+ },
+ {
+  "id": "F09",
+  "case": "独立六碳环",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "Å",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     1.397,
+     1.3969999999999998,
+     1.397,
+     1.3969999999999996,
+     1.3970000000000007,
+     1.397
+    ],
+    "mean": 1.397,
+    "maxRelativeDeviation": 4.440892098500626e-16,
+    "reference_A": 1.397
+   },
+   "maxCarbonPlaneRatio": 0.0,
+   "angles_deg": [
+    120.00000000000001,
+    119.99999999999999,
+    120.00000000000001,
+    120.00000000000001,
+    119.99999999999999,
+    119.99999999999999
+   ]
+  }
+ },
+ {
+  "id": "F10",
+  "case": "独立六碳环 旋转平移",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "Å",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     1.3969999999999996,
+     1.3969999999999994,
+     1.397,
+     1.3969999999999991,
+     1.3970000000000011,
+     1.3969999999999996
+    ],
+    "mean": 1.397,
+    "maxRelativeDeviation": 8.881784197001252e-16,
+    "reference_A": 1.397
+   },
+   "maxCarbonPlaneRatio": 0.0,
+   "angles_deg": [
+    119.99999999999997,
+    120.00000000000001,
+    120.00000000000007,
+    119.99999999999997,
+    119.99999999999999,
+    120.00000000000001
+   ]
+  }
+ },
+ {
+  "id": "F11",
+  "case": "水 ×10 归一化",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "H2O",
+   "unit": "归一化",
+   "referenceAngle": 104.48,
+   "referenceLength_A": 0.958,
+   "O-H": {
+    "values": [
+     9.577755948028745,
+     9.577755948028745
+    ],
+    "mean": 9.577755948028745,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 0.958
+   },
+   "angles_deg": [
+    104.47983881836642
+   ]
+  }
+ },
+ {
+  "id": "F12",
+  "case": "苯 12 原子",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "Å",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     1.397,
+     1.3969999999999998,
+     1.397,
+     1.3969999999999996,
+     1.3970000000000007,
+     1.397
+    ],
+    "mean": 1.397,
+    "maxRelativeDeviation": 4.440892098500626e-16,
+    "reference_A": 1.397
+   },
+   "maxCarbonPlaneRatio": 0.0,
+   "C-H": {
+    "values": [
+     1.0839999999999999,
+     1.0839999999999999,
+     1.0839999999999999,
+     1.0839999999999999,
+     1.0839999999999996,
+     1.0839999999999999
+    ],
+    "mean": 1.0839999999999999,
+    "maxRelativeDeviation": 2.220446049250313e-16,
+    "reference_A": 1.084
+   },
+   "CH_over_CC": [
+    0.775948460987831,
+    0.775948460987831,
+    0.775948460987831,
+    0.775948460987831,
+    0.7759484609878308,
+    0.775948460987831
+   ],
+   "maxHydrogenPlaneRatio": 0.0,
+   "outwardDeviation_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles_deg": [
+    120.00000000000001,
+    119.99999999999999,
+    120.00000000000001,
+    120.00000000000001,
+    119.99999999999999,
+    119.99999999999999
+   ]
+  }
+ },
+ {
+  "id": "F13",
+  "case": "苯 12 原子旋转平移",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "Å",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     1.3969999999999996,
+     1.3969999999999994,
+     1.397,
+     1.3969999999999991,
+     1.3970000000000011,
+     1.3969999999999996
+    ],
+    "mean": 1.397,
+    "maxRelativeDeviation": 8.881784197001252e-16,
+    "reference_A": 1.397
+   },
+   "maxCarbonPlaneRatio": 0.0,
+   "C-H": {
+    "values": [
+     1.0839999999999996,
+     1.084,
+     1.084,
+     1.0839999999999996,
+     1.084,
+     1.084
+    ],
+    "mean": 1.0839999999999999,
+    "maxRelativeDeviation": 2.220446049250313e-16,
+    "reference_A": 1.084
+   },
+   "CH_over_CC": [
+    0.7759484609878308,
+    0.7759484609878311,
+    0.7759484609878311,
+    0.7759484609878308,
+    0.7759484609878311,
+    0.7759484609878311
+   ],
+   "maxHydrogenPlaneRatio": 0.0,
+   "outwardDeviation_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles_deg": [
+    119.99999999999997,
+    120.00000000000001,
+    120.00000000000007,
+    119.99999999999997,
+    119.99999999999999,
+    120.00000000000001
+   ]
+  }
+ },
+ {
+  "id": "F14",
+  "case": "苯 12 原子 ×10 归一化",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "归一化",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     13.97,
+     13.969999999999999,
+     13.97,
+     13.969999999999995,
+     13.970000000000008,
+     13.97
+    ],
+    "mean": 13.97,
+    "maxRelativeDeviation": 4.440892098500626e-16,
+    "reference_A": 1.397
+   },
+   "maxCarbonPlaneRatio": 0.0,
+   "C-H": {
+    "values": [
+     10.839999999999998,
+     10.839999999999998,
+     10.839999999999996,
+     10.839999999999998,
+     10.839999999999998,
+     10.839999999999998
+    ],
+    "mean": 10.839999999999998,
+    "maxRelativeDeviation": 1.1102230246251565e-16,
+    "reference_A": 1.084
+   },
+   "CH_over_CC": [
+    0.7759484609878309,
+    0.7759484609878309,
+    0.7759484609878308,
+    0.7759484609878309,
+    0.7759484609878309,
+    0.7759484609878309
+   ],
+   "maxHydrogenPlaneRatio": 0.0,
+   "outwardDeviation_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles_deg": [
+    120.00000000000001,
+    119.99999999999999,
+    120.00000000000001,
+    120.00000000000001,
+    120.00000000000001,
+    119.99999999999997
+   ]
+  }
+ },
+ {
+  "id": "F15",
+  "case": "直线形水",
+  "expected": "键角",
+  "actual": "键角偏差超过 2°",
+  "ok": true,
+  "data": {
+   "formula": "H2O",
+   "unit": "Å",
+   "referenceAngle": 104.48,
+   "referenceLength_A": 0.958,
+   "O-H": {
+    "values": [
+     0.958,
+     0.958
+    ],
+    "mean": 0.958,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 0.958
+   },
+   "angles_deg": [
+    180.0
+   ]
+  }
+ },
+ {
+  "id": "F16",
+  "case": "平面氨",
+  "expected": "平面",
+  "actual": "锥形或四面体退化为平面、键角偏差超过 2°",
+  "ok": true,
+  "data": {
+   "formula": "NH3",
+   "unit": "Å",
+   "referenceAngle": 106.67,
+   "referenceLength_A": 1.012,
+   "N-H": {
+    "values": [
+     1.012,
+     1.012,
+     1.012
+    ],
+    "mean": 1.012,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 1.012
+   },
+   "angles_deg": [
+    119.99999999999999,
+    120.00000000000004,
+    119.99999999999999
+   ]
+  }
+ },
+ {
+  "id": "F17",
+  "case": "平面甲烷",
+  "expected": "平面",
+  "actual": "锥形或四面体退化为平面、键角偏差超过 2°",
+  "ok": true,
+  "data": {
+   "formula": "CH4",
+   "unit": "Å",
+   "referenceAngle": 109.47,
+   "referenceLength_A": 1.087,
+   "C-H": {
+    "values": [
+     1.087,
+     1.087,
+     1.087,
+     1.087
+    ],
+    "mean": 1.087,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 1.087
+   },
+   "angles_deg": [
+    90.0,
+    180.0,
+    90.00000000000001,
+    90.0,
+    180.0,
+    90.0
+   ]
+  }
+ },
+ {
+  "id": "F18",
+  "case": "水 y×2 归一化",
+  "expected": "键角",
+  "actual": "键角偏差超过 2°",
+  "ok": true,
+  "data": {
+   "formula": "H2O",
+   "unit": "归一化",
+   "referenceAngle": 104.48,
+   "referenceLength_A": 0.958,
+   "O-H": {
+    "values": [
+     1.62400419026553,
+     1.62400419026553
+    ],
+    "mean": 1.62400419026553,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 0.958
+   },
+   "angles_deg": [
+    137.65901305810445
+   ]
+  }
+ },
+ {
+  "id": "F19",
+  "case": "水 ×10 物理坐标",
+  "expected": "绝对键长",
+  "actual": "O-H绝对键长偏差超过 0.03 Å",
+  "ok": true,
+  "data": {
+   "formula": "H2O",
+   "unit": "Å",
+   "referenceAngle": 104.48,
+   "referenceLength_A": 0.958,
+   "O-H": {
+    "values": [
+     9.577755948028745,
+     9.577755948028745
+    ],
+    "mean": 9.577755948028745,
+    "maxRelativeDeviation": 0.0,
+    "reference_A": 0.958
+   },
+   "angles_deg": [
+    104.47983881836642
+   ]
+  }
+ },
+ {
+  "id": "F20",
+  "case": "4 号碳离面 0.25 Å",
+  "expected": "碳环不共面",
+  "actual": "碳环不共面、键角偏差超过 2°",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "Å",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     1.397,
+     1.3969999999999998,
+     1.4191930805919257,
+     1.4191930805919253,
+     1.3970000000000007,
+     1.397
+    ],
+    "mean": 1.404397693530642,
+    "maxRelativeDeviation": 0.010535040843087984,
+    "reference_A": 1.397
+   },
+   "maxCarbonPlaneRatio": 0.08852980232393236,
+   "angles_deg": [
+    120.00000000000001,
+    119.99999999999999,
+    119.48403950106338,
+    116.96546497715505,
+    119.48403950106338,
+    119.99999999999999
+   ]
+  }
+ },
+ {
+  "id": "F21",
+  "case": "4 号碳径向 ×1.2",
+  "expected": "同类键长",
+  "actual": "C-C同类键长相对偏差超过 2%、键角偏差超过 2°",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "归一化",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     1.397,
+     1.3969999999999998,
+     1.5556333629747081,
+     1.5556333629747074,
+     1.3970000000000007,
+     1.397
+    ],
+    "mean": 1.449877787658236,
+    "maxRelativeDeviation": 0.07294102731740093,
+    "reference_A": 1.397
+   },
+   "maxCarbonPlaneRatio": 0.0,
+   "angles_deg": [
+    120.00000000000001,
+    119.99999999999999,
+    128.9482755646271,
+    102.10344887074585,
+    128.9482755646271,
+    119.99999999999999
+   ]
+  }
+ },
+ {
+  "id": "F22",
+  "case": "碳环退化",
+  "expected": "退化",
+  "actual": "碳环共线退化",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "Å",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     5.0
+    ],
+    "mean": 1.6666666666666667,
+    "maxRelativeDeviation": 2.0,
+    "reference_A": 1.397
+   }
+  }
+ },
+ {
+  "id": "F23",
+  "case": "重合原子",
+  "expected": "重合",
+  "actual": "原子重合",
+  "ok": true,
+  "data": {}
+ },
+ {
+  "id": "F24",
+  "case": "坐标 NaN",
+  "expected": "非有限",
+  "actual": "坐标非有限数",
+  "ok": true,
+  "data": {}
+ },
+ {
+  "id": "F25",
+  "case": "坐标 Infinity",
+  "expected": "非有限",
+  "actual": "坐标非有限数",
+  "ok": true,
+  "data": {}
+ },
+ {
+  "id": "F26",
+  "case": "一个氢朝内",
+  "expected": "径向朝外",
+  "actual": "苯氢偏离径向朝外",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "Å",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     1.397,
+     1.3969999999999998,
+     1.397,
+     1.3969999999999996,
+     1.3970000000000007,
+     1.397
+    ],
+    "mean": 1.397,
+    "maxRelativeDeviation": 4.440892098500626e-16,
+    "reference_A": 1.397
+   },
+   "maxCarbonPlaneRatio": 0.0,
+   "C-H": {
+    "values": [
+     1.084,
+     1.0839999999999999,
+     1.0839999999999999,
+     1.0839999999999999,
+     1.0839999999999996,
+     1.0839999999999999
+    ],
+    "mean": 1.0839999999999999,
+    "maxRelativeDeviation": 2.220446049250313e-16,
+    "reference_A": 1.084
+   },
+   "CH_over_CC": [
+    0.7759484609878311,
+    0.775948460987831,
+    0.775948460987831,
+    0.775948460987831,
+    0.7759484609878308,
+    0.775948460987831
+   ],
+   "maxHydrogenPlaneRatio": 0.0,
+   "outwardDeviation_deg": [
+    180.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles_deg": [
+    120.00000000000001,
+    119.99999999999999,
+    120.00000000000001,
+    120.00000000000001,
+    119.99999999999999,
+    119.99999999999999
+   ]
+  }
+ },
+ {
+  "id": "F27",
+  "case": "一个氢离面且键长不变",
+  "expected": "氢不共面",
+  "actual": "苯氢不共面、苯氢偏离径向朝外",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "Å",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     1.397,
+     1.3969999999999998,
+     1.397,
+     1.3969999999999996,
+     1.3970000000000007,
+     1.397
+    ],
+    "mean": 1.397,
+    "maxRelativeDeviation": 4.440892098500626e-16,
+    "reference_A": 1.397
+   },
+   "maxCarbonPlaneRatio": 0.0,
+   "C-H": {
+    "values": [
+     1.0840000000000003,
+     1.0839999999999999,
+     1.0839999999999999,
+     1.0839999999999999,
+     1.0839999999999996,
+     1.0839999999999999
+    ],
+    "mean": 1.0839999999999999,
+    "maxRelativeDeviation": 4.440892098500626e-16,
+    "reference_A": 1.084
+   },
+   "CH_over_CC": [
+    0.7759484609878313,
+    0.775948460987831,
+    0.775948460987831,
+    0.775948460987831,
+    0.7759484609878308,
+    0.775948460987831
+   ],
+   "maxHydrogenPlaneRatio": 0.14316392269148176,
+   "outwardDeviation_deg": [
+    10.632090270090004,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles_deg": [
+    120.00000000000001,
+    119.99999999999999,
+    120.00000000000001,
+    120.00000000000001,
+    119.99999999999999,
+    119.99999999999999
+   ]
+  }
+ },
+ {
+  "id": "F28",
+  "case": "六氢径向键长均过大",
+  "expected": "长度比例",
+  "actual": "苯 C-H / C-C 长度比例错误",
+  "ok": true,
+  "data": {
+   "formula": "C6H6",
+   "unit": "归一化",
+   "referenceAngle": 120.0,
+   "referenceLength_A": 1.397,
+   "C-C": {
+    "values": [
+     1.397,
+     1.3969999999999998,
+     1.397,
+     1.3969999999999996,
+     1.3970000000000007,
+     1.397
+    ],
+    "mean": 1.397,
+    "maxRelativeDeviation": 4.440892098500626e-16,
+    "reference_A": 1.397
+   },
+   "maxCarbonPlaneRatio": 0.0,
+   "C-H": {
+    "values": [
+     1.4029999999999998,
+     1.4029999999999996,
+     1.4029999999999998,
+     1.4029999999999998,
+     1.403,
+     1.4029999999999996
+    ],
+    "mean": 1.4029999999999998,
+    "maxRelativeDeviation": 2.220446049250313e-16,
+    "reference_A": 1.084
+   },
+   "CH_over_CC": [
+    1.0042949176807443,
+    1.004294917680744,
+    1.0042949176807443,
+    1.0042949176807443,
+    1.0042949176807445,
+    1.004294917680744
+   ],
+   "maxHydrogenPlaneRatio": 0.0,
+   "outwardDeviation_deg": [
+    0.0,
+    8.537736562175269e-07,
+    0.0,
+    0.0,
+    0.0,
+    8.537736562175269e-07
+   ],
+   "angles_deg": [
+    120.00000000000001,
+    119.99999999999999,
+    120.00000000000001,
+    120.00000000000001,
+    119.99999999999999,
+    119.99999999999999
+   ]
+  }
+ },
+ {
+  "id": "F29",
+  "case": "缺一个氢",
+  "expected": "原子数",
+  "actual": "元素或原子数错误",
+  "ok": true,
+  "data": {}
+ },
+ {
+  "id": "F30",
+  "case": "H⁺ + OH⁻ → H₂O",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "equation": "H⁺ + OH⁻ → H₂O",
+   "n": 3,
+   "left": {
+    "atoms": {
+     "H": 2,
+     "O": 1
+    },
+    "q": 0
+   },
+   "right": {
+    "atoms": {
+     "H": 2,
+     "O": 1
+    },
+    "q": 0
+   },
+   "atomDelta": {},
+   "chargeDelta": 0
+  }
+ },
+ {
+  "id": "F31",
+  "case": "Ag⁺ + Cl⁻ → AgCl↓",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "equation": "Ag⁺ + Cl⁻ → AgCl↓",
+   "n": 3,
+   "left": {
+    "atoms": {
+     "Ag": 1,
+     "Cl": 1
+    },
+    "q": 0
+   },
+   "right": {
+    "atoms": {
+     "Ag": 1,
+     "Cl": 1
+    },
+    "q": 0
+   },
+   "atomDelta": {},
+   "chargeDelta": 0
+  }
+ },
+ {
+  "id": "F32",
+  "case": "CaCO₃ + 2H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+  "expected": "接受",
+  "actual": "接受",
+  "ok": true,
+  "data": {
+   "equation": "CaCO₃ + 2H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+   "n": 3,
+   "left": {
+    "atoms": {
+     "Ca": 1,
+     "C": 1,
+     "O": 3,
+     "H": 2
+    },
+    "q": 2
+   },
+   "right": {
+    "atoms": {
+     "Ca": 1,
+     "C": 1,
+     "O": 3,
+     "H": 2
+    },
+    "q": 2
+   },
+   "atomDelta": {},
+   "chargeDelta": 0
+  }
+ },
+ {
+  "id": "F33",
+  "case": "CaCO₃ + H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+  "expected": "原子不守恒 电荷不守恒",
+  "actual": "原子不守恒 电荷不守恒",
+  "ok": true,
+  "data": {
+   "equation": "CaCO₃ + H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+   "n": 3,
+   "left": {
+    "atoms": {
+     "Ca": 1,
+     "C": 1,
+     "O": 3,
+     "H": 1
+    },
+    "q": 1
+   },
+   "right": {
+    "atoms": {
+     "Ca": 1,
+     "C": 1,
+     "O": 3,
+     "H": 2
+    },
+    "q": 2
+   },
+   "atomDelta": {
+    "H": 1
+   },
+   "chargeDelta": 1
+  }
+ },
+ {
+  "id": "F34",
+  "case": "Ag⁺ + Cl⁻ → AgCl⁺",
+  "expected": "电荷不守恒",
+  "actual": "电荷不守恒",
+  "ok": true,
+  "data": {
+   "equation": "Ag⁺ + Cl⁻ → AgCl⁺",
+   "n": 3,
+   "left": {
+    "atoms": {
+     "Ag": 1,
+     "Cl": 1
+    },
+    "q": 0
+   },
+   "right": {
+    "atoms": {
+     "Ag": 1,
+     "Cl": 1
+    },
+    "q": 1
+   },
+   "atomDelta": {},
+   "chargeDelta": 1
+  }
+ },
+ {
+  "id": "F35",
+  "case": "H⁺ + OH⁻ → H₂O₂",
+  "expected": "原子不守恒",
+  "actual": "原子不守恒 ",
+  "ok": true,
+  "data": {
+   "equation": "H⁺ + OH⁻ → H₂O₂",
+   "n": 3,
+   "left": {
+    "atoms": {
+     "H": 2,
+     "O": 1
+    },
+    "q": 0
+   },
+   "right": {
+    "atoms": {
+     "H": 2,
+     "O": 2
+    },
+    "q": 0
+   },
+   "atomDelta": {
+    "O": 1
+   },
+   "chargeDelta": 0
+  }
+ },
+ {
+  "id": "F36",
+  "case": "H⁺ + OH⁻ + OH⁻ → H₂O",
+  "expected": "原子不守恒 电荷不守恒",
+  "actual": "原子不守恒 电荷不守恒",
+  "ok": true,
+  "data": {
+   "equation": "H⁺ + OH⁻ + OH⁻ → H₂O",
+   "n": 3,
+   "left": {
+    "atoms": {
+     "H": 3,
+     "O": 2
+    },
+    "q": -1
+   },
+   "right": {
+    "atoms": {
+     "H": 2,
+     "O": 1
+    },
+    "q": 0
+   },
+   "atomDelta": {
+    "H": -1,
+    "O": -1
+   },
+   "chargeDelta": 1
+  }
+ },
+ {
+  "id": "F37",
+  "case": "0H⁺ + OH⁻ → H₂O",
+  "expected": "零或负系数",
+  "actual": "零或负系数",
+  "ok": true,
+  "data": {}
+ },
+ {
+  "id": "F38",
+  "case": "空反应",
+  "expected": "空反应",
+  "actual": "空反应",
+  "ok": true,
+  "data": {}
+ }
+]

@@ -22,6 +22,29 @@ asserter="""()=>{
  }
  return {issues,overflow:[r.scrollWidth-r.clientWidth,r.scrollHeight-r.clientHeight],nav:document.getElementById('nav').scrollWidth-innerWidth}
 }"""
+# Passive capture in the outer lesson. Log button identities and event order
+# without changing focus, cancelling events, retrying taps or raising timeouts.
+observe=r"""(()=>{
+ if(window.top!==window)return
+ const q=s=>document.querySelector(s)
+ const id=e=>e?.closest?.('[data-action]')?.dataset.action||e?.id||e?.tagName||''
+ window.qaActions=[]
+ const note=(event,extra)=>window.qaActions.push({
+   event,ms:+performance.now().toFixed(2),page:q('#counter')?.innerText,
+   modal:!!q('#dialog[open]'),hasScene:!!q('#dialogBody iframe'),...extra})
+ for(const type of ['pointerdown','pointerup','pointercancel','touchstart','touchend','touchcancel','contextmenu','click']){
+   addEventListener(type,e=>{
+    const point=e.changedTouches?.[0]||e
+    const x=point.clientX||0,y=point.clientY||0
+    note(type,{target:id(e.target),hit:id(document.elementFromPoint(x,y)),trusted:e.isTrusted,
+      detail:e.detail,type:e.pointerType,x,y,age:+(performance.now()-e.timeStamp).toFixed(1)})
+    if(type==='click')queueMicrotask(()=>note('after',{target:id(e.target),defaultPrevented:e.defaultPrevented}))
+   },{capture:true,passive:true})
+ }
+ addEventListener('DOMContentLoaded',()=>{
+   new MutationObserver(()=>note('modal',{})).observe(q('#dialog'),{attributes:true,attributeFilter:['open']})
+ })
+})()"""
 def check(pc,browser,w,h,deep,shots=True):
  name=f'{browser}-{w}'
  b=pc.firefox.launch() if browser=='firefox' else launch(pc,False)
@@ -29,6 +52,8 @@ def check(pc,browser,w,h,deep,shots=True):
  results=dict(manifest=manifest,width=w,height=h,engine=browser,version=b.version,errors=[],visits=[],steps=[],jumps=[],external=[])
  err=results['errors']
  t.on('pageerror',lambda e:err.append(['error',str(e)[:170]]))
+ t.add_init_script(observe)
+ results['sourceSHA256']=hashlib.sha256(f.read_bytes()).hexdigest()
  t.add_init_script("window.received=[];addEventListener('message',e=>{if(e.data?.type==='chemistry-vision/v1')received.push(e.data)})")
  t.context.set_offline(True)
  if browser=='firefox':t.goto(f.as_uri()+'#p1',timeout=45000)
@@ -195,6 +220,8 @@ def check(pc,browser,w,h,deep,shots=True):
   assert t.locator('#counter').inner_text().startswith('11')
  except Exception:
   shot('error');err.append(['test',traceback.format_exc()[-1000:]])
+ results['actions']=t.evaluate('qaActions')
+ if err:print('Last captured actions',str(results['actions'][-5:])[:1150],flush=True)
  (out/(name+'.json')).write_text(json.dumps(results,ensure_ascii=False,indent=2))
  print(name,'external',results['external'],'issues',str(err)[:750],flush=True)
  b.close()

@@ -1,0 +1,173 @@
+{
+ "start": "2026-12-27T09:29:51.148469+00:00",
+ "system": "Linux x86_64",
+ "playwright": "1.62.0",
+ "script": "b9ac9b3163507a42a3551b4b3ee7b27609a7854f4463af29582e81bdeb6efe28",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "0686ebc454fe5127",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "sources": {
+  "ChemistryVision-3D.html": "3870c04c76a9610001093e59e079239724f649f025176026751a600e54b82f4d",
+  "Polarity-3D.pptx": "f39db4ea7d94888ca3a61f2466e9ef5eebadd4ba72f49c4ad5648da997f91c41",
+  "bc0558825d3f9f2c31.glb": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+ },
+ "method": "offline file",
+ "viewport": [
+  1024,
+  600
+ ],
+ "expected": {
+  "slides": 12,
+  "rows": [
+   {
+    "number": 1,
+    "slide": "ppt/slides/slide1.xml",
+    "relation": "rId2",
+    "object": "ppt/media/chemview1.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "id": "lab/mol/H2O"
+   },
+   {
+    "number": 4,
+    "slide": "ppt/slides/slide4.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview4.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "id": "lab/mol/CH4"
+   },
+   {
+    "number": 5,
+    "slide": "ppt/slides/slide5.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview6.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "id": "lab/mol/CH4"
+   },
+   {
+    "number": 5,
+    "slide": "ppt/slides/slide5.xml",
+    "relation": "rId5",
+    "object": "ppt/media/chemview8.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "id": "lab/mol/NH3"
+   },
+   {
+    "number": 6,
+    "slide": "ppt/slides/slide6.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview10.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "id": "lab/mol/NH3"
+   },
+   {
+    "number": 6,
+    "slide": "ppt/slides/slide6.xml",
+    "relation": "rId5",
+    "object": "ppt/media/chemview12.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "id": "lab/mol/H2O"
+   },
+   {
+    "number": 11,
+    "slide": "ppt/slides/slide11.xml",
+    "relation": "rId4",
+    "object": "ppt/media/chemview21.glb",
+    "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+    "id": "lab/mol/CCl4"
+   }
+  ],
+  "glb": {
+   "id": "lab/mol/C6H6",
+   "sha256": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+  }
+ },
+ "external": [],
+ "errors": [],
+ "cases": [
+  {
+   "id": "empty-file",
+   "steps": "保存与取材→核对 PPTX 或 GLB，选一个 0 字节的空白 GLB。",
+   "expected": "显示可理解的异常提示，保留重选按钮，不能显示上一文件的模型。",
+   "actual": {
+    "error": "GLB · GLB 文件异常\n\n此项没有与库内文件完全匹配。可能是其他来源、个人版本，或保存课件时被转换。请在原软件中查证，不能据此判断构型对错。",
+    "canChooseAgain": true,
+    "activeCanvas": 0
+   },
+   "severity": "P2",
+   "conclusion": "通过",
+   "image": "empty-file.jpg"
+  },
+  {
+   "id": "retry",
+   "steps": "点打开文件，重新选择原始 PPTX。",
+   "expected": "无须刷新即可回到 7 个原生三维对象的首项。",
+   "actual": {
+    "canvas": {
+     "id": "lab/mol/H2O",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1048,
+      335
+     ],
+     "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 4891,
+     "pixelHash": 834662021
+    },
+    "note": "12 页　·　7 个三维对象　·　7 个匹配",
+    "error": 0
+   },
+   "severity": "P0",
+   "conclusion": "通过",
+   "image": "retry.jpg"
+  },
+  {
+   "id": "after-retry",
+   "steps": "再选独立 GLB，点放大、复位。",
+   "expected": "显示苯，回到 100%，没有遗留空白文件的错误提示。",
+   "actual": {
+    "id": "lab/mol/C6H6",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1476,
+     335
+    ],
+    "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 4518,
+    "pixelHash": 2777617026
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "after-retry.jpg"
+  }
+ ],
+ "browser": "firefox 153.0",
+ "recoveryScript": "5a8641f8759a5a7ad6965ffd414f14558363496ad36691e163daa05861a3822e",
+ "gestureScript": "b132745e611f3fe50372e215583fb26e8d7bd655433be39e61f4e5b7e3b4ec67",
+ "offline": true,
+ "counts": {
+  "通过": 3
+ },
+ "finished": "2026-12-27T09:30:07.327518+00:00"
+}

@@ -1,0 +1,891 @@
+{
+  "manifest": "cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189",
+  "selectedExport": {
+    "base": "table",
+    "formats": [
+      "html",
+      "json",
+      "png",
+      "svg"
+    ],
+    "newVersionExported": true,
+    "privateReviewOmitted": true,
+    "sha256": {
+      "html": "a152d822a7e50dc4e8c42a63fa958db420f075d18b91698a41975d4eee06a4d4",
+      "json": "f810ba82824731ce21c0b1d39339fc38feb24e946e89ff4d4748da989b34ff50",
+      "png": "c165e95d2162f412df6b31c2df77e909102efad1f149ea3b20d36c8086317eac",
+      "svg": "64de109d1760b40e674ffa159c4a7012c821b6af7008e8e12e138405b8ee9a87"
+    },
+    "oldExportsRejectedAfterSelection": [
+      "demos/ions",
+      "demos/cell",
+      "demos/cell/electrolysis",
+      "demos/balance",
+      "table",
+      "demos/ph"
+    ]
+  },
+  "using": "isolated synthetic local interface",
+  "browser": "156.0.8078.79",
+  "externalRequests": 0,
+  "selectedFamilies": [
+    {
+      "base": "demos/ions",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "depth": 2,
+      "parentRetained": true,
+      "immutableParentHash": "68fb6e4410202e98aaf2dbee1f3aebb3aa353d348443683667a06c2dd5498151",
+      "currentHash": "a2aba16d56af3b2398b9aeccd6d48ac95dc048d4703f3d5cc8a2aa7772470fc9",
+      "sameContentAndEvidence": true,
+      "identicalPreviewSha256": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            890
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            890
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "demos/cell",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "depth": 2,
+      "parentRetained": true,
+      "immutableParentHash": "67d747ca043937f8374c035cb9846aa0c45ca631d2ae71f89d65029f88981275",
+      "currentHash": "8fecf518863cdd6edbe12747f587358f60859291754243a683672a5fa6439faf",
+      "sameContentAndEvidence": true,
+      "identicalPreviewSha256": "91aba096dd06c8030c60ad7a91520b0d3af69215c3632e73649fffb38f3e0130",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            991
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            991
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "demos/cell/electrolysis",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "depth": 2,
+      "parentRetained": true,
+      "immutableParentHash": "2afe6c2d09e1ef94692d983a2bb8755fe2a8e88a76a1f4708bddac4d3900992d",
+      "currentHash": "e98c5156defc9bd5e3eef9d22a408a35f2747846053c81d934ab96fb985a9715",
+      "sameContentAndEvidence": true,
+      "identicalPreviewSha256": "c4ef5efc33670760a51169fd86d2a74d8464901136377909d46109fff4184f10",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            991
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            991
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "demos/balance",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "depth": 2,
+      "parentRetained": true,
+      "immutableParentHash": "60bcca998202aa0c652ce346efa6512df89f0f4b55d29f8b21d1ecf27c1f060d",
+      "currentHash": "f368056c9600266847e4622ec6c4849bf3c5f531ae15cdb0b3e676480da2ad5a",
+      "sameContentAndEvidence": true,
+      "identicalPreviewSha256": "09e923c2c690944a01fbb63e361fc19fd1c5b021b2a6cd87daf6babfe731af73",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            819
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            819
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "table",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "depth": 2,
+      "parentRetained": true,
+      "immutableParentHash": "d89496dcebf0ad6d17ad33a9791edb4abefa3efb09893f2276bf4a54e35cefee",
+      "currentHash": "3aa36adb2472beadc949305b542c4e776c608d7542df51fe60a7ff173726efb8",
+      "sameContentAndEvidence": true,
+      "identicalPreviewSha256": "69967f8743eafc533b8330b151a5ed6254688224e9036b180fbdd995e96c6905",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            957
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            957
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "demos/ph",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "depth": 2,
+      "parentRetained": true,
+      "immutableParentHash": "bff3bff789dc72fa6eed8256c8100217872ebd9e566968a83c0b699020d22410",
+      "currentHash": "bea6231a69b804b47b359d562f360db764f9ca5197aa4665a7da5aca12177c45",
+      "sameContentAndEvidence": true,
+      "identicalPreviewSha256": "6ea7bd47e996d779711033d504100919145c31faaa5ba145fcba90721d271514",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            863
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            863
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    }
+  ],
+  "defaultRetrieval": [
+    {
+      "kind": "Code",
+      "build": "1.0.0-cc62538037",
+      "activeCount": 8,
+      "allCount": 14,
+      "checks": [
+        {
+          "base": "demos/ions",
+          "tool": "search_chemistry",
+          "query": "氯化银沉淀",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ions",
+          "tool": "prepare_lesson",
+          "query": "氯化银沉淀",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ions",
+          "tool": "get_lesson",
+          "query": "122",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell",
+          "tool": "search_chemistry",
+          "query": "双液铜锌原电池",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell",
+          "tool": "prepare_lesson",
+          "query": "双液铜锌原电池",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell",
+          "tool": "get_lesson",
+          "query": "312",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "search_chemistry",
+          "query": "电解熔融氯化钠",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "prepare_lesson",
+          "query": "电解熔融氯化钠",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "get_lesson",
+          "query": "313",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/balance",
+          "tool": "search_chemistry",
+          "query": "工业合成氨",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/balance",
+          "tool": "prepare_lesson",
+          "query": "工业合成氨",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/balance",
+          "tool": "get_lesson",
+          "query": "324",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "table",
+          "tool": "search_chemistry",
+          "query": "元素周期表",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "table",
+          "tool": "prepare_lesson",
+          "query": "元素周期表",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "table",
+          "tool": "get_lesson",
+          "query": "412",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ph",
+          "tool": "search_chemistry",
+          "query": "强酸强碱滴定",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ph",
+          "tool": "prepare_lesson",
+          "query": "强酸强碱滴定",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ph",
+          "tool": "get_lesson",
+          "query": "334",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        }
+      ]
+    },
+    {
+      "kind": "Work",
+      "build": "1.0.0-741d29b7e8",
+      "activeCount": 8,
+      "allCount": 14,
+      "checks": [
+        {
+          "base": "demos/ions",
+          "tool": "search_chemistry",
+          "query": "氯化银沉淀",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ions",
+          "tool": "prepare_lesson",
+          "query": "氯化银沉淀",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ions",
+          "tool": "get_lesson",
+          "query": "122",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell",
+          "tool": "search_chemistry",
+          "query": "双液铜锌原电池",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell",
+          "tool": "prepare_lesson",
+          "query": "双液铜锌原电池",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell",
+          "tool": "get_lesson",
+          "query": "312",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "search_chemistry",
+          "query": "电解熔融氯化钠",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "prepare_lesson",
+          "query": "电解熔融氯化钠",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "get_lesson",
+          "query": "313",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/balance",
+          "tool": "search_chemistry",
+          "query": "工业合成氨",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/balance",
+          "tool": "prepare_lesson",
+          "query": "工业合成氨",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/balance",
+          "tool": "get_lesson",
+          "query": "324",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "table",
+          "tool": "search_chemistry",
+          "query": "元素周期表",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "table",
+          "tool": "prepare_lesson",
+          "query": "元素周期表",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "table",
+          "tool": "get_lesson",
+          "query": "412",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ph",
+          "tool": "search_chemistry",
+          "query": "强酸强碱滴定",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ph",
+          "tool": "prepare_lesson",
+          "query": "强酸强碱滴定",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ph",
+          "tool": "get_lesson",
+          "query": "334",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        }
+      ]
+    },
+    {
+      "kind": "Work",
+      "build": "1.0.0-cc62538037",
+      "activeCount": 8,
+      "allCount": 14,
+      "checks": [
+        {
+          "base": "demos/ions",
+          "tool": "search_chemistry",
+          "query": "氯化银沉淀",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ions",
+          "tool": "prepare_lesson",
+          "query": "氯化银沉淀",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ions",
+          "tool": "get_lesson",
+          "query": "122",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell",
+          "tool": "search_chemistry",
+          "query": "双液铜锌原电池",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell",
+          "tool": "prepare_lesson",
+          "query": "双液铜锌原电池",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell",
+          "tool": "get_lesson",
+          "query": "312",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "search_chemistry",
+          "query": "电解熔融氯化钠",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "prepare_lesson",
+          "query": "电解熔融氯化钠",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "get_lesson",
+          "query": "313",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/balance",
+          "tool": "search_chemistry",
+          "query": "工业合成氨",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/balance",
+          "tool": "prepare_lesson",
+          "query": "工业合成氨",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/balance",
+          "tool": "get_lesson",
+          "query": "324",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "table",
+          "tool": "search_chemistry",
+          "query": "元素周期表",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "table",
+          "tool": "prepare_lesson",
+          "query": "元素周期表",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "table",
+          "tool": "get_lesson",
+          "query": "412",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ph",
+          "tool": "search_chemistry",
+          "query": "强酸强碱滴定",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ph",
+          "tool": "prepare_lesson",
+          "query": "强酸强碱滴定",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        },
+        {
+          "base": "demos/ph",
+          "tool": "get_lesson",
+          "query": "334",
+          "defaultFoundChild": true,
+          "defaultSkippedAllStale": true,
+          "excludedEmpty": true
+        }
+      ]
+    }
+  ],
+  "bytesAfter": 3362074624,
+  "ok": true
+}

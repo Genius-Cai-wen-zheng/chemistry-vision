@@ -42,7 +42,7 @@ books.forEach((b,i)=>{
 const pageById=Object.fromEntries(pages.map(p=>[p.id,p]))
 for(const [id,s] of Object.entries(evidence))for(const k of [id,...s.connect||[]])if(!pageById[k])throw Error('未找到 '+k)
 if(new Set(assets.map(a=>a.id)).size!==assets.length)throw Error('重复素材')
-const media=new Set(),meta={}
+const media=new Set(),meta={},nativeDigests={}
 fs.mkdirSync(dir+'/media',{recursive:true})
 for(const a of assets){
  if(a.additional.some(x=>!pageById[x])||!pageById[a.source]||a.lessons.find(v=>!cards[v]))throw Error(JSON.stringify(a))
@@ -69,7 +69,11 @@ for(const a of assets){
    const mid=a.id.split('/').pop()
    const info=moleculeInfo(mid)
    meta[a.id]=info
-   if(a.kind!=='cloud')fs.writeFileSync(dir+'/media/'+a.key+'.glb',glb(mid))
+   if(a.kind!=='cloud'){
+    const bytes=glb(mid)
+    nativeDigests[a.id]=createHash('sha256').update(bytes).digest('hex')
+    fs.writeFileSync(dir+'/media/'+a.key+'.glb',bytes)
+   }
  }
 }
 for(const t of lessonsOut){
@@ -84,6 +88,7 @@ for(const t of threads){
  }
 }
 fs.writeFileSync(dir+'/models.json',JSON.stringify(meta))
+fs.writeFileSync('work/build/native-check.json',JSON.stringify(nativeDigests))
 const inventory=Object.fromEntries(assets.map(a=>{
  const p=dir+'/media/'+a.key+'.steps.json'
  const steps=a.stepCount?JSON.parse(fs.readFileSync(p,'utf8')).map(x=>[x.name,x.caption,x.explanation,x.parameters.map(e=>[e.label,e.value]),x.question||a.question||'',x.source||a.source]):[]
@@ -93,6 +98,10 @@ fs.writeFileSync('work/build/visuals.json',JSON.stringify(inventory))
 const tables=require('./tables.json')
 const version=1
 fs.writeFileSync(dir+'/library.json',JSON.stringify({version,books,assets,lessons:lessonsOut,pages,vocabulary,threads,tables}))
+// Switching a tab in an exported lecture must change its teaching notes.
+// Keep only public catalog fields here. Original page images stay scoped to the export.
+const guides=Object.fromEntries(assets.map(a=>[a.id,[a.name,a.source,a.additional,a.tip,a.question,a.guide,a.origin]]))
+fs.writeFileSync('work/build/guide-index.json',JSON.stringify(guides))
 fs.writeFileSync('work/build/brief.json',JSON.stringify({books,chapters,lessons,texts:[]}))
 fs.writeFileSync('work/build/stats.json',JSON.stringify({pages:pages.length,lessons:lessons.length,steps:stepsCount,topics:topicCount,figures:allCount,assets:assets.length}))
 console.log('册次',books.length,'页',pages.length,'图表定位',allCount,'活动',assets.length,'章节链接',links.length)

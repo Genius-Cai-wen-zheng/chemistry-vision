@@ -1,0 +1,1077 @@
+{
+ "start": "2026-12-27T09:19:43.185776+00:00",
+ "script": "3fd6b3af126d74c1eac94a05e67cc672beafd026e928d1ffbe8b25681cf63b69",
+ "build": {
+  "version": "1.0.0",
+  "build": "0686ebc454fe5127",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "external": [],
+ "errors": [],
+ "checks": [
+  {
+   "id": "1024-01",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V01.html",
+   "resource": "demos/ions",
+   "active": "demos/ions",
+   "steps": [
+    "page:0:58"
+   ],
+   "key": "B1-P58",
+   "embedded": true,
+   "controls": {
+    "button": "必修一 · 第 58 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     739.13330078125,
+     482.9666748046875,
+     164.3000030517578,
+     44
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-01-before.jpg",
+   "visible": "必修一 · 第 58 页　·　PDF 第 64 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-02",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V01.html",
+   "resource": "demos/ions",
+   "active": "demos/ions",
+   "steps": [
+    "precipHelp",
+    "page:2:120"
+   ],
+   "key": "B3-P120",
+   "embedded": true,
+   "controls": {
+    "button": "选择性必修 1 · 第 120 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     208,
+     376.54998779296875,
+     211.3333282470703,
+     44
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-02-before.jpg",
+   "visible": "选择性必修 1 · 第 120 页　·　PDF 第 126 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "583f266f04a452e1037de0a9b5bba7a668508babd6fdd52ea996947305758ca2",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-03",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V01.html",
+   "resource": "demos/ions",
+   "active": "demos/cell",
+   "steps": [
+    "demoNav:cell",
+    "page:2:14"
+   ],
+   "key": "B3-P14",
+   "embedded": false,
+   "controls": {
+    "button": "选择性必修 1 · 第 14 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     739.13330078125,
+     483.433349609375,
+     242.1666717529297,
+     44
+    ],
+    "active": true,
+    "markerBox": [
+     934.4166870117188,
+     495.75,
+     32.76666259765625,
+     19.350006103515625
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-03-before.jpg",
+   "visible": "教材定位\n选择性必修 1 · 第 14 页　·　PDF 第 20 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "after": "1024-03-after.jpg",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-04",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V01.html",
+   "resource": "demos/ions",
+   "active": "demos/cell",
+   "steps": [
+    "demoNav:cell",
+    "cellExplain",
+    "page:2:24"
+   ],
+   "key": "B3-P24",
+   "embedded": false,
+   "controls": {
+    "button": "选择性必修 1 · 第 24 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     453.5333251953125,
+     390.04998779296875,
+     242.16665649414062,
+     44
+    ],
+    "active": true,
+    "markerBox": [
+     648.816650390625,
+     402.3666687011719,
+     32.76666259765625,
+     19.349990844726562
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-04-before.jpg",
+   "visible": "教材定位\n选择性必修 1 · 第 24 页　·　PDF 第 30 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-05",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V01.html",
+   "resource": "demos/ions",
+   "active": "demos/cell/electrolysis",
+   "steps": [
+    "demoNav:cell",
+    "cellTab:electrolysis",
+    "page:2:25"
+   ],
+   "key": "B3-P25",
+   "embedded": false,
+   "controls": {
+    "button": "选择性必修 1 · 第 25 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     739.13330078125,
+     533.433349609375,
+     242.1666717529297,
+     44
+    ],
+    "active": true,
+    "markerBox": [
+     934.4166870117188,
+     545.75,
+     32.76666259765625,
+     19.350006103515625
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-05-before.jpg",
+   "visible": "教材定位\n选择性必修 1 · 第 25 页　·　PDF 第 31 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "after": "1024-05-after.jpg",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-06",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V02.html",
+   "resource": "demos/cell",
+   "active": "demos/cell/electrolysis",
+   "steps": [
+    "cellTab:electrolysis",
+    "page:2:25"
+   ],
+   "key": "B3-P25",
+   "embedded": true,
+   "controls": {
+    "button": "选择性必修 1 · 第 25 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     739.13330078125,
+     533.433349609375,
+     203.18333435058594,
+     44
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-06-before.jpg",
+   "visible": "选择性必修 1 · 第 25 页　·　PDF 第 31 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "9f16cd8b38004d2fe95426a2cf9eff7d70eaa55ae311e44c9203db94124a9b02",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-07",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V02.html",
+   "resource": "demos/cell",
+   "active": "demos/ions",
+   "steps": [
+    "demoNav:ions",
+    "page:0:58"
+   ],
+   "key": "B1-P58",
+   "embedded": false,
+   "controls": {
+    "button": "必修一 · 第 58 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     739.13330078125,
+     482.9666748046875,
+     203.28334045410156,
+     44
+    ],
+    "active": true,
+    "markerBox": [
+     895.5333251953125,
+     495.2833251953125,
+     32.76666259765625,
+     19.349990844726562
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-07-before.jpg",
+   "visible": "教材定位\n必修一 · 第 58 页　·　PDF 第 64 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "after": "1024-07-after.jpg",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-08",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V02.html",
+   "resource": "demos/cell",
+   "active": "demos/ions",
+   "steps": [
+    "demoNav:ions",
+    "precipHelp",
+    "page:2:120"
+   ],
+   "key": "B3-P120",
+   "embedded": false,
+   "controls": {
+    "button": "选择性必修 1 · 第 120 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     208,
+     376.54998779296875,
+     250.31666564941406,
+     44
+    ],
+    "active": true,
+    "markerBox": [
+     411.433349609375,
+     388.8666687011719,
+     32.76666259765625,
+     19.349990844726562
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-08-before.jpg",
+   "visible": "教材定位\n选择性必修 1 · 第 120 页　·　PDF 第 126 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-09",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V02.html",
+   "resource": "demos/cell",
+   "active": "demos/balance",
+   "steps": [
+    "demoNav:balance",
+    "eqNote",
+    "page:2:85"
+   ],
+   "key": "B3-P85",
+   "embedded": false,
+   "controls": {
+    "button": "选择性必修 1 · 第 85 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     208,
+     433.16668701171875,
+     242.1666717529297,
+     44
+    ],
+    "active": true,
+    "markerBox": [
+     403.2833251953125,
+     445.48333740234375,
+     32.76666259765625,
+     19.349990844726562
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-09-before.jpg",
+   "visible": "教材定位\n选择性必修 1 · 第 85 页　·　PDF 第 91 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-10",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V03.html",
+   "resource": "demos/cell/electrolysis",
+   "active": "demos/cell",
+   "steps": [
+    "cellTab:battery",
+    "page:2:14"
+   ],
+   "key": "B3-P14",
+   "embedded": true,
+   "controls": {
+    "button": "选择性必修 1 · 第 14 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     739.13330078125,
+     483.433349609375,
+     203.18333435058594,
+     44
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-10-before.jpg",
+   "visible": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-11",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V04.html",
+   "resource": "demos/balance",
+   "active": "demos/balance",
+   "steps": [
+    "eqNote",
+    "page:2:85"
+   ],
+   "key": "B3-P85",
+   "embedded": true,
+   "controls": {
+    "button": "选择性必修 1 · 第 85 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     208,
+     433.16668701171875,
+     203.18333435058594,
+     44
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-11-before.jpg",
+   "visible": "选择性必修 1 · 第 85 页　·　PDF 第 91 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "a5594b2730b958bae20faa53511efe14c7965b99d580b6da24b3c3ce0256162c",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1024-12",
+   "screen": [
+    1024,
+    600
+   ],
+   "offline": true,
+   "file": "V05.html",
+   "resource": "table",
+   "active": "table",
+   "steps": [
+    "eInfo",
+    "page:1:14"
+   ],
+   "key": "B2-P14",
+   "embedded": true,
+   "controls": {
+    "button": "必修二 · 第 14 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     208,
+     421.54998779296875,
+     164.3000030517578,
+     44
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1024-12-before.jpg",
+   "visible": "必修二 · 第 14 页　·　PDF 第 21 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "a7bf0e96f8c2d45f03e0f1ee0df7cd45b716cf9a4d236367d9a64bb3763509bb",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-01",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V01.html",
+   "resource": "demos/ions",
+   "active": "demos/ions",
+   "steps": [
+    "page:0:58"
+   ],
+   "key": "B1-P58",
+   "embedded": true,
+   "controls": {
+    "button": "必修一 · 第 58 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     1022.8499755859375,
+     690.9833374023438,
+     168.93333435058594,
+     44
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "visible": "必修一 · 第 58 页　·　PDF 第 64 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-02",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V01.html",
+   "resource": "demos/ions",
+   "active": "demos/ions",
+   "steps": [
+    "precipHelp",
+    "page:2:120"
+   ],
+   "key": "B3-P120",
+   "embedded": true,
+   "controls": {
+    "button": "选择性必修 1 · 第 120 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     379.6000061035156,
+     462.76666259765625,
+     217.31666564941406,
+     44.383331298828125
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "visible": "选择性必修 1 · 第 120 页　·　PDF 第 126 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "583f266f04a452e1037de0a9b5bba7a668508babd6fdd52ea996947305758ca2",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-03",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V01.html",
+   "resource": "demos/ions",
+   "active": "demos/cell",
+   "steps": [
+    "demoNav:cell",
+    "page:2:14"
+   ],
+   "key": "B3-P14",
+   "embedded": false,
+   "controls": {
+    "button": "选择性必修 1 · 第 14 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     1022.8499755859375,
+     590.6666870117188,
+     249.01666259765625,
+     44
+    ],
+    "active": true,
+    "markerBox": [
+     1223.683349609375,
+     602.7000122070312,
+     33.69999694824219,
+     19.916671752929688
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1366-03-before.jpg",
+   "visible": "教材定位\n选择性必修 1 · 第 14 页　·　PDF 第 20 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "after": "1366-03-after.jpg",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-04",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V01.html",
+   "resource": "demos/ions",
+   "active": "demos/cell",
+   "steps": [
+    "demoNav:cell",
+    "cellExplain",
+    "page:2:24"
+   ],
+   "key": "B3-P24",
+   "embedded": false,
+   "controls": {
+    "button": "选择性必修 1 · 第 24 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     632.066650390625,
+     476.6499938964844,
+     249.01666259765625,
+     44.38334655761719
+    ],
+    "active": true,
+    "markerBox": [
+     832.9000244140625,
+     488.8833312988281,
+     33.70001220703125,
+     19.916671752929688
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1366-04-before.jpg",
+   "visible": "教材定位\n选择性必修 1 · 第 24 页　·　PDF 第 30 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-05",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V01.html",
+   "resource": "demos/ions",
+   "active": "demos/cell/electrolysis",
+   "steps": [
+    "demoNav:cell",
+    "cellTab:electrolysis",
+    "page:2:25"
+   ],
+   "key": "B3-P25",
+   "embedded": false,
+   "controls": {
+    "button": "选择性必修 1 · 第 25 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     1022.8499755859375,
+     640.8333129882812,
+     249.01666259765625,
+     44
+    ],
+    "active": true,
+    "markerBox": [
+     1223.683349609375,
+     652.86669921875,
+     33.69999694824219,
+     19.916671752929688
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1366-05-before.jpg",
+   "visible": "教材定位\n选择性必修 1 · 第 25 页　·　PDF 第 31 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "after": "1366-05-after.jpg",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-06",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V02.html",
+   "resource": "demos/cell",
+   "active": "demos/cell/electrolysis",
+   "steps": [
+    "cellTab:electrolysis",
+    "page:2:25"
+   ],
+   "key": "B3-P25",
+   "embedded": true,
+   "controls": {
+    "button": "选择性必修 1 · 第 25 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     1022.8499755859375,
+     640.8333129882812,
+     208.93333435058594,
+     44
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "visible": "选择性必修 1 · 第 25 页　·　PDF 第 31 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "9f16cd8b38004d2fe95426a2cf9eff7d70eaa55ae311e44c9203db94124a9b02",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-07",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V02.html",
+   "resource": "demos/cell",
+   "active": "demos/ions",
+   "steps": [
+    "demoNav:ions",
+    "page:0:58"
+   ],
+   "key": "B1-P58",
+   "embedded": false,
+   "controls": {
+    "button": "必修一 · 第 58 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     1022.8499755859375,
+     639.9833374023438,
+     209.01666259765625,
+     44
+    ],
+    "active": true,
+    "markerBox": [
+     1183.683349609375,
+     652.0166625976562,
+     33.69999694824219,
+     19.916671752929688
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1366-07-before.jpg",
+   "visible": "教材定位\n必修一 · 第 58 页　·　PDF 第 64 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "after": "1366-07-after.jpg",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-08",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V02.html",
+   "resource": "demos/cell",
+   "active": "demos/ions",
+   "steps": [
+    "demoNav:ions",
+    "precipHelp",
+    "page:2:120"
+   ],
+   "key": "B3-P120",
+   "embedded": false,
+   "controls": {
+    "button": "选择性必修 1 · 第 120 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     379.6000061035156,
+     462.76666259765625,
+     257.3999938964844,
+     44.383331298828125
+    ],
+    "active": true,
+    "markerBox": [
+     588.816650390625,
+     475,
+     33.69999694824219,
+     19.916671752929688
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1366-08-before.jpg",
+   "visible": "教材定位\n选择性必修 1 · 第 120 页　·　PDF 第 126 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-09",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V02.html",
+   "resource": "demos/cell",
+   "active": "demos/balance",
+   "steps": [
+    "demoNav:balance",
+    "eqNote",
+    "page:2:85"
+   ],
+   "key": "B3-P85",
+   "embedded": false,
+   "controls": {
+    "button": "选择性必修 1 · 第 85 页\n定位",
+    "marker": "定位",
+    "count": 1,
+    "box": [
+     379.6000061035156,
+     521.0333251953125,
+     249.01666259765625,
+     44.383331298828125
+    ],
+    "active": true,
+    "markerBox": [
+     580.433349609375,
+     533.2666625976562,
+     33.69999694824219,
+     19.916671752929688
+    ],
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "before": "1366-09-before.jpg",
+   "visible": "教材定位\n选择性必修 1 · 第 85 页　·　PDF 第 91 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-10",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V03.html",
+   "resource": "demos/cell/electrolysis",
+   "active": "demos/cell",
+   "steps": [
+    "cellTab:battery",
+    "page:2:14"
+   ],
+   "key": "B3-P14",
+   "embedded": true,
+   "controls": {
+    "button": "选择性必修 1 · 第 14 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     1022.8499755859375,
+     590.6666870117188,
+     208.93333435058594,
+     44
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "visible": "选择性必修 1 · 第 14 页　·　PDF 第 20 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-11",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V04.html",
+   "resource": "demos/balance",
+   "active": "demos/balance",
+   "steps": [
+    "eqNote",
+    "page:2:85"
+   ],
+   "key": "B3-P85",
+   "embedded": true,
+   "controls": {
+    "button": "选择性必修 1 · 第 85 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     379.6000061035156,
+     521.0333251953125,
+     208.93333435058594,
+     44.383331298828125
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "visible": "选择性必修 1 · 第 85 页　·　PDF 第 91 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "a5594b2730b958bae20faa53511efe14c7965b99d580b6da24b3c3ce0256162c",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  },
+  {
+   "id": "1366-12",
+   "screen": [
+    1366,
+    768
+   ],
+   "offline": true,
+   "file": "V05.html",
+   "resource": "table",
+   "active": "table",
+   "steps": [
+    "eInfo",
+    "page:1:14"
+   ],
+   "key": "B2-P14",
+   "embedded": true,
+   "controls": {
+    "button": "必修二 · 第 14 页",
+    "marker": "",
+    "count": 0,
+    "box": [
+     379.6000061035156,
+     509.066650390625,
+     168.93333435058594,
+     44.383331298828125
+    ],
+    "active": true,
+    "markerBox": null,
+    "markerFits": true,
+    "overflow": 0,
+    "mainOverflow": 0
+   },
+   "visible": "必修二 · 第 14 页　·　PDF 第 21 页\n复位\n旋转",
+   "images": 1,
+   "imageSHA": "a7bf0e96f8c2d45f03e0f1ee0df7cd45b716cf9a4d236367d9a64bb3763509bb",
+   "targetPass": true,
+   "markerPass": true,
+   "resultPass": true,
+   "reset": true,
+   "pass": true
+  }
+ ],
+ "browser": "Firefox 153.0",
+ "finish": "2026-12-27T09:20:55.333267+00:00"
+}

@@ -1,0 +1,130 @@
+{
+  "before": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "after": "358f62f4600ac7112d84600e2ff79e7a460c620ccd63d2cf70279f813f80d9fb",
+  "normalShellInstall": true,
+  "workspaceReused": true,
+  "userFilesPreserved": {
+    "教案": 2,
+    "个人资料": 22,
+    "备课素材": 1
+  },
+  "planReadable": true,
+  "bankInitiallyEmpty": true,
+  "bankAfterUpgrade": [
+    "说明.md"
+  ],
+  "configPreserved": true,
+  "launchersUpdated": 11,
+  "bindings": [
+    {
+      "client": "Code",
+      "bridgeBuild": null,
+      "application": "1.0.0-358f62f460",
+      "tools": 17,
+      "export": "demos/ions",
+      "readVisualPixels": [
+        1250,
+        742
+      ]
+    },
+    {
+      "client": "Work",
+      "bridgeBuild": "1.0.0-358f62f460",
+      "application": "1.0.0-358f62f460",
+      "tools": 17,
+      "export": "demos/cell",
+      "readVisualPixels": [
+        1250,
+        826
+      ]
+    },
+    {
+      "client": "Work",
+      "bridgeBuild": "1.0.0-741d29b7e8",
+      "application": "1.0.0-358f62f460",
+      "tools": 17,
+      "export": "demos/cell/electrolysis",
+      "readVisualPixels": [
+        1250,
+        826
+      ]
+    },
+    {
+      "client": "Code",
+      "bridgeBuild": null,
+      "application": "1.0.0-358f62f460",
+      "tools": 17,
+      "export": "demos/balance",
+      "readVisualPixels": [
+        1250,
+        682
+      ]
+    },
+    {
+      "client": "Work",
+      "bridgeBuild": "1.0.0-358f62f460",
+      "application": "1.0.0-358f62f460",
+      "tools": 17,
+      "export": "table",
+      "readVisualPixels": [
+        1250,
+        797
+      ]
+    }
+  ],
+  "personal": [
+    {
+      "base": null,
+      "before": "已选用",
+      "after": "已选用",
+      "previewPreserved": true,
+      "previewSha256": "c4f1566eafe1b09379cbc521640c74067b63f92048ed162aea0649131855deaa"
+    },
+    {
+      "base": "demos/ions",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3"
+    },
+    {
+      "base": "demos/cell",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "91aba096dd06c8030c60ad7a91520b0d3af69215c3632e73649fffb38f3e0130"
+    },
+    {
+      "base": "demos/cell/electrolysis",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "c4ef5efc33670760a51169fd86d2a74d8464901136377909d46109fff4184f10"
+    },
+    {
+      "base": "demos/balance",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "09e923c2c690944a01fbb63e361fc19fd1c5b021b2a6cd87daf6babfe731af73"
+    },
+    {
+      "base": "table",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "69967f8743eafc533b8330b151a5ed6254688224e9036b180fbdd995e96c6905"
+    },
+    {
+      "base": "demos/ph",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "6ea7bd47e996d779711033d504100919145c31faaa5ba145fcba90721d271514"
+    }
+  ],
+  "directReuseOfStaleBlocked": true,
+  "directReuseRejections": 6,
+  "bytesAtCheck": 3353919488,
+  "ok": true
+}

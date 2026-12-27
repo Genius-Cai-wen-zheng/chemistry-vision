@@ -1,0 +1,144 @@
+{
+  "before": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "after": "358f62f4600ac7112d84600e2ff79e7a460c620ccd63d2cf70279f813f80d9fb",
+  "preUpgradeRecords": 7,
+  "independentControl": {
+    "createdBy": "1.0.0-741d29b7e8",
+    "when": "after shell upgrade, via installed old program",
+    "base": "B3-P14"
+  },
+  "observations": [
+    {
+      "build": "1.0.0-741d29b7e8",
+      "stageTrimmedSha256": "904069e94a7dfb8941618f6761c72bbee3aec9c1dc48ad0989bdaa4c61ab2118",
+      "unchangedDemoMetadataSha256": "4c20dd29575898791bb7e46bed585c8fe821d7a353a82b2ee8125fc2faeb102f",
+      "textbookJsSha256": "308c2de1a8de7130032ef76ff2bfcca469240bc396c71f265f681927a0abe9ba",
+      "readings": [
+        {
+          "base": null,
+          "status": "已选用",
+          "inDefault": true,
+          "immutableBaseHash": "2b5eeab39854e924e6c710670c0c2c05b01fbdc87aad16ede823de50ab90ce86",
+          "previewSha256": "c4f1566eafe1b09379cbc521640c74067b63f92048ed162aea0649131855deaa"
+        },
+        {
+          "base": "demos/ions",
+          "status": "已选用",
+          "inDefault": true,
+          "immutableBaseHash": "68fb6e4410202e98aaf2dbee1f3aebb3aa353d348443683667a06c2dd5498151",
+          "previewSha256": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3"
+        },
+        {
+          "base": "demos/cell",
+          "status": "已选用",
+          "inDefault": true,
+          "immutableBaseHash": "67d747ca043937f8374c035cb9846aa0c45ca631d2ae71f89d65029f88981275",
+          "previewSha256": "91aba096dd06c8030c60ad7a91520b0d3af69215c3632e73649fffb38f3e0130"
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "status": "已选用",
+          "inDefault": true,
+          "immutableBaseHash": "2afe6c2d09e1ef94692d983a2bb8755fe2a8e88a76a1f4708bddac4d3900992d",
+          "previewSha256": "c4ef5efc33670760a51169fd86d2a74d8464901136377909d46109fff4184f10"
+        },
+        {
+          "base": "demos/balance",
+          "status": "已选用",
+          "inDefault": true,
+          "immutableBaseHash": "60bcca998202aa0c652ce346efa6512df89f0f4b55d29f8b21d1ecf27c1f060d",
+          "previewSha256": "09e923c2c690944a01fbb63e361fc19fd1c5b021b2a6cd87daf6babfe731af73"
+        },
+        {
+          "base": "table",
+          "status": "已选用",
+          "inDefault": true,
+          "immutableBaseHash": "d89496dcebf0ad6d17ad33a9791edb4abefa3efb09893f2276bf4a54e35cefee",
+          "previewSha256": "69967f8743eafc533b8330b151a5ed6254688224e9036b180fbdd995e96c6905"
+        },
+        {
+          "base": "demos/ph",
+          "status": "已选用",
+          "inDefault": true,
+          "immutableBaseHash": "bff3bff789dc72fa6eed8256c8100217872ebd9e566968a83c0b699020d22410",
+          "previewSha256": "6ea7bd47e996d779711033d504100919145c31faaa5ba145fcba90721d271514"
+        },
+        {
+          "base": "B3-P14",
+          "status": "已选用",
+          "inDefault": true,
+          "immutableBaseHash": "9c96f2507da71419dcb5e13b10a3a277013c0a49756f55a80d0036d04b39e2ff",
+          "previewSha256": "5476104312f0c58d1e0e7fec29aaa664e6dc4ca2010d7744fbd1cd55f96a50ca"
+        }
+      ]
+    },
+    {
+      "build": "1.0.0-358f62f460",
+      "stageTrimmedSha256": "5b007862d1013a21adaef00362a0c0adea2b3cda38922912615b712e972725d7",
+      "unchangedDemoMetadataSha256": "4c20dd29575898791bb7e46bed585c8fe821d7a353a82b2ee8125fc2faeb102f",
+      "textbookJsSha256": "308c2de1a8de7130032ef76ff2bfcca469240bc396c71f265f681927a0abe9ba",
+      "readings": [
+        {
+          "base": null,
+          "status": "已选用",
+          "inDefault": true,
+          "immutableBaseHash": "2b5eeab39854e924e6c710670c0c2c05b01fbdc87aad16ede823de50ab90ce86",
+          "previewSha256": "c4f1566eafe1b09379cbc521640c74067b63f92048ed162aea0649131855deaa"
+        },
+        {
+          "base": "demos/ions",
+          "status": "底稿有更新",
+          "inDefault": false,
+          "immutableBaseHash": "68fb6e4410202e98aaf2dbee1f3aebb3aa353d348443683667a06c2dd5498151",
+          "previewSha256": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3"
+        },
+        {
+          "base": "demos/cell",
+          "status": "底稿有更新",
+          "inDefault": false,
+          "immutableBaseHash": "67d747ca043937f8374c035cb9846aa0c45ca631d2ae71f89d65029f88981275",
+          "previewSha256": "91aba096dd06c8030c60ad7a91520b0d3af69215c3632e73649fffb38f3e0130"
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "status": "底稿有更新",
+          "inDefault": false,
+          "immutableBaseHash": "2afe6c2d09e1ef94692d983a2bb8755fe2a8e88a76a1f4708bddac4d3900992d",
+          "previewSha256": "c4ef5efc33670760a51169fd86d2a74d8464901136377909d46109fff4184f10"
+        },
+        {
+          "base": "demos/balance",
+          "status": "底稿有更新",
+          "inDefault": false,
+          "immutableBaseHash": "60bcca998202aa0c652ce346efa6512df89f0f4b55d29f8b21d1ecf27c1f060d",
+          "previewSha256": "09e923c2c690944a01fbb63e361fc19fd1c5b021b2a6cd87daf6babfe731af73"
+        },
+        {
+          "base": "table",
+          "status": "底稿有更新",
+          "inDefault": false,
+          "immutableBaseHash": "d89496dcebf0ad6d17ad33a9791edb4abefa3efb09893f2276bf4a54e35cefee",
+          "previewSha256": "69967f8743eafc533b8330b151a5ed6254688224e9036b180fbdd995e96c6905"
+        },
+        {
+          "base": "demos/ph",
+          "status": "底稿有更新",
+          "inDefault": false,
+          "immutableBaseHash": "bff3bff789dc72fa6eed8256c8100217872ebd9e566968a83c0b699020d22410",
+          "previewSha256": "6ea7bd47e996d779711033d504100919145c31faaa5ba145fcba90721d271514"
+        },
+        {
+          "base": "B3-P14",
+          "status": "已选用",
+          "inDefault": true,
+          "immutableBaseHash": "9c96f2507da71419dcb5e13b10a3a277013c0a49756f55a80d0036d04b39e2ff",
+          "previewSha256": "5476104312f0c58d1e0e7fec29aaa664e6dc4ca2010d7744fbd1cd55f96a50ca"
+        }
+      ]
+    }
+  ],
+  "changedAssociationSamples": 5,
+  "unchangedDemoSuspended": true,
+  "unattachedAndPageBoundPreserved": true,
+  "ok": true
+}

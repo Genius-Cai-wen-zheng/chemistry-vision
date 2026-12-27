@@ -1,0 +1,131 @@
+{
+ "started": "2026-12-27T08:42:11.024536+00:00",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "fb37c21bd6369d8c",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "files": {
+  "work/chemview": "cccdc329ebb7f3abadd9ff8faa817991bb8ddb332561b98faf528267315af6f3",
+  "work/build/scene-version.json": "ef70c60aa9d75f9683507d9a3663001a29e6796f928dc106fc392b1036a08a79",
+  "dist/app.js": "b2385fbaca0dc04bba49ac896dcfcf8e027bb6a0eb3bab24e3404a5a66493b39",
+  "dist/app.css": "c70f20677c0d9eeb0dfe9fe2b6e478b7d4e17151353bf1669a2b4164b5576b96",
+  "dist/index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+  "dist/data/library.json": "8738f3f2003778febe9cfbba7b457ba2b8ebe8b1e1e4b704768cb41f3cc42552",
+  "dist/data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "dist/data/stage.html": "904069e94a7dfb8941618f6761c72bbee3aec9c1dc48ad0989bdaa4c61ab2118",
+  "dist/data/chemistry.sqlite": "0487709b76bc91e9959a62254f912b79ef7b6b559ef2a72f93513a48e397b689",
+  "dist/data/media/ecc3e15cc394543855.steps.json": "cb94cef01858bf3fd277614ea2e046473ba0bcedeffc2147356a27947c04653c",
+  "dist/data/media/ef9c09c7a5f33c95c9.steps.json": "2e41b982016780bd2f0bfd16fadbb58b5a5316de78ef62bafb54fea272827414",
+  "dist/data/media/c9173fb83788a532a4.steps.json": "a35d2bffe8ba781279628f8561afc2b358631f4bb869ead7473016d0ebcdc2ac",
+  "dist/pages/1/64.webp": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+  "dist/pages/1/67.webp": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+  "dist/pages/3/20.webp": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+  "dist/pages/3/30.webp": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+  "dist/pages/3/31.webp": "9f16cd8b38004d2fe95426a2cf9eff7d70eaa55ae311e44c9203db94124a9b02"
+ },
+ "script": "d934084bb66e7fe4c19b031707d7b3b09c3453cec04b83efb4f73e17c4ca83cf",
+ "release": "original",
+ "materials": {
+  "demos/ions": {
+   "file": "V01.html",
+   "key": "c9173fb83788a532a4",
+   "name": "氯化银沉淀",
+   "size": 3287584,
+   "sha256": "161cf8865da9f54b3e1675733e8542dc2ceafc0b68abda6d9504998128e59580",
+   "primary": "B1-P61",
+   "additional": [],
+   "images": {
+    "B1-P61": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870"
+   },
+   "steps": 5
+  },
+  "demos/cell": {
+   "file": "V02.html",
+   "key": "ecc3e15cc394543855",
+   "name": "双液铜锌原电池",
+   "size": 3521633,
+   "sha256": "22e137276a2f319921b6190a18b29fb22c29c3902fffa5aa08170e6725c2747c",
+   "primary": "B3-P14",
+   "additional": [
+    "B3-P24"
+   ],
+   "images": {
+    "B3-P14": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "B3-P24": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890"
+   },
+   "steps": 5
+  },
+  "demos/cell/electrolysis": {
+   "file": "V03.html",
+   "key": "ef9c09c7a5f33c95c9",
+   "name": "电解熔融氯化钠",
+   "size": 3521619,
+   "sha256": "8c938d9ec3e49e988793d3149b2c1503f9c5ea5a4d4663ff65920b62f9c3faab",
+   "primary": "B3-P24",
+   "additional": [
+    "B3-P14"
+   ],
+   "images": {
+    "B3-P14": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "B3-P24": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890"
+   },
+   "steps": 5
+  }
+ },
+ "sources": {
+  "B1-P58": {
+   "book": 1,
+   "paper": 58,
+   "pdf": 64,
+   "file": "dist/pages/1/64.webp",
+   "sha256": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366"
+  },
+  "B1-P61": {
+   "book": 1,
+   "paper": 61,
+   "pdf": 67,
+   "file": "dist/pages/1/67.webp",
+   "sha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870"
+  },
+  "B3-P14": {
+   "book": 3,
+   "paper": 14,
+   "pdf": 20,
+   "file": "dist/pages/3/20.webp",
+   "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe"
+  },
+  "B3-P24": {
+   "book": 3,
+   "paper": 24,
+   "pdf": 30,
+   "file": "dist/pages/3/30.webp",
+   "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890"
+  },
+  "B3-P25": {
+   "book": 3,
+   "paper": 25,
+   "pdf": 31,
+   "file": "dist/pages/3/31.webp",
+   "sha256": "9f16cd8b38004d2fe95426a2cf9eff7d70eaa55ae311e44c9203db94124a9b02"
+  }
+ },
+ "mcp": "1.29.0",
+ "request": {
+  "visuals": [
+   "demos/ions",
+   "demos/cell",
+   "demos/cell/electrolysis"
+  ],
+  "visualFormats": [
+   "html"
+  ],
+  "title": "离线原书核验"
+ },
+ "server": [
+  "chemview",
+  "1.0.0"
+ ],
+ "manifestSHA": "ba776edecda8c8c2a47c98beaf6f92fb4195f2cebd8122dcd0f158715de65e65",
+ "finished": "2026-12-27T08:42:11.575506+00:00"
+}

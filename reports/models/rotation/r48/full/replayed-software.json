@@ -1,0 +1,8561 @@
+{
+ "mode": "software",
+ "frames": 876,
+ "checks": [
+  {
+   "id": "lab/mol/2butanolR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/2butanolS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/2chloropropane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/AsH3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/BF3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/BHET",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/Br2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C2H2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C2H4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C2H4Br2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C2H5Br",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C2H5Cl",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C2H6",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C3H6",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C3H8",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C60",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C6H12",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C6H5OH",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CBr4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CCl3H",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CCl4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CF4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH2Cl2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3CH2OH",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3CHO",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3COCH3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3COCl",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3COOCH2CH3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3COOH",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3Cl",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3I",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3NH2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3OCH3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH3OH",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CH4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CO",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CO2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/COCl2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/CS2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/Cl2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ClO",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ClO2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/DEC",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/DMC",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/EMC",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/F2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/GeH4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/H2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/H2CO3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/H2O",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/H2O2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/H2S",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/H2SO4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/H2Se",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/H2Te",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/H3PO4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HBr",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HCHO",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HCN",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HCOOH",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HCl",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HClO",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HF",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HI",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HNO2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HNO3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/HgCl2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/I2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/N2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/N2O4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/NF3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/NH3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/NO",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/NO2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/NOCl",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 3,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/O2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/O3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/P4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/PCl3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/PCl5",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/PH3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/S8",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/SF6",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/SO2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/SO3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/SbH3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/SiH4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/SnH4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/TNT",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/acetamide",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/aceticAnhydride",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/acetoneCyanohydrin",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/acrolein",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/acrylatebutyl",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/acrylic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/acrylonitrile",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 1,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/adenine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 4,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/adipic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/alagly",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/alanineDipep",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/alanineR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/alanineS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/aldolR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/aldolS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/allylChloride",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/alphaHydroxyIsobutyric",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/alphamaltose",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/aminobutyricS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/aminocaproic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/aniline",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/anisole",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/anthracene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 7,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/artemether",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/artemisinin",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/aspirin",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzalchloride",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzaldehyde",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 1,
+      "rigidMatches": 1,
+      "examples": [
+       [
+        573,
+        270,
+        1,
+        0,
+        1
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzenesulfonic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzoapyrene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 10,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzoic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzoylAcetaldehyde",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzoylAcetic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzylacetate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzylalcohol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzylbenzoate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/benzylchloride",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/biphenyl",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/bisDemethoxycurcumin",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 4,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/bisphenolA",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/bromoBenzene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/but1anol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/but1ene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/but1yne",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/but2yne",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butadiene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butanal",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butanenitrile",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butanone",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 1,
+      "rigidMatches": 1,
+      "examples": [
+       [
+        465,
+        284,
+        1,
+        0,
+        1
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/buteneDiolE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/buteneDiolZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butenediClE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butenediClZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butenoicE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butenoicZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butylbenzene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butylchloroacetate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butylcyanoacetate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 1,
+      "divergent": 3,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butylcyanoacrylate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 1,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/butyric",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/caffeine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 4,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/chloroBenzene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/chloroDiene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/chloroacetic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/chloroethene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/chlorogenic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 3,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/chloropropane1",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/chloropropanoic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/cinnamicE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/cis2butene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/citric",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 3,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/coumarin",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 5,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/crotonaldehydeE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/crotonaldehydeZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/crown12",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/crown15",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/crown18",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/cyclobutane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/cyclohexanone",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/cyclohexene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/cyclopentadiene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/cyclopentane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/cyclopropane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/cysteine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/cytosine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 3,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/deoxyribose",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dibromoetheneE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dibromoetheneZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dibromopropaneR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dibromopropaneS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dibutylphthalate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dichloro11",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dichloroethane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dichloroethene11",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dichloroetheneE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dichloroetheneZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dichloropropaneR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dichloropropaneS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/diethyleneGlycol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dimethylTerephthalate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dimethylbutane22",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dimethylbutane23",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dimethylethylheptaneRR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dimethylnaphthalene26",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 5,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/dimethylpropanal",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/diphenylbutadiene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/diphenylmethane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/divinylBenzeneM",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/divinylBenzeneO",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/divinylBenzeneP",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/elaidic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/epichlorohydrinR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/epichlorohydrinS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ether",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethoxypropane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylamine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylbenzene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylbenzoate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylcyanoacrylate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 1,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylcyclohexane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethyleneCarbonate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylenechlorohydrin",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylenediamine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethyleneoxide",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylformate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylhexene32E",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylhexene32Z",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ethylpropionate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/eugenol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/formamide",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/fructoseB",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/fructoseLin",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/fumaric",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 3,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/furandioic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 4,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/gallic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glucoseA",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glucoseB",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glucoseLin",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glutamic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glutathione",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 4,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glyala",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glyceraldehydeR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glyceraldehydeS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glycerol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glycine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glycol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/glyoxal",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/guanine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 4,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/halogenR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/halogenS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/halothaneR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/halothaneS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/heptane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/heptanone2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/heptene1",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/heptyne1",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexadecane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexadieneEE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexadieneEZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexadieneZZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexamethylene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexene1",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexene2E",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexene2Z",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexene3E",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexene3Z",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hexyne1",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/iButane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/iPentane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ile",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/imethylpropene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/iprMethoxy",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/isoButanol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/isoButylbenzene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/isobutylcyanoacrylate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/isobutyraldehyde",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/isobutyric",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/isooctane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/isoprene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/jasmineE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/jasmineZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/lacticR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/lacticS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/lactonitrileR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/lactonitrileS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/leucine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/linoleic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 3,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/lysine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/mCresol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/mHydroxybenzoate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/mHydroxybenzoic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/mHydroxymethylbenzoate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/mMethylphthalate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/mNitroPhenol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/mXylene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/maleic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 3,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/malicS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/mesalazine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/mesoDibromobutane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methionine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methoxyethane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methoxyethanol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methoxyethylcyanoacrylate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylAcetate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylButanolR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylButanolS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylSalicylate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylbenzoate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylbutanal2R",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylbutanal2S",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylbutanal3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylbutanone3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 1,
+      "rigidMatches": 1,
+      "examples": [
+       [
+        429,
+        189,
+        1,
+        0,
+        1
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylbutene22",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylbutyne31",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylcyanoacrylate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylcyclohexane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylformate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylmethacrylate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylmethacrylic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylpentane3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylpentanoic4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylpentene42E",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylpentene42Z",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/methylpropanoate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/nButane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/nPentane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/naphthalene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 5,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/naphthol1",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 5,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/neoPentane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/nitrobenzene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oCoumaricE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oCoumaricZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oCresol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oHydroxybenzaldehyde",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oNitroPhenol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oNitrotoluene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oXylene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/octane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/octene1",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/octylcyanoacrylate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oleic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/oxalic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pBenzenediamine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pCresol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pHydroxybenzaldehyde",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pNitroPhenol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pNitrotoluene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pXylene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/palmitic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pent1ene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pent1yne",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pentadecylcatechol4",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pentadieneE",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pentadieneZ",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pentanal",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pentanoic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pentanone2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pentanone3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/phenanthroline",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 7,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/phenylacetate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/phenylacetic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/phenylalanine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pr1Br",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pr1OH",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pr2Br",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/pr2OH",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/prMethoxy",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/propanal",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/propanoic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/propionamide",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 3,
+      "strict": 1,
+      "rigidMatches": 1,
+      "examples": [
+       [
+        453,
+        284,
+        1,
+        0,
+        1
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/propylacetate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/propylbenzene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/propyne",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 0,
+      "triple": 1,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/retinal",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 6,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/retinol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 5,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/ribose",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/salicylic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/secButylbenzeneR",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/secButylbenzeneS",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/sesamol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/stearic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/styrene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/succinic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/sucrose",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tartaric",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tegdA",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 4,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/terephthalic",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tertAmylAlcohol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tertButylbenzene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tertbutanol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tetrabromoethane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tetrafluoroethylene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 1,
+      "rigidMatches": 1,
+      "examples": [
+       [
+        489,
+        230,
+        1,
+        0,
+        1
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tetramethylbutane2233",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tetramethylpentane2233",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tetramethylpentane2244",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/thr",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/thymine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 3,
+      "triple": 0,
+      "divergent": 2,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/thymol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/toluene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/trans2butene",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/tribromoPhenol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/trichloropropane",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/triethyleneglycol",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/trimethylbutane223",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/trimethylpentane223R",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/trimethylpentane223S",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/trp",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 5,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/uracil",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 3,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/urea",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 3,
+      "strict": 3,
+      "rigidMatches": 3,
+      "examples": [
+       [
+        465,
+        297,
+        0,
+        1,
+        0
+       ],
+       [
+        477,
+        297,
+        1,
+        0,
+        1
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/valine",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 1,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/vinylAcetate",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/vinylOH",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {
+      "double": 1,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/mol/vitaminc",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 2,
+      "triple": 0,
+      "divergent": 0,
+      "strict": 0,
+      "rigidMatches": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/C",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {
+      "double": 28,
+      "triple": 0,
+      "divergent": 7,
+      "strict": 0,
+      "rigidMatches": 0,
+      "examples": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/CO3-ion",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/ClO3-ion",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/ClO4-ion",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/Cu",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/Fe",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/I2-crystal",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/Mg",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/MgO",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/NO3-ion",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/PO4-ion",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/SO3-ion",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/SO4-ion",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/Si",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/SiC",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": false,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/blackP",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/graphite",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/ice-Ih",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  },
+  {
+   "id": "lab/solid/quartz",
+   "frames": [
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true
+    },
+    {
+     "farStrict128": 0,
+     "rawPPM": 0.0,
+     "hasPng": true,
+     "control": {}
+    }
+   ]
+  }
+ ]
+}

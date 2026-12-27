@@ -52,7 +52,8 @@ if __name__=='__main__':
               meanAbs=float(np.mean(diffs)),maxMeanAbs=max(diffs),minFrameStd=min(spread),
               segments=[])
     cue=trace['playbackChapters']
-    assert len(cue)==15
+    mesh=trace.get('topic')=='native'
+    assert len(cue)==(7 if mesh else 15)
     for i,(t,name,description) in enumerate(cue):
         end=cue[i+1][0] if i+1<len(cue) else b[-1]+.04
         sl=np.flatnonzero((b>=t)&(b<end))
@@ -63,5 +64,6 @@ if __name__=='__main__':
     args.out.parent.mkdir(exist_ok=True,parents=True)
     args.out.write_text(json.dumps(data,ensure_ascii=False,indent=1)+'\n')
     assert data['minFrameStd']>10 and data['maxMeanAbs']<1.5
-    assert all(data['segments'][i-1]['changesInside']>=5 for i in (1,2,3,4,5,7,8,9,10))
+    moving=(1,2,4,5,6,7) if mesh else (1,2,3,4,5,7,8,9,10)
+    assert all(data['segments'][i-1]['changesInside']>=5 for i in moving)
     print('All',len(b),'timestamps matched, video content checked, no blank application frames')

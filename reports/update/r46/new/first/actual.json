@@ -1,0 +1,195 @@
+{
+ "start": "2026-12-27T09:00:41.565390+00:00",
+ "build": {
+  "version": "1.0.0",
+  "build": "a670a74a9cd963e2",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "script": "4db29e81d5c342946c43a1b8136d0e04053b5822a6dacea6660cdd7bff575815",
+ "external": [],
+ "errors": [],
+ "checks": [
+  {
+   "id": "demos/ions",
+   "file": "V01.html",
+   "sha256": "5037b85d8ea73d7423e2fac0d392cdabed861606b87a2a20e40944a73194c46c",
+   "offline": true,
+   "initial": {
+    "title": "氯化银沉淀 · 化学视界",
+    "header": "复位\n氯化银沉淀\n教学参考\n批注",
+    "active": "demos/ions",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\nAgNO₃ 与 NaCl 溶液混合\n微观示意 · 粒子计数\n模型说明\nAgNO₃ 溶液NaCl 溶液Ag⁺Ag⁺Ag⁺Ag⁺NO₃⁻NO₃⁻NO₃⁻NO₃⁻Na⁺Na⁺Na⁺Na⁺Cl⁻Cl⁻Cl⁻Cl⁻\nAg⁺ + Cl⁻ → AgCl↓\n白色沉淀　·　每个符号代表等物质的量\n开始混合\n复原\n混合比例\n硝酸银\n4 份\n氯化钠\n4 份\n溶液中剩余份数\nAg⁺　4\nNO₃⁻　4\nNa⁺　4\nCl⁻　4\nAgCl 固体　0 份\n淡化旁观离子\n观察要点\n\n先比较 Ag⁺ 与 Cl⁻ 的份数。沉淀中二者比例为 1∶1，过量的离子和旁观离子仍在水中。\n\n必修一 · 第 58 页\n板书"
+   },
+   "steps": [
+    "precipHelp",
+    "page:2:120"
+   ],
+   "text": "离子计数的边界\n\n假定混合后离子积远大于 AgCl 的溶度积，忽略微量残余、络合和光分解。按化学计量近似计数，显示 0 份并不代表真实浓度严格为零。\n\n符号位置用于说明离子重新分布。底部交错排列代表晶格局部，未画水和溶剂化层。移动路径与时间为分步讲解设计，不表示真实的扩散、成核或沉降轨迹。\n\n选择性必修 1 · 第 120 页",
+   "buttons": [
+    "close",
+    "page:2:120"
+   ],
+   "beforeShot": "V01-help.jpg",
+   "caption": "选择性必修 1 · 第 120 页　·　PDF 第 126 页\n复位\n旋转",
+   "images": 1,
+   "imgSHA": "583f266f04a452e1037de0a9b5bba7a668508babd6fdd52ea996947305758ca2",
+   "same": true,
+   "image": "V01-page.jpg",
+   "returned": {
+    "title": "氯化银沉淀 · 化学视界",
+    "header": "复位\n氯化银沉淀\n教学参考\n批注",
+    "active": "demos/ions",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\nAgNO₃ 与 NaCl 溶液混合\n微观示意 · 粒子计数\n模型说明\nAgNO₃ 溶液NaCl 溶液Ag⁺Ag⁺Ag⁺Ag⁺NO₃⁻NO₃⁻NO₃⁻NO₃⁻Na⁺Na⁺Na⁺Na⁺Cl⁻Cl⁻Cl⁻Cl⁻\nAg⁺ + Cl⁻ → AgCl↓\n白色沉淀　·　每个符号代表等物质的量\n开始混合\n复原\n混合比例\n硝酸银\n4 份\n氯化钠\n4 份\n溶液中剩余份数\nAg⁺　4\nNO₃⁻　4\nNa⁺　4\nCl⁻　4\nAgCl 固体　0 份\n淡化旁观离子\n观察要点\n\n先比较 Ag⁺ 与 Cl⁻ 的份数。沉淀中二者比例为 1∶1，过量的离子和旁观离子仍在水中。\n\n必修一 · 第 58 页\n板书"
+   },
+   "key": "B3-P120"
+  },
+  {
+   "id": "demos/cell",
+   "file": "V02.html",
+   "sha256": "d512ffaab06206bb00e7d77b668c54abb8186d2c582d79669dc16129b38317fe",
+   "offline": true,
+   "initial": {
+    "title": "双液铜锌原电池 · 化学视界",
+    "header": "复位\n双液铜锌原电池\n教学参考\n批注",
+    "active": "demos/cell",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\n铜锌原电池\n熔融 NaCl 电解\n微观示意 · 迁移方向\n模型说明\nAZnSO₄ 溶液CuSO₄ 溶液KCl 盐桥Zn（−）Cu（+）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻K⁺↓↓Zn²⁺Cu²⁺\n转移电子　0.00000 mol\n锌极减轻　0.000 g\n铜极增重　0.000 g\n播放\n复原\n已暂停\n控制电路\n断开电路\n移除盐桥\n隐藏迁移方向\n阳极 · 氧化\n\nZn → Zn²⁺ + 2e⁻\n\n阴极 · 还原\n\nCu²⁺ + 2e⁻ → Cu\n\n观察要点\n\n电子从锌极沿导线流向铜极。盐桥中的阴离子移向锌半电池，阳离子移向铜半电池。移除盐桥后观察变化。\n\n选择性必修 1 · 第 14 页\n板书"
+   },
+   "steps": [
+    "cellTab:electrolysis",
+    "visualGuide"
+   ],
+   "current": {
+    "title": "电解熔融氯化钠 · 化学视界",
+    "header": "回到演示\n电解熔融氯化钠\n教学参考\n批注",
+    "active": "demos/cell/electrolysis",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\n铜锌原电池\n熔融 NaCl 电解\n微观示意 · 迁移方向\n模型说明\n+ DC −熔融 NaCl（隔离产物）石墨（+）铁（−）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻Na⁺←→\n转移电子　0.00000 mol\n生成 Cl₂　0.00000 mol\n生成 Na　0.00000 mol\n播放\n复原\n已暂停\n控制电路\n断开电路\n隐藏迁移方向\n阳极 · 氧化\n\n2Cl⁻ → Cl₂↑ + 2e⁻\n\n阴极 · 还原\n\n2Na⁺ + 2e⁻ → 2Na\n\n观察要点\n\n电源正极连接阳极，负极连接阴极。熔盐中只有离子迁移，电子在外电路传递。这里没有水参与。\n\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 25 页"
+   },
+   "beforeShot": "V02-mode.jpg",
+   "caption": "教学参考\n电解熔融氯化钠\n\n区分导线和熔融电解质中的载流粒子，观察阴极和阳极产物。\n\n微观示意 · 粒子仅标迁移方向，电量与产物按计量关系计算。\n\n关联教材\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 14 页\n选择性必修 1 · 第 25 页\n\n数值、模型或推演的适用范围见演示说明。\n\n原课参考 · 双液铜锌原电池",
+   "buttons": [
+    "close",
+    "source:B3-P24",
+    "source:B3-P14",
+    "source:B3-P25",
+    "originalGuide"
+   ],
+   "image": "V02-guide.jpg",
+   "returned": {
+    "title": "双液铜锌原电池 · 化学视界",
+    "header": "复位\n双液铜锌原电池\n教学参考\n批注",
+    "active": "demos/cell",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\n铜锌原电池\n熔融 NaCl 电解\n微观示意 · 迁移方向\n模型说明\nAZnSO₄ 溶液CuSO₄ 溶液KCl 盐桥Zn（−）Cu（+）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻K⁺↓↓Zn²⁺Cu²⁺\n转移电子　0.00000 mol\n锌极减轻　0.000 g\n铜极增重　0.000 g\n播放\n复原\n已暂停\n控制电路\n断开电路\n移除盐桥\n隐藏迁移方向\n阳极 · 氧化\n\nZn → Zn²⁺ + 2e⁻\n\n阴极 · 还原\n\nCu²⁺ + 2e⁻ → Cu\n\n观察要点\n\n电子从锌极沿导线流向铜极。盐桥中的阴离子移向锌半电池，阳离子移向铜半电池。移除盐桥后观察变化。\n\n选择性必修 1 · 第 14 页\n板书"
+   }
+  },
+  {
+   "id": "demos/cell/electrolysis",
+   "file": "V03.html",
+   "sha256": "8a7161de9a7cb26d462708d961278fb84b8c7cd3172174ccc21a5931c0d21039",
+   "offline": true,
+   "initial": {
+    "title": "电解熔融氯化钠 · 化学视界",
+    "header": "复位\n电解熔融氯化钠\n教学参考\n批注",
+    "active": "demos/cell/electrolysis",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\n铜锌原电池\n熔融 NaCl 电解\n微观示意 · 迁移方向\n模型说明\n+ DC −熔融 NaCl（隔离产物）石墨（+）铁（−）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻Na⁺←→\n转移电子　0.00000 mol\n生成 Cl₂　0.00000 mol\n生成 Na　0.00000 mol\n播放\n复原\n已暂停\n控制电路\n断开电路\n隐藏迁移方向\n阳极 · 氧化\n\n2Cl⁻ → Cl₂↑ + 2e⁻\n\n阴极 · 还原\n\n2Na⁺ + 2e⁻ → 2Na\n\n观察要点\n\n电源正极连接阳极，负极连接阴极。熔盐中只有离子迁移，电子在外电路传递。这里没有水参与。\n\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 25 页"
+   },
+   "steps": [
+    "cellTab:battery",
+    "visualGuide"
+   ],
+   "current": {
+    "title": "双液铜锌原电池 · 化学视界",
+    "header": "回到演示\n双液铜锌原电池\n教学参考\n批注",
+    "active": "demos/cell",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\n铜锌原电池\n熔融 NaCl 电解\n微观示意 · 迁移方向\n模型说明\nAZnSO₄ 溶液CuSO₄ 溶液KCl 盐桥Zn（−）Cu（+）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻K⁺↓↓Zn²⁺Cu²⁺\n转移电子　0.00000 mol\n锌极减轻　0.000 g\n铜极增重　0.000 g\n播放\n复原\n已暂停\n控制电路\n断开电路\n移除盐桥\n隐藏迁移方向\n阳极 · 氧化\n\nZn → Zn²⁺ + 2e⁻\n\n阴极 · 还原\n\nCu²⁺ + 2e⁻ → Cu\n\n观察要点\n\n电子从锌极沿导线流向铜极。盐桥中的阴离子移向锌半电池，阳离子移向铜半电池。移除盐桥后观察变化。\n\n选择性必修 1 · 第 14 页\n板书"
+   },
+   "beforeShot": "V03-mode.jpg",
+   "caption": "教学参考\n双液铜锌原电池\n\n切换外电路与盐桥，观察电子和离子的运动方向。\n\n微观示意 · 粒子仅标迁移方向，电量与产物按计量关系计算。\n\n关联教材\n选择性必修 1 · 第 14 页\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 25 页\n\n数值、模型或推演的适用范围见演示说明。\n\n原课参考 · 电解熔融氯化钠",
+   "buttons": [
+    "close",
+    "source:B3-P14",
+    "source:B3-P24",
+    "source:B3-P25",
+    "originalGuide"
+   ],
+   "image": "V03-guide.jpg",
+   "returned": {
+    "title": "电解熔融氯化钠 · 化学视界",
+    "header": "复位\n电解熔融氯化钠\n教学参考\n批注",
+    "active": "demos/cell/electrolysis",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\n铜锌原电池\n熔融 NaCl 电解\n微观示意 · 迁移方向\n模型说明\n+ DC −熔融 NaCl（隔离产物）石墨（+）铁（−）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻Na⁺←→\n转移电子　0.00000 mol\n生成 Cl₂　0.00000 mol\n生成 Na　0.00000 mol\n播放\n复原\n已暂停\n控制电路\n断开电路\n隐藏迁移方向\n阳极 · 氧化\n\n2Cl⁻ → Cl₂↑ + 2e⁻\n\n阴极 · 还原\n\n2Na⁺ + 2e⁻ → 2Na\n\n观察要点\n\n电源正极连接阳极，负极连接阴极。熔盐中只有离子迁移，电子在外电路传递。这里没有水参与。\n\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 25 页"
+   }
+  },
+  {
+   "id": "demos/balance",
+   "file": "V04.html",
+   "sha256": "ae7e15b083d2a2e136442fca14877782e02ac85653fb2ee90d1a0b11a0486a5b",
+   "offline": true,
+   "initial": {
+    "title": "合成氨的动态平衡 · 化学视界",
+    "header": "复位\n合成氨的动态平衡\n教学参考\n批注",
+    "active": "demos/balance",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g)\n模型说明\n当前氨占比\n0.00%\n平衡氨占比\n2.87%\n平衡时氮气转化率\n5.57%\n●　未加催化剂\n●　加入催化剂\n┄　平衡值\n0123450246810NH₃ 物质的量分数 / %演示进度（相对时间）\nN₂\n1.000 mol\nH₂\n3.000 mol\nNH₃\n0.000 mol\n播放\n复原\n到平衡\n无催化剂 · 已暂停\n改变反应条件\n温度\n700 K\n总压强\n10 bar\n初始 H₂\n3 mol\n初始 N₂ 为 1 mol，NH₃ 为 0 mol。拖动滑条会重置为新的一批原料。\n加入催化剂\n平衡后移走一半氨\n观察要点\n\n定温、定压下对比两条曲线。催化剂改变达到平衡的快慢，不改变平衡组成。降温或增压有利于生成氨。\n\n选择性必修 1 · 第 84 页\n板书"
+   },
+   "steps": [
+    "eqNote",
+    "page:2:85"
+   ],
+   "text": "合成氨平衡的计算范围\n\n各批次恒温、恒压，视作理想气体。按 1 bar 标准态，K = exp(−ΔG°/RT)。以反应进度 ξ 求解平衡条件 Q = K，计算值仅供比较趋势。当前无量纲 K 约 8.7537e-5。\n\n从 1 mol 氮气开始，每反应 ξ mol 氮气，同时消耗 3ξ mol 氢气并生成 2ξ mol 氨。移去产物后维持相同温度和总压强，再求新平衡。\n\n时间曲线是对同一平衡值的指数趋近示意，演示终点按极限显示。催化剂切换会从本轮起点重播。演示速率倍率为示意，不能用于估算实际反应时间或工业产量。\n\n热化学参数取自 NIST Chemistry WebBook 的 Shomate 方程（Chase, 1998）。\n\n氨 ↗　氮气 ↗　氢气 ↗　\n\n选择性必修 1 · 第 85 页\n \n选择性必修 1 · 第 87 页",
+   "buttons": [
+    "close",
+    "page:2:85",
+    "page:2:87"
+   ],
+   "beforeShot": "V04-help.jpg",
+   "caption": "选择性必修 1 · 第 85 页　·　PDF 第 91 页\n复位\n旋转",
+   "images": 1,
+   "imgSHA": "a5594b2730b958bae20faa53511efe14c7965b99d580b6da24b3c3ce0256162c",
+   "same": true,
+   "image": "V04-page.jpg",
+   "returned": {
+    "title": "合成氨的动态平衡 · 化学视界",
+    "header": "复位\n合成氨的动态平衡\n教学参考\n批注",
+    "active": "demos/balance",
+    "body": "动态演示\n合成氨平衡\n分子碰撞\n酸碱滴定\n电化学\n离子沉淀\n有机转化\n教材探究\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g)\n模型说明\n当前氨占比\n0.00%\n平衡氨占比\n2.87%\n平衡时氮气转化率\n5.57%\n●　未加催化剂\n●　加入催化剂\n┄　平衡值\n0123450246810NH₃ 物质的量分数 / %演示进度（相对时间）\nN₂\n1.000 mol\nH₂\n3.000 mol\nNH₃\n0.000 mol\n播放\n复原\n到平衡\n无催化剂 · 已暂停\n改变反应条件\n温度\n700 K\n总压强\n10 bar\n初始 H₂\n3 mol\n初始 N₂ 为 1 mol，NH₃ 为 0 mol。拖动滑条会重置为新的一批原料。\n加入催化剂\n平衡后移走一半氨\n观察要点\n\n定温、定压下对比两条曲线。催化剂改变达到平衡的快慢，不改变平衡组成。降温或增压有利于生成氨。\n\n选择性必修 1 · 第 84 页\n板书"
+   },
+   "key": "B3-P85"
+  },
+  {
+   "id": "table",
+   "file": "V05.html",
+   "sha256": "5e69922fa75ca670f12de144e251bb15f51e441b56ccbec2a859e0df9781987b",
+   "offline": true,
+   "initial": {
+    "title": "元素周期表 · 化学视界",
+    "header": "复位\n元素周期表\n教学参考\n批注",
+    "active": "table",
+    "body": "元素周期表\n类别\n结构分区\n范德华半径\n电负性\n第一电离能\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n1\n2\n3\n4\n5\n6\n7\n57–71\n镧系\n89–103\n锕系\n碱金属\n碱土金属\n过渡区金属\n其他金属\n类金属\n其他非金属\n卤素\n稀有气体\n镧系\n锕系\n1\nH\n氢\n2\nHe\n氦\n3\nLi\n锂\n4\nBe\n铍\n5\nB\n硼\n6\nC\n碳\n7\nN\n氮\n8\nO\n氧\n9\nF\n氟\n10\nNe\n氖\n11\nNa\n钠\n12\nMg\n镁\n13\nAl\n铝\n14\nSi\n硅\n15\nP\n磷\n16\nS\n硫\n17\nCl\n氯\n18\nAr\n氩\n19\nK\n钾\n20\nCa\n钙\n21\nSc\n钪\n22\nTi\n钛\n23\nV\n钒\n24\nCr\n铬\n25\nMn\n锰\n26\nFe\n铁\n27\nCo\n钴\n28\nNi\n镍\n29\nCu\n铜\n30\nZn\n锌\n31\nGa\n镓\n32\nGe\n锗\n33\nAs\n砷\n34\nSe\n硒\n35\nBr\n溴\n36\nKr\n氪\n37\nRb\n铷\n38\nSr\n锶\n39\nY\n钇\n40\nZr\n锆\n41\nNb\n铌\n42\nMo\n钼\n43\nTc\n锝\n44\nRu\n钌\n45\nRh\n铑\n46\nPd\n钯\n47\nAg\n银\n48\nCd\n镉\n49\nIn\n铟\n50\nSn\n锡\n51\nSb\n锑\n52\nTe\n碲\n53\nI\n碘\n54\nXe\n氙\n55\nCs\n铯\n56\nBa\n钡\n57\nLa\n镧\n58\nCe\n铈\n59\nPr\n镨\n60\nNd\n钕\n61\nPm\n钷\n62\nSm\n钐\n63\nEu\n铕\n64\nGd\n钆\n65\nTb\n铽\n66\nDy\n镝\n67\nHo\n钬\n68\nEr\n铒\n69\nTm\n铥\n70\nYb\n镱\n71\nLu\n镥\n72\nHf\n铪\n73\nTa\n钽\n74\nW\n钨\n75\nRe\n铼\n76\nOs\n锇\n77\nIr\n铱\n78\nPt\n铂\n79\nAu\n金\n80\nHg\n汞\n81\nTl\n铊\n82\nPb\n铅\n83\nBi\n铋\n84\nPo\n钋\n85\nAt\n砹\n86\nRn\n氡\n87\nFr\n钫\n88\nRa\n镭\n89\nAc\n锕\n90\nTh\n钍\n91\nPa\n镤\n92\nU\n铀\n93\nNp\n镎\n94\nPu\n钚\n95\nAm\n镅\n96\nCm\n锔\n97\nBk\n锫\n98\nCf\n锎\n99\nEs\n锿\n100\nFm\n镄\n101\nMd\n钔\n102\nNo\n锘\n10"
+   },
+   "steps": [
+    "eInfo",
+    "page:1:14"
+   ],
+   "text": "周期表数据说明\n\n元素数据取自 PubChem Periodic Table ↗。第一电离能由 eV 换算至 kJ·mol⁻¹。元素半径采用范德华半径，电负性为鲍林标度。缺值以“—”显示。\n\n类别与分区是两种不同的视图。分区沿用教材的五区画法，镧系与锕系均标为 f 区，第 11、12 族单列为 ds 区。按电子层和能级顺序排列各项，不代表电子的填充次序。铹取 PubChem 的 5f¹⁴ 7s² 7p¹ 写法，教材附录周期表括号中给出另一种可能的排布 5f¹⁴ 6d¹ 7s²。重元素部分数据来自预测，中文生僻字可能需要新版系统字体。\n\n教材侧重变化趋势，表中数值的定义和取整请与教材区分。\n\n必修二 · 第 14 页\n \n选择性必修 2 · 第 21 页",
+   "buttons": [
+    "close",
+    "page:1:14",
+    "page:3:21"
+   ],
+   "beforeShot": "V05-help.jpg",
+   "caption": "必修二 · 第 14 页　·　PDF 第 21 页\n复位\n旋转",
+   "images": 1,
+   "imgSHA": "a7bf0e96f8c2d45f03e0f1ee0df7cd45b716cf9a4d236367d9a64bb3763509bb",
+   "same": true,
+   "image": "V05-page.jpg",
+   "returned": {
+    "title": "元素周期表 · 化学视界",
+    "header": "复位\n元素周期表\n教学参考\n批注",
+    "active": "table",
+    "body": "元素周期表\n类别\n结构分区\n范德华半径\n电负性\n第一电离能\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n1\n2\n3\n4\n5\n6\n7\n57–71\n镧系\n89–103\n锕系\n碱金属\n碱土金属\n过渡区金属\n其他金属\n类金属\n其他非金属\n卤素\n稀有气体\n镧系\n锕系\n1\nH\n氢\n2\nHe\n氦\n3\nLi\n锂\n4\nBe\n铍\n5\nB\n硼\n6\nC\n碳\n7\nN\n氮\n8\nO\n氧\n9\nF\n氟\n10\nNe\n氖\n11\nNa\n钠\n12\nMg\n镁\n13\nAl\n铝\n14\nSi\n硅\n15\nP\n磷\n16\nS\n硫\n17\nCl\n氯\n18\nAr\n氩\n19\nK\n钾\n20\nCa\n钙\n21\nSc\n钪\n22\nTi\n钛\n23\nV\n钒\n24\nCr\n铬\n25\nMn\n锰\n26\nFe\n铁\n27\nCo\n钴\n28\nNi\n镍\n29\nCu\n铜\n30\nZn\n锌\n31\nGa\n镓\n32\nGe\n锗\n33\nAs\n砷\n34\nSe\n硒\n35\nBr\n溴\n36\nKr\n氪\n37\nRb\n铷\n38\nSr\n锶\n39\nY\n钇\n40\nZr\n锆\n41\nNb\n铌\n42\nMo\n钼\n43\nTc\n锝\n44\nRu\n钌\n45\nRh\n铑\n46\nPd\n钯\n47\nAg\n银\n48\nCd\n镉\n49\nIn\n铟\n50\nSn\n锡\n51\nSb\n锑\n52\nTe\n碲\n53\nI\n碘\n54\nXe\n氙\n55\nCs\n铯\n56\nBa\n钡\n57\nLa\n镧\n58\nCe\n铈\n59\nPr\n镨\n60\nNd\n钕\n61\nPm\n钷\n62\nSm\n钐\n63\nEu\n铕\n64\nGd\n钆\n65\nTb\n铽\n66\nDy\n镝\n67\nHo\n钬\n68\nEr\n铒\n69\nTm\n铥\n70\nYb\n镱\n71\nLu\n镥\n72\nHf\n铪\n73\nTa\n钽\n74\nW\n钨\n75\nRe\n铼\n76\nOs\n锇\n77\nIr\n铱\n78\nPt\n铂\n79\nAu\n金\n80\nHg\n汞\n81\nTl\n铊\n82\nPb\n铅\n83\nBi\n铋\n84\nPo\n钋\n85\nAt\n砹\n86\nRn\n氡\n87\nFr\n钫\n88\nRa\n镭\n89\nAc\n锕\n90\nTh\n钍\n91\nPa\n镤\n92\nU\n铀\n93\nNp\n镎\n94\nPu\n钚\n95\nAm\n镅\n96\nCm\n锔\n97\nBk\n锫\n98\nCf\n锎\n99\nEs\n锿\n100\nFm\n镄\n101\nMd\n钔\n102\nNo\n锘\n10"
+   },
+   "key": "B2-P14"
+  }
+ ],
+ "browser": "Firefox 153.0",
+ "finish": "2026-12-27T09:00:57.501604+00:00"
+}

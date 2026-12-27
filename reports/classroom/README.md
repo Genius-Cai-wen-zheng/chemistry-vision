@@ -42,4 +42,4 @@ python tools/classroom_tour_qa.py --raw-dir ../reports/classroom/tour --movie ..
 
 [窄屏布局](before/classroom-width-issue.json)曾记录 390 × 844 时模型区和文字范围轻微重叠。重排后再次检查 [390 像素](firefox-width-390x844.png) 与 [320 像素](firefox-width-320x640.png)。[复制测试](before/classroom-copy-before.json)曾在异步剪贴板写入结束前检查，查看[当时的截图](before/copy-before.png)后改为等待提示并确认写入成功或已选中可手动复制的文本。
 
-本阶段随堂包的「氯化银沉淀」保留了必修一第 61 页原图，讲的是离子方程式。侧栏第 58 页指向混合溶液讨论，旧版只给出纸书和 PDF 定位，可在完整版打开对应页。
+早期随堂包的「氯化银沉淀」只带了必修一第 61 页的离子方程式原图。现在包内还可打开必修一第 58 页的混合溶液讨论，以及选择性必修 1 第 120 页的沉淀溶解平衡内容。见[原页跳转对照](../update/README.md)。

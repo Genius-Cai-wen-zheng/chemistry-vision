@@ -1,0 +1,18 @@
+{
+  "format": "chemistry-vision/model-check/v1",
+  "kind": "glb",
+  "supported": 438,
+  "found": 1,
+  "identical": 1,
+  "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+  "rows": [
+    {
+      "slide": null,
+      "state": "same",
+      "id": "lab/mol/C6H6",
+      "sha256": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e",
+      "name": "苯 · C6H6",
+      "conclusion": "原件一致"
+    }
+  ]
+}

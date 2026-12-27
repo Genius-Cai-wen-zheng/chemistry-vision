@@ -1,0 +1,162 @@
+{
+ "start": "2026-12-27T08:47:56.203147+00:00",
+ "script": "eab45afff7d5fad2fdfaee45495cd7c4fe7bb8d42f53c527a1ecfc3b4efaeb0c",
+ "build": {
+  "version": "1.0.0",
+  "build": "d628440b6f6aef3d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "external": [],
+ "errors": [],
+ "checks": [
+  {
+   "id": "ions-help",
+   "file": "V01.html",
+   "sha256": "73746ce334b24068e33c5529ad92e34e050bf0e1797238fd69e5d659886b8d37",
+   "opened": "demos/ions",
+   "live": "demos/ions",
+   "title": "氯化银沉淀 · 化学视界",
+   "steps": [
+    "precipHelp"
+   ],
+   "offline": true,
+   "body": "动态演示 合成氨平衡 分子碰撞 酸碱滴定 电化学 离子沉淀 有机转化 教材探究 AgNO₃ 与 NaCl 溶液混合 微观示意 · 粒子计数 模型说明 AgNO₃ 溶液NaCl 溶液Ag⁺Ag⁺Ag⁺Ag⁺NO₃⁻NO₃⁻NO₃⁻NO₃⁻Na⁺Na⁺Na⁺Na⁺Cl⁻Cl⁻Cl⁻Cl⁻ Ag⁺ + Cl⁻ → AgCl↓ 白色沉淀　·　每个符号代表等物质的量 开始混合 复原 混合比例 硝酸银 4 份 氯化钠 4 份 溶液中剩余份数 Ag⁺　4 NO₃⁻　4 Na⁺　4 Cl⁻　4 AgCl 固体　0 份 淡化旁观离子 观察要点  先比较 Ag⁺ 与 Cl⁻ 的份数。沉淀中二者比例为 1∶1，过量的离子和旁观离子仍在水中。  必修一 · 第 58 页 板书",
+   "caption": "离子计数的边界\n\n假定混合后离子积远大于 AgCl 的溶度积，忽略微量残余、络合和光分解。按化学计量近似计数，显示 0 份并不代表真实浓度严格为零。\n\n符号位置用于说明离子重新分布。底部交错排列代表晶格局部，未画水和溶剂化层。移动路径与时间为分步讲解设计，不表示真实的扩散、成核或沉降轨迹。\n\n选择性必修 1 · 第 120 页",
+   "images": 0,
+   "actions": [
+    "close",
+    "page:2:120"
+   ],
+   "image": "ions-help.jpg"
+  },
+  {
+   "id": "ions-help-P120",
+   "file": "V01.html",
+   "sha256": "73746ce334b24068e33c5529ad92e34e050bf0e1797238fd69e5d659886b8d37",
+   "opened": "demos/ions",
+   "live": "demos/ions",
+   "title": "氯化银沉淀 · 化学视界",
+   "steps": [
+    "precipHelp",
+    "page:2:120"
+   ],
+   "offline": true,
+   "body": "动态演示 合成氨平衡 分子碰撞 酸碱滴定 电化学 离子沉淀 有机转化 教材探究 AgNO₃ 与 NaCl 溶液混合 微观示意 · 粒子计数 模型说明 AgNO₃ 溶液NaCl 溶液Ag⁺Ag⁺Ag⁺Ag⁺NO₃⁻NO₃⁻NO₃⁻NO₃⁻Na⁺Na⁺Na⁺Na⁺Cl⁻Cl⁻Cl⁻Cl⁻ Ag⁺ + Cl⁻ → AgCl↓ 白色沉淀　·　每个符号代表等物质的量 开始混合 复原 混合比例 硝酸银 4 份 氯化钠 4 份 溶液中剩余份数 Ag⁺　4 NO₃⁻　4 Na⁺　4 Cl⁻　4 AgCl 固体　0 份 淡化旁观离子 观察要点  先比较 Ag⁺ 与 Cl⁻ 的份数。沉淀中二者比例为 1∶1，过量的离子和旁观离子仍在水中。  必修一 · 第 58 页 板书",
+   "caption": "教材定位\n选择性必修 1 · 第 120 页　·　PDF 第 126 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "actions": [
+    "close"
+   ],
+   "image": "ions-help-P120.jpg"
+  },
+  {
+   "id": "other-topic-B3P14",
+   "file": "V01.html",
+   "sha256": "73746ce334b24068e33c5529ad92e34e050bf0e1797238fd69e5d659886b8d37",
+   "opened": "demos/ions",
+   "live": "demos/cell",
+   "title": "氯化银沉淀 · 化学视界",
+   "steps": [
+    "demoNav:cell",
+    "page:2:14"
+   ],
+   "offline": true,
+   "body": "动态演示 合成氨平衡 分子碰撞 酸碱滴定 电化学 离子沉淀 有机转化 教材探究 铜锌原电池 熔融 NaCl 电解 微观示意 · 迁移方向 模型说明 AZnSO₄ 溶液CuSO₄ 溶液KCl 盐桥Zn（−）Cu（+）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻K⁺↓↓Zn²⁺Cu²⁺ 转移电子　0.00000 mol 锌极减轻　0.000 g 铜极增重　0.000 g 播放 复原 已暂停 控制电路 断开电路 移除盐桥 隐藏迁移方向 阳极 · 氧化  Zn → Zn²⁺ + 2e⁻  阴极 · 还原  Cu²⁺ + 2e⁻ → Cu  观察要点  电子从锌极沿导线流向铜极。盐桥中的阴离子移向锌半电池，阳离子移向铜半电池。移除盐桥后观察变化。  选择性必修 1 · 第 14 页 板书",
+   "caption": "教材定位\n选择性必修 1 · 第 14 页　·　PDF 第 20 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "actions": [
+    "close"
+   ],
+   "image": "other-topic-B3P14.jpg"
+  },
+  {
+   "id": "other-topic-B3P25",
+   "file": "V01.html",
+   "sha256": "73746ce334b24068e33c5529ad92e34e050bf0e1797238fd69e5d659886b8d37",
+   "opened": "demos/ions",
+   "live": "demos/cell/electrolysis",
+   "title": "氯化银沉淀 · 化学视界",
+   "steps": [
+    "demoNav:cell",
+    "cellTab:electrolysis",
+    "page:2:25"
+   ],
+   "offline": true,
+   "body": "动态演示 合成氨平衡 分子碰撞 酸碱滴定 电化学 离子沉淀 有机转化 教材探究 铜锌原电池 熔融 NaCl 电解 微观示意 · 迁移方向 模型说明 + DC −熔融 NaCl（隔离产物）石墨（+）铁（−）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻Na⁺←→ 转移电子　0.00000 mol 生成 Cl₂　0.00000 mol 生成 Na　0.00000 mol 播放 复原 已暂停 控制电路 断开电路 隐藏迁移方向 阳极 · 氧化  2Cl⁻ → Cl₂↑ + 2e⁻  阴极 · 还原  2Na⁺ + 2e⁻ → 2Na  观察要点  电源正极连接阳极，负极连接阴极。熔盐中只有离子迁移，电子在外电路传递。这里没有水参与。  选择性必修 1 · 第 24 页 选择性必修 1 · 第 25 页",
+   "caption": "教材定位\n选择性必修 1 · 第 25 页　·　PDF 第 31 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "actions": [
+    "close"
+   ],
+   "image": "other-topic-B3P25.jpg"
+  },
+  {
+   "id": "electrolysis-from-other-mode",
+   "file": "V02.html",
+   "sha256": "2e70ddddb3c7bb9f6f64604ee48d6add9f51ae94d7c8ade5688f202e0c8351e6",
+   "opened": "demos/cell",
+   "live": "demos/cell/electrolysis",
+   "title": "双液铜锌原电池 · 化学视界",
+   "steps": [
+    "cellTab:electrolysis",
+    "visualGuide"
+   ],
+   "offline": true,
+   "body": "动态演示 合成氨平衡 分子碰撞 酸碱滴定 电化学 离子沉淀 有机转化 教材探究 铜锌原电池 熔融 NaCl 电解 微观示意 · 迁移方向 模型说明 + DC −熔融 NaCl（隔离产物）石墨（+）铁（−）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻Na⁺←→ 转移电子　0.00000 mol 生成 Cl₂　0.00000 mol 生成 Na　0.00000 mol 播放 复原 已暂停 控制电路 断开电路 隐藏迁移方向 阳极 · 氧化  2Cl⁻ → Cl₂↑ + 2e⁻  阴极 · 还原  2Na⁺ + 2e⁻ → 2Na  观察要点  电源正极连接阳极，负极连接阴极。熔盐中只有离子迁移，电子在外电路传递。这里没有水参与。  选择性必修 1 · 第 24 页 选择性必修 1 · 第 25 页",
+   "caption": "教学参考\n双液铜锌原电池\n\n切换外电路与盐桥，观察电子和离子的运动方向。\n\n微观示意 · 粒子仅标迁移方向，电量与产物按计量关系计算。\n\n关联教材\n选择性必修 1 · 第 14 页\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 25 页\n\n数值、模型或推演的适用范围见演示说明。",
+   "images": 0,
+   "actions": [
+    "close",
+    "source:B3-P14",
+    "source:B3-P24",
+    "source:B3-P25"
+   ],
+   "image": "electrolysis-from-other-mode.jpg"
+  },
+  {
+   "id": "other-topic-B1P58",
+   "file": "V02.html",
+   "sha256": "2e70ddddb3c7bb9f6f64604ee48d6add9f51ae94d7c8ade5688f202e0c8351e6",
+   "opened": "demos/cell",
+   "live": "demos/ions",
+   "title": "双液铜锌原电池 · 化学视界",
+   "steps": [
+    "demoNav:ions",
+    "page:0:58"
+   ],
+   "offline": true,
+   "body": "动态演示 合成氨平衡 分子碰撞 酸碱滴定 电化学 离子沉淀 有机转化 教材探究 AgNO₃ 与 NaCl 溶液混合 微观示意 · 粒子计数 模型说明 AgNO₃ 溶液NaCl 溶液Ag⁺Ag⁺Ag⁺Ag⁺NO₃⁻NO₃⁻NO₃⁻NO₃⁻Na⁺Na⁺Na⁺Na⁺Cl⁻Cl⁻Cl⁻Cl⁻ Ag⁺ + Cl⁻ → AgCl↓ 白色沉淀　·　每个符号代表等物质的量 开始混合 复原 混合比例 硝酸银 4 份 氯化钠 4 份 溶液中剩余份数 Ag⁺　4 NO₃⁻　4 Na⁺　4 Cl⁻　4 AgCl 固体　0 份 淡化旁观离子 观察要点  先比较 Ag⁺ 与 Cl⁻ 的份数。沉淀中二者比例为 1∶1，过量的离子和旁观离子仍在水中。  必修一 · 第 58 页 板书",
+   "caption": "教材定位\n必修一 · 第 58 页　·　PDF 第 64 页\n\n这份演示只带入所选主题关联的原页。其他内容请在化学视界的教材库中查看。",
+   "images": 0,
+   "actions": [
+    "close"
+   ],
+   "image": "other-topic-B1P58.jpg"
+  },
+  {
+   "id": "battery-from-other-mode",
+   "file": "V03.html",
+   "sha256": "adb7422a94870ccc1c14d06a2b5cfa8544bd85fd64a0329dbc28bafdf5e52555",
+   "opened": "demos/cell/electrolysis",
+   "live": "demos/cell",
+   "title": "电解熔融氯化钠 · 化学视界",
+   "steps": [
+    "cellTab:battery",
+    "visualGuide"
+   ],
+   "offline": true,
+   "body": "动态演示 合成氨平衡 分子碰撞 酸碱滴定 电化学 离子沉淀 有机转化 教材探究 铜锌原电池 熔融 NaCl 电解 微观示意 · 迁移方向 模型说明 AZnSO₄ 溶液CuSO₄ 溶液KCl 盐桥Zn（−）Cu（+）阳极 · 氧化阴极 · 还原e⁻ →e⁻ →Cl⁻K⁺↓↓Zn²⁺Cu²⁺ 转移电子　0.00000 mol 锌极减轻　0.000 g 铜极增重　0.000 g 播放 复原 已暂停 控制电路 断开电路 移除盐桥 隐藏迁移方向 阳极 · 氧化  Zn → Zn²⁺ + 2e⁻  阴极 · 还原  Cu²⁺ + 2e⁻ → Cu  观察要点  电子从锌极沿导线流向铜极。盐桥中的阴离子移向锌半电池，阳离子移向铜半电池。移除盐桥后观察变化。  选择性必修 1 · 第 14 页 板书",
+   "caption": "教学参考\n电解熔融氯化钠\n\n区分导线和熔融电解质中的载流粒子，观察阴极和阳极产物。\n\n微观示意 · 粒子仅标迁移方向，电量与产物按计量关系计算。\n\n关联教材\n选择性必修 1 · 第 24 页\n选择性必修 1 · 第 14 页\n选择性必修 1 · 第 25 页\n\n数值、模型或推演的适用范围见演示说明。",
+   "images": 0,
+   "actions": [
+    "close",
+    "source:B3-P24",
+    "source:B3-P14",
+    "source:B3-P25"
+   ],
+   "image": "battery-from-other-mode.jpg"
+  }
+ ],
+ "browser": "Firefox 153.0",
+ "finish": "2026-12-27T08:48:11.292016+00:00"
+}

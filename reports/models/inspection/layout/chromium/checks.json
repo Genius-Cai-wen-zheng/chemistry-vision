@@ -1,0 +1,695 @@
+{
+ "stamp": {
+  "app": "f7d64d12756145ea4543f1f52b63a47034bda0f8b70b24596cc37440979ae123",
+  "css": "e2f77838a63a6e8d92abca5ac55753a544be85ab98c1ea1852db9966a927d418",
+  "shelf": "0b41f6b0cbe01867581647f89ade4c001472ccaeeef785342ac7873be7bea67d",
+  "library": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b"
+ },
+ "browser": "156.0.8078.79",
+ "host": "chromium",
+ "errors": [],
+ "checks": [
+  {
+   "width": 1366,
+   "height": 768,
+   "dialog": [
+    181,
+    76,
+    1003,
+    677
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    201,
+    198,
+    965,
+    341
+   ],
+   "buttons": 12,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "source",
+   "screen": "source-1366-768.png"
+  },
+  {
+   "width": 1024,
+   "height": 600,
+   "dialog": [
+    25,
+    64,
+    975,
+    524
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    312,
+    174,
+    675,
+    233
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "deck",
+   "screen": "deck-1024-600.png"
+  },
+  {
+   "width": 1366,
+   "height": 768,
+   "dialog": [
+    181,
+    76,
+    1003,
+    677
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    480,
+    198,
+    686,
+    341
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "deck",
+   "screen": "deck-1366-768.png"
+  },
+  {
+   "width": 1920,
+   "height": 1080,
+   "dialog": [
+    278,
+    101,
+    1365,
+    958
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    683,
+    288,
+    933,
+    486
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "deck",
+   "screen": "deck-1920-1080.png"
+  },
+  {
+   "width": 3840,
+   "height": 2160,
+   "dialog": [
+    616,
+    196,
+    2608,
+    1921
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    1391,
+    549,
+    1783,
+    1019
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "deck",
+   "screen": "deck-3840-2160.png"
+  },
+  {
+   "width": 1280,
+   "height": 720,
+   "dialog": [
+    153,
+    74,
+    975,
+    632
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    442,
+    195,
+    666,
+    301
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "deck",
+   "screen": "deck-1280-720.png"
+  },
+  {
+   "width": 1536,
+   "height": 864,
+   "dialog": [
+    204,
+    85,
+    1128,
+    762
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    539,
+    244,
+    771,
+    363
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "deck",
+   "screen": "deck-1536-864.png"
+  },
+  {
+   "width": 2560,
+   "height": 1440,
+   "dialog": [
+    411,
+    131,
+    1739,
+    1280
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    928,
+    369,
+    1188,
+    676
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "deck",
+   "screen": "deck-2560-1440.png"
+  },
+  {
+   "width": 820,
+   "height": 1180,
+   "dialog": [
+    16,
+    129,
+    787,
+    985
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    29,
+    411,
+    762,
+    460
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "deck",
+   "screen": "deck-820-1180.png"
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "dialog": [
+    8,
+    80,
+    374,
+    747
+   ],
+   "bottomOverflow": 168,
+   "xOverflow": 0,
+   "canvas": [
+    21,
+    362,
+    349,
+    254
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [
+    [
+     "meshStudy",
+     [
+      21,
+      840,
+      108,
+      44
+     ]
+    ],
+    [
+     "summary",
+     [
+      21,
+      886,
+      349,
+      44
+     ]
+    ]
+   ],
+   "blocked": [],
+   "small": [],
+   "kind": "deck",
+   "screen": "deck-390-844.png"
+  },
+  {
+   "width": 320,
+   "height": 640,
+   "dialog": [
+    6,
+    76,
+    307,
+    551
+   ],
+   "bottomOverflow": 397,
+   "xOverflow": 0,
+   "canvas": [
+    19,
+    409,
+    282,
+    235
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [
+    [
+     "meshView:left",
+     [
+      62,
+      650,
+      46,
+      44
+     ]
+    ],
+    [
+     "meshView:right",
+     [
+      112,
+      650,
+      46,
+      44
+     ]
+    ],
+    [
+     "meshView:up",
+     [
+      162,
+      650,
+      46,
+      44
+     ]
+    ],
+    [
+     "meshView:down",
+     [
+      212,
+      650,
+      46,
+      44
+     ]
+    ],
+    [
+     "meshView:near",
+     [
+      66,
+      696,
+      46,
+      44
+     ]
+    ],
+    [
+     "meshView:far",
+     [
+      116,
+      696,
+      46,
+      44
+     ]
+    ],
+    [
+     "meshView:home",
+     [
+      166,
+      696,
+      88,
+      44
+     ]
+    ],
+    [
+     "meshStudy",
+     [
+      19,
+      869,
+      108,
+      44
+     ]
+    ],
+    [
+     "summary",
+     [
+      19,
+      915,
+      282,
+      44
+     ]
+    ]
+   ],
+   "blocked": [],
+   "small": [],
+   "kind": "deck",
+   "screen": "deck-320-640.png"
+  },
+  {
+   "width": 1024,
+   "height": 600,
+   "dialog": [
+    25,
+    64,
+    975,
+    524
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    37,
+    174,
+    950,
+    233
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "model",
+   "screen": "model-1024-600.png"
+  },
+  {
+   "width": 1366,
+   "height": 768,
+   "dialog": [
+    181,
+    76,
+    1003,
+    677
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    201,
+    198,
+    965,
+    341
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "model",
+   "screen": "model-1366-768.png"
+  },
+  {
+   "width": 1920,
+   "height": 1080,
+   "dialog": [
+    278,
+    101,
+    1365,
+    958
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    304,
+    288,
+    1313,
+    486
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "model",
+   "screen": "model-1920-1080.png"
+  },
+  {
+   "width": 3840,
+   "height": 2160,
+   "dialog": [
+    616,
+    196,
+    2608,
+    1921
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    666,
+    549,
+    2508,
+    1019
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "model",
+   "screen": "model-3840-2160.png"
+  },
+  {
+   "width": 1280,
+   "height": 720,
+   "dialog": [
+    153,
+    74,
+    975,
+    632
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    171,
+    195,
+    938,
+    301
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "model",
+   "screen": "model-1280-720.png"
+  },
+  {
+   "width": 1536,
+   "height": 864,
+   "dialog": [
+    204,
+    85,
+    1128,
+    762
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    226,
+    244,
+    1085,
+    363
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "model",
+   "screen": "model-1536-864.png"
+  },
+  {
+   "width": 2560,
+   "height": 1440,
+   "dialog": [
+    411,
+    131,
+    1739,
+    1280
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    444,
+    369,
+    1672,
+    676
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "model",
+   "screen": "model-2560-1440.png"
+  },
+  {
+   "width": 820,
+   "height": 1180,
+   "dialog": [
+    16,
+    193,
+    787,
+    857
+   ],
+   "bottomOverflow": 0,
+   "xOverflow": 0,
+   "canvas": [
+    29,
+    381,
+    762,
+    460
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [],
+   "blocked": [],
+   "small": [],
+   "kind": "model",
+   "screen": "model-820-1180.png"
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "dialog": [
+    8,
+    80,
+    374,
+    747
+   ],
+   "bottomOverflow": 19,
+   "xOverflow": 0,
+   "canvas": [
+    21,
+    268,
+    349,
+    254
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [
+    [
+     "summary",
+     [
+      21,
+      793,
+      349,
+      44
+     ]
+    ]
+   ],
+   "blocked": [],
+   "small": [],
+   "kind": "model",
+   "screen": "model-390-844.png"
+  },
+  {
+   "width": 320,
+   "height": 640,
+   "dialog": [
+    6,
+    76,
+    307,
+    551
+   ],
+   "bottomOverflow": 248,
+   "xOverflow": 0,
+   "canvas": [
+    19,
+    316,
+    282,
+    235
+   ],
+   "buttons": 13,
+   "listCuts": 0,
+   "cut": [
+    [
+     "meshView:near",
+     [
+      66,
+      602,
+      46,
+      44
+     ]
+    ],
+    [
+     "meshView:far",
+     [
+      116,
+      602,
+      46,
+      44
+     ]
+    ],
+    [
+     "meshView:home",
+     [
+      166,
+      602,
+      88,
+      44
+     ]
+    ],
+    [
+     "meshStudy",
+     [
+      19,
+      775,
+      108,
+      44
+     ]
+    ],
+    [
+     "summary",
+     [
+      19,
+      821,
+      282,
+      44
+     ]
+    ]
+   ],
+   "blocked": [],
+   "small": [],
+   "kind": "model",
+   "screen": "model-320-640.png"
+  }
+ ]
+}

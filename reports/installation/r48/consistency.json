@@ -1,0 +1,394 @@
+{
+  "old": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "new": "cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189",
+  "changes": {
+    "files": [
+      "app.css",
+      "app.js",
+      "data/chemistry.sqlite",
+      "data/library.json",
+      "data/stage.html",
+      "examples/polarity.html",
+      "examples/powerpoint.zip",
+      "guides/个人资料.md",
+      "guides/使用指南.md",
+      "skill/references/extension.md",
+      "skill/references/pptx.md"
+    ],
+    "binaries": [],
+    "payload": [
+      "payload/examples-01.zip",
+      "payload/guides-01.zip",
+      "payload/skill-01.zip",
+      "payload/viewer-01.zip",
+      "payload/viewer-02.zip"
+    ]
+  },
+  "installedFilesVerifiedPerBuild": 17215,
+  "unchangedLogicalTablesAndViews": [
+    "angles",
+    "annotations",
+    "atoms",
+    "bonds",
+    "books",
+    "cells",
+    "chapters",
+    "figures",
+    "fulltext",
+    "lesson_steps",
+    "lesson_visuals",
+    "lessons",
+    "media_files",
+    "models",
+    "pages",
+    "path_steps",
+    "paths",
+    "reaction_species",
+    "reactions",
+    "related_models",
+    "relations",
+    "source_credits",
+    "states",
+    "table_data",
+    "topic_guide",
+    "topic_visuals",
+    "topics",
+    "visual_lessons",
+    "visual_parts",
+    "visuals",
+    "vocabulary"
+  ],
+  "modifiedLogicalTables": {
+    "metadata": {
+      "old": {
+        "rows": 6,
+        "sha256": "1d40c64c964e8a3d2bc5566f7f4c6478d4e8bc0267a0e67006f5b9669f846e3c"
+      },
+      "new": {
+        "rows": 6,
+        "sha256": "59bd53901e4a4461e13b770d4c35f15e9afe48724b3ee1f73f7842b41f490682"
+      }
+    },
+    "visual_sources": {
+      "old": {
+        "rows": 2827,
+        "sha256": "203d14cc4286bed0cf95d82e33216f9edd6dabad9915953f3a2d0d7f2626a36a"
+      },
+      "new": {
+        "rows": 2833,
+        "sha256": "f70576ea07a8f191751b820fc8edc7277edd38bdbd54cf90dae16c10c44b8de6"
+      }
+    }
+  },
+  "metadataOnlyUpdatedKey": "library_sha256",
+  "visualSourcesAdded": [
+    {
+      "visual": "demos/balance",
+      "source": "B3-P85",
+      "primary": false
+    },
+    {
+      "visual": "demos/cell",
+      "source": "B3-P25",
+      "primary": false
+    },
+    {
+      "visual": "demos/cell/electrolysis",
+      "source": "B3-P25",
+      "primary": false
+    },
+    {
+      "visual": "demos/ions",
+      "source": "B1-P58",
+      "primary": false
+    },
+    {
+      "visual": "demos/ions",
+      "source": "B3-P120",
+      "primary": false
+    },
+    {
+      "visual": "table",
+      "source": "B2-P14",
+      "primary": false
+    }
+  ],
+  "referenceSetsChecked": 1369,
+  "sourceChecks": [
+    {
+      "source": "B2-P14",
+      "book": 2,
+      "paper": 14,
+      "pdf": 21,
+      "quoteSha256": "e68839832a059105bfc86de3d886528e7e99c3f331d377acd760e1d6911e460e",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "横行称周期，纵列称族。图示含元素名称、符号、原子序数和相对原子质量。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "9197cb89b46503836798a2e736664a9e922cadea45966af7b79cc4c6d494017b"
+    },
+    {
+      "source": "B3-P120",
+      "book": 3,
+      "paper": 120,
+      "pdf": 126,
+      "quoteSha256": "6873f5e5522b22a7f3c9412e1c7556d73f945c85c989fba25ce1475146f66e99",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "表 3-3-1 首行列出氯化银在 18 至 25 摄氏度范围内的溶度积，支持沉淀溶解平衡判据。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    },
+    {
+      "source": "B3-P84",
+      "book": 3,
+      "paper": 84,
+      "pdf": 90,
+      "quoteSha256": "fc8722ffa2d9413edf8e8eb5dc8c23dd6107e05edae2c042e722eb0ebafbde97",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "工业合成氨同时考虑限度和速率。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    },
+    {
+      "source": "B3-P85",
+      "book": 3,
+      "paper": 85,
+      "pdf": 91,
+      "quoteSha256": "7f9483212eab56e5a4ce4217517aefa901e07e533b2e90001013adc8a0a082e6",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "图 2-4-2 比较温度与压强对平衡氨含量的影响，另列催化剂对速率的影响。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    },
+    {
+      "source": "B3-P87",
+      "book": 3,
+      "paper": 87,
+      "pdf": 93,
+      "quoteSha256": "cb6af5534dca86491629ff407e179e2ff86542a367ce48bf615fad64a507e102",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "权衡转化率与反应速率所需条件。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    },
+    {
+      "source": "B3-P88",
+      "book": 3,
+      "paper": 88,
+      "pdf": 94,
+      "quoteSha256": "60945de5a1c5f5c3dd5fe683758a4844f196a74c2331336413913c1e8d7fb26d",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "工业投料与催化剂、温度和压强的选择。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    },
+    {
+      "source": "B4-P16",
+      "book": 4,
+      "paper": 16,
+      "pdf": 22,
+      "quoteSha256": "ac99d053ac0cf0ecb5e1e14b01a31c466455024be1b294bc4f67c8baad77773f",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "能级组与周期的对应关系。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5"
+    },
+    {
+      "source": "B4-P18",
+      "book": 4,
+      "paper": 18,
+      "pdf": 24,
+      "quoteSha256": "b4a6f655684df6da25e828c1b7274baf175e18ba52ea5133a3170f70ae1eabd6",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "核外电子排布与元素周期表分区。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5"
+    },
+    {
+      "source": "B4-P21",
+      "book": 4,
+      "paper": 21,
+      "pdf": 27,
+      "quoteSha256": "b50ff9c191ea0a6fd4972b34696ebd0097923fd6ee1575d4a61aa50980ecbaaf",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "原子半径与核外电子排布的周期性。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5"
+    },
+    {
+      "source": "B4-P23",
+      "book": 4,
+      "paper": 23,
+      "pdf": 29,
+      "quoteSha256": "07305d2156932d8a34d049fa6bafd6e2c72fcbbaaaa8ed693cd0174b223c3a89",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "第一电离能定义与变化规律。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5"
+    },
+    {
+      "source": "B4-P26",
+      "book": 4,
+      "paper": 26,
+      "pdf": 32,
+      "quoteSha256": "3dad078e8cf915bc6ea98967238a9da3d1dcf4e00206cdc855af306bf0162a82",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "电负性与原子吸引电子能力。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5"
+    },
+    {
+      "source": "B1-P58",
+      "book": 1,
+      "paper": 58,
+      "pdf": 64,
+      "quoteSha256": "e2b0aa04b9eccf686267d7509cf1d957d716d2d0a3ea3d84a491da1890c86636",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "交流研讨第4组明确列出两种混合溶液。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2"
+    },
+    {
+      "source": "B1-P61",
+      "book": 1,
+      "paper": 61,
+      "pdf": 67,
+      "quoteSha256": "763a9895c3a95c0e804b633d31ac90bd9ad023d9ed1e54a145a731b4bbf9a602",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "列出氯离子检验与生成氯化银沉淀的离子方程式。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2"
+    },
+    {
+      "source": "B3-P14",
+      "book": 3,
+      "paper": 14,
+      "pdf": 20,
+      "quoteSha256": "2ee3d6e3c0ddd65adb579d401c3476ee5260ec99913d528af093ee5602a15268",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "双液铜锌原电池的盐桥迁移和两极反应。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    },
+    {
+      "source": "B3-P24",
+      "book": 3,
+      "paper": 24,
+      "pdf": 30,
+      "quoteSha256": "f91d7f73ffc29530256c1395861821a39276d01e28fbedf6251896941e5eb63f",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "熔融氯化钠的阳极、阴极与总反应。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    },
+    {
+      "source": "B3-P25",
+      "book": 3,
+      "paper": 25,
+      "pdf": 31,
+      "quoteSha256": "f4df2882acfec9bc6f45717aa2a1571fca827d5a4f37b58461f4da86447b3435",
+      "pdfTextMatch": true,
+      "libraryMatch": true,
+      "databaseMatch": true,
+      "mcpMatch": true,
+      "analysis": "首段比较原电池与电解池，说明两极反应和铜锌电池的阴阳极。下方为食盐水电解。",
+      "mcpImagePixels": [
+        1096,
+        1550
+      ],
+      "originalPdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+    }
+  ],
+  "correctAccepted": 16,
+  "incorrectRejected": 2,
+  "ok": true
+}

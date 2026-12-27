@@ -1,0 +1,74 @@
+{
+  "format": "chemistry-vision/model-check/v1",
+  "kind": "pptx",
+  "slides": 12,
+  "supported": 438,
+  "found": 7,
+  "identical": 7,
+  "scope": "按放映文件中的幻灯片顺序，包含隐藏页。仅核对页面原生三维对象与内置 GLB 的 SHA-256。教学内容、放映兼容性另验。",
+  "rows": [
+    {
+      "slide": 1,
+      "hidden": false,
+      "state": "same",
+      "id": "lab/mol/H2O",
+      "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+      "name": "水 · H2O",
+      "conclusion": "原件一致"
+    },
+    {
+      "slide": 4,
+      "hidden": false,
+      "state": "same",
+      "id": "lab/mol/CH4",
+      "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+      "name": "甲烷 · CH4",
+      "conclusion": "原件一致"
+    },
+    {
+      "slide": 5,
+      "hidden": false,
+      "state": "same",
+      "id": "lab/mol/CH4",
+      "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+      "name": "甲烷 · CH4",
+      "conclusion": "原件一致"
+    },
+    {
+      "slide": 5,
+      "hidden": false,
+      "state": "same",
+      "id": "lab/mol/NH3",
+      "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+      "name": "氨 · NH3",
+      "conclusion": "原件一致"
+    },
+    {
+      "slide": 6,
+      "hidden": false,
+      "state": "same",
+      "id": "lab/mol/NH3",
+      "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+      "name": "氨 · NH3",
+      "conclusion": "原件一致"
+    },
+    {
+      "slide": 6,
+      "hidden": false,
+      "state": "same",
+      "id": "lab/mol/H2O",
+      "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+      "name": "水 · H2O",
+      "conclusion": "原件一致"
+    },
+    {
+      "slide": 11,
+      "hidden": false,
+      "state": "same",
+      "id": "lab/mol/CCl4",
+      "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+      "name": "四氯化碳 · CCl4",
+      "conclusion": "原件一致"
+    }
+  ]
+}

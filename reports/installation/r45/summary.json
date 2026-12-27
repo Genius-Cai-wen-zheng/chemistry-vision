@@ -1,0 +1,39 @@
+{
+  "fromManifest": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "toManifest": "df934a09d14b40f64604d77e9913c5d0da6258a94c3233122be15480d64c3676",
+  "environment": "Linux x86_64, isolated HOME, CLI installers, local MCP stdio, Chromium",
+  "syntheticData": true,
+  "stages": [
+    "baseline",
+    "seed",
+    "upgrade",
+    "inspect_upgrade",
+    "restore",
+    "consistency",
+    "html_pages",
+    "disconnect"
+  ],
+  "resourcesPerRelease": 17215,
+  "originalUserFiles": 10,
+  "emptyBankRecreatedGuideOnly": true,
+  "affectedExample": "demos/ions",
+  "previousSelectionAfterUpgrade": "底稿有更新",
+  "childAfterReview": "已选用",
+  "defaultRetrievalChecks": 9,
+  "explicitOptOutChecks": 9,
+  "referenceAdditions": 3,
+  "uniquePages": 5,
+  "offlineExports": 3,
+  "initialGuideImagesOpened": 8,
+  "disconnects": 3,
+  "mcpSettingsMatch": true,
+  "mcpRawBytesMatch": false,
+  "largestSampledProfileBytes": 3341398016,
+  "excluded": [
+    "live Kimi clients and online models",
+    "physical classroom hardware",
+    "Windows/macOS",
+    "other demo states and cross-demo navigation"
+  ],
+  "ok": true
+}

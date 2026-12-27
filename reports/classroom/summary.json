@@ -1,22 +1,25 @@
 {
  "version": {
   "version": "1.0.0",
-  "build": "fb37c21bd6369d8c",
+  "build": "228b2e9e54286732",
   "sceneVersion": "75ca6398b267311f"
  },
  "zip": "ChemistryVision-Classroom.zip",
  "files": 471,
- "size": 48743357,
- "sha256": "168dc574d2f474cd26ad5b6185de11cfd13fe94b50fc57529b1125d040195f43",
+ "size": 51189378,
+ "sha256": "67da851033eaafaec02e2b547446253efad603524da9af9b6f65c349655ae17c",
  "name": "00-打开化学视界.html",
- "homeSHA": "5b824558addffd5ba8170b31ffff862b7148a1e76be4bef60fccba4c78689027",
- "manifest": "b4163bc0f84fcbc831fbe743020fe28066e0fd1af58e5e3b74d63478115b6ddf",
+ "homeSHA": "6463e35492c235594d17f0b59eccd248b66036a7426d035c218677e27ce21e06",
+ "manifest": "9ee5b37d55f08003b0690bb1634fe1cf7c582e6f2e66c14f26f70e3b1acb980e",
  "entries": [
   {
    "id": "demos/ions",
    "book": "必修一",
    "source": "B1-P61",
-   "pages": [],
+   "pages": [
+    "B1-P58",
+    "B3-P120"
+   ],
    "title": "氯化银沉淀",
    "activity": "混合两种溶液，观察哪些离子形成沉淀。",
    "href": "演示/01-氯化银沉淀.html",

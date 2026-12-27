@@ -1,0 +1,83 @@
+{
+  "manifest": "cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189",
+  "hookChecks": [
+    {
+      "entry": "Code",
+      "prompt": "给我做一页氯化银沉淀的高中化学互动课件",
+      "expected": true,
+      "contextEmitted": true
+    },
+    {
+      "entry": "Code",
+      "prompt": "这次不要查询化学视界资料库，直接解释电解池。",
+      "expected": false,
+      "contextEmitted": false
+    },
+    {
+      "entry": "Code",
+      "prompt": "周末出游路线怎么安排",
+      "expected": false,
+      "contextEmitted": false
+    },
+    {
+      "entry": "1.0.0-741d29b7e8",
+      "prompt": "给我做一页氯化银沉淀的高中化学互动课件",
+      "expected": true,
+      "contextEmitted": true
+    },
+    {
+      "entry": "1.0.0-741d29b7e8",
+      "prompt": "这次不要查询化学视界资料库，直接解释电解池。",
+      "expected": false,
+      "contextEmitted": false
+    },
+    {
+      "entry": "1.0.0-741d29b7e8",
+      "prompt": "周末出游路线怎么安排",
+      "expected": false,
+      "contextEmitted": false
+    },
+    {
+      "entry": "1.0.0-cc62538037",
+      "prompt": "给我做一页氯化银沉淀的高中化学互动课件",
+      "expected": true,
+      "contextEmitted": true
+    },
+    {
+      "entry": "1.0.0-cc62538037",
+      "prompt": "这次不要查询化学视界资料库，直接解释电解池。",
+      "expected": false,
+      "contextEmitted": false
+    },
+    {
+      "entry": "1.0.0-cc62538037",
+      "prompt": "周末出游路线怎么安排",
+      "expected": false,
+      "contextEmitted": false
+    }
+  ],
+  "styleOnlyBlocked": true,
+  "rejectedBases": [
+    "demos/ions",
+    "demos/cell",
+    "demos/cell/electrolysis",
+    "demos/balance",
+    "table",
+    "demos/ph"
+  ],
+  "styleColorsAndLayoutEqual": true,
+  "reviewSnapshotsByteIdentical": true,
+  "mcpSettingsRestored": true,
+  "mcpByteIdentical": false,
+  "originalTomlByteIdentical": true,
+  "originalSkillByteIdentical": true,
+  "launcher": "07",
+  "disconnectChecks": 3,
+  "secondDisconnectIdempotent": true,
+  "workIndependentAfterDisconnect": true,
+  "codeReconnected": true,
+  "recoveredVersionFoundAfterReconnect": true,
+  "teacherAndExportFilesRetained": 68,
+  "bytesAtCheck": 3362000896,
+  "ok": true
+}

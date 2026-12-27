@@ -5,6 +5,7 @@ import {lab} from '../src/lab'
 import {ink} from '../src/ink'
 import '../src/large.css'
 import {$,btn,books,close,copy,esc,ic,modal,on,run,save,toast} from '../src/core'
+import {nativeInspector,meshButtons} from '../src/nativeReview'
 import './model_shelf.css'
 
 const data=JSON.parse($('#native-data').textContent)
@@ -12,6 +13,8 @@ const {catalog,geometries}=data
 const decode=b64=>Uint8Array.from(atob(b64),s=>s.charCodeAt(0))
 const shared=decode(data.mesh)
 const makeGLB=id=>new Blob([decode(catalog[id].prefix),shared],{type:'model/gltf-binary'})
+nativeInspector(Object.fromEntries(Object.entries(catalog).filter(([,v])=>v.file).map(([id,v])=>
+ [id,{name:v.name,sha256:v.sha256,bytes:async()=>new Uint8Array(await makeGLB(id).arrayBuffer())}])))
 const refName=ref=>{
  const [b,p]=ref
  return books[b].name2+'　纸书第 '+p+' 页　/　PDF 第 '+(p+books[b].offset)+' 页'
@@ -30,7 +33,7 @@ function files(ids){
  return ids.map((id,i)=>{
   const obj=geometries[id],v=catalog[id]
   return `<div class="shelfRow"><div class="shelfMeta"><b>${esc(title(id))}</b><div>${esc(v.origin||obj.source||obj.model)}${unit(obj)?'　·　'+esc(unit(obj)):''}</div></div>
-   <div class="row wrap gapSmall">${v.file?btn('getBinary:'+i,'Box','三维文件 GLB','primary'):''}
+   <div class="row wrap gapSmall">${v.file?meshButtons(id)+btn('getBinary:'+i,'Box','三维文件 GLB','primary'):''}
     ${btn('getData:'+i,'FileText','数据 JSON','ghost')}</div></div>`
  }).join('')
 }
@@ -44,6 +47,7 @@ function fileInfo(){
   <p>双击保存的文件会先看到这组模型。文件内含整个三维库，断网也可以切换模型、旋转和测量。</p>
   <div class="row wrap gapSmall">${btn('saveEntry','MonitorPlay','保存互动网页','chosen')+btn('shareShelf','Copy','复制给 Kimi','ghost')}</div>
   <h3>在 PowerPoint 中使用</h3>
+  <div class="row wrap gapSmall">${meshButtons()}<small>从课件中核对原生三维文件</small></div>
   <p>在支持三维的桌面版 PowerPoint 中使用「插入 → 3D 模型 → 此设备」，选取 GLB。要测角、对比和切换结构，可把互动网页一起带到教室。放映模式的手势和外部链接须用学校电脑实测。</p>
  </div>`)
 }
@@ -56,6 +60,8 @@ function explain(){
   <h3>直接触摸三维结构</h3>
   <p>点「全部」按化学式或名称找模型。单指拖旋，双指缩放。也可以点「微调」和加减按钮。点「测量」后依次选两个或三个粒子，第三次选择后以第二点为角顶。</p>
   <p>在分子中点「对比」可以同时观察两种结构。点「设置与下载」查看数据来源和渲染方式。模型的大小与屏幕投影不能直接作为距离或键角读数。</p>
+  <h3>从课件直接看网格</h3>
+  <p>点「保存与取材 → 查看网格」，可转动 GLB 中真实的三角面。要核对课件中的对象，请选「核对 PPTX 或 GLB」，打开完整课件，点左侧页码切换模型。只在本机读取文件。</p>
   <h3>备课时带走</h3>
   <p>点「保存与取材」保存三维对象、数据或本组互动网页，或复制选材要求给 Kimi。此文件是化学视界的离线三维导出，原页与课件索引在完整教材库中。</p>
   <p>分子用核间距，晶体用对应的晶格或归一化单位。晶体片段不表示一个独立分子。计算构象、理想化与实验坐标须分别说明。</p>

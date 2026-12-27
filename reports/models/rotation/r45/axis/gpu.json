@@ -1,0 +1,2557 @@
+{
+ "mode": "gpu",
+ "nice": 7,
+ "started": "2026-12-27T09:56:36+00:00",
+ "requests": [
+  "index.html",
+  "app.css",
+  "app.js"
+ ],
+ "external": 0,
+ "pageErrors": [],
+ "browser": "156.0.8078.79",
+ "offlineAfterLoad": true,
+ "cases": [
+  {
+   "config": {
+    "path": "lab/mol/C2H2",
+    "first": 0,
+    "bond": [
+     1,
+     2
+    ],
+    "n": 3,
+    "drag": [
+     -11,
+     -124
+    ],
+    "estimatedRobust": 230,
+    "projectedGapBefore": 21.3301,
+    "projectedGapAfter": 0.03246
+   },
+   "control": {
+    "region": 1237,
+    "different": 368,
+    "robust": 230,
+    "rigidMatch": 230,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 12,
+    "checks": [
+     [
+      342,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      343,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      344,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      338,
+      144,
+      0,
+      0,
+      1
+     ],
+     [
+      339,
+      144,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "be33bd311808bc0021e3ec9cff12df07b7fc685c510eb65b2954659d2cc9c11d",
+     "pixel_sha256": "4c872afc0b723e96b54bc89194d42610c139132a1706dbd759f360f440619dbd",
+     "occupied": 11261,
+     "eye": null,
+     "scale": 72.3544730392,
+     "R": [
+      [
+       0.169279240494,
+       -0.089878549198,
+       0.981461351828
+      ],
+      [
+       0.015276400215,
+       0.995952733012,
+       0.088570792039
+      ],
+      [
+       -0.985449729988,
+       0.0,
+       0.1699671429
+      ]
+     ],
+     "n": 1237,
+     "sphere": 140,
+     "rod": 21,
+     "guides": 0,
+     "fg": 161,
+     "expected": "eNpjYCAXcDAwPDjAz85g/+fjwQf//9vb/P8/v/3///8JHz62yzPI1D0AqmEi2/QH/+UBx2YUhw==",
+     "actual": "eNpjYCAXcDAwPDjAz85g/+fjwQf//9vb/P8/v/3///8JHz62yzPI1D0AqmEi2/QH/+UBx2YUhw==",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.430798757,
+      "next": null,
+      "uv": [
+       0.5901527108541395,
+       0.05325761725301132
+      ],
+      "point": [
+       409.184563,
+       290.537198
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-C2H2-3-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "d2ea3301a806984b35ea53de0320d39cc4489b854aecee765bec1e994b1c9ade",
+     "pixel_sha256": "c6171f69d4280076417504b1be4293d44b77d7d84daa33aed6860af007470cbf",
+     "occupied": 10923,
+     "eye": null,
+     "scale": 72.3544730392,
+     "R": [
+      [
+       0.256379075309,
+       -0.001514481631,
+       0.966575126976
+      ],
+      [
+       -0.966576283157,
+       -0.000151301379,
+       0.256379144913
+      ],
+      [
+       -0.000242037356,
+       -0.999998841726,
+       -0.001502652533
+      ]
+     ],
+     "n": 1233,
+     "sphere": 136,
+     "rod": 13,
+     "guides": 0,
+     "fg": 149,
+     "expected": "eNpjYCAHHGBkYLCrYWB48J6fQebPf8YH/fUMDH/+szMcsP/H8OE/OzvDv39AVe38DAwFZFnA8OA/IwBRaRL+",
+     "actual": "eNpjYCAHHGBkYLCrYWB48J6fQebPf8YH/fUMDH/+szMcsP/H8OE/OzvDv39AVe38DAwFZFnA8OA/IwBRaRL+",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.533903545,
+      "next": null,
+      "uv": [
+       0.5812016238507977,
+       0.15416077983613705
+      ],
+      "point": [
+       408.536912,
+       283.236403
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-C2H2-3-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 6922,
+    "gridMovedExpected": 88,
+    "gridMovedActual": 88,
+    "gridMovedVerified": 88
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/C2H4",
+    "first": 0,
+    "bond": [
+     1,
+     2
+    ],
+    "n": 2,
+    "drag": [
+     -23,
+     122
+    ],
+    "estimatedRobust": 305,
+    "projectedGapBefore": 13.64365,
+    "projectedGapAfter": 0.07154
+   },
+   "control": {
+    "region": 1219,
+    "different": 565,
+    "robust": 305,
+    "rigidMatch": 305,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 8,
+    "checks": [
+     [
+      328,
+      142,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      142,
+      0,
+      0,
+      1
+     ],
+     [
+      328,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      330,
+      143,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "e09444bdf4631a5c53e9e07bd4b46743ef530b308d31ebf9408afc64b418467a",
+     "pixel_sha256": "492f2768c8e092d455390acdcf60c9d5bfd85d2a838e6fbd62aa15c44bbebd6c",
+     "occupied": 16895,
+     "eye": null,
+     "scale": 77.1350489312,
+     "R": [
+      [
+       0.311980051837,
+       0.138177824282,
+       0.93998688083
+      ],
+      [
+       0.090629802377,
+       0.980527719155,
+       -0.174217194585
+      ],
+      [
+       -0.945756145196,
+       0.139543114644,
+       0.293382059742
+      ]
+     ],
+     "n": 1245,
+     "sphere": 201,
+     "rod": 35,
+     "guides": 0,
+     "fg": 236,
+     "expected": "eNp1jcEJgDAQBCcEzEfI15e2YAFiZWJSWqzElKC/PIS44lfv2F0Ojln4Hi8dVrZK0ZG1zHQkR0N5wnOZkRT0VkKAeg6kveraAtEcjp6FbGkV2OhfyCRgevDFyPqf/lzrcAN4Bx3k",
+     "actual": "eNp1jUEKhDAQBCsEzEXI1VP8wj5g8WVi8rT4kzzBveWwMLZ41Rm6m4GhGp4nSoeXbVIJNC0LEzUw0K+I/N2HmvXWLYP9ZqqZrj1T3BFIrDTPqMCXeEO+AtYL350svfQ3s/kErAcehA==",
+     "raw": 2,
+     "far": 0,
+     "edge": [
+      [
+       575,
+       354,
+       149,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       645,
+       320,
+       167,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      575,
+      645
+     ],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.336580711,
+      "next": null,
+      "uv": [
+       0.6293212167155837,
+       -0.11663841177457193
+      ],
+      "point": [
+       415.027098,
+       303.387535
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-C2H4-2-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "6314218535264e1fbc51881c2f82476c044867f30c0e0cddda1a3a3ceceee00c",
+     "pixel_sha256": "53587aaf29c58ce1815d87690009499b0871775a9fe82b301a2478855dfd1ed9",
+     "occupied": 12477,
+     "eye": null,
+     "scale": 77.1350489312,
+     "R": [
+      [
+       0.46009861781,
+       -0.070147344184,
+       0.885092431328
+      ],
+      [
+       0.876302195797,
+       -0.124501435316,
+       -0.465396448467
+      ],
+      [
+       0.14284160294,
+       0.989736703729,
+       0.004187333433
+      ]
+     ],
+     "n": 1241,
+     "sphere": 172,
+     "rod": 11,
+     "guides": 0,
+     "fg": 183,
+     "expected": "eNpjYCAGMAPxBxDjPyOQUQ9k/JNnYDjwnxnK+yAvx8Dw5x07AwM/SMUBEPEDJPGfH8r7AFTP8ADIYJAgysYH//8zAgBEuxbK",
+     "actual": "eNpjYCAGMAPxBxDjPyOQUQ9k/JNnYDjwnxnK+yAvx8Dw5x07AwM/SMUBEPEDJPGfH8r7AFTP8ADIYJAgysYH//8zAgBEuxbK",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 3,
+      "expected": 3,
+      "spheres": 2,
+      "margin": 2.6,
+      "depth": 118.781474362,
+      "next": 120.787899463,
+      "uv": [
+       1.0253625166263223,
+       -0.6890643474205794
+      ],
+      "point": [
+       445.575763,
+       347.541637
+      ],
+      "alpha": 255,
+      "actual": 3
+     },
+     "file": "gpu-C2H4-2-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 14134,
+    "gridMovedExpected": 179,
+    "gridMovedActual": 181,
+    "gridMovedVerified": 179
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/acrylonitrile",
+    "first": 0,
+    "bond": [
+     1,
+     4
+    ],
+    "n": 3,
+    "drag": [
+     -38,
+     119
+    ],
+    "estimatedRobust": 85,
+    "projectedGapBefore": 15.3905,
+    "projectedGapAfter": 0.0967
+   },
+   "control": {
+    "region": 642,
+    "different": 180,
+    "robust": 85,
+    "rigidMatch": 85,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 4,
+    "checks": [
+     [
+      258,
+      108,
+      0,
+      0,
+      1
+     ],
+     [
+      258,
+      109,
+      0,
+      0,
+      1
+     ],
+     [
+      259,
+      109,
+      0,
+      0,
+      1
+     ],
+     [
+      260,
+      109,
+      0,
+      0,
+      1
+     ],
+     [
+      257,
+      110,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "47cde0f71b4c11af6eec0d815f3dca841ac5c70efc6fe7abe1eb5ee2999f4784",
+     "pixel_sha256": "da42292dc325f0507355228c4678fb12d6a94e5f45fb2507c057ce2332ca8767",
+     "occupied": 10981,
+     "eye": null,
+     "scale": 52.2065759176,
+     "R": [
+      [
+       0.989633883902,
+       -0.052337559609,
+       0.133736889775
+      ],
+      [
+       -0.026454447465,
+       -0.981728780314,
+       -0.188437692919
+      ],
+      [
+       0.141155722667,
+       0.182946390392,
+       -0.972936627022
+      ]
+     ],
+     "n": 1255,
+     "sphere": 146,
+     "rod": 30,
+     "guides": 0,
+     "fg": 176,
+     "expected": "eNpjYCAILEAEOxA/ADE4QARzAzPDB4YfDAz2DPbsD9gf/Gf8I7/D/kY/84H//AUMFX8YGUBSQB3MQMIApIMFiBtAwhUgHj8QO+C19MH////rAWpbFQs=",
+     "actual": "eNpjYCAILEAEOxA/ADE4QARzAzPDB4YfDAz2DPbsD9gf/Gf8I7/H/kY/84H//AUMFX8YGUBSQB3MQMIApIMFiBtAwhUgHj8QO+C19MH////rAWunFQ8=",
+     "raw": 1,
+     "far": 0,
+     "edge": [
+      [
+       594,
+       205,
+       158,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      594
+     ],
+     "pick": {
+      "centre": 2,
+      "expected": 2,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.418663952,
+      "next": null,
+      "uv": [
+       0.1998681759916009,
+       -0.44848766196420137
+      ],
+      "point": [
+       376.918808,
+       317.80463
+      ],
+      "alpha": 255,
+      "actual": 2
+     },
+     "file": "gpu-acrylonitrile-3-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "543861934a3321d287c18480f9a652de45944c2d579cf580e67fbbe42e0d5925",
+     "pixel_sha256": "2fd3e7a33d27ee3189819ffa2f285997fde0b175c1fb7671e02343206ad3bc93",
+     "occupied": 8650,
+     "eye": null,
+     "scale": 52.2065759176,
+     "R": [
+      [
+       0.862326518882,
+       0.182925056514,
+       0.472156116695
+      ],
+      [
+       -0.425127511608,
+       -0.244985324563,
+       0.871348833489
+      ],
+      [
+       0.275062854102,
+       -0.952113761295,
+       -0.133490868021
+      ]
+     ],
+     "n": 1249,
+     "sphere": 129,
+     "rod": 10,
+     "guides": 0,
+     "fg": 139,
+     "expected": "eNpjYCACJIAIeSB+wA4k/vAAifdgFhA3gMXPMwPJf0DiwH8g44c9iAdS8Y8fSBxgBBIWDCSBB////2cEAI9rEZI=",
+     "actual": "eNpjYCACJIAIeSB+wA4k/vAAifdgFhA3gMXB3H/MDAwH/gMZP+xBPLAQP5A4wAgkLBhIAg/+///PCACbfxG2",
+     "raw": 2,
+     "far": 0,
+     "edge": [
+      [
+       573,
+       337,
+       149,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       578,
+       378,
+       149,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      573,
+      578
+     ],
+     "pick": {
+      "centre": 5,
+      "expected": 3,
+      "spheres": 2,
+      "margin": 2.6,
+      "depth": 118.922489457,
+      "next": 121.020126104,
+      "uv": [
+       0.6678737910823315,
+       -0.5632239477973806
+      ],
+      "point": [
+       401.351779,
+       323.794619
+      ],
+      "alpha": 255,
+      "actual": 3
+     },
+     "file": "gpu-acrylonitrile-3-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 14669,
+    "gridMovedExpected": 187,
+    "gridMovedActual": 188,
+    "gridMovedVerified": 186
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/dichloroetheneE",
+    "first": 2,
+    "bond": [
+     3,
+     4
+    ],
+    "n": 2,
+    "drag": [
+     -4,
+     124
+    ],
+    "estimatedRobust": 92,
+    "projectedGapBefore": 9.40049,
+    "projectedGapAfter": 0.05423
+   },
+   "control": {
+    "region": 602,
+    "different": 269,
+    "robust": 92,
+    "rigidMatch": 92,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 3,
+    "checks": [
+     [
+      328,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      330,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      331,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      332,
+      151,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "90b99bb70432e1c310822bbaf61919bef7dc4b01e295d8fe867f02b6ac36492c",
+     "pixel_sha256": "9d7ab173557a78b88b3ec1b36c2f12d758c94209a0be7b155293b2fac0effea0",
+     "occupied": 11920,
+     "eye": null,
+     "scale": 53.1461604494,
+     "R": [
+      [
+       -0.752368386268,
+       0.658742598649,
+       -8.345267e-06
+      ],
+      [
+       0.658742575067,
+       0.752368355821,
+       -0.000277404317
+      ],
+      [
+       -0.000176459326,
+       -0.000214207621,
+       -0.999999961489
+      ]
+     ],
+     "n": 1245,
+     "sphere": 146,
+     "rod": 22,
+     "guides": 0,
+     "fg": 168,
+     "expected": "eNpjYMAO2IH4AyOQqAfiB/xA4gdIWI7BgIGBjYGfoYHhAQODApDJYFPBwHCgXx6o4CMzA4N9HZDXDNTN0wDUB1QB1MLD0MDIADLiAVABwz8gPiAPM14Gh/0P/v+XBwBnpRRt",
+     "actual": "eNpjYMAO2IH4AzOQqAfiB/xA4gdIWI7BgoGBjYGfoYHhAQODAZDJYFPBwHCgXx6o4CNQvX0dkNcM1M3TwAhUogDSwsMAZIOMeAAy8B8QH5AHGcgIJGRw2P/g/395AHM0FJA=",
+     "raw": 5,
+     "far": 0,
+     "edge": [
+      [
+       233,
+       279,
+       65,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       395,
+       395,
+       102,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       492,
+       279,
+       130,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       728,
+       395,
+       186,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       987,
+       395,
+       251,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      233,
+      395,
+      492,
+      728,
+      987
+     ],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.480200089,
+      "next": null,
+      "uv": [
+       -1.545900285399845,
+       1.48876586811527
+      ],
+      "point": [
+       284.32571,
+       215.268435
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-dichloroetheneE-2-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "bb01a904dcb0ff45d6f5241b20bbdbdfc6f47e5efd878d71f001f82a56e34110",
+     "pixel_sha256": "e2e568b762bbc7b5a1b53f597d25f82f095d1808e55df22f687f41026d3ef4bf",
+     "occupied": 8824,
+     "eye": null,
+     "scale": 53.1461604494,
+     "R": [
+      [
+       -0.772699639808,
+       0.633952489733,
+       0.032241392686
+      ],
+      [
+       0.028473715334,
+       -0.016125020579,
+       0.999464472228
+      ],
+      [
+       0.634132883689,
+       0.773203869929,
+       -0.005591185135
+      ]
+     ],
+     "n": 1239,
+     "sphere": 121,
+     "rod": 10,
+     "guides": 0,
+     "fg": 131,
+     "expected": "eNpjYKAAsAPxB1sLOYb//f/ZH/z//5/hj/0/eYb+5u+MQBkZSox+8L8eAN/NDtg=",
+     "actual": "eNpjYKAAsAPxB1sLOYb//f/ZH/z//5/hj/0/eYb+5u+MQBkZSox+8L8eAN/NDtg=",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 5,
+      "expected": 1,
+      "spheres": 2,
+      "margin": 2.6,
+      "depth": 118.146876596,
+      "next": 120.597632966,
+      "uv": [
+       -1.27951101299366,
+       0.03638741850502686
+      ],
+      "point": [
+       298.483277,
+       292.456773
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-dichloroetheneE-2-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 12744,
+    "gridMovedExpected": 157,
+    "gridMovedActual": 162,
+    "gridMovedVerified": 157
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/acrylonitrile",
+    "first": 3,
+    "bond": [
+     2,
+     3
+    ],
+    "n": 2,
+    "drag": [
+     -79,
+     -96
+    ],
+    "estimatedRobust": 87,
+    "projectedGapBefore": 9.2343,
+    "projectedGapAfter": 0.02378
+   },
+   "control": {
+    "region": 587,
+    "different": 258,
+    "robust": 87,
+    "rigidMatch": 87,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 15,
+    "checks": [
+     [
+      359,
+      125,
+      0,
+      0,
+      1
+     ],
+     [
+      357,
+      126,
+      0,
+      0,
+      1
+     ],
+     [
+      358,
+      126,
+      0,
+      0,
+      1
+     ],
+     [
+      359,
+      126,
+      0,
+      0,
+      1
+     ],
+     [
+      356,
+      127,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "47cde0f71b4c11af6eec0d815f3dca841ac5c70efc6fe7abe1eb5ee2999f4784",
+     "pixel_sha256": "da42292dc325f0507355228c4678fb12d6a94e5f45fb2507c057ce2332ca8767",
+     "occupied": 10981,
+     "eye": null,
+     "scale": 52.2065759176,
+     "R": [
+      [
+       0.989633883902,
+       -0.052337559609,
+       0.133736889775
+      ],
+      [
+       -0.026454447465,
+       -0.981728780314,
+       -0.188437692919
+      ],
+      [
+       0.141155722667,
+       0.182946390392,
+       -0.972936627022
+      ]
+     ],
+     "n": 1255,
+     "sphere": 146,
+     "rod": 30,
+     "guides": 0,
+     "fg": 176,
+     "expected": "eNpjYCAILEAEOxA/ADE4QARzAzPDB4YfDAz2DPbsD9gf/Gf8I7/D/kY/84H//AUMFX8YGUBSQB3MQMIApIMFiBtAwhUgHj8QO+C19MH////rAWpbFQs=",
+     "actual": "eNpjYCAILEAEOxA/ADE4QARzAzPDB4YfDAz2DPbsD9gf/Gf8I7/H/kY/84H//AUMFX8YGUBSQB3MQMIApIMFiBtAwhUgHj8QO+C19MH////rAWunFQ8=",
+     "raw": 1,
+     "far": 0,
+     "edge": [
+      [
+       594,
+       205,
+       158,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      594
+     ],
+     "pick": {
+      "centre": 2,
+      "expected": 2,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.418663952,
+      "next": null,
+      "uv": [
+       0.1998681759916009,
+       -0.44848766196420137
+      ],
+      "point": [
+       376.918808,
+       317.80463
+      ],
+      "alpha": 255,
+      "actual": 2
+     },
+     "file": "gpu-acrylonitrile-2-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "3d714533ff46bc07f22c6010b968e3538359aadd45a61f6a647a6663413526a9",
+     "pixel_sha256": "aa50bfba7e042bd8f485a7ab767fc64f9c8ddaa83a6dc206f933ab740f180818",
+     "occupied": 8588,
+     "eye": null,
+     "scale": 52.2065759176,
+     "R": [
+      [
+       0.48821036488,
+       -0.628214195297,
+       0.605803239056
+      ],
+      [
+       0.582870335143,
+       -0.281929324287,
+       -0.762087940147
+      ],
+      [
+       0.649548159903,
+       0.725163968309,
+       0.228526600274
+      ]
+     ],
+     "n": 1252,
+     "sphere": 129,
+     "rod": 10,
+     "guides": 0,
+     "fg": 139,
+     "expected": "eNpjYCAIDEAEPxB/YGZgaPgPYoB4dUB8gB2IWYGMGpjoP0agGnkg4weQwWAP1QVmPGCGKmRgJ2zpg/////MDADC5EJA=",
+     "actual": "eNpjYCAIDEAEPxB/YGZgaPgPYoB4dUB8gB2IWYGMGpjoP0agGnkg4weQwWAP1QVmPGCGKmRgJ2zpg/////MDADC5EJA=",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 2,
+      "expected": 2,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.059464367,
+      "next": null,
+      "uv": [
+       -0.172929648140208,
+       0.00453247875293354
+      ],
+      "point": [
+       357.45631,
+       294.154
+      ],
+      "alpha": 255,
+      "actual": 2
+     },
+     "file": "gpu-acrylonitrile-2-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 14477,
+    "gridMovedExpected": 184,
+    "gridMovedActual": 185,
+    "gridMovedVerified": 184
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/dichloroetheneZ",
+    "first": 2,
+    "bond": [
+     3,
+     4
+    ],
+    "n": 2,
+    "drag": [
+     -4,
+     124
+    ],
+    "estimatedRobust": 108,
+    "projectedGapBefore": 10.05229,
+    "projectedGapAfter": 0.05799
+   },
+   "control": {
+    "region": 678,
+    "different": 304,
+    "robust": 108,
+    "rigidMatch": 108,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 9,
+    "checks": [
+     [
+      327,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      328,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      330,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      331,
+      151,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "1ec96d3661c3e97c4aa60e92c3c4c5fd7625a006c7cc180c4846e7ef64e1c5e2",
+     "pixel_sha256": "d9ea7cf0593df1164e6b0488d972e7ac40baa2c3cb685297c2027dd4f7c1aa42",
+     "occupied": 13611,
+     "eye": null,
+     "scale": 56.8311524582,
+     "R": [
+      [
+       -0.999550035997,
+       0.029995425295,
+       0.0
+      ],
+      [
+       0.029995425295,
+       0.999550035997,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0
+      ]
+     ],
+     "n": 1245,
+     "sphere": 169,
+     "rod": 32,
+     "guides": 0,
+     "fg": 201,
+     "expected": "eNqFjLENgCAUBe9L4rejpZJRXMUx7PyjMQojYEdBRBzAeK+75B58U2BhI2lRmtzYZpGiWWjsmBLGmExIboV6CfQTcvfQqmB+6MBMEnMc76EyFCP5IfceH+MMGgM=",
+     "actual": "eNqFjLENgCAUBe9L4rejpZJRXMVBTPyjMQojYEdBRBzAeK+75B58U2BhI2lRmtzYZpGiRWjsmBLGmExIboV6Oegn5O6hVcH80IGZJOY43kNlKEbyQ+49Pur+Ghk=",
+     "raw": 3,
+     "far": 0,
+     "edge": [
+      [
+       412,
+       229,
+       111,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       617,
+       395,
+       158,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       858,
+       246,
+       223,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      412,
+      617,
+      858
+     ],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.47995,
+      "next": null,
+      "uv": [
+       -1.5543318582385715,
+       1.2157698978279696
+      ],
+      "point": [
+       278.149904,
+       225.297021
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-dichloroetheneZ-2-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "c5e3bb4268f8a387b968015ee8b85b220a790abe7984292465437cb8a98987b1",
+     "pixel_sha256": "e01f4d65f57bdd4a73320382cc949c96d56d2ee699d9e256cd2179116ebfa37c",
+     "occupied": 10093,
+     "eye": null,
+     "scale": 56.8311524582,
+     "R": [
+      [
+       -0.999477976191,
+       -0.002074468481,
+       0.032240838842
+      ],
+      [
+       0.03222927927,
+       0.005383328946,
+       0.999466004088
+      ],
+      [
+       -0.002246923764,
+       0.999983358037,
+       -0.005313660096
+      ]
+     ],
+     "n": 1240,
+     "sphere": 133,
+     "rod": 11,
+     "guides": 0,
+     "fg": 144,
+     "expected": "eNpjYCAfNDADiR+2FXYN//v/83/4//8/4z/7f/YN55u/g2QsKDCa4cH//wCsARHV",
+     "actual": "eNpjYCAfNDADiR+2FXYN//v/83/4//8/4z/7f/YN55u/g2QsKDCa4cH//wCsARHV",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 5,
+      "expected": 1,
+      "spheres": 2,
+      "margin": 2.6,
+      "depth": 118.428335938,
+      "next": 120.877337783,
+      "uv": [
+       -1.2684106182656882,
+       0.034739082018607474
+      ],
+      "point": [
+       294.399138,
+       292.416363
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-dichloroetheneZ-2-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 17386,
+    "gridMovedExpected": 224,
+    "gridMovedActual": 225,
+    "gridMovedVerified": 223
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/CO2",
+    "first": 0,
+    "bond": [
+     1,
+     2
+    ],
+    "n": 2,
+    "drag": [
+     -12,
+     -124
+    ],
+    "estimatedRobust": 294,
+    "projectedGapBefore": 15.7822,
+    "projectedGapAfter": 0.0587
+   },
+   "control": {
+    "region": 1398,
+    "different": 515,
+    "robust": 294,
+    "rigidMatch": 294,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 12,
+    "checks": [
+     [
+      393,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      394,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      395,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      396,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      397,
+      140,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "ea962cfd169f5fd18ddf516241520d752fab86ec853146aa95920e4c0cccad56",
+     "pixel_sha256": "8d2f4995a2e0124cad87f1fa7632c858b8c5bf214f387d3e8d15cc64b46dc346",
+     "occupied": 15861,
+     "eye": null,
+     "scale": 89.2254895787,
+     "R": [
+      [
+       0.000792348394,
+       -0.099833416647,
+       0.995003849794
+      ],
+      [
+       7.9500016e-05,
+       0.995004165278,
+       0.099833384993
+      ],
+      [
+       -0.999999682932,
+       0.0,
+       0.000796326711
+      ]
+     ],
+     "n": 1235,
+     "sphere": 193,
+     "rod": 22,
+     "guides": 0,
+     "fg": 215,
+     "expected": "eNpjYCAHJDAwfGC0Z2Co/8Bf92H+/4fy///X//n////x///l/3+w/3+Q/99BeYYG+Q+MDAfIsoDhwX92AJWUGoY=",
+     "actual": "eNpjYCAHJDAwfGC0Z2Co/8Bf9+H+/4fy///X//n////x///l/3+o/3+Q/99BeYYG+Q+MDAfIsoDhwX92AL1UGwY=",
+     "raw": 2,
+     "far": 0,
+     "edge": [
+      [
+       542,
+       387,
+       139,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       678,
+       287,
+       177,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      542,
+      678
+     ],
+     "pick": {
+      "centre": 2,
+      "expected": 2,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.533,
+      "next": null,
+      "uv": [
+       0.0,
+       0.0
+      ],
+      "point": [
+       366.484375,
+       294.390625
+      ],
+      "alpha": 255,
+      "actual": 2
+     },
+     "file": "gpu-CO2-2-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "38fb9a7e69c457232212228e7c8c16bb3224aa2f91f6b5f99b4e1d8f2cb22533",
+     "pixel_sha256": "8ab18e33690f09df922c09b4d49cee8b74d44a276aac9f33789f7e20d3d98c41",
+     "occupied": 15186,
+     "eye": null,
+     "scale": 89.2254895787,
+     "R": [
+      [
+       0.097116716211,
+       -0.003395954489,
+       0.995267205792
+      ],
+      [
+       -0.995272300757,
+       -0.001516277021,
+       0.097112039676
+      ],
+      [
+       0.001179312727,
+       -0.999993084175,
+       -0.003527155283
+      ]
+     ],
+     "n": 1229,
+     "sphere": 185,
+     "rod": 16,
+     "guides": 0,
+     "fg": 201,
+     "expected": "eNpjYCAHJDAwfGC0Z2Co/8Bf90H+30P5f//r//z+//v4///8/z/w/z/I/++gPEOD/AdGhgNkWcDwQB4AOeUY1Q==",
+     "actual": "eNpjYCAHJDAwfGC0Z2Co/8Bf90H+30P5f//r//z+//v4///8/z/w/z/I/++gPEOD/AdGhgNkWcDwQB4AOeUY1Q==",
+     "raw": 0,
+     "far": 0,
+     "edge": [],
+     "edge_idx": [],
+     "pick": {
+      "centre": 2,
+      "expected": 2,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.533,
+      "next": null,
+      "uv": [
+       0.0,
+       0.0
+      ],
+      "point": [
+       366.484375,
+       294.390625
+      ],
+      "alpha": 255,
+      "actual": 2
+     },
+     "file": "gpu-CO2-2-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 1103,
+    "gridMovedExpected": 8,
+    "gridMovedActual": 10,
+    "gridMovedVerified": 8
+   },
+   "issues": []
+  },
+  {
+   "config": {
+    "path": "lab/mol/HCN",
+    "first": 0,
+    "bond": [
+     1,
+     2
+    ],
+    "n": 3,
+    "drag": [
+     1,
+     124
+    ],
+    "estimatedRobust": 366,
+    "projectedGapBefore": 26.84631,
+    "projectedGapAfter": 0.27108
+   },
+   "control": {
+    "region": 1846,
+    "different": 544,
+    "robust": 366,
+    "rigidMatch": 366,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 11,
+    "checks": [
+     [
+      375,
+      145,
+      0,
+      0,
+      1
+     ],
+     [
+      376,
+      146,
+      0,
+      0,
+      1
+     ],
+     [
+      377,
+      146,
+      0,
+      0,
+      1
+     ],
+     [
+      378,
+      146,
+      0,
+      0,
+      1
+     ],
+     [
+      379,
+      146,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "frames": [
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "fd8ad2f69bea3d37dbedd94bd52e5c42a562c6046393baf04b5cb443bc6ef383",
+     "pixel_sha256": "9f06eadbc58299152d2397a9de9f62f52eb8be222422c4c31e8744783383dcf4",
+     "occupied": 14468,
+     "eye": null,
+     "scale": 91.0661953728,
+     "R": [
+      [
+       -0.119227748612,
+       -0.010759559257,
+       -0.992808630022
+      ],
+      [
+       -0.089878468793,
+       0.995952740268,
+       -5.08e-09
+      ],
+      [
+       0.988790475686,
+       0.089232118865,
+       -0.119712255657
+      ]
+     ],
+     "n": 1235,
+     "sphere": 180,
+     "rod": 26,
+     "guides": 0,
+     "fg": 206,
+     "expected": "eNpjYCAT/GCQY2io/8Be80P+/8H////b/wAS7ED8/0D7/4/yDA/k/zCCFZEHHvxnBwBrmhni",
+     "actual": "eNpjYCAT/GCQY2io/8Be80P+/8H////b/wAS/ED8/0D7/4/yDA/k/zAy/GCUI9P4B//ZAW4+Ges=",
+     "raw": 2,
+     "far": 0,
+     "edge": [
+      [
+       627,
+       478,
+       158,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       760,
+       354,
+       195,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      627,
+      760
+     ],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.538506764,
+      "next": null,
+      "uv": [
+       -0.045669196980995766,
+       -2.3366158967419413e-10
+      ],
+      "point": [
+       362.325455,
+       294.390625
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-HCN-3-0.png"
+    },
+    {
+     "css": [
+      675,
+      317
+     ],
+     "screen": [
+      28.984375,
+      135.890625
+     ],
+     "size": [
+      675,
+      317
+     ],
+     "pipeline": "webgl-mesh",
+     "projection": "orthographic",
+     "png_sha256": "9ca2f38d6fd310b58644a0eec08955fa56df17f52c2eb00ee3363396810b0f15",
+     "pixel_sha256": "3737bc6e120ff4baa5a4b09ffb1c173b486b4c728d066fab2ed710c1d99dd5c3",
+     "occupied": 13964,
+     "eye": null,
+     "scale": 91.0661953728,
+     "R": [
+      [
+       -0.111966706861,
+       -0.00205673566,
+       -0.993709830078
+      ],
+      [
+       -0.99024764594,
+       -0.08319738571,
+       0.111748801875
+      ],
+      [
+       -0.082903897763,
+       0.996530965324,
+       0.007278659652
+      ]
+     ],
+     "n": 1231,
+     "sphere": 180,
+     "rod": 14,
+     "guides": 0,
+     "fg": 194,
+     "expected": "eNpjYCAPsPxgZHjQXH+Ase6H/L8D//8/tv/x//8fdrs///8zNPz/KM/wQP4fM8OHBnug2gfMpJv/oB4AYbEZxQ==",
+     "actual": "eNpjYCAPsP1gZHjQXH+Ase6H/L8D//8/tv/x//8fdrs///8zNvz/KM/wQP4fM8OHhnqg2gfMpJv/oB4AcTwaCA==",
+     "raw": 3,
+     "far": 0,
+     "edge": [
+      [
+       449,
+       229,
+       121,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       664,
+       478,
+       167,
+       0,
+       128,
+       0,
+       255,
+       0
+      ],
+      [
+       774,
+       469,
+       195,
+       0,
+       128,
+       0,
+       255,
+       0
+      ]
+     ],
+     "edge_idx": [
+      449,
+      664,
+      774
+     ],
+     "pick": {
+      "centre": 1,
+      "expected": 1,
+      "spheres": 1,
+      "margin": 2.6,
+      "depth": 119.532665182,
+      "next": null,
+      "uv": [
+       -0.04571065218357579,
+       0.0051404448862616406
+      ],
+      "point": [
+       362.32168,
+       293.922504
+      ],
+      "alpha": 255,
+      "actual": 1
+     },
+     "file": "gpu-HCN-3-1.png"
+    }
+   ],
+   "delta": {
+    "changed": 4100,
+    "gridMovedExpected": 44,
+    "gridMovedActual": 49,
+    "gridMovedVerified": 44
+   },
+   "issues": []
+  }
+ ],
+ "app_sha256": "df4ee8faecffd5af669251e7e299437c47ee13800da85b55d376f6e076ae6641",
+ "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+ "capabilities": {
+  "subpixelBits": 4,
+  "samples": 4,
+  "sampleBuffers": 1,
+  "attributes": {
+   "alpha": true,
+   "antialias": true,
+   "depth": true,
+   "desynchronized": false,
+   "failIfMajorPerformanceCaveat": false,
+   "powerPreference": "default",
+   "premultipliedAlpha": true,
+   "preserveDrawingBuffer": true,
+   "stencil": false,
+   "xrCompatible": false
+  }
+ },
+ "occlusion": [
+  {
+   "id": "lab/mol/C60",
+   "turn": 0,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    -65,
+    -43
+   ],
+   "file": "gpu-C60-occlusion-0.png",
+   "sha256": "427735e9e0155a766187fc7a2932854bb32dec17869950a2cddc59a6a86bcc67",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 58,
+    "rod": 40,
+    "nearestSphere": 58,
+    "rodDistance": 13.02015322,
+    "sphereDistance": 15.29417665,
+    "covered": [
+     291.318635,
+     261.950599
+    ],
+    "exposed": [
+     302.504206,
+     261.950599
+    ]
+   },
+   "covered": {
+    "point": [
+     320.30301,
+     397.841224
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     331.488581,
+     397.841224
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 58
+   },
+   "pass": true
+  },
+  {
+   "id": "lab/mol/C60",
+   "turn": 0,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    -65,
+    -43
+   ],
+   "file": "gpu-C60-occlusion-0.png",
+   "sha256": "427735e9e0155a766187fc7a2932854bb32dec17869950a2cddc59a6a86bcc67",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 56,
+    "rod": 39,
+    "nearestSphere": 25,
+    "rodDistance": 13.45571638,
+    "sphereDistance": 13.69312918,
+    "covered": [
+     251.205522,
+     239.91043
+    ],
+    "exposed": [
+     261.856512,
+     235.498645
+    ]
+   },
+   "covered": {
+    "point": [
+     280.189897,
+     375.801055
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     290.840887,
+     371.38927
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 56
+   },
+   "pass": true
+  },
+  {
+   "id": "lab/mol/C60",
+   "turn": 1,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    -65,
+    -43
+   ],
+   "file": "gpu-C60-occlusion-1.png",
+   "sha256": "46ccc3f1e9a8e5c5e688f0dda57ec48728fb2d07ae16ca2ee9d1f9bfcef2b104",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 25,
+    "rod": 40,
+    "nearestSphere": 22,
+    "rodDistance": 13.57494222,
+    "sphereDistance": 13.66285622,
+    "covered": [
+     235.985206,
+     218.148614
+    ],
+    "exposed": [
+     247.446588,
+     218.148614
+    ]
+   },
+   "covered": {
+    "point": [
+     264.969581,
+     354.039239
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     276.430963,
+     354.039239
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 25
+   },
+   "pass": true
+  },
+  {
+   "id": "lab/solid/blackP",
+   "turn": 0,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    47,
+    -34
+   ],
+   "file": "gpu-blackP-occlusion-0.png",
+   "sha256": "5c92f07073bd35f551d810dfb025143c5e09314b65573fa57f570a1dc216c7a2",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 70,
+    "rod": 68,
+    "nearestSphere": 70,
+    "rodDistance": 34.05761266,
+    "sphereDistance": 39.09929506,
+    "covered": [
+     340.467445,
+     131.99029
+    ],
+    "exposed": [
+     337.241368,
+     128.764212
+    ]
+   },
+   "covered": {
+    "point": [
+     369.45182,
+     267.88091499999996
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     366.225743,
+     264.654837
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 70
+   },
+   "pass": true
+  },
+  {
+   "id": "lab/solid/blackP",
+   "turn": 0,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    47,
+    -34
+   ],
+   "file": "gpu-blackP-occlusion-0.png",
+   "sha256": "5c92f07073bd35f551d810dfb025143c5e09314b65573fa57f570a1dc216c7a2",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 81,
+    "rod": 61,
+    "nearestSphere": 81,
+    "rodDistance": 38.04646168,
+    "sphereDistance": 43.42178303,
+    "covered": [
+     268.254156,
+     119.460966
+    ],
+    "exposed": [
+     272.413637,
+     119.460966
+    ]
+   },
+   "covered": {
+    "point": [
+     297.238531,
+     255.35159099999998
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     301.398012,
+     255.35159099999998
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 81
+   },
+   "pass": true
+  },
+  {
+   "id": "lab/solid/blackP",
+   "turn": 0,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    47,
+    -34
+   ],
+   "file": "gpu-blackP-occlusion-0.png",
+   "sha256": "5c92f07073bd35f551d810dfb025143c5e09314b65573fa57f570a1dc216c7a2",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 89,
+    "rod": 113,
+    "nearestSphere": 89,
+    "rodDistance": 31.76150614,
+    "sphereDistance": 40.21820505,
+    "covered": [
+     364.336056,
+     131.013282
+    ],
+    "exposed": [
+     368.779844,
+     131.013282
+    ]
+   },
+   "covered": {
+    "point": [
+     393.320431,
+     266.903907
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     397.764219,
+     266.903907
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 89
+   },
+   "pass": true
+  },
+  {
+   "id": "lab/solid/blackP",
+   "turn": 1,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    47,
+    -34
+   ],
+   "file": "gpu-blackP-occlusion-1.png",
+   "sha256": "b81d9fb3e9db4c591b8ac4b75504bf63c5d4b6517d8a397c483f482ef1609bb5",
+   "projection": "perspective",
+   "geometry": {
+    "atom": 71,
+    "rod": 64,
+    "nearestSphere": 71,
+    "rodDistance": 34.96656065,
+    "sphereDistance": 38.18172488,
+    "covered": [
+     300.81989,
+     110.322351
+    ],
+    "exposed": [
+     299.021912,
+     105.981647
+    ]
+   },
+   "covered": {
+    "point": [
+     329.804265,
+     246.212976
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     328.006287,
+     241.872272
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 71
+   },
+   "pass": true
+  },
+  {
+   "id": "lab/mol/glucoseA",
+   "turn": 1,
+   "css": [
+    675,
+    317
+   ],
+   "screen": [
+    28.984375,
+    135.890625
+   ],
+   "drag": [
+    -62,
+    38
+   ],
+   "file": "gpu-glucoseA-occlusion-1.png",
+   "sha256": "f958fcb3bcbd2f7831a3f8f686e67f0a4e695555ee348a841451d2fbdf854573",
+   "projection": "orthographic",
+   "geometry": {
+    "atom": 8,
+    "rod": 2,
+    "nearestSphere": 8,
+    "rodDistance": 118.4854636,
+    "sphereDistance": 120.71282378,
+    "covered": [
+     371.732623,
+     179.939916
+    ],
+    "exposed": [
+     376.642882,
+     168.085502
+    ]
+   },
+   "covered": {
+    "point": [
+     400.716998,
+     315.83054100000004
+    ],
+    "alpha": 255,
+    "active": false,
+    "id": null
+   },
+   "exposed": {
+    "point": [
+     405.627257,
+     303.976127
+    ],
+    "alpha": 255,
+    "active": true,
+    "id": 8
+   },
+   "pass": true
+  }
+ ],
+ "recaptured": {
+  "lab/mol/HNO2": {
+   "files": [
+    "edge-HNO2-0.png",
+    "edge-HNO2-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "19bde1292bb9a920024856b9f3d06ecbc52d88faa8332fcf0377f635fdea27ce",
+    "5a600216226b1d6883bc08b989f1d71601056fdf0f7f8bb7a898ec1236f497cf"
+   ]
+  },
+  "lab/mol/butylcyanoacrylate": {
+   "files": [
+    "edge-butylcyanoacrylate-0.png",
+    "edge-butylcyanoacrylate-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "95db6f44cd9d935fe40c1d5728bcdeaf0f81dd4dc92035d7a76cb6c7dc17b59d",
+    "88f6cf6c8cf458fbb8c12c9b45d6ed8ed7ccfba601bb6e90e701427d51bf4d89"
+   ]
+  },
+  "lab/mol/divinylBenzeneO": {
+   "files": [
+    "edge-divinylBenzeneO-0.png",
+    "edge-divinylBenzeneO-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "7965bc7725f967b95fe76ec857f19db46acdfa211af84b3196ac0863260429d2",
+    "5a302e8006717611712e88d554e3e8d684af49421884bcaa779da92e64dd7472"
+   ]
+  },
+  "lab/mol/maleic": {
+   "files": [
+    "edge-maleic-0.png",
+    "edge-maleic-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "ba4d5619e2653433cc93166e5f8b7f52a745ea12ad929a3438c547a9ef709841",
+    "83193c7bab675684ed0747c7d5bdcb4e352eda1812f8ef8841abcb9f323a1ab2"
+   ]
+  },
+  "lab/mol/palmitic": {
+   "files": [
+    "edge-palmitic-0.png",
+    "edge-palmitic-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "a1190836fd6c10909d592ff94ad0502d699389723b8730ebd9f82f6bb17bbdbf",
+    "3001e89a33f4dd1d33125933ac3ea16d44498dc012efdb3bcffef09714780b24"
+   ]
+  },
+  "lab/mol/pentadieneZ": {
+   "files": [
+    "edge-pentadieneZ-0.png",
+    "edge-pentadieneZ-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "f4b1a21e70908e51205cf0a6b0b0303c3ec5a1cd83783834cd723e71edd2b74c",
+    "a8b6d4ce5e434e37d2a295f0cbe0b42a5bf2ccca6f00077d4f1298dc8cad97a2"
+   ]
+  },
+  "lab/solid/C": {
+   "files": [
+    "edge-C-0.png",
+    "edge-C-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "963fdcd29e1be083b45478e924be5ae624be1a9fdb570cf10fcc36aa42f9877e",
+    "96fa34b55e17747a74c17ce8720fd7a1fc2705c1e27061d89b85e7837f3bb8d4"
+   ]
+  },
+  "lab/solid/CO2-dry": {
+   "files": [
+    "edge-CO2-dry-0.png",
+    "edge-CO2-dry-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "a78e00cc4f58e3023f423efb03072029d2d2f2877af9617d8b0f0022eb8b9d47",
+    "b2b2934de46fb5ad80c0ee8c2a935bee73a27b9879dd409456ee1173d8cdfce1"
+   ]
+  },
+  "lab/solid/CaF2": {
+   "files": [
+    "edge-CaF2-0.png",
+    "edge-CaF2-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "d717e5b7ec118abaa7c4abe2c1cf263d59d2ac2f6b973e40952e7c2175421f1d",
+    "d06a2214cf27f8a20116a2b0c1dab2935ef0828c70b83b5620a5288a474b95e2"
+   ]
+  },
+  "lab/solid/CsCl": {
+   "files": [
+    "edge-CsCl-0.png",
+    "edge-CsCl-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "57b0b979f052b95ca103f4e62950a3aa1f7c0be9370d452bad05fc00701ae9e3",
+    "02839a7add3f2cffc796a080050331c530058461915325432d52c5c712adb9e9"
+   ]
+  },
+  "lab/solid/Fe": {
+   "files": [
+    "edge-Fe-0.png",
+    "edge-Fe-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "f57352993677aa4b27ae3359e6ad036c891cd2d5a9cdeeab8db5c014e60305b6",
+    "8cd0299cca6a41b5354a8f04173a72d4fa2d7c906ac18c89fbffb86805f59d90"
+   ]
+  },
+  "lab/solid/SiC": {
+   "files": [
+    "edge-SiC-0.png",
+    "edge-SiC-1.png"
+   ],
+   "sameAlpha": [
+    true,
+    true
+   ],
+   "issues": [],
+   "pngs": [
+    "1895b21d89a0cb635a69085e98bf24826095b3911110fc160a64f12045dd3392",
+    "a6fbb4a1d3466170fc2d5b2dad255347cea6822c0def776c40c07958d7a806ec"
+   ]
+  }
+ },
+ "finished": "2026-12-27T09:59:49+00:00"
+}

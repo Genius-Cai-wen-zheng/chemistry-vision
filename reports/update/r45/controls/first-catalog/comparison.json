@@ -1,0 +1,92 @@
+{
+ "start": "2026-12-27T08:54:16.090801+00:00",
+ "script": "fd66e05300231caf011e332651bbaa33345c2bae5b46ed9ffae46402b53f2312",
+ "book": "课程总表.html",
+ "external": [],
+ "errors": [],
+ "comparisons": {
+  "00-打开化学视界.html": true,
+  "三维/ChemistryVision-3D.html": true,
+  "三维/使用前请读.txt": true,
+  "课堂索引.json": true,
+  "三维/catalog.json": true,
+  "courseProgram": true,
+  "otherFields": true,
+  "source": true,
+  "ions": true
+ },
+ "cases": [
+  {
+   "zip": "fc4b7641",
+   "file": "课程总表.html",
+   "asset": "demos/ions",
+   "expected": [
+    "B1-P61",
+    "B1-P58"
+   ],
+   "item": "氯化银沉淀",
+   "offline": true,
+   "labels": [
+    "必修一 · 纸书 61 页 · PDF 67 页",
+    "必修一 · 纸书 58 页 · PDF 64 页",
+    "课目 122",
+    "B1-P61#1",
+    "B1-P61#2",
+    "B1-P61#3",
+    "B1-P61#4",
+    "B1-P61#5",
+    "B1-P61#6",
+    "B1-P61#7",
+    "B1-P61#8",
+    "B1-P61#9"
+   ],
+   "summary": "动态演示\n氯化银沉淀\n必修一 · 纸书 61 页 · PDF 67 页\n\ndemos/ions\n\n互动 HTML\n配图 PNG\n视频 MP4\n矢量 SVG\n分步图\n\n改变混合比例，隐藏旁观离子，核对净离子反应中的配比。\n\n资料与建模说明\n微观示意 · 演示计量关系与晶格，运动路径及时间仅供讲解。\n分步定位　5\n1　0% · 分开计数\nB1-P61　·　选用本步\n2　25% · 混合两种溶液\nB1-P61　·　选用本步\n3　48% · 核对反应配比\nB1-P61　·　选用本步\n4　65% · 观察离子排列\nB1-P61　·　选用本步\n5　100% · 沉淀与上层溶液\nB1-P61　·　选用本步\n回查教材\n必修一 · 纸书 61 页 · PDF 67 页\n电解质的电离　离子反应\n必修一 · 纸书 58 页 · PDF 64 页\n电解质的电离　离子反应\n本页主题　1\n课目 122\n离子检验、分离与另一种书写方法\n本页图表与局部　9\nB",
+   "clicks": []
+  }
+ ],
+ "before": "fc4b7641e986b2864df22c87819a1d5412160d5d78e117960a0b285e9cf3e11b",
+ "after": "ba912344efbdcbcd635b6ae3f2cd7d4534bf1519e869670173ab085fbcb4b4b8",
+ "changedAssets": {
+  "demos/cell": {
+   "additional": [
+    [
+     "B3-P24"
+    ],
+    [
+     "B3-P24",
+     "B3-P25"
+    ]
+   ]
+  },
+  "demos/cell/electrolysis": {
+   "additional": [
+    [
+     "B3-P14"
+    ],
+    [
+     "B3-P14",
+     "B3-P25"
+    ]
+   ]
+  }
+ },
+ "stamps": [
+  {
+   "version": "1.0.0",
+   "build": "4ea90def27a734c3",
+   "sceneVersion": "75ca6398b267311f",
+   "librarySHA": "f26b7f67947d80b42a43e7f750be7eedcadedcc8f31004dbc1462ba392a6dca2",
+   "databaseSHA": "e4b1780d5ffa3ad424b2bb972e91eb00b797b661744197a49109212d223cce07",
+   "appSHA": "23795e4c0e4e76ae79e5609470beab9058ca9b124f6e279562387faeecff50ff"
+  },
+  {
+   "version": "1.0.0",
+   "build": "d628440b6f6aef3d",
+   "sceneVersion": "75ca6398b267311f",
+   "librarySHA": "479d92e6a3bdd3059fb0469a493e0285d962752adc0a25ad6a117943c7e1f579",
+   "databaseSHA": "c017c1e8a93d9d557bdfbfb09fad2109d02835f268bdcdab5795c9a17b9e7089",
+   "appSHA": "df4ee8faecffd5af669251e7e299437c47ee13800da85b55d376f6e076ae6641"
+  }
+ ],
+ "browser": "Firefox 153.0"
+}

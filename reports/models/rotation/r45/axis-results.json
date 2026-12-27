@@ -1,0 +1,932 @@
+{
+ "software": {
+  "occlusionPairs": 8,
+  "tests": 8,
+  "robust": 4123,
+  "matched": 4123,
+  "alternative": 0,
+  "cases": [
+   {
+    "id": "lab/mol/C2H2",
+    "order": 3,
+    "bond": [
+     1,
+     2
+    ],
+    "drag": [
+     -11,
+     -124
+    ],
+    "startGap": 21.3301,
+    "endGap": 0.03246,
+    "region": 2528,
+    "different": 774,
+    "robust": 560,
+    "rigidMatch": 560,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 0,
+    "checks": [
+     [
+      500,
+      206,
+      0,
+      0,
+      1
+     ],
+     [
+      496,
+      207,
+      0,
+      0,
+      1
+     ],
+     [
+      497,
+      207,
+      0,
+      0,
+      1
+     ],
+     [
+      498,
+      207,
+      0,
+      0,
+      1
+     ],
+     [
+      499,
+      207,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/C2H4",
+    "order": 2,
+    "bond": [
+     1,
+     2
+    ],
+    "drag": [
+     -23,
+     122
+    ],
+    "startGap": 13.64365,
+    "endGap": 0.07154,
+    "region": 2472,
+    "different": 1186,
+    "robust": 798,
+    "rigidMatch": 798,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 0,
+    "checks": [
+     [
+      476,
+      205,
+      0,
+      0,
+      1
+     ],
+     [
+      475,
+      206,
+      0,
+      0,
+      1
+     ],
+     [
+      476,
+      206,
+      0,
+      0,
+      1
+     ],
+     [
+      477,
+      206,
+      0,
+      0,
+      1
+     ],
+     [
+      478,
+      206,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/acrylonitrile",
+    "order": 3,
+    "bond": [
+     1,
+     4
+    ],
+    "drag": [
+     -38,
+     119
+    ],
+    "startGap": 15.3905,
+    "endGap": 0.0967,
+    "region": 1299,
+    "different": 382,
+    "robust": 238,
+    "rigidMatch": 238,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 0,
+    "checks": [
+     [
+      374,
+      156,
+      0,
+      0,
+      1
+     ],
+     [
+      375,
+      156,
+      0,
+      0,
+      1
+     ],
+     [
+      373,
+      157,
+      0,
+      0,
+      1
+     ],
+     [
+      374,
+      157,
+      0,
+      0,
+      1
+     ],
+     [
+      375,
+      157,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/dichloroetheneE",
+    "order": 2,
+    "bond": [
+     3,
+     4
+    ],
+    "drag": [
+     -4,
+     124
+    ],
+    "startGap": 9.40049,
+    "endGap": 0.05423,
+    "region": 1209,
+    "different": 548,
+    "robust": 284,
+    "rigidMatch": 284,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 0,
+    "checks": [
+     [
+      474,
+      219,
+      0,
+      0,
+      1
+     ],
+     [
+      475,
+      219,
+      0,
+      0,
+      1
+     ],
+     [
+      476,
+      219,
+      0,
+      0,
+      1
+     ],
+     [
+      477,
+      219,
+      0,
+      0,
+      1
+     ],
+     [
+      478,
+      219,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/acrylonitrile",
+    "order": 2,
+    "bond": [
+     2,
+     3
+    ],
+    "drag": [
+     -79,
+     -96
+    ],
+    "startGap": 9.2343,
+    "endGap": 0.02378,
+    "region": 1175,
+    "different": 545,
+    "robust": 278,
+    "rigidMatch": 278,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 0,
+    "checks": [
+     [
+      521,
+      180,
+      0,
+      0,
+      1
+     ],
+     [
+      520,
+      181,
+      0,
+      0,
+      1
+     ],
+     [
+      521,
+      181,
+      0,
+      0,
+      1
+     ],
+     [
+      519,
+      182,
+      0,
+      0,
+      1
+     ],
+     [
+      520,
+      182,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/dichloroetheneZ",
+    "order": 2,
+    "bond": [
+     3,
+     4
+    ],
+    "drag": [
+     -4,
+     124
+    ],
+    "startGap": 10.05229,
+    "endGap": 0.05799,
+    "region": 1379,
+    "different": 625,
+    "robust": 345,
+    "rigidMatch": 345,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 0,
+    "checks": [
+     [
+      473,
+      218,
+      0,
+      0,
+      1
+     ],
+     [
+      474,
+      218,
+      0,
+      0,
+      1
+     ],
+     [
+      475,
+      218,
+      0,
+      0,
+      1
+     ],
+     [
+      476,
+      218,
+      0,
+      0,
+      1
+     ],
+     [
+      477,
+      218,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/CO2",
+    "order": 2,
+    "bond": [
+     1,
+     2
+    ],
+    "drag": [
+     -12,
+     -124
+    ],
+    "startGap": 15.7822,
+    "endGap": 0.0587,
+    "region": 2844,
+    "different": 1085,
+    "robust": 750,
+    "rigidMatch": 750,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 0,
+    "checks": [
+     [
+      578,
+      202,
+      0,
+      0,
+      1
+     ],
+     [
+      579,
+      202,
+      0,
+      0,
+      1
+     ],
+     [
+      580,
+      202,
+      0,
+      0,
+      1
+     ],
+     [
+      581,
+      202,
+      0,
+      0,
+      1
+     ],
+     [
+      582,
+      202,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/HCN",
+    "order": 3,
+    "bond": [
+     1,
+     2
+    ],
+    "drag": [
+     1,
+     124
+    ],
+    "startGap": 26.84631,
+    "endGap": 0.27108,
+    "region": 3796,
+    "different": 1137,
+    "robust": 870,
+    "rigidMatch": 870,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 0,
+    "checks": [
+     [
+      543,
+      210,
+      0,
+      0,
+      1
+     ],
+     [
+      544,
+      211,
+      0,
+      0,
+      1
+     ],
+     [
+      545,
+      211,
+      0,
+      0,
+      1
+     ],
+     [
+      546,
+      211,
+      0,
+      0,
+      1
+     ],
+     [
+      547,
+      211,
+      0,
+      0,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "gpu": {
+  "occlusionPairs": 8,
+  "tests": 8,
+  "robust": 1567,
+  "matched": 1567,
+  "alternative": 0,
+  "cases": [
+   {
+    "id": "lab/mol/C2H2",
+    "order": 3,
+    "bond": [
+     1,
+     2
+    ],
+    "drag": [
+     -11,
+     -124
+    ],
+    "startGap": 21.3301,
+    "endGap": 0.03246,
+    "region": 1237,
+    "different": 368,
+    "robust": 230,
+    "rigidMatch": 230,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 12,
+    "checks": [
+     [
+      342,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      343,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      344,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      338,
+      144,
+      0,
+      0,
+      1
+     ],
+     [
+      339,
+      144,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/C2H4",
+    "order": 2,
+    "bond": [
+     1,
+     2
+    ],
+    "drag": [
+     -23,
+     122
+    ],
+    "startGap": 13.64365,
+    "endGap": 0.07154,
+    "region": 1219,
+    "different": 565,
+    "robust": 305,
+    "rigidMatch": 305,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 8,
+    "checks": [
+     [
+      328,
+      142,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      142,
+      0,
+      0,
+      1
+     ],
+     [
+      328,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      143,
+      0,
+      0,
+      1
+     ],
+     [
+      330,
+      143,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/acrylonitrile",
+    "order": 3,
+    "bond": [
+     1,
+     4
+    ],
+    "drag": [
+     -38,
+     119
+    ],
+    "startGap": 15.3905,
+    "endGap": 0.0967,
+    "region": 642,
+    "different": 180,
+    "robust": 85,
+    "rigidMatch": 85,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 4,
+    "checks": [
+     [
+      258,
+      108,
+      0,
+      0,
+      1
+     ],
+     [
+      258,
+      109,
+      0,
+      0,
+      1
+     ],
+     [
+      259,
+      109,
+      0,
+      0,
+      1
+     ],
+     [
+      260,
+      109,
+      0,
+      0,
+      1
+     ],
+     [
+      257,
+      110,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/dichloroetheneE",
+    "order": 2,
+    "bond": [
+     3,
+     4
+    ],
+    "drag": [
+     -4,
+     124
+    ],
+    "startGap": 9.40049,
+    "endGap": 0.05423,
+    "region": 602,
+    "different": 269,
+    "robust": 92,
+    "rigidMatch": 92,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 3,
+    "checks": [
+     [
+      328,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      330,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      331,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      332,
+      151,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/acrylonitrile",
+    "order": 2,
+    "bond": [
+     2,
+     3
+    ],
+    "drag": [
+     -79,
+     -96
+    ],
+    "startGap": 9.2343,
+    "endGap": 0.02378,
+    "region": 587,
+    "different": 258,
+    "robust": 87,
+    "rigidMatch": 87,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 15,
+    "checks": [
+     [
+      359,
+      125,
+      0,
+      0,
+      1
+     ],
+     [
+      357,
+      126,
+      0,
+      0,
+      1
+     ],
+     [
+      358,
+      126,
+      0,
+      0,
+      1
+     ],
+     [
+      359,
+      126,
+      0,
+      0,
+      1
+     ],
+     [
+      356,
+      127,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/dichloroetheneZ",
+    "order": 2,
+    "bond": [
+     3,
+     4
+    ],
+    "drag": [
+     -4,
+     124
+    ],
+    "startGap": 10.05229,
+    "endGap": 0.05799,
+    "region": 678,
+    "different": 304,
+    "robust": 108,
+    "rigidMatch": 108,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 9,
+    "checks": [
+     [
+      327,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      328,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      329,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      330,
+      151,
+      0,
+      0,
+      1
+     ],
+     [
+      331,
+      151,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/CO2",
+    "order": 2,
+    "bond": [
+     1,
+     2
+    ],
+    "drag": [
+     -12,
+     -124
+    ],
+    "startGap": 15.7822,
+    "endGap": 0.0587,
+    "region": 1398,
+    "different": 515,
+    "robust": 294,
+    "rigidMatch": 294,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 12,
+    "checks": [
+     [
+      393,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      394,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      395,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      396,
+      140,
+      0,
+      0,
+      1
+     ],
+     [
+      397,
+      140,
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "id": "lab/mol/HCN",
+    "order": 3,
+    "bond": [
+     1,
+     2
+    ],
+    "drag": [
+     1,
+     124
+    ],
+    "startGap": 26.84631,
+    "endGap": 0.27108,
+    "region": 1846,
+    "different": 544,
+    "robust": 366,
+    "rigidMatch": 366,
+    "alternativeMatch": 0,
+    "rasterMismatchInRegion": 11,
+    "checks": [
+     [
+      375,
+      145,
+      0,
+      0,
+      1
+     ],
+     [
+      376,
+      146,
+      0,
+      0,
+      1
+     ],
+     [
+      377,
+      146,
+      0,
+      0,
+      1
+     ],
+     [
+      378,
+      146,
+      0,
+      0,
+      1
+     ],
+     [
+      379,
+      146,
+      0,
+      0,
+      1
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,7024 @@
+{
+ "checked": 438,
+ "atoms": 6981,
+ "ordinaryRods": 7273,
+ "otherRods": 5304,
+ "cellLines": 156,
+ "ordinaryGroups": [
+  6414,
+  395,
+  23
+ ],
+ "maxBondResidual": 6.795308063532561e-12,
+ "maxCentreDistanceError": 7.105427357601002e-15,
+ "models": [
+  {
+   "id": "lab/mol/2butanolR",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 9.992007221626409e-16,
+   "atomGap": 0.2523586066878824,
+   "thirdAtomClearance": 0.5743586066878826
+  },
+  {
+   "id": "lab/mol/2butanolS",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 9.992007221626409e-16,
+   "atomGap": 0.2523586066878824,
+   "thirdAtomClearance": 0.5743586066878826
+  },
+  {
+   "id": "lab/mol/2chloropropane",
+   "atoms": 11,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3337335657592671,
+   "thirdAtomClearance": 0.6967335657592671
+  },
+  {
+   "id": "lab/mol/AsH3",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.641799344717888,
+   "thirdAtomClearance": 1.1127993447178879
+  },
+  {
+   "id": "lab/mol/BF3",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.47099999999999986,
+   "thirdAtomClearance": 0.8099999999999999
+  },
+  {
+   "id": "lab/mol/BHET",
+   "atoms": 32,
+   "ordinaryGroups": [
+    30,
+    2,
+    0
+   ],
+   "ordinaryRods": 34,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.6645352591003757e-15,
+   "atomGap": 0.25248303841249603,
+   "thirdAtomClearance": 0.574483038412496
+  },
+  {
+   "id": "lab/mol/Br2",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 5.064837438339964e-16,
+   "atomGap": 1.137,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/C2H2",
+   "atoms": 4,
+   "ordinaryGroups": [
+    2,
+    0,
+    1
+   ],
+   "ordinaryRods": 5,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.360556194958008e-16,
+   "atomGap": 0.2685999999999998,
+   "thirdAtomClearance": 0.6315999999999996
+  },
+  {
+   "id": "lab/mol/C2H4",
+   "atoms": 6,
+   "ordinaryGroups": [
+    4,
+    1,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.3249898572270367,
+   "thirdAtomClearance": 0.6522507288224477
+  },
+  {
+   "id": "lab/mol/C2H4Br2",
+   "atoms": 8,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3328868040158451,
+   "thirdAtomClearance": 0.6958868040158449
+  },
+  {
+   "id": "lab/mol/C2H5Br",
+   "atoms": 8,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 3.8407055313882666e-16,
+   "atomGap": 0.33191301575193993,
+   "thirdAtomClearance": 0.6949130157519398
+  },
+  {
+   "id": "lab/mol/C2H5Cl",
+   "atoms": 8,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.325140640064628,
+   "thirdAtomClearance": 0.6881406400646278
+  },
+  {
+   "id": "lab/mol/C2H6",
+   "atoms": 8,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32997635629742234,
+   "thirdAtomClearance": 0.6929763562974222
+  },
+  {
+   "id": "lab/mol/C3H6",
+   "atoms": 9,
+   "ordinaryGroups": [
+    7,
+    1,
+    0
+   ],
+   "ordinaryRods": 9,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 1.3322676295501878e-14,
+   "atomGap": 0.32331317431819456,
+   "thirdAtomClearance": 0.6699941972554426
+  },
+  {
+   "id": "lab/mol/C3H8",
+   "atoms": 11,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.3280116803781306,
+   "thirdAtomClearance": 0.6910116803781304
+  },
+  {
+   "id": "lab/mol/C60",
+   "atoms": 60,
+   "ordinaryGroups": [
+    90,
+    0,
+    0
+   ],
+   "ordinaryRods": 90,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 5.738447494962885e-16,
+   "atomGap": 0.46699998980431073,
+   "thirdAtomClearance": 0.8299999898043106
+  },
+  {
+   "id": "lab/mol/C6H12",
+   "atoms": 18,
+   "ordinaryGroups": [
+    18,
+    0,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.7755575615628914e-16,
+   "atomGap": 0.3322551074657732,
+   "thirdAtomClearance": 0.6952551074657732
+  },
+  {
+   "id": "lab/mol/C6H5OH",
+   "atoms": 13,
+   "ordinaryGroups": [
+    13,
+    0,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.996003610813204e-16,
+   "atomGap": 0.2509478281040645,
+   "thirdAtomClearance": 0.5729478281040646
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "atoms": 12,
+   "ordinaryGroups": [
+    12,
+    0,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3229999999999998,
+   "thirdAtomClearance": 0.6859999999999996
+  },
+  {
+   "id": "lab/mol/CBr4",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.489564110419451e-16,
+   "atomGap": 0.9029753654462253,
+   "thirdAtomClearance": 1.2659753654462254
+  },
+  {
+   "id": "lab/mol/CCl3H",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3320000045745653,
+   "thirdAtomClearance": 0.6950000045745653
+  },
+  {
+   "id": "lab/mol/CCl4",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.7800382338817684,
+   "thirdAtomClearance": 1.1430382338817684
+  },
+  {
+   "id": "lab/mol/CF4",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.264488513896822e-16,
+   "atomGap": 0.4551461781870483,
+   "thirdAtomClearance": 0.8181461781870484
+  },
+  {
+   "id": "lab/mol/CH2Cl2",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.3317529729998448,
+   "thirdAtomClearance": 0.6947529729998448
+  },
+  {
+   "id": "lab/mol/CH3CH2OH",
+   "atoms": 9,
+   "ordinaryGroups": [
+    8,
+    0,
+    0
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.2510024922728054,
+   "thirdAtomClearance": 0.5730024922728055
+  },
+  {
+   "id": "lab/mol/CH3CHO",
+   "atoms": 7,
+   "ordinaryGroups": [
+    5,
+    1,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3314394703140307,
+   "thirdAtomClearance": 0.6919668925639517
+  },
+  {
+   "id": "lab/mol/CH3COCH3",
+   "atoms": 10,
+   "ordinaryGroups": [
+    8,
+    1,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3317536231923462,
+   "thirdAtomClearance": 0.6947536231923462
+  },
+  {
+   "id": "lab/mol/CH3COCl",
+   "atoms": 7,
+   "ordinaryGroups": [
+    5,
+    1,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3322388805745978,
+   "thirdAtomClearance": 0.6952388805745978
+  },
+  {
+   "id": "lab/mol/CH3COOCH2CH3",
+   "atoms": 14,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 5.455857987612945e-16,
+   "atomGap": 0.3100690919477566,
+   "thirdAtomClearance": 0.6730690919477568
+  },
+  {
+   "id": "lab/mol/CH3COOH",
+   "atoms": 8,
+   "ordinaryGroups": [
+    6,
+    1,
+    0
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2602011445616658,
+   "thirdAtomClearance": 0.5822011445616658
+  },
+  {
+   "id": "lab/mol/CH3Cl",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32897527953619204,
+   "thirdAtomClearance": 0.6919752795361919
+  },
+  {
+   "id": "lab/mol/CH3I",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-15,
+   "atomGap": 0.33321901372622836,
+   "thirdAtomClearance": 0.6962190137262284
+  },
+  {
+   "id": "lab/mol/CH3NH2",
+   "atoms": 7,
+   "ordinaryGroups": [
+    6,
+    0,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 3.191891195797325e-16,
+   "atomGap": 0.2789620846724376,
+   "thirdAtomClearance": 0.6209620846724376
+  },
+  {
+   "id": "lab/mol/CH3OCH3",
+   "atoms": 9,
+   "ordinaryGroups": [
+    8,
+    0,
+    0
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3349353311213213,
+   "thirdAtomClearance": 0.6979353311213211
+  },
+  {
+   "id": "lab/mol/CH3OH",
+   "atoms": 6,
+   "ordinaryGroups": [
+    5,
+    0,
+    0
+   ],
+   "ordinaryRods": 5,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.23607883043188443,
+   "thirdAtomClearance": 0.5580788304318846
+  },
+  {
+   "id": "lab/mol/CH4",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-16,
+   "atomGap": 0.32603508683022736,
+   "thirdAtomClearance": 0.6890350868302272
+  },
+  {
+   "id": "lab/mol/CO",
+   "atoms": 2,
+   "ordinaryGroups": [
+    0,
+    0,
+    1
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.23520000000000002,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/CO2",
+   "atoms": 3,
+   "ordinaryGroups": [
+    0,
+    2,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.5803803538337886e-16,
+   "atomGap": 0.26909999999999984,
+   "thirdAtomClearance": 0.6734604427435533
+  },
+  {
+   "id": "lab/mol/COCl2",
+   "atoms": 4,
+   "ordinaryGroups": [
+    2,
+    1,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.284,
+   "thirdAtomClearance": 0.6470000000000001
+  },
+  {
+   "id": "lab/mol/CS2",
+   "atoms": 3,
+   "ordinaryGroups": [
+    0,
+    2,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.5469999999999999,
+   "thirdAtomClearance": 0.9505145786660654
+  },
+  {
+   "id": "lab/mol/Cl2",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.9479,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/ClO",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.6236000000000002,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/ClO2",
+   "atoms": 3,
+   "ordinaryGroups": [
+    2,
+    0,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.5270653787256017,
+   "thirdAtomClearance": 0.9430653787256017
+  },
+  {
+   "id": "lab/mol/DEC",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    1,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.879367309501559e-13,
+   "atomGap": 0.33060020022881614,
+   "thirdAtomClearance": 0.6936002002288163
+  },
+  {
+   "id": "lab/mol/DMC",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 6.47762008962327e-14,
+   "atomGap": 0.33060004086302647,
+   "thirdAtomClearance": 0.6936000408630266
+  },
+  {
+   "id": "lab/mol/EMC",
+   "atoms": 15,
+   "ordinaryGroups": [
+    13,
+    1,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.5543122344752192e-15,
+   "atomGap": 0.33066061062698243,
+   "thirdAtomClearance": 0.6936606106269826
+  },
+  {
+   "id": "lab/mol/F2",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.6258999999999999,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/GeH4",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.6654343759351946,
+   "thirdAtomClearance": 1.1364343759351943
+  },
+  {
+   "id": "lab/mol/H2",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-16,
+   "atomGap": 0.15339999999999998,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/H2CO3",
+   "atoms": 6,
+   "ordinaryGroups": [
+    4,
+    1,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.26100849129862275,
+   "thirdAtomClearance": 0.5830084912986228
+  },
+  {
+   "id": "lab/mol/H2O",
+   "atoms": 3,
+   "ordinaryGroups": [
+    2,
+    0,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.2377755948028744,
+   "thirdAtomClearance": 0.5597755948028745
+  },
+  {
+   "id": "lab/mol/H2O2",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 5.864198016070077e-17,
+   "atomGap": 0.23000857364552235,
+   "thirdAtomClearance": 0.5520085736455224
+  },
+  {
+   "id": "lab/mol/H2S",
+   "atoms": 3,
+   "ordinaryGroups": [
+    2,
+    0,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.5015965595942511,
+   "thirdAtomClearance": 0.9375965595942511
+  },
+  {
+   "id": "lab/mol/H2SO4",
+   "atoms": 7,
+   "ordinaryGroups": [
+    6,
+    0,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.24996260752670246,
+   "thirdAtomClearance": 0.5719626075267025
+  },
+  {
+   "id": "lab/mol/H2Se",
+   "atoms": 3,
+   "ordinaryGroups": [
+    2,
+    0,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.5980088664114337,
+   "thirdAtomClearance": 1.0620088664114335
+  },
+  {
+   "id": "lab/mol/H2Te",
+   "atoms": 3,
+   "ordinaryGroups": [
+    2,
+    0,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.744452139784862,
+   "thirdAtomClearance": 1.253452139784862
+  },
+  {
+   "id": "lab/mol/H3PO4",
+   "atoms": 8,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.26087147476109224,
+   "thirdAtomClearance": 0.5828714747610922
+  },
+  {
+   "id": "lab/mol/HBr",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.5484000000000001,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/HCHO",
+   "atoms": 4,
+   "ordinaryGroups": [
+    2,
+    1,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.312,
+   "thirdAtomClearance": 0.6750000000000002
+  },
+  {
+   "id": "lab/mol/HCN",
+   "atoms": 3,
+   "ordinaryGroups": [
+    1,
+    0,
+    1
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.2429999999999996,
+   "thirdAtomClearance": 0.6059999999999998
+  },
+  {
+   "id": "lab/mol/HCOOH",
+   "atoms": 5,
+   "ordinaryGroups": [
+    3,
+    1,
+    0
+   ],
+   "ordinaryRods": 5,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.2520528020637562,
+   "thirdAtomClearance": 0.5740528020637562
+  },
+  {
+   "id": "lab/mol/HCl",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.4605999999999999,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/HClO",
+   "atoms": 3,
+   "ordinaryGroups": [
+    2,
+    0,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.2532811515692677,
+   "thirdAtomClearance": 0.5752811515692678
+  },
+  {
+   "id": "lab/mol/HF",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.22979999999999995,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/HI",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 3.5731417824536037e-16,
+   "atomGap": 0.6701999999999999,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/HNO2",
+   "atoms": 4,
+   "ordinaryGroups": [
+    2,
+    1,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.2487567363782547e-16,
+   "atomGap": 0.23902165251885726,
+   "thirdAtomClearance": 0.5610216525188573
+  },
+  {
+   "id": "lab/mol/HNO3",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.24397412828353432,
+   "thirdAtomClearance": 0.5659741282835343
+  },
+  {
+   "id": "lab/mol/HgCl2",
+   "atoms": 3,
+   "ordinaryGroups": [
+    2,
+    0,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 5.012300485773835e-16,
+   "atomGap": 1.09933946,
+   "thirdAtomClearance": 1.6333394599999997
+  },
+  {
+   "id": "lab/mol/I2",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 5.91859894427671e-16,
+   "atomGap": 1.3755000000000002,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/N2",
+   "atoms": 2,
+   "ordinaryGroups": [
+    0,
+    0,
+    1
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.20559999999999995,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/N2O4",
+   "atoms": 6,
+   "ordinaryGroups": [
+    5,
+    0,
+    0
+   ],
+   "ordinaryRods": 5,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3180183023802618,
+   "thirdAtomClearance": 0.6600183023802616
+  },
+  {
+   "id": "lab/mol/NF3",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.5257699073470223,
+   "thirdAtomClearance": 0.8677699073470223
+  },
+  {
+   "id": "lab/mol/NH3",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.2723733747980534,
+   "thirdAtomClearance": 0.6143733747980534
+  },
+  {
+   "id": "lab/mol/NO",
+   "atoms": 2,
+   "ordinaryGroups": [
+    1,
+    0,
+    0
+   ],
+   "ordinaryRods": 1,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.2788000000000001,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/NO2",
+   "atoms": 3,
+   "ordinaryGroups": [
+    2,
+    0,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 3.885780586188048e-16,
+   "atomGap": 0.3213504514600897,
+   "thirdAtomClearance": 0.6633504514600898
+  },
+  {
+   "id": "lab/mol/NOCl",
+   "atoms": 3,
+   "ordinaryGroups": [
+    1,
+    1,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.26696902942968553,
+   "thirdAtomClearance": 0.6089690294296856
+  },
+  {
+   "id": "lab/mol/O2",
+   "atoms": 2,
+   "ordinaryGroups": [
+    0,
+    1,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.7755575615628914e-16,
+   "atomGap": 0.3555000000000001,
+   "thirdAtomClearance": null
+  },
+  {
+   "id": "lab/mol/O3",
+   "atoms": 3,
+   "ordinaryGroups": [
+    2,
+    0,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.4260181297618592,
+   "thirdAtomClearance": 0.7480181297618586
+  },
+  {
+   "id": "lab/mol/P4",
+   "atoms": 4,
+   "ordinaryGroups": [
+    6,
+    0,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.718181566611747e-16,
+   "atomGap": 1.1299276390868545,
+   "thirdAtomClearance": 1.2698559797894706
+  },
+  {
+   "id": "lab/mol/PCl3",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-16,
+   "atomGap": 0.9829738960642644,
+   "thirdAtomClearance": 1.4189738960642644
+  },
+  {
+   "id": "lab/mol/PCl5",
+   "atoms": 6,
+   "ordinaryGroups": [
+    5,
+    0,
+    0
+   ],
+   "ordinaryRods": 5,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.716227408607665e-16,
+   "atomGap": 0.96,
+   "thirdAtomClearance": 1.396
+  },
+  {
+   "id": "lab/mol/PH3",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-16,
+   "atomGap": 0.5869719701668994,
+   "thirdAtomClearance": 1.0229719701668993
+  },
+  {
+   "id": "lab/mol/S8",
+   "atoms": 8,
+   "ordinaryGroups": [
+    8,
+    0,
+    0
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 7.422507053433946e-16,
+   "atomGap": 0.9635429479215749,
+   "thirdAtomClearance": 1.3995429479215744
+  },
+  {
+   "id": "lab/mol/SF6",
+   "atoms": 7,
+   "ordinaryGroups": [
+    6,
+    0,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.6276999999999999,
+   "thirdAtomClearance": 1.0636999999999996
+  },
+  {
+   "id": "lab/mol/SO2",
+   "atoms": 3,
+   "ordinaryGroups": [
+    2,
+    0,
+    0
+   ],
+   "ordinaryRods": 2,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 0.0,
+   "atomGap": 0.4661238284450126,
+   "thirdAtomClearance": 0.9021238284450127
+  },
+  {
+   "id": "lab/mol/SO3",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.45149999999999996,
+   "thirdAtomClearance": 0.8874999999999998
+  },
+  {
+   "id": "lab/mol/SbH3",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.787972296833098,
+   "thirdAtomClearance": 1.301972296833098
+  },
+  {
+   "id": "lab/mol/SiH4",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 9.485745522397338e-17,
+   "atomGap": 0.6318642099868488,
+   "thirdAtomClearance": 1.0818642099868487
+  },
+  {
+   "id": "lab/mol/SnH4",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.779901344639187,
+   "thirdAtomClearance": 1.305901344639187
+  },
+  {
+   "id": "lab/mol/TNT",
+   "atoms": 21,
+   "ordinaryGroups": [
+    21,
+    0,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 9.992007221626409e-16,
+   "atomGap": 0.32209673621519147,
+   "thirdAtomClearance": 0.6850967362151913
+  },
+  {
+   "id": "lab/mol/acetamide",
+   "atoms": 9,
+   "ordinaryGroups": [
+    7,
+    1,
+    0
+   ],
+   "ordinaryRods": 9,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2746717548054642,
+   "thirdAtomClearance": 0.616671754805464
+  },
+  {
+   "id": "lab/mol/aceticAnhydride",
+   "atoms": 13,
+   "ordinaryGroups": [
+    10,
+    2,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3304720756927801,
+   "thirdAtomClearance": 0.69347207569278
+  },
+  {
+   "id": "lab/mol/acetoneCyanohydrin",
+   "atoms": 13,
+   "ordinaryGroups": [
+    11,
+    0,
+    1
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 6.661338147750939e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.247540051010735,
+   "thirdAtomClearance": 0.5748434355023423
+  },
+  {
+   "id": "lab/mol/acrolein",
+   "atoms": 8,
+   "ordinaryGroups": [
+    5,
+    2,
+    0
+   ],
+   "ordinaryRods": 9,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 2.9976021664879227e-15,
+   "atomGap": 0.32179971370517074,
+   "thirdAtomClearance": 0.6573469891911057
+  },
+  {
+   "id": "lab/mol/acrylatebutyl",
+   "atoms": 21,
+   "ordinaryGroups": [
+    18,
+    2,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.32321442989844035,
+   "thirdAtomClearance": 0.6519395199930245
+  },
+  {
+   "id": "lab/mol/acrylic",
+   "atoms": 9,
+   "ordinaryGroups": [
+    6,
+    2,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.417089082333405e-14,
+   "atomGap": 0.2609971355717607,
+   "thirdAtomClearance": 0.5829971355717608
+  },
+  {
+   "id": "lab/mol/acrylonitrile",
+   "atoms": 7,
+   "ordinaryGroups": [
+    4,
+    1,
+    1
+   ],
+   "ordinaryRods": 9,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 1.7763568394002505e-15,
+   "atomGap": 0.24734012255028043,
+   "thirdAtomClearance": 0.6103401225502808
+  },
+  {
+   "id": "lab/mol/adenine",
+   "atoms": 15,
+   "ordinaryGroups": [
+    12,
+    4,
+    0
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.6645352591003757e-15,
+   "atomGap": 0.26863619848783976,
+   "thirdAtomClearance": 0.61063619848784
+  },
+  {
+   "id": "lab/mol/adipic",
+   "atoms": 20,
+   "ordinaryGroups": [
+    17,
+    2,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 5.122458013318009e-16,
+   "atomGap": 0.26100601934952444,
+   "thirdAtomClearance": 0.5830060193495245
+  },
+  {
+   "id": "lab/mol/alagly",
+   "atoms": 20,
+   "ordinaryGroups": [
+    17,
+    2,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.26092775473018376,
+   "thirdAtomClearance": 0.5829277547301838
+  },
+  {
+   "id": "lab/mol/alanineDipep",
+   "atoms": 23,
+   "ordinaryGroups": [
+    20,
+    2,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.260953235378731,
+   "thirdAtomClearance": 0.5829532353787311
+  },
+  {
+   "id": "lab/mol/alanineR",
+   "atoms": 13,
+   "ordinaryGroups": [
+    11,
+    1,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.261018628773175,
+   "thirdAtomClearance": 0.583018628773175
+  },
+  {
+   "id": "lab/mol/alanineS",
+   "atoms": 13,
+   "ordinaryGroups": [
+    11,
+    1,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.261018628773175,
+   "thirdAtomClearance": 0.583018628773175
+  },
+  {
+   "id": "lab/mol/aldolR",
+   "atoms": 14,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2525624812833364,
+   "thirdAtomClearance": 0.5745624812833364
+  },
+  {
+   "id": "lab/mol/aldolS",
+   "atoms": 14,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2525624812833364,
+   "thirdAtomClearance": 0.5745624812833364
+  },
+  {
+   "id": "lab/mol/allylChloride",
+   "atoms": 9,
+   "ordinaryGroups": [
+    7,
+    1,
+    0
+   ],
+   "ordinaryRods": 9,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 7.450401406927656e-16,
+   "atomGap": 0.3232722213540287,
+   "thirdAtomClearance": 0.6663971635039998
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicR",
+   "atoms": 11,
+   "ordinaryGroups": [
+    9,
+    1,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2609119124569747,
+   "thirdAtomClearance": 0.5829119124569747
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicS",
+   "atoms": 11,
+   "ordinaryGroups": [
+    9,
+    1,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2609119124569747,
+   "thirdAtomClearance": 0.5829119124569747
+  },
+  {
+   "id": "lab/mol/alphaHydroxyIsobutyric",
+   "atoms": 15,
+   "ordinaryGroups": [
+    13,
+    1,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.25265381816965077,
+   "thirdAtomClearance": 0.5746538181696509
+  },
+  {
+   "id": "lab/mol/alphamaltose",
+   "atoms": 45,
+   "ordinaryGroups": [
+    46,
+    0,
+    0
+   ],
+   "ordinaryRods": 46,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2518187896928112,
+   "thirdAtomClearance": 0.5738187896928112
+  },
+  {
+   "id": "lab/mol/aminobutyricS",
+   "atoms": 16,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.26083768279975855,
+   "thirdAtomClearance": 0.5828376827997587
+  },
+  {
+   "id": "lab/mol/aminocaproic",
+   "atoms": 22,
+   "ordinaryGroups": [
+    20,
+    1,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.3322676295501878e-15,
+   "atomGap": 0.2609829203406144,
+   "thirdAtomClearance": 0.5829829203406144
+  },
+  {
+   "id": "lab/mol/aniline",
+   "atoms": 14,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2713425631308117,
+   "thirdAtomClearance": 0.6133425631308115
+  },
+  {
+   "id": "lab/mol/anisole",
+   "atoms": 16,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32365210090609225,
+   "thirdAtomClearance": 0.6866521009060923
+  },
+  {
+   "id": "lab/mol/anthracene",
+   "atoms": 24,
+   "ordinaryGroups": [
+    19,
+    7,
+    0
+   ],
+   "ordinaryRods": 33,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.083923086858898e-12,
+   "atomGap": 0.3250873537611974,
+   "thirdAtomClearance": 0.6504393537185593
+  },
+  {
+   "id": "lab/mol/artemether",
+   "atoms": 47,
+   "ordinaryGroups": [
+    50,
+    0,
+    0
+   ],
+   "ordinaryRods": 50,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.332672149229375,
+   "thirdAtomClearance": 0.695672149229375
+  },
+  {
+   "id": "lab/mol/artemisinin",
+   "atoms": 42,
+   "ordinaryGroups": [
+    44,
+    1,
+    0
+   ],
+   "ordinaryRods": 46,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3331024540690875,
+   "thirdAtomClearance": 0.6961024540690873
+  },
+  {
+   "id": "lab/mol/aspirin",
+   "atoms": 21,
+   "ordinaryGroups": [
+    19,
+    2,
+    0
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2610130376299799,
+   "thirdAtomClearance": 0.5830130376299799
+  },
+  {
+   "id": "lab/mol/benzalchloride",
+   "atoms": 15,
+   "ordinaryGroups": [
+    15,
+    0,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 7.216449660063518e-16,
+   "atomGap": 0.3250688099747639,
+   "thirdAtomClearance": 0.6880688099747639
+  },
+  {
+   "id": "lab/mol/benzaldehyde",
+   "atoms": 14,
+   "ordinaryGroups": [
+    13,
+    1,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.32507377742030014,
+   "thirdAtomClearance": 0.676732435689773
+  },
+  {
+   "id": "lab/mol/benzenesulfonic",
+   "atoms": 16,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2661226394318303,
+   "thirdAtomClearance": 0.5881226394318303
+  },
+  {
+   "id": "lab/mol/benzoapyrene",
+   "atoms": 32,
+   "ordinaryGroups": [
+    26,
+    10,
+    0
+   ],
+   "ordinaryRods": 46,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.5543122344752192e-15,
+   "atomGap": 0.3246123157002226,
+   "thirdAtomClearance": 0.6502539946965096
+  },
+  {
+   "id": "lab/mol/benzoic",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.26108049618774903,
+   "thirdAtomClearance": 0.583080496187749
+  },
+  {
+   "id": "lab/mol/benzoylAcetaldehyde",
+   "atoms": 19,
+   "ordinaryGroups": [
+    17,
+    2,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.3242943932408387,
+   "thirdAtomClearance": 0.6849714812147507
+  },
+  {
+   "id": "lab/mol/benzoylAcetic",
+   "atoms": 20,
+   "ordinaryGroups": [
+    18,
+    2,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.26110861274376734,
+   "thirdAtomClearance": 0.5831086127437676
+  },
+  {
+   "id": "lab/mol/benzylacetate",
+   "atoms": 21,
+   "ordinaryGroups": [
+    20,
+    1,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3250026611385442,
+   "thirdAtomClearance": 0.6880026611385438
+  },
+  {
+   "id": "lab/mol/benzylalcohol",
+   "atoms": 16,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2524473456182604,
+   "thirdAtomClearance": 0.5744473456182605
+  },
+  {
+   "id": "lab/mol/benzylbenzoate",
+   "atoms": 28,
+   "ordinaryGroups": [
+    28,
+    1,
+    0
+   ],
+   "ordinaryRods": 30,
+   "otherRods": 120,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 3.1086244689504383e-15,
+   "atomGap": 0.32505335504292804,
+   "thirdAtomClearance": 0.6880533550429281
+  },
+  {
+   "id": "lab/mol/benzylchloride",
+   "atoms": 15,
+   "ordinaryGroups": [
+    15,
+    0,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32510705273467383,
+   "thirdAtomClearance": 0.6881070527346739
+  },
+  {
+   "id": "lab/mol/biphenyl",
+   "atoms": 22,
+   "ordinaryGroups": [
+    23,
+    0,
+    0
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 120,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3257386806863925,
+   "thirdAtomClearance": 0.6887386806863919
+  },
+  {
+   "id": "lab/mol/bisDemethoxycurcumin",
+   "atoms": 39,
+   "ordinaryGroups": [
+    36,
+    4,
+    0
+   ],
+   "ordinaryRods": 44,
+   "otherRods": 120,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 1.7763568394002505e-15,
+   "atomGap": 0.2526776907074613,
+   "thirdAtomClearance": 0.5746776907074614
+  },
+  {
+   "id": "lab/mol/bisphenolA",
+   "atoms": 33,
+   "ordinaryGroups": [
+    34,
+    0,
+    0
+   ],
+   "ordinaryRods": 34,
+   "otherRods": 120,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2525888134252832,
+   "thirdAtomClearance": 0.5745888134252833
+  },
+  {
+   "id": "lab/mol/bromoBenzene",
+   "atoms": 12,
+   "ordinaryGroups": [
+    12,
+    0,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32509690635780736,
+   "thirdAtomClearance": 0.6880969063578074
+  },
+  {
+   "id": "lab/mol/but1anol",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.252373554761749,
+   "thirdAtomClearance": 0.5743735547617491
+  },
+  {
+   "id": "lab/mol/but1ene",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.3233544116201124,
+   "thirdAtomClearance": 0.658400693209652
+  },
+  {
+   "id": "lab/mol/but1yne",
+   "atoms": 10,
+   "ordinaryGroups": [
+    8,
+    0,
+    1
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2666207477800802,
+   "thirdAtomClearance": 0.6296207477800809
+  },
+  {
+   "id": "lab/mol/but2yne",
+   "atoms": 10,
+   "ordinaryGroups": [
+    8,
+    0,
+    1
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2669000041635439,
+   "thirdAtomClearance": 0.6299000041635437
+  },
+  {
+   "id": "lab/mol/butadiene",
+   "atoms": 10,
+   "ordinaryGroups": [
+    7,
+    2,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.609823385706477e-15,
+   "atomGap": 0.3238441593150601,
+   "thirdAtomClearance": 0.6506425817357642
+  },
+  {
+   "id": "lab/mol/butanal",
+   "atoms": 13,
+   "ordinaryGroups": [
+    11,
+    1,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3333422156967442,
+   "thirdAtomClearance": 0.6878921261633473
+  },
+  {
+   "id": "lab/mol/butanenitrile",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    0,
+    1
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.24736036212893814,
+   "thirdAtomClearance": 0.6103603621289383
+  },
+  {
+   "id": "lab/mol/butanone",
+   "atoms": 13,
+   "ordinaryGroups": [
+    11,
+    1,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3317492118505508,
+   "thirdAtomClearance": 0.6947492118505508
+  },
+  {
+   "id": "lab/mol/buteneDiolE",
+   "atoms": 14,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2527443086443633,
+   "thirdAtomClearance": 0.5747443086443634
+  },
+  {
+   "id": "lab/mol/buteneDiolZ",
+   "atoms": 14,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2527821801410633,
+   "thirdAtomClearance": 0.5747821801410634
+  },
+  {
+   "id": "lab/mol/butenediClE",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3266299922308136,
+   "thirdAtomClearance": 0.664276119882248
+  },
+  {
+   "id": "lab/mol/butenediClZ",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.32574790084913446,
+   "thirdAtomClearance": 0.669156153976662
+  },
+  {
+   "id": "lab/mol/butenoicE",
+   "atoms": 12,
+   "ordinaryGroups": [
+    9,
+    2,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.220446049250313e-15,
+   "atomGap": 0.26100410804440516,
+   "thirdAtomClearance": 0.5830041080444052
+  },
+  {
+   "id": "lab/mol/butenoicZ",
+   "atoms": 12,
+   "ordinaryGroups": [
+    9,
+    2,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2609795563619049,
+   "thirdAtomClearance": 0.582979556361905
+  },
+  {
+   "id": "lab/mol/butylbenzene",
+   "atoms": 24,
+   "ordinaryGroups": [
+    24,
+    0,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3250037246713285,
+   "thirdAtomClearance": 0.6880037246713285
+  },
+  {
+   "id": "lab/mol/butylchloroacetate",
+   "atoms": 20,
+   "ordinaryGroups": [
+    18,
+    1,
+    0
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.696922463656492e-15,
+   "atomGap": 0.33015711991550795,
+   "thirdAtomClearance": 0.6931571199155081
+  },
+  {
+   "id": "lab/mol/butylcyanoacetate",
+   "atoms": 21,
+   "ordinaryGroups": [
+    18,
+    1,
+    1
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.24742270746482825,
+   "thirdAtomClearance": 0.6104227074648282
+  },
+  {
+   "id": "lab/mol/butylcyanoacrylate",
+   "atoms": 22,
+   "ordinaryGroups": [
+    18,
+    2,
+    1
+   ],
+   "ordinaryRods": 25,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.5543122344752192e-15,
+   "atomGap": 0.24752890097575747,
+   "thirdAtomClearance": 0.6105289009757578
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateR",
+   "atoms": 16,
+   "ordinaryGroups": [
+    15,
+    1,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32876374557440496,
+   "thirdAtomClearance": 0.6917637455744053
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateS",
+   "atoms": 16,
+   "ordinaryGroups": [
+    15,
+    1,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32876374557440496,
+   "thirdAtomClearance": 0.6917637455744053
+  },
+  {
+   "id": "lab/mol/butyric",
+   "atoms": 14,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2609579195867681,
+   "thirdAtomClearance": 0.5829579195867681
+  },
+  {
+   "id": "lab/mol/caffeine",
+   "atoms": 24,
+   "ordinaryGroups": [
+    21,
+    4,
+    0
+   ],
+   "ordinaryRods": 29,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3206362928452427,
+   "thirdAtomClearance": 0.6511738043899595
+  },
+  {
+   "id": "lab/mol/chloroBenzene",
+   "atoms": 12,
+   "ordinaryGroups": [
+    12,
+    0,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.32509692477237034,
+   "thirdAtomClearance": 0.6880969247723704
+  },
+  {
+   "id": "lab/mol/chloroDiene",
+   "atoms": 10,
+   "ordinaryGroups": [
+    7,
+    2,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.973799150320701e-14,
+   "atomGap": 0.32271949784065407,
+   "thirdAtomClearance": 0.658864038078603
+  },
+  {
+   "id": "lab/mol/chloroacetic",
+   "atoms": 8,
+   "ordinaryGroups": [
+    6,
+    1,
+    0
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2608680135471842,
+   "thirdAtomClearance": 0.5828680135471841
+  },
+  {
+   "id": "lab/mol/chloroethene",
+   "atoms": 6,
+   "ordinaryGroups": [
+    4,
+    1,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.3179756716441758,
+   "thirdAtomClearance": 0.6620460967862349
+  },
+  {
+   "id": "lab/mol/chlorogenic",
+   "atoms": 43,
+   "ordinaryGroups": [
+    41,
+    3,
+    0
+   ],
+   "ordinaryRods": 47,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.234623514534405e-15,
+   "atomGap": 0.25080736503180684,
+   "thirdAtomClearance": 0.572807365031807
+  },
+  {
+   "id": "lab/mol/chloropropane1",
+   "atoms": 11,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.3328091698280829,
+   "thirdAtomClearance": 0.6958091698280827
+  },
+  {
+   "id": "lab/mol/chloropropanoic",
+   "atoms": 11,
+   "ordinaryGroups": [
+    9,
+    1,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.26102965296671893,
+   "thirdAtomClearance": 0.583029652966719
+  },
+  {
+   "id": "lab/mol/cinnamicE",
+   "atoms": 19,
+   "ordinaryGroups": [
+    17,
+    2,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2609380714397825,
+   "thirdAtomClearance": 0.5829380714397822
+  },
+  {
+   "id": "lab/mol/cis2butene",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.3254878692373884,
+   "thirdAtomClearance": 0.6535935828755757
+  },
+  {
+   "id": "lab/mol/citric",
+   "atoms": 21,
+   "ordinaryGroups": [
+    17,
+    3,
+    0
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 7.771561172376096e-16,
+   "atomGap": 0.252458950290448,
+   "thirdAtomClearance": 0.5744589502904481
+  },
+  {
+   "id": "lab/mol/coumarin",
+   "atoms": 17,
+   "ordinaryGroups": [
+    13,
+    5,
+    0
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.6653345369377348e-15,
+   "atomGap": 0.3233207136267389,
+   "thirdAtomClearance": 0.6493465788702415
+  },
+  {
+   "id": "lab/mol/crotonaldehydeE",
+   "atoms": 11,
+   "ordinaryGroups": [
+    8,
+    2,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.218847493575595e-15,
+   "atomGap": 0.32240011999260904,
+   "thirdAtomClearance": 0.6625300426811065
+  },
+  {
+   "id": "lab/mol/crotonaldehydeZ",
+   "atoms": 11,
+   "ordinaryGroups": [
+    8,
+    2,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.3218522013645258,
+   "thirdAtomClearance": 0.6529365997156882
+  },
+  {
+   "id": "lab/mol/crown12",
+   "atoms": 28,
+   "ordinaryGroups": [
+    28,
+    0,
+    0
+   ],
+   "ordinaryRods": 28,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3314279243959302,
+   "thirdAtomClearance": 0.6944279243959303
+  },
+  {
+   "id": "lab/mol/crown15",
+   "atoms": 35,
+   "ordinaryGroups": [
+    35,
+    0,
+    0
+   ],
+   "ordinaryRods": 35,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.33315131037713447,
+   "thirdAtomClearance": 0.6961513103771345
+  },
+  {
+   "id": "lab/mol/crown18",
+   "atoms": 42,
+   "ordinaryGroups": [
+    42,
+    0,
+    0
+   ],
+   "ordinaryRods": 42,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.1102230246251565e-15,
+   "atomGap": 0.3341824094642865,
+   "thirdAtomClearance": 0.6971824094642866
+  },
+  {
+   "id": "lab/mol/cyclobutane",
+   "atoms": 12,
+   "ordinaryGroups": [
+    12,
+    0,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33158982239447915,
+   "thirdAtomClearance": 0.6945898223944792
+  },
+  {
+   "id": "lab/mol/cyclohexanone",
+   "atoms": 17,
+   "ordinaryGroups": [
+    16,
+    1,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3339526976084402,
+   "thirdAtomClearance": 0.6969526976084403
+  },
+  {
+   "id": "lab/mol/cyclohexene",
+   "atoms": 16,
+   "ordinaryGroups": [
+    15,
+    1,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32508720644338657,
+   "thirdAtomClearance": 0.6735565330731164
+  },
+  {
+   "id": "lab/mol/cyclopentadiene",
+   "atoms": 11,
+   "ordinaryGroups": [
+    9,
+    2,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 1.1102230246251565e-15,
+   "atomGap": 0.31689619630092386,
+   "thirdAtomClearance": 0.662610275202761
+  },
+  {
+   "id": "lab/mol/cyclopentane",
+   "atoms": 15,
+   "ordinaryGroups": [
+    15,
+    0,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.332550547528554,
+   "thirdAtomClearance": 0.695550547528554
+  },
+  {
+   "id": "lab/mol/cyclopropane",
+   "atoms": 9,
+   "ordinaryGroups": [
+    9,
+    0,
+    0
+   ],
+   "ordinaryRods": 9,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.7763568394002505e-15,
+   "atomGap": 0.32164773587718726,
+   "thirdAtomClearance": 0.6846477358771871
+  },
+  {
+   "id": "lab/mol/cysteine",
+   "atoms": 14,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.26094259261182057,
+   "thirdAtomClearance": 0.5829425926118205
+  },
+  {
+   "id": "lab/mol/cytosine",
+   "atoms": 13,
+   "ordinaryGroups": [
+    10,
+    3,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2713136634595616,
+   "thirdAtomClearance": 0.6133136634595616
+  },
+  {
+   "id": "lab/mol/deoxyribose",
+   "atoms": 19,
+   "ordinaryGroups": [
+    19,
+    0,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.252154421889856,
+   "thirdAtomClearance": 0.5741544218898561
+  },
+  {
+   "id": "lab/mol/dibromoetheneE",
+   "atoms": 6,
+   "ordinaryGroups": [
+    4,
+    1,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.220446049250313e-15,
+   "atomGap": 0.3223012138828239,
+   "thirdAtomClearance": 0.650031694848729
+  },
+  {
+   "id": "lab/mol/dibromoetheneZ",
+   "atoms": 6,
+   "ordinaryGroups": [
+    4,
+    1,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32175689792307477,
+   "thirdAtomClearance": 0.6487821904881657
+  },
+  {
+   "id": "lab/mol/dibromopropaneR",
+   "atoms": 11,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.3327789310459404,
+   "thirdAtomClearance": 0.6957789310459405
+  },
+  {
+   "id": "lab/mol/dibromopropaneS",
+   "atoms": 11,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.3327789310459404,
+   "thirdAtomClearance": 0.6957789310459405
+  },
+  {
+   "id": "lab/mol/dibutylphthalate",
+   "atoms": 42,
+   "ordinaryGroups": [
+    40,
+    2,
+    0
+   ],
+   "ordinaryRods": 44,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.32501261963201894,
+   "thirdAtomClearance": 0.688012619632019
+  },
+  {
+   "id": "lab/mol/dichloro11",
+   "atoms": 8,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33265988314466394,
+   "thirdAtomClearance": 0.695659883144664
+  },
+  {
+   "id": "lab/mol/dichloroethane",
+   "atoms": 8,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33285794781589423,
+   "thirdAtomClearance": 0.6958579478158945
+  },
+  {
+   "id": "lab/mol/dichloroethene11",
+   "atoms": 6,
+   "ordinaryGroups": [
+    4,
+    1,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 3.7218600597299645e-13,
+   "atomGap": 0.3243807120084637,
+   "thirdAtomClearance": 0.6670565521436949
+  },
+  {
+   "id": "lab/mol/dichloroetheneE",
+   "atoms": 6,
+   "ordinaryGroups": [
+    4,
+    1,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 9.43689570931383e-16,
+   "atomGap": 0.32089174134938286,
+   "thirdAtomClearance": 0.6504840277676012
+  },
+  {
+   "id": "lab/mol/dichloroetheneZ",
+   "atoms": 6,
+   "ordinaryGroups": [
+    4,
+    1,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3201900156771705,
+   "thirdAtomClearance": 0.6491480345320997
+  },
+  {
+   "id": "lab/mol/dichloropropaneR",
+   "atoms": 11,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 5.947242698312039e-16,
+   "atomGap": 0.3336640808942258,
+   "thirdAtomClearance": 0.6966640808942258
+  },
+  {
+   "id": "lab/mol/dichloropropaneS",
+   "atoms": 11,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 5.947242698312039e-16,
+   "atomGap": 0.3336640808942258,
+   "thirdAtomClearance": 0.6966640808942258
+  },
+  {
+   "id": "lab/mol/diethyleneGlycol",
+   "atoms": 17,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.25243483072131884,
+   "thirdAtomClearance": 0.5744348307213188
+  },
+  {
+   "id": "lab/mol/dimethylTerephthalate",
+   "atoms": 24,
+   "ordinaryGroups": [
+    22,
+    2,
+    0
+   ],
+   "ordinaryRods": 26,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3253927696740256,
+   "thirdAtomClearance": 0.6883927696740254
+  },
+  {
+   "id": "lab/mol/dimethylbutane22",
+   "atoms": 20,
+   "ordinaryGroups": [
+    19,
+    0,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.0547118733938987e-15,
+   "atomGap": 0.33195859939889744,
+   "thirdAtomClearance": 0.6949585993988975
+  },
+  {
+   "id": "lab/mol/dimethylbutane23",
+   "atoms": 20,
+   "ordinaryGroups": [
+    19,
+    0,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33267655639133104,
+   "thirdAtomClearance": 0.6956765563913309
+  },
+  {
+   "id": "lab/mol/dimethylethylheptaneRR",
+   "atoms": 35,
+   "ordinaryGroups": [
+    34,
+    0,
+    0
+   ],
+   "ordinaryRods": 34,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3306280821781747,
+   "thirdAtomClearance": 0.6936280821781745
+  },
+  {
+   "id": "lab/mol/dimethylnaphthalene26",
+   "atoms": 24,
+   "ordinaryGroups": [
+    20,
+    5,
+    0
+   ],
+   "ordinaryRods": 30,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 1.2212453270876722e-15,
+   "atomGap": 0.32581148779353636,
+   "thirdAtomClearance": 0.6507187004052895
+  },
+  {
+   "id": "lab/mol/dimethylpropanal",
+   "atoms": 16,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 3.885780586188048e-15,
+   "atomGap": 0.33424517925311065,
+   "thirdAtomClearance": 0.6972451792531108
+  },
+  {
+   "id": "lab/mol/diphenylbutadiene",
+   "atoms": 30,
+   "ordinaryGroups": [
+    29,
+    2,
+    0
+   ],
+   "ordinaryRods": 33,
+   "otherRods": 120,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.2020643161414485e-15,
+   "atomGap": 0.3243980560144744,
+   "thirdAtomClearance": 0.6533423694008487
+  },
+  {
+   "id": "lab/mol/diphenylmethane",
+   "atoms": 25,
+   "ordinaryGroups": [
+    26,
+    0,
+    0
+   ],
+   "ordinaryRods": 26,
+   "otherRods": 120,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.32496941485476444,
+   "thirdAtomClearance": 0.6879694148547645
+  },
+  {
+   "id": "lab/mol/divinylBenzeneM",
+   "atoms": 20,
+   "ordinaryGroups": [
+    18,
+    2,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 9.00833661138245e-13,
+   "atomGap": 0.32309487592184466,
+   "thirdAtomClearance": 0.6586568091132965
+  },
+  {
+   "id": "lab/mol/divinylBenzeneO",
+   "atoms": 20,
+   "ordinaryGroups": [
+    18,
+    2,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3229207212707024,
+   "thirdAtomClearance": 0.6493170322090607
+  },
+  {
+   "id": "lab/mol/divinylBenzeneP",
+   "atoms": 20,
+   "ordinaryGroups": [
+    18,
+    2,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.32305230962347925,
+   "thirdAtomClearance": 0.6507577878363784
+  },
+  {
+   "id": "lab/mol/elaidic",
+   "atoms": 54,
+   "ordinaryGroups": [
+    51,
+    2,
+    0
+   ],
+   "ordinaryRods": 55,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 1.7763568394002505e-15,
+   "atomGap": 0.26024758454178337,
+   "thirdAtomClearance": 0.5822475845417835
+  },
+  {
+   "id": "lab/mol/epichlorohydrinR",
+   "atoms": 10,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.7755575615628914e-15,
+   "atomGap": 0.3204301271926909,
+   "thirdAtomClearance": 0.6834301271926909
+  },
+  {
+   "id": "lab/mol/epichlorohydrinS",
+   "atoms": 10,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.7755575615628914e-15,
+   "atomGap": 0.3204301271926909,
+   "thirdAtomClearance": 0.6834301271926909
+  },
+  {
+   "id": "lab/mol/ether",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3325909472924507,
+   "thirdAtomClearance": 0.6955909472924505
+  },
+  {
+   "id": "lab/mol/ethoxypropane",
+   "atoms": 18,
+   "ordinaryGroups": [
+    17,
+    0,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33261052482133674,
+   "thirdAtomClearance": 0.6956105248213366
+  },
+  {
+   "id": "lab/mol/ethylamine",
+   "atoms": 10,
+   "ordinaryGroups": [
+    9,
+    0,
+    0
+   ],
+   "ordinaryRods": 9,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.279455585104128,
+   "thirdAtomClearance": 0.6214555851041278
+  },
+  {
+   "id": "lab/mol/ethylbenzene",
+   "atoms": 18,
+   "ordinaryGroups": [
+    18,
+    0,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3250554451776391,
+   "thirdAtomClearance": 0.688055445177639
+  },
+  {
+   "id": "lab/mol/ethylbenzoate",
+   "atoms": 21,
+   "ordinaryGroups": [
+    20,
+    1,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.2212453270876722e-15,
+   "atomGap": 0.3250654400173128,
+   "thirdAtomClearance": 0.6880654400173128
+  },
+  {
+   "id": "lab/mol/ethylcyanoacrylate",
+   "atoms": 16,
+   "ordinaryGroups": [
+    12,
+    2,
+    1
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.298441977221209e-16,
+   "atomGap": 0.24751579480849756,
+   "thirdAtomClearance": 0.6105157948084977
+  },
+  {
+   "id": "lab/mol/ethylcyclohexane",
+   "atoms": 24,
+   "ordinaryGroups": [
+    24,
+    0,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.501288231040234e-16,
+   "atomGap": 0.332813448445392,
+   "thirdAtomClearance": 0.6958134484453918
+  },
+  {
+   "id": "lab/mol/ethyleneCarbonate",
+   "atoms": 10,
+   "ordinaryGroups": [
+    9,
+    1,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.3289002005073897,
+   "thirdAtomClearance": 0.6919002005073899
+  },
+  {
+   "id": "lab/mol/ethylenechlorohydrin",
+   "atoms": 9,
+   "ordinaryGroups": [
+    8,
+    0,
+    0
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.2524392320345779,
+   "thirdAtomClearance": 0.574439232034578
+  },
+  {
+   "id": "lab/mol/ethylenediamine",
+   "atoms": 12,
+   "ordinaryGroups": [
+    11,
+    0,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2791291380389433,
+   "thirdAtomClearance": 0.6211291380389431
+  },
+  {
+   "id": "lab/mol/ethyleneoxide",
+   "atoms": 7,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3208677969142069,
+   "thirdAtomClearance": 0.683867796914207
+  },
+  {
+   "id": "lab/mol/ethylformate",
+   "atoms": 11,
+   "ordinaryGroups": [
+    9,
+    1,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.3279059136559212,
+   "thirdAtomClearance": 0.6909059136559214
+  },
+  {
+   "id": "lab/mol/ethylhexene32E",
+   "atoms": 24,
+   "ordinaryGroups": [
+    22,
+    1,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3277586922729941,
+   "thirdAtomClearance": 0.6590170624469773
+  },
+  {
+   "id": "lab/mol/ethylhexene32Z",
+   "atoms": 24,
+   "ordinaryGroups": [
+    22,
+    1,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3279118834873645,
+   "thirdAtomClearance": 0.6582630694841622
+  },
+  {
+   "id": "lab/mol/ethylpropionate",
+   "atoms": 17,
+   "ordinaryGroups": [
+    15,
+    1,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 2.1094237467877974e-15,
+   "atomGap": 0.3302958799897921,
+   "thirdAtomClearance": 0.6932958799897923
+  },
+  {
+   "id": "lab/mol/eugenol",
+   "atoms": 24,
+   "ordinaryGroups": [
+    23,
+    1,
+    0
+   ],
+   "ordinaryRods": 25,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2526107443371168,
+   "thirdAtomClearance": 0.5746107443371168
+  },
+  {
+   "id": "lab/mol/formamide",
+   "atoms": 6,
+   "ordinaryGroups": [
+    4,
+    1,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 7.271960811294775e-15,
+   "atomGap": 0.27450568751486054,
+   "thirdAtomClearance": 0.6165056875148603
+  },
+  {
+   "id": "lab/mol/fructoseB",
+   "atoms": 24,
+   "ordinaryGroups": [
+    24,
+    0,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.250515105498106,
+   "thirdAtomClearance": 0.572515105498106
+  },
+  {
+   "id": "lab/mol/fructoseLin",
+   "atoms": 24,
+   "ordinaryGroups": [
+    22,
+    1,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2519313813227763,
+   "thirdAtomClearance": 0.5739313813227763
+  },
+  {
+   "id": "lab/mol/fumaric",
+   "atoms": 12,
+   "ordinaryGroups": [
+    8,
+    3,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2599410103674607,
+   "thirdAtomClearance": 0.5819410103674608
+  },
+  {
+   "id": "lab/mol/furandioic",
+   "atoms": 15,
+   "ordinaryGroups": [
+    11,
+    4,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.3322676295501878e-15,
+   "atomGap": 0.26114164115075694,
+   "thirdAtomClearance": 0.5831416411507572
+  },
+  {
+   "id": "lab/mol/gallic",
+   "atoms": 18,
+   "ordinaryGroups": [
+    17,
+    1,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.25264989590293957,
+   "thirdAtomClearance": 0.574649895902939
+  },
+  {
+   "id": "lab/mol/glucoseA",
+   "atoms": 24,
+   "ordinaryGroups": [
+    24,
+    0,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2508161257416361,
+   "thirdAtomClearance": 0.5728161257416361
+  },
+  {
+   "id": "lab/mol/glucoseB",
+   "atoms": 24,
+   "ordinaryGroups": [
+    24,
+    0,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 5.104916489528932e-16,
+   "atomGap": 0.25163240477044607,
+   "thirdAtomClearance": 0.5736324047704461
+  },
+  {
+   "id": "lab/mol/glucoseLin",
+   "atoms": 24,
+   "ordinaryGroups": [
+    22,
+    1,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.25116427549616976,
+   "thirdAtomClearance": 0.57316427549617
+  },
+  {
+   "id": "lab/mol/glutamic",
+   "atoms": 19,
+   "ordinaryGroups": [
+    16,
+    2,
+    0
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 5.986211526476381e-16,
+   "atomGap": 0.26090188092387717,
+   "thirdAtomClearance": 0.5829018809238772
+  },
+  {
+   "id": "lab/mol/glutathione",
+   "atoms": 37,
+   "ordinaryGroups": [
+    32,
+    4,
+    0
+   ],
+   "ordinaryRods": 40,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2609808255006824,
+   "thirdAtomClearance": 0.5829808255006824
+  },
+  {
+   "id": "lab/mol/glyala",
+   "atoms": 20,
+   "ordinaryGroups": [
+    17,
+    2,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.26093513547023034,
+   "thirdAtomClearance": 0.5829351354702305
+  },
+  {
+   "id": "lab/mol/glyceraldehydeR",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 7.771561172376096e-16,
+   "atomGap": 0.2523899937782165,
+   "thirdAtomClearance": 0.5743899937782165
+  },
+  {
+   "id": "lab/mol/glyceraldehydeS",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 7.771561172376096e-16,
+   "atomGap": 0.2523899937782165,
+   "thirdAtomClearance": 0.5743899937782165
+  },
+  {
+   "id": "lab/mol/glycerol",
+   "atoms": 14,
+   "ordinaryGroups": [
+    13,
+    0,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.25244103677292423,
+   "thirdAtomClearance": 0.5744410367729244
+  },
+  {
+   "id": "lab/mol/glycine",
+   "atoms": 10,
+   "ordinaryGroups": [
+    8,
+    1,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2610288476900155,
+   "thirdAtomClearance": 0.5830288476900155
+  },
+  {
+   "id": "lab/mol/glycol",
+   "atoms": 10,
+   "ordinaryGroups": [
+    9,
+    0,
+    0
+   ],
+   "ordinaryRods": 9,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.2523720481379544,
+   "thirdAtomClearance": 0.5743720481379543
+  },
+  {
+   "id": "lab/mol/glyoxal",
+   "atoms": 6,
+   "ordinaryGroups": [
+    3,
+    2,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 1.609823385706477e-15,
+   "atomGap": 0.3249827790243997,
+   "thirdAtomClearance": 0.6879827790243996
+  },
+  {
+   "id": "lab/mol/guanine",
+   "atoms": 16,
+   "ordinaryGroups": [
+    13,
+    4,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.9984014443252818e-15,
+   "atomGap": 0.2655430780926293,
+   "thirdAtomClearance": 0.6075430780926291
+  },
+  {
+   "id": "lab/mol/halogenR",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3317749859875086,
+   "thirdAtomClearance": 0.6947749859875084
+  },
+  {
+   "id": "lab/mol/halogenS",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3317749859875086,
+   "thirdAtomClearance": 0.6947749859875084
+  },
+  {
+   "id": "lab/mol/halothaneR",
+   "atoms": 8,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33220789422689384,
+   "thirdAtomClearance": 0.6952078942268939
+  },
+  {
+   "id": "lab/mol/halothaneS",
+   "atoms": 8,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33220789422689384,
+   "thirdAtomClearance": 0.6952078942268939
+  },
+  {
+   "id": "lab/mol/heptane",
+   "atoms": 23,
+   "ordinaryGroups": [
+    22,
+    0,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 5.141276293585407e-16,
+   "atomGap": 0.33332026390814856,
+   "thirdAtomClearance": 0.6963202639081486
+  },
+  {
+   "id": "lab/mol/heptanone2",
+   "atoms": 22,
+   "ordinaryGroups": [
+    20,
+    1,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.33167201391817464,
+   "thirdAtomClearance": 0.6946720139181747
+  },
+  {
+   "id": "lab/mol/heptene1",
+   "atoms": 21,
+   "ordinaryGroups": [
+    19,
+    1,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3232940422228648,
+   "thirdAtomClearance": 0.6749202397245877
+  },
+  {
+   "id": "lab/mol/heptyne1",
+   "atoms": 19,
+   "ordinaryGroups": [
+    17,
+    0,
+    1
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.26654590083011814,
+   "thirdAtomClearance": 0.6295459008301177
+  },
+  {
+   "id": "lab/mol/hexadecane",
+   "atoms": 50,
+   "ordinaryGroups": [
+    49,
+    0,
+    0
+   ],
+   "ordinaryRods": 49,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.7763568394002505e-15,
+   "atomGap": 0.33337572158742695,
+   "thirdAtomClearance": 0.696375721587427
+  },
+  {
+   "id": "lab/mol/hexadieneEE",
+   "atoms": 16,
+   "ordinaryGroups": [
+    13,
+    2,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 7.993605777301127e-15,
+   "atomGap": 0.32611114887117193,
+   "thirdAtomClearance": 0.6739305992722422
+  },
+  {
+   "id": "lab/mol/hexadieneEZ",
+   "atoms": 16,
+   "ordinaryGroups": [
+    13,
+    2,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.7763568394002505e-15,
+   "atomGap": 0.3247555249686736,
+   "thirdAtomClearance": 0.6579772767184062
+  },
+  {
+   "id": "lab/mol/hexadieneZZ",
+   "atoms": 16,
+   "ordinaryGroups": [
+    13,
+    2,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3242419960543364,
+   "thirdAtomClearance": 0.6501660369303914
+  },
+  {
+   "id": "lab/mol/hexamethylene",
+   "atoms": 24,
+   "ordinaryGroups": [
+    23,
+    0,
+    0
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2791591926681524,
+   "thirdAtomClearance": 0.6211591926681524
+  },
+  {
+   "id": "lab/mol/hexane",
+   "atoms": 20,
+   "ordinaryGroups": [
+    19,
+    0,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33339104985375295,
+   "thirdAtomClearance": 0.696391049853753
+  },
+  {
+   "id": "lab/mol/hexene1",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    1,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32328188678037023,
+   "thirdAtomClearance": 0.6674703191085516
+  },
+  {
+   "id": "lab/mol/hexene2E",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    1,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32573671604487503,
+   "thirdAtomClearance": 0.666954670270347
+  },
+  {
+   "id": "lab/mol/hexene2Z",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    1,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.5543122344752192e-15,
+   "atomGap": 0.3254320227239252,
+   "thirdAtomClearance": 0.6625770650673737
+  },
+  {
+   "id": "lab/mol/hexene3E",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    1,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32619799944628297,
+   "thirdAtomClearance": 0.6660904121463511
+  },
+  {
+   "id": "lab/mol/hexene3Z",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    1,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32562921919116455,
+   "thirdAtomClearance": 0.6669056963669053
+  },
+  {
+   "id": "lab/mol/hexyne1",
+   "atoms": 16,
+   "ordinaryGroups": [
+    14,
+    0,
+    1
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2665392163523855,
+   "thirdAtomClearance": 0.6295392163523853
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicR",
+   "atoms": 22,
+   "ordinaryGroups": [
+    21,
+    1,
+    0
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.25293733611163266,
+   "thirdAtomClearance": 0.5749373361116329
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicS",
+   "atoms": 22,
+   "ordinaryGroups": [
+    21,
+    1,
+    0
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.25293733611163266,
+   "thirdAtomClearance": 0.5749373361116329
+  },
+  {
+   "id": "lab/mol/iButane",
+   "atoms": 14,
+   "ordinaryGroups": [
+    13,
+    0,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.33391746264273264,
+   "thirdAtomClearance": 0.6969174626427325
+  },
+  {
+   "id": "lab/mol/iPentane",
+   "atoms": 17,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.3321987285027364,
+   "thirdAtomClearance": 0.6951987285027365
+  },
+  {
+   "id": "lab/mol/ile",
+   "atoms": 22,
+   "ordinaryGroups": [
+    20,
+    1,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2608898511045981,
+   "thirdAtomClearance": 0.5828898511045982
+  },
+  {
+   "id": "lab/mol/imethylpropene",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.635142739061517e-13,
+   "atomGap": 0.3239292327152033,
+   "thirdAtomClearance": 0.672214888784852
+  },
+  {
+   "id": "lab/mol/iprMethoxy",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3326915972978853,
+   "thirdAtomClearance": 0.6956915972978853
+  },
+  {
+   "id": "lab/mol/isoButanol",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.25239109415913524,
+   "thirdAtomClearance": 0.5743910941591351
+  },
+  {
+   "id": "lab/mol/isoButylbenzene",
+   "atoms": 24,
+   "ordinaryGroups": [
+    24,
+    0,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.32494579054389267,
+   "thirdAtomClearance": 0.6879457905438929
+  },
+  {
+   "id": "lab/mol/isobutylcyanoacrylate",
+   "atoms": 22,
+   "ordinaryGroups": [
+    18,
+    2,
+    1
+   ],
+   "ordinaryRods": 25,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.220446049250313e-15,
+   "atomGap": 0.2474571039034576,
+   "thirdAtomClearance": 0.610457103903458
+  },
+  {
+   "id": "lab/mol/isobutyraldehyde",
+   "atoms": 13,
+   "ordinaryGroups": [
+    11,
+    1,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.3338123124585927,
+   "thirdAtomClearance": 0.6943197653952211
+  },
+  {
+   "id": "lab/mol/isobutyric",
+   "atoms": 14,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.260882464926354,
+   "thirdAtomClearance": 0.5828824649263541
+  },
+  {
+   "id": "lab/mol/isooctane",
+   "atoms": 26,
+   "ordinaryGroups": [
+    25,
+    0,
+    0
+   ],
+   "ordinaryRods": 25,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3242217100666572,
+   "thirdAtomClearance": 0.6872217100666572
+  },
+  {
+   "id": "lab/mol/isoprene",
+   "atoms": 13,
+   "ordinaryGroups": [
+    10,
+    2,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 9.992007221626409e-16,
+   "atomGap": 0.3149603384883664,
+   "thirdAtomClearance": 0.6628110650260046
+  },
+  {
+   "id": "lab/mol/jasmineE",
+   "atoms": 33,
+   "ordinaryGroups": [
+    31,
+    2,
+    0
+   ],
+   "ordinaryRods": 35,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.033884089451931e-15,
+   "atomGap": 0.3250048112232287,
+   "thirdAtomClearance": 0.6642708796968058
+  },
+  {
+   "id": "lab/mol/jasmineZ",
+   "atoms": 33,
+   "ordinaryGroups": [
+    31,
+    2,
+    0
+   ],
+   "ordinaryRods": 35,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.32503913833710457,
+   "thirdAtomClearance": 0.666736771830561
+  },
+  {
+   "id": "lab/mol/lacticR",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.25268251757703536,
+   "thirdAtomClearance": 0.5746825175770353
+  },
+  {
+   "id": "lab/mol/lacticS",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.25268251757703536,
+   "thirdAtomClearance": 0.5746825175770353
+  },
+  {
+   "id": "lab/mol/lactonitrileR",
+   "atoms": 10,
+   "ordinaryGroups": [
+    8,
+    0,
+    1
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.24745513915876977,
+   "thirdAtomClearance": 0.5747452955424665
+  },
+  {
+   "id": "lab/mol/lactonitrileS",
+   "atoms": 10,
+   "ordinaryGroups": [
+    8,
+    0,
+    1
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.24745513915876977,
+   "thirdAtomClearance": 0.5747452955424665
+  },
+  {
+   "id": "lab/mol/leucine",
+   "atoms": 22,
+   "ordinaryGroups": [
+    20,
+    1,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 9.992007221626409e-16,
+   "atomGap": 0.2609759120386183,
+   "thirdAtomClearance": 0.5829759120386183
+  },
+  {
+   "id": "lab/mol/linoleic",
+   "atoms": 52,
+   "ordinaryGroups": [
+    48,
+    3,
+    0
+   ],
+   "ordinaryRods": 54,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 2.6645352591003757e-15,
+   "atomGap": 0.2602460628332049,
+   "thirdAtomClearance": 0.582246062833205
+  },
+  {
+   "id": "lab/mol/lysine",
+   "atoms": 24,
+   "ordinaryGroups": [
+    22,
+    1,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.1657341758564144e-15,
+   "atomGap": 0.2609145987291656,
+   "thirdAtomClearance": 0.5829145987291658
+  },
+  {
+   "id": "lab/mol/mCresol",
+   "atoms": 16,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.3489209749195652e-14,
+   "atomGap": 0.25271682415798674,
+   "thirdAtomClearance": 0.5747168241579869
+  },
+  {
+   "id": "lab/mol/mHydroxybenzoate",
+   "atoms": 19,
+   "ordinaryGroups": [
+    18,
+    1,
+    0
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 2.220446049250313e-15,
+   "atomGap": 0.2526732544899131,
+   "thirdAtomClearance": 0.574673254489913
+  },
+  {
+   "id": "lab/mol/mHydroxybenzoic",
+   "atoms": 16,
+   "ordinaryGroups": [
+    15,
+    1,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.3322676295501878e-15,
+   "maxBondResidual": 1.1102230246251565e-15,
+   "atomGap": 0.2527343059643779,
+   "thirdAtomClearance": 0.5747343059643776
+  },
+  {
+   "id": "lab/mol/mHydroxymethylbenzoate",
+   "atoms": 22,
+   "ordinaryGroups": [
+    21,
+    1,
+    0
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.887379141862766e-15,
+   "atomGap": 0.2524446102478021,
+   "thirdAtomClearance": 0.5744446102478024
+  },
+  {
+   "id": "lab/mol/mMethylphthalate",
+   "atoms": 21,
+   "ordinaryGroups": [
+    19,
+    2,
+    0
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.8318679906315083e-15,
+   "atomGap": 0.260960768838387,
+   "thirdAtomClearance": 0.582960768838387
+  },
+  {
+   "id": "lab/mol/mNitroPhenol",
+   "atoms": 15,
+   "ordinaryGroups": [
+    15,
+    0,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2527019122012661,
+   "thirdAtomClearance": 0.5747019122012663
+  },
+  {
+   "id": "lab/mol/mXylene",
+   "atoms": 18,
+   "ordinaryGroups": [
+    18,
+    0,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 7.047140648808181e-14,
+   "atomGap": 0.3252005615907219,
+   "thirdAtomClearance": 0.6882005615907217
+  },
+  {
+   "id": "lab/mol/maleic",
+   "atoms": 12,
+   "ordinaryGroups": [
+    8,
+    3,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2610037410733968,
+   "thirdAtomClearance": 0.5830037410733969
+  },
+  {
+   "id": "lab/mol/malicS",
+   "atoms": 15,
+   "ordinaryGroups": [
+    12,
+    2,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2525409297299522,
+   "thirdAtomClearance": 0.5745409297299521
+  },
+  {
+   "id": "lab/mol/mesalazine",
+   "atoms": 18,
+   "ordinaryGroups": [
+    17,
+    1,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.7763568394002505e-15,
+   "atomGap": 0.2525522813710325,
+   "thirdAtomClearance": 0.5745522813710328
+  },
+  {
+   "id": "lab/mol/mesoDibromobutane",
+   "atoms": 14,
+   "ordinaryGroups": [
+    13,
+    0,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3326617301524271,
+   "thirdAtomClearance": 0.6956617301524272
+  },
+  {
+   "id": "lab/mol/methionine",
+   "atoms": 20,
+   "ordinaryGroups": [
+    18,
+    1,
+    0
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2609759732021982,
+   "thirdAtomClearance": 0.5829759732021981
+  },
+  {
+   "id": "lab/mol/methoxyethane",
+   "atoms": 12,
+   "ordinaryGroups": [
+    11,
+    0,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3322932360533471,
+   "thirdAtomClearance": 0.6952932360533471
+  },
+  {
+   "id": "lab/mol/methoxyethanol",
+   "atoms": 13,
+   "ordinaryGroups": [
+    12,
+    0,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2523585192715699,
+   "thirdAtomClearance": 0.57435851927157
+  },
+  {
+   "id": "lab/mol/methoxyethylcyanoacrylate",
+   "atoms": 20,
+   "ordinaryGroups": [
+    16,
+    2,
+    1
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.24760260640755088,
+   "thirdAtomClearance": 0.610602606407551
+  },
+  {
+   "id": "lab/mol/methylAcetate",
+   "atoms": 11,
+   "ordinaryGroups": [
+    9,
+    1,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.33061432240718686,
+   "thirdAtomClearance": 0.693614322407187
+  },
+  {
+   "id": "lab/mol/methylButanolR",
+   "atoms": 18,
+   "ordinaryGroups": [
+    17,
+    0,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 3.145039784158143e-16,
+   "atomGap": 0.25244105733972394,
+   "thirdAtomClearance": 0.574441057339724
+  },
+  {
+   "id": "lab/mol/methylButanolS",
+   "atoms": 18,
+   "ordinaryGroups": [
+    17,
+    0,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 3.145039784158143e-16,
+   "atomGap": 0.25244105733972394,
+   "thirdAtomClearance": 0.574441057339724
+  },
+  {
+   "id": "lab/mol/methylSalicylate",
+   "atoms": 19,
+   "ordinaryGroups": [
+    18,
+    1,
+    0
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.619449267551091e-16,
+   "atomGap": 0.26250120656414483,
+   "thirdAtomClearance": 0.584501206564145
+  },
+  {
+   "id": "lab/mol/methylbenzoate",
+   "atoms": 18,
+   "ordinaryGroups": [
+    17,
+    1,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3250394606090515,
+   "thirdAtomClearance": 0.6880394606090511
+  },
+  {
+   "id": "lab/mol/methylbutanal2R",
+   "atoms": 16,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33329099420583735,
+   "thirdAtomClearance": 0.6950319121698463
+  },
+  {
+   "id": "lab/mol/methylbutanal2S",
+   "atoms": 16,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33329099420583735,
+   "thirdAtomClearance": 0.6950319121698463
+  },
+  {
+   "id": "lab/mol/methylbutanal3",
+   "atoms": 16,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3329932667025541,
+   "thirdAtomClearance": 0.6874723613555356
+  },
+  {
+   "id": "lab/mol/methylbutanone3",
+   "atoms": 16,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 7.216449660063518e-16,
+   "atomGap": 0.3314250088678857,
+   "thirdAtomClearance": 0.6944250088678857
+  },
+  {
+   "id": "lab/mol/methylbutene22",
+   "atoms": 15,
+   "ordinaryGroups": [
+    13,
+    1,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.4424906541753444e-15,
+   "atomGap": 0.32803471937307865,
+   "thirdAtomClearance": 0.6723586090506688
+  },
+  {
+   "id": "lab/mol/methylbutyne31",
+   "atoms": 13,
+   "ordinaryGroups": [
+    11,
+    0,
+    1
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.636358733999674e-16,
+   "atomGap": 0.2667806294240425,
+   "thirdAtomClearance": 0.6297806294240421
+  },
+  {
+   "id": "lab/mol/methylcyanoacrylate",
+   "atoms": 13,
+   "ordinaryGroups": [
+    9,
+    2,
+    1
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 7.771561172376096e-16,
+   "atomGap": 0.24742552109129318,
+   "thirdAtomClearance": 0.6104255210912933
+  },
+  {
+   "id": "lab/mol/methylcyclohexane",
+   "atoms": 21,
+   "ordinaryGroups": [
+    21,
+    0,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33405978832208066,
+   "thirdAtomClearance": 0.6970597883220805
+  },
+  {
+   "id": "lab/mol/methylformate",
+   "atoms": 8,
+   "ordinaryGroups": [
+    6,
+    1,
+    0
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3280583114659185,
+   "thirdAtomClearance": 0.6910583114659182
+  },
+  {
+   "id": "lab/mol/methylmethacrylate",
+   "atoms": 15,
+   "ordinaryGroups": [
+    12,
+    2,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.5543122344752192e-15,
+   "atomGap": 0.3239142869369909,
+   "thirdAtomClearance": 0.6656353220423177
+  },
+  {
+   "id": "lab/mol/methylmethacrylic",
+   "atoms": 12,
+   "ordinaryGroups": [
+    9,
+    2,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.2610474606256313,
+   "thirdAtomClearance": 0.5830474606256314
+  },
+  {
+   "id": "lab/mol/methylpentane3",
+   "atoms": 20,
+   "ordinaryGroups": [
+    19,
+    0,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 7.771561172376096e-16,
+   "atomGap": 0.3326493908012749,
+   "thirdAtomClearance": 0.6956493908012747
+  },
+  {
+   "id": "lab/mol/methylpentanoic4",
+   "atoms": 20,
+   "ordinaryGroups": [
+    18,
+    1,
+    0
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.261078116155895,
+   "thirdAtomClearance": 0.583078116155895
+  },
+  {
+   "id": "lab/mol/methylpentene42E",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    1,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.325787233086587,
+   "thirdAtomClearance": 0.6768485322310536
+  },
+  {
+   "id": "lab/mol/methylpentene42Z",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    1,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.32543185704396566,
+   "thirdAtomClearance": 0.6628929517878002
+  },
+  {
+   "id": "lab/mol/methylpropanoate",
+   "atoms": 14,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.7824630660356888e-13,
+   "atomGap": 0.3303010013892737,
+   "thirdAtomClearance": 0.6933010013892736
+  },
+  {
+   "id": "lab/mol/nButane",
+   "atoms": 14,
+   "ordinaryGroups": [
+    13,
+    0,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.33351403371542016,
+   "thirdAtomClearance": 0.6965140337154202
+  },
+  {
+   "id": "lab/mol/nPentane",
+   "atoms": 17,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33344384506469754,
+   "thirdAtomClearance": 0.6964438450646976
+  },
+  {
+   "id": "lab/mol/naphthalene",
+   "atoms": 18,
+   "ordinaryGroups": [
+    14,
+    5,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.795308063532561e-12,
+   "atomGap": 0.3250969063578076,
+   "thirdAtomClearance": 0.6504305356285365
+  },
+  {
+   "id": "lab/mol/naphthol1",
+   "atoms": 19,
+   "ordinaryGroups": [
+    15,
+    5,
+    0
+   ],
+   "ordinaryRods": 25,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 7.771561172376096e-16,
+   "atomGap": 0.2496473895184787,
+   "thirdAtomClearance": 0.5716473895184787
+  },
+  {
+   "id": "lab/mol/neoPentane",
+   "atoms": 17,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3347456730464416,
+   "thirdAtomClearance": 0.6977456730464416
+  },
+  {
+   "id": "lab/mol/nitrobenzene",
+   "atoms": 14,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32507381885394865,
+   "thirdAtomClearance": 0.6880738188539485
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeE",
+   "atoms": 19,
+   "ordinaryGroups": [
+    17,
+    2,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.3322676295501878e-15,
+   "atomGap": 0.2525211051694454,
+   "thirdAtomClearance": 0.5745211051694451
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeZ",
+   "atoms": 19,
+   "ordinaryGroups": [
+    17,
+    2,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.772959805166011e-16,
+   "atomGap": 0.25254504265869354,
+   "thirdAtomClearance": 0.5745450426586934
+  },
+  {
+   "id": "lab/mol/oCoumaricE",
+   "atoms": 20,
+   "ordinaryGroups": [
+    18,
+    2,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 9.992007221626409e-16,
+   "atomGap": 0.2525658332472925,
+   "thirdAtomClearance": 0.5745658332472922
+  },
+  {
+   "id": "lab/mol/oCoumaricZ",
+   "atoms": 20,
+   "ordinaryGroups": [
+    18,
+    2,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2526215348222554,
+   "thirdAtomClearance": 0.5746215348222555
+  },
+  {
+   "id": "lab/mol/oCresol",
+   "atoms": 16,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 3.1086244689504383e-15,
+   "atomGap": 0.2526203010424985,
+   "thirdAtomClearance": 0.5746203010424985
+  },
+  {
+   "id": "lab/mol/oHydroxybenzaldehyde",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.26394212421259805,
+   "thirdAtomClearance": 0.5859421242125983
+  },
+  {
+   "id": "lab/mol/oNitroPhenol",
+   "atoms": 15,
+   "ordinaryGroups": [
+    15,
+    0,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2605215186317941,
+   "thirdAtomClearance": 0.5825215186317941
+  },
+  {
+   "id": "lab/mol/oNitrotoluene",
+   "atoms": 17,
+   "ordinaryGroups": [
+    17,
+    0,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.32500804785231635,
+   "thirdAtomClearance": 0.6880080478523164
+  },
+  {
+   "id": "lab/mol/oXylene",
+   "atoms": 18,
+   "ordinaryGroups": [
+    18,
+    0,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.473222123939195e-13,
+   "atomGap": 0.3250335077703635,
+   "thirdAtomClearance": 0.6880335077703638
+  },
+  {
+   "id": "lab/mol/octane",
+   "atoms": 26,
+   "ordinaryGroups": [
+    25,
+    0,
+    0
+   ],
+   "ordinaryRods": 25,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3334466775498935,
+   "thirdAtomClearance": 0.6964466775498929
+  },
+  {
+   "id": "lab/mol/octene1",
+   "atoms": 24,
+   "ordinaryGroups": [
+    22,
+    1,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3233791587816502,
+   "thirdAtomClearance": 0.6686893931650972
+  },
+  {
+   "id": "lab/mol/octylcyanoacrylate",
+   "atoms": 34,
+   "ordinaryGroups": [
+    30,
+    2,
+    1
+   ],
+   "ordinaryRods": 37,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.3906418771727396e-15,
+   "atomGap": 0.2475097629921083,
+   "thirdAtomClearance": 0.6105097629921085
+  },
+  {
+   "id": "lab/mol/oleic",
+   "atoms": 54,
+   "ordinaryGroups": [
+    51,
+    2,
+    0
+   ],
+   "ordinaryRods": 55,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 1.7763568394002505e-15,
+   "atomGap": 0.26025396148141017,
+   "thirdAtomClearance": 0.5822539614814103
+  },
+  {
+   "id": "lab/mol/oxalic",
+   "atoms": 8,
+   "ordinaryGroups": [
+    5,
+    2,
+    0
+   ],
+   "ordinaryRods": 9,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.26094504433225013,
+   "thirdAtomClearance": 0.5829450443322503
+  },
+  {
+   "id": "lab/mol/pBenzenediamine",
+   "atoms": 16,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2713055621324347,
+   "thirdAtomClearance": 0.6133055621324347
+  },
+  {
+   "id": "lab/mol/pCresol",
+   "atoms": 16,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.25261924204695824,
+   "thirdAtomClearance": 0.5746192420469584
+  },
+  {
+   "id": "lab/mol/pHydroxybenzaldehyde",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2527463646809481,
+   "thirdAtomClearance": 0.5747463646809482
+  },
+  {
+   "id": "lab/mol/pNitroPhenol",
+   "atoms": 15,
+   "ordinaryGroups": [
+    15,
+    0,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2526541471664016,
+   "thirdAtomClearance": 0.5746541471664016
+  },
+  {
+   "id": "lab/mol/pNitrotoluene",
+   "atoms": 17,
+   "ordinaryGroups": [
+    17,
+    0,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3257088386499852,
+   "thirdAtomClearance": 0.6887088386499848
+  },
+  {
+   "id": "lab/mol/pXylene",
+   "atoms": 18,
+   "ordinaryGroups": [
+    18,
+    0,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3257744614224241,
+   "thirdAtomClearance": 0.6887744614224242
+  },
+  {
+   "id": "lab/mol/palmitic",
+   "atoms": 50,
+   "ordinaryGroups": [
+    48,
+    1,
+    0
+   ],
+   "ordinaryRods": 50,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.8525750378195478e-15,
+   "atomGap": 0.2609542496977127,
+   "thirdAtomClearance": 0.5829542496977144
+  },
+  {
+   "id": "lab/mol/pent1ene",
+   "atoms": 15,
+   "ordinaryGroups": [
+    13,
+    1,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32325016024900793,
+   "thirdAtomClearance": 0.6687760604205495
+  },
+  {
+   "id": "lab/mol/pent1yne",
+   "atoms": 13,
+   "ordinaryGroups": [
+    11,
+    0,
+    1
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2665437976183956,
+   "thirdAtomClearance": 0.6295437976183956
+  },
+  {
+   "id": "lab/mol/pentadecylcatechol4",
+   "atoms": 59,
+   "ordinaryGroups": [
+    59,
+    0,
+    0
+   ],
+   "ordinaryRods": 59,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 7.105427357601002e-15,
+   "maxBondResidual": 1.7763568394002505e-15,
+   "atomGap": 0.25260138803108817,
+   "thirdAtomClearance": 0.5746013880310882
+  },
+  {
+   "id": "lab/mol/pentadieneE",
+   "atoms": 13,
+   "ordinaryGroups": [
+    10,
+    2,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.3425705819590803e-13,
+   "atomGap": 0.3239674879921513,
+   "thirdAtomClearance": 0.6624014953997714
+  },
+  {
+   "id": "lab/mol/pentadieneZ",
+   "atoms": 13,
+   "ordinaryGroups": [
+    10,
+    2,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.32390607888425055,
+   "thirdAtomClearance": 0.6513297450744506
+  },
+  {
+   "id": "lab/mol/pentanal",
+   "atoms": 16,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.3333844992497254,
+   "thirdAtomClearance": 0.6901843334136664
+  },
+  {
+   "id": "lab/mol/pentanoic",
+   "atoms": 17,
+   "ordinaryGroups": [
+    15,
+    1,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.9984014443252818e-15,
+   "atomGap": 0.26089176263235064,
+   "thirdAtomClearance": 0.5828917626323508
+  },
+  {
+   "id": "lab/mol/pentanone2",
+   "atoms": 16,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.331759099710453,
+   "thirdAtomClearance": 0.694759099710453
+  },
+  {
+   "id": "lab/mol/pentanone3",
+   "atoms": 16,
+   "ordinaryGroups": [
+    14,
+    1,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.117511623943996e-12,
+   "atomGap": 0.3333586477933084,
+   "thirdAtomClearance": 0.6963586477933085
+  },
+  {
+   "id": "lab/mol/phenanthroline",
+   "atoms": 22,
+   "ordinaryGroups": [
+    17,
+    7,
+    0
+   ],
+   "ordinaryRods": 31,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.32244624693613694,
+   "thirdAtomClearance": 0.645569130412988
+  },
+  {
+   "id": "lab/mol/phenylacetate",
+   "atoms": 18,
+   "ordinaryGroups": [
+    17,
+    1,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3250048296393529,
+   "thirdAtomClearance": 0.6880048296393527
+  },
+  {
+   "id": "lab/mol/phenylacetic",
+   "atoms": 18,
+   "ordinaryGroups": [
+    17,
+    1,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.26103073346353406,
+   "thirdAtomClearance": 0.5830307334635342
+  },
+  {
+   "id": "lab/mol/phenylalanine",
+   "atoms": 23,
+   "ordinaryGroups": [
+    22,
+    1,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.26082206847113704,
+   "thirdAtomClearance": 0.5828220684711368
+  },
+  {
+   "id": "lab/mol/pr1Br",
+   "atoms": 11,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33237574511235596,
+   "thirdAtomClearance": 0.6953757451123562
+  },
+  {
+   "id": "lab/mol/pr1OH",
+   "atoms": 12,
+   "ordinaryGroups": [
+    11,
+    0,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2524327123251254,
+   "thirdAtomClearance": 0.5744327123251253
+  },
+  {
+   "id": "lab/mol/pr2Br",
+   "atoms": 11,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.33338459875859,
+   "thirdAtomClearance": 0.69638459875859
+  },
+  {
+   "id": "lab/mol/pr2OH",
+   "atoms": 12,
+   "ordinaryGroups": [
+    11,
+    0,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 9.43689570931383e-16,
+   "atomGap": 0.25246010200933183,
+   "thirdAtomClearance": 0.5744601020093315
+  },
+  {
+   "id": "lab/mol/prMethoxy",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3322795845528262,
+   "thirdAtomClearance": 0.6952795845528262
+  },
+  {
+   "id": "lab/mol/propanal",
+   "atoms": 10,
+   "ordinaryGroups": [
+    8,
+    1,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 3.3306690738754696e-16,
+   "atomGap": 0.3331998532050146,
+   "thirdAtomClearance": 0.6947494291401333
+  },
+  {
+   "id": "lab/mol/propanoic",
+   "atoms": 11,
+   "ordinaryGroups": [
+    9,
+    1,
+    0
+   ],
+   "ordinaryRods": 11,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 5.440092820663267e-15,
+   "atomGap": 0.2609419299836255,
+   "thirdAtomClearance": 0.5829419299836257
+  },
+  {
+   "id": "lab/mol/propionamide",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.6331380692236053e-13,
+   "atomGap": 0.274634239516881,
+   "thirdAtomClearance": 0.6166342395168812
+  },
+  {
+   "id": "lab/mol/propylacetate",
+   "atoms": 17,
+   "ordinaryGroups": [
+    15,
+    1,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33059555818088854,
+   "thirdAtomClearance": 0.6935955581808887
+  },
+  {
+   "id": "lab/mol/propylbenzene",
+   "atoms": 21,
+   "ordinaryGroups": [
+    21,
+    0,
+    0
+   ],
+   "ordinaryRods": 21,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 7.771561172376096e-16,
+   "atomGap": 0.3249842448212586,
+   "thirdAtomClearance": 0.6879842448212586
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateR",
+   "atoms": 13,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3287419490219689,
+   "thirdAtomClearance": 0.6917419490219691
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateS",
+   "atoms": 13,
+   "ordinaryGroups": [
+    12,
+    1,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3287419490219689,
+   "thirdAtomClearance": 0.6917419490219691
+  },
+  {
+   "id": "lab/mol/propyne",
+   "atoms": 7,
+   "ordinaryGroups": [
+    5,
+    0,
+    1
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 3.885780586188048e-16,
+   "atomGap": 0.26640005414861584,
+   "thirdAtomClearance": 0.6294000541486157
+  },
+  {
+   "id": "lab/mol/retinal",
+   "atoms": 49,
+   "ordinaryGroups": [
+    43,
+    6,
+    0
+   ],
+   "ordinaryRods": 55,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 1.1657341758564144e-15,
+   "atomGap": 0.31964677392754,
+   "thirdAtomClearance": 0.6619546151470093
+  },
+  {
+   "id": "lab/mol/retinol",
+   "atoms": 51,
+   "ordinaryGroups": [
+    46,
+    5,
+    0
+   ],
+   "ordinaryRods": 56,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 1.3322676295501878e-15,
+   "atomGap": 0.2527183559489355,
+   "thirdAtomClearance": 0.5747183559489356
+  },
+  {
+   "id": "lab/mol/ribose",
+   "atoms": 20,
+   "ordinaryGroups": [
+    20,
+    0,
+    0
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.5503158452884236e-15,
+   "atomGap": 0.2516089130920937,
+   "thirdAtomClearance": 0.5736089130920937
+  },
+  {
+   "id": "lab/mol/salicylic",
+   "atoms": 16,
+   "ordinaryGroups": [
+    15,
+    1,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.25267044264745725,
+   "thirdAtomClearance": 0.5746704426474573
+  },
+  {
+   "id": "lab/mol/secButylbenzeneR",
+   "atoms": 24,
+   "ordinaryGroups": [
+    24,
+    0,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.996003610813204e-16,
+   "atomGap": 0.32244497783689946,
+   "thirdAtomClearance": 0.6854449778368995
+  },
+  {
+   "id": "lab/mol/secButylbenzeneS",
+   "atoms": 24,
+   "ordinaryGroups": [
+    24,
+    0,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.996003610813204e-16,
+   "atomGap": 0.32244497783689946,
+   "thirdAtomClearance": 0.6854449778368995
+  },
+  {
+   "id": "lab/mol/sesamol",
+   "atoms": 16,
+   "ordinaryGroups": [
+    17,
+    0,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2526773205950677,
+   "thirdAtomClearance": 0.5746773205950676
+  },
+  {
+   "id": "lab/mol/stearic",
+   "atoms": 56,
+   "ordinaryGroups": [
+    54,
+    1,
+    0
+   ],
+   "ordinaryRods": 56,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 1.2815348782169172e-15,
+   "atomGap": 0.26023607370877827,
+   "thirdAtomClearance": 0.5822360737087776
+  },
+  {
+   "id": "lab/mol/styrene",
+   "atoms": 16,
+   "ordinaryGroups": [
+    15,
+    1,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 1.1657341758564144e-15,
+   "atomGap": 0.3230986394235536,
+   "thirdAtomClearance": 0.6498081584503577
+  },
+  {
+   "id": "lab/mol/succinic",
+   "atoms": 14,
+   "ordinaryGroups": [
+    11,
+    2,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.26098805803128905,
+   "thirdAtomClearance": 0.5829880580312891
+  },
+  {
+   "id": "lab/mol/sucrose",
+   "atoms": 45,
+   "ordinaryGroups": [
+    46,
+    0,
+    0
+   ],
+   "ordinaryRods": 46,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2522855393350249,
+   "thirdAtomClearance": 0.5742855393350249
+  },
+  {
+   "id": "lab/mol/tartaric",
+   "atoms": 16,
+   "ordinaryGroups": [
+    13,
+    2,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2525303645645209,
+   "thirdAtomClearance": 0.5745303645645209
+  },
+  {
+   "id": "lab/mol/tegdA",
+   "atoms": 36,
+   "ordinaryGroups": [
+    31,
+    4,
+    0
+   ],
+   "ordinaryRods": 39,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 8.642864202101918e-16,
+   "atomGap": 0.3231612472321633,
+   "thirdAtomClearance": 0.6497988967702093
+  },
+  {
+   "id": "lab/mol/terephthalic",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    2,
+    0
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.2609418586236392,
+   "thirdAtomClearance": 0.5829418586236398
+  },
+  {
+   "id": "lab/mol/tertAmylAlcohol",
+   "atoms": 18,
+   "ordinaryGroups": [
+    17,
+    0,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.25255921156503364,
+   "thirdAtomClearance": 0.5745592115650336
+  },
+  {
+   "id": "lab/mol/tertButylbenzene",
+   "atoms": 24,
+   "ordinaryGroups": [
+    24,
+    0,
+    0
+   ],
+   "ordinaryRods": 24,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.863665026277885e-16,
+   "atomGap": 0.32142657487702136,
+   "thirdAtomClearance": 0.684426574877021
+  },
+  {
+   "id": "lab/mol/tertbutanol",
+   "atoms": 15,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2525760124535254,
+   "thirdAtomClearance": 0.5745760124535254
+  },
+  {
+   "id": "lab/mol/tetrabromoethane",
+   "atoms": 8,
+   "ordinaryGroups": [
+    7,
+    0,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33401791766162453,
+   "thirdAtomClearance": 0.6970179176616244
+  },
+  {
+   "id": "lab/mol/tetrafluoroethylene",
+   "atoms": 6,
+   "ordinaryGroups": [
+    4,
+    1,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3978000037543175,
+   "thirdAtomClearance": 0.7608000037543171
+  },
+  {
+   "id": "lab/mol/tetramethylbutane2233",
+   "atoms": 26,
+   "ordinaryGroups": [
+    25,
+    0,
+    0
+   ],
+   "ordinaryRods": 25,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3329049913040894,
+   "thirdAtomClearance": 0.6959049913040894
+  },
+  {
+   "id": "lab/mol/tetramethylpentane2233",
+   "atoms": 29,
+   "ordinaryGroups": [
+    28,
+    0,
+    0
+   ],
+   "ordinaryRods": 28,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3319921042715724,
+   "thirdAtomClearance": 0.6949921042715724
+  },
+  {
+   "id": "lab/mol/tetramethylpentane2244",
+   "atoms": 29,
+   "ordinaryGroups": [
+    28,
+    0,
+    0
+   ],
+   "ordinaryRods": 28,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3255677199328167,
+   "thirdAtomClearance": 0.6885677199328167
+  },
+  {
+   "id": "lab/mol/thr",
+   "atoms": 17,
+   "ordinaryGroups": [
+    15,
+    1,
+    0
+   ],
+   "ordinaryRods": 17,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 6.731297363820636e-16,
+   "atomGap": 0.25238381311085195,
+   "thirdAtomClearance": 0.574383813110852
+  },
+  {
+   "id": "lab/mol/thymine",
+   "atoms": 15,
+   "ordinaryGroups": [
+    12,
+    3,
+    0
+   ],
+   "ordinaryRods": 18,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.27577915906952905,
+   "thirdAtomClearance": 0.6177791590695291
+  },
+  {
+   "id": "lab/mol/thymol",
+   "atoms": 25,
+   "ordinaryGroups": [
+    25,
+    0,
+    0
+   ],
+   "ordinaryRods": 25,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-15,
+   "atomGap": 0.25159555886181356,
+   "thirdAtomClearance": 0.5735955588618137
+  },
+  {
+   "id": "lab/mol/toluene",
+   "atoms": 15,
+   "ordinaryGroups": [
+    15,
+    0,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3250104787708082,
+   "thirdAtomClearance": 0.688010478770808
+  },
+  {
+   "id": "lab/mol/trans2butene",
+   "atoms": 12,
+   "ordinaryGroups": [
+    10,
+    1,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.9984014443252818e-15,
+   "atomGap": 0.32581059067346213,
+   "thirdAtomClearance": 0.6548086592964979
+  },
+  {
+   "id": "lab/mol/tribromoPhenol",
+   "atoms": 13,
+   "ordinaryGroups": [
+    13,
+    0,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 60,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 5.199833619240479e-16,
+   "atomGap": 0.25281166728200793,
+   "thirdAtomClearance": 0.5748116672820082
+  },
+  {
+   "id": "lab/mol/trichloropropane",
+   "atoms": 11,
+   "ordinaryGroups": [
+    10,
+    0,
+    0
+   ],
+   "ordinaryRods": 10,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33283061760036664,
+   "thirdAtomClearance": 0.6958306176003662
+  },
+  {
+   "id": "lab/mol/triethyleneglycol",
+   "atoms": 24,
+   "ordinaryGroups": [
+    23,
+    0,
+    0
+   ],
+   "ordinaryRods": 23,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.2523654199939451,
+   "thirdAtomClearance": 0.5743654199939453
+  },
+  {
+   "id": "lab/mol/trimethylbutane223",
+   "atoms": 23,
+   "ordinaryGroups": [
+    22,
+    0,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.33230203512112794,
+   "thirdAtomClearance": 0.695302035121128
+  },
+  {
+   "id": "lab/mol/trimethylpentane223R",
+   "atoms": 26,
+   "ordinaryGroups": [
+    25,
+    0,
+    0
+   ],
+   "ordinaryRods": 25,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3316490470411804,
+   "thirdAtomClearance": 0.6946490470411802
+  },
+  {
+   "id": "lab/mol/trimethylpentane223S",
+   "atoms": 26,
+   "ordinaryGroups": [
+    25,
+    0,
+    0
+   ],
+   "ordinaryRods": 25,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.3316490470411804,
+   "thirdAtomClearance": 0.6946490470411802
+  },
+  {
+   "id": "lab/mol/trp",
+   "atoms": 27,
+   "ordinaryGroups": [
+    23,
+    5,
+    0
+   ],
+   "ordinaryRods": 33,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 9.992007221626409e-16,
+   "atomGap": 0.260916199274943,
+   "thirdAtomClearance": 0.5829161992749429
+  },
+  {
+   "id": "lab/mol/uracil",
+   "atoms": 12,
+   "ordinaryGroups": [
+    9,
+    3,
+    0
+   ],
+   "ordinaryRods": 15,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 3.566591466608315e-15,
+   "atomGap": 0.2755977057870897,
+   "thirdAtomClearance": 0.6175977057870895
+  },
+  {
+   "id": "lab/mol/urea",
+   "atoms": 8,
+   "ordinaryGroups": [
+    6,
+    1,
+    0
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.2744140673314818,
+   "thirdAtomClearance": 0.6164140673314814
+  },
+  {
+   "id": "lab/mol/valine",
+   "atoms": 19,
+   "ordinaryGroups": [
+    17,
+    1,
+    0
+   ],
+   "ordinaryRods": 19,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 8.881784197001252e-16,
+   "maxBondResidual": 2.4424906541753444e-15,
+   "atomGap": 0.26098901624839815,
+   "thirdAtomClearance": 0.5829890162483983
+  },
+  {
+   "id": "lab/mol/vinylAcetate",
+   "atoms": 12,
+   "ordinaryGroups": [
+    9,
+    2,
+    0
+   ],
+   "ordinaryRods": 13,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.3211892533193999,
+   "thirdAtomClearance": 0.6685576216808351
+  },
+  {
+   "id": "lab/mol/vinylOH",
+   "atoms": 7,
+   "ordinaryGroups": [
+    5,
+    1,
+    0
+   ],
+   "ordinaryRods": 7,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 4.440892098500626e-16,
+   "maxBondResidual": 1.6930901125533637e-15,
+   "atomGap": 0.2532013409361908,
+   "thirdAtomClearance": 0.5752013409361908
+  },
+  {
+   "id": "lab/mol/vitaminc",
+   "atoms": 20,
+   "ordinaryGroups": [
+    18,
+    2,
+    0
+   ],
+   "ordinaryRods": 22,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 1.7763568394002505e-15,
+   "maxBondResidual": 1.5543122344752192e-15,
+   "atomGap": 0.2524584361297913,
+   "thirdAtomClearance": 0.5744584361297914
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "atoms": 15,
+   "ordinaryGroups": [
+    6,
+    0,
+    0
+   ],
+   "ordinaryRods": 6,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 5.551115123125783e-17,
+   "atomGap": 0.30100000000000005,
+   "thirdAtomClearance": 0.37099999999999994
+  },
+  {
+   "id": "lab/solid/C",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-16,
+   "atomGap": 0.2810127018922193,
+   "thirdAtomClearance": 0.3215056603370573
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "atoms": 42,
+   "ordinaryGroups": [
+    0,
+    28,
+    0
+   ],
+   "ordinaryRods": 56,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 1.1102230246251565e-16,
+   "maxBondResidual": 5.551115123125783e-17,
+   "atomGap": 0.08324802069691195,
+   "thirdAtomClearance": 0.13332193864278558
+  },
+  {
+   "id": "lab/solid/CO3-ion",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.47941959999696077,
+   "thirdAtomClearance": 0.8090706475971702
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "atoms": 22,
+   "ordinaryGroups": [
+    32,
+    0,
+    0
+   ],
+   "ordinaryRods": 32,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-16,
+   "atomGap": 0.24401270189221932,
+   "thirdAtomClearance": 0.30452585859952747
+  },
+  {
+   "id": "lab/solid/ClO3-ion",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.6312418779552413,
+   "thirdAtomClearance": 0.9988291883763296
+  },
+  {
+   "id": "lab/solid/ClO4-ion",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.5822596720655,
+   "thirdAtomClearance": 0.9532267546929802
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "atoms": 9,
+   "ordinaryGroups": [
+    8,
+    0,
+    0
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.5800254037844386,
+   "thirdAtomClearance": 0.641051717199055
+  },
+  {
+   "id": "lab/solid/Cu",
+   "atoms": 14,
+   "ordinaryGroups": [
+    36,
+    0,
+    0
+   ],
+   "ordinaryRods": 36,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 7.850462293418876e-17,
+   "atomGap": 0.42910678118654755,
+   "thirdAtomClearance": 0.4493308051354518
+  },
+  {
+   "id": "lab/solid/Fe",
+   "atoms": 9,
+   "ordinaryGroups": [
+    8,
+    0,
+    0
+   ],
+   "ordinaryRods": 8,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.5560254037844385,
+   "thirdAtomClearance": 0.632051717199055
+  },
+  {
+   "id": "lab/solid/I2-crystal",
+   "atoms": 28,
+   "ordinaryGroups": [
+    14,
+    0,
+    0
+   ],
+   "ordinaryRods": 14,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 2.220446049250313e-16,
+   "maxBondResidual": 1.1102230246251565e-16,
+   "atomGap": 0.16458076407957917,
+   "thirdAtomClearance": 0.3530781708751075
+  },
+  {
+   "id": "lab/solid/Mg",
+   "atoms": 9,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.6081283866006992,
+   "thirdAtomClearance": 0.6336835848804785
+  },
+  {
+   "id": "lab/solid/MgO",
+   "atoms": 27,
+   "ordinaryGroups": [
+    54,
+    0,
+    0
+   ],
+   "ordinaryRods": 54,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 5.551115123125783e-17,
+   "atomGap": 0.284,
+   "thirdAtomClearance": 0.3499999999999999
+  },
+  {
+   "id": "lab/solid/NO3-ion",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.220446049250313e-16,
+   "atomGap": 0.44114999999061183,
+   "thirdAtomClearance": 0.7734416499912595
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "atoms": 27,
+   "ordinaryGroups": [
+    54,
+    0,
+    0
+   ],
+   "ordinaryRods": 54,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 5.551115123125783e-17,
+   "atomGap": 0.272,
+   "thirdAtomClearance": 0.3479999999999999
+  },
+  {
+   "id": "lab/solid/PO4-ion",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 4.440892098500626e-16,
+   "atomGap": 0.676593409496602,
+   "thirdAtomClearance": 1.0410514642413364
+  },
+  {
+   "id": "lab/solid/SO3-ion",
+   "atoms": 4,
+   "ordinaryGroups": [
+    3,
+    0,
+    0
+   ],
+   "ordinaryRods": 3,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 5.551115123125783e-16,
+   "atomGap": 0.6693963354751515,
+   "thirdAtomClearance": 1.0343509883273658
+  },
+  {
+   "id": "lab/solid/SO4-ion",
+   "atoms": 5,
+   "ordinaryGroups": [
+    4,
+    0,
+    0
+   ],
+   "ordinaryRods": 4,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 2.308457996424984e-16,
+   "atomGap": 0.6114912554110359,
+   "thirdAtomClearance": 0.9804413587876744
+  },
+  {
+   "id": "lab/solid/Si",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-16,
+   "atomGap": 0.2810127018922193,
+   "thirdAtomClearance": 0.3215056603370573
+  },
+  {
+   "id": "lab/solid/SiC",
+   "atoms": 18,
+   "ordinaryGroups": [
+    16,
+    0,
+    0
+   ],
+   "ordinaryRods": 16,
+   "otherRods": 0,
+   "cellLines": 12,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-16,
+   "atomGap": 0.27001270189221926,
+   "thirdAtomClearance": 0.30750566033705734
+  },
+  {
+   "id": "lab/solid/blackP",
+   "atoms": 96,
+   "ordinaryGroups": [
+    118,
+    0,
+    0
+   ],
+   "ordinaryRods": 118,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 3.552713678800501e-15,
+   "maxBondResidual": 2.6645352591003757e-15,
+   "atomGap": 1.2446200769726592,
+   "thirdAtomClearance": 1.5522012306609005
+  },
+  {
+   "id": "lab/solid/graphite",
+   "atoms": 59,
+   "ordinaryGroups": [
+    72,
+    0,
+    0
+   ],
+   "ordinaryRods": 72,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 8.881784197001252e-16,
+   "atomGap": 0.6425910632832378,
+   "thirdAtomClearance": 0.9159385960940118
+  },
+  {
+   "id": "lab/solid/ice-Ih",
+   "atoms": 18,
+   "ordinaryGroups": [
+    12,
+    0,
+    0
+   ],
+   "ordinaryRods": 12,
+   "otherRods": 24,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 1.1102230246251565e-16,
+   "atomGap": 0.050677759669147684,
+   "thirdAtomClearance": 0.12867775966914768
+  },
+  {
+   "id": "lab/solid/quartz",
+   "atoms": 21,
+   "ordinaryGroups": [
+    20,
+    0,
+    0
+   ],
+   "ordinaryRods": 20,
+   "otherRods": 0,
+   "cellLines": 0,
+   "maxCentreDistanceError": 0.0,
+   "maxBondResidual": 6.661338147750939e-16,
+   "atomGap": 0.825567686130354,
+   "thirdAtomClearance": 1.0706558957070544
+  }
+ ]
+}

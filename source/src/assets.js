@@ -132,10 +132,11 @@ for(const a of assets){
  if(a.id==='explore/x5-forecast')pages.push([4,55])
  if(a.id==='board/4'||a.id==='demos/balance')pages.push([2,87],[2,88])
  if(a.id==='lab/solid/ice-Ih')pages.push([3,76],[3,79])
- if(a.id==='table')for(const p of [18,21,23,26])pages.push([3,p])
+ if(a.id==='table'){for(const p of [18,21,23,26])pages.push([3,p]);pages.push([1,14])}
+ if(a.id==='demos/balance')pages.push([2,85])
  if(a.id.startsWith('demos/motion')){pages.push([2,79]);a.origin='微观示意 · 经典力学计算轨迹，G3 势能面（Allison 等，1996）。时间为模拟时间。'}
- if(a.id.startsWith('demos/cell')){pages.push([2,14],[2,24]);a.origin='微观示意 · 粒子仅标迁移方向，电量与产物按计量关系计算。'}
- if(a.id==='demos/ions')a.origin='微观示意 · 演示计量关系与晶格，运动路径及时间仅供讲解。'
+ if(a.id.startsWith('demos/cell')){pages.push([2,14],[2,24],[2,25]);a.origin='微观示意 · 粒子仅标迁移方向，电量与产物按计量关系计算。'}
+ if(a.id==='demos/ions'){pages.push([0,58],[2,120]);a.origin='微观示意 · 演示计量关系与晶格，运动路径及时间仅供讲解。'}
  if(a.id==='lab/mol/H2O'||a.id==='lab/mol/NH3'||a.kind==='compare'&&/H2O|NH3/.test(a.id))pages.push([3,44],[3,53],[3,54])
  if(a.id.startsWith('demos/organic/')){
   const d=routes[Number(a.id.split('/')[2])][6]

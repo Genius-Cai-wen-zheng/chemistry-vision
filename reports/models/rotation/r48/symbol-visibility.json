@@ -1,0 +1,364 @@
+{
+ "software": {
+  "objects": 6,
+  "frames": 8,
+  "totals": {
+   "visibleLabels": 282,
+   "byRod": 28,
+   "bySphere": 41,
+   "visiblePixels": 11880,
+   "observedPixels": 11880,
+   "binaryMismatch": 0,
+   "rodOnlyPixels": 1030,
+   "rodLeaks": 0,
+   "sphereOnlyPixels": 1389,
+   "sphereLeaks": 0,
+   "whiteMaskMismatch": 63,
+   "changedByFill": 63,
+   "rgbaMismatchPixels": 0
+  },
+  "evidence": [
+   {
+    "id": "lab/mol/dichloroetheneE",
+    "step": 1,
+    "file": "software-dichloroetheneE-2-1-symbols.png",
+    "stats": {
+     "visibleLabels": 5,
+     "byRod": 0,
+     "bySphere": 1,
+     "visiblePixels": 493,
+     "observedPixels": 493,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 0,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 42,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 20,
+     "changedByFill": 20,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/mol/dichloroetheneZ",
+    "step": 1,
+    "file": "software-dichloroetheneZ-2-1-symbols.png",
+    "stats": {
+     "visibleLabels": 4,
+     "byRod": 0,
+     "bySphere": 2,
+     "visiblePixels": 524,
+     "observedPixels": 524,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 0,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 88,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 7,
+     "changedByFill": 7,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/mol/HCN",
+    "step": 1,
+    "file": "software-HCN-3-1-symbols.png",
+    "stats": {
+     "visibleLabels": 3,
+     "byRod": 0,
+     "bySphere": 0,
+     "visiblePixels": 397,
+     "observedPixels": 397,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 0,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 0,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 0,
+     "changedByFill": 0,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/mol/C60",
+    "step": 0,
+    "file": "software-C60-occlusion-0-symbols.png",
+    "stats": {
+     "visibleLabels": 42,
+     "byRod": 5,
+     "bySphere": 13,
+     "visiblePixels": 1744,
+     "observedPixels": 1744,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 179,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 430,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 0,
+     "changedByFill": 0,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/mol/C60",
+    "step": 1,
+    "file": "software-C60-occlusion-1-symbols.png",
+    "stats": {
+     "visibleLabels": 41,
+     "byRod": 1,
+     "bySphere": 18,
+     "visiblePixels": 1703,
+     "observedPixels": 1703,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 36,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 588,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 0,
+     "changedByFill": 0,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/solid/blackP",
+    "step": 0,
+    "file": "software-blackP-occlusion-0-symbols.png",
+    "stats": {
+     "visibleLabels": 80,
+     "byRod": 14,
+     "bySphere": 2,
+     "visiblePixels": 2983,
+     "observedPixels": 2983,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 520,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 65,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 0,
+     "changedByFill": 0,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/solid/blackP",
+    "step": 1,
+    "file": "software-blackP-occlusion-1-symbols.png",
+    "stats": {
+     "visibleLabels": 86,
+     "byRod": 7,
+     "bySphere": 3,
+     "visiblePixels": 3207,
+     "observedPixels": 3207,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 253,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 99,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 0,
+     "changedByFill": 0,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/mol/glucoseA",
+    "step": 1,
+    "file": "software-glucoseA-occlusion-1-symbols.png",
+    "stats": {
+     "visibleLabels": 21,
+     "byRod": 1,
+     "bySphere": 2,
+     "visiblePixels": 829,
+     "observedPixels": 829,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 42,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 77,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 36,
+     "changedByFill": 36,
+     "rgbaMismatchPixels": 0
+    }
+   }
+  ]
+ },
+ "gpu": {
+  "objects": 6,
+  "frames": 8,
+  "totals": {
+   "visibleLabels": 282,
+   "byRod": 28,
+   "bySphere": 41,
+   "visiblePixels": 11880,
+   "observedPixels": 11880,
+   "binaryMismatch": 0,
+   "rodOnlyPixels": 1030,
+   "rodLeaks": 0,
+   "sphereOnlyPixels": 1389,
+   "sphereLeaks": 0,
+   "whiteMaskMismatch": 63,
+   "changedByFill": 63,
+   "rgbaMismatchPixels": 0
+  },
+  "evidence": [
+   {
+    "id": "lab/mol/dichloroetheneE",
+    "step": 1,
+    "file": "gpu-dichloroetheneE-2-1-symbols.png",
+    "stats": {
+     "visibleLabels": 5,
+     "byRod": 0,
+     "bySphere": 1,
+     "visiblePixels": 493,
+     "observedPixels": 493,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 0,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 42,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 20,
+     "changedByFill": 20,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/mol/dichloroetheneZ",
+    "step": 1,
+    "file": "gpu-dichloroetheneZ-2-1-symbols.png",
+    "stats": {
+     "visibleLabels": 4,
+     "byRod": 0,
+     "bySphere": 2,
+     "visiblePixels": 524,
+     "observedPixels": 524,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 0,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 88,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 7,
+     "changedByFill": 7,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/mol/HCN",
+    "step": 1,
+    "file": "gpu-HCN-3-1-symbols.png",
+    "stats": {
+     "visibleLabels": 3,
+     "byRod": 0,
+     "bySphere": 0,
+     "visiblePixels": 397,
+     "observedPixels": 397,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 0,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 0,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 0,
+     "changedByFill": 0,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/mol/C60",
+    "step": 0,
+    "file": "gpu-C60-occlusion-0-symbols.png",
+    "stats": {
+     "visibleLabels": 42,
+     "byRod": 5,
+     "bySphere": 13,
+     "visiblePixels": 1744,
+     "observedPixels": 1744,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 179,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 430,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 0,
+     "changedByFill": 0,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/mol/C60",
+    "step": 1,
+    "file": "gpu-C60-occlusion-1-symbols.png",
+    "stats": {
+     "visibleLabels": 41,
+     "byRod": 1,
+     "bySphere": 18,
+     "visiblePixels": 1703,
+     "observedPixels": 1703,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 36,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 588,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 0,
+     "changedByFill": 0,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/solid/blackP",
+    "step": 0,
+    "file": "gpu-blackP-occlusion-0-symbols.png",
+    "stats": {
+     "visibleLabels": 80,
+     "byRod": 14,
+     "bySphere": 2,
+     "visiblePixels": 2983,
+     "observedPixels": 2983,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 520,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 65,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 0,
+     "changedByFill": 0,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/solid/blackP",
+    "step": 1,
+    "file": "gpu-blackP-occlusion-1-symbols.png",
+    "stats": {
+     "visibleLabels": 86,
+     "byRod": 7,
+     "bySphere": 3,
+     "visiblePixels": 3207,
+     "observedPixels": 3207,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 253,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 99,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 0,
+     "changedByFill": 0,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   {
+    "id": "lab/mol/glucoseA",
+    "step": 1,
+    "file": "gpu-glucoseA-occlusion-1-symbols.png",
+    "stats": {
+     "visibleLabels": 21,
+     "byRod": 1,
+     "bySphere": 2,
+     "visiblePixels": 829,
+     "observedPixels": 829,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 42,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 77,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 36,
+     "changedByFill": 36,
+     "rgbaMismatchPixels": 0
+    }
+   }
+  ]
+ }
+}

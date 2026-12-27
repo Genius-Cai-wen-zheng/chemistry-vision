@@ -32,6 +32,7 @@ work/chemview --root "$PWD/dist" serve --no-open
 | 教材页、图表裁切、文字稿与页码 | `dist/data/library.json`、`dist/books/`、`dist/pages/`。公式、键线与上下标需回查原页 |
 | 结构数据和来源 | `dist/data/models.json`、[原始分子](src/models.json)、[晶体](src/solid.js)、[局部配位](src/localSites.json) |
 | 三维渲染 | [WebGL 网格与场景](src/render3d.js)、[逐射线求交](src/raycast.js)、[点选及标注](src/pickLabels.js)、[GLB 导出](tools/modeldata.js) |
+| 读回和核对课件 | [PPTX 关系与文件校验](src/nativeFiles.js)、[三角面解析和绘制](src/nativeMesh.js)、[核对窗口](src/nativeReview.js)、[独立射线对照](tools/native_pixels.py) |
 | 课件组装 | [MCP 工具](server/mcp.go)、[原生 3D](server/pptx_model.go)、[视频](server/pptx_media.go)、[分步控制](server/pptx_interaction.go)、[交互页](src/stage.js) |
 | 个性化 | [资料版本](server/personal_record.go)、[科学检查](server/personal_science.go)、[来源](server/personal_reading.go)、[扩充规范](pack/skill/references/extension.md) |
 | Kimi Code 与 Work | [本机注册](server/user_config.go)、[课程识别](server/scope.go)、[Work 桥](server/cmd/workbridge/)、[安装流程](../AGENTS.md) |
@@ -53,9 +54,10 @@ cp -R examples/polarity work/lesson-demo
 python work/lesson-demo/kit.py
 python work/lesson-demo/bundle.py
 python work/lesson-demo/liveqa.py
+python tools/refresh_lesson.py
 ```
 
-单文件示例生成在 `output/Polarity-Live.html`。浏览器脚本使用系统 Chromium，默认路径 `/usr/bin/chromium`。需安装中文字体、FFmpeg 和 ffprobe。完整独立复核还用到 LibreOffice。参考脚本 [tools/session.py](tools/session.py) 只用标准 stdio MCP 调用。不会启动或向在线模型发出请求。
+单文件示例生成在 `output/Polarity-Live.html`。最后一步生成 `output/Polarity-PowerPoint.zip`，用同版导出更新 7 个配套网页，同时逐字节保留示例 PPTX、教案、说明、视频。只有在准备重新构建发行文件时才加 `--sync` 同步两个示例。浏览器脚本使用系统 Chromium，默认路径 `/usr/bin/chromium`。需安装中文字体、FFmpeg 和 ffprobe。完整独立复核还用到 LibreOffice。参考脚本 [tools/session.py](tools/session.py) 只用标准 stdio MCP 调用。不会启动或向在线模型发出请求。
 
 ## 验收顺序
 
@@ -71,6 +73,8 @@ python tools/stepqa.py
 python tools/entryqa.py --all
 python tools/entryqa.py --pages --all
 python tools/entryqa.py --open-pages --all
+python tools/entryqa.py --open-pages --all --firefox-file --release ..
+python tools/guideqa.py
 python tools/inlineqa.py
 python tools/inkqa.py
 python tools/portable3d.py --export
@@ -80,7 +84,9 @@ python tools/site_models.py
 python tools/organic_index.py
 ```
 
-`entryqa.py` 用 MCP 实际导出的单文件课件复现指定步骤和父窗口控制。加 `--pages` 会把无分步的单文件也纳入，逐项比对内嵌原图的摘要和当前演示各步能看到的页码按钮。`--strict-pages` 使只有定位提示、缺少当前所指原图的情况返回失败。`--open-pages` 包含严格检查，还在每个演示首次出现相应按钮时通过网页事件打开不同的直接入口和教学参考入口，核对 PDF 页码、图像来源与解码。屏幕触摸与跨演示切换另测。可用 `ENTRY_LOG` 指定输出文件的主文件名。
+`entryqa.py` 用 MCP 实际导出的单文件课件复现指定步骤和父窗口控制。`--release ..` 选择上级发行目录中与当前系统匹配的程序，逐项对照根校验表和发行清单中的程序摘要。展开的 `dist` 仍应先执行 `python tools/restore.py --verify`。`--firefox-file` 将同一份 HTML 写入测试目录并用 Firefox 的离线 `file://` 会话打开。加 `--pages` 会把无分步的单文件也纳入，逐项比对内嵌原图的摘要和当前演示各步能看到的页码按钮。`--strict-pages` 使只有定位提示、缺少当前所指原图的情况返回失败。`--open-pages` 包含严格检查，还在每个演示首次出现相应按钮时通过网页事件打开不同的直接入口和教学参考入口，核对 PDF 页码、图像来源与解码。屏幕触摸与跨演示切换另测。可用 `ENTRY_LOG` 指定输出文件的主文件名。
+
+默认使用本机回环，Chromium 只接收被测课件的原始字节。`--firefox-file` 在断网的 Firefox 上加载本机新建的测试父页及同目录的真实 HTML 文件。`--release ..` 从已信任的发行目录读取清单，验证本机对应程序后直接用它调用 MCP。也可用于 `python tools/mcpcheck.py --all --release ..`。只在可信目录运行，测试不会登录模型账户。`guideqa.py` 另用应用按钮检查标题、图像旋转复位、讲解与模型切换。
 
 另开终端运行 `npm run serve` 供下列纯网页检查，默认只监听 127.0.0.1 的 3547 端口。与教师导出、下载有关的 GUI 测试请改用上方本机服务打印的地址，将其不带井号的根地址赋给环境变量 `URL`。
 
@@ -133,6 +139,55 @@ python tools/model_pack_qa.py
 
 [Blender 复核脚本](../reports/models/blender-audit/README.md)使用独立的 glTF 导入器验证全部 GLB 和样课里的嵌入对象，不依赖网页渲染器。
 
+### 从实际 PPTX 读回 GLB
+
+先生成离线模型库。在上面的 Python 环境中安装 `trimesh==5.2.6` 和 `embreex==4.4.0.post1`。以下实测环境为 Linux x86_64。临时课件保存在测试目录。命令只处理自带的示例与临时资料。
+
+```bash
+python tools/native_layout.py
+python tools/native_roundtrip.py --engines firefox
+python tools/native_roundtrip.py --all --engines chromium
+python tools/native_pixels.py
+python tools/native_stereo.py --pptx-dir work/native-round --out work/deck-stereo.json
+python tools/native_evidence.py --zip output/PPTX-roundtrip-audit.zip
+python tools/native_evidence_qa.py
+python tools/personal_mesh.py
+```
+
+- 前两条和第三条的首批检查使用真实 12 页课件、单独的三维文件及专门构造的错误输入。布局测试包括本机服务版本与离线版。另见[独立教学操作验收](../reports/update/r48/README.md)。
+- `--all` 另经 17 个工具中的 `export_materials` 和 `insert_pptx` 建立 19 份测试课件，核对 438 个模型。重新执行时可加 `--reuse` 读取同版生成器的文件，画面检查和几何导入仍要运行。每个对象保留初始网格与转动 22.5° 后的实体 PNG。测试包括核对 PPTX 页序、隐藏页、三角数和 GLB 摘要。
+- `native_stereo.py` 使用 19 份含课件与编号清单的测试输出。此处的 113 个立体标记对象来自同一批 438 个模型，和旧版测试有重叠。
+- `native_pixels.py` 从 PPTX 内提取 GLB，独立使用 Trimesh 和 Embree 光线求交。每次还对空图、平移和交换颜色的故障对照做检测。对已发布的原始画面可用以下命令复算。此方式按摘要使用同一 GLB，未重新生成或打开测试课件。保留首轮的输出文件，重跑时另设结果文件名。
+- `native_evidence.py` 逐项匹配课件、声明、记录和画面，生成可检索的离线验收页。`native_evidence_qa.py` 实际解码 876 幅画布截图，再从证据页进入三维库。这些截图只用于验证。个人版本的网格另由 `personal_mesh.py` 验证，使用六个独立导出和故障注入，未并入 438。
+- 另运行 `python tools/native_office.py`，用同批临时课件检查兼容图片与原生对象。先按 PowerPoint 文件验证一节执行 `python tools/pptxqa.py` 以准备模板与 SDK 项目。使用系统安装的 .NET 时设置 `CHEM_DOTNET_ROOT` 为包含 `dotnet` 的目录。只做兼容渲染可加 `--no-sdk`。每份课件都有九张幻灯片，另记录有实际插入的页数。详见[检查结果和格式支持范围](../reports/models/inspection/README.md)。
+- `python tools/reference_delta.py --before /path/to/old --after .. --out work/reference-delta.json` 用于核对本轮指定的两个发行版本。旧版由[变更报告](../reports/update/README.md)定位。它对文件、分卷和数据库的差异有明确约束，其他版本需要建立相应的比较基线。
+
+```bash
+python tools/native_pixels.py --out ../reports/models/inspection --shelf ../reports/models/ChemistryVision-3D.zip --report work/recheck.json
+```
+
+### 实时 GLB 与原片逐帧核对
+
+[核对页使用方法、失败与独立复查](../reports/models/rotation/README.md)。输入来自已还原的 `dist/data/media` 和同版本 `library.json`、`models.json`。先构建网页，使 `work/build/brief.json` 可用。使用前面三维验证的 Python 依赖，另需 FFmpeg、FFprobe、g++、libx264、Chromium 和 Playwright Firefox。完整运行包括约 31 亿条射线，耗时取决于 CPU。新检查目录不存在时从头运行，保留中断时的同版文件可用 `--resume`。
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python tools/native_motion.py --release .. --out work/native-motion
+trace=work/native-motion/observations.json
+python tools/motion_refine.py "$trace"
+python tools/motion_tangent.py "$trace"
+python tools/motion_neighbors.py "$trace"
+python tools/replay_spin.py "$trace"
+node tools/rotation_index.mjs --preflight
+node tools/rotation_pack.mjs "$trace" output/Rotation-check.html
+python tools/rotation_qa.py "$trace" --inventory
+python tools/rotation_qa.py "$trace" --fallback
+```
+
+- 先对全部单模型记录做多角度比较，后四个脚本对本版发现的七段疑点视频做针对性复核。重编码调用制作端工具，放在临时目录，可能因不同编码器或 CPU 得到不同字节。检测器的失败记录与独立光线复测分开保留。
+- `rotation_index.mjs` 从原 MP4 的 H.264 包读取显示次序和解码次序。生成的单页不依赖网络。WebCodecs 与兼容路径向右侧输出录像。左侧通过 `nativeMesh.js` 对原 GLB 做透视和深度比较。仅在收到对应图像后才报告定位完成。
+- 想仅重建已发布的同版核对页，可指定 `node tools/rotation_pack.mjs ../reports/models/rotation/analysis/observations.json output/Rotation-check.html`。本次成品绑定实测用的原始清单、目录、程序和逐文件摘要。`native_motion.py` 重跑会记录当时的运行环境与清单，重建后文件摘要可随之改变。应用的安装文件清单与独立证据页分开核算。
+
 ### 生成随堂包与操作录屏
 
 先还原并构建资源，运行 `bash tools/server.sh` 和上方的 `python tools/model_pack.py`。确认 `dist/examples` 中包含同版示范课。需要浏览器及 PDF 测试依赖，打印到校记录表时要有中文字体。
@@ -142,11 +197,19 @@ python tools/coverage_report.py
 python tools/field_sheet.py
 python tools/classroom_pack.py
 python tools/classroom_pack_qa.py --pages
+python tools/ref_taps.py --rounds 5
 ```
 
 程序从课程索引、同版模型库和本机 MCP 取材，把五册演示选集与示范课写入 `output/ChemistryVision-Classroom.zip`。测试独立解压、检查每个文件、核对原生 PPTX 关系，使用 Firefox 在离线状态打开本机文件，再用 Chromium 检查 WebGL 路径。记录在 `work/classroom-pack/qa/status.json`。PDF 生成时间可能随环境改变，请按同一包的校验表检查。
 
 本机服务启动后，可用 `URL=http://127.0.0.1:3547/ python tools/classroom_tour.py` 录制主程序操作。端口按实际服务填写。录屏需要 Playwright 录制组件、带 libass 的 FFmpeg、ffprobe 和 Noto Sans CJK SC。输出是 `output/Classroom-tour.mp4` 和 `work/classroom-tour/checks.json`。自动触摸与浏览器录屏不代表希沃面板的触控延迟或实机流畅度。
+
+单独录制 PPTX 三维对象核对演练时，运行以下两条命令。输入是本机模型库和 `dist/examples/powerpoint.zip` 中的示例，不需启动服务。摄制过程中记录触控事件与复位状态。剪去开头空白时，按原片实测时间指定 `--encode --start=秒数`，只允许 1/25 秒的整数倍。帧数、时间戳和字幕以外区域逐帧对比。
+
+```bash
+python tools/native_tour.py
+python tools/classroom_tour_qa.py --raw-dir work/native-tour --movie output/Native-Objects.mp4 --out work/native-tour/replay.json
+```
 
 ### 连接与安装复验
 

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "identity.py", line 45, in <module>
+    if __name__=='__main__':inspect(*(Path(v)for v in sys.argv[1:]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "identity.py", line 32, in inspect
+    key='三维/'+v['file'];h=digest(z.read(key));need(h==v['sha256']==n['catalog'][k]['sha256']==digest(old.read(key)),'三维对象来源不符 '+key)
+                ~^^^^^^^^
+KeyError: 'file'

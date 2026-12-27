@@ -1,0 +1,58 @@
+{
+  "before": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "after": "df934a09d14b40f64604d77e9913c5d0da6258a94c3233122be15480d64c3676",
+  "normalShellInstall": true,
+  "workspaceReused": true,
+  "userFilesPreserved": {
+    "教案": 2,
+    "个人资料": 7,
+    "备课素材": 1
+  },
+  "planReadable": true,
+  "bankInitiallyEmpty": true,
+  "bankAfterUpgrade": [
+    "说明.md"
+  ],
+  "configPreserved": true,
+  "launchersUpdated": 11,
+  "bindings": [
+    {
+      "client": "Code",
+      "bridgeBuild": null,
+      "application": "1.0.0-df934a09d1",
+      "tools": 17,
+      "export": "demos/ions"
+    },
+    {
+      "client": "Work",
+      "bridgeBuild": "1.0.0-df934a09d1",
+      "application": "1.0.0-df934a09d1",
+      "tools": 17,
+      "export": "demos/cell"
+    },
+    {
+      "client": "Work",
+      "bridgeBuild": "1.0.0-741d29b7e8",
+      "application": "1.0.0-df934a09d1",
+      "tools": 17,
+      "export": "demos/cell/electrolysis"
+    }
+  ],
+  "personal": [
+    {
+      "base": null,
+      "before": "已选用",
+      "after": "已选用",
+      "previewPreserved": true
+    },
+    {
+      "base": "demos/ions",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true
+    }
+  ],
+  "directReuseOfStaleBlocked": true,
+  "bytesAtCheck": 3340419072,
+  "ok": true
+}

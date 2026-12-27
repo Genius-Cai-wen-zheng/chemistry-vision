@@ -1,0 +1,62 @@
+{
+ "summary": {
+  "samples": 30292080,
+  "hits": 1805139,
+  "visible": 1805138,
+  "rawOff": 1,
+  "interiorOff": 0,
+  "surfaceColors": 852941,
+  "offColor": 0
+ },
+ "partial": false,
+ "stamp": {
+  "app": "f7d64d12756145ea4543f1f52b63a47034bda0f8b70b24596cc37440979ae123",
+  "css": "e2f77838a63a6e8d92abca5ac55753a544be85ab98c1ea1852db9966a927d418",
+  "shelf": "0b41f6b0cbe01867581647f89ade4c001472ccaeeef785342ac7873be7bea67d",
+  "library": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b"
+ },
+ "samples": [
+  {
+   "id": "lab/mol/dimethylbutane22",
+   "image": "object-197-solid.png",
+   "sha256": "87e7b7dfc3ab960c894e22075b22cdfcd872739379d1e20896ed7eba7f77ede2",
+   "sample": [
+    369,
+    221
+   ],
+   "embree": true,
+   "canvas": false,
+   "alpha3x3": [
+    [
+     255,
+     255,
+     0
+    ],
+    [
+     255,
+     0,
+     0
+    ],
+    [
+     255,
+     0,
+     0
+    ]
+   ],
+   "precise": {
+    "inside": false,
+    "signedTriangleMarginPx": -1.029834550889845e-06,
+    "triangle": 21717,
+    "testedFaces": 50,
+    "insideFaces": 0
+   },
+   "rounded": {
+    "inside": true,
+    "signedTriangleMarginPx": 3.4734277312697175e-05,
+    "triangle": 21717,
+    "testedFaces": 50,
+    "insideFaces": 2
+   }
+  }
+ ]
+}

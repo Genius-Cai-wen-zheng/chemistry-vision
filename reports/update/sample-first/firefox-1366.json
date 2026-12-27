@@ -1,0 +1,282 @@
+{
+  "manifest": {
+    "components": {
+      "1": {
+        "file": "V01.html",
+        "id": "lab/mol/H2O/CO2",
+        "sha256": "983a5f90faacef1c07bf319373f65b381a9876a803c7628e2a398bf0fa13999e"
+      },
+      "2": {
+        "file": "V02.html",
+        "id": "lab/mol/CH4",
+        "sha256": "3a245a02d21d692a94a0c68903976e5529f5b5475e0d3eb2a079fe8f89d5d33c"
+      },
+      "3": {
+        "file": "V03.html",
+        "id": "lab/mol/CH4/NH3",
+        "sha256": "706019b4c59ff3e827e6bb5cf1bfeeb5a2aefcb045a757de490c8d8573ac0a38"
+      },
+      "4": {
+        "file": "V04.html",
+        "id": "lab/mol/H2O/NH3",
+        "sha256": "5f1d168ec5fa014a2b6ed258f22bf1143963680ffa308e2ab7aadf135a58961e"
+      },
+      "5": {
+        "file": "V05.html",
+        "id": "lab/mol/CCl4",
+        "sha256": "32b68aee972411c84b922b2ab19299a714bc38a653864239bd9d3cb6cf55d995"
+      },
+      "6": {
+        "file": "V06.html",
+        "id": "lab/mol/H2O",
+        "sha256": "9c7c164b9a1dd8dec4e00d1539f13744b772dc243ab41bb24d7497e4964f1fa9"
+      },
+      "8": {
+        "file": "V08.html",
+        "id": "lab/mol/CO2",
+        "sha256": "706b49bcb6c6e6f1e6ed76ed303cc1ee0cc2ee3e8564f7b1032621dd4955b477"
+      },
+      "9": {
+        "file": "V09.html",
+        "id": "explore/x4-vectors",
+        "sha256": "a762746a50cc0f1de17a2a61bacff07445d9570edf3d5583926190bd7cf7366c"
+      },
+      "10": {
+        "file": "V10.html",
+        "id": "explore/x4-pairs",
+        "sha256": "3a2f9083f61163b4a7e4144a5e65cae9de6040013f5d8fce7c4b1e65febff71c"
+      },
+      "11": {
+        "file": "V11.html",
+        "id": "explore/x4-centers",
+        "sha256": "b5a24226ce877a252944ed1f35ab63011c11ca4042e3ff73a38eef868342ea59"
+      }
+    },
+    "file": "Polarity-Live.html",
+    "sha256": "324a85b77cd9de96c8cedd3e8ad43f7f944c5a6e9b25ee249423950d02035204"
+  },
+  "width": 1366,
+  "height": 768,
+  "engine": "firefox",
+  "version": "153.0",
+  "errors": [
+    [
+      "test",
+      "untimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_locator.py\", line 748, in wait_for\n    await self._frame.wait_for_selector(\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py\", line 394, in wait_for_selector\n    await self._channel.send(\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py\", line 76, in send\n    return await self._connection.wrap_api_call(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py\", line 632, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.TimeoutError: Locator.wait_for: Timeout 7500ms exceeded.\nCall log:\n  - waiting for locator(\"#dialogBody iframe\") to be visible\n\n"
+    ]
+  ],
+  "visits": [
+    {
+      "page": 1,
+      "issue": [],
+      "views": [
+        {
+          "width": 623,
+          "height": 509.75,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 3433,
+          "clip": 0,
+          "k": -1791184225
+        }
+      ],
+      "id": "lab/mol/H2O",
+      "width": 623,
+      "height": 625,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 49–58 页\n\n本课共 35 分钟。先让学生凭结构式猜想，最后回到液流实验。\n\n所有三维图中的球和连杆用于识别原子与连接，不能把球的大小当成实验半径。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    },
+    {
+      "page": 2,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 58 页，图 2-2-20\n\n猜想，2 分钟。结构式用于说明原子之间的连接。这里特意将两式写成一行，不能把纸面排印误当作两种分子的空间形状。\n\n两种分子的中心原子都连着两个原子。请学生先各画一个可能的空间结构，在电子云偏移的一端标出部分负电荷。"
+    },
+    {
+      "page": 3,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 57 页，图 2-2-17\n\n观察，4 分钟。左边是四氯化碳，右边是水。先从管尖竖直向下作参考线，再比较液流偏离参考线的方向。\n\n教材条件下水流向橡胶棒偏转，四氯化碳液流未见明显偏转。先保留现象，不急于解释。\n\n四氯化碳有毒，只观察教材图片。液流偏转会受多种因素影响，不能单凭一次观察判定任意液体的分子极性。\n\n补充阅读　Ziaei-Moayyed 等，2000，液流偏转对照实验，doi.org/10.1021/ed077p1520。"
+    },
+    {
+      "page": 4,
+      "issue": [],
+      "views": [
+        {
+          "width": 760,
+          "height": 390,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 2367,
+          "clip": 0,
+          "k": 108783947
+        }
+      ],
+      "id": "lab/mol/CH4",
+      "width": 760,
+      "height": 501,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 49 页\n\n转动模型，4 分钟。点“打开三维测量”，再点“测量”，依次轻点 H、C、H。\n\n清除读数，选择另一对氢重复测量。两次都约为 109.5°。教材用 109°28′ 表示正四面体角。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    },
+    {
+      "page": 5,
+      "issue": [],
+      "views": [
+        {
+          "width": 379.5,
+          "height": 390,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 4487,
+          "clip": 0,
+          "k": -1513673713
+        },
+        {
+          "width": 380.5,
+          "height": 390,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 3143,
+          "clip": 0,
+          "k": -1938887154
+        }
+      ],
+      "id": "lab/mol/CH4/NH3",
+      "width": 760,
+      "height": 501,
+      "overflow": 0,
+      "lonePairChange": true,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 51–52 页\n\n数电子对，5 分钟。观察并排的模型，点“显示孤电子对”，再点“隐藏孤电子对”比较分子形状。\n\n甲烷的中心碳有四个成键方向。氨的氮有三个成键方向，另有一对孤电子。标记仅表示大致取向。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    },
+    {
+      "page": 6,
+      "issue": [],
+      "views": [
+        {
+          "width": 379.5,
+          "height": 361.5,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 4448,
+          "clip": 0,
+          "k": -458274991
+        },
+        {
+          "width": 380.5,
+          "height": 361.5,
+          "pipeline": "raycast-zbuffer",
+          "engine": "Canvas",
+          "projection": "perspective",
+          "filled": 3167,
+          "clip": 0,
+          "k": 1658184657
+        }
+      ],
+      "id": "lab/mol/H2O/NH3",
+      "width": 760,
+      "height": 501,
+      "overflow": 0,
+      "layout": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "reveal": {
+        "issues": [],
+        "overflow": [
+          0,
+          0
+        ],
+        "nav": 0
+      },
+      "notes": "鲁科版选择性必修 2　第 51、53–54 页\n\n比较键角，5 分钟。按教材比较 CH₄ 的 109°28′、NH₃ 的 107.3° 和 H₂O 的 104.5°。\n\n对这三个分子，价电子对互斥理论可定性说明键角减小的趋势。孤电子对对成键电子对有较大的排斥，理论不能直接给出精确数值。\n\n模型直接由 NIST 参考坐标测量。氨的模型读数约 106.7°，与教材所列 107.3° 分别标明，课堂题若指定教材数据则按教材。交互中请按分子式认清两侧。\n\n三维坐标依据 NIST CCCBDB，可在模型的教学参考中核对。"
+    }
+  ],
+  "steps": [],
+  "jumps": [
+    "image/experiment",
+    "lab/2"
+  ],
+  "external": [],
+  "taps": [
+    "H·#2　再选一点测距",
+    "H·#2 — C·#1　108.7 pm　再选一点测角",
+    "H·#2 — C·#1 — H·#3　109.5°"
+  ]
+}

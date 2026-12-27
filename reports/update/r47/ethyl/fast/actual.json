@@ -1,0 +1,1271 @@
+{
+ "start": "2026-12-27T09:27:42.422904+00:00",
+ "script": "114a02b6fd3f090fc80844810f3be5785e1c3fcd7ddf1407ff1ecfabdc857fe6",
+ "build": {
+  "version": "1.0.0",
+  "build": "0686ebc454fe5127",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "waitBetweenActionsMs": 0,
+ "resource": "demos/organic/56",
+ "file": "演示/06-溴乙烷消去.html",
+ "sha256": "e977ecbde3d8604c2fba46ba8910974752ebee45c644f2d45afebb227dd5bd62",
+ "homeSHA256": "7cdc44ca456237d5b9fd021511c62f3686f14959128621b9dd8bd62684d3ffce",
+ "steps": [
+  {
+   "act": "orgStep:0",
+   "pressed": "true",
+   "events": [
+    {
+     "t": 1766,
+     "event": "pointerdown",
+     "button": "orgStep:0",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 80,
+     "y": 713,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 1767,
+     "event": "pointerup",
+     "button": "orgStep:0",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 80,
+     "y": 713,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 1773,
+     "event": "click",
+     "button": "orgStep:0",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 80,
+     "y": 713,
+     "modal": false,
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "act": "orgStep:1",
+   "pressed": "true",
+   "events": [
+    {
+     "t": 1971,
+     "event": "pointerdown",
+     "button": "orgStep:1",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 168,
+     "y": 713,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 1972,
+     "event": "pointerup",
+     "button": "orgStep:1",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 168,
+     "y": 713,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 1973,
+     "event": "click",
+     "button": "orgStep:1",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 168,
+     "y": 713,
+     "modal": false,
+     "trusted": true
+    }
+   ]
+  },
+  {
+   "act": "orgStep:2",
+   "pressed": "true",
+   "events": [
+    {
+     "t": 2138,
+     "event": "pointerdown",
+     "button": "orgStep:2",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 256,
+     "y": 713,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 2138,
+     "event": "pointerup",
+     "button": "orgStep:2",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 256,
+     "y": 713,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 2139,
+     "event": "click",
+     "button": "orgStep:2",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 256,
+     "y": 713,
+     "modal": false,
+     "trusted": true
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "action": "source:B5-P117",
+   "source": "B5-P117",
+   "route": "guide",
+   "before": {
+    "text": "选择性必修 3 · 第 117 页",
+    "box": [
+     379.6000061035156,
+     599.13330078125,
+     217.31666564941406,
+     44.383331298828125
+    ],
+    "centerTarget": "source:B5-P117",
+    "connected": true
+   },
+   "priorEvents": [
+    {
+     "t": 2749,
+     "event": "pointerdown",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 2749,
+     "event": "pointerup",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 2750,
+     "event": "click",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "imageSHA": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+   "caption": "选择性必修 3 · 第 117 页　·　PDF 第 124 页\n选择性必修 3 · 第 117 页 · 教学提示　图中 X 为卤素原子。取 X 为 Br 是把通式具体化。另见第 55、56 页以 1-溴丙烷为例的对比，不要把乙醇溶剂误作反应产物。\n复位\n旋转",
+   "pass": true,
+   "events": [
+    {
+     "t": 3066,
+     "event": "pointerdown",
+     "button": "source:B5-P117",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 488,
+     "y": 621,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 3067,
+     "event": "pointerup",
+     "button": "source:B5-P117",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 488,
+     "y": 621,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 3070,
+     "event": "click",
+     "button": "source:B5-P117",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 488,
+     "y": 621,
+     "modal": true,
+     "trusted": true
+    }
+   ],
+   "closeEvents": [
+    {
+     "t": 3527,
+     "event": "pointerdown",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 3528,
+     "event": "pointerup",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 3530,
+     "event": "click",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 3559,
+     "event": "close",
+     "button": "",
+     "tag": "DIALOG",
+     "pointer": "",
+     "x": null,
+     "y": null,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "stepStill2": "true"
+  },
+  {
+   "action": "source:B5-P52",
+   "source": "B5-P52",
+   "route": "guide",
+   "before": {
+    "text": "选择性必修 3 · 第 52 页",
+    "box": [
+     603.0833129882812,
+     599.13330078125,
+     208.93333435058594,
+     44.383331298828125
+    ],
+    "centerTarget": "source:B5-P52",
+    "connected": true
+   },
+   "priorEvents": [
+    {
+     "t": 3685,
+     "event": "pointerdown",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 3688,
+     "event": "pointerup",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 3690,
+     "event": "click",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "imageSHA": "6df394b3408650dd50648949db61fadca291a2394d9d1bb38923b51fb4a47f92",
+   "caption": "选择性必修 3 · 第 52 页　·　PDF 第 59 页\n复位\n旋转",
+   "pass": true,
+   "events": [
+    {
+     "t": 3924,
+     "event": "pointerdown",
+     "button": "source:B5-P52",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 707,
+     "y": 621,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 3925,
+     "event": "pointerup",
+     "button": "source:B5-P52",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 707,
+     "y": 621,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 3930,
+     "event": "click",
+     "button": "source:B5-P52",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 707,
+     "y": 621,
+     "modal": true,
+     "trusted": true
+    }
+   ],
+   "closeEvents": [
+    {
+     "t": 4326,
+     "event": "pointerdown",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 4328,
+     "event": "pointerup",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 4333,
+     "event": "click",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 4352,
+     "event": "close",
+     "button": "",
+     "tag": "DIALOG",
+     "pointer": "",
+     "x": null,
+     "y": null,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "stepStill2": "true"
+  },
+  {
+   "action": "source:B5-P56",
+   "source": "B5-P56",
+   "route": "guide",
+   "before": {
+    "text": "选择性必修 3 · 第 56 页",
+    "box": [
+     379.6000061035156,
+     649.683349609375,
+     208.93333435058594,
+     44.383331298828125
+    ],
+    "centerTarget": "source:B5-P56",
+    "connected": true
+   },
+   "priorEvents": [
+    {
+     "t": 4490,
+     "event": "pointerdown",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 4491,
+     "event": "pointerup",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 4492,
+     "event": "click",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "imageSHA": "8e7a45bb81c6b88973712326b8c1f089225ecf33887b584f45d30b32b4109477",
+   "caption": "选择性必修 3 · 第 56 页　·　PDF 第 63 页\n复位\n旋转",
+   "pass": true,
+   "events": [
+    {
+     "t": 4728,
+     "event": "pointerdown",
+     "button": "source:B5-P56",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 484,
+     "y": 671,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 4728,
+     "event": "pointerup",
+     "button": "source:B5-P56",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 484,
+     "y": 671,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 4729,
+     "event": "click",
+     "button": "source:B5-P56",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 484,
+     "y": 671,
+     "modal": true,
+     "trusted": true
+    }
+   ],
+   "closeEvents": [
+    {
+     "t": 5171,
+     "event": "pointerdown",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 5172,
+     "event": "pointerup",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 5173,
+     "event": "click",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 5227,
+     "event": "close",
+     "button": "",
+     "tag": "DIALOG",
+     "pointer": "",
+     "x": null,
+     "y": null,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "stepStill2": "true"
+  },
+  {
+   "action": "source:B5-P54",
+   "source": "B5-P54",
+   "route": "guide",
+   "before": {
+    "text": "选择性必修 3 · 第 54 页",
+    "box": [
+     594.7000122070312,
+     649.683349609375,
+     208.93333435058594,
+     44.383331298828125
+    ],
+    "centerTarget": "source:B5-P54",
+    "connected": true
+   },
+   "priorEvents": [
+    {
+     "t": 5379,
+     "event": "pointerdown",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 5381,
+     "event": "pointerup",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 5383,
+     "event": "click",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "imageSHA": "36dea2cc4649c5863babbe842f5eca69ae80d81b68ab148853676f2345d49f84",
+   "caption": "选择性必修 3 · 第 54 页　·　PDF 第 61 页\n复位\n旋转",
+   "pass": true,
+   "events": [
+    {
+     "t": 6052,
+     "event": "pointerdown",
+     "button": "source:B5-P54",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 699,
+     "y": 671,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 6053,
+     "event": "pointerup",
+     "button": "source:B5-P54",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 699,
+     "y": 671,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 6054,
+     "event": "click",
+     "button": "source:B5-P54",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 699,
+     "y": 671,
+     "modal": true,
+     "trusted": true
+    }
+   ],
+   "closeEvents": [
+    {
+     "t": 6494,
+     "event": "pointerdown",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 6494,
+     "event": "pointerup",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 6498,
+     "event": "click",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 6535,
+     "event": "close",
+     "button": "",
+     "tag": "DIALOG",
+     "pointer": "",
+     "x": null,
+     "y": null,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "stepStill2": "true"
+  },
+  {
+   "action": "source:B4-P50",
+   "source": "B4-P50",
+   "route": "guide",
+   "before": {
+    "text": "选择性必修 2 · 第 50 页",
+    "box": [
+     379.6000061035156,
+     700.2333374023438,
+     208.93333435058594,
+     44.383331298828125
+    ],
+    "centerTarget": "source:B4-P50",
+    "connected": true
+   },
+   "priorEvents": [
+    {
+     "t": 6661,
+     "event": "pointerdown",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 6666,
+     "event": "pointerup",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 6667,
+     "event": "click",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "imageSHA": "cf0c9c2646b7f39f0d6ed24b6b64ba6b51349d1fc3c49605ff0aecdcf00fcd28",
+   "caption": "选择性必修 2 · 第 50 页　·　PDF 第 56 页\n复位\n旋转",
+   "pass": true,
+   "events": [
+    {
+     "t": 6936,
+     "event": "pointerdown",
+     "button": "source:B4-P50",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 484,
+     "y": 654,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 6937,
+     "event": "pointerup",
+     "button": "source:B4-P50",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 484,
+     "y": 654,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 6938,
+     "event": "click",
+     "button": "source:B4-P50",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 484,
+     "y": 654,
+     "modal": true,
+     "trusted": true
+    }
+   ],
+   "closeEvents": [
+    {
+     "t": 7501,
+     "event": "pointerdown",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 7501,
+     "event": "pointerup",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 7503,
+     "event": "click",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 7542,
+     "event": "close",
+     "button": "",
+     "tag": "DIALOG",
+     "pointer": "",
+     "x": null,
+     "y": null,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "stepStill2": "true"
+  },
+  {
+   "action": "source:B4-P57",
+   "source": "B4-P57",
+   "route": "guide",
+   "before": {
+    "text": "选择性必修 2 · 第 57 页",
+    "box": [
+     594.7000122070312,
+     700.2333374023438,
+     208.93333435058594,
+     44.383331298828125
+    ],
+    "centerTarget": "source:B4-P57",
+    "connected": true
+   },
+   "priorEvents": [
+    {
+     "t": 8241,
+     "event": "pointerdown",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 8241,
+     "event": "pointerup",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 8242,
+     "event": "click",
+     "button": "visualGuide",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1138,
+     "y": 29,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "imageSHA": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+   "caption": "选择性必修 2 · 第 57 页　·　PDF 第 63 页\n选择性必修 2 · 第 57 页 · 教学提示　四氯化碳有毒，只看教材图。水有永久偶极，但液流偏转不能只用分子取向解释。控制电场和屏蔽条件的实验显示，液滴感应带电也会引起偏转。有关解释见后续对照研究。判断分子极性需结合空间结构。 液滴感应带电的对照实验（2000） ↗ 早期非均匀场解释（1996） ↗\n复位\n旋转",
+   "pass": true,
+   "events": [
+    {
+     "t": 8450,
+     "event": "pointerdown",
+     "button": "source:B4-P57",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 699,
+     "y": 654,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 8450,
+     "event": "pointerup",
+     "button": "source:B4-P57",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 699,
+     "y": 654,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 8451,
+     "event": "click",
+     "button": "source:B4-P57",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 699,
+     "y": 654,
+     "modal": true,
+     "trusted": true
+    }
+   ],
+   "closeEvents": [
+    {
+     "t": 8872,
+     "event": "pointerdown",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 8873,
+     "event": "pointerup",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 8874,
+     "event": "click",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 8898,
+     "event": "close",
+     "button": "",
+     "tag": "DIALOG",
+     "pointer": "",
+     "x": null,
+     "y": null,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "stepStill2": "true"
+  },
+  {
+   "action": "page:4:117",
+   "source": "B5-P117",
+   "route": "side",
+   "before": {
+    "text": "选必三 · 117 页",
+    "box": [
+     1016.683349609375,
+     644.7999877929688,
+     154.63333129882812,
+     44
+    ],
+    "centerTarget": "page:4:117",
+    "connected": true
+   },
+   "priorEvents": [],
+   "imageSHA": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+   "caption": "选择性必修 3 · 第 117 页　·　PDF 第 124 页\n选择性必修 3 · 第 117 页 · 教学提示　图中 X 为卤素原子。取 X 为 Br 是把通式具体化。另见第 55、56 页以 1-溴丙烷为例的对比，不要把乙醇溶剂误作反应产物。\n复位\n旋转",
+   "pass": true,
+   "events": [
+    {
+     "t": 9151,
+     "event": "pointerdown",
+     "button": "page:4:117",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1094,
+     "y": 666,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 9151,
+     "event": "pointerup",
+     "button": "page:4:117",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1094,
+     "y": 666,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 9157,
+     "event": "click",
+     "button": "page:4:117",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1094,
+     "y": 666,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "image": "open-side-B5-P117.jpg",
+   "closeEvents": [
+    {
+     "t": 9676,
+     "event": "pointerdown",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 9676,
+     "event": "pointerup",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 9678,
+     "event": "click",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 9695,
+     "event": "close",
+     "button": "",
+     "tag": "DIALOG",
+     "pointer": "",
+     "x": null,
+     "y": null,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "stepStill2": "true"
+  },
+  {
+   "action": "page:4:52",
+   "source": "B5-P52",
+   "route": "side",
+   "before": {
+    "text": "选必三 · 52 页",
+    "box": [
+     1176.86669921875,
+     644.7999877929688,
+     154.63333129882812,
+     44
+    ],
+    "centerTarget": "page:4:52",
+    "connected": true
+   },
+   "priorEvents": [],
+   "imageSHA": "6df394b3408650dd50648949db61fadca291a2394d9d1bb38923b51fb4a47f92",
+   "caption": "选择性必修 3 · 第 52 页　·　PDF 第 59 页\n复位\n旋转",
+   "pass": true,
+   "events": [
+    {
+     "t": 9886,
+     "event": "pointerdown",
+     "button": "page:4:52",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1254,
+     "y": 666,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 9887,
+     "event": "pointerup",
+     "button": "page:4:52",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1254,
+     "y": 666,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 9890,
+     "event": "click",
+     "button": "page:4:52",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1254,
+     "y": 666,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "image": "open-side-B5-P52.jpg",
+   "closeEvents": [
+    {
+     "t": 10924,
+     "event": "pointerdown",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 10925,
+     "event": "pointerup",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 10927,
+     "event": "click",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 10940,
+     "event": "close",
+     "button": "",
+     "tag": "DIALOG",
+     "pointer": "",
+     "x": null,
+     "y": null,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "stepStill2": "true"
+  },
+  {
+   "action": "page:4:56",
+   "source": "B5-P56",
+   "route": "side",
+   "before": {
+    "text": "选必三 · 56 页",
+    "box": [
+     1016.683349609375,
+     694.3499755859375,
+     154.63333129882812,
+     44
+    ],
+    "centerTarget": "page:4:56",
+    "connected": true
+   },
+   "priorEvents": [],
+   "imageSHA": "8e7a45bb81c6b88973712326b8c1f089225ecf33887b584f45d30b32b4109477",
+   "caption": "选择性必修 3 · 第 56 页　·　PDF 第 63 页\n复位\n旋转",
+   "pass": true,
+   "events": [
+    {
+     "t": 11129,
+     "event": "pointerdown",
+     "button": "page:4:56",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1094,
+     "y": 716,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 11133,
+     "event": "pointerup",
+     "button": "page:4:56",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1094,
+     "y": 716,
+     "modal": false,
+     "trusted": true
+    },
+    {
+     "t": 11137,
+     "event": "click",
+     "button": "page:4:56",
+     "tag": "SPAN",
+     "pointer": "touch",
+     "x": 1094,
+     "y": 716,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "image": "open-side-B5-P56.jpg",
+   "closeEvents": [
+    {
+     "t": 11674,
+     "event": "pointerdown",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 11674,
+     "event": "pointerup",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 11675,
+     "event": "click",
+     "button": "close",
+     "tag": "path",
+     "pointer": "touch",
+     "x": 1295,
+     "y": 50,
+     "modal": true,
+     "trusted": true
+    },
+    {
+     "t": 11696,
+     "event": "close",
+     "button": "",
+     "tag": "DIALOG",
+     "pointer": "",
+     "x": null,
+     "y": null,
+     "modal": false,
+     "trusted": true
+    }
+   ],
+   "stepStill2": "true"
+  }
+ ],
+ "errors": [],
+ "external": [],
+ "browser": "Firefox 153.0",
+ "offline": true,
+ "image": "step2.jpg",
+ "direct": [
+  "page:4:117",
+  "page:4:52",
+  "page:4:56"
+ ],
+ "finish": "2026-12-27T09:28:01.966843+00:00"
+}

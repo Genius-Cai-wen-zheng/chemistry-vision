@@ -1,0 +1,60 @@
+{
+  "fromManifest": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "toManifest": "358f62f4600ac7112d84600e2ff79e7a460c620ccd63d2cf70279f813f80d9fb",
+  "environment": "Linux x86_64, isolated HOME, CLI installers, local MCP stdio, Chromium",
+  "syntheticData": true,
+  "stages": [
+    "baseline",
+    "seed",
+    "upgrade",
+    "control",
+    "inspect_upgrade",
+    "restore",
+    "consistency",
+    "html_pages",
+    "disconnect",
+    "preserve"
+  ],
+  "resourcesPerRelease": 17215,
+  "originalUserFiles": 25,
+  "emptyBankRecreatedGuideOnly": true,
+  "originalSelectionsBeforeUpgrade": 7,
+  "extraDirectPageControlCreatedAfterUpgradeByOldProgram": 1,
+  "affectedSamples": [
+    "demos/balance",
+    "demos/cell",
+    "demos/cell/electrolysis",
+    "demos/ions",
+    "demos/ph",
+    "table"
+  ],
+  "retainedSelections": [
+    null,
+    "B3-P14"
+  ],
+  "tableStepOneRejectedInBothBuilds": true,
+  "oldEngineAndNewEngineDiffer": true,
+  "unchangedDemoAlsoRequiresReview": true,
+  "childVersionsSelected": 6,
+  "originalsRetained": true,
+  "reviewedScreens": 38,
+  "defaultRetrievalChecks": 54,
+  "explicitOptOutChecks": 54,
+  "referenceAdditions": 6,
+  "uniquePages": 16,
+  "offlineExports": 5,
+  "initialGuideImagesOpened": 19,
+  "pairedCellSwitches": 2,
+  "additionalRoutesChecked": 5,
+  "disconnects": 3,
+  "mcpSettingsMatch": true,
+  "mcpRawBytesMatch": false,
+  "largestSampledProfileBytes": 3355455488,
+  "excluded": [
+    "live Kimi clients and online models",
+    "physical classroom hardware",
+    "Windows/macOS",
+    "all other demo state combinations"
+  ],
+  "ok": true
+}

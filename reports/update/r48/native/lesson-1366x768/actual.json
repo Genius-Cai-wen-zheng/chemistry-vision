@@ -1,0 +1,876 @@
+{
+ "start": "2026-12-27T09:46:54.529945+00:00",
+ "system": "Linux x86_64",
+ "playwright": "1.62.0",
+ "script": "b9ac9b3163507a42a3551b4b3ee7b27609a7854f4463af29582e81bdeb6efe28",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "sources": {
+  "ChemistryVision-3D.html": "0b41f6b0cbe01867581647f89ade4c001472ccaeeef785342ac7873be7bea67d",
+  "分子的空间结构与极性.pptx": "f39db4ea7d94888ca3a61f2466e9ef5eebadd4ba72f49c4ad5648da997f91c41",
+  "006_苯 · C6H6.glb": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+ },
+ "method": "offline file",
+ "viewport": [
+  1366,
+  768
+ ],
+ "expected": {
+  "slides": 12,
+  "rows": [
+   {
+    "number": 1,
+    "slide": "ppt/slides/slide1.xml",
+    "relation": "rId2",
+    "object": "ppt/media/chemview1.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "id": "lab/mol/H2O"
+   },
+   {
+    "number": 4,
+    "slide": "ppt/slides/slide4.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview4.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "id": "lab/mol/CH4"
+   },
+   {
+    "number": 5,
+    "slide": "ppt/slides/slide5.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview6.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "id": "lab/mol/CH4"
+   },
+   {
+    "number": 5,
+    "slide": "ppt/slides/slide5.xml",
+    "relation": "rId5",
+    "object": "ppt/media/chemview8.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "id": "lab/mol/NH3"
+   },
+   {
+    "number": 6,
+    "slide": "ppt/slides/slide6.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview10.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "id": "lab/mol/NH3"
+   },
+   {
+    "number": 6,
+    "slide": "ppt/slides/slide6.xml",
+    "relation": "rId5",
+    "object": "ppt/media/chemview12.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "id": "lab/mol/H2O"
+   },
+   {
+    "number": 11,
+    "slide": "ppt/slides/slide11.xml",
+    "relation": "rId4",
+    "object": "ppt/media/chemview21.glb",
+    "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+    "id": "lab/mol/CCl4"
+   }
+  ],
+  "glb": {
+   "id": "lab/mol/C6H6",
+   "sha256": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+  }
+ },
+ "external": [],
+ "errors": [],
+ "cases": [
+  {
+   "id": "classroom-home",
+   "steps": "解压后以文件形式打开首页，点三维模型库。",
+   "expected": "打开包内原始三维网页，默认显示甲烷。",
+   "actual": {
+    "link": "三维/ChemistryVision-3D.html",
+    "actual": "三维/ChemistryVision-3D.html",
+    "visual": "lab/mol/CH4",
+    "offline": true
+   },
+   "severity": "P0",
+   "conclusion": "通过",
+   "image": "classroom-home.jpg"
+  },
+  {
+   "id": "packaged-deck",
+   "steps": "按随堂包使用说明进入保存与取材 → 核对 PPTX 或 GLB，原样选择课件文件。",
+   "expected": "保留中文文件名，列出 12 页、7 个匹配，提示讲解与放映仍需另查。",
+   "actual": {
+    "file": "分子的空间结构与极性.pptx",
+    "summary": "12 页　·　7 个三维对象　·　7 个匹配",
+    "scope": "只核对页面中直接嵌入的对象。原件一致仅说明文件相同，仍需核对讲解和放映。"
+   },
+   "severity": "P0",
+   "conclusion": "通过",
+   "image": "packaged-deck.jpg"
+  },
+  {
+   "id": "ppt-fit",
+   "steps": "首次打开，不滚动。核对画布、开文件、关闭、视图切换、四向旋转、加减、复位按钮。",
+   "expected": "画布与核心按钮在屏内可点，弹窗没有横向溢出。",
+   "actual": {
+    "dialog": [
+     181.4166717529297,
+     15.366668701171875,
+     1003.1666259765625,
+     737.2666625976562
+    ],
+    "bodyWidth": 1366,
+    "pageWidth": 1366,
+    "scrollH": 0,
+    "scrollW": 0,
+    "stage": [
+     479.6499938964844,
+     197.98333740234375,
+     685.6333618164062,
+     340.29998779296875
+    ],
+    "buttons": [
+     {
+      "key": "close",
+      "label": "关闭",
+      "box": [
+       1120.13330078125,
+       22.76666259765625,
+       44.383331298828125,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshReport",
+      "label": "保存核对记录",
+      "box": [
+       819.5499877929688,
+       81.71665954589844,
+       151.25,
+       44.38334655761719
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshPick",
+      "label": "打开 PPTX 或 GLB",
+      "box": [
+       980.066650390625,
+       81.71665954589844,
+       185.2166748046875,
+       44.38334655761719
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:0",
+      "label": "第 1 页\n水 · H₂O",
+      "box": [
+       200.71665954589844,
+       139.43333435058594,
+       260.41668701171875,
+       52.06666564941406
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:1",
+      "label": "第 4 页\n甲烷 · CH₄",
+      "box": [
+       200.71665954589844,
+       195.0500030517578,
+       260.41668701171875,
+       52.06666564941406
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:2",
+      "label": "第 5 页\n甲烷 · CH₄",
+      "box": [
+       200.71665954589844,
+       250.6666717529297,
+       260.41668701171875,
+       52.06666564941406
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:3",
+      "label": "第 5 页\n氨 · NH₃",
+      "box": [
+       200.71665954589844,
+       306.2833251953125,
+       260.41668701171875,
+       52.06666564941406
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:4",
+      "label": "第 6 页\n氨 · NH₃",
+      "box": [
+       200.71665954589844,
+       361.8999938964844,
+       260.41668701171875,
+       52.06666564941406
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:5",
+      "label": "第 6 页\n水 · H₂O",
+      "box": [
+       200.71665954589844,
+       417.51666259765625,
+       260.41668701171875,
+       52.06666564941406
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshRow:6",
+      "label": "第 11 页\n四氯化碳 · CCl₄",
+      "box": [
+       200.71665954589844,
+       473.1333312988281,
+       260.41668701171875,
+       52.06666564941406
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:solid",
+      "label": "实体",
+      "box": [
+       988.5833129882812,
+       143.43333435058594,
+       85.35000610351562,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:grid",
+      "label": "网格",
+      "box": [
+       1075.933349609375,
+       143.43333435058594,
+       85.35000610351562,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:left",
+      "label": "向左旋转",
+      "box": [
+       479.6499938964844,
+       544.4500122070312,
+       46,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:right",
+      "label": "向右旋转",
+      "box": [
+       529.6500244140625,
+       544.4500122070312,
+       46,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:up",
+      "label": "向上旋转",
+      "box": [
+       579.6500244140625,
+       544.4500122070312,
+       46,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:down",
+      "label": "向下旋转",
+      "box": [
+       629.6500244140625,
+       544.4500122070312,
+       46,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:near",
+      "label": "放大",
+      "box": [
+       974.9500122070312,
+       544.4500122070312,
+       46,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:far",
+      "label": "缩小",
+      "box": [
+       1024.949951171875,
+       544.4500122070312,
+       46,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshView:home",
+      "label": "复位",
+      "box": [
+       1074.949951171875,
+       544.4500122070312,
+       90.33334350585938,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "meshStudy",
+      "label": "打开模型",
+      "box": [
+       1054.1666259765625,
+       645.3499755859375,
+       111.11666870117188,
+       44.383331298828125
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     },
+     {
+      "key": "summary",
+      "label": "查看 SHA-256",
+      "box": [
+       479.6499938964844,
+       692.2000122070312,
+       685.6333618164062,
+       45
+      ],
+      "hit": true,
+      "inside": true,
+      "overrun": 0
+     }
+    ],
+    "small": [],
+    "hidden": [],
+    "overflow": []
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "ppt-fit.jpg"
+  },
+  {
+   "id": "ppt-size",
+   "steps": "量取可见按钮、切换条与摘要的 CSS 边界。",
+   "expected": "建议交互目标至少 44 × 44 CSS px，文字无水平溢出。",
+   "actual": {
+    "small": [],
+    "overflow": []
+   },
+   "severity": "P2",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-1",
+   "steps": "点按列表中第 1 个对象的实际中心坐标。",
+   "expected": "显示课件第 1 页 lab/mol/H2O，活动项正确，网格可见。",
+   "actual": {
+    "id": "lab/mol/H2O",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1070,
+     530
+    ],
+    "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 12215,
+    "pixelHash": 2244481733,
+    "title": "水 · H₂O\n第 1 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "target": [
+     331,
+     165
+    ],
+    "active": "true",
+    "ref": {
+     "number": 1,
+     "slide": "ppt/slides/slide1.xml",
+     "relation": "rId2",
+     "object": "ppt/media/chemview1.glb",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "id": "lab/mol/H2O"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-2",
+   "steps": "点按列表中第 2 个对象的实际中心坐标。",
+   "expected": "显示课件第 4 页 lab/mol/CH4，活动项正确，网格可见。",
+   "actual": {
+    "id": "lab/mol/CH4",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1070,
+     530
+    ],
+    "control": "甲烷 · CH4 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 12830,
+    "pixelHash": 2460700920,
+    "title": "甲烷 · CH₄\n第 4 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "target": [
+     331,
+     221
+    ],
+    "active": "true",
+    "ref": {
+     "number": 4,
+     "slide": "ppt/slides/slide4.xml",
+     "relation": "rId3",
+     "object": "ppt/media/chemview4.glb",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "id": "lab/mol/CH4"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-3",
+   "steps": "点按列表中第 3 个对象的实际中心坐标。",
+   "expected": "显示课件第 5 页 lab/mol/CH4，活动项正确，网格可见。",
+   "actual": {
+    "id": "lab/mol/CH4",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1070,
+     530
+    ],
+    "control": "甲烷 · CH4 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 12830,
+    "pixelHash": 2460700920,
+    "title": "甲烷 · CH₄\n第 5 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "target": [
+     331,
+     277
+    ],
+    "active": "true",
+    "ref": {
+     "number": 5,
+     "slide": "ppt/slides/slide5.xml",
+     "relation": "rId3",
+     "object": "ppt/media/chemview6.glb",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "id": "lab/mol/CH4"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-4",
+   "steps": "点按列表中第 4 个对象的实际中心坐标。",
+   "expected": "显示课件第 5 页 lab/mol/NH3，活动项正确，网格可见。",
+   "actual": {
+    "id": "lab/mol/NH3",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1070,
+     530
+    ],
+    "control": "氨 · NH3 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 10472,
+    "pixelHash": 649095352,
+    "title": "氨 · NH₃\n第 5 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "target": [
+     331,
+     332
+    ],
+    "active": "true",
+    "ref": {
+     "number": 5,
+     "slide": "ppt/slides/slide5.xml",
+     "relation": "rId5",
+     "object": "ppt/media/chemview8.glb",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "id": "lab/mol/NH3"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过",
+   "image": "slide-4.jpg"
+  },
+  {
+   "id": "slide-5",
+   "steps": "点按列表中第 5 个对象的实际中心坐标。",
+   "expected": "显示课件第 6 页 lab/mol/NH3，活动项正确，网格可见。",
+   "actual": {
+    "id": "lab/mol/NH3",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1070,
+     530
+    ],
+    "control": "氨 · NH3 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 10472,
+    "pixelHash": 649095352,
+    "title": "氨 · NH₃\n第 6 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "target": [
+     331,
+     388
+    ],
+    "active": "true",
+    "ref": {
+     "number": 6,
+     "slide": "ppt/slides/slide6.xml",
+     "relation": "rId3",
+     "object": "ppt/media/chemview10.glb",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "id": "lab/mol/NH3"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-6",
+   "steps": "点按列表中第 6 个对象的实际中心坐标。",
+   "expected": "显示课件第 6 页 lab/mol/H2O，活动项正确，网格可见。",
+   "actual": {
+    "id": "lab/mol/H2O",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1070,
+     530
+    ],
+    "control": "水 · H2O 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 12215,
+    "pixelHash": 2244481733,
+    "title": "水 · H₂O\n第 6 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "target": [
+     331,
+     444
+    ],
+    "active": "true",
+    "ref": {
+     "number": 6,
+     "slide": "ppt/slides/slide6.xml",
+     "relation": "rId5",
+     "object": "ppt/media/chemview12.glb",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "id": "lab/mol/H2O"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "slide-7",
+   "steps": "点按列表中第 7 个对象的实际中心坐标。",
+   "expected": "显示课件第 11 页 lab/mol/CCl4，活动项正确，网格可见。",
+   "actual": {
+    "id": "lab/mol/CCl4",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1070,
+     530
+    ],
+    "control": "四氯化碳 · CCl4 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 10899,
+    "pixelHash": 764080322,
+    "title": "四氯化碳 · CCl₄\n第 11 页 · 与库内 GLB 原件一致\n实体\n网格",
+    "target": [
+     331,
+     499
+    ],
+    "active": "true",
+    "ref": {
+     "number": 11,
+     "slide": "ppt/slides/slide11.xml",
+     "relation": "rId4",
+     "object": "ppt/media/chemview21.glb",
+     "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+     "id": "lab/mol/CCl4"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过",
+   "image": "slide-7.jpg"
+  },
+  {
+   "id": "ppt-report",
+   "steps": "在窗口内向下滚动找到保存核对记录，触屏点按，读取下载文件。",
+   "expected": "有记录可下载，页序、文件和匹配结果与原始对象逐个一致。",
+   "actual": {
+    "button": {
+     "x": 819.5499877929688,
+     "y": 81.71666717529297,
+     "width": 151.25,
+     "height": 44.383338928222656
+    },
+    "file": "ppt-record.json",
+    "ids": [
+     "lab/mol/H2O",
+     "lab/mol/CH4",
+     "lab/mol/CH4",
+     "lab/mol/NH3",
+     "lab/mol/NH3",
+     "lab/mol/H2O",
+     "lab/mol/CCl4"
+    ],
+    "digestList": [
+     "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d"
+    ],
+    "expected": [
+     "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d"
+    ],
+    "kind": "pptx",
+    "matching": 7
+   },
+   "severity": "P2",
+   "conclusion": "通过"
+  },
+  {
+   "id": "teaching-caveat",
+   "steps": "实物表面与网格来回切换，阅读下方说明。",
+   "expected": "保留四氯化碳，网格呈现曲面分片。说明化学键与杆段数不同，晶体连线可表示近邻或晶胞边界。",
+   "actual": {
+    "current": "lab/mol/CCl4",
+    "solid": 2358408756,
+    "grid": 764080322,
+    "tip": "网格线表示曲面的分片。一个化学键可用多段杆表示。晶体中的连线可表示近邻或晶胞边界。\n打开模型"
+   },
+   "severity": "P0",
+   "conclusion": "通过",
+   "image": "teaching-caveat.jpg"
+  },
+  {
+   "id": "teach",
+   "steps": "点打开模型，回到三维主页面，阅读四氯化碳讲解与来源。",
+   "expected": "显示正四面体、分子非极性、键偶极矩合为零，关联第 57 页。",
+   "actual": {
+    "current": "lab/mol/CCl4",
+    "text": "四氯化碳\nCCl₄\n透视\n球棍\n比例\n棍状\nCl 氯\nC 碳\n单指旋转　双指缩放\n自动旋转\n微调\n元素符号\n测量\n对比\n复位\n分子库 414\n全部\n乙醇\n甲烷\n水\n氨\n二氧化碳\n苯\n乙烯\n乙炔\n三氟化硼\n四氯化碳\n五氯化磷\n六氟化硫\n乙烷\n丙烷\n环己烷\n苯酚\n甲醇\n二甲醚\n甲醛\n乙醛\n丙酮\n甲酸\n乙酸\n乙酸乙酯\n氯甲烷\n氯乙烷\n氢气\n氮气\n氧气\n氯气\n氯化氢\n氟化氢\n硫化氢\n过氧化氢\n一氧化碳\n二硫化碳\n二氧化硫\n三氧化硫\n臭氧\n一氧化氮\n二氧化氮\n一氧化氯自由基\n四氧化二氮\n氟气\n溴分子\n碘分子\n次氯酸\n硝酸\n硫酸\n正丁烷\n异丁烷\n正戊烷\n异戊烷\n新戊烷\n丙烯\n1-丁烯\n顺-2-丁烯\n反-2-丁烯\n1,3-丁二烯\n异戊二烯\n环己烯\n甲苯\n乙苯\n邻二甲苯\n间二甲苯\n对二甲苯\n苯乙烯\n萘\n氯乙烯\n溴乙烷\n1-溴丙烷\n二氯甲烷\n三氯甲烷\n1,2-二溴乙烷"
+   },
+   "severity": "P0",
+   "conclusion": "通过",
+   "image": "teach.jpg"
+  },
+  {
+   "id": "back-to-grid",
+   "steps": "讲解页再次点保存与取材 → 查看网格。",
+   "expected": "保持本次选择的四氯化碳，恢复 100% 比例。",
+   "actual": {
+    "id": "lab/mol/CCl4",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1505,
+     530
+    ],
+    "control": "四氯化碳 · CCl4 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 10910,
+    "pixelHash": 1555250940
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "back-to-grid.jpg"
+  },
+  {
+   "id": "original-name",
+   "steps": "在同一窗口选择包内苯 GLB。",
+   "expected": "支持含下划线、间隔点及中文的原文件名，显示苯。",
+   "actual": {
+    "id": "lab/mol/C6H6",
+    "pose": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "zoom": 1,
+    "mesh": "grid",
+    "busy": "false",
+    "dimensions": [
+     1505,
+     530
+    ],
+    "control": "苯 · C6H6 真实网格，可拖动旋转或使用下方按钮",
+    "touch": "none",
+    "scale": "100%",
+    "paintedSamples": 11335,
+    "pixelHash": 207117086,
+    "title": "006_苯 · C6H6.glb"
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "original-name.jpg"
+  },
+  {
+   "id": "return-home",
+   "steps": "关闭核对页与三维标签，切回首页。",
+   "expected": "原始入口仍可点击。",
+   "actual": {
+    "visible": true
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  }
+ ],
+ "browser": "firefox 153.0",
+ "lessonScript": "9de8c1fd57bcabae30273c8d56a4b939960ff4815feaaab0e36ed537c0563566",
+ "homeSHA": "6463e35492c235594d17f0b59eccd248b66036a7426d035c218677e27ce21e06",
+ "offline": true,
+ "counts": {
+  "通过": 17
+ },
+ "finished": "2026-12-27T09:47:45.539740+00:00"
+}

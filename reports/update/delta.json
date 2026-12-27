@@ -1,0 +1,281 @@
+{
+  "before": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "after": "cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189",
+  "files": {
+    "app.css": [
+      "c70f20677c0d9eeb0dfe9fe2b6e478b7d4e17151353bf1669a2b4164b5576b96",
+      "e2f77838a63a6e8d92abca5ac55753a544be85ab98c1ea1852db9966a927d418"
+    ],
+    "app.js": [
+      "b2385fbaca0dc04bba49ac896dcfcf8e027bb6a0eb3bab24e3404a5a66493b39",
+      "f7d64d12756145ea4543f1f52b63a47034bda0f8b70b24596cc37440979ae123"
+    ],
+    "data/chemistry.sqlite": [
+      "0487709b76bc91e9959a62254f912b79ef7b6b559ef2a72f93513a48e397b689",
+      "10a7368a1786c2f18d49f0eaf0a6245e703c44bf17f2daffe3fe1c9331409f98"
+    ],
+    "data/library.json": [
+      "8738f3f2003778febe9cfbba7b457ba2b8ebe8b1e1e4b704768cb41f3cc42552",
+      "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b"
+    ],
+    "data/stage.html": [
+      "904069e94a7dfb8941618f6761c72bbee3aec9c1dc48ad0989bdaa4c61ab2118",
+      "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c"
+    ],
+    "examples/polarity.html": [
+      "788a2c8c622043db4ba2d5d452bc7c13ad00babaf86c1a39d39a0f39054b6b4d",
+      "324a85b77cd9de96c8cedd3e8ad43f7f944c5a6e9b25ee249423950d02035204"
+    ],
+    "examples/powerpoint.zip": [
+      "f541c33bef7dae0b9079da7ccd411dfc125647514f1ed0acbe1a91e061696216",
+      "dce8ef6e55280217a368de7768a7a5963e6389f5530ef85f6785039317e04a8c"
+    ],
+    "guides/个人资料.md": [
+      "60a7024dbf2dbe2ca5537f8f97b3b3a0a9c31a26c9ad37c679cfd20f41b44e07",
+      "c13488b6ef70128d7c0e85bc5dff3fad6e3134c9404846a7c7705e060d16180d"
+    ],
+    "guides/使用指南.md": [
+      "bee4dd0c646475303e363bcd303ebb2720885dbf0a54ab8ece07add6603af5bd",
+      "8d489338c3837c9f07c094a824e3798ac97613b096d62665edcdd89edebe2ddb"
+    ],
+    "skill/references/extension.md": [
+      "5e31a97746d3bfc2d8ccd25c80a41e75dfd28359c4b9813956e181b7114c4674",
+      "e45008348e34bdda6b527b955ba059bd51c1c674bdc1b359fbeacfc9af83d5b3"
+    ],
+    "skill/references/pptx.md": [
+      "fe4664b2372e6a5072374adaca1ff087abf0092615b0529f9a2d1e24498b67da",
+      "c62cb6cdb454b3745995c944262049eae7289844a9545466b59bde99c66b5b75"
+    ]
+  },
+  "volumes": {
+    "payload/examples-01.zip": [
+      "d3d5764c10b2d1e79b5c316fb0fecd40e8fc650b21f95deccc2594a42aa172fe",
+      "fdd8b35e0ac8073050578ea1cbb807ead7319b7ca0b4032496a972e1676b8e31"
+    ],
+    "payload/guides-01.zip": [
+      "5c99d960a1f12fec5c57a4cb0de03d68d6835d07a1f6dc93254b3a5a49c256b4",
+      "91d6de851aa09051405a3f95c53f63b4ba6a0a8edf70588510396cbc15e70190"
+    ],
+    "payload/skill-01.zip": [
+      "1996e50fe5b627122398ab80f05b81f7963df9fa3e9988e45a759a5b89f7f6b9",
+      "6451ca54bf01fc164747c326351382d1b96cb255803bb5b545a7c8612ebd28f3"
+    ],
+    "payload/viewer-01.zip": [
+      "c102e1b051f30f52d1bf31458e382d054bc7a19e47d5554ee4bdc3e0f59114d3",
+      "b1820b6caf420c7bc8d4cf7950a67053cb1e07083edd4bf406d7bcd9cec1be2b"
+    ],
+    "payload/viewer-02.zip": [
+      "3a7cf9f44d20b5ee1535bfd3a416cabe0bbe83b10c64cdf881f4d927d84e612e",
+      "aa3d67a5ab3d3cf8c1d1bd4322de3b11d40aa1b43bb7191bd8c1f2f09a5a1664"
+    ]
+  },
+  "sqlite": {
+    "angles": {
+      "identicalRows": 10540
+    },
+    "annotations": {
+      "identicalRows": 35
+    },
+    "atoms": {
+      "identicalRows": 6500
+    },
+    "bonds": {
+      "identicalRows": 6282
+    },
+    "books": {
+      "identicalRows": 5
+    },
+    "cells": {
+      "identicalRows": 1127
+    },
+    "chapters": {
+      "identicalRows": 15
+    },
+    "figures": {
+      "identicalRows": 4874
+    },
+    "fulltext": {
+      "identicalRows": 10621
+    },
+    "fulltext_config": {
+      "identicalRows": 1
+    },
+    "fulltext_content": {
+      "identicalRows": 10621
+    },
+    "fulltext_data": {
+      "identicalRows": 2040
+    },
+    "fulltext_docsize": {
+      "identicalRows": 10621
+    },
+    "fulltext_idx": {
+      "identicalRows": 2021
+    },
+    "lesson_steps": {
+      "identicalRows": 195
+    },
+    "lesson_visuals": {
+      "identicalRows": 272
+    },
+    "lessons": {
+      "identicalRows": 65
+    },
+    "metadata": {
+      "library_sha256": [
+        "8738f3f2003778febe9cfbba7b457ba2b8ebe8b1e1e4b704768cb41f3cc42552",
+        "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b"
+      ]
+    },
+    "models": {
+      "identicalRows": 445
+    },
+    "pages": {
+      "identicalRows": 778
+    },
+    "path_steps": {
+      "identicalRows": 101
+    },
+    "paths": {
+      "identicalRows": 28
+    },
+    "reaction_species": {
+      "identicalRows": 727
+    },
+    "reactions": {
+      "identicalRows": 200
+    },
+    "related_models": {
+      "identicalRows": 1529
+    },
+    "relations": {
+      "identicalRows": 138
+    },
+    "states": {
+      "identicalRows": 3535
+    },
+    "table_data": {
+      "identicalRows": 56
+    },
+    "topic_visuals": {
+      "identicalRows": 2359
+    },
+    "topics": {
+      "identicalRows": 753
+    },
+    "visual_lessons": {
+      "identicalRows": 1873
+    },
+    "visual_parts": {
+      "identicalRows": 416
+    },
+    "visual_sources": {
+      "before": 2827,
+      "after": 2833,
+      "added": [
+        [
+          "demos/balance",
+          "B3-P85",
+          0
+        ],
+        [
+          "demos/cell",
+          "B3-P25",
+          0
+        ],
+        [
+          "demos/cell/electrolysis",
+          "B3-P25",
+          0
+        ],
+        [
+          "demos/ions",
+          "B1-P58",
+          0
+        ],
+        [
+          "demos/ions",
+          "B3-P120",
+          0
+        ],
+        [
+          "table",
+          "B2-P14",
+          0
+        ]
+      ]
+    },
+    "visuals": {
+      "identicalRows": 1369
+    },
+    "vocabulary": {
+      "identicalRows": 496
+    }
+  },
+  "totalFiles": 17215,
+  "totalVolumes": 49,
+  "binariesIdentical": 6,
+  "assets": 1369,
+  "movedReferences": 0,
+  "supplementalPages": {
+    "demos/ions": {
+      "primary": "B1-P61",
+      "primaryPDF": 67,
+      "added": [
+        "B1-P58",
+        "B3-P120"
+      ],
+      "addedPDF": [
+        64,
+        126
+      ]
+    },
+    "demos/cell": {
+      "primary": "B3-P14",
+      "primaryPDF": 20,
+      "added": [
+        "B3-P25"
+      ],
+      "addedPDF": [
+        31
+      ]
+    },
+    "demos/cell/electrolysis": {
+      "primary": "B3-P24",
+      "primaryPDF": 30,
+      "added": [
+        "B3-P25"
+      ],
+      "addedPDF": [
+        31
+      ]
+    },
+    "demos/balance": {
+      "primary": "B3-P84",
+      "primaryPDF": 90,
+      "added": [
+        "B3-P85"
+      ],
+      "addedPDF": [
+        91
+      ]
+    },
+    "table": {
+      "primary": "B4-P16",
+      "primaryPDF": 22,
+      "added": [
+        "B2-P14"
+      ],
+      "addedPDF": [
+        21
+      ]
+    }
+  },
+  "offlineShell": [
+    "904069e94a7dfb8941618f6761c72bbee3aec9c1dc48ad0989bdaa4c61ab2118",
+    "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c"
+  ],
+  "models": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "glbUnchanged": 438,
+  "moviesUnchanged": 663
+}

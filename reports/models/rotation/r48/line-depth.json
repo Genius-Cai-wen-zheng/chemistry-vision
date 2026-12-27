@@ -1,0 +1,2615 @@
+{
+ "summary": {
+  "probes": 74,
+  "overlaps": 2,
+  "rejectedSubsamples": 1,
+  "maxAbsoluteError": 0.625,
+  "simpleAlphaWithinOne": 73,
+  "orderedAlphaWithinOne": 74,
+  "reversedAlphaWithinOne": 72
+ },
+ "details": [
+  {
+   "id": "lab/solid/BaTiO3",
+   "turn": 1,
+   "sample": 322,
+   "pixel": [
+    403,
+    84
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "7": [
+     -0.03485805735218242,
+     null,
+     -0.027332866653581422,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "turn": 1,
+   "sample": 380,
+   "pixel": [
+    271,
+    102
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "10": [
+     -0.3417541545090665,
+     null,
+     -0.33422896381046563,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "turn": 1,
+   "sample": 840,
+   "pixel": [
+    403,
+    214
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "1": [
+     null,
+     0.3342289638104654,
+     null,
+     0.3417541545090663
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "turn": 1,
+   "sample": 898,
+   "pixel": [
+    271,
+    232
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "4": [
+     null,
+     0.027332866653581617,
+     null,
+     0.0348580573521825
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/C",
+   "turn": 0,
+   "sample": 416,
+   "pixel": [
+    263,
+    111
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "10": [
+     null,
+     null,
+     0.5172768973447344,
+     0.51879086775658
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/C",
+   "turn": 0,
+   "sample": 417,
+   "pixel": [
+    271,
+    111
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "10": [
+     0.5437454240918167,
+     0.5452320893088665,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/C",
+   "turn": 0,
+   "sample": 746,
+   "pixel": [
+    238,
+    195
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "5": [
+     0.11404334061255161,
+     null,
+     0.11572363118429596,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/C",
+   "turn": 0,
+   "sample": 973,
+   "pixel": [
+    279,
+    251
+   ],
+   "observed": 45,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "4": [
+     null,
+     null,
+     null,
+     0.08718819635340358
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 44.625,
+   "orderedAlpha": 44.625,
+   "reversedAlpha": 44.625
+  },
+  {
+   "id": "lab/solid/C",
+   "turn": 1,
+   "sample": 585,
+   "pixel": [
+    436,
+    149
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "8": [
+     null,
+     0.34088079360528933,
+     null,
+     0.34349716896125715
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/C",
+   "turn": 1,
+   "sample": 755,
+   "pixel": [
+    312,
+    195
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "3": [
+     null,
+     null,
+     -0.6718982745048767,
+     -0.672251592507568
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/C",
+   "turn": 1,
+   "sample": 844,
+   "pixel": [
+    436,
+    214
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "9": [
+     null,
+     null,
+     0.09438192185778549,
+     0.09409130026405466
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/C",
+   "turn": 1,
+   "sample": 940,
+   "pixel": [
+    312,
+    242
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "4": [
+     null,
+     -0.27164624733972786,
+     null,
+     -0.2767053538883739
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/C",
+   "turn": 1,
+   "sample": 986,
+   "pixel": [
+    387,
+    251
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "9": [
+     0.12666347581835646,
+     0.12637843843690622,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "turn": 0,
+   "sample": 433,
+   "pixel": [
+    403,
+    111
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "8": [
+     null,
+     -0.27927803555673414,
+     null,
+     -0.27846422659496195
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "turn": 1,
+   "sample": 396,
+   "pixel": [
+    403,
+    102
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "12": [
+     0.04489455192049352,
+     null,
+     0.040481457733681836,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "turn": 1,
+   "sample": 457,
+   "pixel": [
+    296,
+    121
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "6": [
+     null,
+     0.6140674155118586,
+     null,
+     0.6097672952898789
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "turn": 1,
+   "sample": 644,
+   "pixel": [
+    312,
+    167
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "1": [
+     null,
+     null,
+     -0.6602265199641861,
+     -0.6624692511931709
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 0,
+   "sample": 286,
+   "pixel": [
+    411,
+    74
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "7": [
+     null,
+     null,
+     -0.01800032906770177,
+     -0.016365330589668048
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 0,
+   "sample": 306,
+   "pixel": [
+    271,
+    84
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "6": [
+     -0.02569884071234263,
+     -0.030642760522786805,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 0,
+   "sample": 341,
+   "pixel": [
+    254,
+    93
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "6": [
+     null,
+     null,
+     0.13638771385867043,
+     0.13188502924534262
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 0,
+   "sample": 459,
+   "pixel": [
+    312,
+    121
+   ],
+   "observed": 109,
+   "opaque": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "z": {
+    "2": [
+     -0.6040387280418527,
+     null,
+     -0.6021188019585617,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 108.375,
+   "orderedAlpha": 108.375,
+   "reversedAlpha": 108.375
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 0,
+   "sample": 695,
+   "pixel": [
+    428,
+    177
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "8": [
+     -0.2976546715373569,
+     null,
+     -0.29585821942706225,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 0,
+   "sample": 732,
+   "pixel": [
+    428,
+    186
+   ],
+   "observed": 109,
+   "opaque": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "8": [
+     -0.33034307508972427,
+     null,
+     -0.3285157832464689,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 108.375,
+   "orderedAlpha": 108.375,
+   "reversedAlpha": 108.375
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 0,
+   "sample": 825,
+   "pixel": [
+    279,
+    214
+   ],
+   "observed": 128,
+   "opaque": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "z": {},
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 127.5,
+   "orderedAlpha": 127.5,
+   "reversedAlpha": 127.5
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 1,
+   "sample": 198,
+   "pixel": [
+    296,
+    56
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "12": [
+     null,
+     null,
+     0.31461384778891466,
+     0.31395513505350436
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 1,
+   "sample": 379,
+   "pixel": [
+    263,
+    102
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "10": [
+     null,
+     -0.18699792344999278,
+     null,
+     -0.18093626159335452
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 1,
+   "sample": 380,
+   "pixel": [
+    271,
+    102
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "11": [
+     0.49220688802726587,
+     null,
+     0.490777817631844,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 1,
+   "sample": 473,
+   "pixel": [
+    428,
+    121
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "8": [
+     0.32728877185207716,
+     null,
+     0.3257494887604606,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 1,
+   "sample": 659,
+   "pixel": [
+    436,
+    167
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "8": [
+     0.45603689762416577,
+     null,
+     0.45461906081840153,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "turn": 1,
+   "sample": 860,
+   "pixel": [
+    263,
+    223
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "5": [
+     -0.21469476614333205,
+     null,
+     -0.2162719957914585,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "turn": 0,
+   "sample": 460,
+   "pixel": [
+    320,
+    121
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "10": [
+     null,
+     null,
+     0.6872843858388422,
+     0.6887456796565643
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "turn": 0,
+   "sample": 461,
+   "pixel": [
+    329,
+    121
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "10": [
+     0.7159505938349024,
+     0.7173841620133921,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "turn": 1,
+   "sample": 273,
+   "pixel": [
+    304,
+    74
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "10": [
+     null,
+     null,
+     0.5210185679382384,
+     0.5205349359845624
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "turn": 1,
+   "sample": 565,
+   "pixel": [
+    271,
+    149
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "5": [
+     null,
+     0.5726187439790276,
+     null,
+     0.5724713788366844
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Cu",
+   "turn": 0,
+   "sample": 243,
+   "pixel": [
+    362,
+    65
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "7": [
+     -0.1964910441075073,
+     -0.19485510122060584,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Cu",
+   "turn": 0,
+   "sample": 306,
+   "pixel": [
+    271,
+    84
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "6": [
+     null,
+     null,
+     -0.027037273550196528,
+     -0.031973102223234406
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Cu",
+   "turn": 0,
+   "sample": 914,
+   "pixel": [
+    403,
+    232
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "9": [
+     0.031973102223234406,
+     0.02703727355019661,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Cu",
+   "turn": 0,
+   "sample": 977,
+   "pixel": [
+    312,
+    251
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "4": [
+     null,
+     null,
+     0.19485510122060584,
+     0.19649104410750726
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Cu",
+   "turn": 1,
+   "sample": 279,
+   "pixel": [
+    354,
+    74
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "12": [
+     0.397377827994422,
+     0.3966179045063719,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Cu",
+   "turn": 1,
+   "sample": 434,
+   "pixel": [
+    411,
+    111
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "8": [
+     null,
+     0.3704931573124087,
+     null,
+     0.3700322987167029
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Cu",
+   "turn": 1,
+   "sample": 786,
+   "pixel": [
+    263,
+    205
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "5": [
+     -0.37003229871670296,
+     null,
+     -0.3704931573124087,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Cu",
+   "turn": 1,
+   "sample": 941,
+   "pixel": [
+    320,
+    242
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "3": [
+     null,
+     null,
+     -0.3966179045063719,
+     -0.397377827994422
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Fe",
+   "turn": 0,
+   "sample": 279,
+   "pixel": [
+    354,
+    74
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "7": [
+     -0.21827428257338433,
+     -0.2163554375398853,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Fe",
+   "turn": 0,
+   "sample": 422,
+   "pixel": [
+    312,
+    111
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "2": [
+     -0.559114089468197,
+     null,
+     -0.557139881749372,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Fe",
+   "turn": 0,
+   "sample": 725,
+   "pixel": [
+    370,
+    186
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "11": [
+     0.6634117896126819,
+     null,
+     0.664899530775279,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Fe",
+   "turn": 0,
+   "sample": 799,
+   "pixel": [
+    370,
+    205
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "11": [
+     null,
+     0.6079332888637641,
+     null,
+     0.60947539194522
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Fe",
+   "turn": 1,
+   "sample": 281,
+   "pixel": [
+    370,
+    74
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "7": [
+     0.39256510849515447,
+     null,
+     0.3888441854283382,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Fe",
+   "turn": 1,
+   "sample": 307,
+   "pixel": [
+    279,
+    84
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "6": [
+     -0.03012966494580871,
+     -0.030445851272909774,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Fe",
+   "turn": 1,
+   "sample": 561,
+   "pixel": [
+    238,
+    149
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "10": [
+     null,
+     0.23534039544661844,
+     null,
+     0.23041599610133678
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Fe",
+   "turn": 1,
+   "sample": 806,
+   "pixel": [
+    428,
+    205
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "9": [
+     null,
+     null,
+     0.005903651588901493,
+     0.005591125657057994
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/I2-crystal",
+   "turn": 1,
+   "sample": 381,
+   "pixel": [
+    279,
+    102
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "10": [
+     null,
+     null,
+     0.43915904795482397,
+     0.44111084633901887
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/I2-crystal",
+   "turn": 1,
+   "sample": 382,
+   "pixel": [
+    287,
+    102
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "10": [
+     0.4736486985081646,
+     0.4756004968923594,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/I2-crystal",
+   "turn": 1,
+   "sample": 838,
+   "pixel": [
+    387,
+    214
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "1": [
+     null,
+     null,
+     -0.4756004968923594,
+     -0.4736486985081646
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/I2-crystal",
+   "turn": 1,
+   "sample": 839,
+   "pixel": [
+    395,
+    214
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "1": [
+     -0.44111084633901876,
+     -0.4391590479548241,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Mg",
+   "turn": 0,
+   "sample": 277,
+   "pixel": [
+    337,
+    74
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "6": [
+     null,
+     null,
+     -0.5181317288028309,
+     -0.5203350875356161
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Mg",
+   "turn": 0,
+   "sample": 344,
+   "pixel": [
+    279,
+    93
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "6": [
+     -0.2756799226233886,
+     -0.2778832813561737,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Mg",
+   "turn": 0,
+   "sample": 876,
+   "pixel": [
+    395,
+    223
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "9": [
+     null,
+     null,
+     0.2778832813561737,
+     0.2756799226233886
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Mg",
+   "turn": 0,
+   "sample": 943,
+   "pixel": [
+    337,
+    242
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "9": [
+     0.5203350875356161,
+     0.518131728802831,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Mg",
+   "turn": 1,
+   "sample": 242,
+   "pixel": [
+    354,
+    65
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "6": [
+     -0.10062362671392709,
+     -0.09725046874383775,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Mg",
+   "turn": 1,
+   "sample": 276,
+   "pixel": [
+    329,
+    74
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "6": [
+     null,
+     null,
+     -0.26303119201812347,
+     -0.2596580340480342
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Mg",
+   "turn": 1,
+   "sample": 944,
+   "pixel": [
+    345,
+    242
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "9": [
+     0.25965803404803417,
+     0.2630311920181234,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Mg",
+   "turn": 1,
+   "sample": 978,
+   "pixel": [
+    320,
+    251
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "9": [
+     null,
+     null,
+     0.09725046874383775,
+     0.10062362671392702
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Si",
+   "turn": 1,
+   "sample": 690,
+   "pixel": [
+    387,
+    177
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "3": [
+     -0.5791185577749158,
+     -0.5776342744467589,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Si",
+   "turn": 1,
+   "sample": 766,
+   "pixel": [
+    403,
+    195
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "8": [
+     null,
+     0.5590085622960634,
+     null,
+     0.5605106059768619
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Si",
+   "turn": 1,
+   "sample": 859,
+   "pixel": [
+    254,
+    223
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "11": [
+     null,
+     0.21917708046191642,
+     null,
+     0.22082777847808188
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/Si",
+   "turn": 1,
+   "sample": 1019,
+   "pixel": [
+    354,
+    260
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "9": [
+     0.2398096955293063,
+     0.24100919633832252,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/SiC",
+   "turn": 0,
+   "sample": 315,
+   "pixel": [
+    345,
+    84
+   ],
+   "observed": 128,
+   "opaque": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "z": {
+    "7": [
+     -0.4259255040418548,
+     null,
+     null,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 127.5,
+   "orderedAlpha": 127.5,
+   "reversedAlpha": 127.5
+  },
+  {
+   "id": "lab/solid/SiC",
+   "turn": 0,
+   "sample": 340,
+   "pixel": [
+    246,
+    93
+   ],
+   "observed": 103,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "6": [
+     null,
+     null,
+     null,
+     0.12374666894739228
+    ],
+    "10": [
+     null,
+     null,
+     0.3599678479178938,
+     0.36170801508265793
+    ]
+   },
+   "overlap": true,
+   "layers": [
+    0,
+    0,
+    1,
+    2
+   ],
+   "skipped": [],
+   "simpleAlpha": 102.6375,
+   "orderedAlpha": 102.6375,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/SiC",
+   "turn": 0,
+   "sample": 412,
+   "pixel": [
+    229,
+    111
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "5": [
+     null,
+     0.28150061031192486,
+     null,
+     0.28200812365569705
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/SiC",
+   "turn": 0,
+   "sample": 652,
+   "pixel": [
+    378,
+    167
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "11": [
+     0.6674807186545144,
+     null,
+     0.6679285489549218,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/SiC",
+   "turn": 0,
+   "sample": 695,
+   "pixel": [
+    428,
+    177
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "8": [
+     -0.25749484109596166,
+     null,
+     -0.25690192637544174,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/SiC",
+   "turn": 1,
+   "sample": 363,
+   "pixel": [
+    436,
+    93
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "11": [
+     0.18143144457385008,
+     null,
+     0.18111019222033597,
+     null
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  },
+  {
+   "id": "lab/solid/SiC",
+   "turn": 1,
+   "sample": 383,
+   "pixel": [
+    296,
+    102
+   ],
+   "observed": 134,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "5": [
+     null,
+     0.6450394637871693,
+     null,
+     0.6447665624986523
+    ],
+    "7": [
+     null,
+     null,
+     -0.4480846649302195,
+     -0.4499466105969905
+    ]
+   },
+   "overlap": true,
+   "layers": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "skipped": [
+    {
+     "line": 7,
+     "sample": 3,
+     "stored": 0.6447665624986523,
+     "rejected": -0.4499466105969905
+    }
+   ],
+   "simpleAlpha": 147.2625,
+   "orderedAlpha": 133.875,
+   "reversedAlpha": 147.2625
+  },
+  {
+   "id": "lab/solid/SiC",
+   "turn": 1,
+   "sample": 912,
+   "pixel": [
+    387,
+    232
+   ],
+   "observed": 89,
+   "opaque": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "z": {
+    "4": [
+     null,
+     null,
+     0.46094133163862816,
+     0.45926249315734546
+    ]
+   },
+   "overlap": false,
+   "layers": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "skipped": [],
+   "simpleAlpha": 89.25,
+   "orderedAlpha": 89.25,
+   "reversedAlpha": 89.25
+  }
+ ]
+}

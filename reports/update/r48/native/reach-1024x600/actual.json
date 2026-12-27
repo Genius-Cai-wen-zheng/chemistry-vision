@@ -1,0 +1,328 @@
+{
+ "start": "2026-12-27T09:39:24.501381+00:00",
+ "system": "Linux x86_64",
+ "playwright": "1.62.0",
+ "script": "b9ac9b3163507a42a3551b4b3ee7b27609a7854f4463af29582e81bdeb6efe28",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "sources": {
+  "ChemistryVision-3D.html": "0b41f6b0cbe01867581647f89ade4c001472ccaeeef785342ac7873be7bea67d",
+  "Polarity-3D.pptx": "f39db4ea7d94888ca3a61f2466e9ef5eebadd4ba72f49c4ad5648da997f91c41",
+  "bc0558825d3f9f2c31.glb": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+ },
+ "method": "local HTTP, external requests blocked",
+ "viewport": [
+  1024,
+  600
+ ],
+ "expected": {
+  "slides": 12,
+  "rows": [
+   {
+    "number": 1,
+    "slide": "ppt/slides/slide1.xml",
+    "relation": "rId2",
+    "object": "ppt/media/chemview1.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "id": "lab/mol/H2O"
+   },
+   {
+    "number": 4,
+    "slide": "ppt/slides/slide4.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview4.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "id": "lab/mol/CH4"
+   },
+   {
+    "number": 5,
+    "slide": "ppt/slides/slide5.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview6.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "id": "lab/mol/CH4"
+   },
+   {
+    "number": 5,
+    "slide": "ppt/slides/slide5.xml",
+    "relation": "rId5",
+    "object": "ppt/media/chemview8.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "id": "lab/mol/NH3"
+   },
+   {
+    "number": 6,
+    "slide": "ppt/slides/slide6.xml",
+    "relation": "rId3",
+    "object": "ppt/media/chemview10.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "id": "lab/mol/NH3"
+   },
+   {
+    "number": 6,
+    "slide": "ppt/slides/slide6.xml",
+    "relation": "rId5",
+    "object": "ppt/media/chemview12.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "id": "lab/mol/H2O"
+   },
+   {
+    "number": 11,
+    "slide": "ppt/slides/slide11.xml",
+    "relation": "rId4",
+    "object": "ppt/media/chemview21.glb",
+    "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+    "id": "lab/mol/CCl4"
+   }
+  ],
+  "glb": {
+   "id": "lab/mol/C6H6",
+   "sha256": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e"
+  }
+ },
+ "external": [],
+ "errors": [],
+ "cases": [
+  {
+   "id": "initial-list",
+   "steps": "调出课件七个模型，观察列表可读性。",
+   "expected": "名称与化学式同一行时最佳，最多两行，避免逐字换行。",
+   "actual": {
+    "count": 7,
+    "box": [
+     37.25,
+     121.9375,
+     256.359375,
+     423.78125
+    ],
+    "scroll": [
+     0,
+     0
+    ],
+    "more": [
+     0,
+     0
+    ],
+    "center": [
+     165.4296875,
+     429.234375
+    ],
+    "hit": true,
+    "labels": [
+     {
+      "text": "第 1 页\n水 · H₂O",
+      "lines": 2,
+      "centerY": [
+       134.171875,
+       152.703125
+      ],
+      "w": 256.359375,
+      "h": 45.15625
+     },
+     {
+      "text": "第 4 页\n甲烷 · CH₄",
+      "lines": 2,
+      "centerY": [
+       181.625,
+       200.15625
+      ],
+      "w": 256.359375,
+      "h": 45.15625
+     },
+     {
+      "text": "第 5 页\n甲烷 · CH₄",
+      "lines": 2,
+      "centerY": [
+       229.078125,
+       247.609375
+      ],
+      "w": 256.359375,
+      "h": 45.15625
+     },
+     {
+      "text": "第 5 页\n氨 · NH₃",
+      "lines": 2,
+      "centerY": [
+       276.53125,
+       295.0625
+      ],
+      "w": 256.359375,
+      "h": 45.15625
+     },
+     {
+      "text": "第 6 页\n氨 · NH₃",
+      "lines": 2,
+      "centerY": [
+       323.984375,
+       342.515625
+      ],
+      "w": 256.359375,
+      "h": 45.15625
+     },
+     {
+      "text": "第 6 页\n水 · H₂O",
+      "lines": 2,
+      "centerY": [
+       371.4375,
+       389.96875
+      ],
+      "w": 256.359375,
+      "h": 45.15625
+     },
+     {
+      "text": "第 11 页\n四氯化碳 · CCl₄",
+      "lines": 2,
+      "centerY": [
+       418.890625,
+       437.421875
+      ],
+      "w": 256.359375,
+      "h": 45.15625
+     }
+    ]
+   },
+   "severity": "P2",
+   "conclusion": "通过",
+   "image": "initial-list.jpg"
+  },
+  {
+   "id": "last-item",
+   "steps": "若未显示最后一项，在列表由下往上或从右往左逐次手指滑动，末项中心可见时按真实坐标点按。",
+   "expected": "第 11 页对应四氯化碳可选择，页面图像与对象均更新。",
+   "actual": {
+    "count": 0,
+    "positions": [
+     {
+      "count": 7,
+      "box": [
+       37.25,
+       121.9375,
+       256.359375,
+       423.78125
+      ],
+      "scroll": [
+       0,
+       0
+      ],
+      "more": [
+       0,
+       0
+      ],
+      "center": [
+       165.4296875,
+       429.234375
+      ],
+      "hit": true,
+      "labels": [
+       {
+        "text": "第 1 页\n水 · H₂O",
+        "lines": 2,
+        "centerY": [
+         134.171875,
+         152.703125
+        ],
+        "w": 256.359375,
+        "h": 45.15625
+       },
+       {
+        "text": "第 4 页\n甲烷 · CH₄",
+        "lines": 2,
+        "centerY": [
+         181.625,
+         200.15625
+        ],
+        "w": 256.359375,
+        "h": 45.15625
+       },
+       {
+        "text": "第 5 页\n甲烷 · CH₄",
+        "lines": 2,
+        "centerY": [
+         229.078125,
+         247.609375
+        ],
+        "w": 256.359375,
+        "h": 45.15625
+       },
+       {
+        "text": "第 5 页\n氨 · NH₃",
+        "lines": 2,
+        "centerY": [
+         276.53125,
+         295.0625
+        ],
+        "w": 256.359375,
+        "h": 45.15625
+       },
+       {
+        "text": "第 6 页\n氨 · NH₃",
+        "lines": 2,
+        "centerY": [
+         323.984375,
+         342.515625
+        ],
+        "w": 256.359375,
+        "h": 45.15625
+       },
+       {
+        "text": "第 6 页\n水 · H₂O",
+        "lines": 2,
+        "centerY": [
+         371.4375,
+         389.96875
+        ],
+        "w": 256.359375,
+        "h": 45.15625
+       },
+       {
+        "text": "第 11 页\n四氯化碳 · CCl₄",
+        "lines": 2,
+        "centerY": [
+         418.890625,
+         437.421875
+        ],
+        "w": 256.359375,
+        "h": 45.15625
+       }
+      ]
+     }
+    ],
+    "selected": {
+     "id": "lab/mol/CCl4",
+     "pose": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "zoom": 1,
+     "mesh": "grid",
+     "busy": "false",
+     "dimensions": [
+      1053,
+      363
+     ],
+     "control": "四氯化碳 · CCl4 真实网格，可拖动旋转或使用下方按钮",
+     "touch": "none",
+     "scale": "100%",
+     "paintedSamples": 5118,
+     "pixelHash": 3540825135
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过",
+   "image": "last-item.jpg"
+  }
+ ],
+ "browser": "chromium 156.0.8078.79",
+ "reachScript": "c37f1cd16c58312c22902868fbaf89a7eef18f3ca1bd760f46b83e2fcd9fc3e0",
+ "gestureScript": "6df9704041b82c3073f4ec47f6a05b88d2e361c7d2a7f6aa4b4bc3aea2c8f271",
+ "offline": false,
+ "counts": {
+  "通过": 2
+ },
+ "finished": "2026-12-27T09:39:36.246449+00:00"
+}

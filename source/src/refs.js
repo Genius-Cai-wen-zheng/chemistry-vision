@@ -61,5 +61,5 @@ export function placeImage(panel,url,crop,rotate=0){
  panel.ondblclick=e=>at(e.clientX,e.clientY,zoom>1?1/zoom:2.2)
  pic.onload=display;pic.src=url
  const ro=new ResizeObserver(display);ro.observe(panel)
- return {destroy(){ro.disconnect();pic.remove()},reset(){panX=panY=0;zoom=1;display()},zoom:enlarge,rotate(){turn=(turn+1)%4;panX=panY=0;display()}}
+ return {destroy(){ro.disconnect();pic.remove()},reset(){pts.clear();turn=rotate;panX=panY=0;zoom=1;display()},zoom:enlarge,rotate(){turn=(turn+1)%4;panX=panY=0;display()}}
 }

@@ -1,0 +1,598 @@
+{
+ "software": {
+  "testedFrames": 36,
+  "models": 5,
+  "probes": 12,
+  "clear": 12,
+  "exceptions": [],
+  "evidence": [
+   {
+    "id": "lab/mol/CH3CH2OH",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       514,
+       216
+      ],
+      "front": 3,
+      "rear": 2,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       200,
+       55,
+       56,
+       255
+      ],
+      "contrast": 144,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/halogenR",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       450,
+       243
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       54,
+       130,
+       67,
+       255
+      ],
+      "contrast": 76,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/lacticS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       512,
+       167
+      ],
+      "front": 2,
+      "rear": 12,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       185,
+       50,
+       51,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/CO2-dry",
+    "step": 0,
+    "probes": [
+     {
+      "xy": [
+       577,
+       124
+      ],
+      "front": 41,
+      "rear": 37,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       132,
+       33,
+       34,
+       255
+      ],
+      "contrast": 98,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/CO2-dry",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       452,
+       175
+      ],
+      "front": 21,
+      "rear": 19,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       192,
+       52,
+       53,
+       255
+      ],
+      "contrast": 139,
+      "clear": true
+     },
+     {
+      "xy": [
+       518,
+       289
+      ],
+      "front": 24,
+      "rear": 22,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       207,
+       57,
+       59,
+       255
+      ],
+      "contrast": 148,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/NaCl",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       391,
+       329
+      ],
+      "front": 3,
+      "rear": 2,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 110,
+      "materialRear": -18,
+      "rgba": [
+       67,
+       162,
+       103,
+       255
+      ],
+      "contrast": 95,
+      "clear": true
+     },
+     {
+      "xy": [
+       390,
+       236
+      ],
+      "front": 5,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 110,
+      "materialRear": -18,
+      "rgba": [
+       42,
+       107,
+       67,
+       255
+      ],
+      "contrast": 65,
+      "clear": true
+     },
+     {
+      "xy": [
+       398,
+       210
+      ],
+      "front": 6,
+      "rear": 5,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       94,
+       81,
+       179,
+       255
+      ],
+      "contrast": 98,
+      "clear": true
+     },
+     {
+      "xy": [
+       396,
+       128
+      ],
+      "front": 8,
+      "rear": 7,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       75,
+       63,
+       144,
+       255
+      ],
+      "contrast": 81,
+      "clear": true
+     },
+     {
+      "xy": [
+       404,
+       111
+      ],
+      "front": 9,
+      "rear": 8,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 110,
+      "materialRear": -18,
+      "rgba": [
+       40,
+       104,
+       65,
+       255
+      ],
+      "contrast": 64,
+      "clear": true
+     },
+     {
+      "xy": [
+       507,
+       333
+      ],
+      "front": 12,
+      "rear": 11,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       106,
+       91,
+       199,
+       255
+      ],
+      "contrast": 108,
+      "clear": true
+     }
+    ]
+   }
+  ]
+ },
+ "gpu": {
+  "testedFrames": 36,
+  "models": 5,
+  "probes": 11,
+  "clear": 11,
+  "exceptions": [],
+  "evidence": [
+   {
+    "id": "lab/mol/CH3CH2OH",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       354,
+       149
+      ],
+      "front": 3,
+      "rear": 2,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       191,
+       55,
+       56,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/halogenR",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       310,
+       167
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       54,
+       132,
+       69,
+       255
+      ],
+      "contrast": 78,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/lacticS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       353,
+       115
+      ],
+      "front": 2,
+      "rear": 12,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       177,
+       48,
+       50,
+       255
+      ],
+      "contrast": 127,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/CO2-dry",
+    "step": 0,
+    "probes": [
+     {
+      "xy": [
+       400,
+       86
+      ],
+      "front": 41,
+      "rear": 37,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       119,
+       30,
+       33,
+       255
+      ],
+      "contrast": 86,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/CO2-dry",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       311,
+       122
+      ],
+      "front": 21,
+      "rear": 19,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       165,
+       44,
+       46,
+       255
+      ],
+      "contrast": 119,
+      "clear": true
+     },
+     {
+      "xy": [
+       357,
+       199
+      ],
+      "front": 24,
+      "rear": 22,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       198,
+       58,
+       60,
+       255
+      ],
+      "contrast": 138,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/NaCl",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       269,
+       226
+      ],
+      "front": 3,
+      "rear": 2,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 110,
+      "materialRear": -18,
+      "rgba": [
+       78,
+       164,
+       112,
+       255
+      ],
+      "contrast": 86,
+      "clear": true
+     },
+     {
+      "xy": [
+       274,
+       145
+      ],
+      "front": 6,
+      "rear": 5,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       91,
+       79,
+       174,
+       255
+      ],
+      "contrast": 95,
+      "clear": true
+     },
+     {
+      "xy": [
+       273,
+       88
+      ],
+      "front": 8,
+      "rear": 7,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       72,
+       63,
+       145,
+       255
+      ],
+      "contrast": 82,
+      "clear": true
+     },
+     {
+      "xy": [
+       278,
+       76
+      ],
+      "front": 9,
+      "rear": 8,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 110,
+      "materialRear": -18,
+      "rgba": [
+       36,
+       99,
+       65,
+       255
+      ],
+      "contrast": 63,
+      "clear": true
+     },
+     {
+      "xy": [
+       350,
+       229
+      ],
+      "front": 12,
+      "rear": 11,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       108,
+       97,
+       194,
+       255
+      ],
+      "contrast": 97,
+      "clear": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "source": "463ad63e5c6fec2f324e4e914928f0cf72f3976112b4dcf35e4c8b914f238328",
+ "inputs": {
+  "tools/replay_spin.py": "c6c8d981d0c0eb7b3766ed7199f364b1873145c3113ffbeda559433a9a666f5b",
+  "tools/spins.py": "c3e011b8b24b548c16196d967aa92a10492dd07f95e6dae539a43e2d2e9cc81c",
+  "tools/rayspin.cpp": "65a9c246e8d2aeafc4dc749e0630e674e143af78424ee930f10fbfc32aa25ea2",
+  "tools/raystream.js": "9697092247f2eb81269cde3057b9da020d61bafbbfc3c13b31adf0825be3b8cc",
+  "src/render3d.js": "84a0ff2a900e018f1d88aba597430dcfaa41bf3b869a17e57ea1dc0e5af198ad",
+  "src/solid.js": "4e6fb8667ec4c1f75c73a6a09950a272c757f0e597973360ba369c9bc5b5647c",
+  "src/models.json": "0ad5c2df90f83aa1f94b4e6a02ab80683cf6067f503757539c7b1eb06c55a4fd",
+  "package-lock.json": "0c166e960569f94ddb1725f97890a59501556cfa567f86d8ed6485ebdef81073"
+ },
+ "platform": "x86_64",
+ "versions": {
+  "python": "Python 3.12.14",
+  "g++": "g++ (Debian 14.2.0-19) 14.2.0",
+  "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "node": "v24.22.3"
+ },
+ "assets": [
+  {
+   "id": "lab/mol/HCHO",
+   "original": "0778fad8d163db1e30e0c54090bc1a87f9aca07472937f9359a93d9e7b461a99",
+   "rebuilt": "0778fad8d163db1e30e0c54090bc1a87f9aca07472937f9359a93d9e7b461a99",
+   "equal": true
+  },
+  {
+   "id": "lab/mol/H2",
+   "original": "c1504db9fae430a5ca2696f25ed66a25a6928827018664842632764fae5fbf61",
+   "rebuilt": "c1504db9fae430a5ca2696f25ed66a25a6928827018664842632764fae5fbf61",
+   "equal": true
+  },
+  {
+   "id": "lab/mol/HCl",
+   "original": "99061aa11ae8875167a090c8b599cdec602267caffe3c7191273c97908e0d1e2",
+   "rebuilt": "99061aa11ae8875167a090c8b599cdec602267caffe3c7191273c97908e0d1e2",
+   "equal": true
+  },
+  {
+   "id": "lab/mol/HF",
+   "original": "1fb18424a514db4ba89140613d77b86bf57656c50c3ba91c67eb4a7511aafa80",
+   "rebuilt": "1fb18424a514db4ba89140613d77b86bf57656c50c3ba91c67eb4a7511aafa80",
+   "equal": true
+  },
+  {
+   "id": "lab/mol/HBr",
+   "original": "a839ee9f92d10170dc347b62eb4a467cb74d8db4a2ac81ef12d5133e2e332490",
+   "rebuilt": "a839ee9f92d10170dc347b62eb4a467cb74d8db4a2ac81ef12d5133e2e332490",
+   "equal": true
+  },
+  {
+   "id": "lab/mol/HI",
+   "original": "4768a0ce7954480276293974a459c81d9092bed15eb6a3006a12bad1cfa0bb5c",
+   "rebuilt": "4768a0ce7954480276293974a459c81d9092bed15eb6a3006a12bad1cfa0bb5c",
+   "equal": true
+  },
+  {
+   "id": "lab/mol/HCN",
+   "original": "09ad71fe688c5c8b22778424ca08a17c5991d5025ae7e78b556d5bc21fc0967c",
+   "rebuilt": "09ad71fe688c5c8b22778424ca08a17c5991d5025ae7e78b556d5bc21fc0967c",
+   "equal": true
+  }
+ ],
+ "identical": 7
+}

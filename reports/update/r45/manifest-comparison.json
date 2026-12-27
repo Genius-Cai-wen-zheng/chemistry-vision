@@ -1,0 +1,219 @@
+{
+ "started": "2026-12-27T08:44:20.700545+00:00",
+ "script": "ea81fe8e4407b1240a0a2d81c903e4f19a0ed2b4746eb5a43ceda6027a957506",
+ "original": {
+  "distribution": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "packagedLinux": "f00447116dbb198306bdc84c9c01eb51d46bdc6ad18e07ebdc913e131a6628e6",
+  "testedHost": "cccdc329ebb7f3abadd9ff8faa817991bb8ddb332561b98faf528267315af6f3",
+  "build": "fb37c21bd6369d8c",
+  "archives": {
+   "payload/viewer-01.zip": {
+    "sha256": "c102e1b051f30f52d1bf31458e382d054bc7a19e47d5554ee4bdc3e0f59114d3",
+    "memberCount": 4
+   },
+   "payload/viewer-02.zip": {
+    "sha256": "3a7cf9f44d20b5ee1535bfd3a416cabe0bbe83b10c64cdf881f4d927d84e612e",
+    "memberCount": 7
+   },
+   "payload/media-json-01.zip": {
+    "sha256": "970caf136fccf8c512a77917673010e640369b13178fff168c785679ae665afa",
+    "memberCount": 698
+   },
+   "payload/pages-1-01.zip": {
+    "sha256": "b62c49f333f795f6983ba4fc24f21b9739b1580cd766e7cb33eea441d95840bd",
+    "memberCount": 153
+   },
+   "payload/pages-3-01.zip": {
+    "sha256": "ed1ba0741ecdc3103cb82c0a420133a94366c2d1f17b0875dee061fb0e1da4df",
+    "memberCount": 162
+   }
+  },
+  "sampled": {
+   "app.css": "c70f20677c0d9eeb0dfe9fe2b6e478b7d4e17151353bf1669a2b4164b5576b96",
+   "app.js": "b2385fbaca0dc04bba49ac896dcfcf8e027bb6a0eb3bab24e3404a5a66493b39",
+   "data/chemistry.sqlite": "0487709b76bc91e9959a62254f912b79ef7b6b559ef2a72f93513a48e397b689",
+   "data/library.json": "8738f3f2003778febe9cfbba7b457ba2b8ebe8b1e1e4b704768cb41f3cc42552",
+   "data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+   "data/stage.html": "904069e94a7dfb8941618f6761c72bbee3aec9c1dc48ad0989bdaa4c61ab2118",
+   "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+   "data/media/c9173fb83788a532a4.steps.json": "a35d2bffe8ba781279628f8561afc2b358631f4bb869ead7473016d0ebcdc2ac",
+   "data/media/ecc3e15cc394543855.steps.json": "cb94cef01858bf3fd277614ea2e046473ba0bcedeffc2147356a27947c04653c",
+   "data/media/ef9c09c7a5f33c95c9.steps.json": "2e41b982016780bd2f0bfd16fadbb58b5a5316de78ef62bafb54fea272827414"
+  },
+  "pages": {
+   "pages/1/64.js": {
+    "wrapperSHA": "c0aeb705b251d95a5e43bd2b5cd284d5560c28ed1eca05a4a188620e2172b12d",
+    "decodedWebpSHA": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+    "pdf": 64,
+    "paper": 58
+   },
+   "pages/1/67.js": {
+    "wrapperSHA": "10b57ed598d974eef0f0d3be95660e9bf3e5be8dd0ea6f9fa3aab5910aef20a1",
+    "decodedWebpSHA": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "pdf": 67,
+    "paper": 61
+   },
+   "pages/3/20.js": {
+    "wrapperSHA": "308c2de1a8de7130032ef76ff2bfcca469240bc396c71f265f681927a0abe9ba",
+    "decodedWebpSHA": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "pdf": 20,
+    "paper": 14
+   },
+   "pages/3/30.js": {
+    "wrapperSHA": "4f72d9201af7d0ab84b92c4d81ad51cc27f7da6a93a7bb3d88bc119d2f53c6ba",
+    "decodedWebpSHA": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "pdf": 30,
+    "paper": 24
+   },
+   "pages/3/31.js": {
+    "wrapperSHA": "307c54604d68b8ea021c6a608a359918ab52e8e5d2302043e0f58084b32cc83d",
+    "decodedWebpSHA": "9f16cd8b38004d2fe95426a2cf9eff7d70eaa55ae311e44c9203db94124a9b02",
+    "pdf": 31,
+    "paper": 25
+   }
+  },
+  "counts": {
+   "files": 17215,
+   "payload": 49,
+   "binaries": 6
+  }
+ },
+ "candidate": {
+  "distribution": "df934a09d14b40f64604d77e9913c5d0da6258a94c3233122be15480d64c3676",
+  "packagedLinux": "f00447116dbb198306bdc84c9c01eb51d46bdc6ad18e07ebdc913e131a6628e6",
+  "testedHost": "cccdc329ebb7f3abadd9ff8faa817991bb8ddb332561b98faf528267315af6f3",
+  "build": "d628440b6f6aef3d",
+  "archives": {
+   "payload/viewer-01.zip": {
+    "sha256": "95f60a3554fc0e5769c96cc90f2f62fdf7d9294805e413bada060f24bf65a81a",
+    "memberCount": 4
+   },
+   "payload/viewer-02.zip": {
+    "sha256": "a7c17a2ec5139441354bff28bd4eaae78fb264c578e0fc3660a000fe95b3adf1",
+    "memberCount": 7
+   },
+   "payload/media-json-01.zip": {
+    "sha256": "970caf136fccf8c512a77917673010e640369b13178fff168c785679ae665afa",
+    "memberCount": 698
+   },
+   "payload/pages-1-01.zip": {
+    "sha256": "b62c49f333f795f6983ba4fc24f21b9739b1580cd766e7cb33eea441d95840bd",
+    "memberCount": 153
+   },
+   "payload/pages-3-01.zip": {
+    "sha256": "ed1ba0741ecdc3103cb82c0a420133a94366c2d1f17b0875dee061fb0e1da4df",
+    "memberCount": 162
+   }
+  },
+  "sampled": {
+   "app.css": "c70f20677c0d9eeb0dfe9fe2b6e478b7d4e17151353bf1669a2b4164b5576b96",
+   "app.js": "df4ee8faecffd5af669251e7e299437c47ee13800da85b55d376f6e076ae6641",
+   "data/chemistry.sqlite": "c017c1e8a93d9d557bdfbfb09fad2109d02835f268bdcdab5795c9a17b9e7089",
+   "data/library.json": "479d92e6a3bdd3059fb0469a493e0285d962752adc0a25ad6a117943c7e1f579",
+   "data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+   "data/stage.html": "904069e94a7dfb8941618f6761c72bbee3aec9c1dc48ad0989bdaa4c61ab2118",
+   "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+   "data/media/c9173fb83788a532a4.steps.json": "a35d2bffe8ba781279628f8561afc2b358631f4bb869ead7473016d0ebcdc2ac",
+   "data/media/ecc3e15cc394543855.steps.json": "cb94cef01858bf3fd277614ea2e046473ba0bcedeffc2147356a27947c04653c",
+   "data/media/ef9c09c7a5f33c95c9.steps.json": "2e41b982016780bd2f0bfd16fadbb58b5a5316de78ef62bafb54fea272827414"
+  },
+  "pages": {
+   "pages/1/64.js": {
+    "wrapperSHA": "c0aeb705b251d95a5e43bd2b5cd284d5560c28ed1eca05a4a188620e2172b12d",
+    "decodedWebpSHA": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+    "pdf": 64,
+    "paper": 58
+   },
+   "pages/1/67.js": {
+    "wrapperSHA": "10b57ed598d974eef0f0d3be95660e9bf3e5be8dd0ea6f9fa3aab5910aef20a1",
+    "decodedWebpSHA": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "pdf": 67,
+    "paper": 61
+   },
+   "pages/3/20.js": {
+    "wrapperSHA": "308c2de1a8de7130032ef76ff2bfcca469240bc396c71f265f681927a0abe9ba",
+    "decodedWebpSHA": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+    "pdf": 20,
+    "paper": 14
+   },
+   "pages/3/30.js": {
+    "wrapperSHA": "4f72d9201af7d0ab84b92c4d81ad51cc27f7da6a93a7bb3d88bc119d2f53c6ba",
+    "decodedWebpSHA": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+    "pdf": 30,
+    "paper": 24
+   },
+   "pages/3/31.js": {
+    "wrapperSHA": "307c54604d68b8ea021c6a608a359918ab52e8e5d2302043e0f58084b32cc83d",
+    "decodedWebpSHA": "9f16cd8b38004d2fe95426a2cf9eff7d70eaa55ae311e44c9203db94124a9b02",
+    "pdf": 31,
+    "paper": 25
+   }
+  },
+  "counts": {
+   "files": 17215,
+   "payload": 49,
+   "binaries": 6
+  }
+ },
+ "difference": {
+  "files": {
+   "app.js": {
+    "before": "b2385fbaca0dc04bba49ac896dcfcf8e027bb6a0eb3bab24e3404a5a66493b39",
+    "after": "df4ee8faecffd5af669251e7e299437c47ee13800da85b55d376f6e076ae6641"
+   },
+   "data/chemistry.sqlite": {
+    "before": "0487709b76bc91e9959a62254f912b79ef7b6b559ef2a72f93513a48e397b689",
+    "after": "c017c1e8a93d9d557bdfbfb09fad2109d02835f268bdcdab5795c9a17b9e7089"
+   },
+   "data/library.json": {
+    "before": "8738f3f2003778febe9cfbba7b457ba2b8ebe8b1e1e4b704768cb41f3cc42552",
+    "after": "479d92e6a3bdd3059fb0469a493e0285d962752adc0a25ad6a117943c7e1f579"
+   }
+  },
+  "payload": {
+   "payload/viewer-01.zip": {
+    "before": "c102e1b051f30f52d1bf31458e382d054bc7a19e47d5554ee4bdc3e0f59114d3",
+    "after": "95f60a3554fc0e5769c96cc90f2f62fdf7d9294805e413bada060f24bf65a81a"
+   },
+   "payload/viewer-02.zip": {
+    "before": "3a7cf9f44d20b5ee1535bfd3a416cabe0bbe83b10c64cdf881f4d927d84e612e",
+    "after": "a7c17a2ec5139441354bff28bd4eaae78fb264c578e0fc3660a000fe95b3adf1"
+   }
+  },
+  "binaries": {}
+ },
+ "otherTopKeys": [],
+ "libraryChanges": {
+  "demos/cell": {
+   "additional": {
+    "before": [
+     "B3-P24"
+    ],
+    "after": [
+     "B3-P24",
+     "B3-P25"
+    ]
+   }
+  },
+  "demos/cell/electrolysis": {
+   "additional": {
+    "before": [
+     "B3-P14"
+    ],
+    "after": [
+     "B3-P14",
+     "B3-P25"
+    ]
+   }
+  },
+  "demos/ions": {
+   "additional": {
+    "before": [],
+    "after": [
+     "B1-P58"
+    ]
+   }
+  }
+ },
+ "finished": "2026-12-27T08:44:22.134591+00:00"
+}

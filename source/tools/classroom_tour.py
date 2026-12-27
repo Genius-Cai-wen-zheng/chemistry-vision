@@ -214,15 +214,16 @@ def record(quick=False, gpu=False):
                 scene=json.loads(Path('work/build/scene-version.json').read_text()))
             (folder/'trace.json').write_text(json.dumps(trace,ensure_ascii=False,indent=1)+'\n')
 
-def encode():
+def encode(folder=folder, product=product):
     trace=json.loads((folder/'trace.json').read_text())
     raw=folder/trace['raw']
     assert not trace['quick'] and not trace['errors'] and sha(raw)==trace['videoSHA']
     start=float(next((v.split('=',1)[1] for v in sys.argv if v.startswith('--start=')),0))
     assert 0<=start<=trace['events'][0][0] and abs(start*25-round(start*25))<1e-6
     cues=trace['chapters'][:]
-    pivot=next(t for t,kind,value in trace['events'] if kind=='pivot')
-    cues.append([pivot, '生成物','继续播放，观察这条轨迹中 HCl 与 H 逐渐分离'])
+    if trace.get('topic','classroom')=='classroom':
+        pivot=next(t for t,kind,value in trace['events'] if kind=='pivot')
+        cues.append([pivot, '生成物','继续播放，观察这条轨迹中 HCl 与 H 逐渐分离'])
     cues.sort()
     trace['omittedStartupSeconds']=start
     trace['playbackChapters']=[[round(max(t-start,0),3),title,line] for t,title,line in cues]

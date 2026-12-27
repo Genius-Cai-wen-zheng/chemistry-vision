@@ -1,0 +1,253 @@
+{
+  "before": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "after": "cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189",
+  "normalShellInstall": true,
+  "workspaceReused": true,
+  "userFilesPreserved": {
+    "教案": 2,
+    "个人资料": 25,
+    "备课素材": 1
+  },
+  "planReadable": true,
+  "bankInitiallyEmpty": true,
+  "bankAfterUpgrade": [
+    "说明.md"
+  ],
+  "configPreserved": true,
+  "launchersUpdated": 11,
+  "bindings": [
+    {
+      "client": "Code",
+      "bridgeBuild": null,
+      "application": "1.0.0-cc62538037",
+      "tools": 17,
+      "export": "demos/ions",
+      "readVisualPixels": [
+        1250,
+        742
+      ]
+    },
+    {
+      "client": "Work",
+      "bridgeBuild": "1.0.0-cc62538037",
+      "application": "1.0.0-cc62538037",
+      "tools": 17,
+      "export": "demos/cell",
+      "readVisualPixels": [
+        1250,
+        826
+      ]
+    },
+    {
+      "client": "Work",
+      "bridgeBuild": "1.0.0-741d29b7e8",
+      "application": "1.0.0-cc62538037",
+      "tools": 17,
+      "export": "demos/cell/electrolysis",
+      "readVisualPixels": [
+        1250,
+        826
+      ]
+    },
+    {
+      "client": "Code",
+      "bridgeBuild": null,
+      "application": "1.0.0-cc62538037",
+      "tools": 17,
+      "export": "demos/balance",
+      "readVisualPixels": [
+        1250,
+        682
+      ]
+    },
+    {
+      "client": "Work",
+      "bridgeBuild": "1.0.0-cc62538037",
+      "application": "1.0.0-cc62538037",
+      "tools": 17,
+      "export": "table",
+      "readVisualPixels": [
+        1250,
+        797
+      ]
+    }
+  ],
+  "personal": [
+    {
+      "base": null,
+      "before": "已选用",
+      "after": "已选用",
+      "previewPreserved": true,
+      "previewSha256": "c4f1566eafe1b09379cbc521640c74067b63f92048ed162aea0649131855deaa"
+    },
+    {
+      "base": "demos/ions",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3"
+    },
+    {
+      "base": "demos/cell",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "91aba096dd06c8030c60ad7a91520b0d3af69215c3632e73649fffb38f3e0130"
+    },
+    {
+      "base": "demos/cell/electrolysis",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "c4ef5efc33670760a51169fd86d2a74d8464901136377909d46109fff4184f10"
+    },
+    {
+      "base": "demos/balance",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "09e923c2c690944a01fbb63e361fc19fd1c5b021b2a6cd87daf6babfe731af73"
+    },
+    {
+      "base": "table",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "69967f8743eafc533b8330b151a5ed6254688224e9036b180fbdd995e96c6905"
+    },
+    {
+      "base": "demos/ph",
+      "before": "已选用",
+      "after": "底稿有更新",
+      "previewPreserved": true,
+      "previewSha256": "6ea7bd47e996d779711033d504100919145c31faaa5ba145fcba90721d271514"
+    },
+    {
+      "base": "B3-P14",
+      "before": "已选用",
+      "after": "已选用",
+      "previewPreserved": true,
+      "previewSha256": "5476104312f0c58d1e0e7fec29aaa664e6dc4ca2010d7744fbd1cd55f96a50ca"
+    }
+  ],
+  "directReuseOfStaleBlocked": true,
+  "directReuseRejections": 6,
+  "staleExportRejections": [
+    {
+      "base": "demos/ions",
+      "error": "<原稿编号> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noFileCreated": true
+    },
+    {
+      "base": "demos/cell",
+      "error": "<原稿编号> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noFileCreated": true
+    },
+    {
+      "base": "demos/cell/electrolysis",
+      "error": "<原稿编号> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noFileCreated": true
+    },
+    {
+      "base": "demos/balance",
+      "error": "<原稿编号> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noFileCreated": true
+    },
+    {
+      "base": "table",
+      "error": "<原稿编号> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noFileCreated": true
+    },
+    {
+      "base": "demos/ph",
+      "error": "<原稿编号> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noFileCreated": true
+    }
+  ],
+  "installedGuides": {
+    "files": [
+      {
+        "current": "app/1.0.0-cc62538037/guides/使用指南.md",
+        "priorSha256": "bee4dd0c646475303e363bcd303ebb2720885dbf0a54ab8ece07add6603af5bd",
+        "currentSha256": "8d489338c3837c9f07c094a824e3798ac97613b096d62665edcdd89edebe2ddb",
+        "terms": [
+          "底稿有更新",
+          "核对并另存新版",
+          "核对 PPTX 或 GLB",
+          "查看网格",
+          "[个人资料](个人资料.md)"
+        ],
+        "existingTeacherPath": "使用指南.txt",
+        "keptOldUserFile": true,
+        "teacherFileSha256": "b6bef0542dde80cc3fb4106d1daa9549ee380cf4c6edce2a3c5a4d3d3692e513",
+        "newEntryLabelInPreservedFile": false
+      },
+      {
+        "current": "app/1.0.0-cc62538037/guides/个人资料.md",
+        "priorSha256": "60a7024dbf2dbe2ca5537f8f97b3b3a0a9c31a26c9ad37c679cfd20f41b44e07",
+        "currentSha256": "c13488b6ef70128d7c0e85bc5dff3fad6e3134c9404846a7c7705e060d16180d",
+        "terms": [
+          "所有版本",
+          "底稿有更新",
+          "共享播放器",
+          "原稿预览仍在",
+          "默认检索和正式导出暂停",
+          "核对并另存新版",
+          "至少八个字",
+          "确认选用"
+        ],
+        "existingTeacherPath": "个人资料/说明.md",
+        "keptOldUserFile": true,
+        "teacherFileSha256": "60a7024dbf2dbe2ca5537f8f97b3b3a0a9c31a26c9ad37c679cfd20f41b44e07",
+        "newEntryLabelInPreservedFile": false
+      },
+      {
+        "current": "app/1.0.0-cc62538037/skill/references/extension.md",
+        "priorSha256": "5e31a97746d3bfc2d8ccd25c80a41e75dfd28359c4b9813956e181b7114c4674",
+        "currentSha256": "e45008348e34bdda6b527b955ba059bd51c1c674bdc1b359fbeacfc9af83d5b3",
+        "terms": [
+          "allVersions=true",
+          "底稿有更新",
+          "核对并另存新版",
+          "默认检索和正式导出",
+          "共享播放器",
+          "保留原稿",
+          "parent"
+        ],
+        "codeUpdated": true,
+        "newWorkMatches": true,
+        "oldWorkStillHistorical": true
+      },
+      {
+        "current": "app/1.0.0-cc62538037/skill/references/pptx.md",
+        "priorSha256": "fe4664b2372e6a5072374adaca1ff087abf0092615b0529f9a2d1e24498b67da",
+        "currentSha256": "c62cb6cdb454b3745995c944262049eae7289844a9545466b59bde99c66b5b75",
+        "terms": [
+          "核对 PPTX 或 GLB",
+          "rows[].slide",
+          "hidden",
+          "sha256",
+          "state=same",
+          "other",
+          "external",
+          "broken",
+          "invalid",
+          "large",
+          "解析失败时不要写成通过"
+        ],
+        "codeUpdated": true,
+        "newWorkMatches": true,
+        "oldWorkStillHistorical": true
+      }
+    ],
+    "skillFilesCompared": 7,
+    "code": "~/.kimi-code/skills/high-school-chemistry",
+    "userRoot": "~/ChemistryVision",
+    "guideDirectory": "app/1.0.0-cc62538037/guides",
+    "currentWork": "Kimi-Work/1.0.0-cc62538037/skills/high-school-chemistry",
+    "historicalWork": "Kimi-Work/1.0.0-741d29b7e8/skills/high-school-chemistry",
+    "registeredWorkClientObserved": false
+  },
+  "bytesAtCheck": 3353997312,
+  "ok": true
+}

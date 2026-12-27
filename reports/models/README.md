@@ -1,6 +1,6 @@
 # 三维模型库与核验
 
-[下载离线网页](ChemistryVision-3D.html) · [网页及全部 GLB](ChemistryVision-3D.zip) · [双机位独立渲染](blender-audit/results/report.md) · [深度与点取](geometry/REPORT.md)
+[下载离线网页](ChemistryVision-3D.html) · [网页及全部 GLB](ChemistryVision-3D.zip) · [转动核对页](rotation/index.html) · [读取 PPTX](inspection/README.md) · [双机位独立渲染](blender-audit/results/report.md) · [深度与点取](geometry/REPORT.md)
 
 在 GitHub 的文件页点下载原文件。老师可只带一个 HTML 到教室，用新版浏览器离线打开。需要往 PowerPoint 里插入文件时，完整解压 ZIP。正式教学前请在目标电脑试放。
 
@@ -21,6 +21,8 @@
 | 所有独立 GLB 和样课的 7 个嵌入项 | [Blender 逐件导入](blender-audit/results/audit.json)，检查网格、体积、材质、球心与连接。未发现视图贴片。样课在 5 页使用 4 种模型。[8 组两机位原图](blender-audit/results/renders/) 由 Cycles 重新渲染，供独立检查。 |
 | 距离与角度 | [导入后的世界坐标汇总](blender-audit/results/summary.json)包含 6,981 个球心、78,393 对距离、6,832 条连接及 10,540 个角。坐标对齐只允许平移和旋转。教学网格保留接缝重复顶点，详见报告，未按 3D 打印要求验收。 |
 | 立体化学 | 从[独立文件](native-stereo.json)和[生成的 PPTX](native-stereo-pptx.json)反读。对 113 个明确标有立体信息的模型，使用 RDKit 从坐标、原子和键重建。70 个涉及四面体构型、44 个涉及双键，其中一个两者都有。另有 5 个错误注入。 |
+| 在应用里转动和点选 | [两个渲染路径的全量复核](rotation/r48/REPORT.md) · [画布样图](rotation/r48/gallery.html)。438 项各在两个视角下检查，1,752 次点选均为预期的近侧球。保留 WebGL 的 2,029 处边界差异及逐点解释。 |
+| 真实模型与原片对齐 | [核对说明](rotation/README.md)和[独立复查](rotation/independent/REVIEW-24073abd.md)覆盖 438 个实际 GLB、84,096 帧、36 个相邻角度疑点。核对页支持手动转动、逐帧跳转，显示原始坐标和适用单位。 |
 | 库内动效 | [逐文件解码记录](spin-audit.json)覆盖 653 段转动视频、125,376 帧、79,872 次同步位置比较。视频用于兼容播放，视角与测量交互请用三维页。 |
 | 屏幕与点取 | [几何复核](geometry/REPORT.md)记录 C₆₀ 遮挡问题、修复复测和精度边界。22 种样本、176 帧、552,742 个射线采样点，包括网格轮廓差异和端视时的投影重合。 |
 | 完整的离线网页 | [浏览器检查](shelf/browser.json)包括 Firefox 真实 file 文件入口、Chromium 精确字节离线拦截，以及软件和 WebGL 视图。实际触摸事件由测试工具生成，断网、测量、缩放、换模型、GLB 和 JSON 下载、保存和复开均有记录。另测 6 种屏幕尺寸的布局及按钮。 |

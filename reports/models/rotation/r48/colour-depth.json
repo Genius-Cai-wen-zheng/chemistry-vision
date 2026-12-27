@@ -1,0 +1,6228 @@
+{
+ "software": {
+  "testedFrames": 876,
+  "models": 87,
+  "probes": 121,
+  "clear": 121,
+  "exceptions": [],
+  "evidence": [
+   {
+    "id": "lab/mol/C2H4Br2",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       484,
+       170
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 126,
+      "materialRear": -30,
+      "rgba": [
+       130,
+       46,
+       30,
+       255
+      ],
+      "contrast": 100,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CCl3H",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       527,
+       251
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       68,
+       158,
+       83,
+       255
+      ],
+      "contrast": 90,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CCl4",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       464,
+       204
+      ],
+      "front": 4,
+      "rear": 2,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       56,
+       135,
+       70,
+       255
+      ],
+      "contrast": 79,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CF4",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       499,
+       180
+      ],
+      "front": 1,
+      "rear": 2,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 140,
+      "materialRear": 12,
+      "rgba": [
+       55,
+       171,
+       134,
+       255
+      ],
+      "contrast": 116,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CH3CH2OH",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       514,
+       216
+      ],
+      "front": 3,
+      "rear": 2,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       200,
+       55,
+       56,
+       255
+      ],
+      "contrast": 144,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CH3COOCH2CH3",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       484,
+       270
+      ],
+      "front": 3,
+      "rear": 2,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       203,
+       56,
+       58,
+       255
+      ],
+      "contrast": 145,
+      "clear": true
+     },
+     {
+      "xy": [
+       487,
+       192
+      ],
+      "front": 4,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       190,
+       51,
+       53,
+       255
+      ],
+      "contrast": 137,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CH3COOH",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       528,
+       294
+      ],
+      "front": 4,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       194,
+       53,
+       55,
+       255
+      ],
+      "contrast": 139,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CH3NH2",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       424,
+       178
+      ],
+      "front": 1,
+      "rear": 7,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       45,
+       97,
+       199,
+       255
+      ],
+      "contrast": 154,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/DMC",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       476,
+       283
+      ],
+      "front": 3,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       203,
+       56,
+       57,
+       255
+      ],
+      "contrast": 146,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/H2CO3",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       590,
+       161
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       131,
+       33,
+       34,
+       255
+      ],
+      "contrast": 97,
+      "clear": true
+     },
+     {
+      "xy": [
+       461,
+       197
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       134,
+       35,
+       36,
+       255
+      ],
+      "contrast": 98,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/NH3",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       515,
+       232
+      ],
+      "front": 1,
+      "rear": 4,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       29,
+       67,
+       142,
+       255
+      ],
+      "contrast": 113,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/SF6",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       489,
+       243
+      ],
+      "front": 1,
+      "rear": 7,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 212,
+      "materialRear": -91,
+      "rgba": [
+       176,
+       137,
+       27,
+       255
+      ],
+      "contrast": 149,
+      "clear": true
+     },
+     {
+      "xy": [
+       481,
+       194
+      ],
+      "front": 2,
+      "rear": 1,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 140,
+      "materialRear": -56,
+      "rgba": [
+       57,
+       176,
+       137,
+       255
+      ],
+      "contrast": 119,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/TNT",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       566,
+       112
+      ],
+      "front": 3,
+      "rear": 7,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -179,
+      "rgba": [
+       188,
+       51,
+       52,
+       255
+      ],
+      "contrast": 136,
+      "clear": true
+     },
+     {
+      "xy": [
+       366,
+       315
+      ],
+      "front": 4,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -179,
+      "rgba": [
+       186,
+       50,
+       51,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/aceticAnhydride",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       493,
+       257
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       194,
+       53,
+       54,
+       255
+      ],
+      "contrast": 140,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/alagly",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       456,
+       147
+      ],
+      "front": 1,
+      "rear": 19,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       186,
+       50,
+       51,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     },
+     {
+      "xy": [
+       541,
+       222
+      ],
+      "front": 3,
+      "rear": 10,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       202,
+       56,
+       57,
+       255
+      ],
+      "contrast": 145,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/alanineS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       516,
+       230
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -179,
+      "rgba": [
+       193,
+       53,
+       54,
+       255
+      ],
+      "contrast": 139,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/allylChloride",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       488,
+       276
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       66,
+       154,
+       81,
+       255
+      ],
+      "contrast": 88,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/alphaChloropropanoicS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       373,
+       223
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       60,
+       143,
+       75,
+       255
+      ],
+      "contrast": 83,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/alphamaltose",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       567,
+       260
+      ],
+      "front": 7,
+      "rear": 18,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       198,
+       54,
+       56,
+       255
+      ],
+      "contrast": 142,
+      "clear": true
+     },
+     {
+      "xy": [
+       556,
+       128
+      ],
+      "front": 11,
+      "rear": 45,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       197,
+       54,
+       55,
+       255
+      ],
+      "contrast": 142,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/aminobutyricS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       452,
+       267
+      ],
+      "front": 1,
+      "rear": 16,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       177,
+       47,
+       49,
+       255
+      ],
+      "contrast": 128,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/artemether",
+    "step": 0,
+    "probes": [
+     {
+      "xy": [
+       449,
+       143
+      ],
+      "front": 4,
+      "rear": 15,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       184,
+       49,
+       51,
+       255
+      ],
+      "contrast": 133,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/artemisinin",
+    "step": 0,
+    "probes": [
+     {
+      "xy": [
+       409,
+       179
+      ],
+      "front": 4,
+      "rear": 15,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       188,
+       51,
+       52,
+       255
+      ],
+      "contrast": 136,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/benzenesulfonic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       483,
+       152
+      ],
+      "front": 1,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 212,
+      "materialRear": -30,
+      "rgba": [
+       194,
+       152,
+       32,
+       255
+      ],
+      "contrast": 162,
+      "clear": true
+     },
+     {
+      "xy": [
+       533,
+       188
+      ],
+      "front": 3,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       197,
+       54,
+       55,
+       255
+      ],
+      "contrast": 142,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/benzoylAcetaldehyde",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       491,
+       250
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       200,
+       55,
+       56,
+       255
+      ],
+      "contrast": 144,
+      "clear": true
+     },
+     {
+      "xy": [
+       497,
+       138
+      ],
+      "front": 2,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       185,
+       50,
+       51,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/benzylchloride",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       630,
+       262
+      ],
+      "front": 1,
+      "rear": 12,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 5,
+      "rgba": [
+       70,
+       162,
+       86,
+       255
+      ],
+      "contrast": 92,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/buteneDiolE",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       387,
+       172
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       198,
+       54,
+       56,
+       255
+      ],
+      "contrast": 142,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/buteneDiolZ",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       480,
+       263
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       150,
+       39,
+       40,
+       255
+      ],
+      "contrast": 110,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/butenediClE",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       583,
+       272
+      ],
+      "front": 2,
+      "rear": 6,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       65,
+       153,
+       80,
+       255
+      ],
+      "contrast": 88,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/butenediClZ",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       402,
+       161
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       50,
+       121,
+       62,
+       255
+      ],
+      "contrast": 71,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/butylchloroacetate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       448,
+       299
+      ],
+      "front": 1,
+      "rear": 9,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       68,
+       158,
+       83,
+       255
+      ],
+      "contrast": 90,
+      "clear": true
+     },
+     {
+      "xy": [
+       491,
+       203
+      ],
+      "front": 3,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       194,
+       53,
+       54,
+       255
+      ],
+      "contrast": 140,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/butyric",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       500,
+       316
+      ],
+      "front": 1,
+      "rear": 14,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       204,
+       57,
+       58,
+       255
+      ],
+      "contrast": 146,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/chlorogenic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       352,
+       197
+      ],
+      "front": 2,
+      "rear": 16,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       183,
+       49,
+       50,
+       255
+      ],
+      "contrast": 133,
+      "clear": true
+     },
+     {
+      "xy": [
+       375,
+       117
+      ],
+      "front": 4,
+      "rear": 15,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       159,
+       42,
+       43,
+       255
+      ],
+      "contrast": 116,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/chloropropanoic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       469,
+       144
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       66,
+       154,
+       81,
+       255
+      ],
+      "contrast": 88,
+      "clear": true
+     },
+     {
+      "xy": [
+       497,
+       342
+      ],
+      "front": 2,
+      "rear": 11,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       198,
+       54,
+       55,
+       255
+      ],
+      "contrast": 143,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/crown18",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       584,
+       263
+      ],
+      "front": 1,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       175,
+       47,
+       48,
+       255
+      ],
+      "contrast": 127,
+      "clear": true
+     },
+     {
+      "xy": [
+       594,
+       236
+      ],
+      "front": 2,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       201,
+       56,
+       57,
+       255
+      ],
+      "contrast": 144,
+      "clear": true
+     },
+     {
+      "xy": [
+       419,
+       202
+      ],
+      "front": 6,
+      "rear": 30,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       193,
+       53,
+       54,
+       255
+      ],
+      "contrast": 139,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/cysteine",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       460,
+       287
+      ],
+      "front": 4,
+      "rear": 8,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       46,
+       99,
+       201,
+       255
+      ],
+      "contrast": 155,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/deoxyribose",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       465,
+       186
+      ],
+      "front": 2,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       193,
+       52,
+       54,
+       255
+      ],
+      "contrast": 139,
+      "clear": true
+     },
+     {
+      "xy": [
+       403,
+       181
+      ],
+      "front": 3,
+      "rear": 18,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       182,
+       49,
+       50,
+       255
+      ],
+      "contrast": 132,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/dibromopropaneS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       380,
+       240
+      ],
+      "front": 2,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 126,
+      "materialRear": -11,
+      "rgba": [
+       91,
+       30,
+       19,
+       255
+      ],
+      "contrast": 72,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/dibutylphthalate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       518,
+       287
+      ],
+      "front": 4,
+      "rear": 18,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       207,
+       58,
+       59,
+       255
+      ],
+      "contrast": 148,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/dichloro11",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       446,
+       205
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       66,
+       154,
+       81,
+       255
+      ],
+      "contrast": 88,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/dichloroethane",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       386,
+       192
+      ],
+      "front": 2,
+      "rear": 8,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 5,
+      "rgba": [
+       43,
+       107,
+       54,
+       255
+      ],
+      "contrast": 64,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/dichloropropaneR",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       412,
+       193
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       62,
+       146,
+       77,
+       255
+      ],
+      "contrast": 84,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ether",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       500,
+       223
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       200,
+       55,
+       57,
+       255
+      ],
+      "contrast": 143,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ethoxypropane",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       483,
+       234
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       199,
+       55,
+       56,
+       255
+      ],
+      "contrast": 143,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ethyleneCarbonate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       528,
+       237
+      ],
+      "front": 2,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       197,
+       54,
+       55,
+       255
+      ],
+      "contrast": 142,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ethylenechlorohydrin",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       514,
+       227
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 5,
+      "rgba": [
+       66,
+       154,
+       81,
+       255
+      ],
+      "contrast": 88,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/eugenol",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       498,
+       226
+      ],
+      "front": 2,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       195,
+       53,
+       55,
+       255
+      ],
+      "contrast": 140,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/fructoseB",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       544,
+       265
+      ],
+      "front": 2,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       205,
+       57,
+       58,
+       255
+      ],
+      "contrast": 147,
+      "clear": true
+     },
+     {
+      "xy": [
+       328,
+       152
+      ],
+      "front": 5,
+      "rear": 23,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       177,
+       47,
+       49,
+       255
+      ],
+      "contrast": 128,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/furandioic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       586,
+       253
+      ],
+      "front": 3,
+      "rear": 15,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       172,
+       46,
+       47,
+       255
+      ],
+      "contrast": 125,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glucoseA",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       390,
+       170
+      ],
+      "front": 6,
+      "rear": 12,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       133,
+       33,
+       34,
+       255
+      ],
+      "contrast": 99,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glucoseLin",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       534,
+       308
+      ],
+      "front": 2,
+      "rear": 10,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       198,
+       54,
+       56,
+       255
+      ],
+      "contrast": 142,
+      "clear": true
+     },
+     {
+      "xy": [
+       416,
+       135
+      ],
+      "front": 5,
+      "rear": 11,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       151,
+       39,
+       40,
+       255
+      ],
+      "contrast": 111,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glutathione",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       458,
+       188
+      ],
+      "front": 2,
+      "rear": 13,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       203,
+       56,
+       58,
+       255
+      ],
+      "contrast": 145,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glyala",
+    "step": 0,
+    "probes": [
+     {
+      "xy": [
+       632,
+       304
+      ],
+      "front": 5,
+      "rear": 18,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       44,
+       95,
+       196,
+       255
+      ],
+      "contrast": 152,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glyala",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       492,
+       218
+      ],
+      "front": 4,
+      "rear": 11,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       43,
+       93,
+       191,
+       255
+      ],
+      "contrast": 148,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glyceraldehydeS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       554,
+       255
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       174,
+       46,
+       48,
+       255
+      ],
+      "contrast": 126,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/halogenR",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       450,
+       243
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       54,
+       130,
+       67,
+       255
+      ],
+      "contrast": 76,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/halogenS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       530,
+       219
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       65,
+       153,
+       80,
+       255
+      ],
+      "contrast": 88,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/halothaneR",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       475,
+       218
+      ],
+      "front": 4,
+      "rear": 7,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 140,
+      "materialRear": 12,
+      "rgba": [
+       57,
+       176,
+       138,
+       255
+      ],
+      "contrast": 119,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/jasmineE",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       472,
+       283
+      ],
+      "front": 1,
+      "rear": 15,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       202,
+       55,
+       57,
+       255
+      ],
+      "contrast": 145,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/lacticS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       512,
+       167
+      ],
+      "front": 2,
+      "rear": 12,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       185,
+       50,
+       51,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/leucine",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       430,
+       358
+      ],
+      "front": 3,
+      "rear": 21,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       31,
+       71,
+       148,
+       255
+      ],
+      "contrast": 117,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/linoleic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       390,
+       172
+      ],
+      "front": 20,
+      "rear": 52,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       176,
+       47,
+       48,
+       255
+      ],
+      "contrast": 128,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/lysine",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       403,
+       162
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -179,
+      "rgba": [
+       175,
+       47,
+       48,
+       255
+      ],
+      "contrast": 127,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/mHydroxymethylbenzoate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       511,
+       191
+      ],
+      "front": 2,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       183,
+       49,
+       50,
+       255
+      ],
+      "contrast": 133,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/maleic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       404,
+       252
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       185,
+       50,
+       51,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     },
+     {
+      "xy": [
+       549,
+       193
+      ],
+      "front": 4,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       144,
+       37,
+       38,
+       255
+      ],
+      "contrast": 106,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/mesoDibromobutane",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       452,
+       242
+      ],
+      "front": 2,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 126,
+      "materialRear": -30,
+      "rgba": [
+       115,
+       40,
+       25,
+       255
+      ],
+      "contrast": 90,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/methionine",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       447,
+       107
+      ],
+      "front": 4,
+      "rear": 15,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       40,
+       89,
+       183,
+       255
+      ],
+      "contrast": 143,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/methylcyanoacrylate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       486,
+       287
+      ],
+      "front": 1,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       205,
+       57,
+       58,
+       255
+      ],
+      "contrast": 147,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/naphthol1",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       596,
+       340
+      ],
+      "front": 1,
+      "rear": 19,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       143,
+       36,
+       37,
+       255
+      ],
+      "contrast": 106,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/octylcyanoacrylate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       478,
+       221
+      ],
+      "front": 2,
+      "rear": 10,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       176,
+       47,
+       48,
+       255
+      ],
+      "contrast": 128,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/oleic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       416,
+       203
+      ],
+      "front": 19,
+      "rear": 16,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       175,
+       47,
+       48,
+       255
+      ],
+      "contrast": 127,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/pentanoic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       491,
+       282
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       181,
+       49,
+       50,
+       255
+      ],
+      "contrast": 131,
+      "clear": true
+     },
+     {
+      "xy": [
+       524,
+       181
+      ],
+      "front": 2,
+      "rear": 16,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       169,
+       45,
+       46,
+       255
+      ],
+      "contrast": 123,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/phenylalanine",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       325,
+       265
+      ],
+      "front": 3,
+      "rear": 19,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       45,
+       97,
+       198,
+       255
+      ],
+      "contrast": 153,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/propylacetate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       504,
+       216
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       131,
+       34,
+       35,
+       255
+      ],
+      "contrast": 96,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ribose",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       408,
+       168
+      ],
+      "front": 4,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       198,
+       54,
+       55,
+       255
+      ],
+      "contrast": 143,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/sesamol",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       382,
+       294
+      ],
+      "front": 2,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       199,
+       55,
+       56,
+       255
+      ],
+      "contrast": 143,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/stearic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       377,
+       298
+      ],
+      "front": 20,
+      "rear": 18,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       188,
+       51,
+       52,
+       255
+      ],
+      "contrast": 136,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/sucrose",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       497,
+       269
+      ],
+      "front": 3,
+      "rear": 23,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       174,
+       46,
+       47,
+       255
+      ],
+      "contrast": 127,
+      "clear": true
+     },
+     {
+      "xy": [
+       412,
+       126
+      ],
+      "front": 4,
+      "rear": 32,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       134,
+       34,
+       35,
+       255
+      ],
+      "contrast": 99,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/tartaric",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       482,
+       186
+      ],
+      "front": 2,
+      "rear": 14,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       197,
+       54,
+       55,
+       255
+      ],
+      "contrast": 142,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/tegdA",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       584,
+       248
+      ],
+      "front": 3,
+      "rear": 15,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       167,
+       44,
+       45,
+       255
+      ],
+      "contrast": 122,
+      "clear": true
+     },
+     {
+      "xy": [
+       399,
+       217
+      ],
+      "front": 4,
+      "rear": 14,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       185,
+       50,
+       51,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/tetrabromoethane",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       519,
+       234
+      ],
+      "front": 4,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 126,
+      "materialRear": -30,
+      "rgba": [
+       138,
+       50,
+       33,
+       255
+      ],
+      "contrast": 105,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/thr",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       462,
+       269
+      ],
+      "front": 2,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       189,
+       51,
+       53,
+       255
+      ],
+      "contrast": 136,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/trp",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       394,
+       216
+      ],
+      "front": 4,
+      "rear": 24,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       27,
+       62,
+       132,
+       255
+      ],
+      "contrast": 105,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/vitaminc",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       519,
+       234
+      ],
+      "front": 2,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       145,
+       37,
+       38,
+       255
+      ],
+      "contrast": 107,
+      "clear": true
+     },
+     {
+      "xy": [
+       400,
+       241
+      ],
+      "front": 4,
+      "rear": 10,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       163,
+       43,
+       44,
+       255
+      ],
+      "contrast": 119,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/CO2-dry",
+    "step": 0,
+    "probes": [
+     {
+      "xy": [
+       577,
+       124
+      ],
+      "front": 41,
+      "rear": 37,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       132,
+       33,
+       34,
+       255
+      ],
+      "contrast": 98,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/CO2-dry",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       452,
+       175
+      ],
+      "front": 21,
+      "rear": 19,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       192,
+       52,
+       53,
+       255
+      ],
+      "contrast": 139,
+      "clear": true
+     },
+     {
+      "xy": [
+       518,
+       289
+      ],
+      "front": 24,
+      "rear": 22,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       207,
+       57,
+       59,
+       255
+      ],
+      "contrast": 148,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/MgO",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       542,
+       321
+      ],
+      "front": 20,
+      "rear": 1,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 142,
+      "materialRear": -162,
+      "rgba": [
+       30,
+       114,
+       153,
+       255
+      ],
+      "contrast": 123,
+      "clear": true
+     },
+     {
+      "xy": [
+       448,
+       338
+      ],
+      "front": 21,
+      "rear": 2,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 162,
+      "materialRear": -142,
+      "rgba": [
+       168,
+       48,
+       49,
+       255
+      ],
+      "contrast": 119,
+      "clear": true
+     },
+     {
+      "xy": [
+       529,
+       226
+      ],
+      "front": 23,
+      "rear": 4,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 162,
+      "materialRear": -142,
+      "rgba": [
+       167,
+       47,
+       49,
+       255
+      ],
+      "contrast": 118,
+      "clear": true
+     },
+     {
+      "xy": [
+       435,
+       230
+      ],
+      "front": 24,
+      "rear": 5,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 142,
+      "materialRear": -162,
+      "rgba": [
+       29,
+       112,
+       150,
+       255
+      ],
+      "contrast": 121,
+      "clear": true
+     },
+     {
+      "xy": [
+       515,
+       118
+      ],
+      "front": 26,
+      "rear": 7,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 142,
+      "materialRear": -162,
+      "rgba": [
+       29,
+       113,
+       151,
+       255
+      ],
+      "contrast": 122,
+      "clear": true
+     },
+     {
+      "xy": [
+       422,
+       134
+      ],
+      "front": 27,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 162,
+      "materialRear": -142,
+      "rgba": [
+       168,
+       48,
+       49,
+       255
+      ],
+      "contrast": 119,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/NaCl",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       391,
+       329
+      ],
+      "front": 3,
+      "rear": 2,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 110,
+      "materialRear": -18,
+      "rgba": [
+       67,
+       162,
+       103,
+       255
+      ],
+      "contrast": 95,
+      "clear": true
+     },
+     {
+      "xy": [
+       390,
+       236
+      ],
+      "front": 5,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 110,
+      "materialRear": -18,
+      "rgba": [
+       42,
+       107,
+       67,
+       255
+      ],
+      "contrast": 65,
+      "clear": true
+     },
+     {
+      "xy": [
+       398,
+       210
+      ],
+      "front": 6,
+      "rear": 5,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       94,
+       81,
+       179,
+       255
+      ],
+      "contrast": 98,
+      "clear": true
+     },
+     {
+      "xy": [
+       396,
+       128
+      ],
+      "front": 8,
+      "rear": 7,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       75,
+       63,
+       144,
+       255
+      ],
+      "contrast": 81,
+      "clear": true
+     },
+     {
+      "xy": [
+       404,
+       111
+      ],
+      "front": 9,
+      "rear": 8,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 110,
+      "materialRear": -18,
+      "rgba": [
+       40,
+       104,
+       65,
+       255
+      ],
+      "contrast": 64,
+      "clear": true
+     },
+     {
+      "xy": [
+       507,
+       333
+      ],
+      "front": 12,
+      "rear": 11,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       106,
+       91,
+       199,
+       255
+      ],
+      "contrast": 108,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/PO4-ion",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       489,
+       230
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       1,
+       2
+      ],
+      "materialFront": 103,
+      "materialRear": 0,
+      "rgba": [
+       205,
+       118,
+       34,
+       255
+      ],
+      "contrast": 84,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/SO3-ion",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       489,
+       230
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       1,
+       2
+      ],
+      "materialFront": 156,
+      "materialRear": 0,
+      "rgba": [
+       209,
+       164,
+       35,
+       255
+      ],
+      "contrast": 129,
+      "clear": true
+     }
+    ]
+   }
+  ]
+ },
+ "gpu": {
+  "testedFrames": 876,
+  "models": 82,
+  "probes": 114,
+  "clear": 114,
+  "exceptions": [],
+  "evidence": [
+   {
+    "id": "lab/mol/C2H4Br2",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       334,
+       117
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 126,
+      "materialRear": -30,
+      "rgba": [
+       125,
+       46,
+       32,
+       255
+      ],
+      "contrast": 93,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CCl3H",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       363,
+       173
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       66,
+       152,
+       81,
+       255
+      ],
+      "contrast": 86,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CCl4",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       320,
+       140
+      ],
+      "front": 4,
+      "rear": 2,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       54,
+       131,
+       68,
+       255
+      ],
+      "contrast": 77,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CF4",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       344,
+       124
+      ],
+      "front": 1,
+      "rear": 2,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 140,
+      "materialRear": 12,
+      "rgba": [
+       54,
+       165,
+       129,
+       255
+      ],
+      "contrast": 111,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CH3CH2OH",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       354,
+       149
+      ],
+      "front": 3,
+      "rear": 2,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       191,
+       55,
+       56,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CH3COOCH2CH3",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       333,
+       186
+      ],
+      "front": 3,
+      "rear": 2,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       196,
+       59,
+       61,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     },
+     {
+      "xy": [
+       336,
+       132
+      ],
+      "front": 4,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       183,
+       53,
+       54,
+       255
+      ],
+      "contrast": 129,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CH3COOH",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       364,
+       202
+      ],
+      "front": 4,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       187,
+       57,
+       60,
+       255
+      ],
+      "contrast": 127,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/CH3NH2",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       292,
+       130
+      ],
+      "front": 1,
+      "rear": 7,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       36,
+       82,
+       171,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/DMC",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       328,
+       195
+      ],
+      "front": 3,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       195,
+       59,
+       61,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/H2CO3",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       407,
+       111
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       122,
+       31,
+       34,
+       255
+      ],
+      "contrast": 88,
+      "clear": true
+     },
+     {
+      "xy": [
+       317,
+       136
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       125,
+       32,
+       35,
+       255
+      ],
+      "contrast": 90,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/NH3",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       355,
+       160
+      ],
+      "front": 1,
+      "rear": 4,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       27,
+       65,
+       142,
+       255
+      ],
+      "contrast": 115,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/SF6",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       337,
+       167
+      ],
+      "front": 1,
+      "rear": 7,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 212,
+      "materialRear": -91,
+      "rgba": [
+       169,
+       134,
+       27,
+       255
+      ],
+      "contrast": 142,
+      "clear": true
+     },
+     {
+      "xy": [
+       332,
+       134
+      ],
+      "front": 2,
+      "rear": 1,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 140,
+      "materialRear": -56,
+      "rgba": [
+       56,
+       168,
+       132,
+       255
+      ],
+      "contrast": 112,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/TNT",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       390,
+       77
+      ],
+      "front": 3,
+      "rear": 7,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -179,
+      "rgba": [
+       178,
+       48,
+       50,
+       255
+      ],
+      "contrast": 128,
+      "clear": true
+     },
+     {
+      "xy": [
+       252,
+       217
+      ],
+      "front": 4,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -179,
+      "rgba": [
+       184,
+       58,
+       61,
+       255
+      ],
+      "contrast": 123,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/alagly",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       314,
+       101
+      ],
+      "front": 1,
+      "rear": 19,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       181,
+       51,
+       52,
+       255
+      ],
+      "contrast": 129,
+      "clear": true
+     },
+     {
+      "xy": [
+       373,
+       153
+      ],
+      "front": 3,
+      "rear": 10,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       191,
+       54,
+       56,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/alanineS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       356,
+       159
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -179,
+      "rgba": [
+       181,
+       51,
+       53,
+       255
+      ],
+      "contrast": 128,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/allylChloride",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       337,
+       190
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       65,
+       149,
+       80,
+       255
+      ],
+      "contrast": 84,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/alphaChloropropanoicS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       257,
+       153
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       64,
+       144,
+       80,
+       255
+      ],
+      "contrast": 80,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/alphamaltose",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       391,
+       179
+      ],
+      "front": 7,
+      "rear": 18,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       191,
+       55,
+       57,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     },
+     {
+      "xy": [
+       383,
+       88
+      ],
+      "front": 11,
+      "rear": 45,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       190,
+       54,
+       56,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/artemether",
+    "step": 0,
+    "probes": [
+     {
+      "xy": [
+       310,
+       98
+      ],
+      "front": 4,
+      "rear": 15,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       178,
+       50,
+       52,
+       255
+      ],
+      "contrast": 126,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/benzenesulfonic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       333,
+       105
+      ],
+      "front": 1,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 212,
+      "materialRear": -30,
+      "rgba": [
+       183,
+       145,
+       31,
+       255
+      ],
+      "contrast": 152,
+      "clear": true
+     },
+     {
+      "xy": [
+       367,
+       134
+      ],
+      "front": 3,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       166,
+       44,
+       46,
+       255
+      ],
+      "contrast": 120,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/benzoylAcetaldehyde",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       338,
+       172
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       194,
+       57,
+       59,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     },
+     {
+      "xy": [
+       342,
+       95
+      ],
+      "front": 2,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       178,
+       48,
+       50,
+       255
+      ],
+      "contrast": 128,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/benzylchloride",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       434,
+       180
+      ],
+      "front": 1,
+      "rear": 12,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 5,
+      "rgba": [
+       68,
+       155,
+       83,
+       255
+      ],
+      "contrast": 87,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/buteneDiolE",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       267,
+       118
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       192,
+       56,
+       58,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/buteneDiolZ",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       331,
+       181
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       144,
+       38,
+       40,
+       255
+      ],
+      "contrast": 104,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/butenediClE",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       401,
+       187
+      ],
+      "front": 2,
+      "rear": 6,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       65,
+       150,
+       80,
+       255
+      ],
+      "contrast": 85,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/butenediClZ",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       277,
+       111
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       47,
+       119,
+       62,
+       255
+      ],
+      "contrast": 72,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/butylchloroacetate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       309,
+       206
+      ],
+      "front": 1,
+      "rear": 9,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       71,
+       154,
+       86,
+       255
+      ],
+      "contrast": 83,
+      "clear": true
+     },
+     {
+      "xy": [
+       338,
+       140
+      ],
+      "front": 3,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       185,
+       51,
+       52,
+       255
+      ],
+      "contrast": 133,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/butyric",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       345,
+       217
+      ],
+      "front": 1,
+      "rear": 14,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       199,
+       67,
+       70,
+       255
+      ],
+      "contrast": 129,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/chlorogenic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       242,
+       137
+      ],
+      "front": 2,
+      "rear": 16,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       164,
+       44,
+       46,
+       255
+      ],
+      "contrast": 118,
+      "clear": true
+     },
+     {
+      "xy": [
+       258,
+       80
+      ],
+      "front": 4,
+      "rear": 15,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       166,
+       47,
+       49,
+       255
+      ],
+      "contrast": 117,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/chloropropanoic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       323,
+       99
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       65,
+       149,
+       80,
+       255
+      ],
+      "contrast": 84,
+      "clear": true
+     },
+     {
+      "xy": [
+       342,
+       235
+      ],
+      "front": 2,
+      "rear": 11,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       193,
+       57,
+       59,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/crown18",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       409,
+       163
+      ],
+      "front": 2,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       188,
+       52,
+       53,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     },
+     {
+      "xy": [
+       289,
+       139
+      ],
+      "front": 6,
+      "rear": 30,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       186,
+       54,
+       56,
+       255
+      ],
+      "contrast": 130,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/cysteine",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       317,
+       198
+      ],
+      "front": 4,
+      "rear": 8,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       45,
+       94,
+       192,
+       255
+      ],
+      "contrast": 147,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/deoxyribose",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       321,
+       128
+      ],
+      "front": 2,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       185,
+       53,
+       55,
+       255
+      ],
+      "contrast": 130,
+      "clear": true
+     },
+     {
+      "xy": [
+       277,
+       124
+      ],
+      "front": 3,
+      "rear": 18,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       183,
+       54,
+       55,
+       255
+      ],
+      "contrast": 128,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/dibromopropaneS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       262,
+       165
+      ],
+      "front": 2,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 126,
+      "materialRear": -11,
+      "rgba": [
+       89,
+       30,
+       19,
+       255
+      ],
+      "contrast": 70,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/dibutylphthalate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       357,
+       198
+      ],
+      "front": 4,
+      "rear": 18,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       196,
+       58,
+       59,
+       255
+      ],
+      "contrast": 137,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/dichloro11",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       308,
+       141
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       65,
+       149,
+       80,
+       255
+      ],
+      "contrast": 84,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/dichloroethane",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       266,
+       132
+      ],
+      "front": 2,
+      "rear": 8,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 5,
+      "rgba": [
+       44,
+       112,
+       58,
+       255
+      ],
+      "contrast": 68,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/dichloropropaneR",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       284,
+       133
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       61,
+       143,
+       76,
+       255
+      ],
+      "contrast": 82,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ether",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       345,
+       154
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       189,
+       53,
+       55,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ethoxypropane",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       333,
+       161
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       191,
+       56,
+       57,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ethyleneCarbonate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       364,
+       163
+      ],
+      "front": 2,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       190,
+       54,
+       56,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ethylenechlorohydrin",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       354,
+       156
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 5,
+      "rgba": [
+       64,
+       149,
+       79,
+       255
+      ],
+      "contrast": 85,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/eugenol",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       343,
+       155
+      ],
+      "front": 2,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       193,
+       57,
+       59,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/fructoseB",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       375,
+       182
+      ],
+      "front": 2,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       187,
+       88,
+       95,
+       255
+      ],
+      "contrast": 92,
+      "clear": true
+     },
+     {
+      "xy": [
+       226,
+       105
+      ],
+      "front": 5,
+      "rear": 23,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       171,
+       48,
+       49,
+       255
+      ],
+      "contrast": 122,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/furandioic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       404,
+       174
+      ],
+      "front": 3,
+      "rear": 15,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       171,
+       46,
+       48,
+       255
+      ],
+      "contrast": 123,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glucoseA",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       269,
+       117
+      ],
+      "front": 6,
+      "rear": 12,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       125,
+       32,
+       34,
+       255
+      ],
+      "contrast": 91,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glucoseLin",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       368,
+       212
+      ],
+      "front": 2,
+      "rear": 10,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       192,
+       57,
+       59,
+       255
+      ],
+      "contrast": 133,
+      "clear": true
+     },
+     {
+      "xy": [
+       287,
+       93
+      ],
+      "front": 5,
+      "rear": 11,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       146,
+       38,
+       40,
+       255
+      ],
+      "contrast": 106,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glutathione",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       316,
+       130
+      ],
+      "front": 2,
+      "rear": 13,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       186,
+       52,
+       53,
+       255
+      ],
+      "contrast": 133,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glyala",
+    "step": 0,
+    "probes": [
+     {
+      "xy": [
+       436,
+       206
+      ],
+      "front": 5,
+      "rear": 18,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       49,
+       100,
+       202,
+       255
+      ],
+      "contrast": 153,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glyala",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       339,
+       150
+      ],
+      "front": 4,
+      "rear": 11,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       42,
+       91,
+       185,
+       255
+      ],
+      "contrast": 143,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/glyceraldehydeS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       382,
+       175
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       169,
+       45,
+       47,
+       255
+      ],
+      "contrast": 122,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/halogenR",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       310,
+       167
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       54,
+       132,
+       69,
+       255
+      ],
+      "contrast": 78,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/halogenS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       365,
+       151
+      ],
+      "front": 2,
+      "rear": 4,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 104,
+      "materialRear": 12,
+      "rgba": [
+       63,
+       147,
+       78,
+       255
+      ],
+      "contrast": 84,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/halothaneR",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       327,
+       150
+      ],
+      "front": 4,
+      "rear": 7,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 140,
+      "materialRear": 12,
+      "rgba": [
+       58,
+       171,
+       134,
+       255
+      ],
+      "contrast": 113,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/lacticS",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       353,
+       115
+      ],
+      "front": 2,
+      "rear": 12,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       177,
+       48,
+       50,
+       255
+      ],
+      "contrast": 127,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/linoleic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       268,
+       118
+      ],
+      "front": 20,
+      "rear": 52,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       186,
+       60,
+       63,
+       255
+      ],
+      "contrast": 123,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/lysine",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       277,
+       109
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -179,
+      "rgba": [
+       187,
+       53,
+       54,
+       255
+      ],
+      "contrast": 133,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/mHydroxymethylbenzoate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       352,
+       131
+      ],
+      "front": 2,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       178,
+       50,
+       51,
+       255
+      ],
+      "contrast": 127,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/maleic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       279,
+       174
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       176,
+       50,
+       51,
+       255
+      ],
+      "contrast": 125,
+      "clear": true
+     },
+     {
+      "xy": [
+       378,
+       133
+      ],
+      "front": 4,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       137,
+       36,
+       38,
+       255
+      ],
+      "contrast": 99,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/mesoDibromobutane",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       311,
+       167
+      ],
+      "front": 2,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 126,
+      "materialRear": -30,
+      "rgba": [
+       114,
+       41,
+       27,
+       255
+      ],
+      "contrast": 87,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/methionine",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       308,
+       74
+      ],
+      "front": 4,
+      "rear": 15,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       38,
+       85,
+       176,
+       255
+      ],
+      "contrast": 138,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/methylcyanoacrylate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       335,
+       198
+      ],
+      "front": 1,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       195,
+       58,
+       60,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/naphthol1",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       410,
+       234
+      ],
+      "front": 1,
+      "rear": 19,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       140,
+       37,
+       39,
+       255
+      ],
+      "contrast": 101,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/octylcyanoacrylate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       329,
+       152
+      ],
+      "front": 2,
+      "rear": 10,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       173,
+       46,
+       48,
+       255
+      ],
+      "contrast": 125,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/oleic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       287,
+       140
+      ],
+      "front": 19,
+      "rear": 16,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       160,
+       43,
+       44,
+       255
+      ],
+      "contrast": 116,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/pentanoic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       339,
+       194
+      ],
+      "front": 1,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       173,
+       50,
+       51,
+       255
+      ],
+      "contrast": 122,
+      "clear": true
+     },
+     {
+      "xy": [
+       361,
+       125
+      ],
+      "front": 2,
+      "rear": 16,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       166,
+       45,
+       46,
+       255
+      ],
+      "contrast": 120,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/phenylalanine",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       224,
+       182
+      ],
+      "front": 3,
+      "rear": 19,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       47,
+       96,
+       193,
+       255
+      ],
+      "contrast": 146,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/propylacetate",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       347,
+       149
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       123,
+       32,
+       34,
+       255
+      ],
+      "contrast": 89,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/ribose",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       281,
+       116
+      ],
+      "front": 4,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       188,
+       53,
+       54,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/sesamol",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       263,
+       202
+      ],
+      "front": 2,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       194,
+       57,
+       59,
+       255
+      ],
+      "contrast": 135,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/stearic",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       260,
+       205
+      ],
+      "front": 20,
+      "rear": 18,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       187,
+       64,
+       68,
+       255
+      ],
+      "contrast": 119,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/sucrose",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       342,
+       185
+      ],
+      "front": 3,
+      "rear": 23,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       170,
+       46,
+       47,
+       255
+      ],
+      "contrast": 123,
+      "clear": true
+     },
+     {
+      "xy": [
+       284,
+       87
+      ],
+      "front": 4,
+      "rear": 32,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       126,
+       33,
+       35,
+       255
+      ],
+      "contrast": 91,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/tartaric",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       332,
+       128
+      ],
+      "front": 2,
+      "rear": 14,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -11,
+      "rgba": [
+       190,
+       54,
+       56,
+       255
+      ],
+      "contrast": 134,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/tegdA",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       402,
+       171
+      ],
+      "front": 3,
+      "rear": 15,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       159,
+       42,
+       43,
+       255
+      ],
+      "contrast": 116,
+      "clear": true
+     },
+     {
+      "xy": [
+       275,
+       149
+      ],
+      "front": 4,
+      "rear": 14,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       182,
+       55,
+       57,
+       255
+      ],
+      "contrast": 125,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/tetrabromoethane",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       358,
+       161
+      ],
+      "front": 4,
+      "rear": 5,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 126,
+      "materialRear": -30,
+      "rgba": [
+       132,
+       51,
+       38,
+       255
+      ],
+      "contrast": 94,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/thr",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       318,
+       185
+      ],
+      "front": 2,
+      "rear": 6,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       183,
+       55,
+       57,
+       255
+      ],
+      "contrast": 126,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/trp",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       274,
+       148
+      ],
+      "front": 4,
+      "rear": 24,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 179,
+      "materialRear": 11,
+      "rgba": [
+       24,
+       61,
+       134,
+       255
+      ],
+      "contrast": 110,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/mol/vitaminc",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       361,
+       161
+      ],
+      "front": 2,
+      "rear": 9,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       127,
+       33,
+       36,
+       255
+      ],
+      "contrast": 91,
+      "clear": true
+     },
+     {
+      "xy": [
+       275,
+       166
+      ],
+      "front": 4,
+      "rear": 10,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       166,
+       45,
+       47,
+       255
+      ],
+      "contrast": 119,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/CO2-dry",
+    "step": 0,
+    "probes": [
+     {
+      "xy": [
+       400,
+       86
+      ],
+      "front": 41,
+      "rear": 37,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       119,
+       30,
+       33,
+       255
+      ],
+      "contrast": 86,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/CO2-dry",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       311,
+       122
+      ],
+      "front": 21,
+      "rear": 19,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       165,
+       44,
+       46,
+       255
+      ],
+      "contrast": 119,
+      "clear": true
+     },
+     {
+      "xy": [
+       357,
+       199
+      ],
+      "front": 24,
+      "rear": 22,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 174,
+      "materialRear": -30,
+      "rgba": [
+       198,
+       58,
+       60,
+       255
+      ],
+      "contrast": 138,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/MgO",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       374,
+       221
+      ],
+      "front": 20,
+      "rear": 1,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 142,
+      "materialRear": -162,
+      "rgba": [
+       38,
+       113,
+       149,
+       255
+      ],
+      "contrast": 111,
+      "clear": true
+     },
+     {
+      "xy": [
+       309,
+       233
+      ],
+      "front": 21,
+      "rear": 2,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 162,
+      "materialRear": -142,
+      "rgba": [
+       159,
+       45,
+       47,
+       255
+      ],
+      "contrast": 112,
+      "clear": true
+     },
+     {
+      "xy": [
+       364,
+       156
+      ],
+      "front": 23,
+      "rear": 4,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 162,
+      "materialRear": -142,
+      "rgba": [
+       159,
+       45,
+       47,
+       255
+      ],
+      "contrast": 112,
+      "clear": true
+     },
+     {
+      "xy": [
+       300,
+       158
+      ],
+      "front": 24,
+      "rear": 5,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 142,
+      "materialRear": -162,
+      "rgba": [
+       35,
+       111,
+       148,
+       255
+      ],
+      "contrast": 113,
+      "clear": true
+     },
+     {
+      "xy": [
+       355,
+       81
+      ],
+      "front": 26,
+      "rear": 7,
+      "channels": [
+       2,
+       0
+      ],
+      "materialFront": 142,
+      "materialRear": -162,
+      "rgba": [
+       30,
+       109,
+       146,
+       255
+      ],
+      "contrast": 116,
+      "clear": true
+     },
+     {
+      "xy": [
+       295,
+       88
+      ],
+      "front": 27,
+      "rear": 8,
+      "channels": [
+       0,
+       2
+      ],
+      "materialFront": 162,
+      "materialRear": -142,
+      "rgba": [
+       174,
+       56,
+       58,
+       255
+      ],
+      "contrast": 116,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/NaCl",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       269,
+       226
+      ],
+      "front": 3,
+      "rear": 2,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 110,
+      "materialRear": -18,
+      "rgba": [
+       78,
+       164,
+       112,
+       255
+      ],
+      "contrast": 86,
+      "clear": true
+     },
+     {
+      "xy": [
+       274,
+       145
+      ],
+      "front": 6,
+      "rear": 5,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       91,
+       79,
+       174,
+       255
+      ],
+      "contrast": 95,
+      "clear": true
+     },
+     {
+      "xy": [
+       273,
+       88
+      ],
+      "front": 8,
+      "rear": 7,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       72,
+       63,
+       145,
+       255
+      ],
+      "contrast": 82,
+      "clear": true
+     },
+     {
+      "xy": [
+       278,
+       76
+      ],
+      "front": 9,
+      "rear": 8,
+      "channels": [
+       1,
+       0
+      ],
+      "materialFront": 110,
+      "materialRear": -18,
+      "rgba": [
+       36,
+       99,
+       65,
+       255
+      ],
+      "contrast": 63,
+      "clear": true
+     },
+     {
+      "xy": [
+       350,
+       229
+      ],
+      "front": 12,
+      "rear": 11,
+      "channels": [
+       2,
+       1
+      ],
+      "materialFront": 117,
+      "materialRear": -71,
+      "rgba": [
+       108,
+       97,
+       194,
+       255
+      ],
+      "contrast": 97,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/PO4-ion",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       337,
+       158
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       1,
+       2
+      ],
+      "materialFront": 103,
+      "materialRear": 0,
+      "rgba": [
+       198,
+       116,
+       37,
+       255
+      ],
+      "contrast": 79,
+      "clear": true
+     }
+    ]
+   },
+   {
+    "id": "lab/solid/SO3-ion",
+    "step": 1,
+    "probes": [
+     {
+      "xy": [
+       337,
+       158
+      ],
+      "front": 1,
+      "rear": 3,
+      "channels": [
+       1,
+       2
+      ],
+      "materialFront": 156,
+      "materialRear": 0,
+      "rgba": [
+       202,
+       160,
+       39,
+       255
+      ],
+      "contrast": 121,
+      "clear": true
+     }
+    ]
+   }
+  ]
+ }
+}

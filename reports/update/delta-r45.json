@@ -1,0 +1,183 @@
+{
+  "before": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "after": "df934a09d14b40f64604d77e9913c5d0da6258a94c3233122be15480d64c3676",
+  "files": {
+    "app.js": [
+      "b2385fbaca0dc04bba49ac896dcfcf8e027bb6a0eb3bab24e3404a5a66493b39",
+      "df4ee8faecffd5af669251e7e299437c47ee13800da85b55d376f6e076ae6641"
+    ],
+    "data/chemistry.sqlite": [
+      "0487709b76bc91e9959a62254f912b79ef7b6b559ef2a72f93513a48e397b689",
+      "c017c1e8a93d9d557bdfbfb09fad2109d02835f268bdcdab5795c9a17b9e7089"
+    ],
+    "data/library.json": [
+      "8738f3f2003778febe9cfbba7b457ba2b8ebe8b1e1e4b704768cb41f3cc42552",
+      "479d92e6a3bdd3059fb0469a493e0285d962752adc0a25ad6a117943c7e1f579"
+    ]
+  },
+  "volumes": {
+    "payload/viewer-01.zip": [
+      "c102e1b051f30f52d1bf31458e382d054bc7a19e47d5554ee4bdc3e0f59114d3",
+      "95f60a3554fc0e5769c96cc90f2f62fdf7d9294805e413bada060f24bf65a81a"
+    ],
+    "payload/viewer-02.zip": [
+      "3a7cf9f44d20b5ee1535bfd3a416cabe0bbe83b10c64cdf881f4d927d84e612e",
+      "a7c17a2ec5139441354bff28bd4eaae78fb264c578e0fc3660a000fe95b3adf1"
+    ]
+  },
+  "sqlite": {
+    "angles": {
+      "identicalRows": 10540
+    },
+    "annotations": {
+      "identicalRows": 35
+    },
+    "atoms": {
+      "identicalRows": 6500
+    },
+    "bonds": {
+      "identicalRows": 6282
+    },
+    "books": {
+      "identicalRows": 5
+    },
+    "cells": {
+      "identicalRows": 1127
+    },
+    "chapters": {
+      "identicalRows": 15
+    },
+    "figures": {
+      "identicalRows": 4874
+    },
+    "fulltext": {
+      "identicalRows": 10621
+    },
+    "fulltext_config": {
+      "identicalRows": 1
+    },
+    "fulltext_content": {
+      "identicalRows": 10621
+    },
+    "fulltext_data": {
+      "identicalRows": 2040
+    },
+    "fulltext_docsize": {
+      "identicalRows": 10621
+    },
+    "fulltext_idx": {
+      "identicalRows": 2021
+    },
+    "lesson_steps": {
+      "identicalRows": 195
+    },
+    "lesson_visuals": {
+      "identicalRows": 272
+    },
+    "lessons": {
+      "identicalRows": 65
+    },
+    "metadata": {
+      "library_sha256": [
+        "8738f3f2003778febe9cfbba7b457ba2b8ebe8b1e1e4b704768cb41f3cc42552",
+        "479d92e6a3bdd3059fb0469a493e0285d962752adc0a25ad6a117943c7e1f579"
+      ]
+    },
+    "models": {
+      "identicalRows": 445
+    },
+    "pages": {
+      "identicalRows": 778
+    },
+    "path_steps": {
+      "identicalRows": 101
+    },
+    "paths": {
+      "identicalRows": 28
+    },
+    "reaction_species": {
+      "identicalRows": 727
+    },
+    "reactions": {
+      "identicalRows": 200
+    },
+    "related_models": {
+      "identicalRows": 1529
+    },
+    "relations": {
+      "identicalRows": 138
+    },
+    "states": {
+      "identicalRows": 3535
+    },
+    "table_data": {
+      "identicalRows": 56
+    },
+    "topic_visuals": {
+      "identicalRows": 2359
+    },
+    "topics": {
+      "identicalRows": 753
+    },
+    "visual_lessons": {
+      "identicalRows": 1873
+    },
+    "visual_parts": {
+      "identicalRows": 416
+    },
+    "visual_sources": {
+      "before": 2827,
+      "after": 2830,
+      "added": [
+        [
+          "demos/cell",
+          "B3-P25",
+          0
+        ],
+        [
+          "demos/cell/electrolysis",
+          "B3-P25",
+          0
+        ],
+        [
+          "demos/ions",
+          "B1-P58",
+          0
+        ]
+      ]
+    },
+    "visuals": {
+      "identicalRows": 1369
+    },
+    "vocabulary": {
+      "identicalRows": 496
+    }
+  },
+  "totalFiles": 17215,
+  "totalVolumes": 49,
+  "binariesIdentical": 6,
+  "assets": 1369,
+  "movedReferences": 0,
+  "supplementalPages": {
+    "demos/ions": {
+      "primary": "B1-P61",
+      "primaryPDF": 67,
+      "added": "B1-P58",
+      "addedPDF": 64
+    },
+    "demos/cell": {
+      "primary": "B3-P14",
+      "primaryPDF": 20,
+      "added": "B3-P25",
+      "addedPDF": 31
+    },
+    "demos/cell/electrolysis": {
+      "primary": "B3-P24",
+      "primaryPDF": 30,
+      "added": "B3-P25",
+      "addedPDF": 31
+    }
+  },
+  "scene": "904069e94a7dfb8941618f6761c72bbee3aec9c1dc48ad0989bdaa4c61ab2118",
+  "models": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e"
+}

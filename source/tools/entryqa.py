@@ -1,7 +1,8 @@
 """Exercise public HTML exports, their #step entry and the parent message API.
 Real MCP writes the bytes. Chromium receives only those bytes through a local,
-network-blocking fixture. No live account or internet connection required."""
-from tools.session import chem
+network-blocking fixture. --firefox-file uses file: URLs and the saved files
+directly in Firefox with an offline browser context. No live account required."""
+from tools.session import chem,release_binary
 from tools.personalqa import prepare
 from playwright.async_api import async_playwright
 from tempfile import TemporaryDirectory
@@ -10,6 +11,7 @@ import json,os,shutil,asyncio,hashlib,sys,secrets,time,re,functools
 folder=Path('work/step-entry');folder.mkdir(exist_ok=True)
 store=Path('dist/data')
 library=json.loads((store/'library.json').read_bytes())
+local_files='--firefox-file' in sys.argv
 open_pages='--open-pages' in sys.argv
 strict_pages='--strict-pages' in sys.argv or open_pages
 scan_pages='--pages' in sys.argv or strict_pages
@@ -43,7 +45,7 @@ def location(action):
  return 'B%d-D%d'%(book+1,paper+info['offset'])
 # Dispatch the same DOM actions as the player. This verifies the actual
 # resource and decoded pixels, not hit testing or physical touch latency.
-open_image="""async ({act,ref,pdf,guide})=>{
+open_image="""async ({act,ref,pdf,guide,name,primary})=>{
  const $=(sel)=>document.querySelector(sel)
  const visible=(el)=>el&&el.getClientRects().length&&!el.disabled
  const byAction=(value)=>Array.from(document.querySelectorAll('[data-act]')).find(b=>b.dataset.act===value&&visible(b))
@@ -61,6 +63,13 @@ open_image="""async ({act,ref,pdf,guide})=>{
    await closed
  }
  try{
+   if(guide){
+     const heading=dlg?.querySelector('h3')?.textContent
+     if(heading!==name)return {error:'guide differs from selected activity',heading,name}
+     const actions=[...dlg.querySelectorAll('[data-act]')].filter(visible).map(x=>x.dataset.act)
+     if(!actions.includes('source:'+primary))return {error:'primary page absent',primary}
+     if(!actions.includes(act))return {error:'guide link absent',act}
+   }
    if(!button)return {error:'button missing'}
    button.click()
    if(!dlg?.open)return {error:'page dialog did not open'}
@@ -99,7 +108,7 @@ async def main():
  repeat=int(os.getenv('ENTRY_REPEAT','1'))
  assert 1<=repeat<=30
  selected=selected*repeat
- run=('pages-' if scan_pages else '')+('all' if full else 'sample')
+ run=('file-' if local_files else '')+('pages-' if scan_pages else '')+('all' if full else 'sample')
  if out:=os.getenv('ENTRY_LOG'):
   assert Path(out).name==out and out not in ('.','..')
   run=out
@@ -107,8 +116,9 @@ async def main():
  stamp=json.load(open('work/build/scene-version.json'))
  with TemporaryDirectory(prefix='offline-',dir=folder.resolve())as base:
   profile=Path(base);prepare(profile)
-  async with chem(profile)as call,async_playwright()as api:
-   b=await api.chromium.launch(executable_path='/usr/bin/chromium',args=['--disable-webgl','--no-sandbox','--disable-dev-shm-usage'])
+  runtime=release_binary(sys.argv[sys.argv.index('--release')+1]) if '--release'in sys.argv else Path('work/chemview').resolve()
+  async with chem(profile,runtime)as call,async_playwright()as api:
+   b=await api.firefox.launch() if local_files else await api.chromium.launch(executable_path='/usr/bin/chromium',args=['--disable-webgl','--no-sandbox','--disable-dev-shm-usage'])
    context=await b.new_context(viewport=dict(width=1280,height=720),has_touch=True)
    # Give Chromium the exact exported document over a loopback fixture.
    # A random path serves one document at a time; no file or proxy endpoints.
@@ -127,10 +137,17 @@ async def main():
      pass
     finally:writer.close()
    unit='';body=b''
-   server=await asyncio.start_server(serve,'127.0.0.1',0)
-   origin='http://127.0.0.1:'+str(server.sockets[0].getsockname()[1])
+   server=None
+   if local_files:
+    await context.set_offline(True)
+    origin=''
+   else:
+    server=await asyncio.start_server(serve,'127.0.0.1',0)
+    origin='http://127.0.0.1:'+str(server.sockets[0].getsockname()[1])
    async def local(r):
-    if r.request.url.split('#')[0]==origin+unit and r.request.method=='GET':await r.continue_()
+    if local_files and r.request.url.startswith(profile.as_uri()+'/') and r.request.method=='GET':
+     await r.continue_()
+    elif not local_files and r.request.url.split('#')[0]==origin+unit and r.request.method=='GET':await r.continue_()
     else:
      errors.append(['external',r.request.url[:88]]);await r.abort()
    await context.route('**/*',local)
@@ -140,14 +157,22 @@ async def main():
     path=Path(files['folder'])
     assert path.is_relative_to(profile)
     manifest=json.loads((path/'materials.json').read_bytes())['materials']
+    a=batch[0]
     p=await context.new_page();p.set_default_timeout(25000)
     p.on('requestfailed',lambda req:errors.append([a['id'],'request failed',req.failure])if req.resource_type=='document'else None)
     p.on('pageerror',lambda e:errors.append([a['id'],'page',str(e)[:160]]))
-    await p.set_content('<!DOCTYPE html><body style="margin:0"><main></main>')
+    parent='<!DOCTYPE html><body style="margin:0"><main></main>'
+    if local_files:
+     fixture=path/'验收样课.html'
+     with fixture.open('x',encoding='utf-8') as f:f.write(parent)
+     await p.goto(fixture.as_uri())
+    else:await p.set_content(parent)
     await p.evaluate(collector)
     for i,a in enumerate(batch):
      record=next(x for x in manifest if x['id']==a['id'])
-     body=(path/record['files']['html']).read_bytes()
+     scene=(path/record['files']['html']).resolve()
+     assert scene.is_relative_to(path) and scene.suffix=='.html'
+     body=scene.read_bytes()
      rows=json.loads((store/'media'/(a['key']+'.steps.json')).read_bytes()) if a.get('stepCount') else []
      count=len(rows)
      images=image_data(a,body) if scan_pages else {}
@@ -155,7 +180,7 @@ async def main():
      async def click_page(act,ref,step,guide):
       key=('guide/' if guide else 'direct/')+act
       if key in opened:return
-      payload=dict(act=act,ref=ref,pdf=pages[ref]['pdf'],guide=guide)
+      payload=dict(act=act,ref=ref,pdf=pages[ref]['pdf'],guide=guide,name=a['name'],primary=a['source'])
       try:
        result=await asyncio.wait_for(p.frame(name='live').evaluate(open_image,payload),10)
       except Exception as exc:
@@ -173,7 +198,7 @@ async def main():
       if open_pages and not guide_checked:
        for ref in images:await click_page('source:'+ref,ref,step,True)
        guide_checked=True
-     unit='/'+secrets.token_hex(16)+'/unit.html'
+     unit=scene.as_uri() if local_files else '/'+secrets.token_hex(16)+'/unit.html'
      before=len(errors)
      start=time.perf_counter()
      await p.evaluate("""([url,n])=>{
@@ -217,6 +242,10 @@ async def main():
        await p.wait_for_function('messages.length',polling=20)
        if await p.evaluate('messages[0].event')!='invalidStep':errors.append([a['id'],'invalid step accepted',val])
        extra+=1
+     if local_files:
+      view=p.frame(name='live')
+      if not view or await view.evaluate("location.protocol")!='file:':
+       errors.append([a['id'],'local scene did not run as file'])
      if strict_pages and local_gaps:errors.append([a['id'],'locator only',sorted(local_gaps)])
      checks.append(dict(id=a['id'],sha256=hashlib.sha256(body).hexdigest(),bytes=len(body),length=count,confirmed=confirmed,errors=len(errors)-before,
       elapsedMs=round(1000*(time.perf_counter()-start)),events=await p.evaluate('window.trace')))
@@ -227,7 +256,8 @@ async def main():
      if len(errors)>before:print('problem',str(errors[before:])[:330],flush=True)
     await p.close()
     shutil.rmtree(path)
-    res=dict(snapshot=stamp,browser=b.version,resources=len(checks),steps=sum(x['confirmed']for x in checks),requested=sum(x['length']for x in checks),injections=extra,checks=checks,errors=errors)
+    res=dict(snapshot=stamp,browser=b.version,transport='firefox-file-offline' if local_files else 'chromium-loopback',resources=len(checks),steps=sum(x['confirmed']for x in checks),requested=sum(x['length']for x in checks),injections=extra,checks=checks,errors=errors)
+    res['runtimeSHA256']=hashlib.sha256(runtime.read_bytes()).hexdigest()
     if scan_pages:
      res['pages']=dict(
       strict=strict_pages,open=open_pages,
@@ -239,7 +269,8 @@ async def main():
       opened=sum(len(c.get('opened',{}))for c in checks))
     (folder/(run+'.json')).write_text(json.dumps(res,ensure_ascii=False,indent=1))
     print(len(checks),res['steps'],extra,len(errors),flush=True)
-   server.close();await server.wait_closed()
+   if server is not None:
+    server.close();await server.wait_closed()
    await b.close()
  if scan_pages:print('pages',res['pages'],flush=True)
  assert not errors,errors[:4]

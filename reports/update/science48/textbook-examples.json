@@ -1,0 +1,689 @@
+{
+ "started": "2026-12-27T09:57:43.390679+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/textbook_examples.py --out work/seewo-audit/current",
+ "input": {
+  "src/models.json": "0ad5c2df90f83aa1f94b4e6a02ab80683cf6067f503757539c7b1eb06c55a4fd",
+  "dist/data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "dist/data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "books/26-Chemistry-01.pdf": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2",
+  "books/30-Chemistry-05.pdf": "ee437af18796525aacc98ebb261d02eaa90370236cda26cb120be4d515e64cf1"
+ },
+ "cases": [
+  {
+   "id": "lab/mol/S8",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B1-P100",
+    "pdf": "26-Chemistry-01.pdf",
+    "pdfPage": 106,
+    "anchor": "单斜硫",
+    "name": "环八硫",
+    "formula": "S8",
+    "actualNote": "正交硫和单斜硫都含有冠状的S₈分子，晶体中分子的排列不同。这里单独显示一个分子的计算构象，不能据此区分两种晶型。",
+    "origin": "PubChem 3D · CID 66348",
+    "expectedConnectivity": "S1SSSSSSS1",
+    "expectedKey": "JLQNHALFVCURHW-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 26-Chemistry-01.pdf PDF 第 106 页，定位“单斜硫”，对照 #lab/mol/S8 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/chloropropane1",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P26",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 33,
+    "anchor": "1-氯丙烷",
+    "name": "1-氯丙烷",
+    "formula": "C3H7Cl",
+    "actualNote": "丙烷端碳上的一个氢被氯替代，另一种位置异构体为2-氯丙烷。",
+    "origin": "PubChem 3D · CID 10899",
+    "expectedConnectivity": "ClCCC",
+    "expectedKey": "SNMVRZFUUCLYTO-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 33 页，定位“1-氯丙烷”，对照 #lab/mol/chloropropane1 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/ethoxypropane",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P56",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 63,
+    "anchor": "乙醇钠",
+    "name": "1-乙氧基丙烷",
+    "formula": "C5H12O",
+    "actualNote": "由教材思考题推导。乙氧基替代1-溴丙烷中的溴，形成乙基与正丙基通过氧相连的醚。",
+    "origin": "PubChem 3D · CID 12340",
+    "expectedConnectivity": "CCOCCC",
+    "expectedKey": "NVJUHMXYKCUMQA-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 63 页，定位“乙醇钠”，对照 #lab/mol/ethoxypropane 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/butanenitrile",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P56",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 63,
+    "anchor": "NaCN",
+    "name": "丁腈",
+    "formula": "C4H7N",
+    "actualNote": "由教材思考题推导。按氰基的碳端与正丙基相连，腈基中的碳也计入主链。",
+    "origin": "PubChem 3D · CID 8008",
+    "expectedConnectivity": "N#CCCC",
+    "expectedKey": "KVNRLNFWIYMESJ-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 63 页，定位“NaCN”，对照 #lab/mol/butanenitrile 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/ethylpropionate",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P90",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 97,
+    "anchor": "浓硫酸",
+    "name": "丙酸乙酯",
+    "formula": "C5H10O2",
+    "actualNote": "把本页的酯化通式具体化为丙酸和乙醇。辨认与羰基碳直接相连的乙基，以及通过氧相连的另一个乙基。",
+    "origin": "PubChem 3D · CID 7749",
+    "expectedConnectivity": "CCOC(=O)CC",
+    "expectedKey": "FKRCODPIKNYEAC-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 97 页，定位“浓硫酸”，对照 #lab/mol/ethylpropionate 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/ethylbenzoate",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P92",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 99,
+    "anchor": "苯甲酸甲酯",
+    "name": "苯甲酸乙酯",
+    "formula": "C9H10O2",
+    "actualNote": "用教材的酯命名规则作对照。保留苯甲酰基，把苯甲酸甲酯中接在单键氧上的甲基换为乙基。",
+    "origin": "PubChem 3D · CID 7165",
+    "expectedConnectivity": "O=C(OCC)c1ccccc1",
+    "expectedKey": "MTZQAGJQAFMTAQ-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 99 页，定位“苯甲酸甲酯”，对照 #lab/mol/ethylbenzoate 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/aminobutyricS",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P102",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 109,
+    "anchor": "五肽",
+    "name": "L-2-氨基丁酸",
+    "formula": "C4H9NO2",
+    "actualNote": "第4题中含乙基侧链的残基对应2-氨基丁酸。原图未指定构型，这里以(S)构型的中性式为例，水溶液中形态随pH而变。",
+    "origin": "PubChem 3D · CID 80283",
+    "expectedConnectivity": "CC[C@H](N)C(O)=O",
+    "expectedKey": "QWCKQJZIFLGMSD-VKHMYHEASA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 109 页，定位“五肽”，对照 #lab/mol/aminobutyricS 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/methoxyethylcyanoacrylate",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P107",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 114,
+    "anchor": "图2-5-3",
+    "name": "2-甲氧基乙基α-氰基丙烯酸酯",
+    "formula": "C7H9NO3",
+    "actualNote": "按图2-5-3的A识别。酯基以外还有一个醚键，注意与酯基的碳氧单键区分。结构示例不代表临床适用性。",
+    "origin": "PubChem 3D · CID 119721",
+    "expectedConnectivity": "C=C(C#N)C(=O)OCCOC",
+    "expectedKey": "JYTXVMYBYRTJTI-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 114 页，定位“图2-5-3”，对照 #lab/mol/methoxyethylcyanoacrylate 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/methoxyethanol",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P107",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 114,
+    "anchor": "图2-5-3",
+    "name": "2-甲氧基乙醇",
+    "formula": "C3H8O2",
+    "actualNote": "由图2-5-3中A的酯基和醇残基推断的醇。含一个醇羟基和一个醚键，仅用于结构分析。",
+    "origin": "PubChem 3D · CID 8019",
+    "expectedConnectivity": "OCCOC",
+    "expectedKey": "XNWFRZJHXBZDAG-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 114 页，定位“图2-5-3”，对照 #lab/mol/methoxyethanol 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/methoxyethane",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P138",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 145,
+    "anchor": "红外",
+    "name": "甲氧基乙烷",
+    "formula": "C3H8O",
+    "actualNote": "第6题的同分异构体之一，也叫甲乙醚。与丙醇分子式相同，分子内没有O—H键，不能符合题给羟基吸收。",
+    "origin": "PubChem 3D · CID 10903",
+    "expectedConnectivity": "COCC",
+    "expectedKey": "XOBKSJJDNFUZPF-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 145 页，定位“红外”，对照 #lab/mol/methoxyethane 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/hexene1",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P138",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 145,
+    "anchor": "丙酸",
+    "name": "1-己烯",
+    "formula": "C6H12",
+    "actualNote": "双键位于链端，末端碳连接两个氢，没有顺反异构。按第8题的强氧化断裂思路，不会只得到丙酸。",
+    "origin": "PubChem 3D · CID 11597",
+    "expectedConnectivity": "C=CCCCC",
+    "expectedKey": "LIKMAJRDDDTEIG-UHFFFAOYSA-N",
+    "doubleBondPosition": 1,
+    "carbonsAfterCleavage": [
+     1,
+     5
+    ],
+    "expectedProducts": [
+     "二氧化碳",
+     "正戊酸"
+    ],
+    "applicable": "第 7 题给定直链己烯、酸性高锰酸钾强氧化。末端碳按彻底氧化处理。"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 145 页，定位“丙酸”，对照 #lab/mol/hexene1 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/hexene3Z",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P138",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 145,
+    "anchor": "丙酸",
+    "name": "顺-3-己烯",
+    "formula": "C6H12",
+    "actualNote": "两个乙基在双键同侧。按第8题条件氧化断裂，两段都生成丙酸，不能只凭产物确定为顺式。",
+    "origin": "PubChem 3D · CID 643783",
+    "expectedConnectivity": "CC/C=C\\CC",
+    "expectedKey": "ZQDPJFUHLCOCRG-WAYWQWQTSA-N",
+    "priorityNeighbors": [
+     1,
+     2
+    ],
+    "dotNormalized": 0.9999999963361724,
+    "expectedStereo": "Z",
+    "doubleBondPosition": 3,
+    "carbonsAfterCleavage": [
+     3,
+     3
+    ],
+    "expectedProducts": [
+     "丙酸",
+     "丙酸"
+    ],
+    "applicable": "第 7 题给定直链己烯、酸性高锰酸钾强氧化。末端碳按彻底氧化处理。"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 145 页，定位“丙酸”，对照 #lab/mol/hexene3Z 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/hexene3E",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P138",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 145,
+    "anchor": "丙酸",
+    "name": "反-3-己烯",
+    "formula": "C6H12",
+    "actualNote": "两个乙基分居双键两侧。与顺式断裂后同样得到丙酸，题给证据只能确定双键位置。",
+    "origin": "PubChem 3D · CID 638066",
+    "expectedConnectivity": "CC/C=C/CC",
+    "expectedKey": "ZQDPJFUHLCOCRG-AATRIKPKSA-N",
+    "priorityNeighbors": [
+     1,
+     2
+    ],
+    "dotNormalized": -0.9999544466104675,
+    "expectedStereo": "E",
+    "doubleBondPosition": 3,
+    "carbonsAfterCleavage": [
+     3,
+     3
+    ],
+    "expectedProducts": [
+     "丙酸",
+     "丙酸"
+    ],
+    "applicable": "第 7 题给定直链己烯、酸性高锰酸钾强氧化。末端碳按彻底氧化处理。"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 145 页，定位“丙酸”，对照 #lab/mol/hexene3E 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/butyric",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P138",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 145,
+    "anchor": "丙酸",
+    "name": "正丁酸",
+    "formula": "C4H8O2",
+    "actualNote": "用于排除第8题的候选。若直链烯烃为2-己烯，强氧化断裂可得含4个碳的正丁酸和含2个碳的乙酸。",
+    "origin": "PubChem 3D · CID 264",
+    "expectedConnectivity": "OC(=O)CCC",
+    "expectedKey": "FERIUCNNQQJTOY-UHFFFAOYSA-N",
+    "doubleBondPosition": 2,
+    "carbonsAfterCleavage": [
+     2,
+     4
+    ],
+    "expectedProducts": [
+     "乙酸",
+     "正丁酸"
+    ],
+    "applicable": "第 7 题给定直链己烯、酸性高锰酸钾强氧化。末端碳按彻底氧化处理。"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 145 页，定位“丙酸”，对照 #lab/mol/butyric 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/pentanoic",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P138",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 145,
+    "anchor": "丙酸",
+    "name": "正戊酸",
+    "formula": "C5H10O2",
+    "actualNote": "用于排除第8题的候选。若直链烯烃为1-己烯，强氧化断裂可得到含5个碳的正戊酸，端位的碳可氧化为二氧化碳。",
+    "origin": "PubChem 3D · CID 7991",
+    "expectedConnectivity": "OC(=O)CCCC",
+    "expectedKey": "NQPDZGIKBAWPEJ-UHFFFAOYSA-N",
+    "doubleBondPosition": 1,
+    "carbonsAfterCleavage": [
+     1,
+     5
+    ],
+    "expectedProducts": [
+     "二氧化碳",
+     "正戊酸"
+    ],
+    "applicable": "第 7 题给定直链己烯、酸性高锰酸钾强氧化。末端碳按彻底氧化处理。"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 145 页，定位“丙酸”，对照 #lab/mol/pentanoic 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/dimethylethylheptaneRR",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P10",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 17,
+    "anchor": "二甲基",
+    "name": "2,4-二甲基-3-乙基庚烷",
+    "formula": "C11H24",
+    "actualNote": "按原页教学命名。教材给定连接关系，未指定立体构型。这里选(3R,4R)的一种计算构象，转动后最长连续碳链仍含7个碳。",
+    "origin": "RDKit · MMFF94",
+    "expectedConnectivity": "CC(C)C(CC)C(C)CCC",
+    "expectedKey": "OBCGEYFMJYXFJV-UHFFFAOYSA-N",
+    "CIP": [
+     [
+      3,
+      "R"
+     ],
+     [
+      5,
+      "R"
+     ]
+    ],
+    "longestChain": 7
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 17 页，定位“二甲基”，对照 #lab/mol/dimethylethylheptaneRR 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/jasmineE",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P86",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 93,
+    "anchor": "茉莉醛",
+    "name": "题图茉莉醛（E）",
+    "formula": "C14H18O",
+    "actualNote": "严格按第7题的连接关系，正戊基与苯基连在同一个双键碳上。图中未指定构型，这里取苯基与醛基分居双键两侧的例子。勿按市售香料同名物替换。",
+    "origin": "PubChem 3D · CID 637519",
+    "expectedConnectivity": "O=CC=C(c1ccccc1)CCCCC",
+    "expectedKey": "YUAITQQHORRQFR-UHFFFAOYSA-N",
+    "priorityNeighbors": [
+     7,
+     15
+    ],
+    "dotNormalized": -0.9999101315137952,
+    "expectedStereo": "E"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 93 页，定位“茉莉醛”，对照 #lab/mol/jasmineE 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/jasmineZ",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P86",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 93,
+    "anchor": "茉莉醛",
+    "name": "题图茉莉醛（Z）",
+    "formula": "C14H18O",
+    "actualNote": "按第7题的连接关系，正戊基与苯基连在同一个双键碳上。图中未指定构型，这里取苯基与醛基位于双键同侧的例子。E式和Z式都只有一个醛基。",
+    "origin": "PubChem 3D · CID 9794234",
+    "expectedConnectivity": "O=CC=C(c1ccccc1)CCCCC",
+    "expectedKey": "YUAITQQHORRQFR-UHFFFAOYSA-N",
+    "priorityNeighbors": [
+     7,
+     15
+    ],
+    "dotNormalized": 0.9999999985763036,
+    "expectedStereo": "Z"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 93 页，定位“茉莉醛”，对照 #lab/mol/jasmineZ 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/artemether",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P114",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 121,
+    "anchor": "图3-1-1",
+    "name": "蒿甲醚",
+    "formula": "C16H26O5",
+    "actualNote": "图3-1-1所示构型。与青蒿素比较，过氧桥仍在，可在原内酯羰基碳处找到连有甲氧基的饱和碳。三维模型用于辨认结构。",
+    "origin": "PubChem 3D · CID 68911",
+    "wedges": [
+     {
+      "center": 6,
+      "wedgeTo": 1,
+      "otherNeighbours": [
+       7,
+       8
+      ],
+      "front": false,
+      "expectedSign": 1,
+      "det_A3": 2.9297847855180006
+     },
+     {
+      "center": 7,
+      "wedgeTo": 22,
+      "otherNeighbours": [
+       6,
+       9
+      ],
+      "front": false,
+      "expectedSign": -1,
+      "det_A3": -2.100447757258
+     },
+     {
+      "center": 8,
+      "wedgeTo": 23,
+      "otherNeighbours": [
+       6,
+       11
+      ],
+      "front": false,
+      "expectedSign": 1,
+      "det_A3": 2.060226467906
+     },
+     {
+      "center": 9,
+      "wedgeTo": 18,
+      "otherNeighbours": [
+       7,
+       14
+      ],
+      "front": false,
+      "expectedSign": -1,
+      "det_A3": -2.662457975018
+     },
+     {
+      "center": 10,
+      "wedgeTo": 3,
+      "otherNeighbours": [
+       2,
+       6
+      ],
+      "front": false,
+      "expectedSign": 1,
+      "det_A3": 2.359885491863
+     },
+     {
+      "center": 12,
+      "wedgeTo": 19,
+      "otherNeighbours": [
+       8,
+       17
+      ],
+      "front": true,
+      "expectedSign": 1,
+      "det_A3": 2.454462984212
+     },
+     {
+      "center": 15,
+      "wedgeTo": 20,
+      "otherNeighbours": [
+       2,
+       16
+      ],
+      "front": true,
+      "expectedSign": 1,
+      "det_A3": 2.616354800196001
+     },
+     {
+      "center": 15,
+      "wedgeTo": 4,
+      "otherNeighbours": [
+       2,
+       16
+      ],
+      "front": false,
+      "expectedSign": -1,
+      "det_A3": -2.279570841399
+     },
+     {
+      "center": 17,
+      "wedgeTo": 5,
+      "otherNeighbours": [
+       3,
+       12
+      ],
+      "front": true,
+      "expectedSign": -1,
+      "det_A3": -2.181403016979
+     }
+    ]
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 121 页，定位“图3-1-1”，对照 #lab/mol/artemether 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/hexane",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P8",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 15,
+    "anchor": "同系列",
+    "name": "正己烷",
+    "formula": "C6H14",
+    "actualNote": "按本页同系物定义举例。支链数为零的六碳烷烃。碳链可以因单键旋转而弯曲，直链是连接关系的描述。",
+    "origin": "PubChem 3D · CID 8058",
+    "expectedConnectivity": "CCCCCC",
+    "expectedKey": "VLKZOEOYAKHREP-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 15 页，定位“同系列”，对照 #lab/mol/hexane 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/heptene1",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P8",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 15,
+    "anchor": "同系列",
+    "name": "1-庚烯",
+    "formula": "C7H14",
+    "actualNote": "按本页同系物定义举例。链状单烯烃同系列的七碳例子。双键在链端，端碳连接两个氢。",
+    "origin": "PubChem 3D · CID 11610",
+    "expectedConnectivity": "C=CCCCCC",
+    "expectedKey": "ZGEGCLOFRBLKSE-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 15 页，定位“同系列”，对照 #lab/mol/heptene1 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/hexyne1",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P8",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 15,
+    "anchor": "同系列",
+    "name": "1-己炔",
+    "formula": "C6H10",
+    "actualNote": "按本页同系物定义举例。链状单炔烃同系列的六碳例子。观察与三键碳直接相连的原子沿三键轴排列。",
+    "origin": "PubChem 3D · CID 12732",
+    "expectedConnectivity": "C#CCCCC",
+    "expectedKey": "CGHIBGNXEGJPQZ-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 15 页，定位“同系列”，对照 #lab/mol/hexyne1 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/heptyne1",
+   "severity": "P0",
+   "expected": "核对原书题干或图式、连接关系、具体例子及推断边界。适用时另核双键构型、实虚楔方向和氧化断裂。",
+   "actual": {
+    "expectedSource": "B5-P8",
+    "pdf": "30-Chemistry-05.pdf",
+    "pdfPage": 15,
+    "anchor": "同系列",
+    "name": "1-庚炔",
+    "formula": "C7H12",
+    "actualNote": "按本页同系物定义举例。与1-己炔相比，三键仍在同一端，组成上多一个CH₂。三键以外的整条碳链不必共线。",
+    "origin": "PubChem 3D · CID 12350",
+    "expectedConnectivity": "C#CCCCCC",
+    "expectedKey": "YVXHZKKCZYLQOP-UHFFFAOYSA-N"
+   },
+   "evidence": "textbook-examples.json",
+   "steps": "查看 30-Chemistry-05.pdf PDF 第 15 页，定位“同系列”，对照 #lab/mol/heptyne1 及同 ID 的导出 JSON。",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "textbook_examples.py": "ff873cd651fa76058d4125712b25aec2e6bf65bdedf71c5f4f5fb78fe186dedc",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "实际原书图式、题干和举例。只按原书实/虚楔读取立体符号。三维向量均来自交付世界坐标，单位 Å。其余来源、连线和 GLB 另见 models。",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 23
+ },
+ "finished": "2026-12-27T09:57:45.572061+00:00"
+}

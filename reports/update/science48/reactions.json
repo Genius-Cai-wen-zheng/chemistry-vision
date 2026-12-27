@@ -1,0 +1,8405 @@
+{
+ "started": "2026-12-27T09:57:45.974224+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+ "input": {
+  "dist/data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "src/organic-data.json": "3a8778f5c012a21757a5b86fb5fa1f6c9e0ffbfc54fba458944adc632dab6de7",
+  "src/models.json": "0ad5c2df90f83aa1f94b4e6a02ab80683cf6067f503757539c7b1eb06c55a4fd"
+ },
+ "cases": [
+  {
+   "id": "reactions/index",
+   "severity": "P0",
+   "expected": "所有有机反应和黑板示例均已纳入",
+   "actual": {
+    "organic": 200,
+    "board": 17
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/0",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙烯水合",
+    "formula": "CH₂=CH₂ + H₂O → CH₃CH₂OH",
+    "condition": "酸催化，适宜温度和压强",
+    "limit": "按教材列生成乙醇的方向。水合可逆，改变条件也能使乙醇脱水。",
+    "refs": [
+     "B5-P49",
+     "B2-P107",
+     "B5-P70",
+     "B5-P117"
+    ],
+    "teachingCues": "酸催化 温度 压强",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4",
+     "H2O",
+     "CH3CH2OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/1",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醇消去",
+    "formula": "CH₃CH₂OH → CH₂=CH₂↑ + H₂O",
+    "condition": "浓硫酸，迅速加热至约 170 ℃",
+    "limit": "此处是分子内脱水。温度较低时还可能发生分子间脱水生成乙醚。",
+    "refs": [
+     "B5-P52",
+     "B5-P63",
+     "B5-P70",
+     "B5-P117"
+    ],
+    "teachingCues": "浓硫酸 迅速 170",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CH2OH",
+     "C2H4",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/2",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醇氧化",
+    "formula": "2CH₃CH₂OH + O₂ → 2CH₃CHO + 2H₂O",
+    "condition": "铜或银催化，加热",
+    "limit": "以生成乙醛为例。乙醛还能进一步氧化，完全燃烧则会破坏原碳骨架。",
+    "refs": [
+     "B2-P110",
+     "B5-P48",
+     "B5-P64",
+     "B5-P117",
+     "B5-P70",
+     "B5-P130"
+    ],
+    "teachingCues": "铜 银 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CH2OH",
+     "O2",
+     "CH3CHO",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 12,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/3",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醛还原",
+    "formula": "CH₃CHO + H₂ → CH₃CH₂OH",
+    "condition": "催化剂，适宜条件下加氢",
+    "limit": "观察的是醛基加氢。与乙醇催化氧化相比，总式中的其他反应物和产物也不同。",
+    "refs": [
+     "B5-P53",
+     "B5-P78",
+     "B5-P86",
+     "B5-P117"
+    ],
+    "teachingCues": "催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CHO",
+     "H2",
+     "CH3CH2OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/4",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醛氧化",
+    "formula": "2CH₃CHO + O₂ → 2CH₃COOH",
+    "condition": "催化剂，加热",
+    "limit": "本式用氧气作氧化剂。若在碱性溶液中用银氨溶液氧化，应考虑羧酸盐。",
+    "refs": [
+     "B5-P53",
+     "B5-P117"
+    ],
+    "teachingCues": "催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CHO",
+     "O2",
+     "CH3COOH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 8,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/5",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸酯化",
+    "formula": "CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O",
+    "condition": "浓硫酸催化，加热",
+    "limit": "这是可逆反应。模型未标记同位素，酯基中与乙基相连的单键氧对应示踪位置。",
+    "refs": [
+     "B5-P64",
+     "B2-P113",
+     "B5-P70",
+     "B5-P92",
+     "B5-P13"
+    ],
+    "teachingCues": "浓硫酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOH",
+     "CH3CH2OH",
+     "CH3COOCH2CH3",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 10,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/6",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "酯的水解",
+    "formula": "CH₃COOCH₂CH₃ + H₂O ⇌ CH₃COOH + CH₃CH₂OH",
+    "condition": "稀酸催化，加热",
+    "limit": "酸性水解是酯化的逆反应。足量强碱条件下要写成羧酸盐和醇。",
+    "refs": [
+     "B5-P92",
+     "B5-P64",
+     "B5-P70"
+    ],
+    "teachingCues": "稀酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOCH2CH3",
+     "H2O",
+     "CH3COOH",
+     "CH3CH2OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 10,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/7",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "烯烃加氢",
+    "formula": "CH₂=CH₂ + H₂ → CH₃CH₃",
+    "condition": "镍等催化剂，适宜温度",
+    "limit": "教材的加氢示例为丙烯。此处换用乙烯，观察平面结构与碳碳单键周围构型的差别。",
+    "refs": [
+     "B5-P30",
+     "B2-P99"
+    ],
+    "teachingCues": "镍",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4",
+     "H2",
+     "C2H6"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/8",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "氯化氢加成",
+    "formula": "CH₂=CH₂ + HCl → CH₃CH₂Cl",
+    "condition": "催化剂，适宜条件",
+    "limit": "对不对称的烯烃还要考虑加成方向。这里使用氯化氢，不能换写为氯气。",
+    "refs": [
+     "B5-P48",
+     "B5-P117"
+    ],
+    "teachingCues": "催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4",
+     "HCl",
+     "C2H5Cl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 5,
+       "Cl": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/9",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲烷取代",
+    "formula": "CH₄ + Cl₂ → CH₃Cl + HCl",
+    "condition": "光照，列出第一次取代",
+    "limit": "一氯甲烷仍有碳氢键，还可继续取代。总产物中通常有多种氯代甲烷。",
+    "refs": [
+     "B2-P87",
+     "B5-P26",
+     "B5-P48",
+     "B5-P13"
+    ],
+    "teachingCues": "光照",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH4",
+     "Cl2",
+     "CH3Cl",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 1,
+       "H": 4,
+       "Cl": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/10",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲烷燃烧",
+    "formula": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+    "condition": "氧气充足，点燃",
+    "limit": "适用于完全燃烧。缺氧时还可能生成一氧化碳或碳。",
+    "refs": [
+     "B2-P94",
+     "B5-P27",
+     "B2-P58"
+    ],
+    "teachingCues": "氧气充足 点燃",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH4",
+     "O2",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 1,
+       "H": 4,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/11",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醇燃烧",
+    "formula": "CH₃CH₂OH + 3O₂ → 2CO₂ + 3H₂O",
+    "condition": "氧气充足，点燃",
+    "limit": "与乙醇催化氧化成乙醛比较。完全燃烧时碳碳键也断裂，原碳骨架不再保留。",
+    "refs": [
+     "B2-P110",
+     "B5-P64"
+    ],
+    "teachingCues": "氧气充足 点燃",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CH2OH",
+     "O2",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "O": 7
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/12",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "一氯甲烷继续氯代",
+    "formula": "CH₃Cl + Cl₂ → CH₂Cl₂ + HCl",
+    "condition": "光照，列出第二次取代",
+    "limit": "二氯甲烷的碳周围呈四面体构型。选不同的氢被取代，不会得到两种二氯甲烷。",
+    "refs": [
+     "B2-P87",
+     "B5-P27"
+    ],
+    "teachingCues": "光照",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3Cl",
+     "Cl2",
+     "CH2Cl2",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 1,
+       "H": 3,
+       "Cl": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/13",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "二氯甲烷继续氯代",
+    "formula": "CH₂Cl₂ + Cl₂ → CHCl₃ + HCl",
+    "condition": "光照，列出第三次取代",
+    "limit": "本式单列逐级取代的一步。混合物中可能仍有氯代程度不同的其他物质。",
+    "refs": [
+     "B2-P87",
+     "B5-P27"
+    ],
+    "teachingCues": "光照",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH2Cl2",
+     "Cl2",
+     "CCl3H",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 1,
+       "H": 2,
+       "Cl": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/14",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "三氯甲烷继续氯代",
+    "formula": "CHCl₃ + Cl₂ → CCl₄ + HCl",
+    "condition": "光照，列出第四次取代",
+    "limit": "四氯化碳没有碳氢键，不能再按前几步的方式继续取代氢。",
+    "refs": [
+     "B2-P87",
+     "B5-P27"
+    ],
+    "teachingCues": "光照",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CCl3H",
+     "Cl2",
+     "CCl4",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 1,
+       "H": 1,
+       "Cl": 5
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/15",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙烷的一氯取代",
+    "formula": "CH₃CH₃ + Cl₂ → CH₃CH₂Cl + HCl",
+    "condition": "光照，列出一氯取代",
+    "limit": "只有一种一氯代物，仍可继续氯代生成多种取代产物。",
+    "refs": [
+     "B5-P26",
+     "B5-P27"
+    ],
+    "teachingCues": "光照",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H6",
+     "Cl2",
+     "C2H5Cl",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "Cl": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/16",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "十六烷裂化",
+    "formula": "CH₃(CH₂)₁₄CH₃ → CH₃(CH₂)₆CH₃ + CH₂=CH(CH₂)₅CH₃",
+    "condition": "催化剂，加热",
+    "limit": "原式只给分子式。模型选正辛烷和 1-辛烯示例，实际裂化可能得到多种产物。",
+    "refs": [
+     "B2-P96",
+     "B2-P97"
+    ],
+    "teachingCues": "催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "hexadecane",
+     "octane",
+     "octene1"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 16,
+       "H": 34
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/17",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "辛烷完全燃烧",
+    "formula": "2CH₃(CH₂)₆CH₃ + 25O₂ → 16CO₂ + 18H₂O",
+    "condition": "氧气充足，点燃",
+    "limit": "教材以 C₈H₁₈ 示意汽油组分，模型选正辛烷。汽油本身是混合物。",
+    "refs": [
+     "B2-P96",
+     "B5-P27"
+    ],
+    "teachingCues": "氧气充足 点燃",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "octane",
+     "O2",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 16,
+       "H": 36,
+       "O": 50
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/18",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烷完全燃烧",
+    "formula": "CH₃CH₂CH₃ + 5O₂ → 3CO₂ + 4H₂O",
+    "condition": "氧气充足，点燃",
+    "limit": "这是液化石油气中一种组分的燃烧。比较等质量和等物质的量的耗氧量时要分别计算。",
+    "refs": [
+     "B2-P107",
+     "B5-P27"
+    ],
+    "teachingCues": "氧气充足 点燃",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H8",
+     "O2",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8,
+       "O": 10
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/19",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丁烷完全燃烧",
+    "formula": "2CH₃CH₂CH₂CH₃ + 13O₂ → 8CO₂ + 10H₂O",
+    "condition": "氧气充足，点燃",
+    "limit": "模型选正丁烷。异丁烷的结构不同，完全燃烧的物质的量之比相同。",
+    "refs": [
+     "B2-P107",
+     "B5-P27"
+    ],
+    "teachingCues": "氧气充足 点燃",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "nButane",
+     "O2",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 8,
+       "H": 20,
+       "O": 26
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/20",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙烯完全燃烧",
+    "formula": "CH₂=CH₂ + 3O₂ → 2CO₂ + 2H₂O",
+    "condition": "氧气充足，点燃",
+    "limit": "教材描述在空气中燃烧时可伴有黑烟。这里只配平完全燃烧的理想情况。",
+    "refs": [
+     "B2-P98"
+    ],
+    "teachingCues": "氧气充足 点燃",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4",
+     "O2",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 4,
+       "O": 6
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/21",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙烯与溴加成",
+    "formula": "CH₂=CH₂ + Br₂ → BrCH₂CH₂Br",
+    "condition": "溴的四氯化碳溶液，常温",
+    "limit": "溶剂不参加本式。与取代反应比较，这里没有生成溴化氢。",
+    "refs": [
+     "B2-P98",
+     "B5-P29",
+     "B5-P48",
+     "B5-P13"
+    ],
+    "teachingCues": "四氯化碳 常温|第一步",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4",
+     "Br2",
+     "C2H4Br2"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 4,
+       "Br": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/22",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙烯与氯气加成",
+    "formula": "CH₂=CH₂ + Cl₂ → ClCH₂CH₂Cl",
+    "condition": "适宜的加成条件，避开强光",
+    "limit": "据课后题补全。乙烷的光照氯代有多步取代，产物选择性与本式不同。",
+    "refs": [
+     "B2-P107",
+     "B5-P44",
+     "B5-P30"
+    ],
+    "teachingCues": "避|暗",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4",
+     "Cl2",
+     "dichloroethane"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 4,
+       "Cl": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/23",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙烯与溴化氢加成",
+    "formula": "CH₂=CH₂ + HBr → CH₃CH₂Br",
+    "condition": "按教材示例，催化条件",
+    "limit": "双键两端等价。和溴单质加成相比，产物中每个分子只含一个溴原子。",
+    "refs": [
+     "B5-P49",
+     "B5-P117"
+    ],
+    "teachingCues": "催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4",
+     "HBr",
+     "C2H5Br"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 5,
+       "Br": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/24",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯加氢",
+    "formula": "CH₃CH=CH₂ + H₂ → CH₃CH₂CH₃",
+    "condition": "镍、铂或钯等催化剂",
+    "limit": "氢气消耗量与被加氢的不饱和键有关。此处只含一个碳碳双键。",
+    "refs": [
+     "B5-P30"
+    ],
+    "teachingCues": "镍",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H6",
+     "H2",
+     "C3H8"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/25",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯与溴加成",
+    "formula": "CH₃CH=CH₂ + Br₂ → CH₃CHBrCH₂Br",
+    "condition": "溴的四氯化碳溶液，常温",
+    "limit": "教材只指定连接方式。模型选 S 构型举例，非手性条件下还生成其 R 对映体。",
+    "refs": [
+     "B5-P30"
+    ],
+    "teachingCues": "四氯化碳 常温|第一步",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H6",
+     "Br2",
+     "dibromopropaneS"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 6,
+       "Br": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/26",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯与氯气加成",
+    "formula": "CH₃CH=CH₂ + Cl₂ → CH₃CHClCH₂Cl",
+    "condition": "四氯化碳作溶剂，常温避光",
+    "limit": "模型只取 S 构型，非手性条件下还有 R 构型。较高温度下要考虑烯丙位取代。",
+    "refs": [
+     "B5-P37",
+     "B5-P125",
+     "B5-P51"
+    ],
+    "teachingCues": "常温 避光",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H6",
+     "Cl2",
+     "dichloropropaneS"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 6,
+       "Cl": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/27",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯的烯丙位氯代",
+    "formula": "CH₃CH=CH₂ + Cl₂ → CH₂=CHCH₂Cl + HCl",
+    "condition": "约 500 ℃，主要发生烯丙位取代",
+    "limit": "这是指定条件下的主要取代路线。与氯气加成时的产物和氯原子去向不同。",
+    "refs": [
+     "B5-P51",
+     "B5-P125"
+    ],
+    "teachingCues": "500 取代",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H6",
+     "Cl2",
+     "allylChloride",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 6,
+       "Cl": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/28",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯与氯化氢加成",
+    "formula": "CH₃CH=CH₂ + HCl → CH₃CHClCH₃",
+    "condition": "通常的离子型加成条件",
+    "limit": "总式列主要产物。用结构判断加成方向时，还需结合试剂和反应条件。",
+    "refs": [
+     "B5-P50"
+    ],
+    "teachingCues": "离子型",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H6",
+     "HCl",
+     "2chloropropane"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 7,
+       "Cl": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/29",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "反-2-丁烯与溴加成",
+    "formula": "反-CH₃CH=CHCH₃ + Br₂ → CH₃CHBrCHBrCH₃",
+    "condition": "溴的四氯化碳溶液，常温",
+    "limit": "原题未指定顺反构型。若起始物是顺-2-丁烯，反式加成的立体结果不同。",
+    "refs": [
+     "B5-P44",
+     "B5-P45",
+     "B5-P30"
+    ],
+    "teachingCues": "四氯化碳 常温|第一步",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "trans2butene",
+     "Br2",
+     "mesoDibromobutane"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 8,
+       "Br": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/30",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙炔与溴第一次加成",
+    "formula": "HC≡CH + Br₂ → CHBr=CHBr",
+    "condition": "溴的四氯化碳溶液，列出第一步",
+    "limit": "教材未指定顺反构型，模型选反式示例。这一步产物仍可与溴继续加成。",
+    "refs": [
+     "B5-P29",
+     "B5-P30"
+    ],
+    "teachingCues": "四氯化碳 常温|第一步",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H2",
+     "Br2",
+     "dibromoetheneE"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 2,
+       "C": 2,
+       "Br": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/31",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "二溴乙烯继续加成",
+    "formula": "CHBr=CHBr + Br₂ → CHBr₂CHBr₂",
+    "condition": "继续与溴反应，列出第二步",
+    "limit": "起始模型选反式。由乙炔完全加成到该产物，每摩尔乙炔共消耗 2 mol 溴。",
+    "refs": [
+     "B5-P30"
+    ],
+    "teachingCues": "溴",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "dibromoetheneE",
+     "Br2",
+     "tetrabromoethane"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 2,
+       "Br": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/32",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙炔与氯化氢加成",
+    "formula": "HC≡CH + HCl → CH₂=CHCl",
+    "condition": "催化剂，加热",
+    "limit": "这里列制氯乙烯的一步。氯乙烯和聚氯乙烯的组成表达方式、结构与性质不同。",
+    "refs": [
+     "B5-P30"
+    ],
+    "teachingCues": "催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H2",
+     "HCl",
+     "chloroethene"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 3,
+       "C": 2,
+       "Cl": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/33",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙炔与氢氰酸加成",
+    "formula": "HC≡CH + HC≡N → CH₂=CHCN",
+    "condition": "工业催化条件，仅作原理分析",
+    "limit": "氢氰酸剧毒。此例只用于识别官能团和核对碳原子数，不作课堂实验。",
+    "refs": [
+     "B5-P49"
+    ],
+    "teachingCues": "剧毒|危险 仅|只用",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H2",
+     "HCN",
+     "acrylonitrile"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 3,
+       "C": 3,
+       "N": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/34",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙炔充分加氢",
+    "formula": "HC≡CH + 2H₂ → CH₃CH₃",
+    "condition": "镍等催化剂，氢气充足",
+    "limit": "这是充分加氢的总式。若要停留在烯烃阶段，需要控制催化剂及条件。",
+    "refs": [
+     "B5-P30"
+    ],
+    "teachingCues": "镍",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H2",
+     "H2",
+     "C2H6"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 6,
+       "C": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/35",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙炔与溴一次加成",
+    "formula": "CH₃C≡CH + Br₂ → CH₃CBr=CHBr",
+    "condition": "列出三键与一分子溴加成的步骤",
+    "limit": "只按练习写连接方式，不指定顺反构型。产物可继续加成。",
+    "refs": [
+     "B5-P37",
+     "B5-P30"
+    ],
+    "teachingCues": "溴",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "propyne",
+     "Br2"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 4,
+       "Br": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/36",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丁二烯的 1,2-加成",
+    "formula": "CH₂=CHCH=CH₂ + Br₂ → CH₂=CHCHBrCH₂Br",
+    "condition": "共轭二烯与溴加成，列一种方向",
+    "limit": "教材还给出 1,4-加成。这里只列一种连接方式，未指定新手性碳的构型。",
+    "refs": [
+     "B5-P31"
+    ],
+    "teachingCues": "共轭二烯 溴",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "butadiene",
+     "Br2"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 6,
+       "Br": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/37",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丁二烯的 1,4-加成",
+    "formula": "CH₂=CHCH=CH₂ + Br₂ → BrCH₂CH=CHCH₂Br",
+    "condition": "共轭二烯与溴加成，列另一种方向",
+    "limit": "与 1,2-加成产物分子式相同，连接方式不同。这里未区分双键的顺反构型。",
+    "refs": [
+     "B5-P31"
+    ],
+    "teachingCues": "共轭二烯 溴",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "butadiene",
+     "Br2"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 6,
+       "Br": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/38",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙烯的氧化断裂",
+    "formula": "5CH₂=CH₂ + 12MnO₄⁻ + 36H⁺ → 10CO₂↑ + 12Mn²⁺ + 28H₂O",
+    "condition": "足量酸性高锰酸钾溶液，充分氧化",
+    "limit": "教材标明碳的去向。此处按强酸性条件补全净离子方程式，电荷与原子数均守恒。",
+    "refs": [
+     "B5-P57",
+     "B5-P32",
+     "B2-P98"
+    ],
+    "teachingCues": "酸性高锰酸钾",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 10,
+       "H": 56,
+       "Mn": 12,
+       "O": 48
+      },
+      "q": 24
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/39",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "2-丁烯的氧化断裂",
+    "formula": "5反-CH₃CH=CHCH₃ + 8MnO₄⁻ + 24H⁺ → 10CH₃COOH + 8Mn²⁺ + 12H₂O",
+    "condition": "足量酸性高锰酸钾溶液，充分氧化",
+    "limit": "以反式示例，顺式的裂解产物相同。式中补全了酸性介质内的离子及水。",
+    "refs": [
+     "B5-P38",
+     "B5-P32",
+     "B5-P44"
+    ],
+    "teachingCues": "酸性高锰酸钾",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "trans2butene",
+     "CH3COOH",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 20,
+       "H": 64,
+       "Mn": 8,
+       "O": 32
+      },
+      "q": 16
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/40",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙烯的选择性氧化",
+    "formula": "2CH₂=CH₂ + O₂ → 2C₂H₄O（环氧乙烷）",
+    "condition": "银催化，加热",
+    "limit": "教材给出的是环氧乙烷合成的目标反应。条件改变也可能导致乙烯完全氧化。",
+    "refs": [
+     "B5-P57",
+     "B5-P124"
+    ],
+    "teachingCues": "银 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4",
+     "O2",
+     "ethyleneoxide"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 8,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/41",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙炔与乙酸加成",
+    "formula": "HC≡CH + CH₃COOH → CH₃COOCH=CH₂",
+    "condition": "催化条件，以教材练习的目标产物为准",
+    "limit": "这是按练习目标反推的加成反应。生成乙酸乙烯酯时没有同时生成水。",
+    "refs": [
+     "B5-P58"
+    ],
+    "teachingCues": "催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H2",
+     "CH3COOH",
+     "vinylAcetate"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 6,
+       "C": 4,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/42",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯与液溴取代",
+    "formula": "C₆H₆ + Br₂ → C₆H₅Br + HBr↑",
+    "condition": "液溴，铁粉参与生成催化剂 FeBr₃",
+    "limit": "与乙烯加溴区分。常温下苯与溴水混合时出现分层和颜色转移，不能据此判定反应。",
+    "refs": [
+     "B2-P101",
+     "B5-P45",
+     "B5-P46"
+    ],
+    "teachingCues": "液溴 铁 FeBr₃",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "C6H6",
+     "Br2",
+     "bromoBenzene",
+     "HBr"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 6,
+       "Br": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/43",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯的一硝化",
+    "formula": "C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O",
+    "condition": "浓硝酸，浓硫酸催化，50～60 ℃",
+    "limit": "按教材列一硝化的总式。注意区分与碳相连的硝基和硝酸酯基。",
+    "refs": [
+     "B5-P34",
+     "B5-P35",
+     "B5-P48"
+    ],
+    "teachingCues": "浓硝酸 浓硫酸 50 60",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "C6H6",
+     "HNO3",
+     "nitrobenzene",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 7,
+       "N": 1,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/44",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯的磺化",
+    "formula": "C₆H₆ + H₂SO₄ ⇌ C₆H₅SO₃H + H₂O",
+    "condition": "浓硫酸，加热",
+    "limit": "磺化可逆。浓硫酸在总式中提供磺酸基，与苯硝化时所起的作用不同。",
+    "refs": [
+     "B5-P35"
+    ],
+    "teachingCues": "浓硫酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "C6H6",
+     "H2SO4",
+     "benzenesulfonic",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 8,
+       "S": 1,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/45",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯催化加氢",
+    "formula": "C₆H₆ + 3H₂ → 环-C₆H₁₂",
+    "condition": "催化剂，加热，适宜压强",
+    "limit": "苯环上的碳碳键等价。按耗氢量配平，不能把苯理解成含三个普通双键的烯烃。",
+    "refs": [
+     "B5-P36"
+    ],
+    "teachingCues": "催化 加热 压强",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "C6H6",
+     "H2",
+     "C6H12"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 12
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/46",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲苯的苯环加氢",
+    "formula": "C₆H₅CH₃ + 3H₂ → C₆H₁₁CH₃",
+    "condition": "催化剂，加热，适宜压强",
+    "limit": "按相同物质的量比较，甲苯和苯发生所示加成时消耗的氢气一样多。",
+    "refs": [
+     "B5-P36"
+    ],
+    "teachingCues": "催化 加热 压强",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "toluene",
+     "H2",
+     "methylcyclohexane"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 7,
+       "H": 14
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/47",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯乙烯的侧链加氢",
+    "formula": "C₆H₅CH=CH₂ + H₂ → C₆H₅CH₂CH₃",
+    "condition": "镍催化，先使侧链双键加氢",
+    "limit": "温和条件下侧链双键较易加氢。若使苯环也完全氢化，每摩尔还需 3 mol 氢气。",
+    "refs": [
+     "B5-P38",
+     "B5-P30"
+    ],
+    "teachingCues": "镍",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "styrene",
+     "H2",
+     "ethylbenzene"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 8,
+       "H": 10
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/48",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲苯的邻位硝化",
+    "formula": "C₆H₅CH₃ + HNO₃ → 邻-CH₃C₆H₄NO₂ + H₂O",
+    "condition": "浓硝酸与浓硫酸，约 30 ℃，列邻位产物",
+    "limit": "同一反应也生成对位等异构体。此式只表示邻位一硝化，不能代表产物比例。",
+    "refs": [
+     "B5-P51",
+     "B5-P35"
+    ],
+    "teachingCues": "浓硝酸 浓硫酸 30",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "toluene",
+     "HNO3",
+     "oNitrotoluene",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 7,
+       "H": 9,
+       "N": 1,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/49",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲苯的对位硝化",
+    "formula": "C₆H₅CH₃ + HNO₃ → 对-CH₃C₆H₄NO₂ + H₂O",
+    "condition": "浓硝酸与浓硫酸，约 30 ℃，列对位产物",
+    "limit": "邻、对位产物是位置异构体。分开画式便于比较，不能把两式同时当成定量产率。",
+    "refs": [
+     "B5-P35",
+     "B5-P51"
+    ],
+    "teachingCues": "浓硝酸 浓硫酸 30",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "toluene",
+     "HNO3",
+     "pNitrotoluene",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 7,
+       "H": 9,
+       "N": 1,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/50",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲苯的侧链强氧化",
+    "formula": "5C₆H₅CH₃ + 6MnO₄⁻ + 18H⁺ → 5C₆H₅COOH + 6Mn²⁺ + 14H₂O",
+    "condition": "酸性高锰酸钾溶液，适当加热",
+    "limit": "教材用反应式表示有机物变化。这里补全强酸性介质中的净离子方程式。",
+    "refs": [
+     "B5-P34",
+     "B5-P120"
+    ],
+    "teachingCues": "酸性高锰酸钾",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "toluene",
+     "benzoic",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 35,
+       "H": 58,
+       "Mn": 6,
+       "O": 24
+      },
+      "q": 12
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/51",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙苯的侧链强氧化",
+    "formula": "5C₆H₅CH₂CH₃ + 12MnO₄⁻ + 36H⁺ → 5C₆H₅COOH + 5CO₂↑ + 12Mn²⁺ + 28H₂O",
+    "condition": "足量酸性高锰酸钾溶液，充分氧化",
+    "limit": "教材图只标出主要有机产物。此处补全强酸性介质中的净离子总式，侧链需有苄位氢。",
+    "refs": [
+     "B5-P34",
+     "B5-P71"
+    ],
+    "teachingCues": "酸性高锰酸钾",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "ethylbenzene",
+     "benzoic",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 40,
+       "H": 86,
+       "Mn": 12,
+       "O": 48
+      },
+      "q": 24
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/52",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "1-溴丙烷的水解",
+    "formula": "CH₃CH₂CH₂Br + NaOH → CH₃CH₂CH₂OH + NaBr",
+    "condition": "氢氧化钠水溶液，加热",
+    "limit": "若检验溴离子，应先排除剩余碱对银离子检验的干扰。与醇溶液中的消去作比较。",
+    "refs": [
+     "B5-P55",
+     "B5-P56"
+    ],
+    "teachingCues": "氢氧化钠 水溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "pr1Br",
+     "pr1OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8,
+       "Br": 1,
+       "Na": 1,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/53",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "1-溴丙烷的消去",
+    "formula": "CH₃CH₂CH₂Br + NaOH → CH₃CH=CH₂↑ + NaBr + H₂O",
+    "condition": "氢氧化钠的乙醇溶液，加热",
+    "limit": "乙醇是溶剂。碱性条件下不能把游离的 HBr 写作最终产物。",
+    "refs": [
+     "B5-P56",
+     "B5-P55"
+    ],
+    "teachingCues": "氢氧化钠 乙醇溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "pr1Br",
+     "C3H6",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8,
+       "Br": 1,
+       "Na": 1,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/54",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "2-溴丙烷的消去",
+    "formula": "CH₃CHBrCH₃ + KOH → CH₃CH=CH₂↑ + KBr + H₂O",
+    "condition": "氢氧化钾的乙醇溶液，加热",
+    "limit": "只讨论消去方向。实际体系中取代可与消去竞争，不能由本式判断转化率。",
+    "refs": [
+     "B5-P58",
+     "B5-P56"
+    ],
+    "teachingCues": "氢氧化钾 乙醇溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "pr2Br",
+     "C3H6",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8,
+       "Br": 1,
+       "K": 1,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/55",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "溴乙烷的水解",
+    "formula": "CH₃CH₂Br + NaOH → CH₃CH₂OH + NaBr",
+    "condition": "氢氧化钠水溶液，加热",
+    "limit": "水溶液有利于取代。改用碱的乙醇溶液并加热时，还应考虑消去生成乙烯。",
+    "refs": [
+     "B5-P117",
+     "B5-P55",
+     "B5-P57"
+    ],
+    "teachingCues": "氢氧化钠 水溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H5Br",
+     "CH3CH2OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "Br": 1,
+       "Na": 1,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/56",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "溴乙烷的消去",
+    "formula": "CH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O",
+    "condition": "氢氧化钾的乙醇溶液，加热",
+    "limit": "形式上相当于脱去 HBr。总式还要写出强碱与这部分氢和溴形成的水、溴化钾。",
+    "refs": [
+     "B5-P117",
+     "B5-P52",
+     "B5-P56"
+    ],
+    "teachingCues": "氢氧化钾 乙醇溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H5Br",
+     "C2H4",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "Br": 1,
+       "K": 1,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/57",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "氯乙烷的水解",
+    "formula": "CH₃CH₂Cl + NaOH → CH₃CH₂OH + NaCl",
+    "condition": "氢氧化钠水溶液，加热",
+    "limit": "比较乙醇与氯化氢的取代。两个方向所用的试剂及生成的无机物不同。",
+    "refs": [
+     "B5-P70",
+     "B5-P117",
+     "B5-P55"
+    ],
+    "teachingCues": "氢氧化钠 水溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H5Cl",
+     "CH3CH2OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "Cl": 1,
+       "Na": 1,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/58",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "1,2-二氯乙烷的水解",
+    "formula": "ClCH₂CH₂Cl + 2NaOH → HOCH₂CH₂OH + 2NaCl",
+    "condition": "足量氢氧化钠水溶液，加热",
+    "limit": "这是两个氯均完成取代后的总式。每摩尔二氯乙烷净消耗 2 mol 氢氧化钠。",
+    "refs": [
+     "B5-P58",
+     "B5-P55"
+    ],
+    "teachingCues": "氢氧化钠 水溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "dichloroethane",
+     "glycol"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "Cl": 2,
+       "C": 2,
+       "H": 6,
+       "Na": 2,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/59",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "氯乙烷与氨反应",
+    "formula": "CH₃CH₂Cl + 2NH₃ → CH₃CH₂NH₂ + NH₄Cl",
+    "condition": "氨过量，适宜条件",
+    "limit": "所列为生成伯胺的总式。乙胺还可继续与卤代烃反应，不能据此断定只生成一种胺。",
+    "refs": [
+     "B5-P50",
+     "B5-P56"
+    ],
+    "teachingCues": "氨过量",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H5Cl",
+     "NH3",
+     "ethylamine"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 11,
+       "Cl": 1,
+       "N": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/60",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "溴乙烷转化为丙腈",
+    "formula": "CH₃CH₂Br + NaCN → CH₃CH₂CN + NaBr",
+    "condition": "按教材列取代反应，仅作结构分析",
+    "limit": "氰化物剧毒。只用于理解取代反应与碳链增长，不作课堂实验。",
+    "refs": [
+     "B5-P50",
+     "B5-P115",
+     "B5-P124"
+    ],
+    "teachingCues": "剧毒|危险 仅|只用",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H5Br"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 5,
+       "Br": 1,
+       "Na": 1,
+       "N": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/61",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "1-溴丙烷转化为醚",
+    "formula": "CH₃CH₂CH₂Br + CH₃CH₂ONa → CH₃CH₂CH₂OCH₂CH₃ + NaBr",
+    "condition": "乙醇钠参与，取代反应条件",
+    "limit": "本式按取代路径书写。乙醇钠也有碱性，消去反应可能与取代竞争。",
+    "refs": [
+     "B5-P56"
+    ],
+    "teachingCues": "乙醇钠",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "pr1Br"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 5,
+       "H": 12,
+       "Br": 1,
+       "O": 1,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/62",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醇与溴化氢取代",
+    "formula": "CH₃CH₂OH + HBr → CH₃CH₂Br + H₂O",
+    "condition": "氢溴酸，加热",
+    "limit": "这里反应的是氢溴酸。与乙烯加 HBr 比较，两条路线的目标产物相同，反应类型不同。",
+    "refs": [
+     "B5-P51",
+     "B5-P63"
+    ],
+    "teachingCues": "氢溴酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CH2OH",
+     "HBr",
+     "C2H5Br",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 7,
+       "O": 1,
+       "Br": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/63",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醇与氯化氢取代",
+    "formula": "CH₃CH₂OH + HCl → CH₃CH₂Cl + H₂O",
+    "condition": "浓盐酸，氯化锌催化，加热",
+    "limit": "乙醇与氯化氢反应较慢。这里补入常用的氯化锌催化条件，原练习只给出转化关系。",
+    "refs": [
+     "B5-P70",
+     "B5-P63"
+    ],
+    "teachingCues": "浓盐酸 氯化锌 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CH2OH",
+     "HCl",
+     "C2H5Cl",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 7,
+       "O": 1,
+       "Cl": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/64",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "1-丙醇与溴化氢取代",
+    "formula": "CH₃CH₂CH₂OH + HBr → CH₃CH₂CH₂Br + H₂O",
+    "condition": "氢溴酸，加热",
+    "limit": "此处比较官能团的转化。与丙烯直接加成时的区域选择性应分开讨论。",
+    "refs": [
+     "B5-P63",
+     "B5-P57"
+    ],
+    "teachingCues": "氢溴酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "pr1OH",
+     "HBr",
+     "pr1Br",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 9,
+       "O": 1,
+       "Br": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/65",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醇分子间脱水",
+    "formula": "2CH₃CH₂OH → CH₃CH₂OCH₂CH₃ + H₂O",
+    "condition": "浓硫酸催化，约 140 ℃",
+    "limit": "此处列分子间脱水。迅速升温至约 170 ℃ 有利于乙醇分子内脱水，生成乙烯。",
+    "refs": [
+     "B5-P63",
+     "B5-P124"
+    ],
+    "teachingCues": "浓硫酸 140",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CH2OH",
+     "ether",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 12,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/66",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "1-丙醇消去",
+    "formula": "CH₃CH₂CH₂OH → CH₃CH=CH₂↑ + H₂O",
+    "condition": "浓硫酸，加热",
+    "limit": "这是醇的分子内脱水。与 1-溴丙烷消去制丙烯比较，所需试剂和其他产物不同。",
+    "refs": [
+     "B5-P63"
+    ],
+    "teachingCues": "浓硫酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "pr1OH",
+     "C3H6",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/67",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "2-丙醇消去",
+    "formula": "CH₃CH(OH)CH₃ → CH₃CH=CH₂↑ + H₂O",
+    "condition": "浓硫酸，加热",
+    "limit": "比较 1-丙醇与 2-丙醇。羟基位置不同，但这两种醇在此均能得到同一种烯烃。",
+    "refs": [
+     "B5-P58",
+     "B5-P63"
+    ],
+    "teachingCues": "浓硫酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "pr2OH",
+     "C3H6",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/68",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "叔丁醇消去",
+    "formula": "(CH₃)₃COH → CH₂=C(CH₃)₂↑ + H₂O",
+    "condition": "酸催化，适当加热",
+    "limit": "据练习选项补全。消去所需的是相邻碳上的氢，与醇催化氧化成醛或酮的要求不同。",
+    "refs": [
+     "B5-P70",
+     "B5-P63"
+    ],
+    "teachingCues": "酸催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "tertbutanol",
+     "imethylpropene",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 10,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/69",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醇与钠",
+    "formula": "2CH₃CH₂OH + 2Na → 2CH₃CH₂ONa + H₂↑",
+    "condition": "无水乙醇与金属钠接触",
+    "limit": "乙醇钠以化学式表示。若有水，金属钠还会与水反应，不能据本式单独推算气体量。",
+    "refs": [
+     "B2-P110",
+     "B5-P63",
+     "B5-P13"
+    ],
+    "teachingCues": "无水乙醇 钠",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CH2OH",
+     "H2"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 12,
+       "O": 2,
+       "Na": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/70",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "1-丙醇催化氧化",
+    "formula": "2CH₃CH₂CH₂OH + O₂ → 2CH₃CH₂CHO + 2H₂O",
+    "condition": "铜催化，加热",
+    "limit": "这是伯醇氧化到醛的一步。若继续氧化，还可能得到相应的羧酸。",
+    "refs": [
+     "B5-P64"
+    ],
+    "teachingCues": "铜 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "pr1OH",
+     "O2",
+     "propanal",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 16,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/71",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "2-丙醇催化氧化",
+    "formula": "2CH₃CH(OH)CH₃ + O₂ → 2CH₃COCH₃ + 2H₂O",
+    "condition": "铜催化，加热",
+    "limit": "这是仲醇氧化成酮的例子。叔醇的羟基所连碳没有氢，不能照搬这种脱氢方式。",
+    "refs": [
+     "B5-P64",
+     "B5-P159",
+     "B5-P160"
+    ],
+    "teachingCues": "铜 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "pr2OH",
+     "O2",
+     "CH3COCH3",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 16,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/72",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醇与重铬酸根反应",
+    "formula": "3CH₃CH₂OH + Cr₂O₇²⁻ + 8H⁺ → 3CH₃CHO + 2Cr³⁺ + 7H₂O",
+    "condition": "酸性条件，按教材的传统检测原理列式",
+    "limit": "仅按教材列氧化至乙醛的阶段。强氧化条件下还可能继续生成乙酸，现代仪器原理也可能不同。",
+    "refs": [
+     "B2-P111",
+     "B2-P129",
+     "B2-P110"
+    ],
+    "teachingCues": "酸性 乙醛",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CH2OH",
+     "CH3CHO",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 26,
+       "O": 10,
+       "Cr": 2
+      },
+      "q": 6
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/73",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯酚的微弱电离",
+    "formula": "C₆H₅OH ⇌ C₆H₅O⁻ + H⁺",
+    "condition": "水溶液，建立电离平衡",
+    "limit": "苯酚是弱酸，用可逆符号。H⁺ 是水溶液中氢离子的简写，两侧净电荷都为零。",
+    "refs": [
+     "B5-P67"
+    ],
+    "teachingCues": "水溶液 平衡",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "C6H5OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 6,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/74",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯酚与氢氧化钠",
+    "formula": "C₆H₅OH + NaOH → C₆H₅ONa + H₂O",
+    "condition": "氢氧化钠水溶液",
+    "limit": "按化学式表示溶液中的盐。反应改变的是氧氢键，苯环与氧之间的键保留。",
+    "refs": [
+     "B5-P67",
+     "B5-P71"
+    ],
+    "teachingCues": "氢氧化钠 水溶液",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "C6H5OH",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 7,
+       "O": 2,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/75",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯酚钠通入二氧化碳",
+    "formula": "C₆H₅ONa + CO₂ + H₂O → C₆H₅OH + NaHCO₃",
+    "condition": "向苯酚钠水溶液通入二氧化碳",
+    "limit": "按教材产物写 NaHCO₃。苯酚溶解度有限，浓度和温度合适时可见浑浊。",
+    "refs": [
+     "B5-P67"
+    ],
+    "teachingCues": "二氧化碳 水溶液",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "CO2",
+     "H2O",
+     "C6H5OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 7,
+       "H": 7,
+       "O": 4,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/76",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯酚与浓溴水",
+    "formula": "C₆H₅OH + 3Br₂ → C₆H₂Br₃OH↓ + 3HBr",
+    "condition": "浓溴水，溴足量",
+    "limit": "与苯和液溴的取代比较，此处无需铁催化。与烯烃加溴比较，另有溴化氢生成。",
+    "refs": [
+     "B5-P68",
+     "B5-P67"
+    ],
+    "teachingCues": "浓溴水 足量",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "C6H5OH",
+     "Br2",
+     "tribromoPhenol",
+     "HBr"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 6,
+       "O": 1,
+       "Br": 6
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/77",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醛的银镜反应",
+    "formula": "CH₃CHO + 2[Ag(NH₃)₂]OH → CH₃COONH₄ + 2Ag↓ + 3NH₃ + H₂O",
+    "condition": "银氨溶液，温水浴加热",
+    "limit": "银氨溶液呈碱性，有机产物写乙酸铵。试剂与金属用化学式表示，不作单个分子处理。",
+    "refs": [
+     "B5-P77"
+    ],
+    "teachingCues": "银氨 温水浴",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CHO",
+     "NH3",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 18,
+       "O": 3,
+       "Ag": 2,
+       "N": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/78",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醛与新制氢氧化铜",
+    "formula": "CH₃CHO + 2Cu(OH)₂ + NaOH → CH₃COONa + Cu₂O↓ + 3H₂O",
+    "condition": "新制氢氧化铜，碱性条件下加热",
+    "limit": "按教材计入参与反应的氢氧化钠，写出乙酸钠。砖红色沉淀是 Cu₂O。",
+    "refs": [
+     "B5-P78",
+     "B5-P86"
+    ],
+    "teachingCues": "新制 碱性 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CHO",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 9,
+       "O": 6,
+       "Cu": 2,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/79",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醛与氢氰酸加成",
+    "formula": "CH₃CHO + HC≡N → CH₃CH(OH)CN",
+    "condition": "催化条件，仅作结构分析",
+    "limit": "式中列加成方向。非手性条件下可得到一对对映体，模型选 S 构型。氢氰酸剧毒。",
+    "refs": [
+     "B5-P76",
+     "B5-P86"
+    ],
+    "teachingCues": "剧毒|危险 仅|只用",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CHO",
+     "HCN",
+     "lactonitrileS"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 5,
+       "O": 1,
+       "N": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/80",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙酮与氢氰酸加成",
+    "formula": "CH₃COCH₃ + HC≡N → (CH₃)₂C(OH)CN",
+    "condition": "催化条件，仅作结构分析",
+    "limit": "式中列加成方向。中心碳有两个相同的基团，因此不是手性碳。氢氰酸剧毒。",
+    "refs": [
+     "B5-P76",
+     "B5-P159",
+     "B5-P160"
+    ],
+    "teachingCues": "剧毒|危险 仅|只用",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COCH3",
+     "HCN",
+     "acetoneCyanohydrin"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 7,
+       "O": 1,
+       "N": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/81",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙醛催化加氢",
+    "formula": "CH₃CH₂CHO + H₂ → CH₃CH₂CH₂OH",
+    "condition": "镍或铂等催化剂，适宜条件",
+    "limit": "加氢未改变碳链。把丙酮代入酮的还原通式，会得到位置不同的醇。",
+    "refs": [
+     "B5-P78",
+     "B5-P64"
+    ],
+    "teachingCues": "催化剂 镍",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "propanal",
+     "H2",
+     "pr1OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/82",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙酮催化加氢",
+    "formula": "CH₃COCH₃ + H₂ → CH₃CH(OH)CH₃",
+    "condition": "镍或铂等催化剂，适宜条件",
+    "limit": "与丙醛加氢对照。两种产物分子式相同，但羟基所在的位置不同。",
+    "refs": [
+     "B5-P78",
+     "B5-P64"
+    ],
+    "teachingCues": "催化剂 镍",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COCH3",
+     "H2",
+     "pr2OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/83",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "2-丁酮催化加氢",
+    "formula": "CH₃COCH₂CH₃ + H₂ → CH₃CH(OH)CH₂CH₃",
+    "condition": "非手性催化剂，如镍，适宜条件",
+    "limit": "非手性环境中羰基的两面都有可能发生加成。画面选 S 构型示例，另有 R 构型。",
+    "refs": [
+     "B5-P86",
+     "B5-P78"
+    ],
+    "teachingCues": "催化剂 镍",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "butanone",
+     "H2",
+     "2butanolS"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 10,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/84",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醛的羟醛加成",
+    "formula": "2CH₃CHO → CH₃CH(OH)CH₂CHO",
+    "condition": "稀碱催化，列出加成阶段",
+    "limit": "本步没有失水。非手性环境中可形成一对对映体，模型选 S 构型，随后还可继续脱水。",
+    "refs": [
+     "B5-P116"
+    ],
+    "teachingCues": "稀碱",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CHO",
+     "aldolS"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 8,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/85",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "羟醛缩合中的脱水",
+    "formula": "CH₃CH(OH)CH₂CHO → CH₃CH=CHCHO + H₂O",
+    "condition": "碱催化，适当加热，列出脱水阶段",
+    "limit": "教材给出 2-丁烯醛的连接方式，模型选反式举例。两步总计由两分子乙醛生成一分子水。",
+    "refs": [
+     "B5-P116"
+    ],
+    "teachingCues": "碱催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "aldolS",
+     "crotonaldehydeE",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 8,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/86",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲醇催化氧化制甲醛",
+    "formula": "2CH₃OH + O₂ → 2HCHO + 2H₂O",
+    "condition": "催化剂，适当加热",
+    "limit": "本式只计生成甲醛的目标反应，未列深度氧化等副反应。甲醛有毒。",
+    "refs": [
+     "B5-P64"
+    ],
+    "teachingCues": "催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3OH",
+     "O2",
+     "HCHO",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 8,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/87",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "葡萄糖形成 α 环式",
+    "formula": "C₆H₁₂O₆（葡萄糖） ⇌ C₆H₁₂O₆（α 环式）",
+    "condition": "水溶液，环链平衡",
+    "limit": "这里只列 α 环式与链式的平衡。α-D-吡喃葡萄糖中，异头羟基和末端羟甲基位于环的异侧。",
+    "refs": [
+     "B5-P81"
+    ],
+    "teachingCues": "水溶液 平衡",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "glucoseLin",
+     "glucoseA"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 12,
+       "O": 6
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/88",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "葡萄糖形成 β 环式",
+    "formula": "C₆H₁₂O₆（葡萄糖） ⇌ C₆H₁₂O₆（β 环式）",
+    "condition": "水溶液，环链平衡",
+    "limit": "教材列出两种主要六元环式与链式的平衡。图示只呈现形成 β 环式这一支。",
+    "refs": [
+     "B5-P81"
+    ],
+    "teachingCues": "水溶液 平衡",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "glucoseLin",
+     "glucoseB"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 12,
+       "O": 6
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/89",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "葡萄糖的银镜反应",
+    "formula": "C₆H₁₂O₆（葡萄糖） + 2[Ag(NH₃)₂]OH → CH₂OH(CHOH)₄COONH₄ + 2Ag↓ + 3NH₃ + H₂O",
+    "condition": "银氨溶液，温水浴加热",
+    "limit": "按教材醛基的银镜反应类推写理想总式，碱性条件下写葡萄糖酸铵。模型专门选链式观察。",
+    "refs": [
+     "B5-P79",
+     "B5-P81",
+     "B5-P77"
+    ],
+    "teachingCues": "银氨 温水浴",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "glucoseLin",
+     "NH3",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 26,
+       "O": 8,
+       "Ag": 2,
+       "N": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/90",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "葡萄糖与新制氢氧化铜",
+    "formula": "C₆H₁₂O₆（葡萄糖） + 2Cu(OH)₂ + NaOH → CH₂OH(CHOH)₄COONa + Cu₂O↓ + 3H₂O",
+    "condition": "新制氢氧化铜，碱性条件下加热",
+    "limit": "按照乙醛反应类推写理想总式。模型选链状葡萄糖，溶液中还存在占多数的环状分子。",
+    "refs": [
+     "B5-P79",
+     "B2-P115",
+     "B5-P78"
+    ],
+    "teachingCues": "新制 碱性 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "glucoseLin",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 17,
+       "O": 11,
+       "Cu": 2,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/91",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "麦芽糖水解",
+    "formula": "C₁₂H₂₂O₁₁（麦芽糖） + H₂O → 2C₆H₁₂O₆（葡萄糖）",
+    "condition": "稀酸催化，加热",
+    "limit": "以 α-麦芽糖为模型。右侧选择葡萄糖的链式结构以便识别醛基，实际水溶液主要是环式。",
+    "refs": [
+     "B5-P82",
+     "B5-P86"
+    ],
+    "teachingCues": "稀酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "alphamaltose",
+     "H2O",
+     "glucoseLin"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 12,
+       "H": 24,
+       "O": 12
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/92",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "蔗糖水解",
+    "formula": "C₁₂H₂₂O₁₁（蔗糖） + H₂O → C₆H₁₂O₆（葡萄糖） + C₆H₁₂O₆（果糖）",
+    "condition": "稀酸催化，加热",
+    "limit": "产物均选链式示例，水溶液中还存在环式。与麦芽糖水解所得的单糖种类作比较。",
+    "refs": [
+     "B5-P82",
+     "B5-P79"
+    ],
+    "teachingCues": "稀酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "sucrose",
+     "H2O",
+     "glucoseLin",
+     "fructoseLin"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 12,
+       "H": 24,
+       "O": 12
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/93",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "淀粉完全水解",
+    "formula": "(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆（葡萄糖）",
+    "condition": "稀酸催化并加热，或适宜的酶催化",
+    "limit": "沿用教材简式，省略高分子端基。实际水解可经历糊精、麦芽糖等中间产物。",
+    "refs": [
+     "B5-P82",
+     "B2-P115",
+     "B2-P123"
+    ],
+    "teachingCues": "稀酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "H2O",
+     "glucoseLin"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 12,
+       "H": 24,
+       "O": 12
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 18,
+       "H": 36,
+       "O": 18
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 102,
+       "H": 204,
+       "O": 102
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/94",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "纤维素完全水解",
+    "formula": "(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆（葡萄糖）",
+    "condition": "酸催化，充分加热等适宜条件",
+    "limit": "通式省略端基。纤维素通常更难水解，分子中的连接方式不能由组成通式判断。",
+    "refs": [
+     "B5-P82",
+     "B5-P83",
+     "B5-P81"
+    ],
+    "teachingCues": "酸催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "H2O",
+     "glucoseLin"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 12,
+       "H": 24,
+       "O": 12
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 18,
+       "H": 36,
+       "O": 18
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 102,
+       "H": 204,
+       "O": 102
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/95",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "葡萄糖酒精发酵",
+    "formula": "C₆H₁₂O₆（葡萄糖） → 2CH₃CH₂OH + 2CO₂↑",
+    "condition": "酵母中的酶，缺氧及适宜温度",
+    "limit": "米酒酿造中淀粉先被糖化，酒精发酵是后续环节。酶促反应分多步完成。",
+    "refs": [
+     "B5-P82",
+     "B2-P123"
+    ],
+    "teachingCues": "酶 缺氧",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "glucoseLin",
+     "CH3CH2OH",
+     "CO2"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 12,
+       "O": 6
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/96",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "葡萄糖在体内氧化",
+    "formula": "C₆H₁₂O₆（葡萄糖） + 6O₂ → 6CO₂ + 6H₂O",
+    "condition": "有氧呼吸，多种酶参与",
+    "limit": "这里用总式概括多步代谢，不表示葡萄糖与氧分子一次碰撞就能完成反应。",
+    "refs": [
+     "B2-P115",
+     "B5-P83"
+    ],
+    "teachingCues": "有氧 酶",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "glucoseLin",
+     "O2",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 12,
+       "O": 18
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/97",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醇氧化酿醋",
+    "formula": "CH₃CH₂OH + O₂ → CH₃COOH + H₂O",
+    "condition": "供氧，醋酸菌的酶参与",
+    "limit": "按教材酿醋流程补全总式。醋酸发酵需要氧，和前一阶段的酒精发酵条件不同。",
+    "refs": [
+     "B2-P123",
+     "B2-P110",
+     "B5-P53"
+    ],
+    "teachingCues": "供氧 醋酸菌",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CH2OH",
+     "O2",
+     "CH3COOH",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/98",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸的电离",
+    "formula": "CH₃COOH ⇌ CH₃COO⁻ + H⁺",
+    "condition": "乙酸水溶液，建立电离平衡",
+    "limit": "乙酸是弱酸，只发生部分电离。H⁺ 是水溶液中氢离子的简写。",
+    "refs": [
+     "B2-P112",
+     "B2-P113"
+    ],
+    "teachingCues": "水溶液 平衡",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 4,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/99",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸与氢氧化钠",
+    "formula": "CH₃COOH + NaOH → CH₃COONa + H₂O",
+    "condition": "水溶液",
+    "limit": "按探究实验补全总式。判断酸碱反应的计量关系时，还需看每个分子所含的酸性基团数。",
+    "refs": [
+     "B2-P112",
+     "B2-P113",
+     "B5-P13"
+    ],
+    "teachingCues": "水溶液",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOH",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 5,
+       "O": 3,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/100",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸与碳酸钠",
+    "formula": "2CH₃COOH + Na₂CO₃ → 2CH₃COONa + CO₂↑ + H₂O",
+    "condition": "水溶液，乙酸足量",
+    "limit": "列乙酸足量、二氧化碳放出的情况。制乙酸乙酯时，碳酸钠溶液还可除去混入的乙酸。",
+    "refs": [
+     "B2-P112",
+     "B2-P113"
+    ],
+    "teachingCues": "足量 水溶液",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOH",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 5,
+       "H": 8,
+       "O": 7,
+       "Na": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/101",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸与碳酸氢钠",
+    "formula": "CH₃COOH + NaHCO₃ → CH₃COONa + CO₂↑ + H₂O",
+    "condition": "水溶液",
+    "limit": "与苯酚比较。通常条件下，苯酚不能像乙酸这样使碳酸氢钠溶液明显放出二氧化碳。",
+    "refs": [
+     "B5-P90",
+     "B2-P113"
+    ],
+    "teachingCues": "水溶液",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOH",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 5,
+       "O": 5,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/102",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸与碳酸钙",
+    "formula": "2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + CO₂↑ + H₂O",
+    "condition": "乙酸水溶液，乙酸足量",
+    "limit": "气体中的碳来自碳酸根。乙酸中的两个碳都保留在乙酸根中。",
+    "refs": [
+     "B2-P112",
+     "B2-P113"
+    ],
+    "teachingCues": "足量 水溶液",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOH",
+     "CO2",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 5,
+       "H": 8,
+       "O": 7,
+       "Ca": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/103",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸与锌",
+    "formula": "2CH₃COOH + Zn → (CH₃COO)₂Zn + H₂↑",
+    "condition": "乙酸水溶液与锌接触",
+    "limit": "这是活泼金属与酸的反应。若换成碳酸钙，所产生的气体是二氧化碳。",
+    "refs": [
+     "B2-P112",
+     "B2-P113"
+    ],
+    "teachingCues": "水溶液",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOH",
+     "H2"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 8,
+       "O": 4,
+       "Zn": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/104",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙酸的 α-氯代",
+    "formula": "CH₃CH₂COOH + Cl₂ → CH₃CHClCOOH + HCl",
+    "condition": "催化剂，加热，列出一氯取代",
+    "limit": "教材练习没有指定构型。该 α-碳成为手性碳，非手性条件下还会形成模型的对映体。",
+    "refs": [
+     "B5-P91",
+     "B5-P102"
+    ],
+    "teachingCues": "催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "propanoic",
+     "Cl2",
+     "alphaChloropropanoicS",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 6,
+       "O": 2,
+       "Cl": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/105",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙酸与甲醇酯化",
+    "formula": "CH₃CH₂COOH + CH₃OH ⇌ CH₃CH₂COOCH₃ + H₂O",
+    "condition": "浓硫酸催化，加热",
+    "limit": "与乙酸乙酯的分子式相同，碳链在酯基两侧的分配不同，两者互为同分异构体。",
+    "refs": [
+     "B5-P102",
+     "B5-P90"
+    ],
+    "teachingCues": "浓硫酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "propanoic",
+     "CH3OH",
+     "methylpropanoate",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 10,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/106",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸与甲醇酯化",
+    "formula": "CH₃COOH + CH₃OH ⇌ CH₃COOCH₃ + H₂O",
+    "condition": "浓硫酸催化，加热",
+    "limit": "与甲酸乙酯比较。两个酯的总碳数相同，水解得到的酸和醇不同。",
+    "refs": [
+     "B5-P90",
+     "B5-P102"
+    ],
+    "teachingCues": "浓硫酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOH",
+     "CH3OH",
+     "methylAcetate",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/107",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸乙酯的碱性水解",
+    "formula": "CH₃COOCH₂CH₃ + NaOH → CH₃COONa + CH₃CH₂OH",
+    "condition": "足量氢氧化钠溶液，加热",
+    "limit": "碱在总式中被消耗。若希望得到乙酸，还应在水解后进行酸化。",
+    "refs": [
+     "B5-P92",
+     "B5-P94"
+    ],
+    "teachingCues": "氢氧化钠 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOCH2CH3",
+     "CH3CH2OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 9,
+       "O": 3,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/108",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲酸乙酯的酸性水解",
+    "formula": "HCOOCH₂CH₃ + H₂O ⇌ HCOOH + CH₃CH₂OH",
+    "condition": "稀酸催化，加热",
+    "limit": "这是酸催化的可逆反应。加大水的用量有利于平衡向水解方向移动。",
+    "refs": [
+     "B5-P92"
+    ],
+    "teachingCues": "稀酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "ethylformate",
+     "H2O",
+     "HCOOH",
+     "CH3CH2OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 8,
+       "C": 3,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/109",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯甲酸甲酯的酸性水解",
+    "formula": "C₆H₅COOCH₃ + H₂O ⇌ C₆H₅COOH + CH₃OH",
+    "condition": "稀酸催化，加热",
+    "limit": "酸性水解与相应的酯化互为逆反应。苯甲酸甲酯与乙酸苯酯的连接方式不同。",
+    "refs": [
+     "B5-P92"
+    ],
+    "teachingCues": "稀酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "methylbenzoate",
+     "H2O",
+     "benzoic",
+     "CH3OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 8,
+       "H": 10,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/110",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "阿司匹林的水解",
+    "formula": "邻-CH₃COOC₆H₄COOH + H₂O ⇌ 邻-HOC₆H₄COOH + CH₃COOH",
+    "condition": "水中缓慢水解，酸催化、加热可加快",
+    "limit": "本式以游离酸表示水解产物。碱性条件下还要考虑酯基水解和酸性基团的中和。",
+    "refs": [
+     "B2-P130",
+     "B5-P132",
+     "B5-P92"
+    ],
+    "teachingCues": "水解 酸催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "aspirin",
+     "H2O",
+     "salicylic",
+     "CH3COOH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 9,
+       "H": 10,
+       "O": 5
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/111",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯酚与乙酸酐反应",
+    "formula": "C₆H₅OH + (CH₃CO)₂O → CH₃COOC₆H₅ + CH₃COOH",
+    "condition": "乙酸酐参与的酰化条件",
+    "limit": "据教材题给反应补全另一产物。生成的酯可水解，酰化常用于暂时保护酚羟基。",
+    "refs": [
+     "B5-P112",
+     "B5-P97"
+    ],
+    "teachingCues": "乙酸酐 酰化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "C6H5OH",
+     "aceticAnhydride",
+     "phenylacetate",
+     "CH3COOH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 10,
+       "H": 12,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/112",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸乙酯与甲醇换酯",
+    "formula": "CH₃COOCH₂CH₃ + CH₃OH ⇌ CH₃COOCH₃ + CH₃CH₂OH",
+    "condition": "催化剂，适宜温度",
+    "limit": "这是根据通式选取的小分子实例。与酯化比较，本反应生成另一种醇，平衡受反应物比例影响。",
+    "refs": [
+     "B5-P107"
+    ],
+    "teachingCues": "催化 温度",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOCH2CH3",
+     "CH3OH",
+     "methylAcetate",
+     "CH3CH2OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 5,
+       "H": 12,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/113",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "三硬脂酸甘油酯皂化",
+    "formula": "(C₁₇H₃₅COO)₃C₃H₅ + 3NaOH → CH₂OHCHOHCH₂OH + 3C₁₇H₃₅COONa",
+    "condition": "氢氧化钠溶液，加热",
+    "limit": "用结构简式表示三酯，不以单个硬脂酸分子替代油脂。天然油脂通常是混合物。",
+    "refs": [
+     "B5-P93",
+     "B5-P103"
+    ],
+    "teachingCues": "氢氧化钠 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "glycerol"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 57,
+       "H": 113,
+       "O": 9,
+       "Na": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/114",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "三油酸甘油酯的氢化",
+    "formula": "(C₁₇H₃₃COO)₃C₃H₅ + 3H₂ → (C₁₇H₃₅COO)₃C₃H₅",
+    "condition": "催化剂，加热，充分加氢",
+    "limit": "教材以这一对甘油三酯说明油脂硬化。简式省略烃链构型，只列充分加氢的目标产物。",
+    "refs": [
+     "B5-P94",
+     "B5-P30"
+    ],
+    "teachingCues": "催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "H2"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 57,
+       "H": 110,
+       "O": 6
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/115",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "油酸加氢生成硬脂酸",
+    "formula": "顺-CH₃(CH₂)₇CH=CH(CH₂)₇COOH + H₂ → CH₃(CH₂)₁₆COOH",
+    "condition": "催化剂，加热，对碳碳双键加氢",
+    "limit": "本例比较游离脂肪酸。教材油脂硬化的反应物是甘油三酯，不能把两类物质混同。",
+    "refs": [
+     "B5-P94",
+     "B5-P93",
+     "B5-P30"
+    ],
+    "teachingCues": "催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "oleic",
+     "H2",
+     "stearic"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 18,
+       "H": 36,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/116",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸与氨制乙酰胺",
+    "formula": "CH₃COOH + NH₃ → CH₃CONH₂ + H₂O",
+    "condition": "先成铵盐，再加热脱水",
+    "limit": "所写是两个阶段的总式。酰胺中的氮直接连接羰基碳。",
+    "refs": [
+     "B5-P90",
+     "B5-P97"
+    ],
+    "teachingCues": "铵盐 加热 脱水",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOH",
+     "NH3",
+     "acetamide",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 7,
+       "O": 2,
+       "N": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/117",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙酸与氨制丙酰胺",
+    "formula": "CH₃CH₂COOH + NH₃ → CH₃CH₂CONH₂ + H₂O",
+    "condition": "形成铵盐后加热脱水",
+    "limit": "总式合并成盐和脱水过程。不要把酰胺与羧酸铵盐当成同一种物质。",
+    "refs": [
+     "B5-P102",
+     "B5-P90"
+    ],
+    "teachingCues": "铵盐 加热 脱水",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "propanoic",
+     "NH3",
+     "propionamide",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 9,
+       "O": 2,
+       "N": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/118",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酰胺的酸性水解",
+    "formula": "CH₃CONH₂ + H₂O + HCl → CH₃COOH + NH₄Cl",
+    "condition": "盐酸，加热",
+    "limit": "按教材写入参与反应的盐酸。与酯的酸催化水解比较，酸在本总式中被消耗。",
+    "refs": [
+     "B5-P97"
+    ],
+    "teachingCues": "盐酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "acetamide",
+     "H2O",
+     "HCl",
+     "CH3COOH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 8,
+       "O": 2,
+       "N": 1,
+       "Cl": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/119",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酰胺的碱性水解",
+    "formula": "CH₃CONH₂ + NaOH → CH₃COONa + NH₃↑",
+    "condition": "氢氧化钠溶液，加热",
+    "limit": "比较酸性水解的乙酸和氯化铵。酸碱条件决定羧基和含氮部分的最终存在形式。",
+    "refs": [
+     "B5-P97"
+    ],
+    "teachingCues": "氢氧化钠 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "acetamide",
+     "NH3"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "O": 2,
+       "N": 1,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/120",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯胺与盐酸成盐",
+    "formula": "C₆H₅NH₂ + HCl → [C₆H₅NH₃]Cl",
+    "condition": "盐酸，水溶液",
+    "limit": "苯环未发生氯代。生成的是离子组成的盐，用化学式表示。",
+    "refs": [
+     "B5-P97"
+    ],
+    "teachingCues": "盐酸",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "aniline",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 8,
+       "N": 1,
+       "Cl": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/121",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甘氨酸在酸性溶液中",
+    "formula": "⁺H₃NCH₂COO⁻ + H⁺ ⇌ ⁺H₃NCH₂COOH",
+    "condition": "加入酸，平衡向阳离子方向移动",
+    "limit": "教材结构图中的酸碱形态与溶液 pH 有关。两性离子内部带正、负电荷，总电荷为零。",
+    "refs": [
+     "B5-P98"
+    ],
+    "teachingCues": "酸 阳离子",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 6,
+       "N": 1,
+       "C": 2,
+       "O": 2
+      },
+      "q": 1
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/122",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甘氨酸在碱性溶液中",
+    "formula": "⁺H₃NCH₂COO⁻ + OH⁻ → H₂NCH₂COO⁻ + H₂O",
+    "condition": "加入强碱，形成阴离子",
+    "limit": "本式按加碱方向写净离子反应。降低 pH 可以使平衡向其他酸碱形态移动。",
+    "refs": [
+     "B5-P98"
+    ],
+    "teachingCues": "强碱 阴离子",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 6,
+       "N": 1,
+       "C": 2,
+       "O": 3
+      },
+      "q": -1
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/123",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甘氨酰丙氨酸的形成",
+    "formula": "H₂NCH₂COOH + CH₃CH(NH₂)COOH → H₂NCH₂CONHCH(CH₃)COOH + H₂O",
+    "condition": "按指定次序成肽，列脱水缩合总式",
+    "limit": "选 L-丙氨酸示例。只列一种连接顺序，实际选择性成肽需控制活化与保护条件。",
+    "refs": [
+     "B5-P99"
+    ],
+    "teachingCues": "成肽 总式",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "glycine",
+     "alanineS",
+     "glyala",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 12,
+       "N": 2,
+       "C": 5,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/124",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙氨酰甘氨酸的形成",
+    "formula": "CH₃CH(NH₂)COOH + H₂NCH₂COOH → H₂NCH(CH₃)CONHCH₂COOH + H₂O",
+    "condition": "按指定次序成肽，列脱水缩合总式",
+    "limit": "与甘氨酰丙氨酸比较，分子式相同、残基顺序不同。指定方向的成肽需选择性控制。",
+    "refs": [
+     "B5-P99"
+    ],
+    "teachingCues": "成肽 总式",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "alanineS",
+     "glycine",
+     "alagly",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 5,
+       "H": 12,
+       "N": 2,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/125",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙氨酸缩合成二肽",
+    "formula": "2CH₃CH(NH₂)COOH → H₂NCH(CH₃)CONHCH(CH₃)COOH + H₂O",
+    "condition": "指定两分子丙氨酸成肽，列缩合总式",
+    "limit": "这里选两个 L-丙氨酸残基。只表示形成二肽的一步，不表示氨基酸混合即可定量成肽。",
+    "refs": [
+     "B5-P24",
+     "B5-P99"
+    ],
+    "teachingCues": "成肽 总式",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "alanineS",
+     "alanineDipep",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 14,
+       "N": 2,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/126",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙腈水解制丙酸",
+    "formula": "CH₃CH₂CN + 2H₂O + HCl → CH₃CH₂COOH + NH₄Cl",
+    "condition": "盐酸，加热，充分水解",
+    "limit": "以盐酸为例补全教材简式，计入两分子水和氯化铵。碱性水解时应改写产物形式。",
+    "refs": [
+     "B5-P115",
+     "B5-P154",
+     "B5-P124"
+    ],
+    "teachingCues": "盐酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "H2O",
+     "HCl",
+     "propanoic"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 10,
+       "N": 1,
+       "O": 2,
+       "Cl": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/127",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸钠脱羧制甲烷",
+    "formula": "CH₃COONa + NaOH → CH₄↑ + Na₂CO₃",
+    "condition": "无水乙酸钠与碱石灰共热",
+    "limit": "碱石灰中的氢氧化钠参加反应。氧化钙不计入反应总式。",
+    "refs": [
+     "B5-P116"
+    ],
+    "teachingCues": "无水 碱石灰 共热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH4"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 4,
+       "O": 3,
+       "Na": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/128",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸的 α-氯代",
+    "formula": "CH₃COOH + Cl₂ → ClCH₂COOH + HCl",
+    "condition": "催化剂，加热，取一氯代产物",
+    "limit": "根据教材的 α-氯代通式补入试剂及副产物。该位置仍有氢，不排除进一步取代。",
+    "refs": [
+     "B5-P117",
+     "B5-P91"
+    ],
+    "teachingCues": "催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3COOH",
+     "Cl2",
+     "chloroacetic",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 4,
+       "O": 2,
+       "Cl": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/129",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "氯乙酸与正丁醇酯化",
+    "formula": "ClCH₂COOH + CH₃CH₂CH₂CH₂OH ⇌ ClCH₂COOC₄H₉ + H₂O",
+    "condition": "酸催化，加热",
+    "limit": "教材合成图简写了酯化过程。这里补入水并用可逆符号表示。",
+    "refs": [
+     "B5-P117",
+     "B5-P90"
+    ],
+    "teachingCues": "酸催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "chloroacetic",
+     "but1anol",
+     "butylchloroacetate",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "Cl": 1,
+       "C": 6,
+       "H": 13,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/130",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "氯乙酸丁酯引入氰基",
+    "formula": "ClCH₂COOC₄H₉ + NaCN → NCCH₂COOC₄H₉ + NaCl",
+    "condition": "按教材路线分析官能团转化",
+    "limit": "只用于书面分析。氰化物剧毒，简化的合成路线不提供实验操作条件。",
+    "refs": [
+     "B5-P117",
+     "B5-P115"
+    ],
+    "teachingCues": "剧毒|危险 仅|只用",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "butylchloroacetate",
+     "butylcyanoacetate"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "Cl": 1,
+       "C": 7,
+       "H": 11,
+       "O": 2,
+       "Na": 1,
+       "N": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/131",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "氰乙酸丁酯与甲醛加成",
+    "formula": "NCCH₂COOC₄H₉ + HCHO → HOCH₂CH(CN)COOC₄H₉",
+    "condition": "按教材路线，列出生成羟基化合物的一步",
+    "limit": "教材以结构简式表示中间产物。这里不指定手性碳构型，也不把中间体当作已分离的纯品。",
+    "refs": [
+     "B5-P117"
+    ],
+    "teachingCues": "羟基",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "butylcyanoacetate",
+     "HCHO"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "N": 1,
+       "C": 8,
+       "H": 13,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/132",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "医用胶单体的脱水形成",
+    "formula": "HOCH₂CH(CN)COOC₄H₉ → CH₂=C(CN)COOC₄H₉ + H₂O",
+    "condition": "按教材合成图，列脱水阶段",
+    "limit": "只呈现教材设计的结构变化。此处得到的是可聚合的单体，成胶还涉及后续聚合。",
+    "refs": [
+     "B5-P117",
+     "B5-P106"
+    ],
+    "teachingCues": "脱水",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "butylcyanoacrylate",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 13,
+       "O": 3,
+       "C": 8,
+       "N": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/133",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲苯的侧链一氯代",
+    "formula": "C₆H₅CH₃ + Cl₂ → C₆H₅CH₂Cl + HCl",
+    "condition": "光照，列侧链一氯代",
+    "limit": "光照有利于侧链取代。苄位仍有氢，可能继续氯代，故只列目标反应。",
+    "refs": [
+     "B5-P120",
+     "B5-P112",
+     "B5-P157"
+    ],
+    "teachingCues": "光照",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "toluene",
+     "Cl2",
+     "benzylchloride",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 7,
+       "H": 8,
+       "Cl": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/134",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苄氯水解制苯甲醇",
+    "formula": "C₆H₅CH₂Cl + NaOH → C₆H₅CH₂OH + NaCl",
+    "condition": "氢氧化钠水溶液，适当加热",
+    "limit": "教材只画出有机物转化。这里补入氯化钠，比较氯甲基苯和氯苯中碳氯键的位置。",
+    "refs": [
+     "B5-P120",
+     "B5-P55",
+     "B5-P157"
+    ],
+    "teachingCues": "氢氧化钠 水溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "benzylchloride",
+     "benzylalcohol"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 7,
+       "H": 8,
+       "Cl": 1,
+       "Na": 1,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/135",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苄氯继续发生侧链取代",
+    "formula": "C₆H₅CH₂Cl + Cl₂ → C₆H₅CHCl₂ + HCl",
+    "condition": "光照，列侧链第二次取代",
+    "limit": "从教材的甲苯到二氯甲基苯路线拆出第二步。这里未表示进一步氯代及产物比例。",
+    "refs": [
+     "B5-P120",
+     "B5-P26"
+    ],
+    "teachingCues": "光照",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "benzylchloride",
+     "Cl2",
+     "benzalchloride",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 7,
+       "H": 7,
+       "Cl": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/136",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "二氯甲基苯水解制苯甲醛",
+    "formula": "C₆H₅CHCl₂ + 2NaOH → C₆H₅CHO + 2NaCl + H₂O",
+    "condition": "氢氧化钠水溶液，适当加热",
+    "limit": "在本例条件下偕二醇可脱水。不能把这种趋势推广为所有偕二醇都无法存在。",
+    "refs": [
+     "B5-P120"
+    ],
+    "teachingCues": "氢氧化钠 水溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "benzalchloride",
+     "benzaldehyde",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 7,
+       "H": 8,
+       "Cl": 2,
+       "Na": 2,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/137",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯甲醛加氢制苯甲醇",
+    "formula": "C₆H₅CHO + H₂ → C₆H₅CH₂OH",
+    "condition": "催化剂，选择性还原醛基",
+    "limit": "所列条件选择性还原醛基。若苯环也加氢，产物和耗氢量会改变。",
+    "refs": [
+     "B5-P120",
+     "B5-P78"
+    ],
+    "teachingCues": "选择性 醛基",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "benzaldehyde",
+     "H2",
+     "benzylalcohol"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 7,
+       "H": 8,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/138",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯甲醛氧化制苯甲酸",
+    "formula": "2C₆H₅CHO + O₂ → 2C₆H₅COOH",
+    "condition": "用氧气作氧化剂，适宜催化条件",
+    "limit": "本例与苯甲醛加氢制醇组成两条分支。两者还可通过酯化汇合。",
+    "refs": [
+     "B5-P120",
+     "B5-P53"
+    ],
+    "teachingCues": "氧气 催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "benzaldehyde",
+     "O2",
+     "benzoic"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 14,
+       "H": 12,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/139",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲苯的空气氧化",
+    "formula": "2C₆H₅CH₃ + 3O₂ → 2C₆H₅COOH + 2H₂O",
+    "condition": "空气中的氧气，工业催化条件",
+    "limit": "列教材工业目标反应。与酸性高锰酸钾氧化比较，氧化剂不同，副产物也不同。",
+    "refs": [
+     "B5-P121"
+    ],
+    "teachingCues": "氧气 催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "toluene",
+     "O2",
+     "benzoic",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 14,
+       "H": 16,
+       "O": 6
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/140",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯甲酸与苯甲醇酯化",
+    "formula": "C₆H₅COOH + C₆H₅CH₂OH ⇌ C₆H₅COOCH₂C₆H₅ + H₂O",
+    "condition": "浓硫酸催化，加热",
+    "limit": "此式对应教材实验室合成路线。与苯甲酸钠和苄氯反应比较，副产物与条件不同。",
+    "refs": [
+     "B5-P119",
+     "B5-P120",
+     "B5-P121"
+    ],
+    "teachingCues": "浓硫酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "benzoic",
+     "benzylalcohol",
+     "benzylbenzoate",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 14,
+       "H": 14,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/141",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯甲酸制苯甲酸钠",
+    "formula": "C₆H₅COOH + NaHCO₃ → C₆H₅COONa + H₂O + CO₂↑",
+    "condition": "苯甲酸与碳酸氢钠水溶液反应",
+    "limit": "按教材写盐的化学式。苯甲酸钠是后续取代反应的原料，当前步骤还没有生成酯。",
+    "refs": [
+     "B5-P121"
+    ],
+    "teachingCues": "碳酸氢钠 水溶液",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "benzoic",
+     "H2O",
+     "CO2"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 8,
+       "H": 7,
+       "O": 5,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/142",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯甲酸苄酯的工业合成",
+    "formula": "C₆H₅CH₂Cl + C₆H₅COONa → C₆H₅COOCH₂C₆H₅ + NaCl",
+    "condition": "催化剂，适宜条件",
+    "limit": "教材以此为工业合成方案。比较实验室的直接酯化，得到同一种酯，另一产物由水变为盐。",
+    "refs": [
+     "B5-P121"
+    ],
+    "teachingCues": "催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "benzylchloride",
+     "benzylbenzoate"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 14,
+       "H": 12,
+       "Cl": 1,
+       "O": 2,
+       "Na": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/143",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙烯制 2-氯乙醇",
+    "formula": "CH₂=CH₂ + Cl₂ + H₂O → ClCH₂CH₂OH + HCl",
+    "condition": "氯气和水参与，列氯醇法第一步",
+    "limit": "与无水条件下直接生成 1,2-二氯乙烷区分。这里概括氯在水中反应后再加成的过程。",
+    "refs": [
+     "B5-P124"
+    ],
+    "teachingCues": "氯气 水",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4",
+     "Cl2",
+     "H2O",
+     "ethylenechlorohydrin",
+     "HCl"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "Cl": 2,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/144",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "2-氯乙醇闭环",
+    "formula": "2ClCH₂CH₂OH + Ca(OH)₂ → 2C₂H₄O（环氧乙烷） + CaCl₂ + 2H₂O",
+    "condition": "氢氧化钙，列氯醇法第二步",
+    "limit": "与乙烯直接氧化比较，氯醇法要消耗含氯原料和碱，并产生氯化钙。",
+    "refs": [
+     "B5-P124"
+    ],
+    "teachingCues": "氢氧化钙",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "ethylenechlorohydrin",
+     "ethyleneoxide",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "Cl": 2,
+       "C": 4,
+       "H": 12,
+       "O": 4,
+       "Ca": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/145",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "3-氯丙烯与氯气加成",
+    "formula": "CH₂=CHCH₂Cl + Cl₂ → ClCH₂CHClCH₂Cl",
+    "condition": "四氯化碳作溶剂，按加成条件",
+    "limit": "前一步丙烯高温氯代属于取代。此处消耗双键，没有同时生成氯化氢。",
+    "refs": [
+     "B5-P125"
+    ],
+    "teachingCues": "四氯化碳 加成",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "allylChloride",
+     "Cl2",
+     "trichloropropane"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 5,
+       "Cl": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/146",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "三氯丙烷水解制甘油",
+    "formula": "ClCH₂CHClCH₂Cl + 3NaOH → CH₂OHCHOHCH₂OH + 3NaCl",
+    "condition": "足量氢氧化钠水溶液，加热",
+    "limit": "此处合并表示三个氯都转化后的净反应。实际过程可能经过环氧化合物等中间体。",
+    "refs": [
+     "B5-P125",
+     "B5-P55"
+    ],
+    "teachingCues": "氢氧化钠 水溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "trichloropropane",
+     "glycerol"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "Cl": 3,
+       "C": 3,
+       "H": 8,
+       "Na": 3,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/147",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "水杨醛与乙醛的羟醛加成",
+    "formula": "邻-HOC₆H₄CHO + CH₃CHO → 邻-HOC₆H₄CH(OH)CH₂CHO",
+    "condition": "按合成图，稀碱催化的羟醛加成",
+    "limit": "按教材目标方向列式。乙醛自身也可能发生羟醛反应，中间产物的手性构型未指定。",
+    "refs": [
+     "B5-P124",
+     "B5-P116"
+    ],
+    "teachingCues": "稀碱",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "oHydroxybenzaldehyde",
+     "CH3CHO"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 10,
+       "O": 3,
+       "C": 9
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/148",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "邻羟基肉桂醛的形成",
+    "formula": "邻-HOC₆H₄CH(OH)CH₂CHO → 顺-邻-HOC₆H₄CH=CHCHO + H₂O",
+    "condition": "羟醛加成后脱水，适当加热",
+    "limit": "教材未指定其顺反构型。为与后面的关环示例对应，模型选顺式，不代表实际产物比例。",
+    "refs": [
+     "B5-P124",
+     "B5-P116"
+    ],
+    "teachingCues": "脱水 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "oCoumaraldehydeZ",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 10,
+       "O": 3,
+       "C": 9
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/149",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "邻羟基肉桂醛选择性氧化",
+    "formula": "2顺-邻-HOC₆H₄CH=CHCHO + O₂ → 2顺-邻-HOC₆H₄CH=CHCOOH",
+    "condition": "按合成图保留双键，以氧气配平目标净变化",
+    "limit": "原题未给氧化剂和构型。仅用氧气表示理想氧化的计量关系，并取顺式示例，未假定实际选择性。",
+    "refs": [
+     "B5-P124",
+     "B5-P53"
+    ],
+    "teachingCues": "双键 氧气",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "oCoumaraldehydeZ",
+     "O2",
+     "oCoumaricZ"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 16,
+       "O": 6,
+       "C": 18
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/150",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "香豆素闭环",
+    "formula": "顺-邻-HOC₆H₄CH=CHCOOH → C₉H₆O₂（香豆素） + H₂O",
+    "condition": "顺式邻羟基肉桂酸，适宜的内酯化条件",
+    "limit": "教材未注明双键构型。这里特选有利于关环的顺式，反式通常需先异构化。",
+    "refs": [
+     "B5-P124"
+    ],
+    "teachingCues": "顺式 内酯化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "oCoumaricZ",
+     "coumarin",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 8,
+       "O": 3,
+       "C": 9
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/151",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "环氧乙烷水合开环",
+    "formula": "C₂H₄O（环氧乙烷） + H₂O → HOCH₂CH₂OH",
+    "condition": "水参与开环，适宜反应条件",
+    "limit": "按教材先列水合阶段。乙二醇还可以继续与环氧乙烷反应，形成更长的醚链。",
+    "refs": [
+     "B5-P154",
+     "B5-P153"
+    ],
+    "teachingCues": "水 开环",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "ethyleneoxide",
+     "H2O",
+     "glycol"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 2,
+       "H": 6,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/152",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙二醇与环氧乙烷开环加成",
+    "formula": "HOCH₂CH₂OH + C₂H₄O（环氧乙烷） → HO(CH₂CH₂O)₂H",
+    "condition": "醇与环氧乙烷开环反应，控制加成程度",
+    "limit": "生成物为一缩二乙二醇。此处是开环加成，未同时脱去一分子水。",
+    "refs": [
+     "B5-P154",
+     "B5-P153"
+    ],
+    "teachingCues": "环氧乙烷",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "glycol",
+     "ethyleneoxide",
+     "diethyleneGlycol"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 10,
+       "O": 3,
+       "C": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/153",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "二缩三乙二醇的合成",
+    "formula": "HO(CH₂CH₂O)₂H + C₂H₄O（环氧乙烷） → HO(CH₂CH₂O)₃H",
+    "condition": "再与环氧乙烷反应，控制加成程度",
+    "limit": "名称中的“二缩”描述结构来源。教材这一步采用开环加成，不产生水。",
+    "refs": [
+     "B5-P154",
+     "B5-P153"
+    ],
+    "teachingCues": "环氧乙烷",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "diethyleneGlycol",
+     "ethyleneoxide",
+     "triethyleneglycol"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 14,
+       "O": 4,
+       "C": 6
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/154",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯选择性氧化制丙烯醛",
+    "formula": "CH₃CH=CH₂ + O₂ → CH₂=CHCHO + H₂O",
+    "condition": "钼、铋等组成的复合催化剂",
+    "limit": "选择性依赖催化剂。酸性高锰酸钾等强氧化剂可破坏双键，不能任意替换。",
+    "refs": [
+     "B5-P154"
+    ],
+    "teachingCues": "钼 铋 催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H6",
+     "O2",
+     "acrolein",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 6,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/155",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯醛氧化制丙烯酸",
+    "formula": "2CH₂=CHCHO + O₂ → 2CH₂=CHCOOH",
+    "condition": "选择性催化氧化，保留碳碳双键",
+    "limit": "这是为合成丙烯酸酯选择的一条路线。总式只表示目标反应，不保证双键在任意氧化条件下都能保留。",
+    "refs": [
+     "B5-P154",
+     "B5-P153",
+     "B5-P53"
+    ],
+    "teachingCues": "选择性 双键",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "acrolein",
+     "O2",
+     "acrylic"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 6,
+       "H": 8,
+       "O": 4
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/156",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯氢甲酰化制正丁醛",
+    "formula": "CH₃CH=CH₂ + CO + H₂ → CH₃CH₂CH₂CHO",
+    "condition": "钴或铑催化剂，列直链产物",
+    "limit": "教材同时给出支链异构体。此处单列直链方向，产物比例与催化体系等有关。",
+    "refs": [
+     "B5-P154"
+    ],
+    "teachingCues": "钴 铑 催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H6",
+     "CO",
+     "H2",
+     "butanal"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 8,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/157",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯氢甲酰化制异丁醛",
+    "formula": "CH₃CH=CH₂ + CO + H₂ → (CH₃)₂CHCHO",
+    "condition": "钴或铑催化剂，列支链产物",
+    "limit": "与正丁醛的分子式相同，碳骨架不同。若目标是正丁醇，要考虑支链产物对合成的影响。",
+    "refs": [
+     "B5-P154"
+    ],
+    "teachingCues": "钴 铑 催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H6",
+     "CO",
+     "H2",
+     "isobutyraldehyde"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 8,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/158",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "正丁醛催化加氢制正丁醇",
+    "formula": "CH₃CH₂CH₂CHO + H₂ → CH₃CH₂CH₂CH₂OH",
+    "condition": "镍等催化剂，适宜条件",
+    "limit": "这是微项目合成设计的一种选择。若改用异丁醛，加氢后得到的醇也会带支链。",
+    "refs": [
+     "B5-P154",
+     "B5-P153",
+     "B5-P78"
+    ],
+    "teachingCues": "镍",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "butanal",
+     "H2",
+     "but1anol"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 10,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/159",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯酸丁酯的合成",
+    "formula": "CH₂=CHCOOH + CH₃CH₂CH₂CH₂OH ⇌ CH₂=CHCOOCH₂CH₂CH₂CH₃ + H₂O",
+    "condition": "酸催化，适当加热，控制单体聚合",
+    "limit": "按微项目选取一种合成方案。含双键的原料和产物还可能聚合，式中只列酯化平衡。",
+    "refs": [
+     "B5-P153",
+     "B5-P154",
+     "B5-P90",
+     "B5-P158"
+    ],
+    "teachingCues": "酸催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "acrylic",
+     "but1anol",
+     "acrylatebutyl",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 7,
+       "H": 14,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/160",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "二缩三乙二醇的双酯化",
+    "formula": "HO(CH₂CH₂O)₃H + 2CH₂=CHCOOH ⇌ CH₂=CHCOO(CH₂CH₂O)₃COCH=CH₂ + 2H₂O",
+    "condition": "酸催化，控制两端酯化及单体聚合",
+    "limit": "按教材项目目标列双酯化。实际反应还可能有单酯和未反应原料，两个双键可用于后续交联。",
+    "refs": [
+     "B5-P153",
+     "B5-P154",
+     "B5-P90"
+    ],
+    "teachingCues": "酸催化 酯化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "triethyleneglycol",
+     "acrylic",
+     "tegdA",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "H": 22,
+       "O": 8,
+       "C": 12
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/161",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "1,2-二溴乙烷水解制乙二醇",
+    "formula": "BrCH₂CH₂Br + 2NaOH → HOCH₂CH₂OH + 2NaBr",
+    "condition": "氢氧化钠水溶液，加热",
+    "limit": "本式只列第二步。生成的二醇可用于酯交换，不能把碱的乙醇溶液与水溶液混用。",
+    "refs": [
+     "B5-P159",
+     "B5-P55"
+    ],
+    "teachingCues": "氢氧化钠 水溶液 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4Br2",
+     "glycol"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "Br": 2,
+       "C": 2,
+       "H": 6,
+       "Na": 2,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/162",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "对苯二甲酸二甲酯换酯",
+    "formula": "对-C₆H₄(COOCH₃)₂ + 2HOCH₂CH₂OH ⇌ 对-C₆H₄(COOCH₂CH₂OH)₂ + 2CH₃OH",
+    "condition": "催化剂，加热，乙二醇参与",
+    "limit": "本步只写双羟乙酯的形成，式中未标氧同位素。后续缩聚的另一产物是乙二醇。",
+    "refs": [
+     "B5-P159",
+     "B5-P160",
+     "B5-P107"
+    ],
+    "teachingCues": "乙二醇 催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "dimethylTerephthalate",
+     "glycol",
+     "BHET",
+     "CH3OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 14,
+       "H": 22,
+       "O": 8
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/163",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙酮氰醇水解",
+    "formula": "(CH₃)₂C(OH)CN + 2H₂O + HCl → (CH₃)₂C(OH)COOH + NH₄Cl",
+    "condition": "酸性水解，加热，以盐酸示例",
+    "limit": "只列氰醇加成产物的水解阶段，按盐酸介质补写铵盐。含氰原料危险，仅作纸面推断。",
+    "refs": [
+     "B5-P159",
+     "B5-P160",
+     "B5-P154"
+    ],
+    "teachingCues": "剧毒|危险 仅|只用",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "acetoneCyanohydrin",
+     "H2O",
+     "HCl",
+     "alphaHydroxyIsobutyric"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 12,
+       "O": 3,
+       "N": 1,
+       "Cl": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/164",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "羟基酸消去制甲基丙烯酸",
+    "formula": "(CH₃)₂C(OH)COOH → CH₂=C(CH₃)COOH + H₂O",
+    "condition": "浓硫酸，加热，列目标脱水反应",
+    "limit": "两个甲基等价，生成相同的目标烯酸。此处只按题给路线分析产物。",
+    "refs": [
+     "B5-P159",
+     "B5-P160",
+     "B5-P63"
+    ],
+    "teachingCues": "浓硫酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "alphaHydroxyIsobutyric",
+     "methylmethacrylic",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 4,
+       "H": 8,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/165",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲基丙烯酸甲酯的合成",
+    "formula": "CH₂=C(CH₃)COOH + CH₃OH ⇌ CH₂=C(CH₃)COOCH₃ + H₂O",
+    "condition": "酸催化，适当加热，控制单体聚合",
+    "limit": "按综合题的路线连接两组原料。酯化生成 PMMA 的单体，加聚才形成高分子。",
+    "refs": [
+     "B5-P159",
+     "B5-P160",
+     "B5-P90"
+    ],
+    "teachingCues": "酸催化 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "methylmethacrylic",
+     "CH3OH",
+     "methylmethacrylate",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 5,
+       "H": 10,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/166",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯甲酰乙酸还原",
+    "formula": "C₆H₅COCH₂COOH + H₂ → C₆H₅CH(OH)CH₂COOH",
+    "condition": "据题意选择性还原酮羰基，以催化加氢配平",
+    "limit": "只按目标选择性列式。β-酮酸还可能脱羧，新生手性碳只选 S 构型示例。",
+    "refs": [
+     "B5-P159",
+     "B5-P78"
+    ],
+    "teachingCues": "选择性 羰基",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "benzoylAcetic",
+     "H2",
+     "hydroxyphenylPropionicS"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 9,
+       "H": 10,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/167",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "羟基酸脱水制肉桂酸",
+    "formula": "C₆H₅CH(OH)CH₂COOH → C₆H₅CH=CHCOOH + H₂O",
+    "condition": "浓硫酸，加热，列消去分支",
+    "limit": "教材未指定手性或顺反构型，模型用一种反应物构型和反式产物举例。与分子间缩聚分开讨论。",
+    "refs": [
+     "B5-P159",
+     "B5-P63"
+    ],
+    "teachingCues": "浓硫酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "hydroxyphenylPropionicS",
+     "cinnamicE",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 9,
+       "H": 10,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/168",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸与苯甲醇酯化",
+    "formula": "C₆H₅CH₂OH + CH₃COOH ⇌ CH₃COOCH₂C₆H₅ + H₂O",
+    "condition": "浓硫酸催化，加热",
+    "limit": "教材中的乙酸苯甲酯也称乙酸苄酯。它与乙酸苯酯、苯甲酸苄酯应分开辨认。",
+    "refs": [
+     "B5-P157",
+     "B5-P90"
+    ],
+    "teachingCues": "浓硫酸 加热",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "benzylalcohol",
+     "CH3COOH",
+     "benzylacetate",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 9,
+       "H": 12,
+       "O": 3
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/169",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙烯的加聚",
+    "formula": "nCH₂=CH₂ → [—CH₂—CH₂—]ₙ",
+    "condition": "适宜温度、压强及引发或催化条件",
+    "limit": "n 表示聚合度，简式省略端基。聚乙烯样品中不同分子可有不同的链长。",
+    "refs": [
+     "B5-P31",
+     "B2-P101",
+     "B2-P102"
+    ],
+    "teachingCues": "引发|催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H4"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 4,
+       "H": 8
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 6,
+       "H": 12
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 34,
+       "H": 68
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/170",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯的加聚",
+    "formula": "nCH₃CH=CH₂ → [—CH₂—CH(CH₃)—]ₙ",
+    "condition": "适宜的聚合催化条件",
+    "limit": "按教材写规则连接的理想链节，省略端基。甲基沿链的立体排列另需说明。",
+    "refs": [
+     "B5-P31",
+     "B2-P106"
+    ],
+    "teachingCues": "引发|催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H6"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 6,
+       "H": 12
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 9,
+       "H": 18
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 51,
+       "H": 102
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/171",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "氯乙烯的加聚",
+    "formula": "nCH₂=CHCl → [—CH₂—CHCl—]ₙ",
+    "condition": "适宜的引发及聚合条件",
+    "limit": "按教材写理想链节，省略端基。聚合物受热分解可能脱去氯化氢，是另一种化学变化。",
+    "refs": [
+     "B5-P149",
+     "B2-P106",
+     "B2-P99"
+    ],
+    "teachingCues": "引发|催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "chloroethene"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 4,
+       "H": 6,
+       "Cl": 2
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 6,
+       "H": 9,
+       "Cl": 3
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 34,
+       "H": 51,
+       "Cl": 17
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/172",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "四氟乙烯的加聚",
+    "formula": "nCF₂=CF₂ → [—CF₂—CF₂—]ₙ",
+    "condition": "适宜的引发及聚合条件",
+    "limit": "按教材结构对照表补全，省略端基。不要把氟原子写成主链连接点。",
+    "refs": [
+     "B2-P106",
+     "B5-P147"
+    ],
+    "teachingCues": "引发|催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "tetrafluoroethylene"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 4,
+       "F": 8
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 6,
+       "F": 12
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 34,
+       "F": 68
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/173",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯乙烯的加聚",
+    "formula": "nC₆H₅CH=CH₂ → [—CH₂—CH(C₆H₅)—]ₙ",
+    "condition": "引发剂，适宜聚合条件",
+    "limit": "简式省略端基与立体规整性。苯环没有像普通烯烃双键那样参与这一步的加聚。",
+    "refs": [
+     "B5-P140",
+     "B2-P107",
+     "B5-P38"
+    ],
+    "teachingCues": "引发|催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "styrene"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 16,
+       "H": 16
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 24,
+       "H": 24
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 136,
+       "H": 136
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/174",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙炔的加聚",
+    "formula": "nHC≡CH → [—CH=CH—]ₙ",
+    "condition": "特殊的催化聚合条件",
+    "limit": "教材只在特定条件下列聚乙炔。简式不表明双键顺反构型，导电性还与掺杂有关。",
+    "refs": [
+     "B5-P31",
+     "B5-P147"
+    ],
+    "teachingCues": "引发|催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C2H2"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "H": 4,
+       "C": 4
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "H": 6,
+       "C": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "H": 34,
+       "C": 34
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/175",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯腈的加聚",
+    "formula": "nCH₂=CHCN → [—CH₂—CH(CN)—]ₙ",
+    "condition": "适宜的引发及聚合条件",
+    "limit": "链节式中的 CN 表示 —C≡N，氮未进入主链。省略端基和实际纤维中的其他共聚组分。",
+    "refs": [
+     "B5-P141",
+     "B5-P49"
+    ],
+    "teachingCues": "引发|催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "acrylonitrile"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 6,
+       "H": 6,
+       "N": 2
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 9,
+       "H": 9,
+       "N": 3
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 51,
+       "H": 51,
+       "N": 17
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/176",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "甲基丙烯酸甲酯的加聚",
+    "formula": "nCH₂=C(CH₃)COOCH₃ → [—CH₂—C(CH₃)(COOCH₃)—]ₙ",
+    "condition": "适宜的引发及聚合条件",
+    "limit": "甲酯没有水解。聚甲基丙烯酸甲酯的理想链节保留单体全部原子，省略端基。",
+    "refs": [
+     "B5-P141",
+     "B5-P159",
+     "B5-P160"
+    ],
+    "teachingCues": "引发|催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "methylmethacrylate"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 10,
+       "H": 16,
+       "O": 4
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 15,
+       "H": 24,
+       "O": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 85,
+       "H": 136,
+       "O": 34
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/177",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯酸的加聚",
+    "formula": "nCH₂=CHCOOH → [—CH₂—CH(COOH)—]ₙ",
+    "condition": "适宜的引发及聚合条件",
+    "limit": "按教材理想链节省略端基。只发生加聚时不脱去水，保留的羧基还能参与酸碱反应。",
+    "refs": [
+     "B5-P148"
+    ],
+    "teachingCues": "引发|催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "acrylic"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 6,
+       "H": 8,
+       "O": 4
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 9,
+       "H": 12,
+       "O": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 51,
+       "H": 68,
+       "O": 34
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/178",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙酸乙烯酯的加聚",
+    "formula": "nCH₃COOCH=CH₂ → [—CH₂—CH(OCOCH₃)—]ₙ",
+    "condition": "适宜的引发及聚合条件",
+    "limit": "由教材所示聚合物反推单体并补全。链节中 OCOCH₃ 表示 —O—C(=O)—CH₃，省略端基。",
+    "refs": [
+     "B2-P99",
+     "B5-P143",
+     "B5-P58"
+    ],
+    "teachingCues": "引发|催化",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "vinylAcetate"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 8,
+       "H": 12,
+       "O": 4
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 12,
+       "H": 18,
+       "O": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 68,
+       "H": 102,
+       "O": 34
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/179",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "聚乙酸乙烯酯的醇解",
+    "formula": "[—CH₂—CH(OCOCH₃)—]ₙ + nCH₃OH → [—CH₂—CH(OH)—]ₙ + nCH₃COOCH₃",
+    "condition": "甲醇，氢氧化钠催化",
+    "limit": "按教材列完全醇解的理想情况。聚乙烯醇通常由这样的转化制得，不由乙烯醇直接加聚。",
+    "refs": [
+     "B5-P143",
+     "B5-P107"
+    ],
+    "teachingCues": "甲醇 氢氧化钠",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3OH",
+     "methylAcetate"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 10,
+       "H": 20,
+       "O": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 15,
+       "H": 30,
+       "O": 9
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 85,
+       "H": 170,
+       "O": 51
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/180",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "聚苯乙烯的磺化",
+    "formula": "[—CH₂—CH(C₆H₅)—]ₙ + nH₂SO₄ → [—CH₂—CH(C₆H₄SO₃H)—]ₙ + nH₂O",
+    "condition": "浓硫酸，适宜磺化条件",
+    "limit": "教材示意对位取代。这里按理想的完全单磺化计算，实际磺化度与条件有关。",
+    "refs": [
+     "B5-P143",
+     "B5-P35"
+    ],
+    "teachingCues": "浓硫酸",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "H2SO4",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 16,
+       "H": 20,
+       "S": 2,
+       "O": 8
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 24,
+       "H": 30,
+       "S": 3,
+       "O": 12
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 136,
+       "H": 170,
+       "S": 17,
+       "O": 68
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/181",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "异戊二烯的 1,4-加聚",
+    "formula": "nCH₂=C(CH₃)CH=CH₂ → [—CH₂—C(CH₃)=CH—CH₂—]ₙ",
+    "condition": "促进顺式 1,4-加聚的催化条件",
+    "limit": "教材给出顺式聚异戊二烯。横排链节只表示连接顺序，顺式描述双键两侧的主链同侧。",
+    "refs": [
+     "B5-P141",
+     "B2-P103"
+    ],
+    "teachingCues": "顺式 1,4",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "isoprene"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 10,
+       "H": 16
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 15,
+       "H": 24
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 85,
+       "H": 136
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/182",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丁二烯的 1,4-加聚",
+    "formula": "nCH₂=CHCH=CH₂ → [—CH₂—CH=CH—CH₂—]ₙ",
+    "condition": "促进顺式 1,4-加聚的催化条件",
+    "limit": "按教材的顺丁橡胶示例，双键两侧主链位于同侧。横排链节未画出空间取向。",
+    "refs": [
+     "B2-P103",
+     "B5-P157"
+    ],
+    "teachingCues": "顺式 1,4",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "butadiene"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 8,
+       "H": 12
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 12,
+       "H": 18
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 68,
+       "H": 102
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/183",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "氯丁二烯的 1,4-加聚",
+    "formula": "nCH₂=CClCH=CH₂ → [—CH₂—CCl=CH—CH₂—]ₙ",
+    "condition": "有利于 1,4-加聚的条件",
+    "limit": "这里写出教材链段对应的连接方式，不指定双键顺反比例或实际链的微观结构。",
+    "refs": [
+     "B5-P149"
+    ],
+    "teachingCues": "1,4",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "chloroDiene"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 8,
+       "H": 10,
+       "Cl": 2
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 12,
+       "H": 15,
+       "Cl": 3
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 68,
+       "H": 85,
+       "Cl": 17
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/184",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯乙烯与丙烯腈交替共聚",
+    "formula": "nC₆H₅CH=CH₂ + nCH₂=CHCN → [—CH₂—CH(C₆H₅)—CH₂—CH(CN)—]ₙ",
+    "condition": "按题设，两种结构单元交替排列",
+    "limit": "这里的 n 表示成对重复单元数，两类单体总数为 2n。一般共聚物未必严格交替。",
+    "refs": [
+     "B5-P150"
+    ],
+    "teachingCues": "交替",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "styrene",
+     "acrylonitrile"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 22,
+       "H": 22,
+       "N": 2
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 33,
+       "H": 33,
+       "N": 3
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 187,
+       "H": 187,
+       "N": 17
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/185",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "三种单体的共聚",
+    "formula": "nCH₂=CHCN + nCH₂=CHCH=CH₂ + nC₆H₅CH=CH₂ → [—CH₂—CH(CN)—CH₂—CH=CH—CH₂—CH₂—CH(C₆H₅)—]ₙ",
+    "condition": "按教材题设的三单体排列聚合",
+    "limit": "只按教材练习所画的理想重复序列计算，不把实际工业树脂视为严格等比例交替的单一分子。",
+    "refs": [
+     "B5-P149"
+    ],
+    "teachingCues": "三单体",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "acrylonitrile",
+     "butadiene",
+     "styrene"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 30,
+       "H": 34,
+       "N": 2
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 45,
+       "H": 51,
+       "N": 3
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 255,
+       "H": 289,
+       "N": 17
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/186",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "α-氰基丙烯酸正丁酯的加聚",
+    "formula": "nCH₂=C(CN)COOC₄H₉ → [—CH₂—C(CN)(COOC₄H₉)—]ₙ",
+    "condition": "微量水分等引发聚合，仅作原理分析",
+    "limit": "按教材的医用胶单体说明聚合原理，省略引发和终止产生的端基。材料用途还取决于具体制剂。",
+    "refs": [
+     "B5-P106",
+     "B5-P105",
+     "B5-P145"
+    ],
+    "teachingCues": "水分 引发",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "butylcyanoacrylate"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 16,
+       "H": 22,
+       "N": 2,
+       "O": 4
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 24,
+       "H": 33,
+       "N": 3,
+       "O": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 136,
+       "H": 187,
+       "N": 17,
+       "O": 34
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/187",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "α-氰基丙烯酸乙酯的加聚",
+    "formula": "nCH₂=C(CN)COOC₂H₅ → [—CH₂—C(CN)(COOC₂H₅)—]ₙ",
+    "condition": "微量水分等引发聚合，仅作原理分析",
+    "limit": "教材以乙酯说明常见快速黏合剂的单体。链节式省略端基，不据此推断不同制剂的使用安全性。",
+    "refs": [
+     "B5-P105",
+     "B5-P106",
+     "B5-P145"
+    ],
+    "teachingCues": "水分 引发",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "ethylcyanoacrylate"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 12,
+       "H": 14,
+       "N": 2,
+       "O": 4
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 18,
+       "H": 21,
+       "N": 3,
+       "O": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 102,
+       "H": 119,
+       "N": 17,
+       "O": 34
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/188",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "己二胺与己二酸缩聚",
+    "formula": "nH₂N(CH₂)₆NH₂ + nHOOC(CH₂)₄COOH → H[—NH(CH₂)₆NHCO(CH₂)₄CO—]ₙOH + (2n−1)H₂O",
+    "condition": "适宜的缩聚条件，连续脱水",
+    "limit": "按教材列一端为氨基、另一端为羧基的线型链。若忽略端基，不能再逐个核对有限链的原子数。",
+    "refs": [
+     "B5-P142"
+    ],
+    "teachingCues": "缩聚|脱水",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "hexamethylene",
+     "adipic",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "H": 52,
+       "N": 4,
+       "C": 24,
+       "O": 8
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "H": 78,
+       "N": 6,
+       "C": 36,
+       "O": 12
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "H": 442,
+       "N": 34,
+       "C": 204,
+       "O": 68
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/189",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "6-氨基己酸缩聚",
+    "formula": "nH₂N(CH₂)₅COOH → H[—NH(CH₂)₅CO—]ₙOH + (n−1)H₂O",
+    "condition": "适宜的缩聚条件，连续脱水",
+    "limit": "依据教材给出的聚酰胺 6 链节反推单体。这里只列氨基酸缩聚路线，保留两端基团。",
+    "refs": [
+     "B5-P149",
+     "B5-P142"
+    ],
+    "teachingCues": "缩聚|脱水",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "aminocaproic",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "H": 26,
+       "N": 2,
+       "C": 12,
+       "O": 4
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "H": 39,
+       "N": 3,
+       "C": 18,
+       "O": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "H": 221,
+       "N": 17,
+       "C": 102,
+       "O": 34
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/190",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乳酸缩聚",
+    "formula": "nCH₃CH(OH)COOH → H[—OCH(CH₃)CO—]ₙOH + (n−1)H₂O",
+    "condition": "按教材的直接缩聚路线，适宜条件下脱水",
+    "limit": "模型取 L-乳酸，教材总式不指定立体构型。此处是直接缩聚，未表示其他制备工艺。",
+    "refs": [
+     "B5-P148",
+     "B5-P149",
+     "B2-P130"
+    ],
+    "teachingCues": "缩聚|脱水",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "lacticS",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 6,
+       "H": 12,
+       "O": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 9,
+       "H": 18,
+       "O": 9
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 51,
+       "H": 102,
+       "O": 51
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/191",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "对苯二甲酸与乙二醇缩聚",
+    "formula": "nHOCH₂CH₂OH + n对-HOOCC₆H₄COOH → H[—OCH₂CH₂OCOC₆H₄CO—]ₙOH + (2n−1)H₂O",
+    "condition": "直接酯化缩聚，适宜温度并移出水",
+    "limit": "按教材结构简式保留一端羟基、另一端羧基。苯环上的两个羰基取代位置是对位。",
+    "refs": [
+     "B5-P149",
+     "B5-P157"
+    ],
+    "teachingCues": "缩聚|脱水",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "glycol",
+     "terephthalic",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "H": 24,
+       "O": 12,
+       "C": 20
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "H": 36,
+       "O": 18,
+       "C": 30
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "H": 204,
+       "O": 102,
+       "C": 170
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/192",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "双羟乙酯缩聚制 PET",
+    "formula": "n对-C₆H₄(COOCH₂CH₂OH)₂ → H[—OCH₂CH₂OCOC₆H₄CO—]ₙOCH₂CH₂OH + (n−1)HOCH₂CH₂OH",
+    "condition": "催化剂，加热，移出乙二醇",
+    "limit": "按双羟基封端写出有限链。与二酸、二醇直接缩聚相比，重复单元相同，端基和脱出的小分子不同。",
+    "refs": [
+     "B5-P159",
+     "B5-P160",
+     "B5-P143"
+    ],
+    "teachingCues": "移出乙二醇",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "BHET",
+     "glycol"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 24,
+       "H": 28,
+       "O": 12
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 36,
+       "H": 42,
+       "O": 18
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 204,
+       "H": 238,
+       "O": 102
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/193",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "对苯二甲酸与对苯二胺缩聚",
+    "formula": "n对-HOOCC₆H₄COOH + n对-H₂NC₆H₄NH₂ → HO[—COC₆H₄CONHC₆H₄NH—]ₙH + (2n−1)H₂O",
+    "condition": "按教材给出的理想缩聚条件",
+    "limit": "按教材练习给出的二酸、二胺净变化分类。此式不代表实际芳纶工业生产的具体原料和工艺。",
+    "refs": [
+     "B5-P148"
+    ],
+    "teachingCues": "理想 缩聚",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "terephthalic",
+     "pBenzenediamine",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "H": 28,
+       "O": 8,
+       "C": 28,
+       "N": 4
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "H": 42,
+       "O": 12,
+       "C": 42,
+       "N": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "H": 238,
+       "O": 68,
+       "C": 238,
+       "N": 34
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/194",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯酚与甲醛缩聚",
+    "formula": "nC₆H₅OH + nHCHO → H[—C₆H₃(OH)CH₂—]ₙOH + (n−1)H₂O",
+    "condition": "酸催化，列线型酚醛树脂示例",
+    "limit": "书中示意酚羟基的两个邻位参与连接。实际连接位置、平均链长与交联程度会随反应条件改变。",
+    "refs": [
+     "B5-P68",
+     "B5-P157"
+    ],
+    "teachingCues": "酸催化 线型",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "C6H5OH",
+     "HCHO",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 14,
+       "H": 16,
+       "O": 4
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 21,
+       "H": 24,
+       "O": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 119,
+       "H": 136,
+       "O": 34
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/195",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "呋喃二甲酸与乙二醇缩聚",
+    "formula": "nHOCH₂CH₂OH + nHOOC(C₄H₂O)COOH → H[—OCH₂CH₂OCO(C₄H₂O)CO—]ₙOH + (2n−1)H₂O",
+    "condition": "按题意，以二元酸和二元醇缩聚",
+    "limit": "简式中 C₄H₂O 表示 2,5-二取代的呋喃环片段。这里选羟基、羧基各封一端。",
+    "refs": [
+     "B5-P157",
+     "B5-P149"
+    ],
+    "teachingCues": "缩聚|脱水",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "glycol",
+     "furandioic",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "H": 20,
+       "O": 14,
+       "C": 16
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "H": 30,
+       "O": 21,
+       "C": 24
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "H": 170,
+       "O": 119,
+       "C": 136
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/196",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "苯基羟基酸的分子间缩聚",
+    "formula": "nC₆H₅CH(OH)CH₂COOH → H[—OCH(C₆H₅)CH₂CO—]ₙOH + (n−1)H₂O",
+    "condition": "据题意，适宜的分子间脱水条件",
+    "limit": "只列综合题的缩聚分支。另一路线可发生分子内消去，模型只用一种单体构型举例。",
+    "refs": [
+     "B5-P159",
+     "B5-P148"
+    ],
+    "teachingCues": "缩聚|脱水",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。",
+    "models": [
+     "hydroxyphenylPropionicS",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": 2,
+      "atoms": {
+       "C": 18,
+       "H": 20,
+       "O": 6
+      },
+      "q": 0
+     },
+     {
+      "n": 3,
+      "atoms": {
+       "C": 27,
+       "H": 30,
+       "O": 9
+      },
+      "q": 0
+     },
+     {
+      "n": 17,
+      "atoms": {
+       "C": 153,
+       "H": 170,
+       "O": 51
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/197",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "乙醇被酸性高锰酸钾氧化",
+    "formula": "5CH₃CH₂OH + 4MnO₄⁻ + 12H⁺ → 5CH₃COOH + 4Mn²⁺ + 11H₂O",
+    "condition": "酸性高锰酸钾溶液，按教材氧化至乙酸",
+    "limit": "按强酸性介质补全净离子总式。总式不表示该转化只有一个步骤。",
+    "refs": [
+     "B5-P117",
+     "B2-P110"
+    ],
+    "teachingCues": "酸性高锰酸钾",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "CH3CH2OH",
+     "CH3COOH",
+     "H2O"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 10,
+       "H": 42,
+       "O": 21,
+       "Mn": 4
+      },
+      "q": 8
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/198",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "丙烯水合制 2-丙醇",
+    "formula": "CH₃CH=CH₂ + H₂O → CH₃CH(OH)CH₃",
+    "condition": "酸催化，适宜温度与压强",
+    "limit": "列水合的主要产物方向。若直接让 1-溴丙烷水解，羟基在第 1 位，不能得到目标产物。",
+    "refs": [
+     "B5-P124",
+     "B5-P49",
+     "B5-P50"
+    ],
+    "teachingCues": "酸催化 温度 压强",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "C3H6",
+     "H2O",
+     "pr2OH"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "C": 3,
+       "H": 8,
+       "O": 1
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/199",
+   "severity": "P0",
+   "expected": "显示化学式、系数与每一端的模型相符。按原式复算原子数、净电荷和链端。独立核对条件提示、可逆符号与物态标记",
+   "actual": {
+    "name": "二氯丁烯水解保留双键",
+    "formula": "顺-ClCH₂CH=CHCH₂Cl + 2NaOH → 顺-HOCH₂CH=CHCH₂OH + 2NaCl",
+    "condition": "氢氧化钠水溶液，列题给路线的第一步",
+    "limit": "原题未指定顺反构型，示例选顺式。后续若直接用热的酸性高锰酸钾，双键也会被氧化，原方案存在缺陷。",
+    "refs": [
+     "B5-P125",
+     "B5-P55"
+    ],
+    "teachingCues": "氢氧化钠 水溶液 双键",
+    "schoolModel": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+    "models": [
+     "butenediClZ",
+     "buteneDiolZ"
+    ],
+    "counts": [
+     {
+      "n": null,
+      "atoms": {
+       "Cl": 2,
+       "C": 4,
+       "H": 8,
+       "Na": 2,
+       "O": 2
+      },
+      "q": 0
+     }
+    ]
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/0",
+   "severity": "P0",
+   "expected": "2Fe + 3Cl₂ → 2FeCl₃。条件提示包含 点燃 氯气充足",
+   "actual": {
+    "page": "B1-P17",
+    "description": "点燃，氯气充足。还原剂 Fe，氧化剂 Cl₂。2 个 Fe 原子与 3 个 Cl₂ 分子共转移 6 个电子。",
+    "teachingCues": "点燃 氯气充足",
+    "equation": "2Fe + 3Cl₂ → 2FeCl₃",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "Fe": 2,
+      "Cl": 6
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "Fe": 2,
+      "Cl": 6
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/1",
+   "severity": "P0",
+   "expected": "Zn + Cu²⁺ → Zn²⁺ + Cu。条件提示包含 Cu²⁺ 锌",
+   "actual": {
+    "page": "B3-P15",
+    "description": "锌与含 Cu²⁺ 的溶液反应。锌是还原剂，铜离子是氧化剂。原电池将两半反应分开。",
+    "teachingCues": "Cu²⁺ 锌",
+    "equation": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "Zn": 1,
+      "Cu": 1
+     },
+     "q": 2
+    },
+    "right": {
+     "atoms": {
+      "Zn": 1,
+      "Cu": 1
+     },
+     "q": 2
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/2",
+   "severity": "P0",
+   "expected": "Fe + 2Fe³⁺ → 3Fe²⁺。条件提示包含 水溶液",
+   "actual": {
+    "page": "B1-P88",
+    "description": "水溶液中。单质铁是还原剂，Fe³⁺ 是氧化剂。两种价态的铁都转化为 Fe²⁺。",
+    "teachingCues": "水溶液",
+    "equation": "Fe + 2Fe³⁺ → 3Fe²⁺",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "Fe": 3
+     },
+     "q": 6
+    },
+    "right": {
+     "atoms": {
+      "Fe": 3
+     },
+     "q": 6
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/3",
+   "severity": "P0",
+   "expected": "4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃。条件提示包含 潮湿 有氧",
+   "actual": {
+    "page": "B1-P91",
+    "description": "潮湿、有氧条件。Fe(OH)₂ 是还原剂，O₂ 是氧化剂。水中的氧保持 −2 价。",
+    "teachingCues": "潮湿 有氧",
+    "equation": "4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "Fe": 4,
+      "O": 12,
+      "H": 12
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "Fe": 4,
+      "O": 12,
+      "H": 12
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/4",
+   "severity": "P0",
+   "expected": "N₂ + 3H₂ ⇌ 2NH₃。条件提示包含 高温 高压 催化",
+   "actual": {
+    "page": "B3-P84",
+    "description": "工业条件为高温、高压和催化剂。按正向反应，氢气是还原剂，氮气是氧化剂。系数给出反应比例，不能据此认定完全转化。",
+    "teachingCues": "高温 高压 催化",
+    "equation": "N₂ + 3H₂ ⇌ 2NH₃",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "N": 2,
+      "H": 6
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "N": 2,
+      "H": 6
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/5",
+   "severity": "P0",
+   "expected": "CH₄ + 2O₂ → CO₂ + 2H₂O。条件提示包含 氧气充足 点燃",
+   "actual": {
+    "page": "B2-P94",
+    "description": "点燃，氧气充足。甲烷是还原剂，氧气是氧化剂。电子数按最简方程式中化合价的形式变化计算。",
+    "teachingCues": "氧气充足 点燃",
+    "equation": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "C": 1,
+      "H": 4,
+      "O": 4
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "C": 1,
+      "O": 4,
+      "H": 4
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/6",
+   "severity": "P0",
+   "expected": "Ag⁺ + Cl⁻ → AgCl↓。条件提示包含 离子积 溶度积",
+   "actual": {
+    "page": "B1-P61",
+    "description": "两种溶液混合，离子积超过溶度积。生成难溶物，各元素化合价不变。",
+    "teachingCues": "离子积 溶度积",
+    "equation": "Ag⁺ + Cl⁻ → AgCl↓",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "Ag": 1,
+      "Cl": 1
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "Ag": 1,
+      "Cl": 1
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/7",
+   "severity": "P0",
+   "expected": "H⁺ + OH⁻ → H₂O。条件提示包含 强酸 强碱",
+   "actual": {
+    "page": "B1-P61",
+    "description": "强酸与强碱的稀溶液。酸碱中和时氢离子与氢氧根离子生成水，化合价没有改变。",
+    "teachingCues": "强酸 强碱",
+    "equation": "H⁺ + OH⁻ → H₂O",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "H": 2,
+      "O": 1
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "H": 2,
+      "O": 1
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/8",
+   "severity": "P0",
+   "expected": "Cu²⁺ + 2OH⁻ → Cu(OH)₂↓。条件提示包含 硫酸铜 氢氧化钠",
+   "actual": {
+    "page": "B1-P58",
+    "description": "稀硫酸铜与适量氢氧化钠溶液混合。每个 Cu²⁺ 需要两个 OH⁻，生成难溶的蓝色氢氧化铜。",
+    "teachingCues": "硫酸铜 氢氧化钠",
+    "equation": "Cu²⁺ + 2OH⁻ → Cu(OH)₂↓",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "Cu": 1,
+      "O": 2,
+      "H": 2
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "Cu": 1,
+      "O": 2,
+      "H": 2
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/9",
+   "severity": "P0",
+   "expected": "CO₃²⁻ + 2H⁺ → CO₂↑ + H₂O。条件提示包含 强酸 足量",
+   "actual": {
+    "page": "B1-P58",
+    "description": "强酸足量。若强酸不足，产物可能包含 HCO₃⁻，须根据题意另列方程式。",
+    "teachingCues": "强酸 足量",
+    "equation": "CO₃²⁻ + 2H⁺ → CO₂↑ + H₂O",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "C": 1,
+      "O": 3,
+      "H": 2
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "C": 1,
+      "O": 3,
+      "H": 2
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/10",
+   "severity": "P0",
+   "expected": "2CH₃CH₂OH + O₂ → 2CH₃CHO + 2H₂O。条件提示包含 铜 银 加热",
+   "actual": {
+    "page": "B2-P110",
+    "description": "铜或银催化，加热。乙醇是还原剂，氧气是氧化剂。只比较反应前后变价的碳。",
+    "teachingCues": "铜 银 加热",
+    "equation": "2CH₃CH₂OH + O₂ → 2CH₃CHO + 2H₂O",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "C": 4,
+      "H": 12,
+      "O": 4
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "C": 4,
+      "H": 12,
+      "O": 4
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/11",
+   "severity": "P0",
+   "expected": "CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O。条件提示包含 浓硫酸 加热",
+   "actual": {
+    "page": "B2-P113",
+    "description": "浓硫酸催化，加热。可逆的酯化反应。反应前后相应原子的化合价不变。",
+    "teachingCues": "浓硫酸 加热",
+    "equation": "CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "C": 4,
+      "H": 10,
+      "O": 3
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "C": 4,
+      "H": 10,
+      "O": 3
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/12",
+   "severity": "P0",
+   "expected": "CH₃COOH + CH₃CH₂¹⁸OH ⇌ CH₃CO¹⁸OCH₂CH₃ + H₂O。条件提示包含 浓硫酸 加热 ¹⁸O",
+   "actual": {
+    "page": "B5-P64",
+    "description": "浓硫酸催化，加热，乙醇羟基中的氧用 ¹⁸O 标记。按教材示踪结果，乙醇中的氧保留在酯中。¹⁸O 是稳定同位素。只靠守恒无法确定氧的去向，需要实验判断。",
+    "teachingCues": "浓硫酸 加热 ¹⁸O",
+    "equation": "CH₃COOH + CH₃CH₂¹⁸OH ⇌ CH₃CO¹⁸OCH₂CH₃ + H₂O",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "C": 4,
+      "H": 10,
+      "O": 2,
+      "¹⁸O": 1
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "C": 4,
+      "H": 10,
+      "O": 2,
+      "¹⁸O": 1
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/13",
+   "severity": "P0",
+   "expected": "Zn → Zn²⁺ + 2e⁻。条件提示包含 负极",
+   "actual": {
+    "page": "B3-P14",
+    "description": "铜锌原电池放电，锌片为负极。电子经外电路流向正极。右侧 Zn²⁺ 和两个电子所带电荷的代数和为零。",
+    "teachingCues": "负极",
+    "equation": "Zn → Zn²⁺ + 2e⁻",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "Zn": 1
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "Zn": 1
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/14",
+   "severity": "P0",
+   "expected": "Cu²⁺ + 2e⁻ → Cu。条件提示包含 正极",
+   "actual": {
+    "page": "B3-P14",
+    "description": "铜锌原电池放电，铜片为正极。Cu²⁺ 在正极得到电子，铜在电极表面析出。两个半反应相加时要消去电子。",
+    "teachingCues": "正极",
+    "equation": "Cu²⁺ + 2e⁻ → Cu",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "Cu": 1
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "Cu": 1
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/15",
+   "severity": "P0",
+   "expected": "Ba²⁺ + SO₄²⁻ → BaSO₄↓。条件提示包含 稀盐酸 氯化钡",
+   "actual": {
+    "page": "B1-P61",
+    "description": "先用稀盐酸排除干扰，再用氯化钡溶液检验。生成白色硫酸钡沉淀。此处只列出生成硫酸钡的净离子方程式。",
+    "teachingCues": "稀盐酸 氯化钡",
+    "equation": "Ba²⁺ + SO₄²⁻ → BaSO₄↓",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "Ba": 1,
+      "S": 1,
+      "O": 4
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "Ba": 1,
+      "S": 1,
+      "O": 4
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/16",
+   "severity": "P0",
+   "expected": "H₂SO₄ + Ba(OH)₂ → BaSO₄↓ + 2H₂O。条件提示包含 稀硫酸 反应",
+   "actual": {
+    "page": "B1-P58",
+    "description": "稀硫酸与氢氧化钡溶液恰好完全反应。同时生成硫酸钡沉淀和水。应按反应物的组成关联沉淀和中和这两个过程，只列离子方程式的原子和电荷守恒条件，无法限定这两个过程的比例。",
+    "teachingCues": "稀硫酸 反应",
+    "equation": "H₂SO₄ + Ba(OH)₂ → BaSO₄↓ + 2H₂O",
+    "n": 3,
+    "left": {
+     "atoms": {
+      "H": 4,
+      "S": 1,
+      "O": 6,
+      "Ba": 1
+     },
+     "q": 0
+    },
+    "right": {
+     "atoms": {
+      "Ba": 1,
+      "S": 1,
+      "O": 6,
+      "H": 4
+     },
+     "q": 0
+    },
+    "atomDelta": {},
+    "chargeDelta": 0
+   },
+   "evidence": "reactions.json",
+   "steps": "python -B acceptance/reactions.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab",
+  "reactions.py": "a3762f6b9e7beee8e5df313c4af236156d9f235584345726a8b458bdf32f621f"
+ },
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 218
+ },
+ "finished": "2026-12-27T09:57:47.299952+00:00"
+}

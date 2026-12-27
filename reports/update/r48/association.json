@@ -1,0 +1,1211 @@
+{
+ "start": "2026-12-27T09:47:53.455773+00:00",
+ "script": "ae3bc384d325602c00a9dc34bebf027c53cad04d0f3e3f84958938017b7435e0",
+ "previousManifest": "cc0dbebc70d36c1d5ba13eb68bb0638b63f4dcdc6a052a67e8e25cd063f347d7",
+ "documents": {
+  "new/export.json": "d0736f1a49c230922c48a24ed5d70cf6fa02ab182ea96953111fb6dd90585559",
+  "classroom/materials/export.json": "53c5db19a3503f66e7db2a99fc91ae20d48536c8cde22e7744a8e6a5a336f66c",
+  "classroom/pages/actual.json": "397e10d753ae82a77c137ea16a1a4dce998217d8440763a71d474e1c99953abd",
+  "new/run/operation.json": "f103a89cefbe9ba56b48bc60d57d72320a82b05e6f2b0f9c1da6ea0798393d7f",
+  "new/cross/operation.json": "f12e9c1246769c446164e735a8202f8c28dd4c097f6f60c1e3e8a96d66ee384c",
+  "new/markers/actual.json": "7883e834bd0f3496815632d962cd8fbe04152a5079e734da7abf4c203a04f0b3",
+  "native/ff-1024x600/actual.json": "79a4082c2c70f5a9301a31bbe9b01f8d6aa590f55999ce6de507f1c94076786a",
+  "native/ff-1366x768/actual.json": "4c07cff5a312513fc8beb76560d46cac36a4de53fa39fea2bf0838d875f47377",
+  "native/ff-1920x1080/actual.json": "6b04ed206c1c0070931f1b9a7b3ee54c66f732c8fbbaf27723ba69db2995a03a",
+  "native/ff-3840x2160/actual.json": "851754724ef84e3e83860dcb1b6c3c6721ab850e799e5bef33e31d246b18a060",
+  "native/reach-3840x2160/actual.json": "7c4bcb480f1dc14cf2e0ff44ace1359b0fe5857f1439c035522cbdfe5935a2e1"
+ },
+ "sections": {
+  "new": {
+   "htmlSHA256": {
+    "demos/ions": "8a316868e9e213128b333aa797b867e869655cb1b69df908c313492a43df26c0",
+    "demos/cell": "e7dfa78469b5447faff219567831fa78f54c8cb1638e223ca9f14960af3826e2",
+    "demos/cell/electrolysis": "3d59fa41c492fc24cae153bc2630b910fcbf7f99998c37c4b16d71a50dd6ebc1",
+    "demos/balance": "18a1a2f5750fe3c8e26bd7264876f4c61ca4d9c83b90eb8c2b371f1704a7cbdd",
+    "table": "1e164efd514dde574b0d0a9aa0ee0cca2c3c1db699a0d7dccbd742de362fba89"
+   },
+   "sourcePages": 16,
+   "oldBuild": {
+    "version": "1.0.0",
+    "build": "0686ebc454fe5127",
+    "sceneVersion": "75ca6398b267311f"
+   },
+   "build": {
+    "version": "1.0.0",
+    "build": "228b2e9e54286732",
+    "sceneVersion": "75ca6398b267311f"
+   },
+   "sameStage": "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c"
+  },
+  "classroom/materials": {
+   "htmlSHA256": {
+    "demos/ions": "8a316868e9e213128b333aa797b867e869655cb1b69df908c313492a43df26c0",
+    "demos/organic/2": "938a7222b02cfe36955ad3ca6d1d1bad122cbd42c6217814f404817a25d6e4b9",
+    "demos/motion": "b6b16fbc7df6329d12c95703fdfa2f078f427b1c94fad8bcdd288e15e26638fe",
+    "demos/ph": "829d9e544c69337fac69d2d8fa22b9d5130aa6b404628c755828e09419a36c40",
+    "demos/organic/56": "e977ecbde3d8604c2fba46ba8910974752ebee45c644f2d45afebb227dd5bd62",
+    "lab/mol/H2O/CO2": "983a5f90faacef1c07bf319373f65b381a9876a803c7628e2a398bf0fa13999e",
+    "lab/mol/CH4": "3a245a02d21d692a94a0c68903976e5529f5b5475e0d3eb2a079fe8f89d5d33c",
+    "lab/mol/CH4/NH3": "706019b4c59ff3e827e6bb5cf1bfeeb5a2aefcb045a757de490c8d8573ac0a38",
+    "lab/mol/H2O/NH3": "5f1d168ec5fa014a2b6ed258f22bf1143963680ffa308e2ab7aadf135a58961e",
+    "lab/mol/CCl4": "32b68aee972411c84b922b2ab19299a714bc38a653864239bd9d3cb6cf55d995",
+    "explore/x4-vectors": "a762746a50cc0f1de17a2a61bacff07445d9570edf3d5583926190bd7cf7366c",
+    "explore/x4-pairs": "3a2f9083f61163b4a7e4144a5e65cae9de6040013f5d8fce7c4b1e65febff71c",
+    "lab/mol/H2O": "9c7c164b9a1dd8dec4e00d1539f13744b772dc243ab41bb24d7497e4964f1fa9",
+    "lab/mol/CO2": "706b49bcb6c6e6f1e6ed76ed303cc1ee0cc2ee3e8564f7b1032621dd4955b477",
+    "explore/x4-centers": "b5a24226ce877a252944ed1f35ab63011c11ca4042e3ff73a38eef868342ea59"
+   },
+   "sourcePages": 25,
+   "oldBuild": {
+    "version": "1.0.0",
+    "build": "0686ebc454fe5127",
+    "sceneVersion": "75ca6398b267311f"
+   },
+   "build": {
+    "version": "1.0.0",
+    "build": "228b2e9e54286732",
+    "sceneVersion": "75ca6398b267311f"
+   },
+   "sameStage": "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c"
+  }
+ },
+ "layout": {
+  "1024x600": {
+   "before": {
+    "ppt": {
+     "hidden": [
+      "meshReport",
+      "summary"
+     ],
+     "overflow": [],
+     "small": [],
+     "minButton": 44,
+     "maxOverflow": 0,
+     "saveWidth": 255.2833251953125,
+     "saveOverrun": 0,
+     "stageSize": [
+      672.25,
+      215
+     ],
+     "firstRowHeight": 50.63334655761719
+    },
+    "glb": {
+     "hidden": [
+      "summary",
+      "meshReport"
+     ],
+     "overflow": [],
+     "small": [],
+     "minButton": 44,
+     "maxOverflow": 0,
+     "saveWidth": 147.0500030517578,
+     "saveOverrun": 0,
+     "stageSize": [
+      945.5333251953125,
+      215
+     ],
+     "firstRowHeight": null
+    }
+   },
+   "after": {
+    "ppt": {
+     "hidden": [],
+     "overflow": [],
+     "small": [],
+     "minButton": 44,
+     "maxOverflow": 0,
+     "saveWidth": 147.04998779296875,
+     "saveOverrun": 0,
+     "stageSize": [
+      675.1500244140625,
+      232.41665649414062
+     ],
+     "firstRowHeight": 45.16667175292969
+    },
+    "glb": {
+     "hidden": [],
+     "overflow": [],
+     "small": [],
+     "minButton": 44,
+     "maxOverflow": 0,
+     "saveWidth": 147.04998779296875,
+     "saveOverrun": 0,
+     "stageSize": [
+      949.5,
+      232.41665649414062
+     ],
+     "firstRowHeight": null
+    }
+   }
+  },
+  "1366x768": {
+   "before": {
+    "ppt": {
+     "hidden": [],
+     "overflow": [],
+     "small": [],
+     "minButton": 44,
+     "maxOverflow": 0,
+     "saveWidth": 273.066650390625,
+     "saveOverrun": 0,
+     "stageSize": [
+      719.816650390625,
+      343.91668701171875
+     ],
+     "firstRowHeight": 52.06666564941406
+    },
+    "glb": {
+     "hidden": [
+      "meshReport"
+     ],
+     "overflow": [],
+     "small": [],
+     "minButton": 44,
+     "maxOverflow": 0,
+     "saveWidth": 151.25,
+     "saveOverrun": 0,
+     "stageSize": [
+      1011.4000244140625,
+      343.91668701171875
+     ],
+     "firstRowHeight": null
+    }
+   },
+   "after": {
+    "ppt": {
+     "hidden": [],
+     "overflow": [],
+     "small": [],
+     "minButton": 44.383331298828125,
+     "maxOverflow": 0,
+     "saveWidth": 151.25,
+     "saveOverrun": 0,
+     "stageSize": [
+      685.6333618164062,
+      340.29998779296875
+     ],
+     "firstRowHeight": 52.06666564941406
+    },
+    "glb": {
+     "hidden": [],
+     "overflow": [],
+     "small": [],
+     "minButton": 44.383331298828125,
+     "maxOverflow": 0,
+     "saveWidth": 151.25,
+     "saveOverrun": 0,
+     "stageSize": [
+      964.566650390625,
+      340.29998779296875
+     ],
+     "firstRowHeight": null
+    }
+   }
+  },
+  "1920x1080": {
+   "before": {
+    "ppt": {
+     "hidden": [
+      "meshStudy",
+      "summary"
+     ],
+     "overflow": [],
+     "small": [],
+     "minButton": 44,
+     "maxOverflow": 0,
+     "saveWidth": 269.316650390625,
+     "saveOverrun": 0,
+     "stageSize": [
+      702.9833374023438,
+      606.4000244140625
+     ],
+     "firstRowHeight": 78.16667175292969
+    },
+    "glb": {
+     "hidden": [
+      "meshStudy",
+      "summary",
+      "meshReport"
+     ],
+     "overflow": [],
+     "small": [],
+     "minButton": 44,
+     "maxOverflow": 0,
+     "saveWidth": 205.06666564941406,
+     "saveOverrun": 0,
+     "stageSize": [
+      997.5,
+      606.4000244140625
+     ],
+     "firstRowHeight": null
+    }
+   },
+   "after": {
+    "ppt": {
+     "hidden": [],
+     "overflow": [],
+     "small": [],
+     "minButton": 54.54998779296875,
+     "maxOverflow": 0,
+     "saveWidth": 205.06666564941406,
+     "saveOverrun": 0,
+     "stageSize": [
+      932.933349609375,
+      484.66668701171875
+     ],
+     "firstRowHeight": 78.16667175292969
+    },
+    "glb": {
+     "hidden": [],
+     "overflow": [],
+     "small": [],
+     "minButton": 54.54998779296875,
+     "maxOverflow": 0,
+     "saveWidth": 205.06666564941406,
+     "saveOverrun": 0,
+     "stageSize": [
+      1312.5,
+      484.66668701171875
+     ],
+     "firstRowHeight": null
+    }
+   }
+  },
+  "3840x2160": {
+   "before": {
+    "ppt": {
+     "hidden": [
+      "meshRow:2",
+      "meshRow:3",
+      "meshRow:4",
+      "meshRow:5",
+      "meshRow:6",
+      "summary"
+     ],
+     "overflow": [
+      "meshReport"
+     ],
+     "small": [],
+     "minButton": 46,
+     "maxOverflow": 67,
+     "saveWidth": 256.41668701171875,
+     "saveOverrun": 67,
+     "stageSize": [
+      645.1500244140625,
+      630
+     ],
+     "firstRowHeight": 356.1333312988281
+    },
+    "glb": {
+     "hidden": [],
+     "overflow": [],
+     "small": [],
+     "minButton": 46,
+     "maxOverflow": 0,
+     "saveWidth": 389.933349609375,
+     "saveOverrun": 0,
+     "stageSize": [
+      949.7000122070312,
+      630
+     ],
+     "firstRowHeight": null
+    }
+   },
+   "after": {
+    "ppt": {
+     "hidden": [],
+     "overflow": [],
+     "small": [],
+     "minButton": 104.30000305175781,
+     "maxOverflow": 0,
+     "saveWidth": 389.933349609375,
+     "saveOverrun": 0,
+     "stageSize": [
+      1782.199951171875,
+      1016.8499755859375
+     ],
+     "firstRowHeight": 147.48333740234375
+    },
+    "glb": {
+     "hidden": [],
+     "overflow": [],
+     "small": [],
+     "minButton": 104.30000305175781,
+     "maxOverflow": 0,
+     "saveWidth": 389.933349609375,
+     "saveOverrun": 0,
+     "stageSize": [
+      2507.283203125,
+      1016.8499755859375
+     ],
+     "firstRowHeight": null
+    }
+   }
+  }
+ },
+ "scope": "同一文件的前轮证据，未计作本轮新操作",
+ "previousOpening": {
+  "demos/ions": [
+   {
+    "group": "侧栏",
+    "key": "B1-P58",
+    "act": "page:0:58",
+    "sha256": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B1-P61",
+    "act": "source:B1-P61",
+    "sha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B1-P58",
+    "act": "source:B1-P58",
+    "sha256": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B3-P120",
+    "act": "source:B3-P120",
+    "sha256": "583f266f04a452e1037de0a9b5bba7a668508babd6fdd52ea996947305758ca2",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B3-P120",
+    "act": "page:2:120",
+    "sha256": "583f266f04a452e1037de0a9b5bba7a668508babd6fdd52ea996947305758ca2",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "demos/organic/2": [
+   {
+    "group": "侧栏",
+    "key": "B2-P110",
+    "act": "page:1:110",
+    "sha256": "802905913f27879935f94fc58d609b17efef99678d6989535440bc974dbf7c89",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "侧栏",
+    "key": "B5-P48",
+    "act": "page:4:48",
+    "sha256": "0b966a2677334847988072d645ed68acb760f82c8589169f82d254256bb7d3db",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "侧栏",
+    "key": "B5-P64",
+    "act": "page:4:64",
+    "sha256": "9e7d1945ffc67fd5afd1c09e23fb569967b0382bd6616b9937133ad4101adecd",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B2-P110",
+    "act": "source:B2-P110",
+    "sha256": "802905913f27879935f94fc58d609b17efef99678d6989535440bc974dbf7c89",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B5-P48",
+    "act": "source:B5-P48",
+    "sha256": "0b966a2677334847988072d645ed68acb760f82c8589169f82d254256bb7d3db",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B5-P64",
+    "act": "source:B5-P64",
+    "sha256": "9e7d1945ffc67fd5afd1c09e23fb569967b0382bd6616b9937133ad4101adecd",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B5-P117",
+    "act": "source:B5-P117",
+    "sha256": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B5-P70",
+    "act": "source:B5-P70",
+    "sha256": "47803660077ae99d9126080cce1df0153309bb5f398d43a4b1e50eaf3080bd37",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B5-P130",
+    "act": "source:B5-P130",
+    "sha256": "83b36d3d98b98b84f29786fe13372775b68dbef6f8d4a8f0766c95efb11f4405",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P53",
+    "act": "source:B4-P53",
+    "sha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P39",
+    "act": "source:B4-P39",
+    "sha256": "3cecc62c23eda3774b987ef7c8701f95d836af6019a6ba68040d6672652cb9fc",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P57",
+    "act": "source:B4-P57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教材依据",
+    "key": "B2-P110",
+    "act": "page:1:110",
+    "sha256": "802905913f27879935f94fc58d609b17efef99678d6989535440bc974dbf7c89",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教材依据",
+    "key": "B5-P48",
+    "act": "page:4:48",
+    "sha256": "0b966a2677334847988072d645ed68acb760f82c8589169f82d254256bb7d3db",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教材依据",
+    "key": "B5-P64",
+    "act": "page:4:64",
+    "sha256": "9e7d1945ffc67fd5afd1c09e23fb569967b0382bd6616b9937133ad4101adecd",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教材依据",
+    "key": "B5-P117",
+    "act": "page:4:117",
+    "sha256": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教材依据",
+    "key": "B5-P70",
+    "act": "page:4:70",
+    "sha256": "47803660077ae99d9126080cce1df0153309bb5f398d43a4b1e50eaf3080bd37",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教材依据",
+    "key": "B5-P130",
+    "act": "page:4:130",
+    "sha256": "83b36d3d98b98b84f29786fe13372775b68dbef6f8d4a8f0766c95efb11f4405",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "读图说明",
+    "key": "B2-P110",
+    "act": "page:1:110",
+    "sha256": "802905913f27879935f94fc58d609b17efef99678d6989535440bc974dbf7c89",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "读图说明",
+    "key": "B5-P48",
+    "act": "page:4:48",
+    "sha256": "0b966a2677334847988072d645ed68acb760f82c8589169f82d254256bb7d3db",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "读图说明",
+    "key": "B5-P64",
+    "act": "page:4:64",
+    "sha256": "9e7d1945ffc67fd5afd1c09e23fb569967b0382bd6616b9937133ad4101adecd",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "读图说明",
+    "key": "B5-P117",
+    "act": "page:4:117",
+    "sha256": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "读图说明",
+    "key": "B5-P70",
+    "act": "page:4:70",
+    "sha256": "47803660077ae99d9126080cce1df0153309bb5f398d43a4b1e50eaf3080bd37",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "读图说明",
+    "key": "B5-P130",
+    "act": "page:4:130",
+    "sha256": "83b36d3d98b98b84f29786fe13372775b68dbef6f8d4a8f0766c95efb11f4405",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "demos/motion": [
+   {
+    "group": "侧栏",
+    "key": "B3-P78",
+    "act": "page:2:78",
+    "sha256": "e64ccc404095ab691b4c0970bee3e2a8ddae50e3eb41aa84f424c879493dd957",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B3-P78",
+    "act": "source:B3-P78",
+    "sha256": "e64ccc404095ab691b4c0970bee3e2a8ddae50e3eb41aa84f424c879493dd957",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B3-P79",
+    "act": "source:B3-P79",
+    "sha256": "33ab7d9be48ac1ebf116ba163c978b4b4c89f90d0bb07f73b8e9e0cf4a7c1876",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "demos/ph": [
+   {
+    "group": "侧栏",
+    "key": "B3-P135",
+    "act": "page:2:135",
+    "sha256": "09bcf424ef9908fcbd3df0265226dee0171511fa9760eeb463615da3d51427f5",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B3-P135",
+    "act": "source:B3-P135",
+    "sha256": "09bcf424ef9908fcbd3df0265226dee0171511fa9760eeb463615da3d51427f5",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "滴定说明",
+    "key": "B3-P135",
+    "act": "page:2:135",
+    "sha256": "09bcf424ef9908fcbd3df0265226dee0171511fa9760eeb463615da3d51427f5",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "demos/organic/56": [
+   {
+    "group": "侧栏",
+    "key": "B5-P117",
+    "act": "page:4:117",
+    "sha256": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "侧栏",
+    "key": "B5-P52",
+    "act": "page:4:52",
+    "sha256": "6df394b3408650dd50648949db61fadca291a2394d9d1bb38923b51fb4a47f92",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "侧栏",
+    "key": "B5-P56",
+    "act": "page:4:56",
+    "sha256": "8e7a45bb81c6b88973712326b8c1f089225ecf33887b584f45d30b32b4109477",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B5-P117",
+    "act": "source:B5-P117",
+    "sha256": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B5-P52",
+    "act": "source:B5-P52",
+    "sha256": "6df394b3408650dd50648949db61fadca291a2394d9d1bb38923b51fb4a47f92",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B5-P56",
+    "act": "source:B5-P56",
+    "sha256": "8e7a45bb81c6b88973712326b8c1f089225ecf33887b584f45d30b32b4109477",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B5-P54",
+    "act": "source:B5-P54",
+    "sha256": "36dea2cc4649c5863babbe842f5eca69ae80d81b68ab148853676f2345d49f84",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P50",
+    "act": "source:B4-P50",
+    "sha256": "cf0c9c2646b7f39f0d6ed24b6b64ba6b51349d1fc3c49605ff0aecdcf00fcd28",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P57",
+    "act": "source:B4-P57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "读图说明",
+    "key": "B5-P117",
+    "act": "page:4:117",
+    "sha256": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "读图说明",
+    "key": "B5-P52",
+    "act": "page:4:52",
+    "sha256": "6df394b3408650dd50648949db61fadca291a2394d9d1bb38923b51fb4a47f92",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "读图说明",
+    "key": "B5-P56",
+    "act": "page:4:56",
+    "sha256": "8e7a45bb81c6b88973712326b8c1f089225ecf33887b584f45d30b32b4109477",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "lab/mol/H2O/CO2": [
+   {
+    "group": "侧栏",
+    "key": "B4-P57",
+    "act": "page:3:57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "侧栏",
+    "key": "B4-P58",
+    "act": "page:3:58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P58",
+    "act": "source:B4-P58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P44",
+    "act": "source:B4-P44",
+    "sha256": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P57",
+    "act": "source:B4-P57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P53",
+    "act": "source:B4-P53",
+    "sha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P54",
+    "act": "source:B4-P54",
+    "sha256": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B4-P57",
+    "act": "page:3:57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B4-P58",
+    "act": "page:3:58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "lab/mol/CH4": [
+   {
+    "group": "侧栏",
+    "key": "B4-P49",
+    "act": "page:3:49",
+    "sha256": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P49",
+    "act": "source:B4-P49",
+    "sha256": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B4-P49",
+    "act": "page:3:49",
+    "sha256": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "lab/mol/CH4/NH3": [
+   {
+    "group": "侧栏",
+    "key": "B4-P49",
+    "act": "page:3:49",
+    "sha256": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "侧栏",
+    "key": "B4-P51",
+    "act": "page:3:51",
+    "sha256": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P51",
+    "act": "source:B4-P51",
+    "sha256": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P49",
+    "act": "source:B4-P49",
+    "sha256": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P44",
+    "act": "source:B4-P44",
+    "sha256": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P53",
+    "act": "source:B4-P53",
+    "sha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P54",
+    "act": "source:B4-P54",
+    "sha256": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B4-P49",
+    "act": "page:3:49",
+    "sha256": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B4-P51",
+    "act": "page:3:51",
+    "sha256": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "lab/mol/H2O/NH3": [
+   {
+    "group": "侧栏",
+    "key": "B4-P57",
+    "act": "page:3:57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "侧栏",
+    "key": "B4-P51",
+    "act": "page:3:51",
+    "sha256": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P44",
+    "act": "source:B4-P44",
+    "sha256": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P57",
+    "act": "source:B4-P57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P51",
+    "act": "source:B4-P51",
+    "sha256": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P53",
+    "act": "source:B4-P53",
+    "sha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P54",
+    "act": "source:B4-P54",
+    "sha256": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B4-P57",
+    "act": "page:3:57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B4-P51",
+    "act": "page:3:51",
+    "sha256": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "lab/mol/CCl4": [
+   {
+    "group": "侧栏",
+    "key": "B4-P57",
+    "act": "page:3:57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P57",
+    "act": "source:B4-P57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P53",
+    "act": "source:B4-P53",
+    "sha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B4-P57",
+    "act": "page:3:57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "explore/x4-vectors": [
+   {
+    "group": "侧栏",
+    "key": "B4-P58",
+    "act": "page:3:58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P58",
+    "act": "source:B4-P58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "explore/x4-pairs": [
+   {
+    "group": "侧栏",
+    "key": "B4-P53",
+    "act": "page:3:53",
+    "sha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P53",
+    "act": "source:B4-P53",
+    "sha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P44",
+    "act": "source:B4-P44",
+    "sha256": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P49",
+    "act": "source:B4-P49",
+    "sha256": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P51",
+    "act": "source:B4-P51",
+    "sha256": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P52",
+    "act": "source:B4-P52",
+    "sha256": "99f271cf603e7c99c845384e2780da265606d6f96fd895d7469badfca2600f7d",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P54",
+    "act": "source:B4-P54",
+    "sha256": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "lab/mol/H2O": [
+   {
+    "group": "侧栏",
+    "key": "B4-P57",
+    "act": "page:3:57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P57",
+    "act": "source:B4-P57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P44",
+    "act": "source:B4-P44",
+    "sha256": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P53",
+    "act": "source:B4-P53",
+    "sha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P54",
+    "act": "source:B4-P54",
+    "sha256": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B4-P57",
+    "act": "page:3:57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "lab/mol/CO2": [
+   {
+    "group": "侧栏",
+    "key": "B4-P58",
+    "act": "page:3:58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P58",
+    "act": "source:B4-P58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "模型说明",
+    "key": "B4-P58",
+    "act": "page:3:58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   }
+  ],
+  "explore/x4-centers": [
+   {
+    "group": "侧栏",
+    "key": "B4-P58",
+    "act": "page:3:58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "侧栏",
+    "key": "B4-P58",
+    "act": "page:3:58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P58",
+    "act": "source:B4-P58",
+    "sha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "matched": true,
+    "returned": true
+   },
+   {
+    "group": "教学参考",
+    "key": "B4-P57",
+    "act": "source:B4-P57",
+    "sha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "matched": true,
+    "returned": true
+   }
+  ]
+ },
+ "previousCrossTests": {
+  "new/run/operation.json": 113,
+  "new/cross/operation.json": 109,
+  "new/markers/actual.json": 24
+ },
+ "priorReach": 5,
+ "currentReach": 0,
+ "finish": "2026-12-27T09:47:54.055241+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "manifest": "358f62f4600ac7112d84600e2ff79e7a460c620ccd63d2cf70279f813f80d9fb",
+  "styleOnlyBlocked": true,
+  "rejectedBases": [
+    "demos/ions",
+    "demos/cell",
+    "demos/cell/electrolysis",
+    "demos/balance",
+    "table",
+    "demos/ph"
+  ],
+  "styleColorsAndLayoutEqual": true,
+  "reviewSnapshotsByteIdentical": true,
+  "mcpSettingsRestored": true,
+  "mcpByteIdentical": false,
+  "originalTomlByteIdentical": true,
+  "originalSkillByteIdentical": true,
+  "launcher": "07",
+  "disconnectChecks": 3,
+  "secondDisconnectIdempotent": true,
+  "workIndependentAfterDisconnect": true,
+  "codeReconnected": true,
+  "recoveredVersionFoundAfterReconnect": true,
+  "teacherAndExportFilesRetained": 62,
+  "bytesAtCheck": 3355381760,
+  "ok": true
+}

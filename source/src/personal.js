@@ -157,7 +157,7 @@ function browse(root,active){
  function paint(){
   const {revision:v,summary:s,prior,contentChanged}=current
   const c=v.input.content,total=(c.reactions?.length||0)+(c.panels?.length||0)
-  const approved=s.status==='已选用'
+  const approved=s.status==='已选用',stale=s.status==='底稿有更新'
   $('#mineSheet').innerHTML=`<div class="mineLead">
    <div class="row gapSmall wrap">${stamp(s.status)}<small>${esc(version(v))}　${time(v.created)}</small>${prior?`<small class="mineChange">${contentChanged?'内容有改动':'内容与上版一致'}</small>`:''}
    <div class="flex"></div>${btn('mineHistory','Layers','版本记录','ghost accent')}</div>
@@ -168,10 +168,10 @@ function browse(root,active){
      <button type="button" class="minePreview flex" data-act="mineLarge" title="点击放大"><img src="${current.preview}" alt="${esc(c.title)} 讲解图"><i>${ic('ZoomIn')}</i></button>
      <div class="row gapSmall between">
       ${total?`${btn('mineStep:-1','ChevronLeft','','','上一张')}<b class="flex truncate" id="mineStepLabel"></b>${btn('mineStep:1','ChevronRight','','','下一张')}`:`<small class="flex">${esc(v.input.style.ratio)} · 讲解图</small>`}
-      ${btn('minePlay','MonitorPlay','试讲','chosen')}
+      ${stale?'<small>原稿预览</small>':btn('minePlay','MonitorPlay','试讲','chosen')}
      </div>
      <div class="row gapSmall wrap mineActions">
-       ${btn('mineAsk','Sparkles','让 Kimi 改','accent')+btn('go:personal:style:'+s.id,'SlidersHorizontal','调外观')+btn('go:personal:edit:'+s.id,'Pencil','改内容')}
+       ${btn('mineAsk','Sparkles','让 Kimi 改','accent')+(stale?btn('mineShowRefs','BookOpen','查看依据'):btn('go:personal:style:'+s.id,'SlidersHorizontal','调外观')+btn('go:personal:edit:'+s.id,'Pencil','改内容'))}
      </div>
     </div>
     <div class="mineDetails col">
@@ -180,8 +180,8 @@ function browse(root,active){
     </div>
    </div>
    <div class="mineBar row gapSmall wrap">
-     <div class="flex"><small>${approved?'已纳入默认检索，可供 Kimi 引用。':'未纳入默认检索，原稿已保留。'}</small></div>
-     ${approved?btn('mineChoose:off','Unlink','停用','ghost')+btn('mineCart','FolderOpen','加入素材夹')+btn('mineExport','Download','导出','primary'):btn('mineChoose:on','ShieldCheck',s.status==='曾选用'?'复核并恢复':'复核并选用','primary')}
+     <div class="flex"><small>${approved?'已纳入默认检索，可供 Kimi 引用。':stale?'底稿或播放器有更新，旧稿已保留。请查证并另存，选用后才能用于默认检索。':'未纳入默认检索，原稿已保留。'}</small></div>
+     ${approved?btn('mineChoose:off','Unlink','停用','ghost')+btn('mineCart','FolderOpen','加入素材夹')+btn('mineExport','Download','导出','primary'):stale?btn('go:personal:edit:'+s.id,'Pencil','核对并另存新版','primary'):btn('mineChoose:on','ShieldCheck',s.status==='曾选用'?'复核并恢复':'复核并选用','primary')}
    </div>`
    setStep(0,current.preview);detail(view)
  }
@@ -305,7 +305,7 @@ function browse(root,active){
    on({mineLimit:()=>{filter.lesson=$('#mineCourse').value;filter.family='';filter.offset=0;go('personal')}})
   },
   mineCopyRef:n=>copy(current.revision.input.evidence[+n].ref),
-  minePlay:play,mineExport:deliver,mineChoose:choose,
+  minePlay:play,mineExport:deliver,mineChoose:choose,mineShowRefs:()=>{detail('refs');$('#mineInfo').scrollIntoView({block:'nearest'})},
   mineCart:()=>run('takePersonal:'+current.summary.id),
   mineLarge:()=>modal(current.summary.title,`<img class="mineLarge" src="${$('.minePreview img').src}" alt="配图大图">`,'mineWide'),
   mineStep:async x=>{
@@ -343,6 +343,10 @@ async function editView(root,mode,param){
  if(clone)root.innerHTML=placeToolbar('')+'<div class="mineStandalone">正在读取上版与配图…</div>'
  const record=clone?await api('read',{id:param,image:true}):null
  if(!root.isConnected)return
+ if(locked&&record.summary.status==='底稿有更新'){
+  go('personal','edit',param)
+  return
+ }
  const src=record?.revision.input,base=clone?src.base||'':param,ref=lookup(base)
  if(ref.at&&!(Number.isInteger(+ref.at)&&+ref.at>=1&&+ref.at<=mediaCount(ref.code)&&String(+ref.at)===ref.at))throw Error('请选择已有的分步图。')
  if(base&&!ref.name)throw Error('未找到这份底稿，请从演示或教材图表中选择。')
@@ -380,6 +384,7 @@ async function editView(root,mode,param){
    <div class="meHeading"><h2>${locked?'调整外观':clone?'另存新版本':'新建个人素材'}</h2>
     <p>${base?'底稿 · '+esc(ref.name):clone?esc(record.summary.title):'填写内容与查证信息，另存后可在版本记录中继续修改。'}</p>
     <div class="row wrap gapSmall">${base?consult(base,'查看底稿'):''}${record?stamp(record.summary.status)+`<small>${esc(version(record.revision))} · 上版始终保留</small>`:''}</div>
+    ${record?.summary.status==='底稿有更新'?'<small class="accent">可沿用原来的文字和外观。请查看当前底稿与依据，填写本次复核结果，再另存草稿。完成复核并选用后，旧稿仍保留。</small>':''}
     ${locked?`<small class="row gapSmall">${ic('LockKeyhole')} 仅改外观，沿用上版讲解和科学数据</small>`:''}</div>
    ${subject}
    ${section('外观与版式',wizardStyle(st,!!c.molecule||!clone&&!base),locked||clone)}

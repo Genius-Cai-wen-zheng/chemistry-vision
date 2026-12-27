@@ -1,0 +1,159 @@
+{
+ "rdkit": "2026.09.3",
+ "inputs": {
+  "compound": {
+   "cid": 6332,
+   "formula": "C2H5Br",
+   "sdfSHA256": "ec71118f1f4906dddece073e7de612e69cb24c0b0510fdc3fcda2c5753fc4d11",
+   "source": "PubChem computed 3D conformer"
+  },
+  "lactate": {
+   "cid": 107689,
+   "formula": "C3H6O3",
+   "sdfSHA256": "64f6c1e9df56fc708837c6d3630e90250855f560edd99d50ce6875d69da29d2b",
+   "source": "PubChem computed 3D conformer"
+  }
+ },
+ "assets": {
+  "compound-0.glb": {
+   "atoms": 8,
+   "bonds": 7,
+   "rods": 7,
+   "atomPairs": 28,
+   "trianglesWithInstances": 22496,
+   "pairErrorAngstrom": 1.3322676295501878e-15,
+   "bondErrorAngstrom": 2.220446049250313e-16,
+   "inchiKey": "RDHPKYGYEGBMSE-UHFFFAOYSA-N",
+   "rotation": [
+    -0.9211180378427813,
+    0.13025950477158854,
+    -0.36653384361904484,
+    -0.015065299836868594
+   ],
+   "glbSHA256": "03ca6cb8f7d6683bae60214510dcc5f8c8e9a82aedad4042aca8ed5adcfe617f",
+   "previewSHA256": "8553009cc756a0b387a434c5a09d4a8f819b2d123ac52d4d8fdacadc3fbef4be",
+   "validationErrorsWarnings": [
+    0,
+    0
+   ]
+  },
+  "compound-1.glb": {
+   "atoms": 8,
+   "bonds": 7,
+   "rods": 7,
+   "atomPairs": 28,
+   "trianglesWithInstances": 22496,
+   "pairErrorAngstrom": 4.440892098500626e-16,
+   "bondErrorAngstrom": 2.220446049250313e-16,
+   "inchiKey": "RDHPKYGYEGBMSE-UHFFFAOYSA-N",
+   "rotation": [
+    0.23091412818101853,
+    0.5599607531511165,
+    -0.2480681639043293,
+    0.7560322786719952
+   ],
+   "glbSHA256": "5dc082d31e9a5cbeb1fc3b8c082fae38da34ca20f233d442544ed02b0f06fa85",
+   "previewSHA256": "cb5d251923113aaf2ddd08e2253a49f0c8c11e4097288650010eed26c925ff00",
+   "validationErrorsWarnings": [
+    0,
+    0
+   ]
+  },
+  "compound-2.glb": {
+   "atoms": 8,
+   "bonds": 7,
+   "rods": 7,
+   "atomPairs": 28,
+   "trianglesWithInstances": 22496,
+   "pairErrorAngstrom": 8.881784197001252e-16,
+   "bondErrorAngstrom": 2.220446049250313e-16,
+   "inchiKey": "RDHPKYGYEGBMSE-UHFFFAOYSA-N",
+   "rotation": [
+    -0.5336602620019748,
+    -0.4639037882578494,
+    0.6724985119639574,
+    0.21850801222441066
+   ],
+   "glbSHA256": "b8a570413a862514c540dff798c8dd1185404b92e8d18696364b401e2f4e0964",
+   "previewSHA256": "7fdd2a93b06da91cbdd77f0cab7bc4fcf6deb151ba4dfa7ee27bc5e6bea25b91",
+   "validationErrorsWarnings": [
+    0,
+    0
+   ]
+  },
+  "lactate-0.glb": {
+   "atoms": 12,
+   "bonds": 11,
+   "rods": 12,
+   "atomPairs": 66,
+   "trianglesWithInstances": 33888,
+   "pairErrorAngstrom": 8.881784197001252e-16,
+   "bondErrorAngstrom": 4.440892098500626e-16,
+   "inchiKey": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+   "rotation": [
+    0.6979126631264436,
+    0.5773699080095003,
+    -0.23873066797137826,
+    0.3500993746678163
+   ],
+   "glbSHA256": "b25749dc1cefef87c79964764a699c38faa59adfd08bc10a94f09f1bcac48e70",
+   "previewSHA256": "ebbfc681e85471e26d1cace466555cdd517de727711fbf38d1d40a747a37a681",
+   "validationErrorsWarnings": [
+    0,
+    0
+   ]
+  },
+  "lactate-1.glb": {
+   "atoms": 12,
+   "bonds": 11,
+   "rods": 12,
+   "atomPairs": 66,
+   "trianglesWithInstances": 33888,
+   "pairErrorAngstrom": 8.881784197001252e-16,
+   "bondErrorAngstrom": 4.440892098500626e-16,
+   "inchiKey": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+   "rotation": [
+    0.23091412818101853,
+    0.5599607531511165,
+    -0.2480681639043293,
+    0.7560322786719952
+   ],
+   "glbSHA256": "1f0f24d70aa0fc39bd159109773498b2e6f99232b59cebdff32794773e13a75d",
+   "previewSHA256": "c6665b331eef1249452f4f6c6b4f07000ae69f5f5cfdaa737c305558a33aecef",
+   "validationErrorsWarnings": [
+    0,
+    0
+   ]
+  },
+  "lactate-2.glb": {
+   "atoms": 12,
+   "bonds": 11,
+   "rods": 12,
+   "atomPairs": 66,
+   "trianglesWithInstances": 33888,
+   "pairErrorAngstrom": 1.7763568394002505e-15,
+   "bondErrorAngstrom": 4.440892098500626e-16,
+   "inchiKey": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+   "rotation": [
+    -0.5336602620019748,
+    -0.4639037882578494,
+    0.6724985119639574,
+    0.21850801222441066
+   ],
+   "glbSHA256": "857f7d746ff625be794571ce0d44d5467961428da20ba05532c599b649b40dac",
+   "previewSHA256": "46db0a206e6865befdd70b55c088134f6344675280e8cc213a2a946851db3822",
+   "validationErrorsWarnings": [
+    0,
+    0
+   ]
+  }
+ },
+ "negative": {
+  "mirror": "stereochemistry",
+  "scale": "distance",
+  "missing rod": "disconnected",
+  "element": "element",
+  "misaligned rod": "rod axial shift",
+  "flat mesh": "flat mesh"
+ }
+}

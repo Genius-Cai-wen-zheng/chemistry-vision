@@ -1,0 +1,2705 @@
+{
+ "source": "reports/classroom/ChemistryVision-Classroom.zip",
+ "expectedSHA256": "ba912344efbdcbcd635b6ae3f2cd7d4534bf1519e869670173ab085fbcb4b4b8",
+ "sha256": "ba912344efbdcbcd635b6ae3f2cd7d4534bf1519e869670173ab085fbcb4b4b8",
+ "started": "2026-12-27T08:46:30.794425+00:00",
+ "system": "Linux x86_64",
+ "python": "3.12.14",
+ "packages": {
+  "PyMuPDF": "1.26.6",
+  "Pillow": "13.0.0",
+  "lxml": "6.1.1",
+  "playwright": "1.62.0"
+ },
+ "cases": [
+  {
+   "id": "ZIP",
+   "resource": "reports/classroom/ChemistryVision-Classroom.zip",
+   "steps": "只读解包，检查 CRC，逐项比对 SHA256SUMS 及现有解压目录。",
+   "expected": "ZIP 指纹匹配，文件名唯一，所有交付字节一致。",
+   "actual": {
+    "files": 471,
+    "shaList": 470,
+    "extensions": {
+     ".html": 16,
+     ".md": 2,
+     ".txt": 6,
+     ".glb": 438,
+     ".json": 3,
+     ".csv": 1,
+     ".pdf": 2,
+     ".pptx": 1,
+     ".docx": 1,
+     ".mp4": 1
+    },
+    "homeSha256": "4416e1e99196e8b966f9cf99f3fa2f2f65105a581df021afffae8c3a53618f1d"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B1-P58",
+   "resource": "26-Chemistry-01.pdf#page=64",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 NaCl溶液与AgNO3溶液",
+   "actual": {
+    "paper": 58,
+    "pdf": 64,
+    "textSha256": "439c7b9f1ac931b8eea71a180db6b0758a9434574ef67f193b435b6a29872565",
+    "words": {
+     "NaCl溶液与AgNO3溶液": 132
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B1-P61",
+   "resource": "26-Chemistry-01.pdf#page=67",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 AgNO3、AgCl↓、白色沉淀",
+   "actual": {
+    "paper": 61,
+    "pdf": 67,
+    "textSha256": "c1783243ebc27f11ec08c2b5a436cd1fbd27867b35adc93d50155dd8a7a03ad0",
+    "words": {
+     "AgNO3": 196,
+     "AgCl↓": 267,
+     "白色沉淀": 124
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B2-P110",
+   "resource": "27-Chemistry-02.pdf#page=117",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 乙醛、2CH3CH2OH+O2、催化剂、2CH3CHO+2H2O",
+   "actual": {
+    "paper": 110,
+    "pdf": 117,
+    "textSha256": "56d8d833a6eca731e3abea5e37f32b431d0d9fcd0550b39d191310f9525ae5a2",
+    "words": {
+     "乙醛": 72,
+     "2CH3CH2OH+O2": 75,
+     "催化剂": 88,
+     "2CH3CHO+2H2O": 91
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B3-P78",
+   "resource": "28-Chemistry-03.pdf#page=84",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 基元反应、Cl·、碰撞、HH键断裂",
+   "actual": {
+    "paper": 78,
+    "pdf": 84,
+    "textSha256": "b832c991718f8b4c2c0447c6add7fae6c0655c08c83b808ba05b5bda9a158cb8",
+    "words": {
+     "基元反应": 119,
+     "Cl·": 126,
+     "碰撞": 166,
+     "HH键断裂": 171
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B3-P79",
+   "resource": "28-Chemistry-03.pdf#page=85",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 碰撞理论",
+   "actual": {
+    "paper": 79,
+    "pdf": 85,
+    "textSha256": "b220d472db6d100d164873d6dd4e4b999961c59952ca1411fc92534f151f810f",
+    "words": {
+     "碰撞理论": 88
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B3-P135",
+   "resource": "28-Chemistry-03.pdf#page=141",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 25.00mL、23.50mL、0.0940、NaOH",
+   "actual": {
+    "paper": 135,
+    "pdf": 141,
+    "textSha256": "2c95fac203fc338be99919cb432015cfa1b5c93ffa40637049f5c4edfebc0ea9",
+    "words": {
+     "25.00mL": 200,
+     "23.50mL": 224,
+     "0.0940": 326,
+     "NaOH": 70
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B4-P44",
+   "resource": "29-Chemistry-04.pdf#page=50",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 2-1-10、104.5°、107.3°、180°",
+   "actual": {
+    "paper": 44,
+    "pdf": 50,
+    "textSha256": "68851abef34489910c1769af012a57ad44762dbd0289aecd26e2b0711cc5c383",
+    "words": {
+     "2-1-10": 28,
+     "104.5°": 65,
+     "107.3°": 71,
+     "180°": 77
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B4-P49",
+   "resource": "29-Chemistry-04.pdf#page=55",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 甲烷、109°28′",
+   "actual": {
+    "paper": 49,
+    "pdf": 55,
+    "textSha256": "1424b8ad7455e297e16ea089a9c9dee46b415cbd4f31d012c9b62470c49fee25",
+    "words": {
+     "甲烷": 41,
+     "109°28′": 405
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B4-P51",
+   "resource": "29-Chemistry-04.pdf#page=57",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 氨分子、107.3°",
+   "actual": {
+    "paper": 51,
+    "pdf": 57,
+    "textSha256": "404ce382c2fb9768728f95cf9a213c20535ace44ed8b13df7844fe1a68da4040",
+    "words": {
+     "氨分子": 141,
+     "107.3°": 179
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B4-P53",
+   "resource": "29-Chemistry-04.pdf#page=59",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 氨分子、107.3°、水分子",
+   "actual": {
+    "paper": 53,
+    "pdf": 59,
+    "textSha256": "7bfd721530c465fce9f5957b478d435d7a6cb34f9063b5664d7082c7453dc478",
+    "words": {
+     "氨分子": 354,
+     "107.3°": 362,
+     "水分子": 369
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B4-P54",
+   "resource": "29-Chemistry-04.pdf#page=60",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 104.5°",
+   "actual": {
+    "paper": 54,
+    "pdf": 60,
+    "textSha256": "15ab49b21b2826c4dbdd8d80dbfab6c45995d4f56db41f1696bee5f49ccfecee",
+    "words": {
+     "104.5°": 206
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B4-P57",
+   "resource": "29-Chemistry-04.pdf#page=63",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 四氯化碳、水分子、橡胶棒",
+   "actual": {
+    "paper": 57,
+    "pdf": 63,
+    "textSha256": "9bffb16e1aa569b52dffdd45ccef1c9a8060daed818f4f9ae15c7614c9ed8f22",
+    "words": {
+     "四氯化碳": 33,
+     "水分子": 188,
+     "橡胶棒": 79
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B4-P58",
+   "resource": "29-Chemistry-04.pdf#page=64",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 二氧化碳、水分子、极性",
+   "actual": {
+    "paper": 58,
+    "pdf": 64,
+    "textSha256": "89de33f715e8d3926d630febbfa30881ee00a6e4b8238e2d718a4746d0a288c6",
+    "words": {
+     "二氧化碳": 200,
+     "水分子": 182,
+     "极性": 114
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B5-P56",
+   "resource": "30-Chemistry-05.pdf#page=63",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 CH3CH2CH2Br+NaOH、NaBr",
+   "actual": {
+    "paper": 56,
+    "pdf": 63,
+    "textSha256": "3b2289fb4f8931014a0ebed10a1629a55cf0c3f86612764694c55c23a2d37399",
+    "words": {
+     "CH3CH2CH2Br+NaOH": 30,
+     "NaBr": 59
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "BOOK/B5-P117",
+   "resource": "30-Chemistry-05.pdf#page=124",
+   "steps": "按印刷页与 PDF 偏移定位，检查该页词组。",
+   "expected": "应包含 图3-1-4、KOH的乙醇溶液、NaOH的水溶液",
+   "actual": {
+    "paper": 117,
+    "pdf": 124,
+    "textSha256": "41db1577cd7c52fe51ce7d02d0aea75e1a5e29e1a43e1b4bbb2f83c6073d245d",
+    "words": {
+     "图3-1-4": 60,
+     "KOH的乙醇溶液": 502,
+     "NaOH的水溶液": 510
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "GEO/H2O",
+   "resource": "00-打开化学视界.html · 三维/models.json · 三维/01-分子/003_水 · H2O.glb",
+   "steps": "抽取首页内联坐标，用模型原点、三维方向和原子中心计算所有键角与键长。",
+   "expected": "气相 水 V形 104.48°±2°，0.958±0.03 Å，等价键与均值偏差不超过 2%，标签及 GLB 一致。",
+   "actual": {
+    "label": "水",
+    "formula": "H2O",
+    "shape": "V形",
+    "polarity": "极性",
+    "reference": "https://cccbdb.nist.gov/exp2x.asp?casno=7732185&charge=0",
+    "source": "B4-P57",
+    "info": "氧有两对孤电子对。两条 O—H 键的极性作用不能相互抵消。键角约 104.5°，见教材第 44 页图 2-1-10。",
+    "unit": "Å",
+    "atoms": [
+     [
+      "O",
+      0,
+      0,
+      0.1173
+     ],
+     [
+      "H",
+      0,
+      0.7572,
+      -0.4692
+     ],
+     [
+      "H",
+      0,
+      -0.7572,
+      -0.4692
+     ]
+    ],
+    "bonds": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "glbSha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "rootQuaternion": [
+     -0.4999999999999999,
+     0.5,
+     0.5,
+     0.5000000000000001
+    ],
+    "maxPairError": 0.0,
+    "lengths": [
+     0.9577755948028744,
+     0.9577755948028744
+    ],
+    "angles": [
+     104.47983881836642
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "GEO/NH3",
+   "resource": "00-打开化学视界.html · 三维/models.json · 三维/01-分子/004_氨 · NH3.glb",
+   "steps": "抽取首页内联坐标，用模型原点、三维方向和原子中心计算所有键角与键长。",
+   "expected": "气相 氨 三角锥形 106.67°±2°，1.012±0.03 Å，等价键与均值偏差不超过 2%，标签及 GLB 一致。",
+   "actual": {
+    "label": "氨",
+    "formula": "NH3",
+    "shape": "三角锥形",
+    "polarity": "极性",
+    "reference": "https://cccbdb.nist.gov/exp2x.asp?casno=7664417&charge=0",
+    "source": "B4-P51",
+    "info": "氮周围有三对成键电子和一对孤电子。三个氢组成三角形，氮在平面外。教材给出107.3°，本模型按NIST所列坐标计算约106.7°。",
+    "unit": "Å",
+    "atoms": [
+     [
+      "N",
+      0,
+      0,
+      0
+     ],
+     [
+      "H",
+      0,
+      -0.9377,
+      -0.3816
+     ],
+     [
+      "H",
+      0.8121,
+      0.4689,
+      -0.3816
+     ],
+     [
+      "H",
+      -0.8121,
+      0.4689,
+      -0.3816
+     ]
+    ],
+    "bonds": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      1
+     ],
+     [
+      0,
+      3,
+      1
+     ]
+    ],
+    "glbSha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "rootQuaternion": [
+     -0.5256118799606169,
+     0.12242194957499027,
+     -0.07675238436628501,
+     0.8383639361283467
+    ],
+    "maxPairError": 0.0,
+    "lengths": [
+     1.0123733747980534,
+     1.0124189745357404,
+     1.0124189745357404
+    ],
+    "angles": [
+     106.67315208538832,
+     106.67315208538832,
+     106.66955905866924
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "GEO/CH4",
+   "resource": "00-打开化学视界.html · 三维/models.json · 三维/01-分子/002_甲烷 · CH4.glb",
+   "steps": "抽取首页内联坐标，用模型原点、三维方向和原子中心计算所有键角与键长。",
+   "expected": "气相 甲烷 正四面体形 109.47°±2°，1.087±0.03 Å，等价键与均值偏差不超过 2%，标签及 GLB 一致。",
+   "actual": {
+    "label": "甲烷",
+    "formula": "CH4",
+    "shape": "正四面体形",
+    "polarity": "非极性",
+    "reference": "https://cccbdb.nist.gov/exp2x.asp?casno=74828&charge=0",
+    "source": "B4-P49",
+    "info": "四个氢位于正四面体的顶点，碳位于中心。比较任意两个碳氢键之间的夹角。",
+    "unit": "Å",
+    "atoms": [
+     [
+      "C",
+      0,
+      0,
+      0
+     ],
+     [
+      "H",
+      0.6276,
+      0.6276,
+      0.6276
+     ],
+     [
+      "H",
+      0.6276,
+      -0.6276,
+      -0.6276
+     ],
+     [
+      "H",
+      -0.6276,
+      0.6276,
+      -0.6276
+     ],
+     [
+      "H",
+      -0.6276,
+      -0.6276,
+      0.6276
+     ]
+    ],
+    "bonds": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      1
+     ],
+     [
+      0,
+      3,
+      1
+     ],
+     [
+      0,
+      4,
+      1
+     ]
+    ],
+    "glbSha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "rootQuaternion": [
+     -0.5626632583050281,
+     -0.4313950680323799,
+     -0.5561447587880677,
+     0.433602767868783
+    ],
+    "maxPairError": 0.0,
+    "lengths": [
+     1.0870350868302274,
+     1.0870350868302274,
+     1.0870350868302274,
+     1.0870350868302274
+    ],
+    "angles": [
+     109.47122063449069,
+     109.47122063449069,
+     109.47122063449069,
+     109.47122063449069,
+     109.47122063449069,
+     109.47122063449069
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "GEO/CO2",
+   "resource": "00-打开化学视界.html · 三维/models.json · 三维/01-分子/005_二氧化碳 · CO2.glb",
+   "steps": "抽取首页内联坐标，用模型原点、三维方向和原子中心计算所有键角与键长。",
+   "expected": "气相 二氧化碳 直线形 180.0°±2°，1.162±0.03 Å，等价键与均值偏差不超过 2%，标签及 GLB 一致。",
+   "actual": {
+    "label": "二氧化碳",
+    "formula": "CO2",
+    "shape": "直线形",
+    "polarity": "非极性",
+    "reference": "https://cccbdb.nist.gov/exp2x.asp?casno=124389&charge=0",
+    "source": "B4-P58",
+    "info": "两个双键各占一个空间取向。两条碳氧键的偶极矩大小相等、方向相反。",
+    "unit": "Å",
+    "atoms": [
+     [
+      "O",
+      0,
+      0,
+      1.1621
+     ],
+     [
+      "C",
+      0,
+      0,
+      0
+     ],
+     [
+      "O",
+      0,
+      0,
+      -1.1621
+     ]
+    ],
+    "bonds": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      2
+     ]
+    ],
+    "glbSha256": "1f5d73d9769650d16fc878ffdf8a471defeadc2bd7f9007fd787258e698ac6a7",
+    "rootQuaternion": [
+     -0.03532653537124295,
+     0.7059418336827035,
+     0.035354678044799644,
+     0.7065042180310853
+    ],
+    "maxPairError": 0.0,
+    "lengths": [
+     1.1621,
+     1.1621
+    ],
+    "angles": [
+     180.0
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "SOURCE/1",
+   "resource": "演示/01-氯化银沉淀.html",
+   "steps": "从首页清单追至实际课件。对所有内嵌页和原 PDF 同页缩图进行灰度差检查。",
+   "expected": "应指向 demos/ions 及 B1-P61，页图 256×356 平均绝对灰度差小于 6/255。",
+   "actual": {
+    "id": "demos/ions",
+    "title": "氯化银沉淀",
+    "source": "B1-P61",
+    "book": "必修一",
+    "action": "混合两种溶液，观察哪些离子形成沉淀。",
+    "sha256": "73746ce334b24068e33c5529ad92e34e050bf0e1797238fd69e5d659886b8d37",
+    "images": [
+     {
+      "source": "B1-P58",
+      "pdf": 64,
+      "file": "26-Chemistry-01.pdf",
+      "imageSha256": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.1536
+     },
+     {
+      "source": "B1-P61",
+      "pdf": 67,
+      "file": "26-Chemistry-01.pdf",
+      "imageSha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.1424
+     }
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "SOURCE/2",
+   "resource": "演示/02-乙醇氧化.html",
+   "steps": "从首页清单追至实际课件。对所有内嵌页和原 PDF 同页缩图进行灰度差检查。",
+   "expected": "应指向 demos/organic/2 及 B2-P110，页图 256×356 平均绝对灰度差小于 6/255。",
+   "actual": {
+    "id": "demos/organic/2",
+    "title": "乙醇氧化",
+    "source": "B2-P110",
+    "book": "必修二",
+    "action": "找到羟基，比较氧化前后的局部结构。",
+    "sha256": "92ebc4cb0ff6b80151f7ca47c7bfc702c89c62a5356644ceed8a57de70400298",
+    "images": [
+     {
+      "source": "B2-P110",
+      "pdf": 117,
+      "file": "27-Chemistry-02.pdf",
+      "imageSha256": "802905913f27879935f94fc58d609b17efef99678d6989535440bc974dbf7c89",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.3477
+     },
+     {
+      "source": "B4-P39",
+      "pdf": 45,
+      "file": "29-Chemistry-04.pdf",
+      "imageSha256": "3cecc62c23eda3774b987ef7c8701f95d836af6019a6ba68040d6672652cb9fc",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.1147
+     },
+     {
+      "source": "B4-P53",
+      "pdf": 59,
+      "file": "29-Chemistry-04.pdf",
+      "imageSha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.2972
+     },
+     {
+      "source": "B4-P57",
+      "pdf": 63,
+      "file": "29-Chemistry-04.pdf",
+      "imageSha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.2528
+     },
+     {
+      "source": "B5-P117",
+      "pdf": 124,
+      "file": "30-Chemistry-05.pdf",
+      "imageSha256": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 0.8968
+     },
+     {
+      "source": "B5-P130",
+      "pdf": 137,
+      "file": "30-Chemistry-05.pdf",
+      "imageSha256": "83b36d3d98b98b84f29786fe13372775b68dbef6f8d4a8f0766c95efb11f4405",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.0878
+     },
+     {
+      "source": "B5-P48",
+      "pdf": 55,
+      "file": "30-Chemistry-05.pdf",
+      "imageSha256": "0b966a2677334847988072d645ed68acb760f82c8589169f82d254256bb7d3db",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 0.7587
+     },
+     {
+      "source": "B5-P64",
+      "pdf": 71,
+      "file": "30-Chemistry-05.pdf",
+      "imageSha256": "9e7d1945ffc67fd5afd1c09e23fb569967b0382bd6616b9937133ad4101adecd",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.0571
+     },
+     {
+      "source": "B5-P70",
+      "pdf": 77,
+      "file": "30-Chemistry-05.pdf",
+      "imageSha256": "47803660077ae99d9126080cce1df0153309bb5f398d43a4b1e50eaf3080bd37",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 0.4906
+     }
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "SOURCE/3",
+   "resource": "演示/03-分子碰撞.html",
+   "steps": "从首页清单追至实际课件。对所有内嵌页和原 PDF 同页缩图进行灰度差检查。",
+   "expected": "应指向 demos/motion 及 B3-P78，页图 256×356 平均绝对灰度差小于 6/255。",
+   "actual": {
+    "id": "demos/motion",
+    "title": "氯原子与氢分子碰撞",
+    "source": "B3-P78",
+    "book": "选必 1",
+    "action": "改变入射条件，观察断键、成键与散射。",
+    "sha256": "ad4545ead7b3676039bc3b18db4faf13dda549cc31510d54838f210a5c6c7fb2",
+    "images": [
+     {
+      "source": "B3-P78",
+      "pdf": 84,
+      "file": "28-Chemistry-03.pdf",
+      "imageSha256": "e64ccc404095ab691b4c0970bee3e2a8ddae50e3eb41aa84f424c879493dd957",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.0656
+     },
+     {
+      "source": "B3-P79",
+      "pdf": 85,
+      "file": "28-Chemistry-03.pdf",
+      "imageSha256": "33ab7d9be48ac1ebf116ba163c978b4b4c89f90d0bb07f73b8e9e0cf4a7c1876",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.6768
+     }
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "SOURCE/4",
+   "resource": "演示/04-强酸强碱滴定.html",
+   "steps": "从首页清单追至实际课件。对所有内嵌页和原 PDF 同页缩图进行灰度差检查。",
+   "expected": "应指向 demos/ph 及 B3-P135，页图 256×356 平均绝对灰度差小于 6/255。",
+   "actual": {
+    "id": "demos/ph",
+    "title": "强酸强碱滴定",
+    "source": "B3-P135",
+    "book": "选必 1",
+    "action": "调节滴入体积，寻找曲线的突跃区间。",
+    "sha256": "b909e3c2e1074c730c8fc1839659ebb9e53fcd8c12211d9be3daf7a403e3d9dd",
+    "images": [
+     {
+      "source": "B3-P135",
+      "pdf": 141,
+      "file": "28-Chemistry-03.pdf",
+      "imageSha256": "09bcf424ef9908fcbd3df0265226dee0171511fa9760eeb463615da3d51427f5",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 0.9469
+     }
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "SOURCE/5",
+   "resource": "三维/ChemistryVision-3D.html#lab/mol/H2O/NH3",
+   "steps": "从首页清单追至实际课件。对所有内嵌页和原 PDF 同页缩图进行灰度差检查。",
+   "expected": "应指向 lab/mol/H2O/NH3 及 B4-P44，页图 256×356 平均绝对灰度差小于 6/255。",
+   "actual": {
+    "id": "lab/mol/H2O/NH3",
+    "title": "水与氨的空间结构",
+    "source": "B4-P44",
+    "book": "选必 2",
+    "action": "分别测量 H—O—H 与 H—N—H 键角。",
+    "sha256": "66b30af75367c375b6647fd44460849aea1c4349cbf06e3d4447d728fe84c6bc",
+    "images": [],
+    "note": "模型库只提供定位和三维操作。第 44 页原图另在 V04 中核对。"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "SOURCE/6",
+   "resource": "演示/06-溴乙烷消去.html",
+   "steps": "从首页清单追至实际课件。对所有内嵌页和原 PDF 同页缩图进行灰度差检查。",
+   "expected": "应指向 demos/organic/56 及 B5-P117，页图 256×356 平均绝对灰度差小于 6/255。",
+   "actual": {
+    "id": "demos/organic/56",
+    "title": "溴乙烷的消去",
+    "source": "B5-P117",
+    "book": "选必 3",
+    "action": "对照试剂与反应条件，判断烯烃的生成。",
+    "sha256": "7a2d31687be4d7f2cff8110e8db8edb4d842b5b44dc3d31f7a88d28af8d745da",
+    "images": [
+     {
+      "source": "B4-P50",
+      "pdf": 56,
+      "file": "29-Chemistry-04.pdf",
+      "imageSha256": "cf0c9c2646b7f39f0d6ed24b6b64ba6b51349d1fc3c49605ff0aecdcf00fcd28",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.1525
+     },
+     {
+      "source": "B4-P57",
+      "pdf": 63,
+      "file": "29-Chemistry-04.pdf",
+      "imageSha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.2528
+     },
+     {
+      "source": "B5-P117",
+      "pdf": 124,
+      "file": "30-Chemistry-05.pdf",
+      "imageSha256": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 0.8968
+     },
+     {
+      "source": "B5-P52",
+      "pdf": 59,
+      "file": "30-Chemistry-05.pdf",
+      "imageSha256": "6df394b3408650dd50648949db61fadca291a2394d9d1bb38923b51fb4a47f92",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.6866
+     },
+     {
+      "source": "B5-P54",
+      "pdf": 61,
+      "file": "30-Chemistry-05.pdf",
+      "imageSha256": "36dea2cc4649c5863babbe842f5eca69ae80d81b68ab148853676f2345d49f84",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.4691
+     },
+     {
+      "source": "B5-P56",
+      "pdf": 63,
+      "file": "30-Chemistry-05.pdf",
+      "imageSha256": "8e7a45bb81c6b88973712326b8c1f089225ecf33887b584f45d30b32b4109477",
+      "size": [
+       1449,
+       2048
+      ],
+      "mean8bitDiff": 1.1273
+     }
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/counts",
+   "resource": "课件/分子的空间结构与极性.pptx",
+   "steps": "检查压缩结构、页码、备注、内嵌对象和相关网页。",
+   "expected": "12 页 PPTX、12 个备注、7 个 GLB、7 个同目录课堂互动页，文件配套。",
+   "actual": {
+    "slides": 12,
+    "notes": 12,
+    "models": 7,
+    "webpages": 12,
+    "links": 7,
+    "pptxSha256": "f39db4ea7d94888ca3a61f2466e9ef5eebadd4ba72f49c4ad5648da997f91c41",
+    "htmlSha256": "788a2c8c622043db4ba2d5d452bc7c13ad00babaf86c1a39d39a0f39054b6b4d"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/1",
+   "resource": "课件/分子的空间结构与极性.pptx#1 · 课件/互动课件.html#p1",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "分子的空间结构与极性",
+    "source": "第 49–58 页",
+    "links": [],
+    "models": [
+     "H2O"
+    ],
+    "slideText": "选择性必修 2　物质结构与性质分子的空间结构与极性两个极性键，为什么可能互相抵消？第 2 章　第 2 节",
+    "notesSHA": "54a5afd1ff63b36745473056d7568967b1388fcf7c638203af28ab1064ac4eb5",
+    "speakerCue": "本课共 35 分钟。先让学生凭结构式猜想，最后回到液流实验。",
+    "pptCue": "本课共 35 分钟。先请学生凭结构式作出猜想，最后再回到液流实验。所有三维图中的球和连杆用于识别原子与连接，不能把球的大小当成实验半径。"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/2",
+   "resource": "课件/分子的空间结构与极性.pptx#2 · 课件/互动课件.html#p2",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "只看结构式，能判断分子的极性吗？",
+    "source": "第 58 页，图 2-2-20",
+    "links": [],
+    "models": [],
+    "slideText": "只看结构式，能判断分子的极性吗？鲁科版选择性必修 2　第 58 页，图 2-2-2002水二氧化碳H—O—HO=C=O画出你认为的分子形状，再标出两个键的电子云偏向哪一端。",
+    "notesSHA": "cae4af27cc2d3c515f0e576417b44763933e671cdd7704b3c5a49c0581b43e89",
+    "speakerCue": "猜想，2 分钟。结构式用于说明原子之间的连接。这里特意将两式写成一行，不能把纸面排印误当作两种分子的空间形状。",
+    "pptCue": "猜想，2 分钟。结构式用于说明原子之间的连接。这里特意将两式写成一行，不能把纸面排印误当作两种分子的空间形状。两种分子的中心原子都连着两个原子。请学生先各画一个可能的空间结构，在电子云偏移的一端标出部分负电荷。"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/3",
+   "resource": "课件/分子的空间结构与极性.pptx#3 · 课件/互动课件.html#p3",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "带电橡胶棒靠近时，哪一股液流明显偏转？",
+    "source": "第 57 页，图 2-2-17",
+    "links": [
+     "slide11.xml"
+    ],
+    "models": [],
+    "slideText": "带电橡胶棒靠近时，哪一股液流明显偏转？鲁科版选择性必修 2　第 57 页，图 2-2-1703左图是四氯化碳，右图是水以管尖下方的竖直线为准，哪股液流明显偏向橡胶棒？四氯化碳有毒，本课只观察教材图片。看四氯化碳的结构",
+    "notesSHA": "9fe05b6a7136998d8f1f0b0ca3ef88139fb1fc96df34030d617c17ac04d0a3f3",
+    "speakerCue": "观察，4 分钟。左边是四氯化碳，右边是水。先从管尖竖直向下作参考线，再比较液流偏离参考线的方向。",
+    "pptCue": "观察，4 分钟。左边是四氯化碳，右边是水。先从管尖竖直向下作参考线，再比较液流偏离参考线的方向。教材条件下水流向橡胶棒偏转，四氯化碳液流未见明显偏转。先保留现象，不急于解释。四氯化碳有毒，只观察教材图片。液流偏转会受多种因素影响，不能单凭一次观察判定任意液体的分子极性。"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/4",
+   "resource": "课件/分子的空间结构与极性.pptx#4 · 课件/互动课件.html#p4",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "转动甲烷分子，键角会随画面一起变吗？",
+    "source": "第 49 页",
+    "links": [
+     "V02.html"
+    ],
+    "models": [
+     "CH4"
+    ],
+    "slideText": "转动甲烷分子，键角会随画面一起变吗？鲁科版选择性必修 2　第 49 页04先从两个视角看转动模型，观察四个氢的位置。再选两组氢测量每次依次点选 H、C、H，比较读数。打开三维测量",
+    "notesSHA": "63c10ffabad067d6bcae31e8b691cecddfeb7fbc6a65654fa05984231206cafd",
+    "speakerCue": "转动模型，4 分钟。点“打开三维测量”，再点“测量”，依次轻点 H、C、H。",
+    "pptCue": "转动模型，4 分钟。请先点“打开三维测量”转动模型，再打开测量工具，依次轻点 H、C、H。清除读数，选择另一对氢重复测量。两次都约为 109.5°。教材用 109°28′ 表示正四面体角。若演示软件限制本地链接，可直接在课件文件夹中打开 V02.html。",
+    "sidecar": "课件/V02.html",
+    "visualID": "lab/mol/CH4",
+    "htmlSHA": "df6576a75385b299d73aa97d8330ecf1144f0c9d3924cad1ba335793774179a4",
+    "equalPayload": true
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/5",
+   "resource": "课件/分子的空间结构与极性.pptx#5 · 课件/互动课件.html#p5",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "和甲烷相比，氨的第四个取向由谁占据？",
+    "source": "第 51–52 页",
+    "links": [
+     "V03.html"
+    ],
+    "models": [
+     "CH4",
+     "NH3"
+    ],
+    "slideText": "和甲烷相比，氨的第四个取向由谁占据？鲁科版选择性必修 2　第 51–52 页05CH₄　甲烷NH₃　氨4 个成键方向，没有孤电子对3 个成键方向，1 对孤电子查看孤电子对",
+    "notesSHA": "fa3365b0da0ec37f30384d50ef490bbd06854cf7cd48f4febfb7f9b14dd9aa7c",
+    "speakerCue": "数电子对，5 分钟。观察并排的模型，点“显示孤电子对”，再点“隐藏孤电子对”比较分子形状。",
+    "pptCue": "数电子对，5 分钟。先比较三个氢和四个氢的位置。点“查看孤电子对”，在并排模型中点“氨的孤电子对方向示意”。甲烷的中心碳有四个成键方向。氨的氮有三个成键方向，另有一对孤电子。标记仅表示大致取向。离线交互文件为 V03.html。",
+    "sidecar": "课件/V03.html",
+    "visualID": "lab/mol/CH4/NH3",
+    "htmlSHA": "344c295f6ce8907f18cef1dcf6e80ed7df1ca0640e00372f8a203909bfc0aaf3",
+    "equalPayload": true
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/6",
+   "resource": "课件/分子的空间结构与极性.pptx#6 · 课件/互动课件.html#p6",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "从氨到水，为什么键角变小了？",
+    "source": "第 51、53–54 页",
+    "links": [
+     "V04.html"
+    ],
+    "models": [
+     "NH3",
+     "H2O"
+    ],
+    "slideText": "从氨到水，为什么键角变小了？鲁科版选择性必修 2　第 51、53–54 页06NH₃　教材键角 107.3°H₂O　教材键角 104.5°氮上有 1 对孤电子氧上有 2 对孤电子按 NIST 参考坐标测量，氨的键角约为 106.7°，水的键角约为 104.5°。并排测量",
+    "notesSHA": "fcaee6afea76c077fa850b2c558cf0d66638ccf355e6a77f7abb089e61e28375",
+    "speakerCue": "比较键角，5 分钟。按教材比较 CH₄ 的 109°28′、NH₃ 的 107.3° 和 H₂O 的 104.5°。",
+    "pptCue": "比较键角，5 分钟。按教材比较 CH₄ 的 109°28′、NH₃ 的 107.3° 和 H₂O 的 104.5°。对这三个分子，价电子对互斥理论可定性说明键角减小的趋势。孤电子对对成键电子对有较大的排斥，理论不能直接给出精确数值。模型直接由 NIST 参考坐标测量。氨的模型读",
+    "sidecar": "课件/V04.html",
+    "visualID": "lab/mol/H2O/NH3",
+    "htmlSHA": "745f93a8b82216fbd23d1e86386867b865e0af091d6a3e9339b0c91cf8e66bdd",
+    "equalPayload": true,
+    "pageCheck": {
+     "source": "B4-P44",
+     "pdf": 50,
+     "file": "29-Chemistry-04.pdf",
+     "imageSha256": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+     "size": [
+      1449,
+      2048
+     ],
+     "mean8bitDiff": 1.0915
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/7",
+   "resource": "课件/分子的空间结构与极性.pptx#7 · 课件/互动课件.html#p7",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "描述分子形状时，应该看哪些位置？",
+    "source": "第 52–54 页",
+    "links": [
+     "V10.html"
+    ],
+    "models": [],
+    "slideText": "描述分子形状时，应该看哪些位置？鲁科版选择性必修 2　第 52–54 页07只看原子的位置甲烷呈正四面体形。氨呈三角锥形。水呈角形（折线形）。逐步数电子对",
+    "notesSHA": "4613d493466bd21944346d3d0f58ea2056401c892a01006bc8aa0f0dbbc2ffff",
+    "speakerCue": "确定形状，4 分钟。先找出四个空间取向有哪些被孤电子对占据，再只看原子核的位置。",
+    "pptCue": "确定形状，4 分钟。先找出四个空间取向有哪些被孤电子对占据，再只看原子核的位置。紫色标记表示孤电子对的大致方向，不能把它当作原子或电子的运动轨迹。这张方向图的键角采用教材值。课件中其他气相模型的测量读数另有说明。",
+    "sidecar": "课件/V10.html",
+    "visualID": "explore/x4-pairs",
+    "htmlSHA": "f84d4d572c1c34fab4f5bb8f1582ed38c3494c087b3c77e844ac33898c8a5334",
+    "equalPayload": true
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/8",
+   "resource": "课件/分子的空间结构与极性.pptx#8 · 课件/互动课件.html#p8",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "水分子的两个极性键能互相抵消吗？",
+    "source": "第 58 页，图 2-2-20",
+    "links": [
+     "V09.html"
+    ],
+    "models": [],
+    "slideText": "水分子的两个极性键能互相抵消吗？鲁科版选择性必修 2　第 58 页，图 2-2-2008箭头都指向氧箭头从 δ⁺ 指向 δ⁻，表示电子云偏移方向。合量沿角平分线向上。比较箭头方向",
+    "notesSHA": "f2692e2b2652b745f2ed3094ce620d9e493f3ee5aa12fc52e0210038d53df840",
+    "speakerCue": "解释猜想，先用 2 分钟看水分子。两条 O—H 键的电子云都偏向氧。用平行四边形法则合成图中的两个方向。",
+    "pptCue": "解释猜想，先用 2 分钟看水分子。两条 O—H 键的电子云都偏向氧。用平行四边形法则合成图中的两个方向。箭头约定从部分正电荷端指向部分负电荷端，只用于比较电子云偏移及抵消。每条箭头取单位长度，合量 1.22 没有偶极矩单位。两个箭头的横向分量抵消，沿角平分线的分量相加。",
+    "sidecar": "课件/V09.html",
+    "visualID": "explore/x4-vectors",
+    "htmlSHA": "4bae52d37d89505856d7af878db62e53e95ec0e3fca2d6a1251625ca7202fa46",
+    "equalPayload": true
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/9",
+   "resource": "课件/分子的空间结构与极性.pptx#9 · 课件/互动课件.html#p9",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "二氧化碳的两个极性键呢？",
+    "source": "第 58 页，图 2-2-20",
+    "links": [
+     "V01.html"
+    ],
+    "models": [],
+    "slideText": "二氧化碳的两个极性键呢？鲁科版选择性必修 2　第 58 页，图 2-2-2009从中心碳向两端看O、C、O 三个原子共线，两个箭头指向哪里？它们的合量是多少？转动两个分子",
+    "notesSHA": "690ac273ef2959127cb4ef97fcb2643a0edd5bef1526db2d028488dc360051e6",
+    "speakerCue": "用 1 分钟对照二氧化碳。学生作答后，点击“看箭头图”查看两个箭头。",
+    "pptCue": "用 1 分钟对照二氧化碳。学生作答后，单击空白处显示箭头图。两侧的 C=O 键等效，两个箭头等长反向，合量为零。不要把图中的单位长度当作键偶极矩的实测值。V01.html 中的两个模型各自适配画面。比较空间形状时不用屏幕上的线段长短判断键长。",
+    "effects": [
+     "entr"
+    ],
+    "sidecar": "课件/V01.html",
+    "visualID": "lab/mol/H2O/CO2",
+    "htmlSHA": "587ae737dc8f976c126a6a60905e75ede34c7a2d55c95b8c5b9ece0ce0bf6291",
+    "equalPayload": true
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/10",
+   "resource": "课件/分子的空间结构与极性.pptx#10 · 课件/互动课件.html#p10",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "正、负电荷重心重合吗？",
+    "source": "第 58 页，图 2-2-20",
+    "links": [],
+    "models": [],
+    "slideText": "正、负电荷重心重合吗？鲁科版选择性必修 2　第 58 页，图 2-2-2010水的两个重心不重合。二氧化碳的两个重心重合。极性分子非极性分子",
+    "notesSHA": "36e5371d3d9c51c2ebb2ef36c1a1aee7c19aed45b6b6b790fe5163dd97eb153f",
+    "speakerCue": "解释猜想，后 2 分钟。水中氧带部分负电荷，两个氢带部分正电荷。二氧化碳中两个氧对称地分布在碳原子两侧。",
+    "pptCue": "解释猜想，后 2 分钟。水中氧带部分负电荷，两个氢带部分正电荷。二氧化碳中两个氧对称地分布在碳原子两侧。对于这里的中性分子，只要正、负电荷重心重合，分子就没有永久偶极矩。分子含有极性键，不能单凭这一点判定分子有极性。"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/11",
+   "resource": "课件/分子的空间结构与极性.pptx#11 · 课件/互动课件.html#p11",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "四氯化碳有四个极性键，分子有极性吗？",
+    "source": "第 53、57–58 页",
+    "links": [
+     "V05.html",
+     "slide3.xml"
+    ],
+    "models": [
+     "CCl4"
+    ],
+    "slideText": "四氯化碳有四个极性键，分子有极性吗？鲁科版选择性必修 2　第 53、57–58 页11四个氯原子在什么位置？找到每条 C—Cl 键的方向。把模型转半圈，结论会变吗？转动模型回看液流实验",
+    "notesSHA": "977a65813b3269dcf0d0d130333684206620d81e34cc7be5b947c4076ff16e20",
+    "speakerCue": "迁移，4 分钟。依次指出中心碳、四个氯和四条 C—Cl 键。可用三维模型转动后再次判断。",
+    "pptCue": "迁移，4 分钟。依次指出中心碳、四个氯和四条 C—Cl 键。可用三维模型转动后再次判断。四条等效键指向正四面体的四个顶点，沿键的极性作用在空间中相互抵消。正、负电荷重心重合，CCl₄ 是非极性分子。回看第 3 页。水有永久偶极，但不能只用分子取向解释水流偏转。屏蔽和接地对照实验",
+    "sidecar": "课件/V05.html",
+    "visualID": "lab/mol/CCl4",
+    "htmlSHA": "ced9137141fe593b03ab702fe4f4ad0a4b4c0f58413e5231710e65279f283436",
+    "equalPayload": true
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPT/12",
+   "resource": "课件/分子的空间结构与极性.pptx#12 · 课件/互动课件.html#p12",
+   "steps": "解析幻灯片正文、备注、激活动作和关系。按字节比对内嵌模型及配套网页数据。",
+   "expected": "标题、来源和教学对象与网页一致。链接能落到预定网页或课内幻灯片，播放端差异按备注说明。",
+   "actual": {
+    "title": "判断分子极性，要把键的方向一起考虑",
+    "source": "第 52–54、57–58 页",
+    "links": [],
+    "models": [],
+    "slideText": "判断分子极性，要把键的方向一起考虑鲁科版选择性必修 2　第 52–54、57–58 页12数取向数出与中心原子相连的原子，再加上中心原子的孤电子对数。定形状按原子的位置描述分子形状，孤电子对不作顶点。判极性比较正、负电荷重心。重合时分子没有极性。H₂O 有极性。CO₂ 和 CCl₄ 中各键的极性作用相互抵消，分子没有极性。",
+    "notesSHA": "bdefc8677f98955f3d4b6519846f8bb28fd09a0ad659ea45727e6ef11ce7e8e7",
+    "speakerCue": "板书，2 分钟。请学生说明，极性键和极性分子分别描述什么。",
+    "pptCue": "板书，2 分钟。请学生说明，极性键和极性分子分别描述什么。对照 CO₂ 与 H₂O，再迁移到 CCl₄。各键所连原子是否相同以及空间分布都需要考虑，不能只凭有无极性键，也不能只看是否有孤电子对。离开前请学生用一句话解释为什么含有极性键的分子也可能是非极性分子。"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HOME/H2O",
+   "resource": "00-打开化学视界.html#models",
+   "steps": "在首页点选水，读公式、构型与角度。点模型依据并核来源、第一段键长、所选角度和跳转地址。",
+   "expected": "页面标注与首页真实坐标一致。",
+   "actual": {
+    "display": "H₂O\nV形\n104.5°",
+    "formula": "H₂O",
+    "model": {
+     "pixels": 3322,
+     "rgbHash": 3368939850,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "source": "水　H₂O\n\n气相参考构型。H—O—H 键角按坐标计算为 104.48°，所选的第一段键长为 0.958 Å。显示值经过舍入。旋转、缩放和透视不会改变坐标。\n\n结构数据见 NIST CCCBDB。教材关联见鲁科版选择性必修 2 第 57 页。球径和杆的粗细只用于辨认原子与连接。氧有两对孤电子对。两条 O—H 键的极性作用不能相互抵消。键角约 104.5°，见教材第 44 页图 2-1-10。\n\n在模型库中测量和查看来源\n化学视界　1.0.0\n\n浏览器构建 d628440b6f",
+    "destination": "三维/ChemistryVision-3D.html#lab/mol/H2O",
+    "shots": [
+     "images/basis-H2O.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HOME/ACTION/H2O",
+   "resource": "00-打开化学视界.html",
+   "steps": "点模型后操作右转、缩放、自动旋转、暂停和复位。",
+   "expected": "无需双指即可改变视角和放大，复位后恢复初始画面。",
+   "actual": {
+    "start": {
+     "pixels": 3322,
+     "rgbHash": 3368939850,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "shots": [
+     "images/home-H2O.jpg"
+    ],
+    "right": {
+     "pixels": 3312,
+     "rgbHash": 296330877,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "plus": {
+     "pixels": 4601,
+     "rgbHash": 3248222766,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "minus": {
+     "pixels": 3312,
+     "rgbHash": 296330877,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "play": {
+     "pixels": 3352,
+     "rgbHash": 641102301,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "pause": {
+     "pixels": 3308,
+     "rgbHash": 2108486390,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "reset": {
+     "pixels": 3322,
+     "rgbHash": 3368939850,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HOME/NH3",
+   "resource": "00-打开化学视界.html#models",
+   "steps": "在首页点选氨，读公式、构型与角度。点模型依据并核来源、第一段键长、所选角度和跳转地址。",
+   "expected": "页面标注与首页真实坐标一致。",
+   "actual": {
+    "display": "NH₃\n三角锥形\n106.7°",
+    "formula": "NH₃",
+    "model": {
+     "pixels": 2407,
+     "rgbHash": 1385752625,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "source": "氨　NH₃\n\n气相参考构型。H—N—H 键角按坐标计算为 106.67°，所选的第一段键长为 1.012 Å。显示值经过舍入。旋转、缩放和透视不会改变坐标。\n\n结构数据见 NIST CCCBDB。教材关联见鲁科版选择性必修 2 第 51 页。球径和杆的粗细只用于辨认原子与连接。氮周围有三对成键电子和一对孤电子。三个氢组成三角形，氮在平面外。教材给出107.3°，本模型按NIST所列坐标计算约106.7°。\n\n在模型库中测量和查看来源\n化学视界　1.0.0\n\n浏览器构建 d62",
+    "destination": "三维/ChemistryVision-3D.html#lab/mol/NH3",
+    "shots": [
+     "images/basis-NH3.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HOME/ACTION/NH3",
+   "resource": "00-打开化学视界.html",
+   "steps": "点模型后操作右转、缩放、自动旋转、暂停和复位。",
+   "expected": "无需双指即可改变视角和放大，复位后恢复初始画面。",
+   "actual": {
+    "start": {
+     "pixels": 2407,
+     "rgbHash": 1385752625,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "shots": [
+     "images/home-NH3.jpg"
+    ],
+    "right": {
+     "pixels": 2362,
+     "rgbHash": 3986267517,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "plus": {
+     "pixels": 3277,
+     "rgbHash": 3036748483,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "minus": {
+     "pixels": 2362,
+     "rgbHash": 3986267517,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "play": {
+     "pixels": 2329,
+     "rgbHash": 1768595149,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "pause": {
+     "pixels": 2296,
+     "rgbHash": 3479634428,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "reset": {
+     "pixels": 2407,
+     "rgbHash": 1385752625,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HOME/CH4",
+   "resource": "00-打开化学视界.html#models",
+   "steps": "在首页点选甲烷，读公式、构型与角度。点模型依据并核来源、第一段键长、所选角度和跳转地址。",
+   "expected": "页面标注与首页真实坐标一致。",
+   "actual": {
+    "display": "CH₄\n正四面体形\n109.5°",
+    "formula": "CH₄",
+    "model": {
+     "pixels": 3432,
+     "rgbHash": 2307326934,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "source": "甲烷　CH₄\n\n气相参考构型。H—C—H 键角按坐标计算为 109.47°，所选的第一段键长为 1.087 Å。显示值经过舍入。旋转、缩放和透视不会改变坐标。\n\n结构数据见 NIST CCCBDB。教材关联见鲁科版选择性必修 2 第 49 页。球径和杆的粗细只用于辨认原子与连接。四个氢位于正四面体的顶点，碳位于中心。比较任意两个碳氢键之间的夹角。\n\n在模型库中测量和查看来源\n化学视界　1.0.0\n\n浏览器构建 d628440b6f6aef3d。本页使用化学视界的三维实验室和同",
+    "destination": "三维/ChemistryVision-3D.html#lab/mol/CH4",
+    "shots": [
+     "images/basis-CH4.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HOME/ACTION/CH4",
+   "resource": "00-打开化学视界.html",
+   "steps": "点模型后操作右转、缩放、自动旋转、暂停和复位。",
+   "expected": "无需双指即可改变视角和放大，复位后恢复初始画面。",
+   "actual": {
+    "start": {
+     "pixels": 3432,
+     "rgbHash": 2307326934,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "shots": [
+     "images/home-CH4.jpg"
+    ],
+    "right": {
+     "pixels": 3416,
+     "rgbHash": 1258756491,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "plus": {
+     "pixels": 4715,
+     "rgbHash": 3489891637,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "minus": {
+     "pixels": 3416,
+     "rgbHash": 1258756491,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "play": {
+     "pixels": 3411,
+     "rgbHash": 640091875,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "pause": {
+     "pixels": 3367,
+     "rgbHash": 2408022859,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "reset": {
+     "pixels": 3432,
+     "rgbHash": 2307326934,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HOME/CO2",
+   "resource": "00-打开化学视界.html#models",
+   "steps": "在首页点选二氧化碳，读公式、构型与角度。点模型依据并核来源、第一段键长、所选角度和跳转地址。",
+   "expected": "页面标注与首页真实坐标一致。",
+   "actual": {
+    "display": "CO₂\n直线形\n180.0°",
+    "formula": "CO₂",
+    "model": {
+     "pixels": 2628,
+     "rgbHash": 2229378791,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "source": "二氧化碳　CO₂\n\n气相参考构型。O—C—O 键角按坐标计算为 180.00°，所选的第一段键长为 1.162 Å。显示值经过舍入。旋转、缩放和透视不会改变坐标。\n\n结构数据见 NIST CCCBDB。教材关联见鲁科版选择性必修 2 第 58 页。球径和杆的粗细只用于辨认原子与连接。两个双键各占一个空间取向。两条碳氧键的偶极矩大小相等、方向相反。\n\n在模型库中测量和查看来源\n化学视界　1.0.0\n\n浏览器构建 d628440b6f6aef3d。本页使用化学视界的三维实验室和同",
+    "destination": "三维/ChemistryVision-3D.html#lab/mol/CO2",
+    "shots": [
+     "images/basis-CO2.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HOME/ACTION/CO2",
+   "resource": "00-打开化学视界.html",
+   "steps": "点模型后操作右转、缩放、自动旋转、暂停和复位。",
+   "expected": "无需双指即可改变视角和放大，复位后恢复初始画面。",
+   "actual": {
+    "start": {
+     "pixels": 2628,
+     "rgbHash": 2229378791,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "shots": [
+     "images/home-CO2.jpg"
+    ],
+    "right": {
+     "pixels": 2603,
+     "rgbHash": 410523948,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "plus": {
+     "pixels": 3644,
+     "rgbHash": 592468227,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "minus": {
+     "pixels": 2603,
+     "rgbHash": 410523948,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "play": {
+     "pixels": 2624,
+     "rgbHash": 655581447,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "pause": {
+     "pixels": 2589,
+     "rgbHash": 1050529832,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "reset": {
+     "pixels": 2628,
+     "rgbHash": 2229378791,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HOME/PPT",
+   "resource": "00-打开化学视界.html",
+   "steps": "点“用 PPT 上课”并核对文件名和两个链接。",
+   "expected": "提示原生三维动作受版本限制，七个文件配套。链接落在真实文件。",
+   "actual": {
+    "note": "请在解压后的「课件」目录中双击下面的文件，让 PPT 与配套网页留在一起。\n\n分子的空间结构与极性.pptx\n\n课件内有 7 个原生三维对象，教学时间、提示与来源写在每页备注里。支持三维模型的桌面 PowerPoint 通常可在编辑视图旋转，放映时可用的操作取决于当前版本。\n\n测量、结构对比和孤电子对示意请点课件里的绿色按钮。若学校不允许外部链接，请按「上课前请读.txt」的页码表直接双击相应网页。关闭网页可回到课件。\n\n查看 PDF\n查看页码表",
+    "paths": [
+     "课件/课件预览.pdf",
+     "课件/上课前请读.txt"
+    ],
+    "shots": [
+     "images/ppt-help.jpg"
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HOME/SMALL",
+   "resource": "00-打开化学视界.html",
+   "steps": "切到 1024×600，按首页分子标签，检查模型与按钮中心。",
+   "expected": "模型、四种分子和旋转缩放复位按钮可见且中心可操作。",
+   "actual": {
+    "buttons": [
+     {
+      "name": "H2O",
+      "w": 46.80000305175781,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "NH3",
+      "w": 46.80000305175781,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "CH4",
+      "w": 62.80000305175781,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "CO2",
+      "w": 94.80000305175781,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "plus",
+      "w": 44.79998779296875,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "minus",
+      "w": 44.79998779296875,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "spin",
+      "w": 113.59999084472656,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "left",
+      "w": 44.80000305175781,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "right",
+      "w": 44.80000305175781,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "up",
+      "w": 44.80000305175781,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "down",
+      "w": 44.80000305175781,
+      "h": 44.80000305175781,
+      "hit": true
+     },
+     {
+      "name": "reset",
+      "w": 81.59999084472656,
+      "h": 44.80000305175781,
+      "hit": true
+     }
+    ],
+    "width": 1024,
+    "shots": [
+     "images/home-small.jpg"
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "LINK/1",
+   "resource": "演示/01-氯化银沉淀.html",
+   "steps": "由首页点开第 1 个入口，核实文件、课题、教材原页和操作结果。把 NaCl 改为 3，播放、暂停、拖至末尾并复位。",
+   "expected": "Ag⁺+Cl⁻→AgCl↓，4 份银盐加 3 份氯化钠得 3 份固体，银离子余 1 份。",
+   "actual": {
+    "card": "必修一　·　第 61 页\n氯化银沉淀\n\n混合两种溶液，观察哪些离子形成沉淀。",
+    "href": "演示/01-氯化银沉淀.html",
+    "visible": "demos/ions",
+    "guide": "教学参考\n氯化银沉淀\n\n改变混合比例，隐藏旁观离子，核对净离子反应中的配比。\n\n微观示意 · 演示计量关系与晶格，运动路径及时间仅供讲解。\n\n关联教材\n必修一 · 第 61 页\n必修一 · 第 58 页\n\n数值、模型或推演的适用范围见演示说明。",
+    "caption": "必修一 · 第 61 页　·　PDF 第 67 页\n复位\n旋转",
+    "imageSHA": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "sideButton": "必修一 · 第 58 页",
+    "sideResponse": "必修一 · 第 58 页　·　PDF 第 64 页\n复位\n旋转",
+    "sideImages": 1,
+    "shots": [
+     "images/agcl-locator.jpg",
+     "images/agcl.jpg"
+    ],
+    "final": "溶液中剩余份数\nAg⁺　1\nNO₃⁻　4\nNa⁺　3\nCl⁻　0\nAgCl 固体　3 份",
+    "limits": "离子计数的边界\n\n假定混合后离子积远大于 AgCl 的溶度积，忽略微量残余、络合和光分解。按化学计量近似计数，显示 0 份并不代表真实浓度严格为零。\n\n符号位置用于说明离子重新分布。底部交错排列代表晶格局部，未画水和溶剂化层。移动路径与时间为分步讲解设计，不表示真实的扩散、成核或沉降轨迹。\n\n选择性必修 1 · 第 120 页"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "LINK/2",
+   "resource": "演示/02-乙醇氧化.html",
+   "steps": "由首页点开第 2 个入口，核实文件、课题、教材原页和操作结果。依次切到预测、变化、核对。",
+   "expected": "乙醇经铜或银催化加热氧化生成乙醛和水，计量 2∶1∶2∶2。",
+   "actual": {
+    "card": "必修二　·　第 110 页\n乙醇氧化\n\n找到羟基，比较氧化前后的局部结构。",
+    "href": "演示/02-乙醇氧化.html",
+    "visible": "demos/organic/2",
+    "guide": "教学参考\n乙醇氧化\n\n羟基所在碳和羟基各失去几个氢？\n\n2CH₃CH₂OH + O₂ → 2CH₃CHO + 2H₂O　铜或银催化，加热。每个乙醇分子的羟基和与羟基相连的碳各失去一个氢，形成醛基。\n\n以生成乙醛为例。乙醛还能进一步氧化，完全燃烧则会破坏原碳骨架。\n\n微观示意 · 分步表征，不代表实际机理或时间尺度。\n\n选择性必修 3 · 第 117 页 · 教学提示　图中 X 为卤素原子。取 X 为 Br 是把通式具体化。另见第 55、56 页以 1-溴丙烷为例的对比，不要把乙醇溶剂误作反应产物。\n选择性必修 2 · 第 53 页 · 教学提示　坐标测出的键角随数据来源和条件而异。教材氨的键角取 107.3°，模型测量请标注为该组坐标的计算结果。\n选择性必修 2 · 第 57 页 · 教学提示　四氯化",
+    "caption": "必修二 · 第 110 页　·　PDF 第 117 页\n复位\n旋转",
+    "imageSHA": "802905913f27879935f94fc58d609b17efef99678d6989535440bc974dbf7c89",
+    "sideButton": "必修二 · 110 页",
+    "sideResponse": "必修二 · 第 110 页　·　PDF 第 117 页\n复位\n旋转",
+    "sideImages": 1,
+    "steps": [
+     "2CH₃CH₂OH + O₂ → ？",
+     "2CH₃CH₂OH + O₂ → 2CH₃CHO + 2H₂O",
+     "2CH₃CH₂OH + O₂ → 2CH₃CHO + 2H₂O"
+    ],
+    "conditions": "氧化\n铜或银催化，加热",
+    "balance": "C\n4 = 4\nH\n12 = 12\nO\n4 = 4",
+    "limits": "微观示意 · 分步表征\n不代表实际机理或时间尺度。",
+    "shots": [
+     "images/organic-2.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "LINK/3",
+   "resource": "演示/03-分子碰撞.html",
+   "steps": "由首页点开第 3 个入口，核实文件、课题、教材原页和操作结果。播放并暂停，逐一切换五种入射条件。",
+   "expected": "氯原子与氢分子碰撞为经典轨迹的微观示意。能暂停，能看反应和非反应散射。",
+   "actual": {
+    "card": "选必 1　·　第 78 页\n氯原子与氢分子碰撞\n\n改变入射条件，观察断键、成键与散射。",
+    "href": "演示/03-分子碰撞.html",
+    "visible": "demos/motion",
+    "guide": "教学参考\n氯原子与氢分子碰撞\n\n跟踪氢核，比较不同入射条件下的交换和反弹。观察势能、动能和总能量的变化。\n\n微观示意 · 经典力学计算轨迹，G3 势能面（Allison 等，1996）。时间为模拟时间。\n\n关联教材\n选择性必修 1 · 第 78 页\n选择性必修 1 · 第 79 页\n\n数值、模型或推演的适用范围见演示说明。",
+    "caption": "选择性必修 1 · 第 78 页　·　PDF 第 84 页\n复位\n旋转",
+    "imageSHA": "e64ccc404095ab691b4c0970bee3e2a8ddae50e3eb41aa84f424c879493dd957",
+    "sideButton": "选择性必修 1 · 第 78 页",
+    "sideResponse": "选择性必修 1 · 第 78 页　·　PDF 第 84 页\n复位\n旋转",
+    "sideImages": 1,
+    "pause": "8",
+    "states": [
+     [
+      "H₂ + Cl· → HCl + H·",
+      "改变入射条件"
+     ],
+     [
+      "H₂ + Cl· → HCl + H·",
+      "改变入射条件"
+     ],
+     [
+      "H₂ 与 Cl· 的非反应散射",
+      "改变入射条件"
+     ],
+     [
+      "H₂ 与 Cl· 的非反应散射",
+      "改变入射条件"
+     ],
+     [
+      "H₂ 与 Cl· 的非反应散射",
+      "改变入射条件"
+     ]
+    ],
+    "shots": [
+     "images/motion.jpg"
+    ],
+    "limits": "氯原子与氢分子碰撞 · 模型说明\n这条轨迹是怎样得到的？\n\n按选必 1 第 78–79 页的基元反应，采用 Allison、Lynch、Truhlar、Gordon 于 1996 年发表的 ClH₂ 基态 G3 势能面（POTLIB clh2g3，J. Phys. Chem. 100, 13575–13587）。在质心参考系中积分牛顿方程，以 0.2 fs 为间隔保存原子坐标，1 fs = 10⁻¹⁵ s。\n\n如何比较\n\n起始时 H₂ 质心与 Cl 沿入射方向相距 490 pm。两氢处于该势能面平衡键长，初始无振动和转动。取向角是 H—H 轴与入射方向的夹角，碰撞参数是初始相对速度所在直线与靶心的垂直距离。A、B 只用于跟踪两个同种的氢核。\n\n纵向数值为每摩尔碰撞体系的能量，横向为模拟时间。曲线取零点为远离的氯原子和处于平衡键长的 H₂。开始时相互作用很小，系统总能量与初始相对平动能有微小差别。动能包含平动、转动和振动的动能部分。\n\n适用边界\n\n这是五条选定初始条件的经典轨迹，不代表所有碰撞的统计分布。忽略"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "LINK/4",
+   "resource": "演示/04-强酸强碱滴定.html",
+   "steps": "由首页点开第 4 个入口，核实文件、课题、教材原页和操作结果。定位等量点，前后各移动 0.01 mL。",
+   "expected": "25 ℃ 下等量点 23.50 mL，前后 ±0.01 mL 的 pH 符合强酸强碱近似。",
+   "actual": {
+    "card": "选必 1　·　第 135 页\n强酸强碱滴定\n\n调节滴入体积，寻找曲线的突跃区间。",
+    "href": "演示/04-强酸强碱滴定.html",
+    "visible": "demos/ph",
+    "guide": "教学参考\n强酸强碱滴定\n\n逐滴加入 NaOH，比较等量点前后各 0.01 mL 的 pH 变化。\n\n关联教材\n选择性必修 1 · 第 135 页\n\n数值、模型或推演的适用范围见演示说明。",
+    "caption": "选择性必修 1 · 第 135 页　·　PDF 第 141 页\n复位\n旋转",
+    "imageSHA": "09bcf424ef9908fcbd3df0265226dee0171511fa9760eeb463615da3d51427f5",
+    "sideButton": "选择性必修 1 · 第 135 页",
+    "sideResponse": "选择性必修 1 · 第 135 页　·　PDF 第 141 页\n复位\n旋转",
+    "sideImages": 1,
+    "readouts": [
+     "已加碱液\n23.50 mL\n溶液 pH\n7.00\n过量组分\n恰好中和",
+     "已加碱液\n23.49 mL\n溶液 pH\n4.69\n过量组分\n盐酸",
+     "已加碱液\n23.50 mL\n溶液 pH\n7.00\n过量组分\n恰好中和",
+     "已加碱液\n23.51 mL\n溶液 pH\n9.31\n过量组分\nNaOH"
+    ],
+    "shots": [
+     "images/titration.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "LINK/5",
+   "resource": "三维/ChemistryVision-3D.html#lab/mol/H2O/NH3",
+   "steps": "由首页点开第 5 个入口，核实文件、课题、教材原页和操作结果。点测量，依次点 H、O、H，再点 H、N、H。",
+   "expected": "水、氨并列，实际点按显示 104.5° 及 106.7°。",
+   "actual": {
+    "card": "选必 2　·　第 44 页\n水与氨的空间结构\n\n分别测量 H—O—H 与 H—N—H 键角。",
+    "href": "三维/ChemistryVision-3D.html#lab/mol/H2O/NH3",
+    "visible": "lab/mol/H2O/NH3",
+    "H2O": [
+     {
+      "x": 188,
+      "y": 370,
+      "reading": "H·#2　再选一点测距"
+     },
+     {
+      "x": 272,
+      "y": 308,
+      "reading": "H·#2 — O·#1　95.8 pm　再选一点测角"
+     },
+     {
+      "x": 357,
+      "y": 370,
+      "reading": "H·#2 — O·#1 — H·#3　104.5°"
+     }
+    ],
+    "NH3": [
+     {
+      "x": 682,
+      "y": 313,
+      "reading": "H·#4　再选一点测距"
+     },
+     {
+      "x": 754,
+      "y": 318,
+      "reading": "H·#4 — N·#1　101.2 pm　再选一点测角"
+     },
+     {
+      "x": 744,
+      "y": 384,
+      "reading": "H·#4 — N·#1 — H·#2　106.7°"
+     }
+    ],
+    "shots": [
+     "images/pair.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "LINK/6",
+   "resource": "演示/06-溴乙烷消去.html",
+   "steps": "由首页点开第 6 个入口，核实文件、课题、教材原页和操作结果。逐步进入核对，阅读试剂、条件及产物。",
+   "expected": "图 3-1-4 的 X 取 Br，KOH 的乙醇溶液加热，生成乙烯、KBr 和水。",
+   "actual": {
+    "card": "选必 3　·　第 117 页\n溴乙烷的消去\n\n对照试剂与反应条件，判断烯烃的生成。",
+    "href": "演示/06-溴乙烷消去.html",
+    "visible": "demos/organic/56",
+    "guide": "教学参考\n溴乙烷的消去\n\n能否从溴乙烷重新得到乙烯？\n\nCH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O　氢氧化钾的乙醇溶液，加热。取图 3-1-4 中的 X 为 Br。溴和相邻碳上的氢被消去，形成乙烯的双键。\n\n形式上相当于脱去 HBr。总式还要写出强碱与这部分氢和溴形成的水、溴化钾。\n\n微观示意 · 分步表征，不代表实际机理或时间尺度。\n\n选择性必修 3 · 第 117 页 · 教学提示　图中 X 为卤素原子。取 X 为 Br 是把通式具体化。另见第 55、56 页以 1-溴丙烷为例的对比，不要把乙醇溶剂误作反应产物。\n选择性必修 2 · 第 57 页 · 教学提示　四氯化碳有毒，只看教材图。水有永久偶极，但液流偏转不能只用分子取向解释。控制电场和屏蔽条件的实验显示，液滴",
+    "caption": "选择性必修 3 · 第 117 页　·　PDF 第 124 页\n选择性必修 3 · 第 117 页 · 教学提示　图中 X 为卤素原子。取 X 为 Br 是把通式具体化。另见第 55、56 页以 1-溴丙烷为例的对比，不要把乙醇溶剂误作反应产物。\n复位\n旋转",
+    "imageSHA": "94001563e7539033e1d7ce7cd7c6484977933ef6fe1a692872cb04bdf68b02a1",
+    "sideButton": "选必三 · 117 页",
+    "sideResponse": "选择性必修 3 · 第 117 页　·　PDF 第 124 页\n选择性必修 3 · 第 117 页 · 教学提示　图中 X 为卤素原子。取 X 为 Br 是把通式具体化。另见第 55、56 页以 1-溴丙烷为例的对比，不要把乙醇溶剂误作反应产物。\n复位\n旋转",
+    "sideImages": 1,
+    "steps": [
+     "CH₃CH₂Br + KOH → ？",
+     "CH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O",
+     "CH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O"
+    ],
+    "conditions": "消去\n氢氧化钾的乙醇溶液，加热",
+    "balance": "C\n2 = 2\nH\n6 = 6\nO\n1 = 1\nBr\n1 = 1\nK\n1 = 1",
+    "limits": "微观示意 · 分步表征\n不代表实际机理或时间尺度。",
+    "shots": [
+     "images/organic-6.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PAGE/B1-P61/guide",
+   "resource": "演示/01-氯化银沉淀.html",
+   "steps": "复位后打开教学参考内的教材按钮，读取实际页图、纸页、PDF 页。",
+   "expected": "第 61 页对应 PDF 67，可直接看到本页原图。",
+   "actual": {
+    "shown": "必修一 · 第 61 页　·　PDF 第 67 页\n复位\n旋转",
+    "available": [
+     "B1-P58",
+     "B1-P61"
+    ],
+    "nImages": 1,
+    "source": "B1-P61",
+    "pdf": 67,
+    "file": "26-Chemistry-01.pdf",
+    "imageSha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "size": [
+     1449,
+     2048
+    ],
+    "mean8bitDiff": 1.1424,
+    "shots": [
+     "images/ion-B1-P61-guide.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PAGE/B1-P58/direct",
+   "resource": "演示/01-氯化银沉淀.html",
+   "steps": "复位后打开侧栏页码，读取实际页图、纸页、PDF 页。",
+   "expected": "第 58 页对应 PDF 64，可直接看到本页原图。",
+   "actual": {
+    "shown": "必修一 · 第 58 页　·　PDF 第 64 页\n复位\n旋转",
+    "available": [
+     "B1-P58",
+     "B1-P61"
+    ],
+    "nImages": 1,
+    "source": "B1-P58",
+    "pdf": 64,
+    "file": "26-Chemistry-01.pdf",
+    "imageSha256": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+    "size": [
+     1449,
+     2048
+    ],
+    "mean8bitDiff": 1.1536,
+    "shots": [
+     "images/ion-B1-P58-direct.jpg"
+    ]
+   },
+   "severity": "P2",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PAGE/B1-P58/guide",
+   "resource": "演示/01-氯化银沉淀.html",
+   "steps": "复位后打开教学参考内的教材按钮，读取实际页图、纸页、PDF 页。",
+   "expected": "第 58 页对应 PDF 64，可直接看到本页原图。",
+   "actual": {
+    "shown": "必修一 · 第 58 页　·　PDF 第 64 页\n复位\n旋转",
+    "available": [
+     "B1-P58",
+     "B1-P61"
+    ],
+    "nImages": 1,
+    "source": "B1-P58",
+    "pdf": 64,
+    "file": "26-Chemistry-01.pdf",
+    "imageSha256": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+    "size": [
+     1449,
+     2048
+    ],
+    "mean8bitDiff": 1.1536,
+    "shots": [
+     "images/ion-B1-P58-guide.jpg"
+    ]
+   },
+   "severity": "P2",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PAGE/B1-P61/again",
+   "resource": "演示/01-氯化银沉淀.html",
+   "steps": "复位后打开教学参考内的教材按钮，读取实际页图、纸页、PDF 页。",
+   "expected": "第 61 页对应 PDF 67，可直接看到本页原图。",
+   "actual": {
+    "shown": "必修一 · 第 61 页　·　PDF 第 67 页\n复位\n旋转",
+    "available": [
+     "B1-P58",
+     "B1-P61"
+    ],
+    "nImages": 1,
+    "source": "B1-P61",
+    "pdf": 67,
+    "file": "26-Chemistry-01.pdf",
+    "imageSha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+    "size": [
+     1449,
+     2048
+    ],
+    "mean8bitDiff": 1.1424,
+    "shots": [
+     "images/ion-B1-P61-again.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/1",
+   "resource": "课件/互动课件.html#p1",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "分子的空间结构与极性 · 互动课件",
+    "controls": [
+     [
+      "next",
+      "开始讲课"
+     ]
+    ],
+    "model": {
+     "id": "lab/mol/H2O",
+     "canvases": [
+      "raycast-zbuffer"
+     ]
+    },
+    "source": "第 49–58 页",
+    "notesSHA": "d82466bd8332ca0a9da1037cd6b642e8f6ca0afd2e7100db42489436e94d6588",
+    "cue": "本课共 35 分钟。先让学生凭结构式猜想，最后回到液流实验。"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/2",
+   "resource": "课件/互动课件.html#p2",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "只看结构式，能判断分子的极性吗？ · 互动课件",
+    "controls": [
+     [
+      "show",
+      "看答案"
+     ]
+    ],
+    "source": "第 58 页，图 2-2-20",
+    "notesSHA": "b7e447ace1f0c015e447ee47375fd60215ed469d406b329f63e2d89c442fae50",
+    "cue": "猜想，2 分钟。结构式用于说明原子之间的连接。这里特意将两式写成一行，不能把纸面排印误当作两种分子的空间形状。",
+    "answer": "结构式交代原子怎样连接。纸上写成一行，不能说明三个原子一定共线。"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/3",
+   "resource": "课件/互动课件.html#p3",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "带电橡胶棒靠近时，哪一股液流明显偏转？ · 互动课件",
+    "controls": [
+     [
+      "image/experiment",
+      "放大教材图 2-2-17"
+     ],
+     [
+      "show",
+      "看答案"
+     ],
+     [
+      "goto/11",
+      "看四氯化碳"
+     ]
+    ],
+    "source": "第 57 页，图 2-2-17",
+    "notesSHA": "cf7fcf19cf6e22594223ee2fb83e275d493ed982cd26adcee3a64eaf3099b621",
+    "cue": "观察，4 分钟。左边是四氯化碳，右边是水。先从管尖竖直向下作参考线，再比较液流偏离参考线的方向。",
+    "answer": "图中水流明显向橡胶棒偏转，四氯化碳液流未见明显偏转。",
+    "shots": [
+     "images/web-3.jpg"
+    ],
+    "branch": [
+     3,
+     11,
+     3
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/4",
+   "resource": "课件/互动课件.html#p4",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "转动甲烷分子，键角会随画面一起变吗？ · 互动课件",
+    "controls": [
+     [
+      "lab/2",
+      "打开三维测量"
+     ],
+     [
+      "show",
+      "看答案"
+     ]
+    ],
+    "model": {
+     "id": "lab/mol/CH4",
+     "canvases": [
+      "raycast-zbuffer"
+     ]
+    },
+    "source": "第 49 页",
+    "notesSHA": "48ed176eec72e77d24a801f8d3546803f19a81d7ffa4dd913001c3c0fb0aa8d3",
+    "cue": "转动模型，4 分钟。点“打开三维测量”，再点“测量”，依次轻点 H、C、H。",
+    "answer": "任取两条 C—H 键，夹角都约为 109.5°。教材写作 109°28′。",
+    "lab/2": {
+     "id": "lab/mol/CH4",
+     "canvases": [
+      "raycast-zbuffer"
+     ]
+    },
+    "shots": [
+     "images/web-4-lab-2.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/5",
+   "resource": "课件/互动课件.html#p5",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "和甲烷相比，氨的第四个取向由谁占据？ · 互动课件",
+    "controls": [
+     [
+      "show",
+      "看答案"
+     ],
+     [
+      "pairs",
+      "显示孤电子对"
+     ]
+    ],
+    "model": {
+     "id": "lab/mol/CH4/NH3",
+     "canvases": [
+      "raycast-zbuffer",
+      "raycast-zbuffer"
+     ]
+    },
+    "source": "第 51–52 页",
+    "notesSHA": "2d2c39d56c269f44500f0a3e2f015fe174fd357d69b5e01afcb46ad82a751a4e",
+    "cue": "数电子对，5 分钟。观察并排的模型，点“显示孤电子对”，再点“隐藏孤电子对”比较分子形状。",
+    "answer": "氮上还有一对孤电子。氨分子呈三角锥形。",
+    "pairs": [
+     "隐藏孤电子对",
+     "显示孤电子对"
+    ],
+    "shots": [
+     "images/web-5.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/6",
+   "resource": "课件/互动课件.html#p6",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "从氨到水，为什么键角变小了？ · 互动课件",
+    "controls": [
+     [
+      "show",
+      "看答案"
+     ],
+     [
+      "lab/4",
+      "并排测量"
+     ]
+    ],
+    "model": {
+     "id": "lab/mol/H2O/NH3",
+     "canvases": [
+      "raycast-zbuffer",
+      "raycast-zbuffer"
+     ]
+    },
+    "source": "第 51、53–54 页",
+    "notesSHA": "c7eb7d31a542abcdf36b2e35747a6bf2bf89ba7269176c0d90ac5c23c6b099e0",
+    "cue": "比较键角，5 分钟。按教材比较 CH₄ 的 109°28′、NH₃ 的 107.3° 和 H₂O 的 104.5°。",
+    "answer": "教材值为水 104.5°、氨 107.3°。可用价电子对之间的排斥定性解释这一趋势。",
+    "shots": [
+     "images/web-6.jpg"
+    ],
+    "lab/4": {
+     "id": "lab/mol/H2O/NH3",
+     "canvases": [
+      "raycast-zbuffer",
+      "raycast-zbuffer"
+     ]
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/7",
+   "resource": "课件/互动课件.html#p7",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "描述分子形状时，应该看哪些位置？ · 互动课件",
+    "controls": [
+     [
+      "image/pairs",
+      "放大甲烷、氨和水的取向示意"
+     ],
+     [
+      "step/10/1",
+      "逐步数电子对"
+     ]
+    ],
+    "source": "第 52–54 页",
+    "notesSHA": "36987b39ddd40247a7c7485b992125caa3f717554371fed5664dd5b2d91ab062",
+    "cue": "确定形状，4 分钟。先找出四个空间取向有哪些被孤电子对占据，再只看原子核的位置。",
+    "step/10/1": {
+     "id": "explore/x4-pairs",
+     "display": "CH₄　正四面体形\n四个空间取向 · 楔线示意\nCH₄HHHHC4 个成键方向 ＋ 0 对孤电子对109°28′NH₃HHHN3 个成键方向 ＋ 1 对孤电子对107.3°H₂OHHO2 个成键方向 ＋ 2 对孤电子对104.5°\n0 对\n中心原子的孤电子对\n4\n成键方向\n109°28′\n教材键角\n实楔朝前，虚楔朝后，普通线在纸面内。紫色椭圆示意孤电子对。纸面角不能代替实际键角。\n选中一个分子\nC"
+    },
+    "shots": [
+     "images/web-7-step-10-1.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/8",
+   "resource": "课件/互动课件.html#p8",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "水分子的两个极性键能互相抵消吗？ · 互动课件",
+    "controls": [
+     [
+      "show",
+      "看答案"
+     ],
+     [
+      "step/9/1",
+      "看箭头图"
+     ]
+    ],
+    "model": {
+     "id": "lab/mol/H2O",
+     "canvases": [
+      "raycast-zbuffer"
+     ]
+    },
+    "source": "第 58 页，图 2-2-20",
+    "notesSHA": "2168ba55171f779631c359832a69d6813384c1099a0c4da7a0815bffbb8f0506",
+    "cue": "解释猜想，先用 2 分钟看水分子。两条 O—H 键的电子云都偏向氧。用平行四边形法则合成图中的两个方向。",
+    "answer": "两个箭头沿角平分线的分量同向，合量不为零。",
+    "step/9/1": {
+     "id": "explore/x4-vectors",
+     "display": "水的两根键极性箭头能抵消吗\n每根蓝箭头取单位长度\n从 δ⁺ 指向 δ⁻平移后作平行四边形Hδ⁺Hδ⁺Oδ⁻104.5°合箭头沿角平分线\n104.5°\n键角 θ\n1.22\n合箭头长度\n有极性\n判别\n合箭头长度为 2 cos(θ/2)。只在同一模型内比较方向与相对大小，不能把这个数值当作实测偶极矩。\n比较对象\nH₂O\nCO₂\n自定 AX₂\n课堂追问\n\n水和二氧化碳都含极性共价键，为什么分子的极性不同？"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/9",
+   "resource": "课件/互动课件.html#p9",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "二氧化碳的两个极性键呢？ · 互动课件",
+    "controls": [
+     [
+      "show",
+      "看答案"
+     ],
+     [
+      "step/9/2",
+      "看箭头图"
+     ],
+     [
+      "step/9/3",
+      "改变假设模型的键角"
+     ]
+    ],
+    "model": {
+     "id": "lab/mol/CO2",
+     "canvases": [
+      "raycast-zbuffer"
+     ]
+    },
+    "source": "第 58 页，图 2-2-20",
+    "notesSHA": "d1e3f0be998cccc6c03dc7c47b75acff96bd6f86e24c0ebf0c27f98368c0f2a5",
+    "cue": "用 1 分钟对照二氧化碳。学生作答后，点击“看箭头图”查看两个箭头。",
+    "answer": "两个箭头等长反向，恰好抵消。",
+    "shots": [
+     "images/web-9.jpg",
+     "images/web-9-step-9-2.jpg",
+     "images/web-9-step-9-3.jpg"
+    ],
+    "step/9/2": {
+     "id": "explore/x4-vectors",
+     "display": "二氧化碳的两根键极性箭头能抵消吗\n每根蓝箭头取单位长度\n从 δ⁺ 指向 δ⁻等长反向的两个箭头Oδ⁻Oδ⁻Cδ⁺180°两个箭头完全抵消\n180°\n键角 θ\n0.00\n合箭头长度\n无极性\n判别\n合箭头长度为 2 cos(θ/2)。只在同一模型内比较方向与相对大小，不能把这个数值当作实测偶极矩。\n比较对象\nH₂O\nCO₂\n自定 AX₂\n课堂追问\n\n水和二氧化碳都含极性共价键，为什么分子的极性不同？\n"
+    },
+    "step/9/3": {
+     "id": "explore/x4-vectors",
+     "display": "等键模型 AX₂的两根键极性箭头能抵消吗\n每根蓝箭头取单位长度\n从 δ⁺ 指向 δ⁻平移后作平行四边形Xδ⁻Xδ⁻Aδ⁺118°合箭头沿角平分线\n118°\n键角 θ\n1.03\n合箭头长度\n有极性\n判别\n合箭头长度为 2 cos(θ/2)。只在同一模型内比较方向与相对大小，不能把这个数值当作实测偶极矩。\n比较对象\nH₂O\nCO₂\n自定 AX₂\n模型键角\n118°\n课堂追问\n\n水和二氧化碳都含极性共价"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/10",
+   "resource": "课件/互动课件.html#p10",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "正、负电荷重心重合吗？ · 互动课件",
+    "controls": [
+     [
+      "image/charge",
+      "放大教材图 2-2-20"
+     ],
+     [
+      "lab/1",
+      "并排旋转"
+     ],
+     [
+      "step/11/2",
+      "对照电荷重心"
+     ]
+    ],
+    "source": "第 58 页，图 2-2-20",
+    "notesSHA": "e4bb8ee62cbe95842186ff10c8040d0e6367ae171c810583c7b2ea9b246382e4",
+    "cue": "解释猜想，后 2 分钟。水中氧带部分负电荷，两个氢带部分正电荷。二氧化碳中两个氧对称地分布在碳原子两侧。",
+    "lab/1": {
+     "id": "lab/mol/H2O/CO2",
+     "canvases": [
+      "raycast-zbuffer",
+      "raycast-zbuffer"
+     ]
+    },
+    "step/11/2": {
+     "id": "explore/x4-centers",
+     "display": "水分子的两个重心分开\n第 58 页 · 图 2-2-20\nH₂O　折线形电荷重心示意，间距未按比例−＋负电荷重心正电荷重心二氧化碳水甲烷与氨溶解倾向\n极性键\n化学键\n不重合\n两重心\n极性\n分子极性\n水分子中电子分布偏向氧一侧。两个 O—H 键形成一定夹角，分子的永久偶极矩不为零。\n2 / 4\n观察与论证\n二氧化碳\n水\n甲烷与氨\n溶解倾向\n观察与讨论\n\n正重心和负重心分开时，分子是否带净电荷？\n\n查"
+    }
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/11",
+   "resource": "课件/互动课件.html#p11",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "四氯化碳有四个极性键，分子有极性吗？ · 互动课件",
+    "controls": [
+     [
+      "show",
+      "看答案"
+     ],
+     [
+      "goto/3",
+      "回看液流实验"
+     ]
+    ],
+    "model": {
+     "id": "lab/mol/CCl4",
+     "canvases": [
+      "raycast-zbuffer"
+     ]
+    },
+    "source": "第 53、57–58 页",
+    "notesSHA": "db54ec2ce1e509785ade693cb1b03e2f9d8d5268e03dcd88f9d965fe448b9e21",
+    "cue": "迁移，4 分钟。依次指出中心碳、四个氯和四条 C—Cl 键。可用三维模型转动后再次判断。",
+    "answer": "四个氯位于正四面体的四个顶点。各键的极性作用相互抵消，CCl₄ 分子没有极性。",
+    "shots": [
+     "images/web-11.jpg"
+    ]
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "WEB/12",
+   "resource": "课件/互动课件.html#p12",
+   "steps": "从首页开始授课，逐页阅读讲稿，对有答案、图解和三维的页面实际点开。",
+   "expected": "课题、教师出处和可用动作符合相应页面。弹出图解后可回到当前页。",
+   "actual": {
+    "title": "判断分子极性，要把键的方向一起考虑 · 互动课件",
+    "controls": [],
+    "source": "第 52–54、57–58 页",
+    "notesSHA": "4e1ba45e54d933388793e2d2975e3c8b49fe538e03bf3e4580e4f66ca10364ce",
+    "cue": "板书，2 分钟。请学生说明，极性键和极性分子分别描述什么。"
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  },
+  {
+   "id": "COMPANION/V02.html",
+   "resource": "课件/V02.html",
+   "steps": "按第 4 页 PPTX 链接关系直接打开配套本地网页。",
+   "expected": "甲烷清除后重测另一对 C—H，均约 109.5°。",
+   "actual": {
+    "id": "lab/mol/CH4",
+    "CH4": [
+     {
+      "x": 412,
+      "y": 375,
+      "reading": "H·#3　再选一点测距"
+     },
+     {
+      "x": 511,
+      "y": 315,
+      "reading": "H·#3 — C·#1　108.7 pm　再选一点测角"
+     },
+     {
+      "x": 611,
+      "y": 257,
+      "reading": "H·#3 — C·#1 — H·#2　109.5°"
+     }
+    ],
+    "CH4-2": [
+     {
+      "x": 463,
+      "y": 239,
+      "reading": "H·#5　再选一点测距"
+     },
+     {
+      "x": 511,
+      "y": 315,
+      "reading": "H·#5 — C·#1　108.7 pm　再选一点测角"
+     },
+     {
+      "x": 554,
+      "y": 396,
+      "reading": "H·#5 — C·#1 — H·#4　109.5°"
+     }
+    ],
+    "shots": [
+     "images/side-2.jpg"
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "COMPANION/V03.html",
+   "resource": "课件/V03.html",
+   "steps": "按第 5 页 PPTX 链接关系直接打开配套本地网页。",
+   "expected": "点击氨的孤电子对方向示意，可以开关。",
+   "actual": {
+    "id": "lab/mol/CH4/NH3",
+    "before": {
+     "ammonia": {
+      "pixels": 3778,
+      "rgbHash": 1054718176,
+      "pipeline": "raycast-zbuffer",
+      "view": "perspective"
+     },
+     "methane": {
+      "pixels": 5387,
+      "rgbHash": 2052828143,
+      "pipeline": "raycast-zbuffer",
+      "view": "perspective"
+     },
+     "active": false,
+     "ariaPressed": null,
+     "hint": false
+    },
+    "on": {
+     "ammonia": {
+      "pixels": 3878,
+      "rgbHash": 787994853,
+      "pipeline": "raycast-zbuffer",
+      "view": "perspective"
+     },
+     "methane": {
+      "pixels": 5387,
+      "rgbHash": 2052828143,
+      "pipeline": "raycast-zbuffer",
+      "view": "perspective"
+     },
+     "active": true,
+     "ariaPressed": null,
+     "hint": true
+    },
+    "shots": [
+     "images/pair-on.jpg",
+     "images/side-3.jpg"
+    ],
+    "off": {
+     "ammonia": {
+      "pixels": 3778,
+      "rgbHash": 1054718176,
+      "pipeline": "raycast-zbuffer",
+      "view": "perspective"
+     },
+     "methane": {
+      "pixels": 5387,
+      "rgbHash": 2052828143,
+      "pipeline": "raycast-zbuffer",
+      "view": "perspective"
+     },
+     "active": false,
+     "ariaPressed": null,
+     "hint": false
+    }
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "COMPANION/V04.html",
+   "resource": "课件/V04.html",
+   "steps": "按第 6 页 PPTX 链接关系直接打开配套本地网页。",
+   "expected": "水和氨分别显示 104.5° 和 106.7°。",
+   "actual": {
+    "id": "lab/mol/H2O/NH3",
+    "H2O": [
+     {
+      "x": 188,
+      "y": 364,
+      "reading": "H·#2　再选一点测距"
+     },
+     {
+      "x": 272,
+      "y": 299,
+      "reading": "H·#2 — O·#1　95.8 pm　再选一点测角"
+     },
+     {
+      "x": 357,
+      "y": 364,
+      "reading": "H·#2 — O·#1 — H·#3　104.5°"
+     }
+    ],
+    "NH3": [
+     {
+      "x": 682,
+      "y": 305,
+      "reading": "H·#4　再选一点测距"
+     },
+     {
+      "x": 754,
+      "y": 310,
+      "reading": "H·#4 — N·#1　101.2 pm　再选一点测角"
+     },
+     {
+      "x": 744,
+      "y": 379,
+      "reading": "H·#4 — N·#1 — H·#2　106.7°"
+     }
+    ],
+    "shots": [
+     "images/side-4.jpg"
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "COMPANION/V10.html",
+   "resource": "课件/V10.html",
+   "steps": "按第 7 页 PPTX 链接关系直接打开配套本地网页。",
+   "expected": "选择甲烷、氨、水并开关孤电子对。",
+   "actual": {
+    "id": "explore/x4-pairs",
+    "options": {
+     "CH₄": "CH₄　正四面体形\n四个空间取向 · 楔线示意\nCH₄HHHHC4 个成键方向 ＋ 0 对孤电子对109°28′NH₃HHHN3 个成键方向 ＋ 1 对孤电子对107.3°H₂OHHO2 个成键方向 ＋ 2 对孤电子对104.5°\n0 对\n中心原子的孤电子对\n4\n成键方向\n109°28′\n教材键角\n实楔朝前，虚楔朝后，普通线在纸面内。紫色椭圆示意孤电子对。纸",
+     "NH₃": "NH₃　三角锥形\n四个空间取向 · 楔线示意\nCH₄HHHHC4 个成键方向 ＋ 0 对孤电子对109°28′NH₃HHHN3 个成键方向 ＋ 1 对孤电子对107.3°H₂OHHO2 个成键方向 ＋ 2 对孤电子对104.5°\n1 对\n中心原子的孤电子对\n3\n成键方向\n107.3°\n教材键角\n实楔朝前，虚楔朝后，普通线在纸面内。紫色椭圆示意孤电子对。纸面角",
+     "H₂O": "H₂O　角形\n四个空间取向 · 楔线示意\nCH₄HHHHC4 个成键方向 ＋ 0 对孤电子对109°28′NH₃HHHN3 个成键方向 ＋ 1 对孤电子对107.3°H₂OHHO2 个成键方向 ＋ 2 对孤电子对104.5°\n2 对\n中心原子的孤电子对\n2\n成键方向\n104.5°\n教材键角\n实楔朝前，虚楔朝后，普通线在纸面内。紫色椭圆示意孤电子对。纸面角不能",
+     "只看原子": "H₂O　角形\n四个空间取向 · 楔线示意\nCH₄HHHHC正四面体形109°28′NH₃HHHN三角锥形107.3°H₂OHHO角形104.5°\n2 对\n中心原子的孤电子对\n2\n成键方向\n104.5°\n教材键角\n实楔朝前，虚楔朝后，普通线在纸面内。紫色椭圆示意孤电子对。纸面角不能代替实际键角。\n选中一个分子\nCH₄\nNH₃\nH₂O\n比较两种视角\n显示孤电子对",
+     "显示孤电子对": "H₂O　角形\n四个空间取向 · 楔线示意\nCH₄HHHHC4 个成键方向 ＋ 0 对孤电子对109°28′NH₃HHHN3 个成键方向 ＋ 1 对孤电子对107.3°H₂OHHO2 个成键方向 ＋ 2 对孤电子对104.5°\n2 对\n中心原子的孤电子对\n2\n成键方向\n104.5°\n教材键角\n实楔朝前，虚楔朝后，普通线在纸面内。紫色椭圆示意孤电子对。纸面角不能"
+    },
+    "shots": [
+     "images/side-10.jpg"
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "COMPANION/V09.html",
+   "resource": "课件/V09.html",
+   "steps": "按第 8 页 PPTX 链接关系直接打开配套本地网页。",
+   "expected": "切换水、二氧化碳和自定 AX₂。图中合量没有实测偶极矩单位。",
+   "actual": {
+    "id": "explore/x4-vectors",
+    "options": {
+     "H₂O": "水的两根键极性箭头能抵消吗\n每根蓝箭头取单位长度\n从 δ⁺ 指向 δ⁻平移后作平行四边形Hδ⁺Hδ⁺Oδ⁻104.5°合箭头沿角平分线\n104.5°\n键角 θ\n1.22\n合箭头长度\n有极性\n判别\n合箭头长度为 2 cos(θ/2)。只在同一模型内比较方向与相对大小，不能把这个数值当作实测偶极矩。\n比较对象\nH₂O\nCO₂\n自定 AX₂\n课堂追问\n\n水和二氧化",
+     "CO₂": "二氧化碳的两根键极性箭头能抵消吗\n每根蓝箭头取单位长度\n从 δ⁺ 指向 δ⁻等长反向的两个箭头Oδ⁻Oδ⁻Cδ⁺180°两个箭头完全抵消\n180°\n键角 θ\n0.00\n合箭头长度\n无极性\n判别\n合箭头长度为 2 cos(θ/2)。只在同一模型内比较方向与相对大小，不能把这个数值当作实测偶极矩。\n比较对象\nH₂O\nCO₂\n自定 AX₂\n课堂追问\n\n水和二氧化碳",
+     "自定 AX₂": "等键模型 AX₂的两根键极性箭头能抵消吗\n每根蓝箭头取单位长度\n从 δ⁺ 指向 δ⁻平移后作平行四边形Xδ⁻Xδ⁻Aδ⁺118°合箭头沿角平分线\n118°\n键角 θ\n1.03\n合箭头长度\n有极性\n判别\n合箭头长度为 2 cos(θ/2)。只在同一模型内比较方向与相对大小，不能把这个数值当作实测偶极矩。\n比较对象\nH₂O\nCO₂\n自定 AX₂\n模型键角\n118"
+    },
+    "shots": [
+     "images/side-9.jpg"
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "COMPANION/V01.html",
+   "resource": "课件/V01.html",
+   "steps": "按第 9 页 PPTX 链接关系直接打开配套本地网页。",
+   "expected": "水与二氧化碳可旋转、复位。",
+   "actual": {
+    "id": "lab/mol/H2O/CO2",
+    "initial": {
+     "pixels": 5254,
+     "rgbHash": 452159636,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "rotated": {
+     "pixels": 4481,
+     "rgbHash": 2797656911,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "reset": {
+     "pixels": 5254,
+     "rgbHash": 452159636,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "shots": [
+     "images/side-1.jpg"
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "COMPANION/V05.html",
+   "resource": "课件/V05.html",
+   "steps": "按第 11 页 PPTX 链接关系直接打开配套本地网页。",
+   "expected": "四氯化碳可以转动、复位。",
+   "actual": {
+    "id": "lab/mol/CCl4",
+    "initial": {
+     "pixels": 3120,
+     "rgbHash": 555910845,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "rotated": {
+     "pixels": 2678,
+     "rgbHash": 1010744661,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "reset": {
+     "pixels": 3120,
+     "rgbHash": 555910845,
+     "pipeline": "raycast-zbuffer",
+     "view": "perspective"
+    },
+    "shots": [
+     "images/side-5.jpg"
+    ]
+   },
+   "severity": "P1",
+   "conclusion": "通过"
+  },
+  {
+   "id": "ENV",
+   "resource": "file://",
+   "steps": "浏览器离线模式新建上下文，检查实际页面请求及脚本异常。",
+   "expected": "没有远端请求或脚本错误。",
+   "actual": {
+    "issues": []
+   },
+   "severity": "P0",
+   "conclusion": "通过"
+  }
+ ],
+ "build": {
+  "version": "1.0.0",
+  "build": "d628440b6f6aef3d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "textbooks": {
+  "1": {
+   "file": "26-Chemistry-01.pdf",
+   "sha256": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2"
+  },
+  "2": {
+   "file": "27-Chemistry-02.pdf",
+   "sha256": "9197cb89b46503836798a2e736664a9e922cadea45966af7b79cc4c6d494017b"
+  },
+  "3": {
+   "file": "28-Chemistry-03.pdf",
+   "sha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020"
+  },
+  "4": {
+   "file": "29-Chemistry-04.pdf",
+   "sha256": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5"
+  },
+  "5": {
+   "file": "30-Chemistry-05.pdf",
+   "sha256": "ee437af18796525aacc98ebb261d02eaa90370236cda26cb120be4d515e64cf1"
+  }
+ },
+ "homeModels": [
+  "H2O",
+  "NH3",
+  "CH4",
+  "CO2"
+ ],
+ "browser": "Firefox 153.0",
+ "viewport": [
+  1366,
+  768
+ ],
+ "offline": true,
+ "phase": "all",
+ "finished": "2026-12-27T08:48:02.626198+00:00"
+}

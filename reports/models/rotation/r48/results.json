@@ -1,0 +1,444 @@
+{
+ "scene": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "app_sha256": "f7d64d12756145ea4543f1f52b63a47034bda0f8b70b24596cc37440979ae123",
+ "models": 438,
+ "countByMode": {
+  "software": {
+   "objects": 438,
+   "molecules": 414,
+   "crystals": 24,
+   "frames": 876,
+   "issues": 0,
+   "orthographic": 204,
+   "changed": 11389099,
+   "gridMovedExpected": 70119,
+   "gridMovedActual": 70119,
+   "gridMovedVerified": 70119,
+   "fg": 219279,
+   "sphere": 160472,
+   "rod": 58604,
+   "guides": 203,
+   "n": 1152779,
+   "raw": 0,
+   "far": 0,
+   "picked": 876,
+   "wrongPicks": 0,
+   "throughTwoOrMore": 319,
+   "throughFourOrMore": 2,
+   "differentFromCentre": 261,
+   "rodVisibleFrames": 876,
+   "edgeFrames": 0,
+   "additional128Check": 0,
+   "archivedFrames": 62,
+   "perspective": 234,
+   "withMultiBond": 236,
+   "controlDivergent": 106,
+   "controlStrict": 8,
+   "controlMatches": 8,
+   "controlObjects": 6,
+   "highestRawRate": [
+    0.0,
+    [
+     "lab/mol/2butanolR",
+     0
+    ]
+   ],
+   "lowestMoved": [
+    14,
+    "lab/mol/HF"
+   ],
+   "deepestOverlap": [
+    4,
+    [
+     "lab/mol/alagly",
+     1
+    ]
+   ],
+   "minDegrees": 35.602397,
+   "maxDegrees": 69.118843,
+   "medianSeconds": 3.3,
+   "sumCaseSeconds": 1628.2
+  },
+  "gpu": {
+   "objects": 438,
+   "molecules": 414,
+   "crystals": 24,
+   "frames": 876,
+   "issues": 0,
+   "orthographic": 204,
+   "changed": 5449787,
+   "gridMovedExpected": 70400,
+   "gridMovedActual": 70882,
+   "gridMovedVerified": 69670,
+   "fg": 214413,
+   "sphere": 159949,
+   "rod": 54205,
+   "guides": 259,
+   "n": 1147507,
+   "raw": 2029,
+   "far": 0,
+   "picked": 876,
+   "wrongPicks": 0,
+   "throughTwoOrMore": 319,
+   "throughFourOrMore": 2,
+   "differentFromCentre": 261,
+   "rodVisibleFrames": 876,
+   "edgeFrames": 738,
+   "additional128Check": 18,
+   "archivedFrames": 62,
+   "perspective": 234,
+   "withMultiBond": 236,
+   "controlDivergent": 127,
+   "controlStrict": 1,
+   "controlMatches": 1,
+   "controlObjects": 1,
+   "highestRawRate": [
+    0.0129449838,
+    [
+     "lab/mol/bisDemethoxycurcumin",
+     0
+    ]
+   ],
+   "lowestMoved": [
+    13,
+    "lab/mol/HF"
+   ],
+   "deepestOverlap": [
+    4,
+    [
+     "lab/mol/alagly",
+     1
+    ]
+   ],
+   "minDegrees": 35.602397,
+   "maxDegrees": 69.118843,
+   "medianSeconds": 7.359,
+   "sumCaseSeconds": 3384.8
+  }
+ },
+ "total": {
+  "frames": 1752,
+  "n": 2300286,
+  "fg": 433692,
+  "sphere": 320421,
+  "rod": 112809,
+  "guides": 462,
+  "raw": 2029,
+  "far": 0,
+  "wrongPicks": 0,
+  "picked": 1752,
+  "throughTwoOrMore": 638,
+  "throughFourOrMore": 4,
+  "differentFromCentre": 522,
+  "gridMovedExpected": 140519,
+  "gridMovedActual": 141001,
+  "gridMovedVerified": 139789,
+  "controlStrict": 9,
+  "controlMatches": 9,
+  "archivedFrames": 124
+ },
+ "crossMode": {
+  "matchingDrags": 438,
+  "matchingCameras": 876,
+  "matchingPicks": 876,
+  "matchingPickPoints": 876
+ },
+ "batches": {
+  "software": [
+   "software-1798365885528504009",
+   "software-1798366248499417401",
+   "software-1798366527889414213",
+   "software-1798366732336052896",
+   "software-1798366938805357492",
+   "software-1798367184130703565",
+   "software-1798367384328309166"
+  ],
+  "gpu": [
+   "gpu-1798367561172878598",
+   "gpu-1798368153284528641",
+   "gpu-1798368613395137980",
+   "gpu-1798369143923027570",
+   "gpu-1798369685202301711",
+   "gpu-1798370231780121525",
+   "gpu-1798370814544027834"
+  ]
+ },
+ "issues": [],
+ "acceptance": "pass",
+ "supporting": {
+  "colourDepth": {
+   "software": {
+    "testedFrames": 876,
+    "models": 87,
+    "probes": 121,
+    "clear": 121,
+    "exceptions": []
+   },
+   "gpu": {
+    "testedFrames": 876,
+    "models": 82,
+    "probes": 114,
+    "clear": 114,
+    "exceptions": []
+   }
+  },
+  "pairedOcclusion": {
+   "software": {
+    "scannedFrames": 876,
+    "testedFrames": 29,
+    "testedModels": 27,
+    "pairs": 34,
+    "excludedAtoms": 35,
+    "matchingPairedPositionsAndResults": 34
+   },
+   "gpu": {
+    "scannedFrames": 876,
+    "testedFrames": 29,
+    "testedModels": 27,
+    "pairs": 34,
+    "excludedAtoms": 35,
+    "matchingPairedPositionsAndResults": 34
+   }
+  },
+  "symbols": {
+   "software": {
+    "objects": 6,
+    "frames": 8,
+    "totals": {
+     "visibleLabels": 282,
+     "byRod": 28,
+     "bySphere": 41,
+     "visiblePixels": 11880,
+     "observedPixels": 11880,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 1030,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 1389,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 63,
+     "changedByFill": 63,
+     "rgbaMismatchPixels": 0
+    }
+   },
+   "gpu": {
+    "objects": 6,
+    "frames": 8,
+    "totals": {
+     "visibleLabels": 282,
+     "byRod": 28,
+     "bySphere": 41,
+     "visiblePixels": 11880,
+     "observedPixels": 11880,
+     "binaryMismatch": 0,
+     "rodOnlyPixels": 1030,
+     "rodLeaks": 0,
+     "sphereOnlyPixels": 1389,
+     "sphereLeaks": 0,
+     "whiteMaskMismatch": 63,
+     "changedByFill": 63,
+     "rgbaMismatchPixels": 0
+    }
+   }
+  },
+  "parallelRodCases": {
+   "software": {
+    "occlusionPairs": 8,
+    "tests": 8,
+    "robust": 4123,
+    "matched": 4123,
+    "alternative": 0
+   },
+   "gpu": {
+    "occlusionPairs": 8,
+    "tests": 8,
+    "robust": 1567,
+    "matched": 1567,
+    "alternative": 0
+   }
+  },
+  "lineDepth": {
+   "probes": 74,
+   "overlaps": 2,
+   "rejectedSubsamples": 1,
+   "maxAbsoluteError": 0.625,
+   "simpleAlphaWithinOne": 73,
+   "orderedAlphaWithinOne": 74,
+   "reversedAlphaWithinOne": 72
+  },
+  "surface": {
+   "checked": 438,
+   "distinctBuffers": 2,
+   "trianglesInstanced": 20266536,
+   "maxTranslationSpread": 1.7763568394002505e-15
+  },
+  "contacts": {
+   "checked": 438,
+   "atoms": 6981,
+   "ordinaryRods": 7273,
+   "otherRods": 5304,
+   "cellLines": 156,
+   "ordinaryGroups": [
+    6414,
+    395,
+    23
+   ],
+   "maxBondResidual": 6.795308063532561e-12,
+   "maxCentreDistanceError": 7.105427357601002e-15
+  },
+  "edgeDiagnostics": {
+   "models": 438,
+   "guideOnlyAlphaHistogram": {
+    "89": 65,
+    "45": 1,
+    "103": 1,
+    "134": 1
+   },
+   "stats": {
+    "raw": 2029,
+    "actualPartial": 2028,
+    "halfAlpha": 1905,
+    "guides": 74,
+    "areaExplains": 110,
+    "finiteAreaExplains": 81,
+    "finiteCenterExplains": 25,
+    "sample4xA": 896,
+    "sample4xB": 1869,
+    "alpha4xA": 869,
+    "alpha4xB": 1864,
+    "solid": 1955,
+    "solidAlpha4xA": 867,
+    "solidAlpha4xB": 1862,
+    "solidQuantizedTopLeft": 1949,
+    "solidQuantizedBottomRight": 1925,
+    "solidQuantizedBottomLeft": 1955,
+    "solidQuantizedTopRight": 1919,
+    "screenLinesWithinOne": 73,
+    "isolatedGuide": 68,
+    "isolatedGuide4x": 54,
+    "guideAlphaQuarters": 67
+   },
+   "dominantParts": {
+    "sphere": 1352,
+    "rod": 605,
+    "guide": 72
+   },
+   "largestSampledDistance": 0.32174,
+   "beyondOne": [],
+   "remainingAlphaCases": [
+    [
+     "lab/mol/alagly",
+     0,
+     607
+    ],
+    [
+     "lab/mol/butenediClE",
+     0,
+     598
+    ],
+    [
+     "lab/mol/butylcyanoacetate",
+     1,
+     787
+    ],
+    [
+     "lab/mol/deoxyribose",
+     0,
+     905
+    ],
+    [
+     "lab/mol/divinylBenzeneM",
+     0,
+     536
+    ],
+    [
+     "lab/mol/pentadecylcatechol4",
+     0,
+     1353
+    ]
+   ],
+   "remainingBottomLeft": [],
+   "screenLineExceptions": [
+    [
+     "lab/solid/SiC",
+     1,
+     383,
+     134,
+     147.2625
+    ]
+   ]
+  },
+  "subpixel": {
+   "subsamples": 1024,
+   "cases": 18,
+   "objects": 12,
+   "guides": 12,
+   "opacityAgrees": 16,
+   "areaAgrees": 4,
+   "revisited": 12,
+   "sameAlpha": 12
+  },
+  "glSamples": {
+   "gpu-1798367561172878598": {
+    "samples": 4,
+    "subpixelBits": 4,
+    "sampleBuffers": 1
+   },
+   "gpu-1798368153284528641": {
+    "samples": 4,
+    "subpixelBits": 4,
+    "sampleBuffers": 1
+   },
+   "gpu-1798368613395137980": {
+    "samples": 4,
+    "subpixelBits": 4,
+    "sampleBuffers": 1
+   },
+   "gpu-1798369143923027570": {
+    "samples": 4,
+    "subpixelBits": 4,
+    "sampleBuffers": 1
+   },
+   "gpu-1798369685202301711": {
+    "samples": 4,
+    "subpixelBits": 4,
+    "sampleBuffers": 1
+   },
+   "gpu-1798370231780121525": {
+    "samples": 4,
+    "subpixelBits": 4,
+    "sampleBuffers": 1
+   },
+   "gpu-1798370814544027834": {
+    "samples": 4,
+    "subpixelBits": 4,
+    "sampleBuffers": 1
+   }
+  },
+  "crossReleaseFrames": {
+   "software": {
+    "frames": 876,
+    "sameView": 876,
+    "sameCanvas": 876,
+    "sameAlpha": 876,
+    "sameMask": 876,
+    "sameRaw": 876,
+    "sameTarget": 876,
+    "sameObserved": 876
+   },
+   "gpu": {
+    "frames": 876,
+    "sameView": 876,
+    "sameCanvas": 876,
+    "sameAlpha": 876,
+    "sameMask": 876,
+    "sameRaw": 876,
+    "sameTarget": 876,
+    "sameObserved": 876
+   }
+  }
+ }
+}

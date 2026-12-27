@@ -1,0 +1,298 @@
+{
+ "started": "2026-12-27T08:48:54.203111+00:00",
+ "script": "0baf4cb8238cfd5c4c2a428169c2488aaee2ad595095da7c8710d1d6e5d8291e",
+ "libraries": {
+  "PyMuPDF": "1.26.6",
+  "Pillow": "13.0.0"
+ },
+ "books": {
+  "1": {
+   "file": "books/26-Chemistry-01.pdf",
+   "sha256": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2",
+   "pages": 152
+  },
+  "3": {
+   "file": "books/28-Chemistry-03.pdf",
+   "sha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020",
+   "pages": 161
+  }
+ },
+ "images": {
+  "B1-P58": {
+   "book": 1,
+   "paper": 58,
+   "pdf": 64,
+   "pageTextSHA": "013d43607057e8367de9e8b3d2d80b3c7f3b618442370c56d66fdde72f574ec2",
+   "anchors": {
+    "NaCl溶液与AgNO3溶液": 132,
+    "KCl溶液与AgNO3溶液": 149
+   },
+   "embedded": true,
+   "sha256": "150834c33736a43bebef2476a635fb51b9e85949aaae22aed511fe4273a81366",
+   "pixels": [
+    1449,
+    2048
+   ],
+   "pdfPixels": [
+    596,
+    842
+   ],
+   "maeGray255": 1.15363,
+   "anchorMatches": true
+  },
+  "B1-P61": {
+   "book": 1,
+   "paper": 61,
+   "pdf": 67,
+   "pageTextSHA": "fc7d6b049373d70857f5e464c885f857a3183a253a9bfb8e5ff14b2673cc10f7",
+   "anchors": {
+    "AgNO3": 202,
+    "白色沉淀": 130,
+    "AgCl↓": 273
+   },
+   "embedded": true,
+   "sha256": "233b56c1364bda55c8d2b026b82dc4a832e9cc48a4c54f1b7c1f9ebda924a870",
+   "pixels": [
+    1449,
+    2048
+   ],
+   "pdfPixels": [
+    596,
+    842
+   ],
+   "maeGray255": 1.14242,
+   "anchorMatches": true
+  },
+  "B3-P14": {
+   "book": 3,
+   "paper": 14,
+   "pdf": 20,
+   "pageTextSHA": "777af3f32c9739eb662b99aa61a21c83754a155457e8c7169e6eea18ab5daa8b",
+   "anchors": {
+    "图1-2-2": 86,
+    "盐桥": 72,
+    "Zn-2e-=Zn2+": 671,
+    "Cu2++2e-=Cu": 693
+   },
+   "embedded": true,
+   "sha256": "622fdb2ac725986fa251ead5de6140fb8ecd5d48969187e6fc8006c26c9f52fe",
+   "pixels": [
+    1449,
+    2048
+   ],
+   "pdfPixels": [
+    596,
+    842
+   ],
+   "maeGray255": 0.95955,
+   "anchorMatches": true
+  },
+  "B3-P24": {
+   "book": 3,
+   "paper": 24,
+   "pdf": 30,
+   "pageTextSHA": "207d358c9f9cb29a6c4d70d6235f3808b4e3f666545b6fcaa7c29a97411a601f",
+   "anchors": {
+    "熔融氯化钠": 31,
+    "2Cl--2e-=Cl2↑": 177,
+    "2Na++2e-=2Na": 113,
+    "2NaCl=2Na+Cl2↑": 213
+   },
+   "embedded": true,
+   "sha256": "3b0bd7c99562184cef2ea46974285d7ff61e0c2154c47faf9e2dbbb60c9db890",
+   "pixels": [
+    1449,
+    2048
+   ],
+   "pdfPixels": [
+    596,
+    842
+   ],
+   "maeGray255": 1.1407,
+   "anchorMatches": true
+  },
+  "B3-P25": {
+   "book": 3,
+   "paper": 25,
+   "pdf": 31,
+   "pageTextSHA": "c751df590bc4dc35d8e73e51d5a1f7a9876b5d54d991eda3d1448729c47288d0",
+   "anchors": {
+    "原电池和电解池": 88,
+    "锌极是阳极，铜极是阴极": 155,
+    "电解饱和食盐水": 221
+   },
+   "embedded": true,
+   "sha256": "9f16cd8b38004d2fe95426a2cf9eff7d70eaa55ae311e44c9203db94124a9b02",
+   "pixels": [
+    1449,
+    2048
+   ],
+   "pdfPixels": [
+    596,
+    842
+   ],
+   "maeGray255": 1.15139,
+   "anchorMatches": true
+  },
+  "B3-P120": {
+   "book": 3,
+   "paper": 120,
+   "pdf": 126,
+   "pageTextSHA": "ed8b7812a7fde4223cbd1621a103ef7c2c397bdf199a8c0a6f34acfcb062f498",
+   "anchors": {
+    "Ksp": 38,
+    "温度": 52,
+    "沉淀的量": 59
+   },
+   "embedded": false,
+   "anchorMatches": true
+  }
+ },
+ "materials": {
+  "demos/ions": {
+   "old": {
+    "file": "V01.html",
+    "sha256": "161cf8865da9f54b3e1675733e8542dc2ceafc0b68abda6d9504998128e59580",
+    "imageKeys": [
+     "B1-P61"
+    ],
+    "additional": [],
+    "primary": "B1-P61",
+    "steps": 5,
+    "stepsSHA": "2262297b6cc7f6fc7deee7e8df3fa311dbaddf640500f3ff3c426054c5c9cc91",
+    "playerSHA": "cfc1e8d8dc1a0d1a8d26825e3d658e1ff117f7a41a8a8463ecdd43021194c4de",
+    "lessonSHAWithoutAdditionalAndImages": "48431a02d8ed4341a3cc3d9b54c130ab2647bb3535e7d2148ff30e7e7a56f07f"
+   },
+   "new": {
+    "file": "V01.html",
+    "sha256": "73746ce334b24068e33c5529ad92e34e050bf0e1797238fd69e5d659886b8d37",
+    "imageKeys": [
+     "B1-P58",
+     "B1-P61"
+    ],
+    "additional": [
+     "B1-P58"
+    ],
+    "primary": "B1-P61",
+    "steps": 5,
+    "stepsSHA": "2262297b6cc7f6fc7deee7e8df3fa311dbaddf640500f3ff3c426054c5c9cc91",
+    "playerSHA": "cfc1e8d8dc1a0d1a8d26825e3d658e1ff117f7a41a8a8463ecdd43021194c4de",
+    "lessonSHAWithoutAdditionalAndImages": "48431a02d8ed4341a3cc3d9b54c130ab2647bb3535e7d2148ff30e7e7a56f07f"
+   }
+  },
+  "demos/cell": {
+   "old": {
+    "file": "V02.html",
+    "sha256": "22e137276a2f319921b6190a18b29fb22c29c3902fffa5aa08170e6725c2747c",
+    "imageKeys": [
+     "B3-P14",
+     "B3-P24"
+    ],
+    "additional": [
+     "B3-P24"
+    ],
+    "primary": "B3-P14",
+    "steps": 5,
+    "stepsSHA": "23adde987480e77ec7df3765a37d20c0ca3d5f9edba1d23487ae9c8e6d297159",
+    "playerSHA": "cfc1e8d8dc1a0d1a8d26825e3d658e1ff117f7a41a8a8463ecdd43021194c4de",
+    "lessonSHAWithoutAdditionalAndImages": "67eecb9a6fa2d1012f05491476b4cdf5f610a0da04464573efbd2d7f0a195415"
+   },
+   "new": {
+    "file": "V02.html",
+    "sha256": "2e70ddddb3c7bb9f6f64604ee48d6add9f51ae94d7c8ade5688f202e0c8351e6",
+    "imageKeys": [
+     "B3-P14",
+     "B3-P24",
+     "B3-P25"
+    ],
+    "additional": [
+     "B3-P24",
+     "B3-P25"
+    ],
+    "primary": "B3-P14",
+    "steps": 5,
+    "stepsSHA": "23adde987480e77ec7df3765a37d20c0ca3d5f9edba1d23487ae9c8e6d297159",
+    "playerSHA": "cfc1e8d8dc1a0d1a8d26825e3d658e1ff117f7a41a8a8463ecdd43021194c4de",
+    "lessonSHAWithoutAdditionalAndImages": "67eecb9a6fa2d1012f05491476b4cdf5f610a0da04464573efbd2d7f0a195415"
+   }
+  },
+  "demos/cell/electrolysis": {
+   "old": {
+    "file": "V03.html",
+    "sha256": "8c938d9ec3e49e988793d3149b2c1503f9c5ea5a4d4663ff65920b62f9c3faab",
+    "imageKeys": [
+     "B3-P14",
+     "B3-P24"
+    ],
+    "additional": [
+     "B3-P14"
+    ],
+    "primary": "B3-P24",
+    "steps": 5,
+    "stepsSHA": "23adde987480e77ec7df3765a37d20c0ca3d5f9edba1d23487ae9c8e6d297159",
+    "playerSHA": "cfc1e8d8dc1a0d1a8d26825e3d658e1ff117f7a41a8a8463ecdd43021194c4de",
+    "lessonSHAWithoutAdditionalAndImages": "b6236f21440ca546c0848beedb9857f16be10771772667896e7d4a284c8e559d"
+   },
+   "new": {
+    "file": "V03.html",
+    "sha256": "adb7422a94870ccc1c14d06a2b5cfa8544bd85fd64a0329dbc28bafdf5e52555",
+    "imageKeys": [
+     "B3-P14",
+     "B3-P24",
+     "B3-P25"
+    ],
+    "additional": [
+     "B3-P14",
+     "B3-P25"
+    ],
+    "primary": "B3-P24",
+    "steps": 5,
+    "stepsSHA": "23adde987480e77ec7df3765a37d20c0ca3d5f9edba1d23487ae9c8e6d297159",
+    "playerSHA": "cfc1e8d8dc1a0d1a8d26825e3d658e1ff117f7a41a8a8463ecdd43021194c4de",
+    "lessonSHAWithoutAdditionalAndImages": "b6236f21440ca546c0848beedb9857f16be10771772667896e7d4a284c8e559d"
+   }
+  }
+ },
+ "proof": {
+  "demos/ions": {
+   "same": {
+    "primary": true,
+    "steps": true,
+    "stepsSHA": true,
+    "playerSHA": true,
+    "lessonSHAWithoutAdditionalAndImages": true
+   },
+   "added": [
+    "B1-P58"
+   ],
+   "removed": []
+  },
+  "demos/cell": {
+   "same": {
+    "primary": true,
+    "steps": true,
+    "stepsSHA": true,
+    "playerSHA": true,
+    "lessonSHAWithoutAdditionalAndImages": true
+   },
+   "added": [
+    "B3-P25"
+   ],
+   "removed": []
+  },
+  "demos/cell/electrolysis": {
+   "same": {
+    "primary": true,
+    "steps": true,
+    "stepsSHA": true,
+    "playerSHA": true,
+    "lessonSHAWithoutAdditionalAndImages": true
+   },
+   "added": [
+    "B3-P25"
+   ],
+   "removed": []
+  }
+ },
+ "finished": "2026-12-27T08:48:55.844774+00:00"
+}

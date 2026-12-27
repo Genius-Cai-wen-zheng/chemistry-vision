@@ -1,0 +1,185 @@
+{
+ "header": {
+  "html": "24073abd13f7dd7c85fc1a9258713eb1fbf06787aff1f328d678bf1cd9f078fa",
+  "trace": "work/ver48/motion-all/observations.json",
+  "catalogIdentical": true,
+  "packets": 84096,
+  "triangles": 20266536,
+  "spheres": 6981,
+  "atoms": 6500,
+  "molecules": 414,
+  "bonds": 6282,
+  "angles": 10540,
+  "clips": 438,
+  "embeddedClips": 7,
+  "auditedFrames": 84096,
+  "geometryEqual": 438,
+  "noteEqual": 438,
+  "modelFileDigest": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "modelGeometries": {
+   "分子": 414,
+   "晶体": 16,
+   "晶体局部": 1,
+   "晶体内多原子离子": 7
+  },
+  "ok": 438,
+  "issues": 0,
+  "metadata": 0
+ },
+ "trials": {
+  "chromium": {
+   "url": "https://offline.invalid/test.html",
+   "version": "156.0.8078.79",
+   "rows": {
+    "scrub": {
+     "probes": 28,
+     "visible": 4,
+     "veiled": 24,
+     "visibleMismatch": 0,
+     "falseAlignedWhileVeiled": 0,
+     "distinctFramesVisible": 2,
+     "observedSources": {
+      "video": 4
+     }
+    },
+    "race": {
+     "probes": 35,
+     "visible": 6,
+     "veiled": 29,
+     "visibleMismatch": 0,
+     "falseAlignedWhileVeiled": 0,
+     "distinctFramesVisible": 3,
+     "observedSources": {
+      "VideoFrame": 2,
+      "canvas": 3,
+      "video": 1
+     }
+    },
+    "pts": {
+     "probes": 37,
+     "visible": 37,
+     "veiled": 0,
+     "visibleMismatch": 0,
+     "falseAlignedWhileVeiled": 0,
+     "distinctFramesVisible": 36,
+     "observedSources": {
+      "VideoFrame": 36,
+      "video": 1
+     }
+    },
+    "native": {
+     "probes": 6,
+     "visible": 6,
+     "veiled": 0,
+     "visibleMismatch": 0,
+     "falseAlignedWhileVeiled": 0,
+     "distinctFramesVisible": 5,
+     "observedSources": {
+      "HTMLVideoElement": 5,
+      "video": 1
+     }
+    },
+    "clock": {
+     "probes": 6,
+     "visible": 6,
+     "veiled": 0,
+     "visibleMismatch": 0,
+     "falseAlignedWhileVeiled": 0,
+     "distinctFramesVisible": 5,
+     "observedSources": {
+      "HTMLVideoElement": 5,
+      "video": 1
+     }
+    }
+   }
+  },
+  "firefox": {
+   "url": "file:///local/output/Rotation-check.html",
+   "version": "153.0",
+   "rows": {
+    "scrub": {
+     "probes": 28,
+     "visible": 2,
+     "veiled": 26,
+     "visibleMismatch": 0,
+     "falseAlignedWhileVeiled": 0,
+     "distinctFramesVisible": 2,
+     "observedSources": {
+      "video": 2
+     }
+    },
+    "race": {
+     "probes": 35,
+     "visible": 7,
+     "veiled": 28,
+     "visibleMismatch": 0,
+     "falseAlignedWhileVeiled": 0,
+     "distinctFramesVisible": 3,
+     "observedSources": {
+      "VideoFrame": 2,
+      "canvas": 3,
+      "video": 2
+     }
+    },
+    "pts": {
+     "probes": 30,
+     "visible": 30,
+     "veiled": 0,
+     "visibleMismatch": 0,
+     "falseAlignedWhileVeiled": 0,
+     "distinctFramesVisible": 29,
+     "observedSources": {
+      "VideoFrame": 29,
+      "video": 1
+     }
+    },
+    "native": {
+     "probes": 5,
+     "visible": 5,
+     "veiled": 0,
+     "visibleMismatch": 0,
+     "falseAlignedWhileVeiled": 0,
+     "distinctFramesVisible": 4,
+     "observedSources": {
+      "HTMLVideoElement": 4,
+      "video": 1
+     }
+    },
+    "clock": {
+     "probes": 5,
+     "visible": 5,
+     "veiled": 0,
+     "visibleMismatch": 0,
+     "falseAlignedWhileVeiled": 0,
+     "distinctFramesVisible": 4,
+     "observedSources": {
+      "HTMLVideoElement": 4,
+      "video": 1
+     }
+    }
+   }
+  }
+ },
+ "total": {
+  "probes": 215,
+  "visible": 108,
+  "veiled": 107,
+  "visibleMismatch": 0,
+  "falseAlignedWhileVeiled": 0
+ },
+ "foreground": {
+  "completed": true,
+  "geometries": 7,
+  "samples": 8,
+  "rays": 7411,
+  "meshRight": 7411,
+  "filmRight": 7411,
+  "errors": []
+ },
+ "rim": {
+  "total": 36,
+  "strictlyBest": 36,
+  "minGap": 37.35094
+ },
+ "scope": "Static geometry comparison, timestamp table reconstruction, 96 by 96 nearest reference luminance in seek tests. Counts are sampled callbacks, including repetitions, not unique source frames. Chromium offline interception and Firefox local file on Linux. No claim for physical Seewo hardware."
+}

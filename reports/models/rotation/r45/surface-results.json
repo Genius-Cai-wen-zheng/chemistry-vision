@@ -1,0 +1,5728 @@
+{
+ "summary": {
+  "checked": 438,
+  "distinctBuffers": 2,
+  "trianglesInstanced": 20266536,
+  "maxTranslationSpread": 1.7763568394002505e-15
+ },
+ "templates": {
+  "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6": {
+   "kind": "sphere",
+   "triangles": 2728,
+   "vertices": 1485,
+   "weldedVertices": 1366,
+   "edges": 4092,
+   "euler": 2,
+   "minOrientation": 0.0013672697599944035
+  },
+  "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272": {
+   "kind": "rod",
+   "triangles": 96,
+   "vertices": 148,
+   "weldedVertices": 50,
+   "edges": 144,
+   "euler": 2,
+   "minOrientation": 0.1294095148410097
+  }
+ },
+ "sourceFiles": {
+  "src/render3d.js": "84a0ff2a900e018f1d88aba597430dcfaa41bf3b869a17e57ea1dc0e5af198ad",
+  "src/raycast.js": "eeee4db4dc32cfd9d071b2880e1a6ca007c8dfa89036b2e1dc8ab2e383b7842f"
+ },
+ "records": [
+  {
+   "id": "lab/mol/2butanolR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 14
+   },
+   "trianglesInstanced": 42264,
+   "maxTranslationSpread": 2.7755575615628914e-16
+  },
+  {
+   "id": "lab/mol/2butanolS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 14
+   },
+   "trianglesInstanced": 42264,
+   "maxTranslationSpread": 2.7755575615628914e-16
+  },
+  {
+   "id": "lab/mol/2chloropropane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 10
+   },
+   "trianglesInstanced": 30968,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/AsH3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/BF3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/BHET",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 32,
+    "rod": 94
+   },
+   "trianglesInstanced": 96320,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/Br2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/C2H2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 5
+   },
+   "trianglesInstanced": 11392,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/C2H4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 6
+   },
+   "trianglesInstanced": 16944,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/C2H4Br2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 7
+   },
+   "trianglesInstanced": 22496,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/C2H5Br",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 7
+   },
+   "trianglesInstanced": 22496,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/C2H5Cl",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 7
+   },
+   "trianglesInstanced": 22496,
+   "maxTranslationSpread": 8.326672684688674e-17
+  },
+  {
+   "id": "lab/mol/C2H6",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 7
+   },
+   "trianglesInstanced": 22496,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/C3H6",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 9
+   },
+   "trianglesInstanced": 25416,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/C3H8",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 10
+   },
+   "trianglesInstanced": 30968,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/C60",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 60,
+    "rod": 90
+   },
+   "trianglesInstanced": 172320,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/C6H12",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 18
+   },
+   "trianglesInstanced": 50832,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/C6H5OH",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 73
+   },
+   "trianglesInstanced": 42472,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 72
+   },
+   "trianglesInstanced": 39648,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/CBr4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/CCl3H",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/CCl4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/CF4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/CH2Cl2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 5.551115123125783e-17
+  },
+  {
+   "id": "lab/mol/CH3CH2OH",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 8
+   },
+   "trianglesInstanced": 25320,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/CH3CHO",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 7,
+    "rod": 7
+   },
+   "trianglesInstanced": 19768,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/CH3COCH3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 10
+   },
+   "trianglesInstanced": 28240,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/CH3COCl",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 7,
+    "rod": 7
+   },
+   "trianglesInstanced": 19768,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/CH3COOCH2CH3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 14
+   },
+   "trianglesInstanced": 39536,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/CH3COOH",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 8
+   },
+   "trianglesInstanced": 22592,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/CH3Cl",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/CH3I",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/CH3NH2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 7,
+    "rod": 6
+   },
+   "trianglesInstanced": 19672,
+   "maxTranslationSpread": 1.3877787807814457e-17
+  },
+  {
+   "id": "lab/mol/CH3OCH3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 8
+   },
+   "trianglesInstanced": 25320,
+   "maxTranslationSpread": 5.551115123125783e-17
+  },
+  {
+   "id": "lab/mol/CH3OH",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 5
+   },
+   "trianglesInstanced": 16848,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/CH4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/CO",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 3
+   },
+   "trianglesInstanced": 5744,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/CO2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 4
+   },
+   "trianglesInstanced": 8568,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/COCl2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 4
+   },
+   "trianglesInstanced": 11296,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/CS2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 4
+   },
+   "trianglesInstanced": 8568,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/Cl2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/ClO",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/ClO2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 2
+   },
+   "trianglesInstanced": 8376,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/DEC",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 18
+   },
+   "trianglesInstanced": 50832,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/DMC",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/EMC",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 15
+   },
+   "trianglesInstanced": 42360,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/F2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/GeH4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/H2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/H2CO3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 6
+   },
+   "trianglesInstanced": 16944,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/H2O",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 2
+   },
+   "trianglesInstanced": 8376,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/H2O2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/H2S",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 2
+   },
+   "trianglesInstanced": 8376,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/H2SO4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 7,
+    "rod": 6
+   },
+   "trianglesInstanced": 19672,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/H2Se",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 2
+   },
+   "trianglesInstanced": 8376,
+   "maxTranslationSpread": 5.551115123125783e-17
+  },
+  {
+   "id": "lab/mol/H2Te",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 2
+   },
+   "trianglesInstanced": 8376,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/H3PO4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 7
+   },
+   "trianglesInstanced": 22496,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/HBr",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/HCHO",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 4
+   },
+   "trianglesInstanced": 11296,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/HCN",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 4
+   },
+   "trianglesInstanced": 8568,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/HCOOH",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 5
+   },
+   "trianglesInstanced": 14120,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/HCl",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/HClO",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 2
+   },
+   "trianglesInstanced": 8376,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/HF",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/HI",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/HNO2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 4
+   },
+   "trianglesInstanced": 11296,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/HNO3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/HgCl2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 2
+   },
+   "trianglesInstanced": 8376,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/I2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/N2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 3
+   },
+   "trianglesInstanced": 5744,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/N2O4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 5
+   },
+   "trianglesInstanced": 16848,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/NF3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/NH3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/NO",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 1
+   },
+   "trianglesInstanced": 5552,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/NO2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 2
+   },
+   "trianglesInstanced": 8376,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/NOCl",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 3
+   },
+   "trianglesInstanced": 8472,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/O2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 2,
+    "rod": 2
+   },
+   "trianglesInstanced": 5648,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/O3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 2
+   },
+   "trianglesInstanced": 8376,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/P4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 6
+   },
+   "trianglesInstanced": 11488,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/PCl3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/PCl5",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 5
+   },
+   "trianglesInstanced": 16848,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/PH3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/S8",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 8
+   },
+   "trianglesInstanced": 22592,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/SF6",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 7,
+    "rod": 6
+   },
+   "trianglesInstanced": 19672,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/SO2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 3,
+    "rod": 2
+   },
+   "trianglesInstanced": 8376,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/SO3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/SbH3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/SiH4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/SnH4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/TNT",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 81
+   },
+   "trianglesInstanced": 65064,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/acetamide",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 9
+   },
+   "trianglesInstanced": 25416,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/aceticAnhydride",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 14
+   },
+   "trianglesInstanced": 36808,
+   "maxTranslationSpread": 2.168404344971009e-19
+  },
+  {
+   "id": "lab/mol/acetoneCyanohydrin",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 14
+   },
+   "trianglesInstanced": 36808,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/acrolein",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 9
+   },
+   "trianglesInstanced": 22688,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/acrylatebutyl",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 22
+   },
+   "trianglesInstanced": 59400,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/acrylic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 10
+   },
+   "trianglesInstanced": 25512,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/acrylonitrile",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 7,
+    "rod": 9
+   },
+   "trianglesInstanced": 19960,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/adenine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 20
+   },
+   "trianglesInstanced": 42840,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/adipic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 21
+   },
+   "trianglesInstanced": 56576,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/alagly",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 21
+   },
+   "trianglesInstanced": 56576,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/alanineDipep",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 23,
+    "rod": 24
+   },
+   "trianglesInstanced": 65048,
+   "maxTranslationSpread": 3.3306690738754696e-16
+  },
+  {
+   "id": "lab/mol/alanineR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 13
+   },
+   "trianglesInstanced": 36712,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/alanineS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 13
+   },
+   "trianglesInstanced": 36712,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/aldolR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 14
+   },
+   "trianglesInstanced": 39536,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/aldolS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 14
+   },
+   "trianglesInstanced": 39536,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/allylChloride",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 9
+   },
+   "trianglesInstanced": 25416,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 11
+   },
+   "trianglesInstanced": 31064,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 11
+   },
+   "trianglesInstanced": 31064,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/alphaHydroxyIsobutyric",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 15
+   },
+   "trianglesInstanced": 42360,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/alphamaltose",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 45,
+    "rod": 46
+   },
+   "trianglesInstanced": 127176,
+   "maxTranslationSpread": 3.3306690738754696e-16
+  },
+  {
+   "id": "lab/mol/aminobutyricS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 16
+   },
+   "trianglesInstanced": 45184,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/aminocaproic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 22
+   },
+   "trianglesInstanced": 62128,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/aniline",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 74
+   },
+   "trianglesInstanced": 45296,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/anisole",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 76
+   },
+   "trianglesInstanced": 50944,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/anthracene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 33
+   },
+   "trianglesInstanced": 68640,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/artemether",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 47,
+    "rod": 50
+   },
+   "trianglesInstanced": 133016,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/artemisinin",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 42,
+    "rod": 46
+   },
+   "trianglesInstanced": 118992,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/aspirin",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 83
+   },
+   "trianglesInstanced": 65256,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/benzalchloride",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 75
+   },
+   "trianglesInstanced": 48120,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/benzaldehyde",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 75
+   },
+   "trianglesInstanced": 45392,
+   "maxTranslationSpread": 2.7755575615628914e-17
+  },
+  {
+   "id": "lab/mol/benzenesulfonic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 76
+   },
+   "trianglesInstanced": 50944,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/benzoapyrene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 32,
+    "rod": 46
+   },
+   "trianglesInstanced": 91712,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/benzoic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 76
+   },
+   "trianglesInstanced": 48216,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/benzoylAcetaldehyde",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 81
+   },
+   "trianglesInstanced": 59608,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/benzoylAcetic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 82
+   },
+   "trianglesInstanced": 62432,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/benzylacetate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 82
+   },
+   "trianglesInstanced": 65160,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/benzylalcohol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 76
+   },
+   "trianglesInstanced": 50944,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/benzylbenzoate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 28,
+    "rod": 150
+   },
+   "trianglesInstanced": 90784,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/benzylchloride",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 75
+   },
+   "trianglesInstanced": 48120,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/biphenyl",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 143
+   },
+   "trianglesInstanced": 73744,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/bisDemethoxycurcumin",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 39,
+    "rod": 164
+   },
+   "trianglesInstanced": 122136,
+   "maxTranslationSpread": 1.7763568394002505e-15
+  },
+  {
+   "id": "lab/mol/bisphenolA",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 33,
+    "rod": 154
+   },
+   "trianglesInstanced": 104808,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/bromoBenzene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 72
+   },
+   "trianglesInstanced": 39648,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/but1anol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 14
+   },
+   "trianglesInstanced": 42264,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/but1ene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/but1yne",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 11
+   },
+   "trianglesInstanced": 28336,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/but2yne",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 11
+   },
+   "trianglesInstanced": 28336,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/butadiene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 11
+   },
+   "trianglesInstanced": 28336,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/butanal",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 13
+   },
+   "trianglesInstanced": 36712,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/butanenitrile",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 13
+   },
+   "trianglesInstanced": 33984,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/butanone",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 13
+   },
+   "trianglesInstanced": 36712,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/buteneDiolE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 14
+   },
+   "trianglesInstanced": 39536,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/buteneDiolZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 14
+   },
+   "trianglesInstanced": 39536,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/butenediClE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/butenediClZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/butenoicE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 13
+   },
+   "trianglesInstanced": 33984,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/butenoicZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 13
+   },
+   "trianglesInstanced": 33984,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/butylbenzene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 84
+   },
+   "trianglesInstanced": 73536,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/butylchloroacetate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 20
+   },
+   "trianglesInstanced": 56480,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/butylcyanoacetate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 23
+   },
+   "trianglesInstanced": 59496,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/butylcyanoacrylate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 25
+   },
+   "trianglesInstanced": 62416,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 17
+   },
+   "trianglesInstanced": 45280,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 17
+   },
+   "trianglesInstanced": 45280,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/butyric",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 14
+   },
+   "trianglesInstanced": 39536,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/caffeine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 29
+   },
+   "trianglesInstanced": 68256,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/chloroBenzene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 72
+   },
+   "trianglesInstanced": 39648,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/chloroDiene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 11
+   },
+   "trianglesInstanced": 28336,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/chloroacetic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 8
+   },
+   "trianglesInstanced": 22592,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/chloroethene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 6
+   },
+   "trianglesInstanced": 16944,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/chlorogenic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 43,
+    "rod": 107
+   },
+   "trianglesInstanced": 127576,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/chloropropane1",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 10
+   },
+   "trianglesInstanced": 30968,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/chloropropanoic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 11
+   },
+   "trianglesInstanced": 31064,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/cinnamicE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 81
+   },
+   "trianglesInstanced": 59608,
+   "maxTranslationSpread": 5.551115123125783e-17
+  },
+  {
+   "id": "lab/mol/cis2butene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/citric",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 23
+   },
+   "trianglesInstanced": 59496,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/coumarin",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 23
+   },
+   "trianglesInstanced": 48584,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/crotonaldehydeE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 12
+   },
+   "trianglesInstanced": 31160,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/crotonaldehydeZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 12
+   },
+   "trianglesInstanced": 31160,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/crown12",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 28,
+    "rod": 28
+   },
+   "trianglesInstanced": 79072,
+   "maxTranslationSpread": 2.7755575615628914e-17
+  },
+  {
+   "id": "lab/mol/crown15",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 35,
+    "rod": 35
+   },
+   "trianglesInstanced": 98840,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/crown18",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 42,
+    "rod": 42
+   },
+   "trianglesInstanced": 118608,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/cyclobutane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/cyclohexanone",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 18
+   },
+   "trianglesInstanced": 48104,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/cyclohexene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 17
+   },
+   "trianglesInstanced": 45280,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/cyclopentadiene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 13
+   },
+   "trianglesInstanced": 31256,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/cyclopentane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 15
+   },
+   "trianglesInstanced": 42360,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/cyclopropane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 9
+   },
+   "trianglesInstanced": 25416,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/cysteine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 14
+   },
+   "trianglesInstanced": 39536,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/cytosine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 16
+   },
+   "trianglesInstanced": 37000,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/deoxyribose",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 19
+   },
+   "trianglesInstanced": 53656,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/dibromoetheneE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 6
+   },
+   "trianglesInstanced": 16944,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/dibromoetheneZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 6
+   },
+   "trianglesInstanced": 16944,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/dibromopropaneR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 10
+   },
+   "trianglesInstanced": 30968,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/dibromopropaneS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 10
+   },
+   "trianglesInstanced": 30968,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/dibutylphthalate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 42,
+    "rod": 104
+   },
+   "trianglesInstanced": 124560,
+   "maxTranslationSpread": 2.7755575615628914e-16
+  },
+  {
+   "id": "lab/mol/dichloro11",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 7
+   },
+   "trianglesInstanced": 22496,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/dichloroethane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 7
+   },
+   "trianglesInstanced": 22496,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/dichloroethene11",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 6
+   },
+   "trianglesInstanced": 16944,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/dichloroetheneE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 6
+   },
+   "trianglesInstanced": 16944,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/dichloroetheneZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 6
+   },
+   "trianglesInstanced": 16944,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/dichloropropaneR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 10
+   },
+   "trianglesInstanced": 30968,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/dichloropropaneS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 10
+   },
+   "trianglesInstanced": 30968,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/diethyleneGlycol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 16
+   },
+   "trianglesInstanced": 47912,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/dimethylTerephthalate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 86
+   },
+   "trianglesInstanced": 73728,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/dimethylbutane22",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 19
+   },
+   "trianglesInstanced": 56384,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/dimethylbutane23",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 19
+   },
+   "trianglesInstanced": 56384,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/dimethylethylheptaneRR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 35,
+    "rod": 34
+   },
+   "trianglesInstanced": 98744,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/dimethylnaphthalene26",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 30
+   },
+   "trianglesInstanced": 68352,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/dimethylpropanal",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 16
+   },
+   "trianglesInstanced": 45184,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/diphenylbutadiene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 30,
+    "rod": 153
+   },
+   "trianglesInstanced": 96528,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/diphenylmethane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 25,
+    "rod": 146
+   },
+   "trianglesInstanced": 82216,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/divinylBenzeneM",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 82
+   },
+   "trianglesInstanced": 62432,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/divinylBenzeneO",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 82
+   },
+   "trianglesInstanced": 62432,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/divinylBenzeneP",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 82
+   },
+   "trianglesInstanced": 62432,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/elaidic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 54,
+    "rod": 55
+   },
+   "trianglesInstanced": 152592,
+   "maxTranslationSpread": 1.7763568394002505e-15
+  },
+  {
+   "id": "lab/mol/epichlorohydrinR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 10
+   },
+   "trianglesInstanced": 28240,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/epichlorohydrinS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 10
+   },
+   "trianglesInstanced": 28240,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/ether",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 14
+   },
+   "trianglesInstanced": 42264,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/ethoxypropane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 17
+   },
+   "trianglesInstanced": 50736,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/ethylamine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 9
+   },
+   "trianglesInstanced": 28144,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/ethylbenzene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 78
+   },
+   "trianglesInstanced": 56592,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/ethylbenzoate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 82
+   },
+   "trianglesInstanced": 65160,
+   "maxTranslationSpread": 5.551115123125783e-16
+  },
+  {
+   "id": "lab/mol/ethylcyanoacrylate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 19
+   },
+   "trianglesInstanced": 45472,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/ethylcyclohexane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 24
+   },
+   "trianglesInstanced": 67776,
+   "maxTranslationSpread": 2.7755575615628914e-16
+  },
+  {
+   "id": "lab/mol/ethyleneCarbonate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 11
+   },
+   "trianglesInstanced": 28336,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/ethylenechlorohydrin",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 8
+   },
+   "trianglesInstanced": 25320,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/ethylenediamine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 11
+   },
+   "trianglesInstanced": 33792,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/ethyleneoxide",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 7,
+    "rod": 7
+   },
+   "trianglesInstanced": 19768,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/ethylformate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 11
+   },
+   "trianglesInstanced": 31064,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/ethylhexene32E",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 24
+   },
+   "trianglesInstanced": 67776,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/ethylhexene32Z",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 24
+   },
+   "trianglesInstanced": 67776,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/ethylpropionate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 17
+   },
+   "trianglesInstanced": 48008,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/eugenol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 85
+   },
+   "trianglesInstanced": 73632,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/formamide",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 6
+   },
+   "trianglesInstanced": 16944,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/fructoseB",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 24
+   },
+   "trianglesInstanced": 67776,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/fructoseLin",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 24
+   },
+   "trianglesInstanced": 67776,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/fumaric",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 14
+   },
+   "trianglesInstanced": 34080,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/furandioic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 19
+   },
+   "trianglesInstanced": 42744,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/gallic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 79
+   },
+   "trianglesInstanced": 56688,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/glucoseA",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 24
+   },
+   "trianglesInstanced": 67776,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/glucoseB",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 24
+   },
+   "trianglesInstanced": 67776,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/glucoseLin",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 24
+   },
+   "trianglesInstanced": 67776,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/glutamic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 20
+   },
+   "trianglesInstanced": 53752,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/glutathione",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 37,
+    "rod": 40
+   },
+   "trianglesInstanced": 104776,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/glyala",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 21
+   },
+   "trianglesInstanced": 56576,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/glyceraldehydeR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/glyceraldehydeS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/glycerol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 13
+   },
+   "trianglesInstanced": 39440,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/glycine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 10
+   },
+   "trianglesInstanced": 28240,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/glycol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 9
+   },
+   "trianglesInstanced": 28144,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/glyoxal",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 7
+   },
+   "trianglesInstanced": 17040,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/guanine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 21
+   },
+   "trianglesInstanced": 45664,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/halogenR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/halogenS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/halothaneR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 7
+   },
+   "trianglesInstanced": 22496,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/halothaneS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 7
+   },
+   "trianglesInstanced": 22496,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/heptane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 23,
+    "rod": 22
+   },
+   "trianglesInstanced": 64856,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/heptanone2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 22
+   },
+   "trianglesInstanced": 62128,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/heptene1",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 21
+   },
+   "trianglesInstanced": 59304,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/heptyne1",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 20
+   },
+   "trianglesInstanced": 53752,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/hexadecane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 50,
+    "rod": 49
+   },
+   "trianglesInstanced": 141104,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/hexadieneEE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 17
+   },
+   "trianglesInstanced": 45280,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/hexadieneEZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 17
+   },
+   "trianglesInstanced": 45280,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/hexadieneZZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 17
+   },
+   "trianglesInstanced": 45280,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/hexamethylene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 23
+   },
+   "trianglesInstanced": 67680,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/hexane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 19
+   },
+   "trianglesInstanced": 56384,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/hexene1",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 18
+   },
+   "trianglesInstanced": 50832,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/hexene2E",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 18
+   },
+   "trianglesInstanced": 50832,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/hexene2Z",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 18
+   },
+   "trianglesInstanced": 50832,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/hexene3E",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 18
+   },
+   "trianglesInstanced": 50832,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/hexene3Z",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 18
+   },
+   "trianglesInstanced": 50832,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/hexyne1",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 17
+   },
+   "trianglesInstanced": 45280,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 83
+   },
+   "trianglesInstanced": 67984,
+   "maxTranslationSpread": 5.551115123125783e-17
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 83
+   },
+   "trianglesInstanced": 67984,
+   "maxTranslationSpread": 5.551115123125783e-17
+  },
+  {
+   "id": "lab/mol/iButane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 13
+   },
+   "trianglesInstanced": 39440,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/iPentane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 16
+   },
+   "trianglesInstanced": 47912,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/ile",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 22
+   },
+   "trianglesInstanced": 62128,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/imethylpropene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/iprMethoxy",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 14
+   },
+   "trianglesInstanced": 42264,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/isoButanol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 14
+   },
+   "trianglesInstanced": 42264,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/isoButylbenzene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 84
+   },
+   "trianglesInstanced": 73536,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/isobutylcyanoacrylate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 25
+   },
+   "trianglesInstanced": 62416,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/isobutyraldehyde",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 13
+   },
+   "trianglesInstanced": 36712,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/isobutyric",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 14
+   },
+   "trianglesInstanced": 39536,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/isooctane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 26,
+    "rod": 25
+   },
+   "trianglesInstanced": 73328,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/isoprene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 14
+   },
+   "trianglesInstanced": 36808,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/jasmineE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 33,
+    "rod": 95
+   },
+   "trianglesInstanced": 99144,
+   "maxTranslationSpread": 3.3306690738754696e-16
+  },
+  {
+   "id": "lab/mol/jasmineZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 33,
+    "rod": 95
+   },
+   "trianglesInstanced": 99144,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/lacticR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/lacticS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/lactonitrileR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 11
+   },
+   "trianglesInstanced": 28336,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/lactonitrileS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 11
+   },
+   "trianglesInstanced": 28336,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/leucine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 22
+   },
+   "trianglesInstanced": 62128,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/linoleic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 52,
+    "rod": 54
+   },
+   "trianglesInstanced": 147040,
+   "maxTranslationSpread": 1.7763568394002505e-15
+  },
+  {
+   "id": "lab/mol/lysine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 24
+   },
+   "trianglesInstanced": 67776,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/mCresol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 76
+   },
+   "trianglesInstanced": 50944,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/mHydroxybenzoate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 80
+   },
+   "trianglesInstanced": 59512,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/mHydroxybenzoic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 77
+   },
+   "trianglesInstanced": 51040,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/mHydroxymethylbenzoate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 83
+   },
+   "trianglesInstanced": 67984,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/mMethylphthalate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 83
+   },
+   "trianglesInstanced": 65256,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/mNitroPhenol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 75
+   },
+   "trianglesInstanced": 48120,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/mXylene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 78
+   },
+   "trianglesInstanced": 56592,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/maleic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 14
+   },
+   "trianglesInstanced": 34080,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/malicS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 16
+   },
+   "trianglesInstanced": 42456,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/mesalazine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 79
+   },
+   "trianglesInstanced": 56688,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/mesoDibromobutane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 13
+   },
+   "trianglesInstanced": 39440,
+   "maxTranslationSpread": 2.7755575615628914e-17
+  },
+  {
+   "id": "lab/mol/methionine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 20
+   },
+   "trianglesInstanced": 56480,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methoxyethane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 11
+   },
+   "trianglesInstanced": 33792,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/methoxyethanol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 12
+   },
+   "trianglesInstanced": 36616,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/methoxyethylcyanoacrylate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 23
+   },
+   "trianglesInstanced": 56768,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/methylAcetate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 11
+   },
+   "trianglesInstanced": 31064,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/methylButanolR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 17
+   },
+   "trianglesInstanced": 50736,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylButanolS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 17
+   },
+   "trianglesInstanced": 50736,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylSalicylate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 80
+   },
+   "trianglesInstanced": 59512,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylbenzoate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 79
+   },
+   "trianglesInstanced": 56688,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylbutanal2R",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 16
+   },
+   "trianglesInstanced": 45184,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylbutanal2S",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 16
+   },
+   "trianglesInstanced": 45184,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylbutanal3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 16
+   },
+   "trianglesInstanced": 45184,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylbutanone3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 16
+   },
+   "trianglesInstanced": 45184,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/methylbutene22",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 15
+   },
+   "trianglesInstanced": 42360,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/methylbutyne31",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 14
+   },
+   "trianglesInstanced": 36808,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/methylcyanoacrylate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 16
+   },
+   "trianglesInstanced": 37000,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylcyclohexane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 21
+   },
+   "trianglesInstanced": 59304,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/methylformate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 8
+   },
+   "trianglesInstanced": 22592,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/methylmethacrylate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 16
+   },
+   "trianglesInstanced": 42456,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylmethacrylic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 13
+   },
+   "trianglesInstanced": 33984,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/methylpentane3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 19
+   },
+   "trianglesInstanced": 56384,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/methylpentanoic4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 20
+   },
+   "trianglesInstanced": 56480,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylpentene42E",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 18
+   },
+   "trianglesInstanced": 50832,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylpentene42Z",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 18
+   },
+   "trianglesInstanced": 50832,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/methylpropanoate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 14
+   },
+   "trianglesInstanced": 39536,
+   "maxTranslationSpread": 6.938893903907228e-18
+  },
+  {
+   "id": "lab/mol/nButane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 13
+   },
+   "trianglesInstanced": 39440,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/nPentane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 16
+   },
+   "trianglesInstanced": 47912,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/naphthalene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 24
+   },
+   "trianglesInstanced": 51408,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/naphthol1",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 25
+   },
+   "trianglesInstanced": 54232,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/neoPentane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 16
+   },
+   "trianglesInstanced": 47912,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/nitrobenzene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 74
+   },
+   "trianglesInstanced": 45296,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 81
+   },
+   "trianglesInstanced": 59608,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 81
+   },
+   "trianglesInstanced": 59608,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/oCoumaricE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 82
+   },
+   "trianglesInstanced": 62432,
+   "maxTranslationSpread": 5.551115123125783e-17
+  },
+  {
+   "id": "lab/mol/oCoumaricZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 82
+   },
+   "trianglesInstanced": 62432,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/oCresol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 76
+   },
+   "trianglesInstanced": 50944,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/oHydroxybenzaldehyde",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 76
+   },
+   "trianglesInstanced": 48216,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/oNitroPhenol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 75
+   },
+   "trianglesInstanced": 48120,
+   "maxTranslationSpread": 5.551115123125783e-17
+  },
+  {
+   "id": "lab/mol/oNitrotoluene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 77
+   },
+   "trianglesInstanced": 53768,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/oXylene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 78
+   },
+   "trianglesInstanced": 56592,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/octane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 26,
+    "rod": 25
+   },
+   "trianglesInstanced": 73328,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/octene1",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 24
+   },
+   "trianglesInstanced": 67776,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/octylcyanoacrylate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 34,
+    "rod": 37
+   },
+   "trianglesInstanced": 96304,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/oleic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 54,
+    "rod": 55
+   },
+   "trianglesInstanced": 152592,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/oxalic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 9
+   },
+   "trianglesInstanced": 22688,
+   "maxTranslationSpread": 1.3552527156068805e-20
+  },
+  {
+   "id": "lab/mol/pBenzenediamine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 76
+   },
+   "trianglesInstanced": 50944,
+   "maxTranslationSpread": 5.421010862427522e-20
+  },
+  {
+   "id": "lab/mol/pCresol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 76
+   },
+   "trianglesInstanced": 50944,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/pHydroxybenzaldehyde",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 76
+   },
+   "trianglesInstanced": 48216,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/pNitroPhenol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 75
+   },
+   "trianglesInstanced": 48120,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/pNitrotoluene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 77
+   },
+   "trianglesInstanced": 53768,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/pXylene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 78
+   },
+   "trianglesInstanced": 56592,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/palmitic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 50,
+    "rod": 50
+   },
+   "trianglesInstanced": 141200,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/pent1ene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 15
+   },
+   "trianglesInstanced": 42360,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/pent1yne",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 14
+   },
+   "trianglesInstanced": 36808,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/pentadecylcatechol4",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 59,
+    "rod": 119
+   },
+   "trianglesInstanced": 172376,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/pentadieneE",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 14
+   },
+   "trianglesInstanced": 36808,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/pentadieneZ",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 14
+   },
+   "trianglesInstanced": 36808,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/pentanal",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 16
+   },
+   "trianglesInstanced": 45184,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/pentanoic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 17
+   },
+   "trianglesInstanced": 48008,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/pentanone2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 16
+   },
+   "trianglesInstanced": 45184,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/pentanone3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 16
+   },
+   "trianglesInstanced": 45184,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/phenanthroline",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 31
+   },
+   "trianglesInstanced": 62992,
+   "maxTranslationSpread": 5.551115123125783e-17
+  },
+  {
+   "id": "lab/mol/phenylacetate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 79
+   },
+   "trianglesInstanced": 56688,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/phenylacetic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 79
+   },
+   "trianglesInstanced": 56688,
+   "maxTranslationSpread": 2.7755575615628914e-17
+  },
+  {
+   "id": "lab/mol/phenylalanine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 23,
+    "rod": 84
+   },
+   "trianglesInstanced": 70808,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/pr1Br",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 10
+   },
+   "trianglesInstanced": 30968,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/pr1OH",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 11
+   },
+   "trianglesInstanced": 33792,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/pr2Br",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 10
+   },
+   "trianglesInstanced": 30968,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/pr2OH",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 11
+   },
+   "trianglesInstanced": 33792,
+   "maxTranslationSpread": 1.3552527156068805e-20
+  },
+  {
+   "id": "lab/mol/prMethoxy",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 14
+   },
+   "trianglesInstanced": 42264,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/propanal",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 10,
+    "rod": 10
+   },
+   "trianglesInstanced": 28240,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/propanoic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 11
+   },
+   "trianglesInstanced": 31064,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/propionamide",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/propylacetate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 17
+   },
+   "trianglesInstanced": 48008,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/propylbenzene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 81
+   },
+   "trianglesInstanced": 65064,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 14
+   },
+   "trianglesInstanced": 36808,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 14
+   },
+   "trianglesInstanced": 36808,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/propyne",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 7,
+    "rod": 8
+   },
+   "trianglesInstanced": 19864,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/retinal",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 49,
+    "rod": 55
+   },
+   "trianglesInstanced": 138952,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/retinol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 51,
+    "rod": 56
+   },
+   "trianglesInstanced": 144504,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/ribose",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 20
+   },
+   "trianglesInstanced": 56480,
+   "maxTranslationSpread": 2.7755575615628914e-16
+  },
+  {
+   "id": "lab/mol/salicylic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 77
+   },
+   "trianglesInstanced": 51040,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/secButylbenzeneR",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 84
+   },
+   "trianglesInstanced": 73536,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/secButylbenzeneS",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 84
+   },
+   "trianglesInstanced": 73536,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/sesamol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 77
+   },
+   "trianglesInstanced": 51040,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/stearic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 56,
+    "rod": 56
+   },
+   "trianglesInstanced": 158144,
+   "maxTranslationSpread": 1.7763568394002505e-15
+  },
+  {
+   "id": "lab/mol/styrene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 77
+   },
+   "trianglesInstanced": 51040,
+   "maxTranslationSpread": 2.7755575615628914e-16
+  },
+  {
+   "id": "lab/mol/succinic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 15
+   },
+   "trianglesInstanced": 39632,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/sucrose",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 45,
+    "rod": 46
+   },
+   "trianglesInstanced": 127176,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/tartaric",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 16,
+    "rod": 17
+   },
+   "trianglesInstanced": 45280,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/tegdA",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 36,
+    "rod": 39
+   },
+   "trianglesInstanced": 101952,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/terephthalic",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 80
+   },
+   "trianglesInstanced": 56784,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/tertAmylAlcohol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 17
+   },
+   "trianglesInstanced": 50736,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/tertButylbenzene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 84
+   },
+   "trianglesInstanced": 73536,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/tertbutanol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 14
+   },
+   "trianglesInstanced": 42264,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/tetrabromoethane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 7
+   },
+   "trianglesInstanced": 22496,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/tetrafluoroethylene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 6,
+    "rod": 6
+   },
+   "trianglesInstanced": 16944,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/tetramethylbutane2233",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 26,
+    "rod": 25
+   },
+   "trianglesInstanced": 73328,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/tetramethylpentane2233",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 29,
+    "rod": 28
+   },
+   "trianglesInstanced": 81800,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/tetramethylpentane2244",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 29,
+    "rod": 28
+   },
+   "trianglesInstanced": 81800,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/thr",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 17,
+    "rod": 17
+   },
+   "trianglesInstanced": 48008,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/thymine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 18
+   },
+   "trianglesInstanced": 42648,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/thymol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 25,
+    "rod": 85
+   },
+   "trianglesInstanced": 76360,
+   "maxTranslationSpread": 1.3877787807814457e-17
+  },
+  {
+   "id": "lab/mol/toluene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 75
+   },
+   "trianglesInstanced": 48120,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/trans2butene",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 12
+   },
+   "trianglesInstanced": 33888,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/mol/tribromoPhenol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 13,
+    "rod": 73
+   },
+   "trianglesInstanced": 42472,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/trichloropropane",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 11,
+    "rod": 10
+   },
+   "trianglesInstanced": 30968,
+   "maxTranslationSpread": 1.1102230246251565e-16
+  },
+  {
+   "id": "lab/mol/triethyleneglycol",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 24,
+    "rod": 23
+   },
+   "trianglesInstanced": 67680,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/mol/trimethylbutane223",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 23,
+    "rod": 22
+   },
+   "trianglesInstanced": 64856,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/trimethylpentane223R",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 26,
+    "rod": 25
+   },
+   "trianglesInstanced": 73328,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/trimethylpentane223S",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 26,
+    "rod": 25
+   },
+   "trianglesInstanced": 73328,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/trp",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 27,
+    "rod": 33
+   },
+   "trianglesInstanced": 76824,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/uracil",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 15
+   },
+   "trianglesInstanced": 34176,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/mol/urea",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 8,
+    "rod": 8
+   },
+   "trianglesInstanced": 22592,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/valine",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 19,
+    "rod": 19
+   },
+   "trianglesInstanced": 53656,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/vinylAcetate",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 12,
+    "rod": 13
+   },
+   "trianglesInstanced": 33984,
+   "maxTranslationSpread": 3.3306690738754696e-16
+  },
+  {
+   "id": "lab/mol/vinylOH",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 7,
+    "rod": 7
+   },
+   "trianglesInstanced": 19768,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/mol/vitaminc",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 20,
+    "rod": 22
+   },
+   "trianglesInstanced": 56672,
+   "maxTranslationSpread": 4.440892098500626e-16
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 15,
+    "rod": 18
+   },
+   "trianglesInstanced": 42648,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/C",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 28
+   },
+   "trianglesInstanced": 51792,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 42,
+    "rod": 68
+   },
+   "trianglesInstanced": 121104,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/CO3-ion",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 22,
+    "rod": 44
+   },
+   "trianglesInstanced": 64240,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/ClO3-ion",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/ClO4-ion",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 20
+   },
+   "trianglesInstanced": 26472,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/Cu",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 14,
+    "rod": 48
+   },
+   "trianglesInstanced": 42800,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/Fe",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 20
+   },
+   "trianglesInstanced": 26472,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/I2-crystal",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 28,
+    "rod": 26
+   },
+   "trianglesInstanced": 78880,
+   "maxTranslationSpread": 2.220446049250313e-16
+  },
+  {
+   "id": "lab/solid/Mg",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 9,
+    "rod": 28
+   },
+   "trianglesInstanced": 27240,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/MgO",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 27,
+    "rod": 66
+   },
+   "trianglesInstanced": 79992,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/NO3-ion",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 27,
+    "rod": 66
+   },
+   "trianglesInstanced": 79992,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/PO4-ion",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/SO3-ion",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 4,
+    "rod": 3
+   },
+   "trianglesInstanced": 11200,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/SO4-ion",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 5,
+    "rod": 4
+   },
+   "trianglesInstanced": 14024,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/Si",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 28
+   },
+   "trianglesInstanced": 51792,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/SiC",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 28
+   },
+   "trianglesInstanced": 51792,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/blackP",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 96,
+    "rod": 118
+   },
+   "trianglesInstanced": 273216,
+   "maxTranslationSpread": 8.881784197001252e-16
+  },
+  {
+   "id": "lab/solid/graphite",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 59,
+    "rod": 72
+   },
+   "trianglesInstanced": 167864,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/ice-Ih",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 18,
+    "rod": 36
+   },
+   "trianglesInstanced": 52560,
+   "maxTranslationSpread": 0.0
+  },
+  {
+   "id": "lab/solid/quartz",
+   "geometryIds": [
+    "5e31759859866edc97adcdb0b1383f779c2826f745840893e7eb0d8354a2c272",
+    "b764f07d87e28246171cf59815b0ab9ac106fc19cb48953ee9755938db0feaa6"
+   ],
+   "instances": {
+    "sphere": 21,
+    "rod": 20
+   },
+   "trianglesInstanced": 59208,
+   "maxTranslationSpread": 0.0
+  }
+ ]
+}

@@ -1,0 +1,733 @@
+{
+ "snapshot": {
+  "version": "1.0.0",
+  "build": "d628440b6f6aef3d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "browser": "156.0.8078.79",
+ "resources": 7,
+ "steps": 21,
+ "requested": 21,
+ "injections": 0,
+ "checks": [
+  {
+   "id": "lab/mol/H2O/NH3",
+   "sha256": "023223a1732d4f43f16411021feea838afe1d2ca6a57e8290aadb83c126ad284",
+   "bytes": 4247931,
+   "length": 0,
+   "confirmed": 0,
+   "errors": 0,
+   "elapsedMs": 2221,
+   "events": [
+    [
+     "load",
+     null,
+     1190
+    ]
+   ],
+   "images": {
+    "B4-P44": "d9feada4a7b776799c98c19d88b3e812607f9ab614b6cc3ea88d4a3e8244b676",
+    "B4-P51": "5f1abcc5cf866d3a636de113e6f53064730ccc8f35591b8820a303f73fc3c8ff",
+    "B4-P53": "82689b740882c8aa2edec812a38761d6a5479421283944e9b55b6baff315c374",
+    "B4-P54": "0579f785b35f2c2ad8c07b3b28f89eb9b64fe941935341a07b57a8f7af5c5f33",
+    "B4-P57": "0dd577c747c426dc2430264167cce4938a032eb649144b43e543f61923a17623"
+   },
+   "buttons": {
+    "B4-P57": [
+     0
+    ],
+    "B4-P51": [
+     0
+    ]
+   },
+   "gaps": {},
+   "opened": {
+    "direct/page:3:57": {
+     "step": 0,
+     "ref": "B4-P57",
+     "pdf": 63,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 57 页　·　PDF 第 63 页"
+    },
+    "direct/page:3:51": {
+     "step": 0,
+     "ref": "B4-P51",
+     "pdf": 57,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 51 页　·　PDF 第 57 页"
+    },
+    "guide/source:B4-P44": {
+     "step": 0,
+     "ref": "B4-P44",
+     "pdf": 50,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 44 页　·　PDF 第 50 页"
+    },
+    "guide/source:B4-P51": {
+     "step": 0,
+     "ref": "B4-P51",
+     "pdf": 57,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 51 页　·　PDF 第 57 页"
+    },
+    "guide/source:B4-P53": {
+     "step": 0,
+     "ref": "B4-P53",
+     "pdf": 59,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 53 页　·　PDF 第 59 页"
+    },
+    "guide/source:B4-P54": {
+     "step": 0,
+     "ref": "B4-P54",
+     "pdf": 60,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 54 页　·　PDF 第 60 页"
+    },
+    "guide/source:B4-P57": {
+     "step": 0,
+     "ref": "B4-P57",
+     "pdf": 63,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 57 页　·　PDF 第 63 页"
+    }
+   }
+  },
+  {
+   "id": "demos/cell",
+   "sha256": "2e70ddddb3c7bb9f6f64604ee48d6add9f51ae94d7c8ade5688f202e0c8351e6",
+   "bytes": 3702761,
+   "length": 5,
+   "confirmed": 5,
+   "errors": 0,
+   "elapsedMs": 1193,
+   "events": [
+    [
+     "step",
+     5,
+     687
+    ],
+    [
+     "load",
+     null,
+     692
+    ],
+    [
+     "step",
+     1,
+     1055
+    ],
+    [
+     "step",
+     2,
+     1107
+    ],
+    [
+     "step",
+     3,
+     1131
+    ],
+    [
+     "step",
+     4,
+     1158
+    ]
+   ],
+   "images": {
+    "B3-P14": "43e03ada8b035e9f4b76b26e7c8571d93ac88e2887a7125bff5dfdffac9d1042",
+    "B3-P24": "e52aa4037ca161adae18fd936e9c5df65c347fa422be0022501d631699b12672",
+    "B3-P25": "a959cd232604470a1dfe39adefd6926e284cbf6e3bd40f218bfe0e4476132491"
+   },
+   "buttons": {
+    "B3-P14": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "gaps": {},
+   "opened": {
+    "direct/page:2:14": {
+     "step": 5,
+     "ref": "B3-P14",
+     "pdf": 20,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 1 · 第 14 页　·　PDF 第 20 页"
+    },
+    "guide/source:B3-P14": {
+     "step": 5,
+     "ref": "B3-P14",
+     "pdf": 20,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 1 · 第 14 页　·　PDF 第 20 页"
+    },
+    "guide/source:B3-P24": {
+     "step": 5,
+     "ref": "B3-P24",
+     "pdf": 30,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 1 · 第 24 页　·　PDF 第 30 页"
+    },
+    "guide/source:B3-P25": {
+     "step": 5,
+     "ref": "B3-P25",
+     "pdf": 31,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 1 · 第 25 页　·　PDF 第 31 页"
+    }
+   }
+  },
+  {
+   "id": "demos/cell/electrolysis",
+   "sha256": "adb7422a94870ccc1c14d06a2b5cfa8544bd85fd64a0329dbc28bafdf5e52555",
+   "bytes": 3702747,
+   "length": 5,
+   "confirmed": 5,
+   "errors": 0,
+   "elapsedMs": 957,
+   "events": [
+    [
+     "step",
+     5,
+     449
+    ],
+    [
+     "load",
+     null,
+     457
+    ],
+    [
+     "step",
+     1,
+     784
+    ],
+    [
+     "step",
+     2,
+     842
+    ],
+    [
+     "step",
+     3,
+     897
+    ],
+    [
+     "step",
+     4,
+     933
+    ]
+   ],
+   "images": {
+    "B3-P14": "43e03ada8b035e9f4b76b26e7c8571d93ac88e2887a7125bff5dfdffac9d1042",
+    "B3-P24": "e52aa4037ca161adae18fd936e9c5df65c347fa422be0022501d631699b12672",
+    "B3-P25": "a959cd232604470a1dfe39adefd6926e284cbf6e3bd40f218bfe0e4476132491"
+   },
+   "buttons": {
+    "B3-P24": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "B3-P25": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "gaps": {},
+   "opened": {
+    "direct/page:2:24": {
+     "step": 5,
+     "ref": "B3-P24",
+     "pdf": 30,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 1 · 第 24 页　·　PDF 第 30 页"
+    },
+    "direct/page:2:25": {
+     "step": 5,
+     "ref": "B3-P25",
+     "pdf": 31,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 1 · 第 25 页　·　PDF 第 31 页"
+    },
+    "guide/source:B3-P14": {
+     "step": 5,
+     "ref": "B3-P14",
+     "pdf": 20,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 1 · 第 14 页　·　PDF 第 20 页"
+    },
+    "guide/source:B3-P24": {
+     "step": 5,
+     "ref": "B3-P24",
+     "pdf": 30,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 1 · 第 24 页　·　PDF 第 30 页"
+    },
+    "guide/source:B3-P25": {
+     "step": 5,
+     "ref": "B3-P25",
+     "pdf": 31,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 1 · 第 25 页　·　PDF 第 31 页"
+    }
+   }
+  },
+  {
+   "id": "demos/ions",
+   "sha256": "73746ce334b24068e33c5529ad92e34e050bf0e1797238fd69e5d659886b8d37",
+   "bytes": 3516219,
+   "length": 5,
+   "confirmed": 5,
+   "errors": 0,
+   "elapsedMs": 818,
+   "events": [
+    [
+     "step",
+     5,
+     421
+    ],
+    [
+     "load",
+     null,
+     422
+    ],
+    [
+     "step",
+     1,
+     673
+    ],
+    [
+     "step",
+     2,
+     719
+    ],
+    [
+     "step",
+     3,
+     751
+    ],
+    [
+     "step",
+     4,
+     786
+    ]
+   ],
+   "images": {
+    "B1-P58": "6761f8cf5ae07b09e0b80765969f54967e6a319d99af61476acd4aad07769ec3",
+    "B1-P61": "b935ec8d75d11b0246fb24dd0bd73e2ed4300218b4cd419fcde05fe7e689d2f1"
+   },
+   "buttons": {
+    "B1-P58": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "gaps": {},
+   "opened": {
+    "direct/page:0:58": {
+     "step": 5,
+     "ref": "B1-P58",
+     "pdf": 64,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "必修一 · 第 58 页　·　PDF 第 64 页"
+    },
+    "guide/source:B1-P58": {
+     "step": 5,
+     "ref": "B1-P58",
+     "pdf": 64,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "必修一 · 第 58 页　·　PDF 第 64 页"
+    },
+    "guide/source:B1-P61": {
+     "step": 5,
+     "ref": "B1-P61",
+     "pdf": 67,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "必修一 · 第 61 页　·　PDF 第 67 页"
+    }
+   }
+  },
+  {
+   "id": "demos/organic/56",
+   "sha256": "7a2d31687be4d7f2cff8110e8db8edb4d842b5b44dc3d31f7a88d28af8d745da",
+   "bytes": 4457606,
+   "length": 3,
+   "confirmed": 3,
+   "errors": 0,
+   "elapsedMs": 1648,
+   "events": [
+    [
+     "step",
+     3,
+     650
+    ],
+    [
+     "load",
+     null,
+     656
+    ],
+    [
+     "step",
+     1,
+     1515
+    ],
+    [
+     "step",
+     2,
+     1616
+    ]
+   ],
+   "images": {
+    "B4-P50": "559930b86857047417da372f0775140f7f12fa1aa1de4ff5a26443e6bfdb409d",
+    "B4-P57": "0dd577c747c426dc2430264167cce4938a032eb649144b43e543f61923a17623",
+    "B5-P117": "b5e3357d4c149e4da37835be8d7064981bb6cd9342c14f84c7377f626de94eaf",
+    "B5-P52": "664e7b70bc9c82324c3eb6360b0075992ff621f83184b6d0e02b3234614a92df",
+    "B5-P54": "e50e4bf112863d3b81b2bd3495f5fa11c46aa9e7b0d22936f94b47e94343076d",
+    "B5-P56": "507b4e9e7fe81065a7e59a6c0064f7848e596b0beb024baf5ebb63cd36497805"
+   },
+   "buttons": {
+    "B5-P117": [
+     1,
+     2,
+     3
+    ],
+    "B5-P52": [
+     1,
+     2,
+     3
+    ],
+    "B5-P56": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gaps": {},
+   "opened": {
+    "direct/page:4:117": {
+     "step": 3,
+     "ref": "B5-P117",
+     "pdf": 124,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 3 · 第 117 页　·　PDF 第 124 页"
+    },
+    "direct/page:4:52": {
+     "step": 3,
+     "ref": "B5-P52",
+     "pdf": 59,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 3 · 第 52 页　·　PDF 第 59 页"
+    },
+    "direct/page:4:56": {
+     "step": 3,
+     "ref": "B5-P56",
+     "pdf": 63,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 3 · 第 56 页　·　PDF 第 63 页"
+    },
+    "guide/source:B4-P50": {
+     "step": 3,
+     "ref": "B4-P50",
+     "pdf": 56,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 50 页　·　PDF 第 56 页"
+    },
+    "guide/source:B4-P57": {
+     "step": 3,
+     "ref": "B4-P57",
+     "pdf": 63,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 57 页　·　PDF 第 63 页"
+    },
+    "guide/source:B5-P117": {
+     "step": 3,
+     "ref": "B5-P117",
+     "pdf": 124,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 3 · 第 117 页　·　PDF 第 124 页"
+    },
+    "guide/source:B5-P52": {
+     "step": 3,
+     "ref": "B5-P52",
+     "pdf": 59,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 3 · 第 52 页　·　PDF 第 59 页"
+    },
+    "guide/source:B5-P54": {
+     "step": 3,
+     "ref": "B5-P54",
+     "pdf": 61,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 3 · 第 54 页　·　PDF 第 61 页"
+    },
+    "guide/source:B5-P56": {
+     "step": 3,
+     "ref": "B5-P56",
+     "pdf": 63,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 3 · 第 56 页　·　PDF 第 63 页"
+    }
+   }
+  },
+  {
+   "id": "table",
+   "sha256": "02c8ffc0216d7e8ff3dbd2354961f51bc3a95c9960a0338112c686b88a98cb2c",
+   "bytes": 4382918,
+   "length": 0,
+   "confirmed": 0,
+   "errors": 0,
+   "elapsedMs": 1197,
+   "events": [
+    [
+     "load",
+     null,
+     391
+    ]
+   ],
+   "images": {
+    "B4-P16": "08f2ec6cab3365773cec6a13488df8fb3535fac51dcf357ecc7e9ff4e7a104d7",
+    "B4-P18": "54d08aaaac35b8dc0ead4c5d006bdc9d244a0b74c10dc8662bf97af785afecf0",
+    "B4-P21": "64ce92f65d01cd91cb9ef7af8d9bdfc60fce736ebf98eb4073255335b9d608f8",
+    "B4-P23": "a090685e537cddbc4579044162ea17760512c7fe6062a1fc247f12012a5ffc07",
+    "B4-P26": "b3ad8d13e5f3956e378c9e32c34cbacb1d92d94437c48ca430368cbe56fdf6da"
+   },
+   "buttons": {
+    "B4-P16": [
+     0
+    ]
+   },
+   "gaps": {},
+   "opened": {
+    "direct/page:3:16": {
+     "step": 0,
+     "ref": "B4-P16",
+     "pdf": 22,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 16 页　·　PDF 第 22 页"
+    },
+    "guide/source:B4-P16": {
+     "step": 0,
+     "ref": "B4-P16",
+     "pdf": 22,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 16 页　·　PDF 第 22 页"
+    },
+    "guide/source:B4-P18": {
+     "step": 0,
+     "ref": "B4-P18",
+     "pdf": 24,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 18 页　·　PDF 第 24 页"
+    },
+    "guide/source:B4-P21": {
+     "step": 0,
+     "ref": "B4-P21",
+     "pdf": 27,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 21 页　·　PDF 第 27 页"
+    },
+    "guide/source:B4-P23": {
+     "step": 0,
+     "ref": "B4-P23",
+     "pdf": 29,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 23 页　·　PDF 第 29 页"
+    },
+    "guide/source:B4-P26": {
+     "step": 0,
+     "ref": "B4-P26",
+     "pdf": 32,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 26 页　·　PDF 第 32 页"
+    }
+   }
+  },
+  {
+   "id": "explore/x4-vectors",
+   "sha256": "5e776474143217dd2f26da49e1d4193c959ee44a6adda00936576684424965c4",
+   "bytes": 3380391,
+   "length": 3,
+   "confirmed": 3,
+   "errors": 0,
+   "elapsedMs": 730,
+   "events": [
+    [
+     "step",
+     3,
+     484
+    ],
+    [
+     "load",
+     null,
+     484
+    ],
+    [
+     "step",
+     1,
+     664
+    ],
+    [
+     "step",
+     2,
+     697
+    ]
+   ],
+   "images": {
+    "B4-P58": "cdc3b2d74632da97aa4c54700611bb65ff5c24aff66ea01c5ab5e05dadc0fcfe"
+   },
+   "buttons": {
+    "B4-P58": [
+     1,
+     2,
+     3
+    ]
+   },
+   "gaps": {},
+   "opened": {
+    "direct/page:3:58": {
+     "step": 3,
+     "ref": "B4-P58",
+     "pdf": 64,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 58 页　·　PDF 第 64 页"
+    },
+    "guide/source:B4-P58": {
+     "step": 3,
+     "ref": "B4-P58",
+     "pdf": 64,
+     "size": [
+      1449,
+      2048
+     ],
+     "title": "选择性必修 2 · 第 58 页　·　PDF 第 64 页"
+    }
+   }
+  }
+ ],
+ "errors": [],
+ "pages": {
+  "strict": true,
+  "open": true,
+  "images": 25,
+  "unique": 21,
+  "direct": 11,
+  "directStates": 35,
+  "gaps": 0,
+  "opened": 36
+ }
+}

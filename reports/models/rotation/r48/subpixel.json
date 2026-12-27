@@ -1,0 +1,755 @@
+{
+ "subsamples": 1024,
+ "cases": 18,
+ "objects": 12,
+ "guides": 12,
+ "opacityAgrees": 16,
+ "areaAgrees": 4,
+ "details": [
+  {
+   "id": "lab/mol/HNO2",
+   "step": 1,
+   "pixel": [
+    378,
+    149
+   ],
+   "projection": "orthographic",
+   "sample": 578,
+   "centerPrediction": 0,
+   "alpha": 255,
+   "range3x3": [
+    192,
+    255
+   ],
+   "predictedArea": 0.9130859375,
+   "guideOnly": false,
+   "estimatedOpacity": 0.9130859375,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.9453125,
+     1.0,
+     1.0
+    ],
+    [
+     0.96875,
+     0.9130859375,
+     0.9716796875
+    ],
+    [
+     1.0,
+     1.0,
+     0.9423828125
+    ]
+   ],
+   "areaMatchesBinary": true,
+   "nearest": {
+    "rod3": 459,
+    "rod2": 476
+   }
+  },
+  {
+   "id": "lab/mol/butylcyanoacrylate",
+   "step": 0,
+   "pixel": [
+    411,
+    186
+   ],
+   "projection": "orthographic",
+   "sample": 730,
+   "centerPrediction": 0,
+   "alpha": 128,
+   "range3x3": [
+    128,
+    255
+   ],
+   "predictedArea": 0.58203125,
+   "guideOnly": false,
+   "estimatedOpacity": 0.58203125,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.3388671875,
+     0.6123046875,
+     1.0
+    ],
+    [
+     0.7548828125,
+     0.58203125,
+     1.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "areaMatchesBinary": true,
+   "nearest": {
+    "rod6": 157,
+    "atom3": 439
+   }
+  },
+  {
+   "id": "lab/mol/divinylBenzeneO",
+   "step": 1,
+   "pixel": [
+    271,
+    205
+   ],
+   "projection": "perspective",
+   "sample": 787,
+   "centerPrediction": 0,
+   "alpha": 128,
+   "range3x3": [
+    128,
+    255
+   ],
+   "predictedArea": 0.5703125,
+   "guideOnly": false,
+   "estimatedOpacity": 0.5703125,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     1.0,
+     1.0,
+     0.9853515625
+    ],
+    [
+     0.861328125,
+     0.5703125,
+     0.7080078125
+    ],
+    [
+     0.7060546875,
+     0.994140625,
+     1.0
+    ]
+   ],
+   "areaMatchesBinary": true,
+   "nearest": {
+    "rod17": 420,
+    "rod16": 164
+   }
+  },
+  {
+   "id": "lab/mol/maleic",
+   "step": 1,
+   "pixel": [
+    320,
+    167
+   ],
+   "projection": "orthographic",
+   "sample": 645,
+   "centerPrediction": 0,
+   "alpha": 128,
+   "range3x3": [
+    128,
+    255
+   ],
+   "predictedArea": 0.490234375,
+   "guideOnly": false,
+   "estimatedOpacity": 0.490234375,
+   "opacityMatchesBinary": false,
+   "sampled3x3": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.4169921875,
+     0.490234375,
+     0.55859375
+    ],
+    [
+     0.61328125,
+     0.541015625,
+     0.4716796875
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "rod9": 502
+   }
+  },
+  {
+   "id": "lab/mol/palmitic",
+   "step": 0,
+   "pixel": [
+    229,
+    167
+   ],
+   "projection": "perspective",
+   "sample": 634,
+   "centerPrediction": 0,
+   "alpha": 128,
+   "range3x3": [
+    128,
+    255
+   ],
+   "predictedArea": 0.5087890625,
+   "guideOnly": false,
+   "estimatedOpacity": 0.5087890625,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     1.0,
+     0.501953125,
+     1.0
+    ],
+    [
+     1.0,
+     0.5087890625,
+     1.0
+    ],
+    [
+     1.0,
+     0.90625,
+     1.0
+    ]
+   ],
+   "areaMatchesBinary": true,
+   "nearest": {
+    "rod4": 448,
+    "rod3": 73
+   }
+  },
+  {
+   "id": "lab/mol/pentadieneZ",
+   "step": 1,
+   "pixel": [
+    395,
+    130
+   ],
+   "projection": "orthographic",
+   "sample": 506,
+   "centerPrediction": 0,
+   "alpha": 128,
+   "range3x3": [
+    128,
+    255
+   ],
+   "predictedArea": 0.4521484375,
+   "guideOnly": false,
+   "estimatedOpacity": 0.4521484375,
+   "opacityMatchesBinary": false,
+   "sampled3x3": [
+    [
+     0.76953125,
+     0.7470703125,
+     1.0
+    ],
+    [
+     0.3837890625,
+     0.4521484375,
+     1.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "rod11": 426,
+    "atom5": 37
+   }
+  },
+  {
+   "id": "lab/solid/C",
+   "step": 0,
+   "pixel": [
+    238,
+    195
+   ],
+   "projection": "perspective",
+   "sample": 746,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.5361328125,
+   "guideOnly": true,
+   "estimatedOpacity": 0.37529296874999996,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.7177734375,
+     0.357421875,
+     0.0
+    ],
+    [
+     0.5380859375,
+     0.5361328125,
+     0.0
+    ],
+    [
+     0.359375,
+     0.712890625,
+     0.0
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide5": 549
+   }
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "step": 0,
+   "pixel": [
+    403,
+    111
+   ],
+   "projection": "perspective",
+   "sample": 433,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.525390625,
+   "guideOnly": true,
+   "estimatedOpacity": 0.36777343749999997,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.0,
+     0.580078125,
+     0.3642578125
+    ],
+    [
+     0.0,
+     0.525390625,
+     0.4208984375
+    ],
+    [
+     0.0,
+     0.47265625,
+     0.4765625
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide8": 538
+   }
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "step": 0,
+   "pixel": [
+    411,
+    74
+   ],
+   "projection": "perspective",
+   "sample": 286,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.5087890625,
+   "guideOnly": true,
+   "estimatedOpacity": 0.35615234375,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.5673828125,
+     0.50390625,
+     0.44140625
+    ],
+    [
+     0.4443359375,
+     0.5087890625,
+     0.5732421875
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide7": 521
+   }
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "step": 0,
+   "pixel": [
+    428,
+    177
+   ],
+   "projection": "perspective",
+   "sample": 695,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.5625,
+   "guideOnly": true,
+   "estimatedOpacity": 0.39375,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.369140625,
+     0.5791015625,
+     0.0
+    ],
+    [
+     0.375,
+     0.5625,
+     0.0
+    ],
+    [
+     0.375,
+     0.5625,
+     0.0
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide8": 576
+   }
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "step": 1,
+   "pixel": [
+    296,
+    56
+   ],
+   "projection": "perspective",
+   "sample": 198,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.5087890625,
+   "guideOnly": true,
+   "estimatedOpacity": 0.35615234375,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.6650390625,
+     0.61328125,
+     0.568359375
+    ],
+    [
+     0.45703125,
+     0.5087890625,
+     0.5517578125
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide12": 521
+   }
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "step": 1,
+   "pixel": [
+    263,
+    223
+   ],
+   "projection": "perspective",
+   "sample": 860,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.5859375,
+   "guideOnly": true,
+   "estimatedOpacity": 0.41015625,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.3916015625,
+     0.5625,
+     0.0
+    ],
+    [
+     0.3740234375,
+     0.5859375,
+     0.0
+    ],
+    [
+     0.34375,
+     0.6044921875,
+     0.0
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide5": 600
+   }
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "step": 1,
+   "pixel": [
+    271,
+    149
+   ],
+   "projection": "perspective",
+   "sample": 565,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.607421875,
+   "guideOnly": true,
+   "estimatedOpacity": 0.4251953125,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.0,
+     0.54296875,
+     0.6533203125
+    ],
+    [
+     0.0,
+     0.607421875,
+     0.5888671875
+    ],
+    [
+     0.0,
+     0.6728515625,
+     0.5244140625
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide5": 622
+   }
+  },
+  {
+   "id": "lab/solid/Fe",
+   "step": 0,
+   "pixel": [
+    370,
+    205
+   ],
+   "projection": "perspective",
+   "sample": 799,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.65234375,
+   "guideOnly": true,
+   "estimatedOpacity": 0.45664062499999997,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.0,
+     0.7041015625,
+     0.494140625
+    ],
+    [
+     0.0,
+     0.65234375,
+     0.5458984375
+    ],
+    [
+     0.0,
+     0.6025390625,
+     0.59765625
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide11": 668
+   }
+  },
+  {
+   "id": "lab/solid/SiC",
+   "step": 0,
+   "pixel": [
+    229,
+    111
+   ],
+   "projection": "perspective",
+   "sample": 412,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.541015625,
+   "guideOnly": true,
+   "estimatedOpacity": 0.37871093749999996,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.0,
+     0.642578125,
+     0.4755859375
+    ],
+    [
+     0.0,
+     0.541015625,
+     0.5751953125
+    ],
+    [
+     0.0,
+     0.4384765625,
+     0.677734375
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide5": 554
+   }
+  },
+  {
+   "id": "lab/solid/SiC",
+   "step": 0,
+   "pixel": [
+    378,
+    167
+   ],
+   "projection": "perspective",
+   "sample": 652,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.556640625,
+   "guideOnly": true,
+   "estimatedOpacity": 0.3896484375,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.7431640625,
+     0.5,
+     0.0
+    ],
+    [
+     0.6845703125,
+     0.556640625,
+     0.0
+    ],
+    [
+     0.6279296875,
+     0.6142578125,
+     0.0
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide11": 570
+   }
+  },
+  {
+   "id": "lab/solid/SiC",
+   "step": 0,
+   "pixel": [
+    428,
+    177
+   ],
+   "projection": "perspective",
+   "sample": 695,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.513671875,
+   "guideOnly": true,
+   "estimatedOpacity": 0.3595703125,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.478515625,
+     0.47265625,
+     0.0
+    ],
+    [
+     0.431640625,
+     0.513671875,
+     0.0
+    ],
+    [
+     0.390625,
+     0.5537109375,
+     0.0
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide8": 526
+   }
+  },
+  {
+   "id": "lab/solid/SiC",
+   "step": 1,
+   "pixel": [
+    387,
+    232
+   ],
+   "projection": "perspective",
+   "sample": 912,
+   "centerPrediction": 1,
+   "alpha": 89,
+   "range3x3": [
+    0,
+    89
+   ],
+   "predictedArea": 0.572265625,
+   "guideOnly": true,
+   "estimatedOpacity": 0.4005859375,
+   "opacityMatchesBinary": true,
+   "sampled3x3": [
+    [
+     0.525390625,
+     0.595703125,
+     0.6640625
+    ],
+    [
+     0.646484375,
+     0.572265625,
+     0.5009765625
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "areaMatchesBinary": false,
+   "nearest": {
+    "guide4": 586
+   }
+  }
+ ],
+ "revisited": 12,
+ "sameAlpha": 12
+}
