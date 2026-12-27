@@ -1,0 +1,60 @@
+.atlasBox{background:radial-gradient(#dbe7ee 1px,transparent 1.12px) 0 0/24px 24px,radial-gradient(ellipse at center,#fafcfd,#f4f8fa);border-block:1px solid var(--edge)}
+.atlasFrame{height:100%;width:100%;min-height:402px;min-width:598px;position:relative;container-type:inline-size}
+.atlasFrame>svg{position:absolute;inset:0;width:100%;height:100%;fill:none;pointer-events:none}
+.atlasFrame path{vector-effect:non-scaling-stroke;stroke-linecap:round;transition:opacity .2s}
+.atNode{position:absolute;transform:translate(-50%,-50%);width:26%;min-height:var(--tap);height:11.6%;border-radius:13px;border:1px solid var(--edge);background:#fff;overflow:hidden;border-left:4px solid var(--book);box-shadow:var(--shade)}
+.atNode.dest,.atNode.connected{border-color:var(--book)}
+.atNode.dest{box-shadow:0 0 0 4px #7096b973}
+.atNode .atLabel{border:0;flex-direction:column;gap:.19em;background:transparent;align-items:flex-start;text-align:left;line-height:1.09;padding:.05em .58em;height:100%;font-size:clamp(14px,1.72cqw,25px)}
+.atLabel span{font-size:.8em;color:var(--book)}
+.atNode.chosen{background:var(--book);border-color:var(--book);color:white;box-shadow:0 0 0 5px #aac7ce55,0 4px 10px #41597429}
+.atNode.chosen button,.atNode.chosen span{color:white}
+.atNode>svg{margin-right:.6em}
+.atNode .atQty{width:max(var(--tap),2.82em);height:100%;padding:0;flex:none;border-radius:0;color:var(--book);border:0;font-weight:750;background:#eef5f7;font-size:.93em}
+.atQty span{display:inline-flex;justify-content:center;align-items:center;width:1.89em;aspect-ratio:1;border-radius:50%;color:white;background:var(--book)}
+.atNode.idle .atLabel{color:#53647a}
+.atNode:hover,.atNode .atQty:hover{background:#edf9f5}
+.atNode.chosen:hover{background:var(--book)}
+.atlasFoot{padding:.8em 1.2em;font-size:.9em;color:var(--muted)}
+.atlasSplit .graphTop small{margin-top:.3em}
+.atlasSplit .graphPanel,.atlasSplit .graphDetails{min-height:530px}
+.atlasSplit .seg button{padding-inline:.58em}
+.atLesson,.pathEntry{padding:.67em .86em;white-space:normal;text-align:left;font-size:.98em;line-height:1.45;min-height:max(var(--tap),4em);height:auto}
+.atLesson small,.pathEntry small{font-weight:450;line-height:1.65;color:var(--muted)}
+.atLesson svg,.pathEntry svg{color:var(--muted)}
+.inHead,.pathGroup h3,.destTitle{padding:.72em 0 .6em;font-size:1.03em}
+.edgePair{border-top:1px solid var(--edge);padding:.75em 0 .55em}
+.edgePair button.flex{padding:.42em .35em;font-size:.92em;line-height:1.45;white-space:normal;color:var(--book)}
+.edgePair svg{color:var(--muted);max-width:1.1em}
+#relBody .edgePair p{margin:.6em 0 0;font-size:.95em}
+.walkGrid{display:grid;gap:.56em}
+.pathGroup+.pathGroup{margin-top:.5em}
+#pathChoices .walkGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.threadCard{padding:1em;border-radius:15px;background:#f7f9fb;border:1px solid var(--edge)}
+.threadCard p{margin:.68em 0;color:var(--sub);line-height:1.67}
+.threadCard small{color:var(--book);margin-bottom:.3em}
+.chainNumber{background:var(--book);color:white;border-radius:50%;font-weight:bold;min-width:2.2em;height:2.2em;display:grid;place-content:center}
+.chainLink{line-height:1.6;color:var(--sub);margin:0 .9em}
+.chainLink svg{color:var(--teal)}
+.graphTopics button{justify-content:flex-start;white-space:normal;text-align:left;line-height:1.45;padding:.7em;min-height:max-content}
+.graphTopics small{display:block;font-weight:500;color:var(--teal)}
+.graphTopics .ico{color:var(--muted)}
+.graphDetails #relTabs .seg button{padding-inline:.44em}
+@media(max-width:1150px){.atlasSplit .graphDetails{padding:.86rem}.atlasSplit #atlasTabs .seg button{padding:.4em}.atNode .atLabel{font-size:clamp(13px,1.91cqw,20px)}.atlasSplit .atQty{width:var(--tap)}.graphDetails #relTabs .seg button{padding-inline:.29em;font-size:.9em}}
+@media(max-height:745px){.atlasSplit .graphTop{padding:.42em 1em}.atlasFoot{padding:.63em}.atNode{border-radius:10px}.atlasFrame{min-height:403px}}
+@media(max-width:800px){.atlasBox{max-width:100%}.atlasFrame{height:445px}.atlasSplit .graphPanel{min-height:570px}.allMap small{display:none}#pathChoices .walkGrid{grid-template-columns:1fr}}
+
+@media(min-width:801px) and (max-width:1200px){.gHead>div button{padding-inline:.5rem}#graphForm{max-width:none;min-width:186px}.graphFind input{width:3rem}}
+.atlasSplit #relBody .pathEntry{width:100%}
+@media(min-width:801px) and (max-height:710px){
+ .graphSplit .graphPanel,.graphSplit .graphDetails{min-height:0}
+ .graphSplit .graphTop{padding:.32rem .85rem}
+ .graphSplit .mapScroll,.graphSplit .relationMap{min-height:284px}
+ .graphSplit .relationMap .mapNode{min-height:max(64px,9vh);padding-block:.43em}
+ .graphSplit .atlasFrame{min-height:341px}
+ .graphSplit .atlasFoot{padding:.43em .85em}
+ .graphSplit .mapLegends{min-height:2.6em;padding:.21em .88em}
+ .graphSplit .mapTerms{padding:.31em 1em}
+ .graphSplit .graphDetails{padding:.82rem}
+ .graphSplit .atLabel{gap:.12em}
+}

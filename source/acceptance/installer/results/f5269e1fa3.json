@@ -1,0 +1,609 @@
+{
+  "type": "本地安装与接口独立复验，未运行在线模型、Kimi 桌面界面或 Windows 放映",
+  "manifestSha256": "f5269e1fa3fe0d7e909cadb14c99a7a6b28184e74bf51aa4ceb88d9f4a00f501",
+  "host": "linux-amd64",
+  "programsChecked": [
+    "darwin-amd64",
+    "darwin-arm64",
+    "linux-amd64",
+    "linux-arm64",
+    "windows-amd64",
+    "windows-arm64"
+  ],
+  "volumeCount": 49,
+  "files": 17214,
+  "uncompressedBytes": 1601821727,
+  "previousManifestSha256": "d153774a20720b7421d63e668642dfc954f741a7426f1d1709a557f3d51678e6",
+  "configuration": {
+    "oldConfigurationAndContentCount": 8,
+    "modes": true,
+    "legacy": {
+      "explicitLegacy": true,
+      "autoLegacyThenMissing": true,
+      "v2ThenLegacy": true,
+      "checkedLaunchers": [
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "realCLI": false
+    },
+    "repair": {
+      "initial": "1.0.0-f5269e1fa3",
+      "repaired": "1.0.0-f5269e1fa3-repair-20261227-062541-748966266",
+      "oldFilesRetained": true,
+      "oldBridgeVerified": true,
+      "reusedWithOriginal": true,
+      "reusedWithoutOriginal": true
+    }
+  },
+  "scope": {
+    "sampleHash": "1a032749ca9867d207edbd00baddbe6699f53e017417e844cf6ac8488b89b74e",
+    "all": {
+      "original": {
+        "positive": 48,
+        "negative": 38,
+        "correct": 86
+      },
+      "added": {
+        "positive": 20,
+        "negative": 20,
+        "correct": 40
+      },
+      "adjacent": {
+        "positive": 16,
+        "negative": 16,
+        "correct": 32
+      }
+    },
+    "priorFailuresRetested": [
+      {
+        "index": 91,
+        "q": "用我的思路将水的结构做成HTML课件，保留原教学风格",
+        "previous": false,
+        "now": true,
+        "expected": true,
+        "reason": "课程术语或化学式"
+      },
+      {
+        "index": 92,
+        "q": "用我的模板做一页铜锌原电池的HTML课件",
+        "previous": false,
+        "now": true,
+        "expected": true,
+        "reason": "课程术语或化学式"
+      },
+      {
+        "index": 107,
+        "q": "仅用上传的附件讲解原电池。",
+        "previous": true,
+        "now": false,
+        "expected": false,
+        "reason": "未要求引用课程库"
+      },
+      {
+        "index": 108,
+        "q": "不访问本地，查网页讲盐类水解。",
+        "previous": true,
+        "now": false,
+        "expected": false,
+        "reason": "未要求引用课程库"
+      },
+      {
+        "index": 109,
+        "q": "这次不调库，解释原电池的工作原理",
+        "previous": true,
+        "now": false,
+        "expected": false,
+        "reason": "未要求引用课程库"
+      },
+      {
+        "index": 110,
+        "q": "不要动用本地知识库，解释原电池。",
+        "previous": true,
+        "now": false,
+        "expected": false,
+        "reason": "未要求引用课程库"
+      },
+      {
+        "index": 116,
+        "q": "高中数学备课，请解释分子、分母的关系",
+        "previous": true,
+        "now": false,
+        "expected": false,
+        "reason": "其他场景或学段"
+      },
+      {
+        "index": 117,
+        "q": "换手机电池怎么选品牌？",
+        "previous": true,
+        "now": false,
+        "expected": false,
+        "reason": "其他场景或学段"
+      },
+      {
+        "index": 118,
+        "q": "写封邮件给高二化学备课组，通知周末放假",
+        "previous": true,
+        "now": false,
+        "expected": false,
+        "reason": "其他场景或学段"
+      },
+      {
+        "index": 119,
+        "q": "帮我把高中化学课件改个文件名",
+        "previous": true,
+        "now": false,
+        "expected": false,
+        "reason": "仅翻译或编辑文字"
+      },
+      {
+        "index": 123,
+        "q": "化学实验室钥匙忘带了怎么开门",
+        "previous": true,
+        "now": false,
+        "expected": false,
+        "reason": "其他场景或学段"
+      }
+    ],
+    "actualPairedCommands": 34,
+    "commandRegression": [
+      {
+        "q": "用我的思路将水的结构做成HTML课件，保留原教学风格",
+        "expect": true,
+        "context": true,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": [
+          "B4-P126",
+          "B4-P122",
+          "B5-P108"
+        ]
+      },
+      {
+        "q": "用我的模板做一页铜锌原电池的HTML课件",
+        "expect": true,
+        "context": true,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": [
+          "B3-P13",
+          "B3-P15",
+          "B2-P56"
+        ]
+      },
+      {
+        "q": "仅用上传的附件讲解原电池。",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "不访问本地，查网页讲盐类水解。",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "这次不调库，解释原电池的工作原理",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "不要动用本地知识库，解释原电池。",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "高中数学备课，请解释分子、分母的关系",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "换手机电池怎么选品牌？",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "写封邮件给高二化学备课组，通知周末放假",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "帮我把高中化学课件改个文件名",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "化学实验室钥匙忘带了怎么开门",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "仅依据上传的文件，讨论溴乙烷水解。",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "别访问本机，解释为什么氨是极性分子。",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "不要查本地资料，帮我分析铜锌原电池",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "禁止访问本地知识库，用我给的图片做电解池课件",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "这次不要动用化学视界，帮我讲盐类水解",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "只用附件里的数据比较水与氨的键角",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "高二化学备课组，写一份下周放假通知",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "高中数学，比较两个分数时为什么要先通分？",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "用 HTML 修改页面元素宽度",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "HTML 如何保持网页中两个元素水平对齐？",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "手机电池健康度低于多少需要更换？",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "帮我把高中化学课件重命名，内容不改",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "化学实验室门禁卡坏了，找谁开门",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "铜锌原电池的定义，禁止读取本机任何资料",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "在高中数学中，分子和分母都为负数的分数是正数吗？",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      },
+      {
+        "q": "不使用任何本地资料，帮我分析氨分子键角。",
+        "expect": false,
+        "context": false,
+        "sameOnBothHosts": true,
+        "ok": true,
+        "candidateIDs": []
+      }
+    ]
+  },
+  "mcp": {
+    "entries": [
+      "Work",
+      "Legacy",
+      "Code"
+    ],
+    "tools": [
+      "check_citations",
+      "export_materials",
+      "find_figures",
+      "find_visuals",
+      "get_lesson",
+      "insert_pptx",
+      "library_overview",
+      "prepare_lesson",
+      "read_chemistry_page",
+      "read_chemistry_reference",
+      "read_personal_material",
+      "read_plan",
+      "read_visual",
+      "save_personal_material",
+      "search_chemistry",
+      "search_personal_materials",
+      "trace_chemistry"
+    ],
+    "offlineSqlExamples": 7,
+    "quotesChecked": 195,
+    "pdfMatches": [
+      {
+        "source": "B1-P28",
+        "pdf": 34,
+        "textSha256Prefix": "8c09dd90dce13c"
+      },
+      {
+        "source": "B2-P126",
+        "pdf": 133,
+        "textSha256Prefix": "4e2fd5fb59042f"
+      },
+      {
+        "source": "B3-P13",
+        "pdf": 19,
+        "textSha256Prefix": "171797564aa87e"
+      },
+      {
+        "source": "B4-P57",
+        "pdf": 63,
+        "textSha256Prefix": "6d55d3348feb8e"
+      },
+      {
+        "source": "B5-P117",
+        "pdf": 124,
+        "textSha256Prefix": "6a83041a43876e"
+      }
+    ],
+    "angleCalculation": [
+      {
+        "model": "lab/mol/H2O",
+        "calculated": 104.479839,
+        "reported": 104.48
+      },
+      {
+        "model": "lab/mol/NH3",
+        "calculated": 106.673152,
+        "reported": 106.673
+      }
+    ]
+  },
+  "retrieval": {
+    "beforeOrganicPageRanks": [
+      "B5-P124",
+      "B5-P49",
+      "B5-P115",
+      "B5-P51",
+      "B5-P7"
+    ],
+    "afterOrganicSearches": [
+      {
+        "query": "溴乙烷 水解 乙醇",
+        "pageIDs": [
+          "B5-P117",
+          "B5-P57",
+          "B5-P55",
+          "B5-P124",
+          "B5-P49"
+        ],
+        "topVisual": "demos/organic/55",
+        "conditions": "氢氧化钠水溶液，加热",
+        "sources": [
+          "B5-P117",
+          "B5-P55",
+          "B5-P57"
+        ]
+      },
+      {
+        "query": "溴乙烷→乙醇",
+        "pageIDs": [
+          "B5-P117",
+          "B5-P57",
+          "B5-P55",
+          "B5-P124",
+          "B5-P49"
+        ],
+        "topVisual": "demos/organic/55",
+        "conditions": "氢氧化钠水溶液，加热",
+        "sources": [
+          "B5-P117",
+          "B5-P55",
+          "B5-P57"
+        ]
+      },
+      {
+        "query": "溴乙烷制乙醇",
+        "pageIDs": [
+          "B5-P117",
+          "B5-P57",
+          "B5-P55",
+          "B5-P124",
+          "B5-P49"
+        ],
+        "topVisual": "demos/organic/55",
+        "conditions": "氢氧化钠水溶液，加热",
+        "sources": [
+          "B5-P117",
+          "B5-P55",
+          "B5-P57"
+        ]
+      },
+      {
+        "query": "溴乙烷 消去 乙烯",
+        "pageIDs": [
+          "B5-P117",
+          "B5-P52",
+          "B5-P56",
+          "B5-P124",
+          "B5-P30"
+        ],
+        "topVisual": "demos/organic/56",
+        "conditions": "氢氧化钾的乙醇溶液，加热",
+        "sources": [
+          "B5-P117",
+          "B5-P52",
+          "B5-P56"
+        ]
+      },
+      {
+        "query": "溴乙烷制乙烯",
+        "pageIDs": [
+          "B5-P117",
+          "B5-P52",
+          "B5-P56",
+          "B5-P30",
+          "B5-P124"
+        ],
+        "topVisual": "demos/organic/56",
+        "conditions": "氢氧化钾的乙醇溶液，加热",
+        "sources": [
+          "B5-P117",
+          "B5-P52",
+          "B5-P56"
+        ]
+      }
+    ],
+    "checkedPages": [
+      {
+        "page": 55,
+        "pdf": 62,
+        "source": "B5-P55",
+        "imageSha256": "daa124dbc43e6e13905daa2ab6492cb2ce5e9c157e2ae82b8297bd0960c7a4c0",
+        "directPdfMatch": true
+      },
+      {
+        "page": 56,
+        "pdf": 63,
+        "source": "B5-P56",
+        "imageSha256": "5f2562e3121ea996fd4d4175fa530d5e35b9c1a24e24af94445956afee0f596b",
+        "directPdfMatch": true
+      },
+      {
+        "page": 57,
+        "pdf": 64,
+        "source": "B5-P57",
+        "imageSha256": "5f2f83e835d6c711e52e410dcc95365b93314df1f2865f48ec6872a528d74221",
+        "directPdfMatch": true
+      },
+      {
+        "page": 117,
+        "pdf": 124,
+        "source": "B5-P117",
+        "imageSha256": "34dcd9d6af652f37c9892f6f70a52092a3a4e2b62f67d22ddb094ce6329939c7",
+        "directPdfMatch": true
+      }
+    ],
+    "figureAndQuoteAccepted": 6,
+    "wrongSourcesRejected": 3
+  },
+  "presentation": {
+    "slides": 3,
+    "inserted": [
+      {
+        "slide": 1,
+        "file": "V01-1.glb"
+      },
+      {
+        "slide": 1,
+        "file": "V01-2.glb"
+      },
+      {
+        "slide": 2,
+        "file": "F-B4-P57-1.png"
+      },
+      {
+        "slide": 3,
+        "file": "V02-S04.svg"
+      },
+      {
+        "slide": 3,
+        "file": "V02-S03.svg"
+      }
+    ],
+    "hyperlinks": [
+      {
+        "slide": 1,
+        "shapeName": "旋转分子",
+        "openHTML": "V01.html",
+        "shapeId": 4
+      }
+    ],
+    "unchangedInput": true,
+    "duplicateRejected": true,
+    "embeddedVideoSha256": "8fd2345574cc12fba87813cb824deab5882e61a3e75d32f82714aca897dc6183"
+  }
+}

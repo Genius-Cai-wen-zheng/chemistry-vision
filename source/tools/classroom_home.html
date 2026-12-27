@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f6f7">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>化学视界 · 离线随堂包</title>
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <div class="brand"><span data-i="Box"></span>化学视界</div>
+  <span class="headNote">离线随堂包</span>
+  <nav>
+   <button data-act="prepare"><i data-i="BookOpenText"></i>备课资料</button>
+   <a target="_blank" rel="noopener" href="到校检查.pdf"><i data-i="Clipboard"></i>到校检查</a>
+   <button class="bare" data-act="full" aria-label="全屏" title="全屏"><i data-i="Maximize"></i></button>
+  </nav>
+ </div>
+</header>
+<main class="wrap">
+ <section class="hero" aria-label="样课和可操作的三维模型">
+  <section class="lead">
+   <div class="meta"><b>选择性必修 2</b><span>35 分钟</span><span>12 页</span></div>
+   <h1>分子的空间结构<br>与极性</h1>
+   <p>水和二氧化碳都有极性键，为什么只有水分子有极性？</p>
+   <div class="go">
+    <a class="primary" href="课件/互动课件.html" target="_blank" rel="noopener"><i data-i="Play"></i>开始授课</a>
+    <button data-act="pptx"><i data-i="Presentation"></i>用 PPT 上课</button>
+   </div>
+  </section>
+  <article class="stage" aria-label="随堂模型">
+   <div id="models" role="group" aria-label="选择分子"></div>
+   <div class="middle">
+    <div class="viewport" id="model" role="img" aria-label="水分子球棍模型，可拖动旋转"></div>
+    <section id="formula" aria-live="polite"></section>
+    <div class="zoom">
+     <button data-act="plus" class="bare" aria-label="放大" title="放大"><i data-i="Plus"></i></button>
+     <button data-act="minus" class="bare" aria-label="缩小" title="缩小"><i data-i="Minus"></i></button>
+    </div>
+   </div>
+   <div class="tools" aria-label="调节模型视角">
+    <button data-act="spin" aria-pressed="false"><i data-i="Play"></i>自动旋转</button>
+    <div class="arrows" role="group" aria-label="每次旋转十五度">
+     <button data-act="left" class="bare" aria-label="向左转" title="向左转"><i data-i="ArrowLeft"></i></button>
+     <button data-act="right" class="bare" aria-label="向右转" title="向右转"><i data-i="ArrowRight"></i></button>
+     <button data-act="up" class="bare" aria-label="向上转" title="向上转"><i data-i="ArrowUp"></i></button>
+     <button data-act="down" class="bare" aria-label="向下转" title="向下转"><i data-i="ArrowDown"></i></button>
+    </div>
+    <button data-act="reset"><i data-i="RotateCcw"></i>复位</button>
+   </div>
+  </article>
+ </section>
+ <section class="lessonLinks">
+  <div><h2>课堂演示</h2><span>选一项，直接打开</span></div>
+  <a href="三维/ChemistryVision-3D.html" class="shelf" target="_blank" rel="noopener"><i data-i="Box"></i>三维模型库<i data-i="ArrowUpRight"></i></a>
+ </section>
+ <section class="grid" id="activities" aria-label="按课题打开演示"></section>
+ <noscript>启用 JavaScript 后可操作三维模型。也可以直接打开解压后「课件」「三维」「演示」里的本地文件。</noscript>
+ <footer><span>仅供获授权的教学使用。保持各文件夹的相对位置。</span><button data-act="sources"><i data-i="Info"></i>模型依据和版本</button></footer>
+</main>
+<dialog id="modal">
+ <div class="dialogHead"><h2 id="modalName"></h2><button data-act="close" class="bare" aria-label="关闭"><i data-i="X"></i></button></div>
+ <div id="body"></div>
+</dialog>
+<script src="home.js"></script>
+</body>
+</html>

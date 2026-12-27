@@ -1,0 +1,1748 @@
+{
+ "stats": {
+  "assets": 438,
+  "embedded": 438,
+  "stereospecific": 113,
+  "tetrahedral": 70,
+  "doubleBond": 44,
+  "mutants": 5,
+  "issues": 0
+ },
+ "rdkit": "2026.09.3",
+ "models": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+ "rows": [
+  {
+   "id": "lab/mol/cis2butene",
+   "name": "顺-2-丁烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "e7aa8419753fc0904816cc3de8bd1c35ca7a5d19fa9b15011f029bfc551f9a81",
+   "source": {
+    "file": "glb-049.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview17.glb"
+   },
+   "expected": "IAQRGUVFOMOMEM-ARJAWSKDSA-N",
+   "actual": "IAQRGUVFOMOMEM-ARJAWSKDSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/trans2butene",
+   "name": "反-2-丁烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "72a6fa4a9b3de117022bd4a6474a3947e0bc5d804de48cc7637c308b7fd11f62",
+   "source": {
+    "file": "glb-049.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview19.glb"
+   },
+   "expected": "IAQRGUVFOMOMEM-ONEGZZNKSA-N",
+   "actual": "IAQRGUVFOMOMEM-ONEGZZNKSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/halogenS",
+   "name": "S-溴氯氟甲烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "0429fc457905ed993e50fd403cf3eab6932f0bd464da0c7e706ea1f307637e86",
+   "source": {
+    "file": "glb-073.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview47.glb"
+   },
+   "expected": "YNKZSBSRKWVMEZ-PVQJCKRUSA-N",
+   "actual": "YNKZSBSRKWVMEZ-PVQJCKRUSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/halogenR",
+   "name": "R-溴氯氟甲烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "331469d3760bb248861717a4341a24e44008e5cc49769d67c08a719e88de22d7",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview1.glb"
+   },
+   "expected": "YNKZSBSRKWVMEZ-SFOWXEAESA-N",
+   "actual": "YNKZSBSRKWVMEZ-SFOWXEAESA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/glyceraldehydeR",
+   "name": "D-甘油醛",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "cfc7e5168a92ef33e2ea6617d0ed65b6057240091669f0eaebe50bfda39b211a",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview3.glb"
+   },
+   "expected": "MNQZXJOMYWMBOU-VKHMYHEASA-N",
+   "actual": "MNQZXJOMYWMBOU-VKHMYHEASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/glyceraldehydeS",
+   "name": "L-甘油醛",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "cdf0772ef02cf8d63427d3f099a3b8a3ddb9fb670e9514d2c26c59cf8b063a42",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview5.glb"
+   },
+   "expected": "MNQZXJOMYWMBOU-GSVOUGTGSA-N",
+   "actual": "MNQZXJOMYWMBOU-GSVOUGTGSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/lacticS",
+   "name": "L-乳酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "5676ad792667a0f5074db39317c3a29bd40b4ef697bf76b7892fdf2059d9afea",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview7.glb"
+   },
+   "expected": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+   "actual": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/lacticR",
+   "name": "D-乳酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "6aef60c46b0e373ec06a69a8073bbd1171e05b441d70f1b21e2ccb45929441ad",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview9.glb"
+   },
+   "expected": "JVTAAEKCZFNVCJ-UWTATZPHSA-N",
+   "actual": "JVTAAEKCZFNVCJ-UWTATZPHSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/alanineS",
+   "name": "L-丙氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "c8698de838887e3ff85297bc84dce07aad4a1fe76122f0dfbe93327575cf184f",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview11.glb"
+   },
+   "expected": "QNAYBMKLOCPYGJ-REOHCLBHSA-N",
+   "actual": "QNAYBMKLOCPYGJ-REOHCLBHSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/alanineR",
+   "name": "D-丙氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "d07a11c373715877d237397b2cd21db4f15628f89ed424398d59dd21331540ec",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview13.glb"
+   },
+   "expected": "QNAYBMKLOCPYGJ-UWTATZPHSA-N",
+   "actual": "QNAYBMKLOCPYGJ-UWTATZPHSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/glyala",
+   "name": "甘氨酰-L-丙氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "be56e50d29dbcac325ce6efcb48a9faf4185f50949b1474ee2d7921c7dc7016f",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview17.glb"
+   },
+   "expected": "VPZXBVLAVMBEQI-VKHMYHEASA-N",
+   "actual": "VPZXBVLAVMBEQI-VKHMYHEASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/alagly",
+   "name": "L-丙氨酰甘氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "5cfb4474937e09be2e6a3020143b69128d4c2bcb0bfbf604c73252f8dd565ae0",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview19.glb"
+   },
+   "expected": "CXISPYVYMQWFLE-VKHMYHEASA-N",
+   "actual": "CXISPYVYMQWFLE-VKHMYHEASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/glucoseLin",
+   "name": "链状D-葡萄糖",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "fc5aed85095ed9572b0a18f6bf00d435d82be453061c6c6f07e4d3339acd8c3d",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview21.glb"
+   },
+   "expected": "GZCGUPFRVQAUEE-SLPGGIOYSA-N",
+   "actual": "GZCGUPFRVQAUEE-SLPGGIOYSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/fructoseLin",
+   "name": "链状D-果糖",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "54294b48ef5944bf93e0d24a6f3aa60a0d00958001db6adb3002f9400cab2196",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview23.glb"
+   },
+   "expected": "BJHIKXHVCXFQLS-UYFOZJQFSA-N",
+   "actual": "BJHIKXHVCXFQLS-UYFOZJQFSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/glucoseA",
+   "name": "α-D-吡喃葡萄糖",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "50659217d275f0de862a1326279edc36b3f2216f5b96e3499639ea4e1b5b530e",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview25.glb"
+   },
+   "expected": "WQZGKKKJIJFFOK-DVKNGEFBSA-N",
+   "actual": "WQZGKKKJIJFFOK-DVKNGEFBSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/glucoseB",
+   "name": "β-D-吡喃葡萄糖",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "f5bcb9181cadfc05eb364c24134dcfb577e1fd64860c89a0fec5d6aa7876a36b",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview27.glb"
+   },
+   "expected": "WQZGKKKJIJFFOK-VFUOTHLCSA-N",
+   "actual": "WQZGKKKJIJFFOK-VFUOTHLCSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/fructoseB",
+   "name": "β-D-呋喃果糖",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "2e56eeec88147e3a73a0b6ca8379b1f947464f0ab5ffed91fd7b709a5ee3a3b6",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview29.glb"
+   },
+   "expected": "RFSUNEUAIZKAJO-ARQDHWQXSA-N",
+   "actual": "RFSUNEUAIZKAJO-ARQDHWQXSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/alphamaltose",
+   "name": "α-麦芽糖",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "693206a983f5b6d0e10addc94965fb8c45440cf7d62c267b09d93710f66fc7cc",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview31.glb"
+   },
+   "expected": "GUBGYTABKSRVRQ-ASMJPISFSA-N",
+   "actual": "GUBGYTABKSRVRQ-ASMJPISFSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/sucrose",
+   "name": "蔗糖",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "6e590837a4eaf6d3ff2fa94686ccc1a9523c38f32d8e943e2a85fdb18f8045f3",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview33.glb"
+   },
+   "expected": "CZMRCDWAGMRECN-UGDNZRGBSA-N",
+   "actual": "CZMRCDWAGMRECN-UGDNZRGBSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/ribose",
+   "name": "β-D-呋喃核糖",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "f783f0619a4242dab62534bd7bad6a07bba01880a732a1bb0401f9f1b5aa09d7",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview35.glb"
+   },
+   "expected": "HMFHBZSHGGEWLO-TXICZTDVSA-N",
+   "actual": "HMFHBZSHGGEWLO-TXICZTDVSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/deoxyribose",
+   "name": "β-D-2-脱氧核糖",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "718b5bf2d383d9ac2f5a187adad84db237bb55ad9f3547a2d401a59644961b90",
+   "source": {
+    "file": "glb-097.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview37.glb"
+   },
+   "expected": "PDWIQYODPROSQH-VPENINKCSA-N",
+   "actual": "PDWIQYODPROSQH-VPENINKCSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/artemisinin",
+   "name": "青蒿素",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "983a8d4935a75b2dd9e4dfce70cd75929210966776f3796e1824ef67a33dc81a",
+   "source": {
+    "file": "glb-121.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview1.glb"
+   },
+   "expected": "BLUAFEHZUWYNDE-NNWCWBAJSA-N",
+   "actual": "BLUAFEHZUWYNDE-NNWCWBAJSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/glutamic",
+   "name": "L-谷氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "d417dc64e94c55311ec169cb465421e3be53b8636d4a3810bdd57b2ffb95a921",
+   "source": {
+    "file": "glb-121.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview37.glb"
+   },
+   "expected": "WHUUTDBJXJRKMK-VKHMYHEASA-N",
+   "actual": "WHUUTDBJXJRKMK-VKHMYHEASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/lysine",
+   "name": "L-赖氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "df9d0f63a8c8b0a29a86f78e912332315242c87d14cdcd96d2e4a9906242be0f",
+   "source": {
+    "file": "glb-121.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview39.glb"
+   },
+   "expected": "KDXKERNSBIXSRK-YFKPBYRVSA-N",
+   "actual": "KDXKERNSBIXSRK-YFKPBYRVSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/cysteine",
+   "name": "L-半胱氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "8dcf855a24f5a870ab5d079689a932ce8ae605d5dff92491cd29411c771a5c9c",
+   "source": {
+    "file": "glb-121.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview41.glb"
+   },
+   "expected": "XUJNEKJLAYXESH-REOHCLBHSA-N",
+   "actual": "XUJNEKJLAYXESH-REOHCLBHSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/phenylalanine",
+   "name": "L-苯丙氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "5905737267b42f9dd645b716a69024951d5ff881db6aab9af131f07919229b7c",
+   "source": {
+    "file": "glb-121.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview43.glb"
+   },
+   "expected": "COLNVLDHVKWLRT-QMMMGPOBSA-N",
+   "actual": "COLNVLDHVKWLRT-QMMMGPOBSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/methionine",
+   "name": "L-甲硫氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "9d3d50a31fe3db92c70c177f2607f9c2dd69d62760b7a8c02c50a39875746a36",
+   "source": {
+    "file": "glb-121.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview45.glb"
+   },
+   "expected": "FFEARJCKVFRZRR-BYPYZUCNSA-N",
+   "actual": "FFEARJCKVFRZRR-BYPYZUCNSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/methylButanolS",
+   "name": "(2S)-3-甲基-2-丁醇",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "c857e2085700b5f39eb1f8f9c4fd7b1fce93a27575700199e9ed0607832b2f19",
+   "source": {
+    "file": "glb-121.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview47.glb"
+   },
+   "expected": "MXLMTQWGSQIYOW-YFKPBYRVSA-N",
+   "actual": "MXLMTQWGSQIYOW-YFKPBYRVSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/methylButanolR",
+   "name": "(2R)-3-甲基-2-丁醇",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "1fc864acde0bc30abc2e36f8b00149e93e9aaf3b926ebeeedba73c44dd97fba2",
+   "source": {
+    "file": "glb-145.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview1.glb"
+   },
+   "expected": "MXLMTQWGSQIYOW-RXMQYKEDSA-N",
+   "actual": "MXLMTQWGSQIYOW-RXMQYKEDSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/2butanolS",
+   "name": "(S)-2-丁醇",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "d6dc244c4dc6e009acfaa9619bc622b6c5c655940f2656fdd47691ef30c1af01",
+   "source": {
+    "file": "glb-145.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview17.glb"
+   },
+   "expected": "BTANRVKWQNVYAZ-BYPYZUCNSA-N",
+   "actual": "BTANRVKWQNVYAZ-BYPYZUCNSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/2butanolR",
+   "name": "(R)-2-丁醇",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "d69d2a9a7e9c743789057a0a11de6c5f15b59ee8c60e15b43e75cc8e3f8dbf6f",
+   "source": {
+    "file": "glb-145.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview19.glb"
+   },
+   "expected": "BTANRVKWQNVYAZ-SCSAIBSYSA-N",
+   "actual": "BTANRVKWQNVYAZ-SCSAIBSYSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/hexene2Z",
+   "name": "顺-2-己烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "76fe121d258feb23e01ae5adfb545005cc326ea6d0ec43759e86dfd91b37930c",
+   "source": {
+    "file": "glb-169.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview39.glb"
+   },
+   "expected": "RYPKRALMXUUNKS-HYXAFXHYSA-N",
+   "actual": "RYPKRALMXUUNKS-HYXAFXHYSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/hexene2E",
+   "name": "反-2-己烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "012e500b4c6c6db728bd2a4be3fcf613fb775881a5746dd4dc2765a272fd27e9",
+   "source": {
+    "file": "glb-169.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview41.glb"
+   },
+   "expected": "RYPKRALMXUUNKS-HWKANZROSA-N",
+   "actual": "RYPKRALMXUUNKS-HWKANZROSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/methylpentene42Z",
+   "name": "顺-4-甲基-2-戊烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "55c31e81f70cf2778b358b49e1c2588fb7b8372cea5a5ebd618614083e6dbdf0",
+   "source": {
+    "file": "glb-169.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview43.glb"
+   },
+   "expected": "LGAQJENWWYGFSN-PLNGDYQASA-N",
+   "actual": "LGAQJENWWYGFSN-PLNGDYQASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/methylpentene42E",
+   "name": "反-4-甲基-2-戊烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "f97412e7bcd6ca3aeffdf179569725fd97af5738f5f4e718f51d870463fce676",
+   "source": {
+    "file": "glb-169.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview45.glb"
+   },
+   "expected": "LGAQJENWWYGFSN-SNAWJCMRSA-N",
+   "actual": "LGAQJENWWYGFSN-SNAWJCMRSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/ethylhexene32Z",
+   "name": "(Z)-3-乙基-2-己烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "c0b40f8fe2ac90938964cf60dbfbe5e63976cae58ddaae3474d680c465dc8b37",
+   "source": {
+    "file": "glb-169.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview47.glb"
+   },
+   "expected": "QEMJIDSLEPYRLM-YVMONPNESA-N",
+   "actual": "QEMJIDSLEPYRLM-YVMONPNESA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/ethylhexene32E",
+   "name": "(E)-3-乙基-2-己烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "6cf20581e3c9e8a5971e2ebb075e8648f0459c5641a14c2e9d00390522fc4348",
+   "source": {
+    "file": "glb-193.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview1.glb"
+   },
+   "expected": "QEMJIDSLEPYRLM-VMPITWQZSA-N",
+   "actual": "QEMJIDSLEPYRLM-VMPITWQZSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/hexadieneEE",
+   "name": "(2E,4E)-2,4-己二烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "1cacaeaada2054cbf73a98602c7eff5a4617abdcf61ba3109949fef610379458",
+   "source": {
+    "file": "glb-193.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview3.glb"
+   },
+   "expected": "APPOKADJQUIAHP-GGWOSOGESA-N",
+   "actual": "APPOKADJQUIAHP-GGWOSOGESA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/hexadieneEZ",
+   "name": "(2E,4Z)-2,4-己二烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "ffa4f158fa62263cb6e62d3482e3910012b14b272719539f5c6e05d43088f3d9",
+   "source": {
+    "file": "glb-193.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview5.glb"
+   },
+   "expected": "APPOKADJQUIAHP-CIIODKQPSA-N",
+   "actual": "APPOKADJQUIAHP-CIIODKQPSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/hexadieneZZ",
+   "name": "(2Z,4Z)-2,4-己二烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "9fc67d258c9e905b7781b375a9324083c7993c980881a6ae65c20fdd0ae97b16",
+   "source": {
+    "file": "glb-193.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview7.glb"
+   },
+   "expected": "APPOKADJQUIAHP-GLIMQPGKSA-N",
+   "actual": "APPOKADJQUIAHP-GLIMQPGKSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/trimethylpentane223S",
+   "name": "(3S)-2,2,3-三甲基戊烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "fc0aee10c9d01466ebd75669106a24c0942e13794192f83aebf106ddde36363d",
+   "source": {
+    "file": "glb-193.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview17.glb"
+   },
+   "expected": "XTDQDBVBDLYELW-ZETCQYMHSA-N",
+   "actual": "XTDQDBVBDLYELW-ZETCQYMHSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/trimethylpentane223R",
+   "name": "(3R)-2,2,3-三甲基戊烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "ce024e750a2016cd84d00c8ce9b502223ead5f25c80da0319394ba8a5ba902f9",
+   "source": {
+    "file": "glb-193.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview19.glb"
+   },
+   "expected": "XTDQDBVBDLYELW-SSDOTTSWSA-N",
+   "actual": "XTDQDBVBDLYELW-SSDOTTSWSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/secButylbenzeneS",
+   "name": "(S)-仲丁苯",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "c10344ab624d37d403cbe48c280449837b3513b9be390a5a0c8700ec83d4d3a7",
+   "source": {
+    "file": "glb-193.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview41.glb"
+   },
+   "expected": "ZJMWRROPUADPEA-VIFPVBQESA-N",
+   "actual": "ZJMWRROPUADPEA-VIFPVBQESA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/secButylbenzeneR",
+   "name": "(R)-仲丁苯",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "dfe5e1b4b510abea94ff161c21f954b061e8d5cf935882cdd34acb955ec79d8e",
+   "source": {
+    "file": "glb-193.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview43.glb"
+   },
+   "expected": "ZJMWRROPUADPEA-SECBINFHSA-N",
+   "actual": "ZJMWRROPUADPEA-SECBINFHSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/diphenylbutadiene",
+   "name": "(1E,3E)-1,4-二苯基-1,3-丁二烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "47d6d2d2794adf1c7cbaa349b9972a2f139c237e0fa4fce8f4a767dc655ab2fa",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview11.glb"
+   },
+   "expected": "JFLKFZNIIQFQBS-FNCQTZNRSA-N",
+   "actual": "JFLKFZNIIQFQBS-FNCQTZNRSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/pentadieneZ",
+   "name": "(Z)-1,3-戊二烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "833694ef47bf851e15fd04f7da111b57d93e9b989c272d99652e58a9dc61e3b7",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview13.glb"
+   },
+   "expected": "PMJHHCWVYXUKFD-PLNGDYQASA-N",
+   "actual": "PMJHHCWVYXUKFD-PLNGDYQASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/pentadieneE",
+   "name": "(E)-1,3-戊二烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "8d88f9dfd42e14845127d7104792fa8421c89f0d2f7f39ed3a26961fed6df38f",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview15.glb"
+   },
+   "expected": "PMJHHCWVYXUKFD-SNAWJCMRSA-N",
+   "actual": "PMJHHCWVYXUKFD-SNAWJCMRSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/dichloroetheneZ",
+   "name": "顺-1,2-二氯乙烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "c3cfd0a8b31d3856fea925c0793211536f5e32a7421886881db64e2617bf7b39",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview21.glb"
+   },
+   "expected": "KFUSEUYYWQURPO-UPHRSURJSA-N",
+   "actual": "KFUSEUYYWQURPO-UPHRSURJSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/dichloroetheneE",
+   "name": "反-1,2-二氯乙烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "90abccf5f2b224b399c4cfad5a90c37345133b1270925eb26e815fd391a16de2",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview23.glb"
+   },
+   "expected": "KFUSEUYYWQURPO-OWOJBTEDSA-N",
+   "actual": "KFUSEUYYWQURPO-OWOJBTEDSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/dibromoetheneZ",
+   "name": "顺-1,2-二溴乙烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "e57f316e25991bd6a3a23ac51b1fb0f757d3e3017472189c854ffebeb4052bc2",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview27.glb"
+   },
+   "expected": "UWTUEMKLYAGTNQ-UPHRSURJSA-N",
+   "actual": "UWTUEMKLYAGTNQ-UPHRSURJSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/dibromoetheneE",
+   "name": "反-1,2-二溴乙烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "c3c06ad0c352d1e14bb7ef72c7a6b5b43428126a3710cf70eedd1b6ce37be7e5",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview29.glb"
+   },
+   "expected": "UWTUEMKLYAGTNQ-OWOJBTEDSA-N",
+   "actual": "UWTUEMKLYAGTNQ-OWOJBTEDSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/dibromopropaneS",
+   "name": "(S)-1,2-二溴丙烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "86e3ab1672d718c27d79da8b79f0685cd8913af98a5dbf3920efd6b7cc1f7f8a",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview33.glb"
+   },
+   "expected": "XFNJYAKDBJUJAJ-VKHMYHEASA-N",
+   "actual": "XFNJYAKDBJUJAJ-VKHMYHEASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/dibromopropaneR",
+   "name": "(R)-1,2-二溴丙烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "7b048e4ea3e2d90d70081ba468d8820ec33179e581ee8d288362a92f67cebf3f",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview35.glb"
+   },
+   "expected": "XFNJYAKDBJUJAJ-GSVOUGTGSA-N",
+   "actual": "XFNJYAKDBJUJAJ-GSVOUGTGSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/mesoDibromobutane",
+   "name": "内消旋-2,3-二溴丁烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "87edfd885fb1c6bd167da772b9bdc96acd57fccdf9dbff920cd8c195da2a473f",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview37.glb"
+   },
+   "expected": "BXXWFOGWXLJPPA-ZXZARUISSA-N",
+   "actual": "BXXWFOGWXLJPPA-ZXZARUISSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/dichloropropaneS",
+   "name": "(S)-1,2-二氯丙烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "e26238e5230a70330ae5951c9a64de95bb5449800afdaac1a98661f80d9b8a0f",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview41.glb"
+   },
+   "expected": "KNKRKFALVUDBJE-VKHMYHEASA-N",
+   "actual": "KNKRKFALVUDBJE-VKHMYHEASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/dichloropropaneR",
+   "name": "(R)-1,2-二氯丙烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "826ccbdf410d00bd637d2d3bdef1a827fcc3e5c46423bb298decd3658a3a5ec8",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview43.glb"
+   },
+   "expected": "KNKRKFALVUDBJE-GSVOUGTGSA-N",
+   "actual": "KNKRKFALVUDBJE-GSVOUGTGSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/butenediClZ",
+   "name": "顺-1,4-二氯-2-丁烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "979ed8ecad10259216a9514b57b8c949311540e8d3887c9e61b61016681b5226",
+   "source": {
+    "file": "glb-217.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview47.glb"
+   },
+   "expected": "FQDIANVAWVHZIR-UPHRSURJSA-N",
+   "actual": "FQDIANVAWVHZIR-UPHRSURJSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/butenediClE",
+   "name": "反-1,4-二氯-2-丁烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "fc5c336248078f8a871dbb3b4e84245e5390988f6da8fbc55ac3cd4b877795d5",
+   "source": {
+    "file": "glb-241.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview1.glb"
+   },
+   "expected": "FQDIANVAWVHZIR-OWOJBTEDSA-N",
+   "actual": "FQDIANVAWVHZIR-OWOJBTEDSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/halothaneS",
+   "name": "(S)-氟烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "21400bae09eac92feee3d80091e0f4ddff5fe91115db68b37ba09b447aecedec",
+   "source": {
+    "file": "glb-241.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview3.glb"
+   },
+   "expected": "BCQZXOMGPXTTIC-PVQJCKRUSA-N",
+   "actual": "BCQZXOMGPXTTIC-PVQJCKRUSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/halothaneR",
+   "name": "(R)-氟烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "4530c1f81cdcb4effd6e97b58866f73c638fb9bfdc6e7b3ce4a55b496d731110",
+   "source": {
+    "file": "glb-241.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview5.glb"
+   },
+   "expected": "BCQZXOMGPXTTIC-SFOWXEAESA-N",
+   "actual": "BCQZXOMGPXTTIC-SFOWXEAESA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/bisDemethoxycurcumin",
+   "name": "双去甲氧基姜黄素",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "24e92dc3268c6cef74566d452d9e3b98e84eb059529ef619b649d4ebb362d7c5",
+   "source": {
+    "file": "glb-241.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview47.glb"
+   },
+   "expected": "PREBVFJICNPEKM-YDWXAUTNSA-N",
+   "actual": "PREBVFJICNPEKM-YDWXAUTNSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/buteneDiolZ",
+   "name": "顺-2-丁烯-1,4-二醇",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "8cc668abcb7f0ce2626e081fbf18d9691cceec3f0d55f8aeac4e253177e3c392",
+   "source": {
+    "file": "glb-265.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview9.glb"
+   },
+   "expected": "ORTVZLZNOYNASJ-UPHRSURJSA-N",
+   "actual": "ORTVZLZNOYNASJ-UPHRSURJSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/buteneDiolE",
+   "name": "反-2-丁烯-1,4-二醇",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "e629a390e8d6d2aa5f49483f077e5d4e81be527ae6b90eca77ece12e4eb0dede",
+   "source": {
+    "file": "glb-265.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview11.glb"
+   },
+   "expected": "ORTVZLZNOYNASJ-OWOJBTEDSA-N",
+   "actual": "ORTVZLZNOYNASJ-OWOJBTEDSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/methylbutanal2S",
+   "name": "(S)-2-甲基丁醛",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "fa7dd5b04958dbb4018e553d05e2cc5ae3c45dd544b6aa1c2b7f6c695cb4bbaa",
+   "source": {
+    "file": "glb-265.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview31.glb"
+   },
+   "expected": "BYGQBDHUGHBGMD-YFKPBYRVSA-N",
+   "actual": "BYGQBDHUGHBGMD-YFKPBYRVSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/methylbutanal2R",
+   "name": "(R)-2-甲基丁醛",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "dbdab62632e59125bccc0901b7d470b92531496d932f0356d7406a4a68369adb",
+   "source": {
+    "file": "glb-265.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview33.glb"
+   },
+   "expected": "BYGQBDHUGHBGMD-RXMQYKEDSA-N",
+   "actual": "BYGQBDHUGHBGMD-RXMQYKEDSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/lactonitrileS",
+   "name": "(S)-2-羟基丙腈",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "9eb1e42e063f03ae9b80a2fb9c2484cfd71196bfb85079cee63594ffca8cfe8d",
+   "source": {
+    "file": "glb-265.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview47.glb"
+   },
+   "expected": "WOFDVDFSGLBFAC-VKHMYHEASA-N",
+   "actual": "WOFDVDFSGLBFAC-VKHMYHEASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/lactonitrileR",
+   "name": "(R)-2-羟基丙腈",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "987a7f909fe05355e8495db943be0110e4cd2af808164e5de8127f2239ae2c1e",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview1.glb"
+   },
+   "expected": "WOFDVDFSGLBFAC-GSVOUGTGSA-N",
+   "actual": "WOFDVDFSGLBFAC-GSVOUGTGSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/aldolS",
+   "name": "(S)-3-羟基丁醛",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "d0269e411bf29639e606e68acab111573fc77234788bfaa122db5e6caf9e07ab",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview5.glb"
+   },
+   "expected": "HSJKGGMUJITCBW-BYPYZUCNSA-N",
+   "actual": "HSJKGGMUJITCBW-BYPYZUCNSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/aldolR",
+   "name": "(R)-3-羟基丁醛",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "f41057acbf1e0b2799c20b174a49a78d861bc7dcf69d5c9330f01674fdee2658",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview7.glb"
+   },
+   "expected": "HSJKGGMUJITCBW-SCSAIBSYSA-N",
+   "actual": "HSJKGGMUJITCBW-SCSAIBSYSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/crotonaldehydeZ",
+   "name": "顺-2-丁烯醛",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "9167103de0f48e6fad68546ceb7a4bf47c7ce1e6562353ca3b8dfb781fc9b994",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview9.glb"
+   },
+   "expected": "MLUCVPSAIODCQM-IHWYPQMZSA-N",
+   "actual": "MLUCVPSAIODCQM-IHWYPQMZSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/crotonaldehydeE",
+   "name": "反-2-丁烯醛",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "b6a71bcbdb916eca144c0fba576280ab4eb1ccd9d9df38b175ea627eaa6a969e",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview11.glb"
+   },
+   "expected": "MLUCVPSAIODCQM-NSCUHMNNSA-N",
+   "actual": "MLUCVPSAIODCQM-NSCUHMNNSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/retinol",
+   "name": "全反式维生素A",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "576dca66b51d241288d8539d70bfe08a5ac6a9b6a6a5ee5ae664706be4d59c5d",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview15.glb"
+   },
+   "expected": "FPIPGXGPPPQFEQ-OVSJKPMPSA-N",
+   "actual": "FPIPGXGPPPQFEQ-OVSJKPMPSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/retinal",
+   "name": "全反式视黄醛",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "110a148ba28371520b53c812772232a8203a4e118c8acc9046f83f3b4f5e362b",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview17.glb"
+   },
+   "expected": "NCYCYZXNIZJOKI-OVSJKPMPSA-N",
+   "actual": "NCYCYZXNIZJOKI-OVSJKPMPSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicS",
+   "name": "(S)-2-氯丙酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "d60cf01ad79316b7a3cbad1eef28dbcf26b436898b49a31be0378670d8cde448",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview19.glb"
+   },
+   "expected": "GAWAYYRQGQZKCR-REOHCLBHSA-N",
+   "actual": "GAWAYYRQGQZKCR-REOHCLBHSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicR",
+   "name": "(R)-2-氯丙酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "ac054aa871d44e49edd906deff0259af5be3befa083e6e7410c68be8af2a2f81",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview21.glb"
+   },
+   "expected": "GAWAYYRQGQZKCR-UWTATZPHSA-N",
+   "actual": "GAWAYYRQGQZKCR-UWTATZPHSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/maleic",
+   "name": "顺丁烯二酸",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "6e0ce83397fd5e2a6948f487ee6ebfd99c52d72d7d80d18881b5126004d672bd",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview29.glb"
+   },
+   "expected": "VZCYOOQTPOCHFL-UPHRSURJSA-N",
+   "actual": "VZCYOOQTPOCHFL-UPHRSURJSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/fumaric",
+   "name": "反丁烯二酸",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "8345eca9dd7c65e6cbae095ad9ff63a4117388a0b6a566a770892af7c120257c",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview31.glb"
+   },
+   "expected": "VZCYOOQTPOCHFL-OWOJBTEDSA-N",
+   "actual": "VZCYOOQTPOCHFL-OWOJBTEDSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/malicS",
+   "name": "L-苹果酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "511899398d7f9dedcf4fa4d0035d285ca9759ac409bcf25f30aafa7f76c528a3",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview33.glb"
+   },
+   "expected": "BJEPYKJPYRNKOW-REOHCLBHSA-N",
+   "actual": "BJEPYKJPYRNKOW-REOHCLBHSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/tartaric",
+   "name": "(2R,3R)-酒石酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "f290cd6a4d0f3002541225275a6d37687086362aa5b929371278ab0d751b860d",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview35.glb"
+   },
+   "expected": "FEWJPZIEWOKRBE-JCYAYHJZSA-N",
+   "actual": "FEWJPZIEWOKRBE-JCYAYHJZSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/chlorogenic",
+   "name": "绿原酸",
+   "tetrahedral": true,
+   "doubleBond": true,
+   "sha256": "cb91d0f21d810638efa8c2d5f2d2dae23da284e286001da63a317d67ec21467e",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview41.glb"
+   },
+   "expected": "CWVRJTMFETXNAD-JUHZACGLSA-N",
+   "actual": "CWVRJTMFETXNAD-JUHZACGLSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/oleic",
+   "name": "油酸",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "9fddeb61441a0d1a4b1bf7e3b308c392cb81561f3b38047692cc8920ae703c1e",
+   "source": {
+    "file": "glb-289.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview47.glb"
+   },
+   "expected": "ZQPPMHVWECSIRJ-KTKRTIGZSA-N",
+   "actual": "ZQPPMHVWECSIRJ-KTKRTIGZSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/elaidic",
+   "name": "反油酸",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "15945fe9ed631f174cc4402766d5f2aba719e1c2eed38639d0eaea699a71ff0d",
+   "source": {
+    "file": "glb-313.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview1.glb"
+   },
+   "expected": "ZQPPMHVWECSIRJ-MDZDMXLPSA-N",
+   "actual": "ZQPPMHVWECSIRJ-MDZDMXLPSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/linoleic",
+   "name": "亚油酸",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "a92e17a764fc95265e647caaff7a4875ddf5fd767cc301aae4fe4aaec59c89b4",
+   "source": {
+    "file": "glb-313.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview3.glb"
+   },
+   "expected": "OYHQOLUKZRVURQ-HZJYTTRNSA-N",
+   "actual": "OYHQOLUKZRVURQ-HZJYTTRNSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/valine",
+   "name": "L-缬氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "cea6bdb78ed3907d86d2370fb4ec541fe3dac2f05b0f981ab2fbe3adf27644e8",
+   "source": {
+    "file": "glb-313.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview47.glb"
+   },
+   "expected": "KZSNJWFQEVHDMF-BYPYZUCNSA-N",
+   "actual": "KZSNJWFQEVHDMF-BYPYZUCNSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/leucine",
+   "name": "L-亮氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "97dd32e0331c0c6914b0a2571a4852bac4902a25312788ffe1b24ff89e53b3cb",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview1.glb"
+   },
+   "expected": "ROHFNLRQFUQHCH-YFKPBYRVSA-N",
+   "actual": "ROHFNLRQFUQHCH-YFKPBYRVSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/ile",
+   "name": "L-异亮氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "b7180c94cca34c60d66c6ca1debb78f11440578a240c6d05191a4c20816e8934",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview3.glb"
+   },
+   "expected": "AGPKZVBTJJNPAG-WHFBIAKZSA-N",
+   "actual": "AGPKZVBTJJNPAG-WHFBIAKZSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/thr",
+   "name": "L-苏氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "99bd11b66c5115519110dbafc3f64e4314c013c3a814ac48c486ea0ee159d3e6",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview5.glb"
+   },
+   "expected": "AYFVYJQAPQTCCC-GBXIJSLDSA-N",
+   "actual": "AYFVYJQAPQTCCC-GBXIJSLDSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/trp",
+   "name": "L-色氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "194a3a3d598dd3499dcd94a70c644b83e4053bfa6ce3085c4b8089620d6a95c6",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview7.glb"
+   },
+   "expected": "QIVBCDIJIAJPQS-VIFPVBQESA-N",
+   "actual": "QIVBCDIJIAJPQS-VIFPVBQESA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/alanineDipep",
+   "name": "L-丙氨酰-L-丙氨酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "7af449691e2c1381f55f1b710820773863ec90566d81dbe01e00ce4f8585c7b2",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview9.glb"
+   },
+   "expected": "DEFJQIDDEAULHB-IMJSIDKUSA-N",
+   "actual": "DEFJQIDDEAULHB-IMJSIDKUSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/glutathione",
+   "name": "还原型谷胱甘肽",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "85a5b5c97290bad3605e98e98f487d78dbdb4ffffcbac8b07ce153a0366ababa",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview11.glb"
+   },
+   "expected": "RWSXRVCMGQZWBV-WDSKDSINSA-N",
+   "actual": "RWSXRVCMGQZWBV-WDSKDSINSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/vitaminc",
+   "name": "维生素C",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "83e0f8c852be489741807942dd6930ead9882b539f2a228a514ab1af53a66db4",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview13.glb"
+   },
+   "expected": "CIWBSHSKHKDKBQ-JLAZNSOCSA-N",
+   "actual": "CIWBSHSKHKDKBQ-JLAZNSOCSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeE",
+   "name": "反式邻羟基肉桂醛",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "5595d5a038763bf84e3f425884fd7b5bdc83628c7219ef5e45a851b65c20427e",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview19.glb"
+   },
+   "expected": "BSDNZCQPDVTDET-HWKANZROSA-N",
+   "actual": "BSDNZCQPDVTDET-HWKANZROSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeZ",
+   "name": "顺式邻羟基肉桂醛",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "37e1077e282240b1df1ad55a07aafb0bbe9ab7ae99ea1d18c568a112da486cd6",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview21.glb"
+   },
+   "expected": "BSDNZCQPDVTDET-HYXAFXHYSA-N",
+   "actual": "BSDNZCQPDVTDET-HYXAFXHYSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/oCoumaricE",
+   "name": "反式邻羟基肉桂酸",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "ec42200b38000b009115189fbd08df6cd73ed5ab79d84bab1f4bdb213ff34e2d",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview23.glb"
+   },
+   "expected": "PMOWTIHVNWZYFI-AATRIKPKSA-N",
+   "actual": "PMOWTIHVNWZYFI-AATRIKPKSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/oCoumaricZ",
+   "name": "顺式邻羟基肉桂酸",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "0e5664a87aa43ca7a58ed67001ae68764917214c61f007e3be3623172c2a13ac",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview25.glb"
+   },
+   "expected": "PMOWTIHVNWZYFI-WAYWQWQTSA-N",
+   "actual": "PMOWTIHVNWZYFI-WAYWQWQTSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/epichlorohydrinS",
+   "name": "(S)-环氧氯丙烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "31a58717a0e48ce2aa3b95ba861a9549b9b9164da9df8523d96c9c3e60d60362",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview43.glb"
+   },
+   "expected": "BRLQWZUYTZBJKN-GSVOUGTGSA-N",
+   "actual": "BRLQWZUYTZBJKN-GSVOUGTGSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/epichlorohydrinR",
+   "name": "(R)-环氧氯丙烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "c832b132343759f64eff6f0cc77a3e1c518b8f774347a7e0bf807f878caa14a9",
+   "source": {
+    "file": "glb-337.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview45.glb"
+   },
+   "expected": "BRLQWZUYTZBJKN-VKHMYHEASA-N",
+   "actual": "BRLQWZUYTZBJKN-VKHMYHEASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/butenoicZ",
+   "name": "顺-2-丁烯酸",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "da57b05422154591830ad0887372502feee4aa0d605d7c1b19f2bc5ea9dcc913",
+   "source": {
+    "file": "glb-361.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview9.glb"
+   },
+   "expected": "LDHQCZJRKDOVOX-IHWYPQMZSA-N",
+   "actual": "LDHQCZJRKDOVOX-IHWYPQMZSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/butenoicE",
+   "name": "反-2-丁烯酸",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "f258040ba057afd4b64a9a2f0ba97b28c34ed538438390ebb4fca7f35006783f",
+   "source": {
+    "file": "glb-361.pptx",
+    "slide": "ppt/slides/slide9.xml",
+    "part": "ppt/media/chemview11.glb"
+   },
+   "expected": "LDHQCZJRKDOVOX-NSCUHMNNSA-N",
+   "actual": "LDHQCZJRKDOVOX-NSCUHMNNSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicS",
+   "name": "(S)-3-羟基-3-苯基丙酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "f383f34f46ca1e3d026774c55e40b922c95930f8aea14fac25ef1fc643da5738",
+   "source": {
+    "file": "glb-361.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview17.glb"
+   },
+   "expected": "AYOLELPCNDVZKZ-QMMMGPOBSA-N",
+   "actual": "AYOLELPCNDVZKZ-QMMMGPOBSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicR",
+   "name": "(R)-3-羟基-3-苯基丙酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "85f4437b0acbab67d905c74e6c2232500217f61420b2541977395cc57c44a664",
+   "source": {
+    "file": "glb-361.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview19.glb"
+   },
+   "expected": "AYOLELPCNDVZKZ-MRVPVSSYSA-N",
+   "actual": "AYOLELPCNDVZKZ-MRVPVSSYSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/cinnamicE",
+   "name": "反式肉桂酸",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "e453e12b440335e92d0ced2abb6bf41200fe88129f0ae2c08f401b99f7accfe9",
+   "source": {
+    "file": "glb-361.pptx",
+    "slide": "ppt/slides/slide2.xml",
+    "part": "ppt/media/chemview21.glb"
+   },
+   "expected": "WBYWAXJHAXSJNI-VOTSOKGWSA-N",
+   "actual": "WBYWAXJHAXSJNI-VOTSOKGWSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateS",
+   "name": "(S)-碳酸丙烯酯",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "12eb165acb83b5d54a177c74803ab5640e1637386ea4b4e8d963836178bc6ce9",
+   "source": {
+    "file": "glb-361.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview31.glb"
+   },
+   "expected": "RUOJZAUFBMNUDX-VKHMYHEASA-N",
+   "actual": "RUOJZAUFBMNUDX-VKHMYHEASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateR",
+   "name": "(R)-碳酸丙烯酯",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "730e452c134ea3b242c1524c2f3abb9db07f504214dc4a2a91f694adfe1c3ff3",
+   "source": {
+    "file": "glb-361.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview33.glb"
+   },
+   "expected": "RUOJZAUFBMNUDX-GSVOUGTGSA-N",
+   "actual": "RUOJZAUFBMNUDX-GSVOUGTGSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateS",
+   "name": "(S)-碳酸丁烯酯",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "e1914dabb56baba967bc78afbf1ec26e452ab396ed130107deee722a1fb65694",
+   "source": {
+    "file": "glb-361.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview35.glb"
+   },
+   "expected": "ZZXUZKXVROWEIF-BYPYZUCNSA-N",
+   "actual": "ZZXUZKXVROWEIF-BYPYZUCNSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateR",
+   "name": "(R)-碳酸丁烯酯",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "1c501dc28c4c711ce667a39adb6cf9198a15c095d6f46879f081a28819ee284c",
+   "source": {
+    "file": "glb-361.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview37.glb"
+   },
+   "expected": "ZZXUZKXVROWEIF-SCSAIBSYSA-N",
+   "actual": "ZZXUZKXVROWEIF-SCSAIBSYSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/aminobutyricS",
+   "name": "L-2-氨基丁酸",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "48cf3113202ccf7205ee2e44b2b39459ac866df7e4acfae0715664cf9f06ccbd",
+   "source": {
+    "file": "glb-385.pptx",
+    "slide": "ppt/slides/slide3.xml",
+    "part": "ppt/media/chemview25.glb"
+   },
+   "expected": "QWCKQJZIFLGMSD-VKHMYHEASA-N",
+   "actual": "QWCKQJZIFLGMSD-VKHMYHEASA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/hexene3Z",
+   "name": "顺-3-己烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "a656a13ea6cae006a80e26430944460362bcc627644ab9105ca5bd8bf87e99e3",
+   "source": {
+    "file": "glb-385.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview35.glb"
+   },
+   "expected": "ZQDPJFUHLCOCRG-WAYWQWQTSA-N",
+   "actual": "ZQDPJFUHLCOCRG-WAYWQWQTSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/hexene3E",
+   "name": "反-3-己烯",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "42a498bde1610bacae5a31c27dd650a5f96b3dae2592e88289781e997ac765fd",
+   "source": {
+    "file": "glb-385.pptx",
+    "slide": "ppt/slides/slide4.xml",
+    "part": "ppt/media/chemview37.glb"
+   },
+   "expected": "ZQDPJFUHLCOCRG-AATRIKPKSA-N",
+   "actual": "ZQDPJFUHLCOCRG-AATRIKPKSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/dimethylethylheptaneRR",
+   "name": "2,4-二甲基-3-乙基庚烷",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "67aa638cefa8f2acaf8f996f477644467d0e462fd313ad236d8da097aee0ca75",
+   "source": {
+    "file": "glb-385.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview43.glb"
+   },
+   "expected": "OBCGEYFMJYXFJV-GHMZBOCLSA-N",
+   "actual": "OBCGEYFMJYXFJV-GHMZBOCLSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/jasmineE",
+   "name": "题图茉莉醛（E）",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "8e30ca316d728869cc51231fdfb7304f965665db1caeb29125ff77228a89c7b0",
+   "source": {
+    "file": "glb-385.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview45.glb"
+   },
+   "expected": "YUAITQQHORRQFR-SDNWHVSQSA-N",
+   "actual": "YUAITQQHORRQFR-SDNWHVSQSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/jasmineZ",
+   "name": "题图茉莉醛（Z）",
+   "tetrahedral": false,
+   "doubleBond": true,
+   "sha256": "e18cb3fb0f7057d5cc72cd4c1aa71be4a786f3697b7b16e3af4d009f05b11663",
+   "source": {
+    "file": "glb-385.pptx",
+    "slide": "ppt/slides/slide5.xml",
+    "part": "ppt/media/chemview47.glb"
+   },
+   "expected": "YUAITQQHORRQFR-KAMYIIQDSA-N",
+   "actual": "YUAITQQHORRQFR-KAMYIIQDSA-N",
+   "passed": true
+  },
+  {
+   "id": "lab/mol/artemether",
+   "name": "蒿甲醚",
+   "tetrahedral": true,
+   "doubleBond": false,
+   "sha256": "fd67e699d353bbda60063ddee73dd60c65987cf39bd943cbfa00cea32aaa0a9f",
+   "source": {
+    "file": "glb-409.pptx",
+    "slide": "ppt/slides/slide1.xml",
+    "part": "ppt/media/chemview1.glb"
+   },
+   "expected": "SXYIRMFQILZOAM-HVNFFKDJSA-N",
+   "actual": "SXYIRMFQILZOAM-HVNFFKDJSA-N",
+   "passed": true
+  }
+ ],
+ "mutations": [
+  {
+   "id": "lab/mol/halogenS",
+   "change": "reflect a single axis",
+   "expected": "YNKZSBSRKWVMEZ-PVQJCKRUSA-N",
+   "mutant": "YNKZSBSRKWVMEZ-SFOWXEAESA-N",
+   "rejected": true
+  },
+  {
+   "id": "lab/mol/lacticR",
+   "change": "reflect a single axis",
+   "expected": "JVTAAEKCZFNVCJ-UWTATZPHSA-N",
+   "mutant": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+   "rejected": true
+  },
+  {
+   "id": "lab/mol/alanineS",
+   "change": "reflect a single axis",
+   "expected": "QNAYBMKLOCPYGJ-REOHCLBHSA-N",
+   "mutant": "QNAYBMKLOCPYGJ-UWTATZPHSA-N",
+   "rejected": true
+  },
+  {
+   "id": "lab/mol/dichloroetheneE",
+   "change": "swap sites on one alkene carbon",
+   "expected": "KFUSEUYYWQURPO-OWOJBTEDSA-N",
+   "mutant": "KFUSEUYYWQURPO-UPHRSURJSA-N",
+   "rejected": true
+  },
+  {
+   "id": "lab/mol/dibromoetheneZ",
+   "change": "swap sites on one alkene carbon",
+   "expected": "UWTUEMKLYAGTNQ-UPHRSURJSA-N",
+   "mutant": "UWTUEMKLYAGTNQ-OWOJBTEDSA-N",
+   "rejected": true
+  }
+ ],
+ "issues": []
+}

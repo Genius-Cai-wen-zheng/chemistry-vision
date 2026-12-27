@@ -1,0 +1,98 @@
+{
+ "version": {
+  "version": "1.0.0",
+  "build": "fb37c21bd6369d8c",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "zip": "ChemistryVision-Classroom.zip",
+ "files": 471,
+ "size": 48743357,
+ "sha256": "168dc574d2f474cd26ad5b6185de11cfd13fe94b50fc57529b1125d040195f43",
+ "name": "00-打开化学视界.html",
+ "homeSHA": "5b824558addffd5ba8170b31ffff862b7148a1e76be4bef60fccba4c78689027",
+ "manifest": "b4163bc0f84fcbc831fbe743020fe28066e0fd1af58e5e3b74d63478115b6ddf",
+ "entries": [
+  {
+   "id": "demos/ions",
+   "book": "必修一",
+   "source": "B1-P61",
+   "pages": [],
+   "title": "氯化银沉淀",
+   "activity": "混合两种溶液，观察哪些离子形成沉淀。",
+   "href": "演示/01-氯化银沉淀.html",
+   "icon": "FlaskConical"
+  },
+  {
+   "id": "demos/organic/2",
+   "book": "必修二",
+   "source": "B2-P110",
+   "pages": [
+    "B5-P48",
+    "B5-P64",
+    "B5-P117",
+    "B5-P70",
+    "B5-P130",
+    "B4-P53",
+    "B4-P39",
+    "B4-P57"
+   ],
+   "title": "乙醇氧化",
+   "activity": "找到羟基，比较氧化前后的局部结构。",
+   "href": "演示/02-乙醇氧化.html",
+   "icon": "Atom"
+  },
+  {
+   "id": "demos/motion",
+   "book": "选必 1",
+   "source": "B3-P78",
+   "pages": [
+    "B3-P79"
+   ],
+   "title": "氯原子与氢分子碰撞",
+   "activity": "改变入射条件，观察断键、成键与散射。",
+   "href": "演示/03-分子碰撞.html",
+   "icon": "Move3d"
+  },
+  {
+   "id": "demos/ph",
+   "book": "选必 1",
+   "source": "B3-P135",
+   "pages": [],
+   "title": "强酸强碱滴定",
+   "activity": "调节滴入体积，寻找曲线的突跃区间。",
+   "href": "演示/04-强酸强碱滴定.html",
+   "icon": "ChartSpline"
+  },
+  {
+   "id": "lab/mol/H2O/NH3",
+   "book": "选必 2",
+   "source": "B4-P44",
+   "pages": [
+    "B4-P57",
+    "B4-P51",
+    "B4-P53",
+    "B4-P54"
+   ],
+   "title": "水与氨的空间结构",
+   "activity": "分别测量 H—O—H 与 H—N—H 键角。",
+   "href": "三维/ChemistryVision-3D.html#lab/mol/H2O/NH3",
+   "icon": "Ruler"
+  },
+  {
+   "id": "demos/organic/56",
+   "book": "选必 3",
+   "source": "B5-P117",
+   "pages": [
+    "B5-P52",
+    "B5-P56",
+    "B5-P54",
+    "B4-P50",
+    "B4-P57"
+   ],
+   "title": "溴乙烷的消去",
+   "activity": "对照试剂与反应条件，判断烯烃的生成。",
+   "href": "演示/06-溴乙烷消去.html",
+   "icon": "FlaskRound"
+  }
+ ]
+}

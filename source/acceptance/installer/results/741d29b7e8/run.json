@@ -1,0 +1,77 @@
+{
+  "manifest": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "system": "Linux",
+  "architecture": "x86_64",
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "suite": {
+    "cases.json": "1a032749ca9867d207edbd00baddbe6699f53e017417e844cf6ac8488b89b74e",
+    "check.py": "2ee49c60c72ec01eb1758b6ee7ca7cf9ad663c43e94762fe144b92847d68f33f",
+    "courseware.py": "1a3f522d19dab3bf404701a7f1710ec144b0db5146bf672cf23e41f489566778",
+    "crosspage.py": "2521719fc8519173e4d73d79afe6f82ad9f1aad9aaafbda03fe5fd590cb629b3",
+    "legacy.py": "7adff25487f595c7469fc0d254141f9c79ab0efae2e7b31ff020b8192cd17766",
+    "mcpqa.py": "80706f377c988e5fcd8f516b18585318804c6a41d7413666d2232ed538242419",
+    "modes.py": "0163fc89d6e542df0d227b2de7e108a84ed2d657a0da239a2c579ab270cbd060",
+    "repair.py": "feefa3ea950e1e16726cbfbed5ccdf68387d03e1cc1c49b08b3406a6f0813667",
+    "run.py": "fb132425546b43656cb2a348725b6e501601862e61a3ae0dd2b5032b4d12ece1",
+    "scope.py": "e8b414298162adbf4d1ed34671d6b1cd39a71e0c78904b8a53e24f20810b43c9"
+  },
+  "stages": [
+    {
+      "stage": "check",
+      "returnCode": 0,
+      "seconds": 67.2
+    },
+    {
+      "stage": "scope",
+      "returnCode": 0,
+      "seconds": 22.39
+    },
+    {
+      "stage": "legacy",
+      "returnCode": 0,
+      "seconds": 42.01
+    },
+    {
+      "stage": "modes",
+      "returnCode": 0,
+      "seconds": 59.15
+    },
+    {
+      "stage": "crosspage",
+      "returnCode": 0,
+      "seconds": 7.45
+    },
+    {
+      "stage": "mcpqa",
+      "returnCode": 0,
+      "seconds": 11.03
+    },
+    {
+      "stage": "courseware",
+      "returnCode": 0,
+      "seconds": 20.9
+    },
+    {
+      "stage": "repair",
+      "returnCode": 0,
+      "seconds": 59.61
+    }
+  ],
+  "intent": {
+    "original": {
+      "total": 86,
+      "correct": 86
+    },
+    "added": {
+      "total": 40,
+      "correct": 40
+    },
+    "adjacent": {
+      "total": 32,
+      "correct": 32
+    }
+  },
+  "manifestUnchanged": true,
+  "ok": true
+}

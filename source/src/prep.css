@@ -1,0 +1,52 @@
+.prepHead h1{font-size:1.6rem}.libMeta{color:var(--muted);font-size:.91em;padding-left:1em;border-left:1px solid #bdc9d5}
+.booksRow{display:grid;grid-template-columns:repeat(5,minmax(140px,1fr));gap:.82rem;overflow:auto;flex:none}
+.bookTile{padding:.68em .84em;justify-content:flex-start;text-align:left;gap:1.04em;border-radius:14px}
+.bookTile img{width:2.86em;height:3.9em;object-fit:cover;border-radius:2px;box-shadow:0 2px 6px #0c31512b}
+.bookTile small{display:block;margin-top:.32em;font-weight:400}
+.bookTile b{color:var(--ink);font-size:1.03em}
+.bookTile.activeBook{box-shadow:inset 0 0 0 1.3px var(--teal);border-color:var(--teal);background:#f2fbf8}
+.bookTile.activeBook b{color:var(--teal)}
+[data-cart-count]:empty{display:none}[data-cart-count]{color:var(--teal);font-weight:700}
+.prepLayout{grid-template-columns:clamp(308px,24vw,445px) minmax(0,1fr);min-height:min(420px,73vh)}
+.catTitle,.guideHeader{padding:.89em 1.35em .78em}.catTitle h2{font-size:1.16em}
+.catTitle button{padding:.25em .7em}.allChaps{padding:0 .74em 1.2em}
+.chapBox{border-top:1px solid var(--edge);padding:.35em 0}
+.chapBtn{white-space:normal;text-align:left;border:0;width:100%;justify-content:space-between;padding:.7em .6em;line-height:1.58}
+.chapBtn b{color:var(--ink)}.selectedChap b,.selectedChap{color:var(--teal)}
+.chapList{padding:.25em .12em .42em}.lessonJump{width:100%;justify-content:flex-start;border:1px solid transparent;white-space:normal;text-align:left;align-items:flex-start;font-weight:450;line-height:1.52;padding:.68em .45em;gap:.68em}
+.lessonJump small{width:3.1em;flex:none;text-align:center;font-size:.9em;line-height:1.72}.lessonJump.chosen{font-weight:650}
+.chapList>.row{padding:.34em .56em}.chapList .ref,.bookOther .ref{flex:1;justify-content:center;padding:.32em .48em}
+.bookOther{border-top:1px solid var(--edge);padding:1em .52em}.bookOther h3{margin-bottom:.72em}.bookOther a.btn{margin-top:.75em}
+.guideHeader{padding-bottom:.7rem}.guideHeader h2{font-size:1.42rem}.guideHeader>.col{min-width:260px;gap:.24em}
+.prepRef{font-size:.91em;color:var(--teal)}.prepRef .ghost{min-height:max(44px,2.2em);color:var(--teal);padding:.1em .68em}
+.prepTabs{gap:1.3em;padding:0 1.4em;overflow:auto;border-bottom:1px solid var(--edge);flex:none}
+.prepTabs button{border:0;border-radius:0;background:transparent;padding:.52em .25em .67em;min-height:var(--tap)}
+.prepTabs .tabChosen{box-shadow:inset 0 -3px 0 var(--teal);font-weight:650;color:var(--teal)}
+#prepMaterial{padding:1em 1.4em 1.6em;overscroll-behavior:contain}
+.askBox{background:#edf7f4;border-radius:12px;padding:1em 1.24em}.askBox h3{color:var(--teal)}.askBox p{margin-top:.42em;line-height:1.65}
+.sectionTitle{margin:1.1em 0 .55em}
+.oneStep{border-bottom:1px solid var(--edge)}
+.stepToggle{width:100%;text-align:left;white-space:normal;align-items:flex-start;padding:.78em .25em;gap:.87em;border:0}
+.stepToggle i{font-style:normal;color:var(--teal);background:var(--mint);padding:.26em .38em;font-size:.92rem;border-radius:6px}
+.stepToggle b{color:var(--ink);font-size:1.02em}.stepToggle span span{font-weight:400;display:block;line-height:1.76;margin-top:.28em}
+.stepToggle svg{margin-top:.32em}.expStep{padding:.35em 2rem .96em 2.74rem}
+.expStep b{color:var(--deep)}.expStep p{margin-bottom:.65em}
+.shortQuote{padding:.62em .95em;margin-bottom:.8em;background:#f2f6fa;border-left:3px solid #8aabbc;color:var(--sub)}
+.boardIdea{background:#17453f;color:#fff;padding:1.04em 1.3em;border-radius:12px}.boardIdea b{color:#f6db97}.boardIdea .ghost{color:white}
+.topicsPane{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.8em}
+.topicsPane>.row,.materialPages>.row{border-radius:12px;border:1px solid var(--edge);padding:.32em;gap:.15em}
+.topicsPane button,.paperMini{white-space:normal;text-align:left;justify-content:flex-start;border:0;line-height:1.62;padding:.46em .62em}
+.topicsPane button small{min-width:4.4em;color:var(--teal);font-variant-numeric:tabular-nums}
+.topicsPane button b{font-weight:550}
+.mediaCards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(265px,100%),1fr));gap:.85em;margin-top:.65rem}
+.mediaCards article{display:flex;flex-direction:column;gap:.52em;border-radius:14px;border:1px solid var(--edge);padding:1.1em 1.12em}
+.mediaCards p{color:var(--sub);flex:1;margin-bottom:.32em;font-size:.94em;line-height:1.75}
+.mediaCards .itemHead{font-size:.85em;color:var(--teal)}.mediaCards button{font-size:.93em}
+.materialPages{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr));gap:.74em;margin-top:.65rem}
+.paperMini img{width:5em;background:var(--base);aspect-ratio: .71;box-shadow:var(--shade);font-size:.9em}.paperMini small{display:block;margin-top:.28em;font-size:.9em;line-height:1.58}.paperMini{gap:.93em;display:flex;min-height:max-content}.paperMini b{color:var(--teal)}
+.oneChoice{border:1px solid var(--edge);padding:.58em;border-radius:10px}.oneChoice .actLink{flex:1}
+@media(max-width:1130px){.libMeta{display:none}.prepLayout{grid-template-columns:286px minmax(0,1fr)}.bookTile{gap:.62em;padding:.56em}.bookTile img{width:2.4em;height:3.3em}.bookTile b{font-size:1em}.topicsPane{grid-template-columns:1fr}}
+@media(max-height:810px){.catTitle,.guideHeader{padding:.62em 1em}.bookTile img{width:2.4em;height:3.3em}.bookTile{padding-block:.4em}#prepMaterial{padding:1em 1.16em}.guideHeader h2{font-size:1.27rem}.guideHeader>.col{gap:.08em}.prepTabs button{min-height:2.88em}.chapterBox{padding:.26em 0}.prepLayout{min-height:465px}}
+@media(max-width:955px){.bookTile{gap:.45em;padding:.35em .42em}.prepLayout{grid-template-columns:250px minmax(0,1fr)}.prepTabs{gap:.75em}.guideHeader>.col{min-width:180px}.prepTools button{padding:.35em .5em}.guideHeader button{padding-inline:.58em}.catTitle h2,.guideHeader h2{font-size:1.12em}.bookTile small{font-size:.78em}}
+@media(max-width:800px){.prepLayout{display:flex;flex-direction:column;flex:none}.bookNav{min-height:300px;max-height:325px}.guidePanel #prepMaterial{flex:none;overflow:visible}.prepTools button{font-size:.91rem}.prepTabs{padding:0 .6em}.guideHeader>.col{min-width:100%}.expStep{padding:0 0 1em 1.1em}.bookNav .allChaps{min-height:0}.bookTile small{margin-top:.22em}}
+

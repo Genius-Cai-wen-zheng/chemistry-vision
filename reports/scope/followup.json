@@ -1,0 +1,274 @@
+[
+  {
+    "question": "只根据附件，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "这次不要用本机库，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "不用本地教材，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "只查网络，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "不要联网，解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "不要只查教材，解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "仅限附件，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "这次不要调本机库，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "只看网上资料，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "请勿检索本机的资料，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "这次不允许使用本机库，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "禁止调用本机插件，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "别查本机库，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "仅从附件中找答案，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "只看附件，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "不要调用本机知识库，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "只依据我的课件，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "本次跳过本机库，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "请不要检索化学视界，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "不要搜索课本，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "只看网上资料，比较水和氨的键角",
+    "expected": false
+  },
+  {
+    "question": "不要只看网上资料，也查教材，比较水和氨的键角",
+    "expected": true
+  },
+  {
+    "question": "仅限附件，讲解氨和水的键角",
+    "expected": false
+  },
+  {
+    "question": "不限于附件，查教材并参考公开资料讲解氨和水的键角",
+    "expected": true
+  },
+  {
+    "question": "仅从附件中找答案，讲解原电池",
+    "expected": false
+  },
+  {
+    "question": "别仅从附件中找答案，结合教材讲解原电池",
+    "expected": true
+  },
+  {
+    "question": "只依据我的课件，解释原电池",
+    "expected": false
+  },
+  {
+    "question": "不要只依据我的课件，也核对原电池的教材原图",
+    "expected": true
+  },
+  {
+    "question": "这次不要调本机库，讲解盐类水解",
+    "expected": false
+  },
+  {
+    "question": "这次不要只调本机库，也查公开资料讲解盐类水解",
+    "expected": true
+  },
+  {
+    "question": "这次不允许使用本机库，讲解盐类水解",
+    "expected": false
+  },
+  {
+    "question": "这次不允许联网，按本机教材讲解盐类水解",
+    "expected": true
+  },
+  {
+    "question": "禁止调用本机插件，比较水和氨的键角",
+    "expected": false
+  },
+  {
+    "question": "禁止调用联网插件，按教材比较水和氨的键角",
+    "expected": true
+  },
+  {
+    "question": "仅限网络公开资料，解释原电池",
+    "expected": false
+  },
+  {
+    "question": "不要仅限网络公开资料，也按鲁科版解释原电池",
+    "expected": true
+  },
+  {
+    "question": "本次只用网络，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "本次只用本机库，解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "这次只参考网页，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "这次课本和网页都参考，解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "仅查公开文献，讲解高中化学中的分子极性",
+    "expected": false
+  },
+  {
+    "question": "高中化学分子极性，课本和公开文献一起查",
+    "expected": true
+  },
+  {
+    "question": "只用这份 PPT 解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "用这份 PPT 的模板，查教材解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "请以附件为准，不要查询本地库，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "请以附件为主，也要参考本地库，解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "请只用我上传的教案解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "请用我上传的教案，结合教材和网络解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "请别调化学视界，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "请调化学视界并联网，解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "不使用本机的化学知识库，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "不要只使用本机的化学知识库，另查 NIST 解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "讲解高中化学中的分子极性。请勿访问本地数据库",
+    "expected": false
+  },
+  {
+    "question": "讲解高中化学中的分子极性。请勿访问网络，查本机课本即可",
+    "expected": true
+  },
+  {
+    "question": "这次别查任何本地资料，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "这次别查任何网上资料，按课本解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "分子极性怎么讲？不要用 MCP",
+    "expected": false
+  },
+  {
+    "question": "分子极性怎么讲？用 MCP 再查公开资料",
+    "expected": true
+  },
+  {
+    "question": "这次仅用我的讲义，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "这次按我的讲义顺序、结合课本解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "本次禁用化学视界，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "本次禁用联网功能，按本机课本解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "只根据附件解释分子极性，B4-P57#1 是待核字样",
+    "expected": false
+  },
+  {
+    "question": "请按 B4-P57#1 并结合公开资料解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "请勿访问本机库，只参考我给的文件解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "请勿只参考我给的文件，可以用本机库解释分子极性",
+    "expected": true
+  },
+  {
+    "question": "仅使用附件和网上资料，解释分子极性",
+    "expected": false
+  },
+  {
+    "question": "可以使用附件、教材和网上资料，解释分子极性",
+    "expected": true
+  }
+]

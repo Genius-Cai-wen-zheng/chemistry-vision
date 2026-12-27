@@ -1,0 +1,6 @@
+/* Keep the interactive drawing's step strip legible on a touch panel. */
+.xr .xrr-trail text { pointer-events:none }
+.xr .xrr-trail [data-choose]:focus-visible { outline-offset:1px }
+@media(hover:hover) {
+ .xr .xrr-trail [data-choose]:hover rect { stroke:#3d9486;stroke-width:2 }
+}

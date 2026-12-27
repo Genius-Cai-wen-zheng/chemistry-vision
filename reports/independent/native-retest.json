@@ -1,0 +1,65 @@
+{
+ "version": {
+  "version": "1.0.0",
+  "build": "fb37c21bd6369d8c",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "manifestFiles": 18050,
+ "changed": {
+  "dist/chemview.exe": {
+   "before": "a055b2732d7bc267d0f328f09c52a1f2309656f8a5b14c6abe25c6d81cb79e21",
+   "after": "b117ffa4d105d086600717adee61a2144e9815498eab53a16e8e7f39affd7a51"
+  },
+  "work/chemview": {
+   "before": "26297bac595b93374934cc99bb74a21a3e7de07c6fd6228dbc448653b24f03b6",
+   "after": "cccdc329ebb7f3abadd9ff8faa817991bb8ddb332561b98faf528267315af6f3"
+  }
+ },
+ "unchanged": 18048,
+ "beforeManifestSha256": "74e9dedb12bad0459759d0068a6d0309d10f8768e6108efdcbab3cbfbd094b72",
+ "afterManifestSha256": "e6d9692dfc4a15df3532ec86bdbb944b08a0c02131f31fef0842a2df777a7c51",
+ "scope": "完整清单覆盖 dist、浏览器来源及 Linux 服务。仅 Linux 服务执行了命令，Windows 入口限文件、脚本和 PE 类型核对。独立导出的第 46 项 HTML 与曾超时样件逐字节相同。其余备课导出如实保留此前程序的输入指纹。",
+ "before": {
+  "launchers": {
+   "sha256": "8e68214037dd8fef6a500078c5050b89189f70ef0b24bb352bb3ddda2288b871",
+   "counts": {
+    "通过": 7
+   }
+  },
+  "scope-boundary": {
+   "sha256": "8b1713b663e5a4cbf5c2e0747e127b94b2c10987ef203eca7c8d321496396f69",
+   "counts": {
+    "失败": 8,
+    "通过": 12
+   }
+  }
+ },
+ "latest": {
+  "launchers": {
+   "sha256": "d706fb8c68510ff333c7872c5561e7cbe8765046bac4dda6d4b199e9928d04d9",
+   "counts": {
+    "通过": 7
+   }
+  },
+  "scope-boundary": {
+   "sha256": "8c2c3fa8dfb3bf151b8801011321379238eb2d7059dc3634952217725862c771",
+   "counts": {
+    "通过": 20
+   }
+  },
+  "organic-entry": {
+   "sha256": "b20062477c43747a92583a7abd7cf12edc6d463b0482ddf6bf4cc7994d4f4adb",
+   "counts": {
+    "通过": 10
+   }
+  },
+  "service-speed": {
+   "sha256": "18015f3e83bfbddb733b54673944bad4224cc883812ba69af8de08dd1ce4ecb7",
+   "counts": {
+    "通过": 4
+   }
+  }
+ },
+ "samePromptInputs": 20,
+ "previousFailures": 8
+}

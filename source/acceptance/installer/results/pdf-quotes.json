@@ -1,0 +1,1611 @@
+{
+  "manifest": "f5269e1fa3fe0d7e909cadb14c99a7a6b28184e74bf51aa4ceb88d9f4a00f501",
+  "method": "PyMuPDF 直接读取原 PDF 文字，按纸书至 PDF 的页码偏移逐条定位。比较前统一 Unicode NFKC 并去除空白。",
+  "books": [
+    {
+      "book": 1,
+      "pdfSha256": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2",
+      "pageCount": 152,
+      "citedPages": 36,
+      "quotes": 36,
+      "matched": 36
+    },
+    {
+      "book": 2,
+      "pdfSha256": "9197cb89b46503836798a2e736664a9e922cadea45966af7b79cc4c6d494017b",
+      "pageCount": 146,
+      "citedPages": 36,
+      "quotes": 36,
+      "matched": 36
+    },
+    {
+      "book": 3,
+      "pdfSha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020",
+      "pageCount": 161,
+      "citedPages": 45,
+      "quotes": 45,
+      "matched": 45
+    },
+    {
+      "book": 4,
+      "pdfSha256": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5",
+      "pageCount": 145,
+      "citedPages": 39,
+      "quotes": 39,
+      "matched": 39
+    },
+    {
+      "book": 5,
+      "pdfSha256": "ee437af18796525aacc98ebb261d02eaa90370236cda26cb120be4d515e64cf1",
+      "pageCount": 174,
+      "citedPages": 39,
+      "quotes": 39,
+      "matched": 39
+    }
+  ],
+  "records": [
+    {
+      "lesson": "111",
+      "step": 1,
+      "source": "B1-P3",
+      "pdf": 9,
+      "quoteSha256": "b90e8c3d84609484142185f599f916f1def2850d17a47fced68bd373a0accd03",
+      "matched": true
+    },
+    {
+      "lesson": "111",
+      "step": 2,
+      "source": "B1-P7",
+      "pdf": 13,
+      "quoteSha256": "154499eaf3209805679443592f1e23ea2ee76fd649aebdcaca4130b1ba3449d6",
+      "matched": true
+    },
+    {
+      "lesson": "111",
+      "step": 3,
+      "source": "B1-P9",
+      "pdf": 15,
+      "quoteSha256": "ac57bb207c13ff1b50b4c37a160cbd1d20ab861d594548aa2fb41ba276deab2b",
+      "matched": true
+    },
+    {
+      "lesson": "112",
+      "step": 1,
+      "source": "B1-P13",
+      "pdf": 19,
+      "quoteSha256": "d90255d34a04f9f5012b1764d261b568de32dcdf1f12da3e309ab3a13be84010",
+      "matched": true
+    },
+    {
+      "lesson": "112",
+      "step": 2,
+      "source": "B1-P14",
+      "pdf": 20,
+      "quoteSha256": "7f3b485bf608cc1b5efc03507f34a9e6524af005fe8ae85223f756bc243f1602",
+      "matched": true
+    },
+    {
+      "lesson": "112",
+      "step": 3,
+      "source": "B1-P18",
+      "pdf": 24,
+      "quoteSha256": "73047251026127e9147e7609217f0cda5b6320e0b883c7befe6c9d3d388c8af3",
+      "matched": true
+    },
+    {
+      "lesson": "113",
+      "step": 1,
+      "source": "B1-P24",
+      "pdf": 30,
+      "quoteSha256": "851d40cdd76e47af1a26b5447bb210c1c3549908da562f8d9b54e6298c4db4bc",
+      "matched": true
+    },
+    {
+      "lesson": "113",
+      "step": 2,
+      "source": "B1-P26",
+      "pdf": 32,
+      "quoteSha256": "56178f0d1cdb4ad5fda7f979276dc738b9192c3a659aa770597b7958a83b3d60",
+      "matched": true
+    },
+    {
+      "lesson": "113",
+      "step": 3,
+      "source": "B1-P29",
+      "pdf": 35,
+      "quoteSha256": "e5d052d48fd6f8c5d6d012dfe4ca0bec5566025d76c665412e16d7d4249d5877",
+      "matched": true
+    },
+    {
+      "lesson": "11P",
+      "step": 1,
+      "source": "B1-P34",
+      "pdf": 40,
+      "quoteSha256": "d52ad6b1dfa3f9599098f3df0fef032a5adedda3e90f925291719b09e16900ac",
+      "matched": true
+    },
+    {
+      "lesson": "11P",
+      "step": 2,
+      "source": "B1-P36",
+      "pdf": 42,
+      "quoteSha256": "4a6383eda3e4ff6efa7736e1014d606a5f87f24bf6169962bb2d7d2d2fd0341c",
+      "matched": true
+    },
+    {
+      "lesson": "11P",
+      "step": 3,
+      "source": "B1-P37",
+      "pdf": 43,
+      "quoteSha256": "bc051a2217a182996dfbac2ba9e9ed37d5ba2ab82531010ade6fd3b491ef8b06",
+      "matched": true
+    },
+    {
+      "lesson": "121",
+      "step": 1,
+      "source": "B1-P45",
+      "pdf": 51,
+      "quoteSha256": "0c5811c9c424fa368c1a2906dcd6959d3db41d22203bd5f576918f4573a9d4ae",
+      "matched": true
+    },
+    {
+      "lesson": "121",
+      "step": 2,
+      "source": "B1-P47",
+      "pdf": 53,
+      "quoteSha256": "59c000413d0063fac17d0e61ae7b31d934fc9c075f654eb271cf537083372051",
+      "matched": true
+    },
+    {
+      "lesson": "121",
+      "step": 3,
+      "source": "B1-P48",
+      "pdf": 54,
+      "quoteSha256": "3400fbe81df5e277800737e4c744f7649ed66b02eaea51b6b1c1841e73355cab",
+      "matched": true
+    },
+    {
+      "lesson": "122",
+      "step": 1,
+      "source": "B1-P54",
+      "pdf": 60,
+      "quoteSha256": "89aee12e990328e040d90153c1e71285a21264a1d2e43250931fd5c582fee277",
+      "matched": true
+    },
+    {
+      "lesson": "122",
+      "step": 2,
+      "source": "B1-P58",
+      "pdf": 64,
+      "quoteSha256": "33ccf07beaca1412e3468fd719b334afa6ec48fe0a45a6b5e74b863e86f0c14f",
+      "matched": true
+    },
+    {
+      "lesson": "122",
+      "step": 3,
+      "source": "B1-P61",
+      "pdf": 67,
+      "quoteSha256": "6a6b576e9be070971c13f90a09ee6e943d5625f7a7976cf1f83bcbb68ff61293",
+      "matched": true
+    },
+    {
+      "lesson": "123",
+      "step": 1,
+      "source": "B1-P67",
+      "pdf": 73,
+      "quoteSha256": "fc5f55dfc1fafd0603472640c512687e8b43f4c73062948a67409b58cdc85474",
+      "matched": true
+    },
+    {
+      "lesson": "123",
+      "step": 2,
+      "source": "B1-P68",
+      "pdf": 74,
+      "quoteSha256": "12624825c2619fd32a04f0f65fd11b5947cd933fc0b1ab51769a541f08deec0a",
+      "matched": true
+    },
+    {
+      "lesson": "123",
+      "step": 3,
+      "source": "B1-P71",
+      "pdf": 77,
+      "quoteSha256": "6770c72de10b7386695806c7abd21b59e309402df48cb20db629dbe25327496b",
+      "matched": true
+    },
+    {
+      "lesson": "12P",
+      "step": 1,
+      "source": "B1-P76",
+      "pdf": 82,
+      "quoteSha256": "64cb4148cc9a791842d4d4d85945ca3e2c8dc781f716348a2518748839fb72e8",
+      "matched": true
+    },
+    {
+      "lesson": "12P",
+      "step": 2,
+      "source": "B1-P77",
+      "pdf": 83,
+      "quoteSha256": "ffc3a9bc8a37f3b44a2ce8435e5404fc6d44d36e1d363fb82efa2ed6f45c65a6",
+      "matched": true
+    },
+    {
+      "lesson": "12P",
+      "step": 3,
+      "source": "B1-P78",
+      "pdf": 84,
+      "quoteSha256": "2bb0edd9bc704605fad6520d87464fb76f1bce3b3cc520f20bd0fe21706dd0c2",
+      "matched": true
+    },
+    {
+      "lesson": "131",
+      "step": 1,
+      "source": "B1-P88",
+      "pdf": 94,
+      "quoteSha256": "d6cb365025848c3c81a4ae5d3edbe7f312bcae31dd1517ce0e116a7c764b04fe",
+      "matched": true
+    },
+    {
+      "lesson": "131",
+      "step": 2,
+      "source": "B1-P90",
+      "pdf": 96,
+      "quoteSha256": "166e83aeeb99f5d37aa4f9137bd38f4100356000204c80507f446cbd3239ebfd",
+      "matched": true
+    },
+    {
+      "lesson": "131",
+      "step": 3,
+      "source": "B1-P91",
+      "pdf": 97,
+      "quoteSha256": "752d828c50671632f96fc09cb10751c78921fa3db26c5b8f4428ac64b55263bd",
+      "matched": true
+    },
+    {
+      "lesson": "132",
+      "step": 1,
+      "source": "B1-P98",
+      "pdf": 104,
+      "quoteSha256": "d759efbe0f83f245f52ee9ba8e0a598e155ca89672d0eb4af0afbd3c3cb19e1e",
+      "matched": true
+    },
+    {
+      "lesson": "132",
+      "step": 2,
+      "source": "B1-P102",
+      "pdf": 108,
+      "quoteSha256": "2790959a8161700d07d3db4fdbbc09f7a915ad42d34421d7e3853426c43717d1",
+      "matched": true
+    },
+    {
+      "lesson": "132",
+      "step": 3,
+      "source": "B1-P105",
+      "pdf": 111,
+      "quoteSha256": "64617808ad41a6e109263d09490a76cb17b6b608f4ef143b6003a7b03a0eab5d",
+      "matched": true
+    },
+    {
+      "lesson": "133",
+      "step": 1,
+      "source": "B1-P113",
+      "pdf": 119,
+      "quoteSha256": "c597216a0974710c845143148f7320d4f3aa4848e566c543ab6a58d35534175a",
+      "matched": true
+    },
+    {
+      "lesson": "133",
+      "step": 2,
+      "source": "B1-P116",
+      "pdf": 122,
+      "quoteSha256": "c9f6f52739ccbfb55a791bee39359c2892d245b2f12eb076e2e649785c14af20",
+      "matched": true
+    },
+    {
+      "lesson": "133",
+      "step": 3,
+      "source": "B1-P120",
+      "pdf": 126,
+      "quoteSha256": "14815e27c1e713f50e3fd4e20f1642bf29d25b240fa668ed6792039de8ee82c4",
+      "matched": true
+    },
+    {
+      "lesson": "13P",
+      "step": 1,
+      "source": "B1-P128",
+      "pdf": 134,
+      "quoteSha256": "f2f1af8aa318cc260960a38660c86a8df423df78958dc599640011345e96c928",
+      "matched": true
+    },
+    {
+      "lesson": "13P",
+      "step": 2,
+      "source": "B1-P130",
+      "pdf": 136,
+      "quoteSha256": "71f0e50e9a56b69c84c853d11170d448c4f913d45dbba9ff93e8e143e5fdc687",
+      "matched": true
+    },
+    {
+      "lesson": "13P",
+      "step": 3,
+      "source": "B1-P131",
+      "pdf": 137,
+      "quoteSha256": "3b56a03ef541a74f24cabfc4b9b963fc59db9b8d00d94e5d6ff654d4071eb92e",
+      "matched": true
+    },
+    {
+      "lesson": "211",
+      "step": 1,
+      "source": "B2-P4",
+      "pdf": 11,
+      "quoteSha256": "4eade3f0a94941583bcf83e730997e77b95fa0f92b10d47ecd80572b0566c339",
+      "matched": true
+    },
+    {
+      "lesson": "211",
+      "step": 2,
+      "source": "B2-P6",
+      "pdf": 13,
+      "quoteSha256": "95a9b7cd2bd6b0757ad5811a6a0d4abf6fa9139dfbee5839b45464713d9e7bb1",
+      "matched": true
+    },
+    {
+      "lesson": "211",
+      "step": 3,
+      "source": "B2-P8",
+      "pdf": 15,
+      "quoteSha256": "32caa82a16b10d1a988b65b3ad581cb8a4f6dedb92a8caf504e0c3b080ea4ab2",
+      "matched": true
+    },
+    {
+      "lesson": "212",
+      "step": 1,
+      "source": "B2-P12",
+      "pdf": 19,
+      "quoteSha256": "759ebffad9f7ed7dc234130cfad4d510a46ca1e5f8e9c0d78c56712574fa8486",
+      "matched": true
+    },
+    {
+      "lesson": "212",
+      "step": 2,
+      "source": "B2-P13",
+      "pdf": 20,
+      "quoteSha256": "7e504a95d746b4f0682bbf1245fdab5c0bff74a52f141b7fa6b45629b4f8f4b6",
+      "matched": true
+    },
+    {
+      "lesson": "212",
+      "step": 3,
+      "source": "B2-P15",
+      "pdf": 22,
+      "quoteSha256": "b1f15de85c25634a823d779b4c2b412954942a153634c73d7c5946e552720b50",
+      "matched": true
+    },
+    {
+      "lesson": "213",
+      "step": 1,
+      "source": "B2-P24",
+      "pdf": 31,
+      "quoteSha256": "37a9aa5b0b6b5e365f40b398dd3d790959510574ff5f2387c15f53417b9b1e52",
+      "matched": true
+    },
+    {
+      "lesson": "213",
+      "step": 2,
+      "source": "B2-P25",
+      "pdf": 32,
+      "quoteSha256": "95e3a29f3f3188c87a574787a2f7f3bd5af2c046c106f7a535e1bff01f2c47b9",
+      "matched": true
+    },
+    {
+      "lesson": "213",
+      "step": 3,
+      "source": "B2-P29",
+      "pdf": 36,
+      "quoteSha256": "d2d4f10ecf4a518ed6d6ddd2368fc271e74c278c067c16eb982c7a030ed72b15",
+      "matched": true
+    },
+    {
+      "lesson": "21P",
+      "step": 1,
+      "source": "B2-P33",
+      "pdf": 40,
+      "quoteSha256": "df41a490755c0157cfd7c1f234649c277509fb8505bf51cb4536e99067dba379",
+      "matched": true
+    },
+    {
+      "lesson": "21P",
+      "step": 2,
+      "source": "B2-P34",
+      "pdf": 41,
+      "quoteSha256": "e57ebe2809686bbd8337ae74adac12e099aab821181b65c703ffdb2895880cc9",
+      "matched": true
+    },
+    {
+      "lesson": "21P",
+      "step": 3,
+      "source": "B2-P36",
+      "pdf": 43,
+      "quoteSha256": "dab87b6b5e299da605ba50e88e97d77457270013d77c19ee1b0ca5c0a8ac88a8",
+      "matched": true
+    },
+    {
+      "lesson": "221",
+      "step": 1,
+      "source": "B2-P45",
+      "pdf": 52,
+      "quoteSha256": "ee2017ddf183ac985ba4f86871afa9d2a8b1395575f89bdfc613a943e8d47cbd",
+      "matched": true
+    },
+    {
+      "lesson": "221",
+      "step": 2,
+      "source": "B2-P46",
+      "pdf": 53,
+      "quoteSha256": "9bc0dda3f1a2249097722ef15f3b2bfe48aafe27e719be1918d9670f50f88e2b",
+      "matched": true
+    },
+    {
+      "lesson": "221",
+      "step": 3,
+      "source": "B2-P47",
+      "pdf": 54,
+      "quoteSha256": "5c52ee7b34702011313b7e29aa13c2ee5458959bb9ff0fa73457c6253b613f86",
+      "matched": true
+    },
+    {
+      "lesson": "222",
+      "step": 1,
+      "source": "B2-P52",
+      "pdf": 59,
+      "quoteSha256": "22eb75d513aca9ea8bb0e8a9b9dad95e07b43f5021d7a8a8f2b3237142d78e80",
+      "matched": true
+    },
+    {
+      "lesson": "222",
+      "step": 2,
+      "source": "B2-P54",
+      "pdf": 61,
+      "quoteSha256": "1cd49b3aec76a986fb8de7031c847721c7331c6a2d5523edb86edc8def186f95",
+      "matched": true
+    },
+    {
+      "lesson": "222",
+      "step": 3,
+      "source": "B2-P56",
+      "pdf": 63,
+      "quoteSha256": "1d38e27de4d78a5f9c7b6a087b4a37496c692a5a149c603aa46fa52a861cf3cd",
+      "matched": true
+    },
+    {
+      "lesson": "223",
+      "step": 1,
+      "source": "B2-P61",
+      "pdf": 68,
+      "quoteSha256": "8752238b4ed221935eb340bab6120e7e5538ece7a74b54ea605d9448e5a9ead6",
+      "matched": true
+    },
+    {
+      "lesson": "223",
+      "step": 2,
+      "source": "B2-P64",
+      "pdf": 71,
+      "quoteSha256": "01b2fdccec23b60aadc93f2783fa31fb513856f7c97a5169ff2b860f2597e5c8",
+      "matched": true
+    },
+    {
+      "lesson": "223",
+      "step": 3,
+      "source": "B2-P65",
+      "pdf": 72,
+      "quoteSha256": "ed7142607726d9b5cca750f820abcb65b94978ae5b839008d4f7022c8d073171",
+      "matched": true
+    },
+    {
+      "lesson": "22P",
+      "step": 1,
+      "source": "B2-P70",
+      "pdf": 77,
+      "quoteSha256": "2d06bdb1769f68d00d6ae837ed74962f0a88443e8c327440a2997cfe633d684f",
+      "matched": true
+    },
+    {
+      "lesson": "22P",
+      "step": 2,
+      "source": "B2-P71",
+      "pdf": 78,
+      "quoteSha256": "8a26698b97db16068e4992dad112f4db68e0aa622e3c8615de8a7abf79a16f48",
+      "matched": true
+    },
+    {
+      "lesson": "22P",
+      "step": 3,
+      "source": "B2-P72",
+      "pdf": 79,
+      "quoteSha256": "44394ac912a579a49f476716aa8490941c112dd682e38dda0c1e173e44fd6187",
+      "matched": true
+    },
+    {
+      "lesson": "231",
+      "step": 1,
+      "source": "B2-P83",
+      "pdf": 90,
+      "quoteSha256": "87b65f7282bfb3e181a42bf3ef21348312bb28bbd631098ee9442c3fb7613847",
+      "matched": true
+    },
+    {
+      "lesson": "231",
+      "step": 2,
+      "source": "B2-P88",
+      "pdf": 95,
+      "quoteSha256": "47342e1829fe4b35c521fbdf5b97654916ff4c314922b7e26d4dc9862ef5796d",
+      "matched": true
+    },
+    {
+      "lesson": "231",
+      "step": 3,
+      "source": "B2-P89",
+      "pdf": 96,
+      "quoteSha256": "8a9916be7d75c9794d464879c8176c95a051a7e195cca6d7eb48d5562140a436",
+      "matched": true
+    },
+    {
+      "lesson": "232",
+      "step": 1,
+      "source": "B2-P95",
+      "pdf": 102,
+      "quoteSha256": "dbae291a97f891f3ac8fb7e8d5558b7eb74a9297ded651704bbe11d95f695cbd",
+      "matched": true
+    },
+    {
+      "lesson": "232",
+      "step": 2,
+      "source": "B2-P100",
+      "pdf": 107,
+      "quoteSha256": "bd6093f4ab8894cef8172ac9312efe9f86fb92e7ce82f2fb716415801d5ced3b",
+      "matched": true
+    },
+    {
+      "lesson": "232",
+      "step": 3,
+      "source": "B2-P101",
+      "pdf": 108,
+      "quoteSha256": "08a0e5d7619568d483b7d2d92b89011e7d9934e9500a39c6e71d554b51f0c50c",
+      "matched": true
+    },
+    {
+      "lesson": "233",
+      "step": 1,
+      "source": "B2-P113",
+      "pdf": 120,
+      "quoteSha256": "382e8177772f48e4b1a253ed7ad3786d1ff2b33b8d0cef71a4f29d84e8224ae5",
+      "matched": true
+    },
+    {
+      "lesson": "233",
+      "step": 2,
+      "source": "B2-P114",
+      "pdf": 121,
+      "quoteSha256": "0c115806a61704e75fe09a1f86c4c56501894b6828433895b175073cfa469792",
+      "matched": true
+    },
+    {
+      "lesson": "233",
+      "step": 3,
+      "source": "B2-P117",
+      "pdf": 124,
+      "quoteSha256": "15bf563c66f3b2d7906b451194ebc03179beebe6fc79192598781c69ba77f435",
+      "matched": true
+    },
+    {
+      "lesson": "23P",
+      "step": 1,
+      "source": "B2-P123",
+      "pdf": 130,
+      "quoteSha256": "908707b974a23d069cb2fcbd9c4765f2c761c2af70032a0ab56d427a11d7f7dd",
+      "matched": true
+    },
+    {
+      "lesson": "23P",
+      "step": 2,
+      "source": "B2-P124",
+      "pdf": 131,
+      "quoteSha256": "436bc9d2ddcec0ed6debf082f95fe0ab9fd597c39930af4e3cdf415c405a6ccc",
+      "matched": true
+    },
+    {
+      "lesson": "23P",
+      "step": 3,
+      "source": "B2-P125",
+      "pdf": 132,
+      "quoteSha256": "98dc83673666debfc774e70932098d5a955d70137c12f653549dc17dde3a8c08",
+      "matched": true
+    },
+    {
+      "lesson": "311",
+      "step": 1,
+      "source": "B3-P3",
+      "pdf": 9,
+      "quoteSha256": "202e93ad62cd631fcf9fad7d405a9512a8b89d401b7b5a5ad7a238ffdf1ae862",
+      "matched": true
+    },
+    {
+      "lesson": "311",
+      "step": 2,
+      "source": "B3-P6",
+      "pdf": 12,
+      "quoteSha256": "e9bc8b0b13490b167c20a27a35c450a1cccab108749475b91b575fa97177ad58",
+      "matched": true
+    },
+    {
+      "lesson": "311",
+      "step": 3,
+      "source": "B3-P9",
+      "pdf": 15,
+      "quoteSha256": "2172b4ffc15cdf73ba55b915931cdfe0d066ddf61cdcb7312710975637700034",
+      "matched": true
+    },
+    {
+      "lesson": "312",
+      "step": 1,
+      "source": "B3-P14",
+      "pdf": 20,
+      "quoteSha256": "1d38e27de4d78a5f9c7b6a087b4a37496c692a5a149c603aa46fa52a861cf3cd",
+      "matched": true
+    },
+    {
+      "lesson": "312",
+      "step": 2,
+      "source": "B3-P15",
+      "pdf": 21,
+      "quoteSha256": "ed573d95fb4ef0726d2b2d4f8b4c47bf5ad614b9f9caca50c6c2c35717057ceb",
+      "matched": true
+    },
+    {
+      "lesson": "312",
+      "step": 3,
+      "source": "B3-P20",
+      "pdf": 26,
+      "quoteSha256": "3093e09c86f067208b2c08ed5d9f8413901b9c106b7b812ad0179405911776c7",
+      "matched": true
+    },
+    {
+      "lesson": "313",
+      "step": 1,
+      "source": "B3-P24",
+      "pdf": 30,
+      "quoteSha256": "d0c141a4c5c395fe59aeee68074a33b2c522ceaa637e8d7430cde388a0f14055",
+      "matched": true
+    },
+    {
+      "lesson": "313",
+      "step": 2,
+      "source": "B3-P26",
+      "pdf": 32,
+      "quoteSha256": "87399604831785057b20e5fccf4a153a370c600cc82ff6c57ee4eae3acddb040",
+      "matched": true
+    },
+    {
+      "lesson": "313",
+      "step": 3,
+      "source": "B3-P28",
+      "pdf": 34,
+      "quoteSha256": "f90a631040d17d780ea9b81434565a30e90c3d2f53782076006271041c4114bf",
+      "matched": true
+    },
+    {
+      "lesson": "314",
+      "step": 1,
+      "source": "B3-P35",
+      "pdf": 41,
+      "quoteSha256": "2abf6c81afba1e26f89e981cb5a2c05be7277e82dcf721e2bcf5847d3cc0fe8d",
+      "matched": true
+    },
+    {
+      "lesson": "314",
+      "step": 2,
+      "source": "B3-P37",
+      "pdf": 43,
+      "quoteSha256": "ceb761f09af0e4a10adc4c29c1a9456eb0053a209a15951a9765cac681afc03b",
+      "matched": true
+    },
+    {
+      "lesson": "314",
+      "step": 3,
+      "source": "B3-P38",
+      "pdf": 44,
+      "quoteSha256": "c93cec14f0cea00b362d9f4ebfc1c50182deb2b13f61915fe20af62dc18ec8c6",
+      "matched": true
+    },
+    {
+      "lesson": "31P",
+      "step": 1,
+      "source": "B3-P44",
+      "pdf": 50,
+      "quoteSha256": "4edb390284de07d156e940ab68353cad33ee7785903f35473da878ee1cabd8be",
+      "matched": true
+    },
+    {
+      "lesson": "31P",
+      "step": 2,
+      "source": "B3-P45",
+      "pdf": 51,
+      "quoteSha256": "12be61b0c5904d507e20003c7923462148ff5187c76984a9c131a1192cc70cad",
+      "matched": true
+    },
+    {
+      "lesson": "31P",
+      "step": 3,
+      "source": "B3-P46",
+      "pdf": 52,
+      "quoteSha256": "7e910951c5593769805a581cddc5642083c953268549e13a51acfada2ea4c40c",
+      "matched": true
+    },
+    {
+      "lesson": "321",
+      "step": 1,
+      "source": "B3-P53",
+      "pdf": 59,
+      "quoteSha256": "b9ae06313194f6cc47610d14c77e62dadf8586b78643a630b98b78cb51abaa58",
+      "matched": true
+    },
+    {
+      "lesson": "321",
+      "step": 2,
+      "source": "B3-P54",
+      "pdf": 60,
+      "quoteSha256": "a510bdb2e1bef842255a1702e0f69975608ad02fd5d87d32737ab46ecf57ec93",
+      "matched": true
+    },
+    {
+      "lesson": "321",
+      "step": 3,
+      "source": "B3-P56",
+      "pdf": 62,
+      "quoteSha256": "ae804522300e7edcc55400fe1d22b9ee2bcd3adf04211d8bd7cfe168eafcd0ff",
+      "matched": true
+    },
+    {
+      "lesson": "322",
+      "step": 1,
+      "source": "B3-P59",
+      "pdf": 65,
+      "quoteSha256": "0c962b29e0977ce936184440114dc4a328d2fdc53f0484396ee0ac5b223f1c1f",
+      "matched": true
+    },
+    {
+      "lesson": "322",
+      "step": 2,
+      "source": "B3-P64",
+      "pdf": 70,
+      "quoteSha256": "fe64e1d6d7048deef7a068d0cc2a6a12f0b940ec46ec4ff037e170a8a2492933",
+      "matched": true
+    },
+    {
+      "lesson": "322",
+      "step": 3,
+      "source": "B3-P66",
+      "pdf": 72,
+      "quoteSha256": "8f0280e1a128baaa872639ffffeb81083cbc51ec0c6777e38a8b4c50a25f376b",
+      "matched": true
+    },
+    {
+      "lesson": "323",
+      "step": 1,
+      "source": "B3-P74",
+      "pdf": 80,
+      "quoteSha256": "d2330a0cb26aa28794073fc2447f18797336b22f12718d1020dc302e971ba7d5",
+      "matched": true
+    },
+    {
+      "lesson": "323",
+      "step": 2,
+      "source": "B3-P76",
+      "pdf": 82,
+      "quoteSha256": "b1a8927dfdfb623433569bf804cc7640eac281acc8d25d5b41700f4e9a42706d",
+      "matched": true
+    },
+    {
+      "lesson": "323",
+      "step": 3,
+      "source": "B3-P80",
+      "pdf": 86,
+      "quoteSha256": "04426b5cd3389aa7ff2b409d42e969acc4073d01fc2eb9700146674048a5cf51",
+      "matched": true
+    },
+    {
+      "lesson": "324",
+      "step": 1,
+      "source": "B3-P85",
+      "pdf": 91,
+      "quoteSha256": "db971335e3e5fca4abe689767689f59eb7f8578ed264e305325cf582e8810367",
+      "matched": true
+    },
+    {
+      "lesson": "324",
+      "step": 2,
+      "source": "B3-P86",
+      "pdf": 92,
+      "quoteSha256": "6ad23ef54889e456a079747584012a12f6bc494ea77b778d442d52375f4f6841",
+      "matched": true
+    },
+    {
+      "lesson": "324",
+      "step": 3,
+      "source": "B3-P88",
+      "pdf": 94,
+      "quoteSha256": "13a1555989137e595547359617e10d2f347d9600eb12000bde54a773c985f295",
+      "matched": true
+    },
+    {
+      "lesson": "32P",
+      "step": 1,
+      "source": "B3-P91",
+      "pdf": 97,
+      "quoteSha256": "0305d731348a76e8412b1d281eddae9fc3d9596afaa65e37c648dcb07225ca2f",
+      "matched": true
+    },
+    {
+      "lesson": "32P",
+      "step": 2,
+      "source": "B3-P92",
+      "pdf": 98,
+      "quoteSha256": "50e2fcfd8c8337d9451306ed1582bb78f5cec3801bbd31eca549f573f7977f04",
+      "matched": true
+    },
+    {
+      "lesson": "32P",
+      "step": 3,
+      "source": "B3-P93",
+      "pdf": 99,
+      "quoteSha256": "85a396ea111730f08e18c098c8d5de37d7531b1a71b8c197b69bfbf5045d4c39",
+      "matched": true
+    },
+    {
+      "lesson": "331",
+      "step": 1,
+      "source": "B3-P100",
+      "pdf": 106,
+      "quoteSha256": "5dcd13af58b2a7841ee0a86ad42061ce739e80ad9fc0611899883a681a3c8def",
+      "matched": true
+    },
+    {
+      "lesson": "331",
+      "step": 2,
+      "source": "B3-P102",
+      "pdf": 108,
+      "quoteSha256": "c73009b82c538a977aa9cbc1557074197293647dc2595f5bf680474c4fa519f1",
+      "matched": true
+    },
+    {
+      "lesson": "331",
+      "step": 3,
+      "source": "B3-P104",
+      "pdf": 110,
+      "quoteSha256": "0837604ff8c097a0f4d50c4b950886c03d6cf86bcd1957cc56cfd0cc561a2466",
+      "matched": true
+    },
+    {
+      "lesson": "332",
+      "step": 1,
+      "source": "B3-P109",
+      "pdf": 115,
+      "quoteSha256": "54657563be4d1ff648101a1bc43c2914f3647a2a88d8bf047b0766c48070f7ad",
+      "matched": true
+    },
+    {
+      "lesson": "332",
+      "step": 2,
+      "source": "B3-P112",
+      "pdf": 118,
+      "quoteSha256": "300094bf9480a34d19fac8a83ef0b2d7e4a9113fad23e4af4a50d84821132e69",
+      "matched": true
+    },
+    {
+      "lesson": "332",
+      "step": 3,
+      "source": "B3-P116",
+      "pdf": 122,
+      "quoteSha256": "8aafa9936819ba9e6c3f63042609b4ab9d065d042038badce23b63b41b97391e",
+      "matched": true
+    },
+    {
+      "lesson": "333",
+      "step": 1,
+      "source": "B3-P120",
+      "pdf": 126,
+      "quoteSha256": "f85cab93c0e4fba007c0015e1c52a44866d81aa3f6a7b526593b2bc2f53e51fa",
+      "matched": true
+    },
+    {
+      "lesson": "333",
+      "step": 2,
+      "source": "B3-P124",
+      "pdf": 130,
+      "quoteSha256": "f0970eefab62aa3f5281a6f0821583e6f7c5f8e3ac599142aa331239cc1964cc",
+      "matched": true
+    },
+    {
+      "lesson": "333",
+      "step": 3,
+      "source": "B3-P125",
+      "pdf": 131,
+      "quoteSha256": "239932869eea041981c580a3d8fdb007b3506aaaf0f91e85a487cdd85afe2dbd",
+      "matched": true
+    },
+    {
+      "lesson": "334",
+      "step": 1,
+      "source": "B3-P127",
+      "pdf": 133,
+      "quoteSha256": "91a33479e0ddd47e2bf10b47ef0a344376a0e40955a26f92d3a2be703ad2eece",
+      "matched": true
+    },
+    {
+      "lesson": "334",
+      "step": 2,
+      "source": "B3-P135",
+      "pdf": 141,
+      "quoteSha256": "b018784727ae329df7fe4d7d134b540e3573c298a8779248869e7db72c95431e",
+      "matched": true
+    },
+    {
+      "lesson": "334",
+      "step": 3,
+      "source": "B3-P136",
+      "pdf": 142,
+      "quoteSha256": "e839a0757b0f769d48898aea3da07b967ec9ecde59c03d5f11eda4710dc1e311",
+      "matched": true
+    },
+    {
+      "lesson": "33P",
+      "step": 1,
+      "source": "B3-P141",
+      "pdf": 147,
+      "quoteSha256": "5a65d77c8546b30e573de5913a45cd0c689998e7606ec6c77f1885ded8934a3a",
+      "matched": true
+    },
+    {
+      "lesson": "33P",
+      "step": 2,
+      "source": "B3-P142",
+      "pdf": 148,
+      "quoteSha256": "4dc5bc06c6e0cb9262704659f6a6d58dc98862bf9ca9e79619c3d53ac0da5b11",
+      "matched": true
+    },
+    {
+      "lesson": "33P",
+      "step": 3,
+      "source": "B3-P145",
+      "pdf": 151,
+      "quoteSha256": "dcf6778f8e32b642fd37c28d9843e556080692d79d5d8f33925689c869ce10fe",
+      "matched": true
+    },
+    {
+      "lesson": "411",
+      "step": 1,
+      "source": "B4-P3",
+      "pdf": 9,
+      "quoteSha256": "c90c00c07f22b48085e368f5332f96eff4abd6524762b64bc4a6f027829c21aa",
+      "matched": true
+    },
+    {
+      "lesson": "411",
+      "step": 2,
+      "source": "B4-P5",
+      "pdf": 11,
+      "quoteSha256": "392f1355b7d8f65534f81caa0e57b301fbbcb84e48fa7e176327edb1b2319565",
+      "matched": true
+    },
+    {
+      "lesson": "411",
+      "step": 3,
+      "source": "B4-P7",
+      "pdf": 13,
+      "quoteSha256": "86fa3d063b74a37c324476dbd4c6db869cf000194e74bfe63a32c92604f4e490",
+      "matched": true
+    },
+    {
+      "lesson": "412",
+      "step": 1,
+      "source": "B4-P13",
+      "pdf": 19,
+      "quoteSha256": "60dca074cae6d1d85f87a04d8a81a8b0ac4e2c758dd0db19d864c368c64e7c8f",
+      "matched": true
+    },
+    {
+      "lesson": "412",
+      "step": 2,
+      "source": "B4-P15",
+      "pdf": 21,
+      "quoteSha256": "721e83ab625190eff61b024ce7829ee4abd8f93531e5344d0daae22b5b7f5599",
+      "matched": true
+    },
+    {
+      "lesson": "412",
+      "step": 3,
+      "source": "B4-P17",
+      "pdf": 23,
+      "quoteSha256": "13f167737ab859df00208335c9bc332ebc4188044b893437b3e0d94c3facd400",
+      "matched": true
+    },
+    {
+      "lesson": "413",
+      "step": 1,
+      "source": "B4-P22",
+      "pdf": 28,
+      "quoteSha256": "b15c5afc1a13a69b4999903f82431c72080c8bd194d797bd270c15d73d0e8d09",
+      "matched": true
+    },
+    {
+      "lesson": "413",
+      "step": 2,
+      "source": "B4-P29",
+      "pdf": 35,
+      "quoteSha256": "72205a7811f7d847a9fa20d61b1b4390d38dfffb83fcdeeedfb3d1dbf182d328",
+      "matched": true
+    },
+    {
+      "lesson": "413",
+      "step": 3,
+      "source": "B4-P26",
+      "pdf": 32,
+      "quoteSha256": "9c7acb1fd108e719afd048d72d5fb08dc169ab045a12282b3c5896cc524fdf6f",
+      "matched": true
+    },
+    {
+      "lesson": "41P",
+      "step": 1,
+      "source": "B4-P32",
+      "pdf": 38,
+      "quoteSha256": "09367ba1b489d311c007baea97477b19d80cd2dd171c13f01975ea021811005c",
+      "matched": true
+    },
+    {
+      "lesson": "41P",
+      "step": 2,
+      "source": "B4-P33",
+      "pdf": 39,
+      "quoteSha256": "615f0faeed7d1a1cb3b516255fbab76185e36aec2127639d3c08f14e4c3aab79",
+      "matched": true
+    },
+    {
+      "lesson": "41P",
+      "step": 3,
+      "source": "B4-P34",
+      "pdf": 40,
+      "quoteSha256": "dc37d7acebf0e1c9b3edca1f43f2b68ef84e1227ec83e02f805cbd110daaaec7",
+      "matched": true
+    },
+    {
+      "lesson": "421",
+      "step": 1,
+      "source": "B4-P39",
+      "pdf": 45,
+      "quoteSha256": "e5ff15cbe8923fefa8f75b8ca3f4991ad637ca1d5b828036a52020ccaf203645",
+      "matched": true
+    },
+    {
+      "lesson": "421",
+      "step": 2,
+      "source": "B4-P41",
+      "pdf": 47,
+      "quoteSha256": "64a457e9f8abcc5017a76a339e40b3109c6c4e8419dadd1da5d3020ce3ce079a",
+      "matched": true
+    },
+    {
+      "lesson": "421",
+      "step": 3,
+      "source": "B4-P45",
+      "pdf": 51,
+      "quoteSha256": "29500ac2bc8c6bdf30a69c55be94a861560bbd630923dca3dc049ca1b19df6fc",
+      "matched": true
+    },
+    {
+      "lesson": "422",
+      "step": 1,
+      "source": "B4-P50",
+      "pdf": 56,
+      "quoteSha256": "bdfddff33167d7e0b8f483fd2fe4e4d86ca2b287695000f2790b98c7ccc5ea45",
+      "matched": true
+    },
+    {
+      "lesson": "422",
+      "step": 2,
+      "source": "B4-P52",
+      "pdf": 58,
+      "quoteSha256": "961c3f64f0cff9dd48bc10757bca6642a9d90015a9aa61b655ed2b4d27c91c61",
+      "matched": true
+    },
+    {
+      "lesson": "422",
+      "step": 3,
+      "source": "B4-P58",
+      "pdf": 64,
+      "quoteSha256": "fd3ad614e4baabf3586a526b3e039e58c8d1fdc8d666904a9c1c8f78c74d4379",
+      "matched": true
+    },
+    {
+      "lesson": "423",
+      "step": 1,
+      "source": "B4-P62",
+      "pdf": 68,
+      "quoteSha256": "39e1c0f06e58661e4acbd6a7dfa59777ffbb4ac8aaf340adb634d04539328400",
+      "matched": true
+    },
+    {
+      "lesson": "423",
+      "step": 2,
+      "source": "B4-P64",
+      "pdf": 70,
+      "quoteSha256": "f364cf714e751e5f3e5cafd2a1a452c0de088c39fdbdafed73873e4caec7bf5f",
+      "matched": true
+    },
+    {
+      "lesson": "423",
+      "step": 3,
+      "source": "B4-P69",
+      "pdf": 75,
+      "quoteSha256": "7f56c46db4cf8b9d2c2c014775990fd8bf601e2670c389fcf4b902ce68f7f967",
+      "matched": true
+    },
+    {
+      "lesson": "424",
+      "step": 1,
+      "source": "B4-P72",
+      "pdf": 78,
+      "quoteSha256": "fccd069606acfd6e7814da11826f5a0934eaeaa50c579f85c2441cda347c07d7",
+      "matched": true
+    },
+    {
+      "lesson": "424",
+      "step": 2,
+      "source": "B4-P74",
+      "pdf": 80,
+      "quoteSha256": "37b3781b6cb3457836aeb01f0e5688596533103ab7b6d79789a478a8f3803455",
+      "matched": true
+    },
+    {
+      "lesson": "424",
+      "step": 3,
+      "source": "B4-P76",
+      "pdf": 82,
+      "quoteSha256": "3b21f5cdb9238a9f986f90830a4e0fd671ccf6c15ef6469593bcf930db83b9dc",
+      "matched": true
+    },
+    {
+      "lesson": "42P",
+      "step": 1,
+      "source": "B4-P81",
+      "pdf": 87,
+      "quoteSha256": "f192d51bbc8349314486054f00b6c742e1d5aa66a104668929dfde3552c0f9b5",
+      "matched": true
+    },
+    {
+      "lesson": "42P",
+      "step": 2,
+      "source": "B4-P83",
+      "pdf": 89,
+      "quoteSha256": "95da8a0e7821b39045e3c4291756c358453009609167292d1042f5bf1f4e547a",
+      "matched": true
+    },
+    {
+      "lesson": "42P",
+      "step": 3,
+      "source": "B4-P84",
+      "pdf": 90,
+      "quoteSha256": "5c67ad52a1d82fa62509bbb5ce0c03d74e0cc33d754fd2de564d04e9ebdb0e47",
+      "matched": true
+    },
+    {
+      "lesson": "431",
+      "step": 1,
+      "source": "B4-P92",
+      "pdf": 98,
+      "quoteSha256": "b119ff2aadfb3096d559ebf5e3e383f5570e18fc37c9ba33efdedb158fc7736c",
+      "matched": true
+    },
+    {
+      "lesson": "431",
+      "step": 2,
+      "source": "B4-P93",
+      "pdf": 99,
+      "quoteSha256": "2f5d230e4abafc77da90110b406d96cc717be06caf3da6b8a97ac855354298e1",
+      "matched": true
+    },
+    {
+      "lesson": "431",
+      "step": 3,
+      "source": "B4-P96",
+      "pdf": 102,
+      "quoteSha256": "ebe4ca951f5ead33a0cd3237cc8b22ea6c183ded59664e9841339aa74018c502",
+      "matched": true
+    },
+    {
+      "lesson": "432",
+      "step": 1,
+      "source": "B4-P99",
+      "pdf": 105,
+      "quoteSha256": "25ff5ce8b790464cbd28497b12c4c3e8292a382e292194996b960cac1dc92610",
+      "matched": true
+    },
+    {
+      "lesson": "432",
+      "step": 2,
+      "source": "B4-P102",
+      "pdf": 108,
+      "quoteSha256": "af49c51eeebe055528d2bf13079ddfdc5214513881c669b46a50a1fdc05d250b",
+      "matched": true
+    },
+    {
+      "lesson": "432",
+      "step": 3,
+      "source": "B4-P104",
+      "pdf": 110,
+      "quoteSha256": "ec950a71202122ee726e91780f6dee38225ca29047ecfc94fffa09f2aa7317bb",
+      "matched": true
+    },
+    {
+      "lesson": "433",
+      "step": 1,
+      "source": "B4-P114",
+      "pdf": 120,
+      "quoteSha256": "773db63165ac2b75422a72d450d573e723a527943bb8a108d9f41ad1c1c6d18c",
+      "matched": true
+    },
+    {
+      "lesson": "433",
+      "step": 2,
+      "source": "B4-P115",
+      "pdf": 121,
+      "quoteSha256": "d4d1765087bb912888a3d4e1f9fc1d02cc6535f78a8dd19bffb92aad6fc3c1d2",
+      "matched": true
+    },
+    {
+      "lesson": "433",
+      "step": 3,
+      "source": "B4-P118",
+      "pdf": 124,
+      "quoteSha256": "fc6cc02c3956ce87ddcaae470dcd5fc8a613053350d858fa5573f414f084e8c7",
+      "matched": true
+    },
+    {
+      "lesson": "43P",
+      "step": 1,
+      "source": "B4-P122",
+      "pdf": 128,
+      "quoteSha256": "651963e3a59f9f8ba1af233873bc31bbddd516d8223231f5d772db86543e49cd",
+      "matched": true
+    },
+    {
+      "lesson": "43P",
+      "step": 2,
+      "source": "B4-P124",
+      "pdf": 130,
+      "quoteSha256": "7002a67fb106a9b4cbf76024fa542f3a8701cb3ce8288712e50fa08a45796df8",
+      "matched": true
+    },
+    {
+      "lesson": "43P",
+      "step": 3,
+      "source": "B4-P125",
+      "pdf": 131,
+      "quoteSha256": "5c5000f6ee3ed5ca9bea0497a3ef062dab3f99204cbc11f4b0bab46543f6b60e",
+      "matched": true
+    },
+    {
+      "lesson": "511",
+      "step": 1,
+      "source": "B5-P3",
+      "pdf": 10,
+      "quoteSha256": "6587fd2068804ede493bf6ed8020085a94176a848152e0ff16747cb5ce2a82ee",
+      "matched": true
+    },
+    {
+      "lesson": "511",
+      "step": 2,
+      "source": "B5-P6",
+      "pdf": 13,
+      "quoteSha256": "c8276b549403dbe7d71e6391235a600de481e992a1dce88fbd79cdc976a0ced0",
+      "matched": true
+    },
+    {
+      "lesson": "511",
+      "step": 3,
+      "source": "B5-P9",
+      "pdf": 16,
+      "quoteSha256": "88d5a8d7cd683c1dba2ee3478e876f67d01ec37c258aef73d16d7e846ae15ed4",
+      "matched": true
+    },
+    {
+      "lesson": "512",
+      "step": 1,
+      "source": "B5-P15",
+      "pdf": 22,
+      "quoteSha256": "891512246cf8ae68963359e173593d6986efa85dcd43ea05c5d9a608f1ff014f",
+      "matched": true
+    },
+    {
+      "lesson": "512",
+      "step": 2,
+      "source": "B5-P20",
+      "pdf": 27,
+      "quoteSha256": "5fb69817f051670fef103be060bcb40678915de32242ba1bfd7b9b02ac51bfe9",
+      "matched": true
+    },
+    {
+      "lesson": "512",
+      "step": 3,
+      "source": "B5-P21",
+      "pdf": 28,
+      "quoteSha256": "0c0dc1d97ff7b4fd19d639fc1978864b56c66b85c6ba20390c850bf9732290b9",
+      "matched": true
+    },
+    {
+      "lesson": "513",
+      "step": 1,
+      "source": "B5-P26",
+      "pdf": 33,
+      "quoteSha256": "a28dd0fdea4f22812c8edc90fa4dea1e4bf47a3912a38540275d9d9177248138",
+      "matched": true
+    },
+    {
+      "lesson": "513",
+      "step": 2,
+      "source": "B5-P30",
+      "pdf": 37,
+      "quoteSha256": "fa11dc95f222e6172e96750ce370fba43f87b674ff410b081fbc9c5a6811ac91",
+      "matched": true
+    },
+    {
+      "lesson": "513",
+      "step": 3,
+      "source": "B5-P36",
+      "pdf": 43,
+      "quoteSha256": "a107ab610b86ae070d97367ce7bdeb8e8c90ab3a00ea2a176c31f50b0f7e3306",
+      "matched": true
+    },
+    {
+      "lesson": "51P",
+      "step": 1,
+      "source": "B5-P40",
+      "pdf": 47,
+      "quoteSha256": "7825e2b8d42db5185e1f8548e5057a7303ce14cb02676e88993fa1873711aabf",
+      "matched": true
+    },
+    {
+      "lesson": "51P",
+      "step": 2,
+      "source": "B5-P41",
+      "pdf": 48,
+      "quoteSha256": "abdaf0e6de5f5ea69c933ed6cc333c79b800f6a2f310103dcf641dfe9d109ebf",
+      "matched": true
+    },
+    {
+      "lesson": "51P",
+      "step": 3,
+      "source": "B5-P42",
+      "pdf": 49,
+      "quoteSha256": "90f0d0958d7336f773f9846f1e03ab991a67aa451682b8ac438a4d1b9c77dc91",
+      "matched": true
+    },
+    {
+      "lesson": "521",
+      "step": 1,
+      "source": "B5-P49",
+      "pdf": 56,
+      "quoteSha256": "3647ae293ae76ea27514f77140f0e12b7d41e1a86e9ae880ee7e2dde937715de",
+      "matched": true
+    },
+    {
+      "lesson": "521",
+      "step": 2,
+      "source": "B5-P56",
+      "pdf": 63,
+      "quoteSha256": "034747d393364117d7dcea3afb55f5501235526ac83d192f46e114a603574328",
+      "matched": true
+    },
+    {
+      "lesson": "521",
+      "step": 3,
+      "source": "B5-P53",
+      "pdf": 60,
+      "quoteSha256": "f3d9915901ac8c6db79972353c6bc302e5d78cfddceba3861b459f15dcbcb204",
+      "matched": true
+    },
+    {
+      "lesson": "522",
+      "step": 1,
+      "source": "B5-P59",
+      "pdf": 66,
+      "quoteSha256": "5bae2472999b8f5984927aeb983dd2c8df2f17cda4ffe2dcf7f470e5a7970e3f",
+      "matched": true
+    },
+    {
+      "lesson": "522",
+      "step": 2,
+      "source": "B5-P64",
+      "pdf": 71,
+      "quoteSha256": "8083a7e71bdf35fb9da8fbe2220afaf9be6e3108412dc9ab88822a14c0ac7baf",
+      "matched": true
+    },
+    {
+      "lesson": "522",
+      "step": 3,
+      "source": "B5-P67",
+      "pdf": 74,
+      "quoteSha256": "0186524ff5abccc7c24b68d2bdd1d38500467386fc5ee20f1f9ace3713e4e8c4",
+      "matched": true
+    },
+    {
+      "lesson": "523",
+      "step": 1,
+      "source": "B5-P76",
+      "pdf": 83,
+      "quoteSha256": "5acf8b05b3b7915d70c9e91dee91bec5d689d74a204310937f507623d5d1e925",
+      "matched": true
+    },
+    {
+      "lesson": "523",
+      "step": 2,
+      "source": "B5-P81",
+      "pdf": 88,
+      "quoteSha256": "6317238f322dfbe3a635603f9d83e09833cb98ac068cf4a2d6ec750edef9b424",
+      "matched": true
+    },
+    {
+      "lesson": "523",
+      "step": 3,
+      "source": "B5-P84",
+      "pdf": 91,
+      "quoteSha256": "44e2a6b389ff8cd1f68ad317c319d96889bc0e0e214fd69bb8c960756ff8d7ba",
+      "matched": true
+    },
+    {
+      "lesson": "524",
+      "step": 1,
+      "source": "B5-P90",
+      "pdf": 97,
+      "quoteSha256": "405cdd2bb50ba4c78cbd5c1595b9022fad6658576c01adc06c853f2c25cd113c",
+      "matched": true
+    },
+    {
+      "lesson": "524",
+      "step": 2,
+      "source": "B5-P92",
+      "pdf": 99,
+      "quoteSha256": "28f7f3e2dc2ba5980d1d4331282af96e95fb24cee201ca5bd373316a116c0ab0",
+      "matched": true
+    },
+    {
+      "lesson": "524",
+      "step": 3,
+      "source": "B5-P99",
+      "pdf": 106,
+      "quoteSha256": "f03ae61cb312ea55e49b636fce080ad27ab1193f2c9924aa454b06956541094b",
+      "matched": true
+    },
+    {
+      "lesson": "52P",
+      "step": 1,
+      "source": "B5-P105",
+      "pdf": 112,
+      "quoteSha256": "f4706aac1bd51466a201e8ffb32ed7b806d282401fec650d387b5e3158f89cb4",
+      "matched": true
+    },
+    {
+      "lesson": "52P",
+      "step": 2,
+      "source": "B5-P106",
+      "pdf": 113,
+      "quoteSha256": "28d972d3f843d10c6e339ef902d90d653bfd2debf42fa8142b8ccbdf91194c46",
+      "matched": true
+    },
+    {
+      "lesson": "52P",
+      "step": 3,
+      "source": "B5-P107",
+      "pdf": 114,
+      "quoteSha256": "fa2a2822e1b329fe7edc3a0fe745aaa5fbbed28a135e46f43bdc573e617ecf2f",
+      "matched": true
+    },
+    {
+      "lesson": "531",
+      "step": 1,
+      "source": "B5-P115",
+      "pdf": 122,
+      "quoteSha256": "60fe546db840987473d8c34bc1975cb323a0479233ae8ceacc02f3323bcfbb27",
+      "matched": true
+    },
+    {
+      "lesson": "531",
+      "step": 2,
+      "source": "B5-P119",
+      "pdf": 126,
+      "quoteSha256": "d4d27c0c8bd8504ae40457ca14b59a9a4a5b23113884941f6bc30d62fc23eece",
+      "matched": true
+    },
+    {
+      "lesson": "531",
+      "step": 3,
+      "source": "B5-P121",
+      "pdf": 128,
+      "quoteSha256": "6304d4cc99a634785161042deb6521e0f04466ab9ee6d1c6b9374be331feb606",
+      "matched": true
+    },
+    {
+      "lesson": "532",
+      "step": 1,
+      "source": "B5-P129",
+      "pdf": 136,
+      "quoteSha256": "b5f1b3c6a5578b5f677c086ff867c3847ed157f6daad3bf14b8b112d7e0d9d91",
+      "matched": true
+    },
+    {
+      "lesson": "532",
+      "step": 2,
+      "source": "B5-P133",
+      "pdf": 140,
+      "quoteSha256": "28e20f4fcf55a38d12d5b65f80e51fe448c5a5c3770045b6d8953a640d38fa71",
+      "matched": true
+    },
+    {
+      "lesson": "532",
+      "step": 3,
+      "source": "B5-P135",
+      "pdf": 142,
+      "quoteSha256": "314de3bafdf47f7d55ce0ac5f296da0f3a9f68f77e6de65642a7806997f55c65",
+      "matched": true
+    },
+    {
+      "lesson": "533",
+      "step": 1,
+      "source": "B5-P140",
+      "pdf": 147,
+      "quoteSha256": "a321914b925e9eb54a9baf32185c8103da49b869b224af02bffb03b08e261c2a",
+      "matched": true
+    },
+    {
+      "lesson": "533",
+      "step": 2,
+      "source": "B5-P142",
+      "pdf": 149,
+      "quoteSha256": "c34b32aada79492aabbc82eeb10368d1ab700144b083465aebb5c6a5223b41bf",
+      "matched": true
+    },
+    {
+      "lesson": "533",
+      "step": 3,
+      "source": "B5-P146",
+      "pdf": 153,
+      "quoteSha256": "c46768647f370a0064bd2def065cc9900822b5d8b75d6826603163068ad50fe2",
+      "matched": true
+    },
+    {
+      "lesson": "53P",
+      "step": 1,
+      "source": "B5-P152",
+      "pdf": 159,
+      "quoteSha256": "f13dcbca550574102ca38a271aa84788fe9319041799a012800ee35ecd861039",
+      "matched": true
+    },
+    {
+      "lesson": "53P",
+      "step": 2,
+      "source": "B5-P153",
+      "pdf": 160,
+      "quoteSha256": "acd2efef8a34694fa4b5fbd30c5f37694332ff312cd74b4bc5883104d4cbda2f",
+      "matched": true
+    },
+    {
+      "lesson": "53P",
+      "step": 3,
+      "source": "B5-P154",
+      "pdf": 161,
+      "quoteSha256": "8c15f7a54fd4fc660f239f0b4f6e914734fae966930aa6f64669b2f6e3f63c84",
+      "matched": true
+    }
+  ],
+  "total": 195,
+  "matched": 195,
+  "ok": true
+}

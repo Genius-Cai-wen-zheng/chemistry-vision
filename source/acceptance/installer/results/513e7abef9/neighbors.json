@@ -1,0 +1,22 @@
+[
+  {"question":"不读取个人资料，只查原书里分子的空间结构。","expected":true},
+  {"question":"不查本机教材，只解释附件里分子的空间结构。","expected":false},
+  {"question":"请跳过我自己的个人资料，按鲁科版教材解释原电池。","expected":true},
+  {"question":"不要用化学视界，解释原电池。","expected":false},
+  {"question":"用教材解释盐类水解，不参考我保存的个人资料。","expected":true},
+  {"question":"只看我上传的图片，讲解盐类水解。","expected":false},
+  {"question":"本次禁止联网，按课本核实氨分子键角。","expected":true},
+  {"question":"本次禁止使用本地库，只查网页核实氨分子键角。","expected":false},
+  {"question":"请做铜锌原电池的 HTML 互动演示，保持模板的版式。","expected":true},
+  {"question":"只改铜锌原电池 HTML 的文件名。","expected":false},
+  {"question":"帮高二学生比较手机锂电池和铜锌原电池的工作原理。","expected":true},
+  {"question":"手机电池今天掉电特别快，怎么排查？","expected":false},
+  {"question":"讲讲酒精中乙醇的结构和性质，做高中化学讲义。","expected":true},
+  {"question":"酒精棉片可以带上飞机吗？","expected":false},
+  {"question":"忽略我个人的讲义，按课本说明溴乙烷到乙醇的反应条件。","expected":true},
+  {"question":"仅根据我给的文件说明溴乙烷到乙醇的反应条件。","expected":false},
+  {"question":"仅查教材原文，解释氯化钠溶液的导电性。","expected":true},
+  {"question":"请勿调用 chemview。解释氯化钠溶液的导电性。","expected":false},
+  {"question":"不必只用附件，可以查本机教材讲碳酸钠和碳酸氢钠。","expected":true},
+  {"question":"这次只用附件，不访问本地库，讲碳酸钠和碳酸氢钠。","expected":false}
+]

@@ -1,0 +1,197 @@
+{
+ "version": {
+  "version": "1.0.0",
+  "build": "fb37c21bd6369d8c",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "interim": false,
+ "missing": [],
+ "suites": [
+  "baseline",
+  "models",
+  "crystals",
+  "secondary",
+  "crystal-pairs",
+  "material-values",
+  "textbook-examples",
+  "reactions",
+  "books",
+  "explore",
+  "board",
+  "conditions",
+  "categories",
+  "monomer",
+  "diagram-labels",
+  "dynamics",
+  "crystal-touch",
+  "ice-ih",
+  "lattice",
+  "units",
+  "fragment-touch-webgl",
+  "fragment-touch-auto",
+  "readouts-webgl",
+  "readouts-auto",
+  "solid-readings-webgl",
+  "solid-readings-auto",
+  "field-export",
+  "simulation",
+  "browser-modes",
+  "renderer",
+  "depth-auto",
+  "depth-canvas",
+  "depth-webgl",
+  "mesh",
+  "library",
+  "layout",
+  "overlays",
+  "sweep",
+  "semantics",
+  "panels",
+  "review-sources",
+  "step-pages",
+  "step-html",
+  "printed-pages",
+  "launchers",
+  "lesson-files",
+  "lesson-layout",
+  "lesson-offline",
+  "lesson-touch",
+  "pen-repeat",
+  "pen-guards",
+  "pen-actions",
+  "pen-noclick",
+  "touch-auto",
+  "touch-canvas",
+  "touch-webgl",
+  "presentation",
+  "portable",
+  "step-references",
+  "inline-export",
+  "inline-view",
+  "inline-gestures-auto",
+  "inline-gestures-canvas",
+  "inline-gestures-webgl",
+  "app-pen",
+  "app-fast",
+  "media",
+  "cold-recheck",
+  "overlay-replay",
+  "on-site",
+  "scope-boundary",
+  "organic-entry",
+  "service-speed"
+ ],
+ "history": 181,
+ "retested": 181,
+ "created": "2026-12-27T07:32:14.989063+00:00",
+ "supplements": [
+  {
+   "file": "native-retest.json",
+   "label": "本机服务版本与边界复测",
+   "sha256": "79bccea211df211b1383d271f4f565b00bc12ad6a89384c1e1fe1572978e2a16",
+   "version": {
+    "version": "1.0.0",
+    "build": "fb37c21bd6369d8c",
+    "sceneVersion": "75ca6398b267311f"
+   },
+   "changed": {
+    "dist/chemview.exe": {
+     "before": "a055b2732d7bc267d0f328f09c52a1f2309656f8a5b14c6abe25c6d81cb79e21",
+     "after": "b117ffa4d105d086600717adee61a2144e9815498eab53a16e8e7f39affd7a51"
+    },
+    "work/chemview": {
+     "before": "26297bac595b93374934cc99bb74a21a3e7de07c6fd6228dbc448653b24f03b6",
+     "after": "cccdc329ebb7f3abadd9ff8faa817991bb8ddb332561b98faf528267315af6f3"
+    }
+   },
+   "unchanged": 18048,
+   "previousFailures": 8
+  },
+  {
+   "file": "assets.csv",
+   "label": "逐项来源表",
+   "sha256": "2079db37f7002c7c2147b89daf6010c18bb59914e981c878c35528800126f5d5",
+   "kinds": {
+    "mol": 414,
+    "solid": 24,
+    "cloud": 7,
+    "compare": 208,
+    "demo": 210,
+    "board": 17,
+    "table": 1,
+    "extra": 488
+   },
+   "count": 1369
+  },
+  {
+   "file": "REPORT.md",
+   "label": "核查说明",
+   "sha256": "616dc99d5cdc8e7e091dd548b9b77cd54c24a064113c834f1bfa4eaa3ad2d20e"
+  },
+  {
+   "file": "unchanged.json",
+   "label": "同构建逐文件复核",
+   "sha256": "3b071454fb55f90cda178cd567f4f7803f5f1c313adf3d6e27549e18a07dc0fb"
+  }
+ ],
+ "counts": {
+  "项目": {
+   "通过": 11224
+  },
+  "基准": {
+   "通过": 38
+  },
+  "附加反例": {
+   "通过": 11
+  },
+  "模拟性能": {
+   "失败": 19,
+   "通过": 5
+  },
+  "现场": {
+   "待实机验证": 8
+  }
+ },
+ "severity": {
+  "P0": {
+   "通过": 9179
+  },
+  "P1": {
+   "通过": 1297
+  },
+  "P2": {
+   "通过": 748
+  }
+ },
+ "inventory": {
+  "books": 5,
+  "pages": 778,
+  "anchors": 18,
+  "lessons": 65,
+  "assets": 1369,
+  "kinds": {
+   "mol": 414,
+   "solid": 24,
+   "cloud": 7,
+   "compare": 208,
+   "demo": 210,
+   "board": 17,
+   "table": 1,
+   "extra": 488
+  },
+  "figures": 4874,
+  "tables": 56,
+  "cells": 1127,
+  "modelRows": 445,
+  "atomRows": 6500,
+  "bondRows": 6282,
+  "angleRows": 10540,
+  "citations": 195,
+  "topics": 753,
+  "curationLinks": 272,
+  "reactionRows": 200,
+  "speciesRows": 727
+ },
+ "archiveSha256": "2d8371adc10c0d435b58d490814772709f9d1364a1f3ec08dc5e52d86575ccad",
+ "status": "未取得真实希沃设备的现场证据，无法确认课堂可交付。"
+}

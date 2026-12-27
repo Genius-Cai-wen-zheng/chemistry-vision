@@ -1,0 +1,229 @@
+{
+  "totals": {
+    "unique_indexed_geometries": 868,
+    "triangles_in_binary": 1225616,
+    "molecules": 414,
+    "atoms": 6812,
+    "rods": 12375,
+    "guides": 120,
+    "bond_1": 5892,
+    "bond_2": 367,
+    "inner_circles": 88,
+    "bond_3": 23,
+    "solids": 20
+  },
+  "maxerr": {
+    "normal_len": 5.960464477539063e-08,
+    "accessor_min": 0.0,
+    "accessor_max": 0.0,
+    "sphere_len": 5.960464477539063e-08,
+    "rod_y": 0.0,
+    "rod_rad": 5.960464477539063e-08,
+    "sphere_uniform_scale": 0.0,
+    "rotation_len": 3.3306690738754696e-16,
+    "cyl_uniform_radius": 0.0,
+    "pairwise_centres": 7.105427357601002e-15,
+    "atom_r": 0.0,
+    "runtime_root_R": 0.0,
+    "rod_endpoint_and_radius": 3.3976540317662805e-12,
+    "line_endpoints": 2.220446049250313e-16,
+    "view_radius": 1.7763568394002505e-15,
+    "json_rounding_pm": 0.0004997571113847243,
+    "rod_parallel": 6.795308063532561e-12,
+    "rod_perp": 1.8525750378195478e-15,
+    "rod_centred": 3.397654024990017e-12,
+    "ring_closure": 5.995204332975845e-15,
+    "ring_centre": 1.7763568394002505e-15,
+    "benzene_plane": 0.0
+  },
+  "issues": [],
+  "focus": [
+    {
+      "id": "lab/mol/C6H6",
+      "atoms": 12,
+      "rods": 72,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 12
+      }
+    },
+    {
+      "id": "lab/mol/C2H4",
+      "atoms": 6,
+      "rods": 6,
+      "lines": 0,
+      "links_by_degree": {
+        "2": 1,
+        "1": 4
+      }
+    },
+    {
+      "id": "lab/mol/C2H2",
+      "atoms": 4,
+      "rods": 5,
+      "lines": 0,
+      "links_by_degree": {
+        "3": 1,
+        "1": 2
+      }
+    },
+    {
+      "id": "lab/mol/halogenS",
+      "atoms": 5,
+      "rods": 4,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 4
+      }
+    },
+    {
+      "id": "lab/mol/halogenR",
+      "atoms": 5,
+      "rods": 4,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 4
+      }
+    },
+    {
+      "id": "lab/mol/lacticS",
+      "atoms": 12,
+      "rods": 12,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 10,
+        "2": 1
+      }
+    },
+    {
+      "id": "lab/mol/lacticR",
+      "atoms": 12,
+      "rods": 12,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 10,
+        "2": 1
+      }
+    },
+    {
+      "id": "lab/mol/acrylonitrile",
+      "atoms": 7,
+      "rods": 9,
+      "lines": 0,
+      "links_by_degree": {
+        "3": 1,
+        "2": 1,
+        "1": 4
+      }
+    },
+    {
+      "id": "lab/mol/dichloroetheneZ",
+      "atoms": 6,
+      "rods": 6,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 4,
+        "2": 1
+      }
+    },
+    {
+      "id": "lab/mol/dichloroetheneE",
+      "atoms": 6,
+      "rods": 6,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 4,
+        "2": 1
+      }
+    },
+    {
+      "id": "lab/mol/C60",
+      "atoms": 60,
+      "rods": 90,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 90
+      }
+    },
+    {
+      "id": "lab/solid/NaCl",
+      "atoms": 27,
+      "rods": 54,
+      "lines": 12,
+      "links_by_degree": {
+        "1": 54
+      }
+    },
+    {
+      "id": "lab/solid/graphite",
+      "atoms": 59,
+      "rods": 72,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 72
+      }
+    },
+    {
+      "id": "lab/solid/CO2-dry",
+      "atoms": 42,
+      "rods": 56,
+      "lines": 12,
+      "links_by_degree": {
+        "2": 28
+      }
+    },
+    {
+      "id": "lab/solid/ice-Ih",
+      "atoms": 18,
+      "rods": 36,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 12
+      }
+    },
+    {
+      "id": "lab/solid/quartz",
+      "atoms": 21,
+      "rods": 20,
+      "lines": 0,
+      "links_by_degree": {
+        "1": 20
+      }
+    }
+  ],
+  "stereo": {
+    "ez_normal_cos": {
+      "dichloroetheneE": -0.9999998459740732,
+      "dichloroetheneZ": 1.0,
+      "dibromoetheneE": -1.0,
+      "dibromoetheneZ": 1.0
+    },
+    "cip_det": {
+      "halogenS": 10.631269038004007,
+      "halogenR": -10.631269038004007,
+      "lacticS": 8.073491749027005,
+      "lacticR": -8.073491749027005
+    },
+    "mirrored_pairs": {
+      "lab/mol/2butanolR": 0.0,
+      "lab/mol/alanineR": 0.0,
+      "lab/mol/aldolR": 0.0,
+      "lab/mol/alphaChloropropanoicR": 0.0,
+      "lab/mol/butyleneCarbonateR": 0.0,
+      "lab/mol/dibromopropaneR": 0.0,
+      "lab/mol/dichloropropaneR": 0.0,
+      "lab/mol/epichlorohydrinR": 0.0,
+      "lab/mol/glyceraldehydeR": 0.0,
+      "lab/mol/halogenR": 0.0,
+      "lab/mol/halothaneR": 0.0,
+      "lab/mol/hydroxyphenylPropionicR": 0.0,
+      "lab/mol/lacticR": 0.0,
+      "lab/mol/lactonitrileR": 0.0,
+      "lab/mol/methylButanolR": 0.0,
+      "lab/mol/methylbutanal2R": 0.0,
+      "lab/mol/propyleneCarbonateR": 0.0,
+      "lab/mol/secButylbenzeneR": 0.0,
+      "lab/mol/trimethylpentane223R": 0.0
+    }
+  }
+}

@@ -1,0 +1,30 @@
+header{gap:clamp(.6rem,1.4vw,2rem)}
+header .brand{display:flex;align-items:center;gap:.5rem;color:#12304b;white-space:nowrap}
+header .brand svg{color:white;background:var(--teal);padding:.31em;border-radius:.49em}
+.shelfLabel{display:flex;gap:1rem;align-items:center;flex:1;padding-left:clamp(.7rem,1.4vw,1.7rem);border-left:1px solid var(--edge)}
+.shelfLabel b{font-size:1.1rem}
+.shelfLabel small{color:var(--muted);font-size:.87rem}
+header .utilities{display:flex;justify-content:flex-end;align-items:center;gap:.45rem}
+header .utilities button{font-size:1rem;min-width:44px;min-height:44px}
+header .utilities .primary{padding:.35em 1.2em}
+header .utilities .ghost{color:var(--sub)}
+#more:empty{display:none}
+.shelfRow{display:flex;flex-wrap:wrap;gap:.75em;align-items:center;justify-content:space-between;padding:1.1em 0;border-bottom:1px solid var(--edge)}
+.shelfRow:first-child{padding-top:0}
+.shelfMeta{flex:1 1 14em;overflow-wrap:anywhere}
+.shelfMeta div{font-size:.86em;color:var(--sub);margin-top:.3em}
+.shelfRow button,.shelfContent button{min-height:44px}
+.shelfContent p{line-height:1.7}
+.shelfRow+p{margin-top:.85em}
+.shelfContent p+.row{margin-top:1em}
+@media(max-width:880px){.shelfLabel small{display:none}}
+@media(max-width:800px){
+ :root{--head:57px}
+ body:not(.focusMode) header{display:flex;gap:.55rem;padding:0 .65rem}
+ header .utilities{gap:.2rem}
+ header .utilities .primary{padding:.3em .72em}
+ header .utilities .ghost span{display:none}
+}
+@media(max-width:630px){.shelfLabel{display:none}.brand span{font-size:1rem}}
+@media(max-width:455px){header .brand span{display:none}header .utilities .primary{padding:.3em .58em}}
+@media(max-width:359px){header .utilities{gap:0}header .utilities .primary .ico{display:none}header .utilities .primary{padding:.25em .4em}}

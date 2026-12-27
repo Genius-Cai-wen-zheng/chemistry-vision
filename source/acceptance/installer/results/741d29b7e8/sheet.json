@@ -1,0 +1,92 @@
+{
+  "manifestSha256": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "htmlSha256": "a4b26b6a6e7e87a39200cede3f64164d8cdb218e32d36ebfafa6390b04c5347f",
+  "pdfSha256": "b95c70211977f9b0137b755d62c14495772b136dd74f4c1cdcec66b89ed12f62",
+  "chromium": "156.0.8078.79",
+  "mode": "offline-in-memory",
+  "externalRequests": 0,
+  "javascript": false,
+  "htmlPrintLayout": [
+    {
+      "steps": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "boxes": 12,
+      "overflow": 0,
+      "overlaps": 0,
+      "bodyInPage": true,
+      "labels": true,
+      "ok": true
+    },
+    {
+      "steps": [
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "boxes": 12,
+      "overflow": 0,
+      "overlaps": 0,
+      "bodyInPage": true,
+      "labels": true,
+      "ok": true
+    }
+  ],
+  "suppliedPdf": [
+    {
+      "page": 1,
+      "sizePt": [
+        594.96,
+        841.92
+      ],
+      "minimumTextMarginPt": 29.63,
+      "glyphs": 872,
+      "missing": 0,
+      "extra": 0,
+      "ok": true
+    },
+    {
+      "page": 2,
+      "sizePt": [
+        594.96,
+        841.92
+      ],
+      "minimumTextMarginPt": 29.05,
+      "glyphs": 974,
+      "missing": 0,
+      "extra": 0,
+      "ok": true
+    }
+  ],
+  "offlinePrint": [
+    {
+      "page": 1,
+      "sizePt": [
+        594.96,
+        841.92
+      ],
+      "minimumTextMarginPt": 29.63,
+      "glyphs": 872,
+      "missing": 0,
+      "extra": 0,
+      "ok": true
+    },
+    {
+      "page": 2,
+      "sizePt": [
+        594.96,
+        841.92
+      ],
+      "minimumTextMarginPt": 29.05,
+      "glyphs": 974,
+      "missing": 0,
+      "extra": 0,
+      "ok": true
+    }
+  ],
+  "ok": true
+}

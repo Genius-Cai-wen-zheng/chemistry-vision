@@ -1,0 +1,18 @@
+.trajMain{position:relative;border-radius:12px;background:radial-gradient(#c6dbea6e 1px,transparent 1.25px) 0 0/24px 24px,radial-gradient(ellipse,#fff,#edf6fa);min-height:146px;overflow:hidden}
+.trajectory{width:100%;min-height:120px}.trajTime{padding:.25rem .9rem;font-weight:650;font-variant-numeric:tabular-nums;color:var(--deep)}
+.trajTime span+span{color:var(--sub);font-size:.94em}
+.trajReadouts{justify-content:space-evenly;gap:.3em;flex-wrap:wrap}.trajReadouts b{font-size:1.16em;color:var(--ink);font-variant-numeric:tabular-nums}
+.trajChoice{display:grid;grid-template-columns:1fr 1fr;gap:.5em}.trajChoice button{padding:.5em .56em;font-size:.94em}
+.trajChoice button:last-child{grid-column:1/-1}
+.trajInit{padding:.84em;background:#f1f6f8;border-radius:12px}.trajInit p{font-size:.95em;display:flex;justify-content:space-between;gap:.3em}
+.trajEnergy{justify-content:space-between;color:var(--muted);font-size:.89rem}.trajEnergy b{font-variant-numeric:tabular-nums;font-size:1.08em}.trajEnergy span:nth-child(2){color:#067567}.trajEnergy span:nth-child(3){color:#b35710}.trajEnergy span:nth-child(4){color:#355678}
+#energyPlot{flex:none}.stageD .energySVG:not(.ico){height:clamp(48px,7.5vh,90px);margin-top:.34rem;display:block}
+.trajSlider input{margin:0;min-height:32px}.trajSlider button{min-height:32px}.dFoot .seg{margin-left:auto}
+@media(max-width:1365px){.demoHead .seg button{padding:.36em .58em}}
+@media(max-width:1120px){.demoHead .seg button{font-size:.95em}.demoHead .seg button svg{display:none}}
+@media(max-width:1000px){.trajReadouts{font-size:.91em}.trajEnergy span:first-child{font-size:.88em}}
+
+
+.trajButtons{gap:4px}
+.trajButtons button{padding:.15rem;flex:auto;min-width:44px;min-height:44px}
+@media(max-width:1340px){.trajButtons{display:grid;grid-template-columns:repeat(3,1fr)}}

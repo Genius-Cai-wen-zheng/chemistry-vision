@@ -1,0 +1,15 @@
+* -text
+*.sh text eol=lf
+*.cmd -text
+*.zip binary
+*.exe binary
+*.wasm binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.mp4 binary
+*.glb binary
+runtime/** binary
+kimi-work/cv-link* binary

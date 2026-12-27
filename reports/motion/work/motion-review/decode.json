@@ -1,0 +1,362 @@
+{
+  "balance": {
+    "probe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1440,
+      "height": 810,
+      "pix_fmt": "yuv420p",
+      "level": 41,
+      "r_frame_rate": "24/1",
+      "duration": "12.208333",
+      "nb_frames": "293",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "maxPTSError": 3.333333342681044e-07,
+    "frames": 293,
+    "start": 20,
+    "end": 260,
+    "mean": [
+      248.85689557613168,
+      248.8935605281207
+    ],
+    "minContrast": 25.19800597006718,
+    "minDarkPixels": 14569,
+    "minWhitePixels": 1116641,
+    "unchanged": [],
+    "nearUnchanged": [],
+    "typicalChange": [
+      147,
+      163,
+      259,
+      1442,
+      1540
+    ]
+  },
+  "motion": {
+    "probe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1440,
+      "height": 810,
+      "pix_fmt": "yuv420p",
+      "level": 41,
+      "r_frame_rate": "48/1",
+      "duration": "11.604167",
+      "nb_frames": "557",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "maxPTSError": 3.333333342681044e-07,
+    "frames": 557,
+    "start": 41,
+    "end": 491,
+    "mean": [
+      241.4396836419753,
+      241.88624399862826
+    ],
+    "minContrast": 32.03097304699112,
+    "minDarkPixels": 24931,
+    "minWhitePixels": 1086157,
+    "unchanged": [],
+    "nearUnchanged": [],
+    "typicalChange": [
+      2740,
+      3078,
+      4691,
+      5505,
+      7868
+    ]
+  },
+  "motion_1": {
+    "probe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1440,
+      "height": 810,
+      "pix_fmt": "yuv420p",
+      "level": 41,
+      "r_frame_rate": "48/1",
+      "duration": "11.604167",
+      "nb_frames": "557",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "maxPTSError": 3.333333342681044e-07,
+    "frames": 557,
+    "start": 41,
+    "end": 491,
+    "mean": [
+      243.1703840877915,
+      243.42731738683128
+    ],
+    "minContrast": 28.85267000109942,
+    "minDarkPixels": 20641,
+    "minWhitePixels": 1103002,
+    "unchanged": [],
+    "nearUnchanged": [],
+    "typicalChange": [
+      2434,
+      2821,
+      3864,
+      4535,
+      7933
+    ]
+  },
+  "motion_2": {
+    "probe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1440,
+      "height": 810,
+      "pix_fmt": "yuv420p",
+      "level": 41,
+      "r_frame_rate": "48/1",
+      "duration": "11.604167",
+      "nb_frames": "557",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "maxPTSError": 3.333333342681044e-07,
+    "frames": 557,
+    "start": 41,
+    "end": 491,
+    "mean": [
+      241.68537980109738,
+      241.7899279835391
+    ],
+    "minContrast": 32.3132016171493,
+    "minDarkPixels": 24933,
+    "minWhitePixels": 1088985,
+    "unchanged": [],
+    "nearUnchanged": [],
+    "typicalChange": [
+      1112,
+      1722,
+      5319,
+      6036,
+      7090
+    ]
+  },
+  "motion_3": {
+    "probe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1440,
+      "height": 810,
+      "pix_fmt": "yuv420p",
+      "level": 41,
+      "r_frame_rate": "48/1",
+      "duration": "16.812500",
+      "nb_frames": "807",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "maxPTSError": 3.333333342681044e-07,
+    "frames": 807,
+    "start": 41,
+    "end": 741,
+    "mean": [
+      241.75277692043895,
+      241.86676268861453
+    ],
+    "minContrast": 32.20492996102843,
+    "minDarkPixels": 25104,
+    "minWhitePixels": 1089541,
+    "unchanged": [],
+    "nearUnchanged": [],
+    "typicalChange": [
+      476,
+      1166,
+      3494,
+      4085,
+      5259
+    ]
+  },
+  "motion_4": {
+    "probe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1440,
+      "height": 810,
+      "pix_fmt": "yuv420p",
+      "level": 41,
+      "r_frame_rate": "48/1",
+      "duration": "11.916667",
+      "nb_frames": "572",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "maxPTSError": 3.333333342681044e-07,
+    "frames": 572,
+    "start": 41,
+    "end": 506,
+    "mean": [
+      244.83807527434843,
+      244.9249957133059
+    ],
+    "minContrast": 25.327211858723725,
+    "minDarkPixels": 16449,
+    "minWhitePixels": 1119500,
+    "unchanged": [],
+    "nearUnchanged": [],
+    "typicalChange": [
+      1657,
+      1728,
+      2225,
+      3099,
+      4184
+    ]
+  },
+  "ph": {
+    "probe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1440,
+      "height": 810,
+      "pix_fmt": "yuv420p",
+      "level": 41,
+      "r_frame_rate": "24/1",
+      "duration": "25.125000",
+      "nb_frames": "603",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "maxPTSError": 3.333333342681044e-07,
+    "frames": 603,
+    "start": 20,
+    "end": 570,
+    "mean": [
+      246.87933556241427,
+      249.14724279835391
+    ],
+    "minContrast": 23.882942692017895,
+    "minDarkPixels": 13883,
+    "minWhitePixels": 1096185,
+    "unchanged": [],
+    "nearUnchanged": [],
+    "typicalChange": [
+      41,
+      43,
+      973,
+      1601,
+      21506
+    ]
+  },
+  "cell": {
+    "probe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1440,
+      "height": 810,
+      "pix_fmt": "yuv420p",
+      "level": 41,
+      "r_frame_rate": "24/1",
+      "duration": "22.208333",
+      "nb_frames": "533",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "maxPTSError": 3.333333342681044e-07,
+    "frames": 533,
+    "start": 20,
+    "end": 500,
+    "mean": [
+      240.0664317558299,
+      242.793936042524
+    ],
+    "minContrast": 31.035938883211582,
+    "minDarkPixels": 14614,
+    "minWhitePixels": 1012131,
+    "unchanged": [],
+    "nearUnchanged": [],
+    "typicalChange": [
+      5111,
+      5147,
+      5459,
+      18135,
+      19501
+    ]
+  },
+  "cell_electrolysis": {
+    "probe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1440,
+      "height": 810,
+      "pix_fmt": "yuv420p",
+      "level": 41,
+      "r_frame_rate": "24/1",
+      "duration": "22.208333",
+      "nb_frames": "533",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "maxPTSError": 3.333333342681044e-07,
+    "frames": 533,
+    "start": 20,
+    "end": 500,
+    "mean": [
+      240.64357938957477,
+      240.85660836762688
+    ],
+    "minContrast": 37.334370157250916,
+    "minDarkPixels": 34819,
+    "minWhitePixels": 933420,
+    "unchanged": [],
+    "nearUnchanged": [],
+    "typicalChange": [
+      4099,
+      4113,
+      4603,
+      11352,
+      13049
+    ]
+  },
+  "ions": {
+    "probe": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1440,
+      "height": 810,
+      "pix_fmt": "yuv420p",
+      "level": 41,
+      "r_frame_rate": "24/1",
+      "duration": "9.208333",
+      "nb_frames": "221",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "maxPTSError": 3.333333342681044e-07,
+    "frames": 221,
+    "start": 20,
+    "end": 188,
+    "mean": [
+      243.6165166323731,
+      243.89542781207132
+    ],
+    "minContrast": 27.164637885576422,
+    "minDarkPixels": 14420,
+    "minWhitePixels": 1085734,
+    "unchanged": [],
+    "nearUnchanged": [],
+    "typicalChange": [
+      127,
+      1638,
+      8122,
+      16614,
+      16894
+    ]
+  }
+}

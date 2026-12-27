@@ -1,0 +1,1944 @@
+{
+  "311": [
+    {
+      "page": 2,
+      "title": "化学反应的反应热",
+      "modules": [
+        "x3-heat",
+        "x3-piston"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 3,
+      "title": "简易量热计与热容",
+      "modules": [
+        "x3-heat"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 3,
+      "title": "测定中和反应的反应热",
+      "modules": [
+        "x3-heat"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 4,
+      "title": "化学反应的内能变化",
+      "modules": [
+        "x3-piston"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 5,
+      "title": "体系与环境之间的能量交换",
+      "modules": [
+        "x3-piston"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 5,
+      "title": "化学反应的焓变",
+      "modules": [
+        "x3-piston",
+        "x3-stoichheat"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 6,
+      "title": "热化学方程式",
+      "modules": [
+        "x3-stoichheat",
+        "x3-hess"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 7,
+      "title": "每摩尔反应与物态的影响",
+      "modules": [
+        "x3-stoichheat",
+        "x3-combustion"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 8,
+      "title": "反应焓变的计算与盖斯定律",
+      "modules": [
+        "x3-hess",
+        "x3-sabatier"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 9,
+      "title": "石墨生成一氧化碳的焓变",
+      "modules": [
+        "x3-hess"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 10,
+      "title": "摩尔燃烧焓与燃料选择",
+      "modules": [
+        "x3-combustion"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 11,
+      "title": "练习与活动",
+      "modules": [
+        "x3-stoichheat",
+        "x3-hess",
+        "x3-combustion"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "对照原题的化学计量数与物态，另列出乙炔的生成反应。"
+    }
+  ],
+  "312": [
+    {
+      "page": 13,
+      "title": "原电池的工作原理",
+      "modules": [
+        "x3-interface"
+      ],
+      "tools": [
+        "demos/cell"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 13,
+      "title": "探秘铜锌原电池",
+      "modules": [
+        "x3-interface"
+      ],
+      "tools": [
+        "demos/cell"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 14,
+      "title": "盐桥与电极反应",
+      "modules": [
+        "x3-interface"
+      ],
+      "tools": [
+        "demos/cell"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 15,
+      "title": "半反应与电池反应",
+      "modules": [
+        "x3-interface",
+        "x3-fuel"
+      ],
+      "tools": [
+        "demos/cell"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 15,
+      "title": "铜锌原电池的电流是怎样产生的",
+      "modules": [
+        "x3-interface"
+      ],
+      "tools": [
+        "demos/cell"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 16,
+      "title": "化学电源与锌锰干电池",
+      "modules": [
+        "x3-drycell"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 17,
+      "title": "铅蓄电池",
+      "modules": [
+        "x3-lead"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 18,
+      "title": "燃料电池",
+      "modules": [
+        "x3-fuel",
+        "x3-power"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 18,
+      "title": "学生必做实验·制作一个简单的燃料电池",
+      "modules": [
+        "x3-fuel"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 19,
+      "title": "不同离子导体与电极反应",
+      "modules": [
+        "x3-fuel",
+        "x3-power"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 20,
+      "title": "氢氧燃料电池中的电极反应",
+      "modules": [
+        "x3-fuel"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 21,
+      "title": "练习与活动",
+      "modules": [
+        "x3-interface",
+        "x3-drycell"
+      ],
+      "tools": [
+        "demos/cell"
+      ],
+      "coverage": "相关",
+      "gap": "回到原题，辨认纽扣电池和热电池中实际参与反应的物质。"
+    }
+  ],
+  "313": [
+    {
+      "page": 23,
+      "title": "电解的原理与熔融氯化钠电解池",
+      "modules": [
+        "x3-discharge"
+      ],
+      "tools": [
+        "demos/cell/electrolysis"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 24,
+      "title": "阳极和阴极",
+      "modules": [
+        "x3-discharge",
+        "x3-lead"
+      ],
+      "tools": [
+        "demos/cell/electrolysis"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 24,
+      "title": "比较原电池和电解池",
+      "modules": [
+        "x3-lead",
+        "x3-vanadium"
+      ],
+      "tools": [
+        "demos/cell",
+        "demos/cell/electrolysis"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 25,
+      "title": "电解饱和食盐水",
+      "modules": [
+        "x3-membrane",
+        "x3-discharge"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 26,
+      "title": "离子放电顺序",
+      "modules": [
+        "x3-discharge"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 27,
+      "title": "离子膜法电解食盐水",
+      "modules": [
+        "x3-membrane"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 27,
+      "title": "铜的电解精炼",
+      "modules": [
+        "x3-copper",
+        "x3-faraday"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 28,
+      "title": "电镀",
+      "modules": [
+        "x3-copper",
+        "x3-faraday"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 29,
+      "title": "学生必做实验·铁钉镀铜",
+      "modules": [
+        "x3-copper",
+        "x3-faraday"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 30,
+      "title": "二次电池充电与电化学储能",
+      "modules": [
+        "x3-lead",
+        "x3-vanadium",
+        "x3-tank"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 31,
+      "title": "钒液流电池的充放电模型",
+      "modules": [
+        "x3-vanadium",
+        "x3-tank"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 31,
+      "title": "练习与活动",
+      "modules": [
+        "x3-faraday",
+        "x3-copper",
+        "x3-discharge"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "第 32 页可核对转移电子与阴极增重，第 33 页另有煤浆脱硫情境。"
+    }
+  ],
+  "314": [
+    {
+      "page": 34,
+      "title": "金属电化学腐蚀的原理",
+      "modules": [
+        "x3-film",
+        "x3-rust"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 35,
+      "title": "铁铆钉的吸氧腐蚀与析氢腐蚀",
+      "modules": [
+        "x3-film"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 36,
+      "title": "钢铁表面的微小原电池",
+      "modules": [
+        "x3-film",
+        "x3-rust"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 36,
+      "title": "金属腐蚀的防护与镀层破损",
+      "modules": [
+        "x3-rust",
+        "x3-protection"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 37,
+      "title": "牺牲阳极保护法与外加电流阴极保护法",
+      "modules": [
+        "x3-protection"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 37,
+      "title": "金属表面的钝化",
+      "modules": [
+        "x3-passive",
+        "x3-protection"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 38,
+      "title": "电化学腐蚀原理的应用",
+      "modules": [
+        "x3-film",
+        "x3-warmer"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 38,
+      "title": "一次性保暖贴的发热原理",
+      "modules": [
+        "x3-warmer",
+        "x3-film"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 39,
+      "title": "微电解技术处理工业废水",
+      "modules": [
+        "x3-film"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 39,
+      "title": "练习与活动",
+      "modules": [
+        "x3-rust",
+        "x3-film",
+        "x3-protection"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "对照原题中的金属组合与介质，逐一判断腐蚀部位。"
+    }
+  ],
+  "31P": [
+    {
+      "page": 41,
+      "title": "尝试设计载人航天器用化学电池",
+      "modules": [
+        "x3-power",
+        "x3-fuel",
+        "x3-orbitcell"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 42,
+      "title": "氢氧燃料电池的电极与离子导体",
+      "modules": [
+        "x3-fuel",
+        "x3-power"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 43,
+      "title": "培根型碱性电池与质子交换膜电池",
+      "modules": [
+        "x3-power",
+        "x3-fuel"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 44,
+      "title": "产物水的回收与长期供电",
+      "modules": [
+        "x3-power",
+        "x3-orbit",
+        "x3-orbitcell"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 44,
+      "title": "“神舟”飞船中的电池",
+      "modules": [
+        "x3-orbitcell"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 45,
+      "title": "尝试设计载人航天器的氧气再生方案",
+      "modules": [
+        "x3-orbit",
+        "x3-sabatier"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 45,
+      "title": "萨巴蒂尔反应与焓变计算",
+      "modules": [
+        "x3-sabatier",
+        "x3-hess"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 46,
+      "title": "氧气再生流程与氢元素利用率",
+      "modules": [
+        "x3-orbit"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 46,
+      "title": "项目成果展示",
+      "modules": [
+        "x3-orbit",
+        "x3-power",
+        "x3-orbitcell"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "按第 46 页要求整合供电与氧气再生方案，说明各自的条件。"
+    }
+  ],
+  "321": [
+    {
+      "page": 52,
+      "title": "反应焓变与反应方向",
+      "modules": [
+        "x3-dissolve",
+        "x3-gibbs"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 53,
+      "title": "反应熵变与反应方向",
+      "modules": [
+        "x3-entropy",
+        "x3-dissolve"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 54,
+      "title": "用焓变与熵变综合判断反应方向",
+      "modules": [
+        "x3-gibbs",
+        "x3-entropy"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 55,
+      "title": "反应方向的吉布斯自由能判据",
+      "modules": [
+        "x3-gibbs"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 55,
+      "title": "温度对自发性的影响",
+      "modules": [
+        "x3-gibbs"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 56,
+      "title": "汽车尾气净化与反应速率",
+      "modules": [
+        "x3-exhaust"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 57,
+      "title": "练习与活动",
+      "modules": [
+        "x3-gibbs",
+        "x3-entropy"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "根据原题给出的过氧化氢分解数据另算常温下的判据。"
+    }
+  ],
+  "322": [
+    {
+      "page": 58,
+      "title": "化学平衡常数",
+      "modules": [
+        "x3-iodine",
+        "x3-kterms"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 59,
+      "title": "氢气、碘蒸气与碘化氢的平衡数据",
+      "modules": [
+        "x3-iodine"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 60,
+      "title": "平衡常数表达式与方程式的写法",
+      "modules": [
+        "x3-kterms",
+        "x3-iodine"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 61,
+      "title": "浓度商与平衡判定",
+      "modules": [
+        "x3-no2",
+        "x3-scn",
+        "x3-ionk"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 61,
+      "title": "平衡转化率",
+      "modules": [
+        "x3-conversion",
+        "x3-so2"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 62,
+      "title": "二氧化硫氧化的平衡计算",
+      "modules": [
+        "x3-so2"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 63,
+      "title": "平衡浓度的求算",
+      "modules": [
+        "x3-conversion",
+        "x3-so2"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 64,
+      "title": "投料比与平衡转化率",
+      "modules": [
+        "x3-conversion"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 64,
+      "title": "学生必做实验·反应条件对化学平衡的影响",
+      "modules": [
+        "x3-no2",
+        "x3-scn"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 65,
+      "title": "温度与平衡常数的关系",
+      "modules": [
+        "x3-no2"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 66,
+      "title": "温度对二氧化氮和四氧化二氮平衡的影响",
+      "modules": [
+        "x3-no2"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 66,
+      "title": "浓度的影响",
+      "modules": [
+        "x3-scn",
+        "x3-no2"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 67,
+      "title": "压强的影响与浓度商",
+      "modules": [
+        "x3-no2"
+      ],
+      "tools": [
+        "demos/balance"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 67,
+      "title": "氧气、一氧化碳与血红蛋白的结合",
+      "modules": [
+        "x3-binding"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 68,
+      "title": "勒·夏特列原理",
+      "modules": [
+        "x3-no2",
+        "x3-scn"
+      ],
+      "tools": [
+        "demos/balance"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 69,
+      "title": "练习与活动",
+      "modules": [
+        "x3-iodine",
+        "x3-no2",
+        "x3-conversion"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "参照原图辨析压强和转化率，再结合相变资料解释工业制钾。"
+    }
+  ],
+  "323": [
+    {
+      "page": 71,
+      "title": "反应的速率与反应限度",
+      "modules": [
+        "x3-exhaust"
+      ],
+      "tools": [
+        "demos/balance"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 72,
+      "title": "基元反应与反应历程",
+      "modules": [
+        "x3-collision",
+        "x3-ozone",
+        "x3-femto"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 73,
+      "title": "飞秒化学",
+      "modules": [
+        "x3-femto"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 73,
+      "title": "化学反应速率的表示方法",
+      "modules": [
+        "x3-rateunit"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 74,
+      "title": "镁与盐酸的反应及速率计算",
+      "modules": [
+        "x3-rateunit",
+        "x3-signal"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 75,
+      "title": "量气法、比色法与电导法",
+      "modules": [
+        "x3-signal"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 75,
+      "title": "浓度对化学反应速率的影响",
+      "modules": [
+        "x3-rates",
+        "x3-gasrate"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 76,
+      "title": "过氧化氢与氢碘酸的速率方程",
+      "modules": [
+        "x3-rates"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 77,
+      "title": "压强与温度对速率的影响",
+      "modules": [
+        "x3-gasrate",
+        "x3-arrhenius",
+        "x3-rates"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 78,
+      "title": "过渡态与基元反应的活化能",
+      "modules": [
+        "x3-collision",
+        "x3-ozone"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 79,
+      "title": "碰撞理论、过渡态理论与阿伦尼乌斯公式",
+      "modules": [
+        "x3-collision",
+        "x3-arrhenius"
+      ],
+      "tools": [
+        "demos/motion"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 79,
+      "title": "催化剂对化学反应速率的影响",
+      "modules": [
+        "x3-ozone",
+        "x3-catalyst"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 80,
+      "title": "氯自由基催化臭氧分解的能量图",
+      "modules": [
+        "x3-ozone"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 81,
+      "title": "催化剂的选择性、活性与中毒",
+      "modules": [
+        "x3-catalyst",
+        "x3-methanol"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 81,
+      "title": "练习与活动",
+      "modules": [
+        "x3-rateunit",
+        "x3-rates",
+        "x3-arrhenius"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "对照原题的实验数据，区分速率、反应级数与活化能。"
+    }
+  ],
+  "324": [
+    {
+      "page": 84,
+      "title": "合成氨反应的限度",
+      "modules": [
+        "x3-recycle"
+      ],
+      "tools": [
+        "demos/balance"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 85,
+      "title": "温度、压强与氨平衡含量的关系",
+      "modules": [],
+      "tools": [
+        "demos/balance"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 85,
+      "title": "合成氨反应的速率",
+      "modules": [
+        "x3-nh3rate"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 86,
+      "title": "工业合成氨的催化历程",
+      "modules": [
+        "x3-surface",
+        "x3-catalyst"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 87,
+      "title": "合成氨生产的适宜条件",
+      "modules": [
+        "x3-nh3rate",
+        "x3-plant"
+      ],
+      "tools": [
+        "demos/balance"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 88,
+      "title": "合成氨的生产流程与原料循环",
+      "modules": [
+        "x3-plant",
+        "x3-recycle"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 89,
+      "title": "练习与活动",
+      "modules": [
+        "x3-so2",
+        "x3-catalyst",
+        "x3-nh3rate"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "结合原题的反应热、催化剂和反应物条件，迁移到其他工业反应。"
+    }
+  ],
+  "32P": [
+    {
+      "page": 90,
+      "title": "工业废气中的二氧化碳作为碳源",
+      "modules": [
+        "x3-feedstock",
+        "x3-methanol"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 91,
+      "title": "选择合适的化学反应",
+      "modules": [
+        "x3-feedstock"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 91,
+      "title": "选择适宜的反应条件与识别副反应",
+      "modules": [
+        "x3-feedstock",
+        "x3-methanol"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 92,
+      "title": "反应物的物质的量之比对反应的影响",
+      "modules": [
+        "x3-methanol"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 93,
+      "title": "压强与温度对甲醇产率的影响",
+      "modules": [
+        "x3-yieldplot"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 93,
+      "title": "催化剂组成、选择性与时空收率",
+      "modules": [
+        "x3-methanol"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 94,
+      "title": "反应条件的综合论证",
+      "modules": [
+        "x3-yieldplot",
+        "x3-methanol",
+        "x3-feedstock"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 94,
+      "title": "项目成果展示",
+      "modules": [
+        "x3-feedstock",
+        "x3-methanol",
+        "x3-yieldplot"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "按原页要求比较不同方案，标明每组数据所对应的实验条件。"
+    }
+  ],
+  "331": [
+    {
+      "page": 100,
+      "title": "水的电离与水的离子积",
+      "modules": [
+        "x3-water",
+        "x3-phscale"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 101,
+      "title": "温度对水的离子积的影响",
+      "modules": [
+        "x3-water"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 101,
+      "title": "电解质在水溶液中的存在形态",
+      "modules": [
+        "x3-conduct",
+        "x3-hydration"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 101,
+      "title": "溶液的导电实验",
+      "modules": [
+        "x3-conduct"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 102,
+      "title": "强弱电解质的电离与溶剂化作用",
+      "modules": [
+        "x3-conduct",
+        "x3-hydration"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 103,
+      "title": "水溶液的酸碱性与 pH",
+      "modules": [
+        "x3-phscale",
+        "x3-water"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 104,
+      "title": "酸碱性与氢离子浓度",
+      "modules": [
+        "x3-phscale",
+        "x3-water"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 105,
+      "title": "强碱溶液的 pH 计算与测定",
+      "modules": [
+        "x3-phscale",
+        "x3-phread"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 105,
+      "title": "练习与活动",
+      "modules": [
+        "x3-water",
+        "x3-phscale",
+        "x3-conduct"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "对照原题，结合温度判断中性水的酸碱性，并完成电离方程式。"
+    },
+    {
+      "page": 106,
+      "title": "pOH 的计算",
+      "modules": [
+        "x3-phscale"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    }
+  ],
+  "332": [
+    {
+      "page": 107,
+      "title": "弱电解质的电离平衡与电离常数",
+      "modules": [
+        "x3-acetate",
+        "x3-kb"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 108,
+      "title": "多元弱酸分步电离与弱碱的电离",
+      "modules": [
+        "x3-polyacid",
+        "x3-kb"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 108,
+      "title": "电离度",
+      "modules": [
+        "x3-acetate",
+        "x3-kb"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 109,
+      "title": "影响电离平衡的因素",
+      "modules": [
+        "x3-kb",
+        "x3-acetate"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 110,
+      "title": "醋酸钠对醋酸电离平衡的影响",
+      "modules": [
+        "x3-acetate"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 110,
+      "title": "醋酸溶液中离子浓度的计算",
+      "modules": [
+        "x3-acetate"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 111,
+      "title": "盐类的水解与盐溶液的酸碱性",
+      "modules": [
+        "x3-hydrolysis"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 112,
+      "title": "醋酸钠与氯化铵的水解",
+      "modules": [
+        "x3-hydrolysis",
+        "x3-kh"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 113,
+      "title": "分步水解与水解平衡常数",
+      "modules": [
+        "x3-kh",
+        "x3-polyacid"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 114,
+      "title": "水解平衡的移动",
+      "modules": [
+        "x3-usehydrolysis"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 114,
+      "title": "泡沫灭火器中的水解反应",
+      "modules": [
+        "x3-foam"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 115,
+      "title": "阴阳离子水解的相互促进",
+      "modules": [
+        "x3-foam",
+        "x3-floc"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 115,
+      "title": "学生必做实验·利用盐类水解制备胶体、净水和除污",
+      "modules": [
+        "x3-usehydrolysis",
+        "x3-floc"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 116,
+      "title": "分析复杂溶液体系的一般思路",
+      "modules": [
+        "x3-ionmap",
+        "x3-foam",
+        "x3-hydrolysis"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 117,
+      "title": "人体内的酸碱平衡与缓冲溶液",
+      "modules": [
+        "x3-carbonbuffer",
+        "x3-buffer",
+        "x3-polyacid"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 117,
+      "title": "练习与活动",
+      "modules": [
+        "x3-ionmap",
+        "x3-acetate",
+        "x3-polyacid"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "第 117 页第 1 题可切换四种扰动，第 118 页另讨论海水的酸碱性。"
+    }
+  ],
+  "333": [
+    {
+      "page": 119,
+      "title": "沉淀溶解平衡与溶度积",
+      "modules": [
+        "x3-common",
+        "x3-ksp"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 119,
+      "title": "碘化铅固体与饱和溶液",
+      "modules": [
+        "x3-common"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 120,
+      "title": "溶度积表达式和同类型难溶电解质",
+      "modules": [
+        "x3-common",
+        "x3-ksp",
+        "x3-barium"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 120,
+      "title": "沉淀的溶解与生成",
+      "modules": [
+        "x3-ksp",
+        "x3-common",
+        "x3-barium"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 121,
+      "title": "浓度商与溶度积的比较",
+      "modules": [
+        "x3-ksp",
+        "x3-common",
+        "x3-ionk"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 121,
+      "title": "碳酸钡和硫酸钡在酸中的溶解",
+      "modules": [
+        "x3-barium"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 122,
+      "title": "钡离子平衡浓度的估算",
+      "modules": [
+        "x3-barium"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 122,
+      "title": "溶洞中钟乳石的形成",
+      "modules": [
+        "x3-cave"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 123,
+      "title": "珊瑚形成与碳酸钙的析出",
+      "modules": [
+        "x3-cave"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 123,
+      "title": "硫化锌向硫化铜的沉淀转化",
+      "modules": [
+        "x3-sulfide",
+        "x3-halide"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 124,
+      "title": "工业废水中的重金属离子",
+      "modules": [
+        "x3-waste",
+        "x3-sulfide",
+        "x3-ksp"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 125,
+      "title": "水垢中氢氧化镁的生成与除垢",
+      "modules": [
+        "x3-scale",
+        "x3-acidbase",
+        "x3-hardness"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 125,
+      "title": "练习与活动",
+      "modules": [
+        "x3-halide",
+        "x3-common",
+        "x3-barium"
+      ],
+      "tools": [
+        "demos/ions"
+      ],
+      "coverage": "相关",
+      "gap": "用原题中的溶度积表达式另行判断牙釉质在酸中的变化。"
+    }
+  ],
+  "334": [
+    {
+      "page": 127,
+      "title": "离子反应发生的条件",
+      "modules": [
+        "x3-ioncase",
+        "x3-ionsort"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 128,
+      "title": "生成沉淀或弱电解质",
+      "modules": [
+        "x3-ioncase"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 129,
+      "title": "生成气体或挥发性物质",
+      "modules": [
+        "x3-ioncase"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 129,
+      "title": "发生氧化还原反应",
+      "modules": [
+        "x3-ioncase",
+        "x3-ionsort"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 130,
+      "title": "电化学中的离子反应",
+      "modules": [
+        "x3-discharge",
+        "x3-membrane",
+        "x3-interface"
+      ],
+      "tools": [
+        "demos/cell"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 130,
+      "title": "如何判断离子反应的方向",
+      "modules": [
+        "x3-ionk",
+        "x3-gibbs"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 131,
+      "title": "物质检验与含量测定",
+      "modules": [
+        "x3-iontest",
+        "x3-gravimetric",
+        "x3-burette",
+        "x3-endpoint"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 132,
+      "title": "学生必做实验·强酸与强碱的中和滴定及其应用",
+      "modules": [
+        "x3-burette",
+        "x3-endpoint",
+        "x3-burettetype",
+        "x3-titrands"
+      ],
+      "tools": [
+        "demos/ph"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 133,
+      "title": "酸式滴定管与碱式滴定管",
+      "modules": [
+        "x3-burettetype"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 134,
+      "title": "滴定管的使用方法与滴定曲线",
+      "modules": [
+        "x3-burette",
+        "x3-burettetype",
+        "x3-titrands"
+      ],
+      "tools": [
+        "demos/ph"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 135,
+      "title": "滴定终点与盐酸浓度计算",
+      "modules": [
+        "x3-endpoint",
+        "x3-burette"
+      ],
+      "tools": [
+        "demos/ph"
+      ],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 135,
+      "title": "物质制备与纯化",
+      "modules": [
+        "x3-rawsalt",
+        "x3-membrane"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 136,
+      "title": "从海水中提取二氧化碳",
+      "modules": [
+        "x3-seawater"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 136,
+      "title": "生活中常见的离子反应",
+      "modules": [
+        "x3-acidbase",
+        "x3-hardness",
+        "x3-scale"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 137,
+      "title": "暂时硬水的形成与软化",
+      "modules": [
+        "x3-hardness",
+        "x3-cave"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 138,
+      "title": "练习与活动",
+      "modules": [
+        "x3-ionsort",
+        "x3-eqfix",
+        "x3-burette"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "第 138 页前两题可逐项核对，后续综合题请结合原页情境作答。"
+    }
+  ],
+  "33P": [
+    {
+      "page": 140,
+      "title": "解读索尔维制碱法",
+      "modules": [
+        "x3-soda",
+        "x3-carbonation"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 141,
+      "title": "实验室模拟索尔维制碱法",
+      "modules": [
+        "x3-carbonation"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 141,
+      "title": "几种盐的溶解度比较",
+      "modules": [
+        "x3-salts"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 142,
+      "title": "氨盐水中的微粒变化与碳酸氢钠析出",
+      "modules": [
+        "x3-carbonation",
+        "x3-salts"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 142,
+      "title": "索尔维法的基本工艺流程",
+      "modules": [
+        "x3-soda"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 143,
+      "title": "灰蒸回收氨气",
+      "modules": [
+        "x3-soda"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 143,
+      "title": "体会侯氏制碱法的创新",
+      "modules": [
+        "x3-soda",
+        "x3-crystals"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 144,
+      "title": "氯化铵的溶解度与母液分析",
+      "modules": [
+        "x3-crystals",
+        "x3-soda"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 145,
+      "title": "冷析、盐析与母液循环",
+      "modules": [
+        "x3-soda",
+        "x3-crystals"
+      ],
+      "tools": [],
+      "coverage": "直接",
+      "gap": ""
+    },
+    {
+      "page": 145,
+      "title": "项目成果展示",
+      "modules": [
+        "x3-soda",
+        "x3-carbonation",
+        "x3-crystals"
+      ],
+      "tools": [],
+      "coverage": "相关",
+      "gap": "按原页要求归纳母液循环的意义，补充侯德榜的贡献。"
+    }
+  ]
+}

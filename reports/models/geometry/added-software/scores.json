@@ -1,0 +1,204 @@
+{
+ "mode": "software",
+ "start": {
+  "dist/app.js": "1eb153f566a2d27dbec02bd2e80950d733a551956ec2735c9ce3eb02e1e42e60",
+  "dist/data/models.json": "a0eaecda54662788c9f4dd14b9fffcc77befa866537e48de8394233ccc049819",
+  "src/render3d.js": "d906120fe317a6d7b49c05b0b961887952f98b0aa816618c9b1373467e7126ce",
+  "src/raycast.js": "eeee4db4dc32cfd9d071b2880e1a6ca007c8dfa89036b2e1dc8ab2e383b7842f"
+ },
+ "end": {
+  "dist/app.js": "1eb153f566a2d27dbec02bd2e80950d733a551956ec2735c9ce3eb02e1e42e60",
+  "dist/data/models.json": "a0eaecda54662788c9f4dd14b9fffcc77befa866537e48de8394233ccc049819",
+  "src/render3d.js": "d906120fe317a6d7b49c05b0b961887952f98b0aa816618c9b1373467e7126ce",
+  "src/raycast.js": "eeee4db4dc32cfd9d071b2880e1a6ca007c8dfa89036b2e1dc8ab2e383b7842f"
+ },
+ "frames": 16,
+ "summary": {
+  "n": 52177,
+  "filled": 13439,
+  "sphere": 8140,
+  "rod": 5165,
+  "guides": 134,
+  "raw": 0,
+  "far": 0
+ },
+ "mirror": [],
+ "frames_detail": [
+  {
+   "frame": "MgO_0",
+   "n": 3263,
+   "filled": 1101,
+   "sphere": 706,
+   "rod": 395,
+   "guides": 0,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "MgO_1",
+   "n": 3263,
+   "filled": 967,
+   "sphere": 652,
+   "rod": 315,
+   "guides": 0,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "MgO_2",
+   "n": 3265,
+   "filled": 977,
+   "sphere": 666,
+   "rod": 311,
+   "guides": 0,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "MgO_3",
+   "n": 3264,
+   "filled": 1154,
+   "sphere": 720,
+   "rod": 434,
+   "guides": 0,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "SiC_0",
+   "n": 3066,
+   "filled": 540,
+   "sphere": 289,
+   "rod": 225,
+   "guides": 26,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "SiC_1",
+   "n": 3065,
+   "filled": 541,
+   "sphere": 288,
+   "rod": 232,
+   "guides": 21,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "SiC_2",
+   "n": 3066,
+   "filled": 529,
+   "sphere": 285,
+   "rod": 229,
+   "guides": 15,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "SiC_3",
+   "n": 3066,
+   "filled": 525,
+   "sphere": 267,
+   "rod": 227,
+   "guides": 31,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "I2-crystal_0",
+   "n": 3066,
+   "filled": 569,
+   "sphere": 466,
+   "rod": 88,
+   "guides": 15,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "I2-crystal_1",
+   "n": 3066,
+   "filled": 521,
+   "sphere": 446,
+   "rod": 64,
+   "guides": 11,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "I2-crystal_2",
+   "n": 3066,
+   "filled": 544,
+   "sphere": 467,
+   "rod": 67,
+   "guides": 10,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "I2-crystal_3",
+   "n": 3066,
+   "filled": 572,
+   "sphere": 480,
+   "rod": 87,
+   "guides": 5,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "blackP_0",
+   "n": 3649,
+   "filled": 1202,
+   "sphere": 593,
+   "rod": 609,
+   "guides": 0,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "blackP_1",
+   "n": 3645,
+   "filled": 1205,
+   "sphere": 620,
+   "rod": 585,
+   "guides": 0,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "blackP_2",
+   "n": 3650,
+   "filled": 1218,
+   "sphere": 603,
+   "rod": 615,
+   "guides": 0,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  },
+  {
+   "frame": "blackP_3",
+   "n": 3651,
+   "filled": 1274,
+   "sphere": 592,
+   "rod": 682,
+   "guides": 0,
+   "raw": 0,
+   "far": 0,
+   "first_bad_pixels": []
+  }
+ ]
+}

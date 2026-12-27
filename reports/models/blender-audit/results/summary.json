@@ -1,0 +1,109 @@
+{
+  "blender": "4.3.2",
+  "importer_version": "4.3.47",
+  "inventory": {
+    "manifests": {
+      "library.json": "8738f3f2003778febe9cfbba7b457ba2b8ebe8b1e1e4b704768cb41f3cc42552",
+      "models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+      "Polarity-3D.pptx": "f39db4ea7d94888ca3a61f2466e9ef5eebadd4ba72f49c4ad5648da997f91c41"
+    },
+    "library_models": 438,
+    "kinds": {
+      "mol": 414,
+      "solid": 24
+    },
+    "comparisons": 208,
+    "comparison_references": 416,
+    "non_glb_models": [
+      "lab/cloud/1s",
+      "lab/cloud/2p_x",
+      "lab/cloud/2p_y",
+      "lab/cloud/2p_z",
+      "lab/cloud/2s",
+      "lab/cloud/3d_xy",
+      "lab/cloud/3d_z²"
+    ],
+    "unique_library_hashes": 438,
+    "embedded_files": 7,
+    "unique_embedded_hashes": 4
+  },
+  "library": {
+    "files": 438,
+    "passed": 438,
+    "failed": 0,
+    "bytes": 29295432,
+    "meshes": 1739,
+    "mesh_objects": 19714,
+    "triangles_instanced": 20266536,
+    "atoms": 6981,
+    "all_pair_distances": 78393,
+    "connections": 6832,
+    "connection_rods": 7273,
+    "lengths_pm": 6282,
+    "angles_deg": 10540,
+    "max_transform_error": 3.3246625790184225e-06,
+    "max_rigid_fit": 3.608810849867304e-06,
+    "max_distance_error": 5.836182575436055e-06,
+    "max_rod_component_error": 1.9669532775878906e-06,
+    "max_length_table_error_pm": 0.0005583285459351828,
+    "max_angle_table_error_deg": 0.0005680719398668543,
+    "smallest_instance_signed_volume": 1.3436668114189947e-05,
+    "link_types": {
+      "1": 5423,
+      "2": 395,
+      "3": 23,
+      "芳香环连接": 522,
+      "连接": 183,
+      "近邻": 214,
+      "层内连接": 72
+    },
+    "guides": {
+      "aromatic": 5280,
+      "unit_cell": 156,
+      "ice_h_bond": 24
+    },
+    "center_ranks": {
+      "3": 392,
+      "2": 27,
+      "1": 19
+    }
+  },
+  "pptx": {
+    "files": 7,
+    "passed": 7,
+    "failed": 0,
+    "bytes": 416012,
+    "meshes": 21,
+    "mesh_objects": 51,
+    "triangles_instanced": 81224,
+    "atoms": 29,
+    "all_pair_distances": 48,
+    "connections": 22,
+    "connection_rods": 22,
+    "lengths_pm": 22,
+    "angles_deg": 26,
+    "max_transform_error": 4.292921074178224e-07,
+    "max_rigid_fit": 1.5963061263740738e-07,
+    "max_distance_error": 2.3621455502720323e-07,
+    "max_rod_component_error": 3.5762786865234375e-07,
+    "max_length_table_error_pm": 0.0004888619077547673,
+    "max_angle_table_error_deg": 0.00044914138487683886,
+    "smallest_instance_signed_volume": 0.03217421230244057,
+    "link_types": {
+      "1": 22
+    },
+    "guides": {},
+    "center_ranks": {
+      "2": 2,
+      "3": 5
+    }
+  },
+  "rendered_views": 16,
+  "evidence_sha256": {
+    "pptx.png": "6f25f6dc8841ff933432a42232e0f13172e871148d23763c95921d400b462c45",
+    "library.png": "73732867666276847686c391d73e6dfcc985adf42ffbdbe0ea68b0b93f921b59",
+    "audit.json": "c3ea66efd6fb6ba9f61fcb89220b0388eebd9139212f1a2e27eb7cb19ae721fc",
+    "renders.json": "4d8aa5f5d62cc33d905e6f35c0e991294577d7a677a8712f8d2aef53493d5122",
+    "report.md": "2a7aa4dbcf0bc9928157e1516a14ecd8995ece00f27d3e76fd0dad807ea01cac"
+  }
+}

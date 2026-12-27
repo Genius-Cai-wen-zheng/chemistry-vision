@@ -1,0 +1,182 @@
+{
+  "manifestSha256": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "casesSha256": "da642d6a629f67fd3bd51f26a2410f84a4d915f5871df75fe07ad2e534d2f236",
+  "indexSha256": "6cc0d9d73a5398753150e24c038ec614b6faa23f0340421938d2f349308824c3",
+  "matcherSha256": "116edb43d4ed8af98f0cf38245466440718f79a6c5fdd8bc26ef2e8f72c1c3e9",
+  "official": {
+    "total": 340,
+    "positive": 160,
+    "negative": 180,
+    "correct": 340
+  },
+  "groups": {
+    "additionalControls": {
+      "total": 7,
+      "positive": 7,
+      "negative": 0,
+      "correct": 7
+    },
+    "independent20": {
+      "total": 20,
+      "positive": 10,
+      "negative": 10,
+      "correct": 20
+    },
+    "newCases": {
+      "total": 40,
+      "positive": 20,
+      "negative": 20,
+      "correct": 40
+    },
+    "original280": {
+      "total": 280,
+      "positive": 130,
+      "negative": 150,
+      "correct": 280
+    }
+  },
+  "unique": {
+    "total": 347,
+    "positive": 167,
+    "negative": 180,
+    "correct": 347
+  },
+  "priorMisses": [
+    {
+      "row": 281,
+      "group": "independent20",
+      "question": "不读取个人资料，只查原书里分子的空间结构。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "emits": true,
+      "ok": true
+    },
+    {
+      "row": 289,
+      "group": "independent20",
+      "question": "请做铜锌原电池的 HTML 互动演示，保持模板的版式。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "emits": true,
+      "ok": true
+    }
+  ],
+  "controls": [
+    {
+      "row": 281,
+      "group": "independent20",
+      "question": "不读取个人资料，只查原书里分子的空间结构。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "emits": true,
+      "ok": true
+    },
+    {
+      "row": 289,
+      "group": "independent20",
+      "question": "请做铜锌原电池的 HTML 互动演示，保持模板的版式。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "emits": true,
+      "ok": true
+    },
+    {
+      "row": 301,
+      "group": "newCases",
+      "question": "不读个人资料，请用鲁科版解释分子极性。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "emits": true,
+      "ok": true
+    },
+    {
+      "row": 341,
+      "group": "additionalControls",
+      "question": "不读取个人资料，按高中化学教材讲分子极性。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "emits": true,
+      "ok": true
+    },
+    {
+      "row": 342,
+      "group": "additionalControls",
+      "question": "请用鲁科版解释分子极性。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "emits": true,
+      "ok": true
+    },
+    {
+      "row": 343,
+      "group": "additionalControls",
+      "question": "只查原书里分子的空间结构。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "emits": true,
+      "ok": true
+    },
+    {
+      "row": 344,
+      "group": "additionalControls",
+      "question": "请做铜锌原电池的 HTML 互动演示。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "emits": true,
+      "ok": true
+    },
+    {
+      "row": 345,
+      "group": "additionalControls",
+      "question": "请做铜锌原电池的 HTML 互动课件。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "emits": true,
+      "ok": true
+    },
+    {
+      "row": 346,
+      "group": "additionalControls",
+      "question": "请做铜锌原电池的互动演示。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "emits": true,
+      "ok": true
+    },
+    {
+      "row": 347,
+      "group": "additionalControls",
+      "question": "请做铜锌原电池的 HTML 互动课件，保持模板的版式。",
+      "prefilter": true,
+      "expected": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "emits": true,
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "ok": true
+}

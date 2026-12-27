@@ -1,0 +1,136 @@
+{
+ "version": {
+  "version": "1.0.0",
+  "build": "19296d3457a6d700",
+  "sceneVersion": "d266c7d80f278ffa"
+ },
+ "interim": true,
+ "missing": [
+  "media"
+ ],
+ "suites": [
+  "baseline",
+  "models",
+  "crystals",
+  "reactions",
+  "books",
+  "explore",
+  "board",
+  "conditions",
+  "categories",
+  "monomer",
+  "dynamics",
+  "crystal-touch",
+  "field-export",
+  "depth-canvas",
+  "depth-webgl",
+  "mesh",
+  "library",
+  "layout",
+  "overlays",
+  "sweep",
+  "semantics",
+  "panels",
+  "simulation",
+  "touch-canvas",
+  "touch-webgl",
+  "presentation",
+  "portable",
+  "on-site"
+ ],
+ "history": 61,
+ "retested": 61,
+ "created": "2026-12-27T04:08:10.249158+00:00",
+ "supplements": [
+  {
+   "file": "assets.csv",
+   "label": "逐项来源表",
+   "sha256": "194ad8fbe54b703079b2737df0b2274fcfcc581c2ec5f864b29b3c8fa599e5a0",
+   "kinds": {
+    "mol": 391,
+    "solid": 11,
+    "cloud": 7,
+    "compare": 198,
+    "demo": 210,
+    "board": 17,
+    "table": 1,
+    "extra": 456
+   },
+   "count": 1291
+  },
+  {
+   "file": "supplement-ice-and-references.zip",
+   "label": "冰与跨页补验",
+   "sha256": "8db3db3f3640f0194404e1a200f5c0c23cb1b8f677bc22b149a765b78c1eea81",
+   "builds": [
+    "d12d2b08a6770eeb",
+    "83bd79e8404a1433",
+    "ba2263edbfad6069"
+   ]
+  },
+  {
+   "file": "REPORT.md",
+   "label": "核查说明",
+   "sha256": "1d9e3ca2c7d955702afb15c8dd174421709abe5a2935d677ebe259dcfb391e41"
+  }
+ ],
+ "counts": {
+  "项目": {
+   "通过": 7032
+  },
+  "基准": {
+   "通过": 38
+  },
+  "附加反例": {
+   "通过": 9
+  },
+  "模拟性能": {
+   "失败": 7
+  },
+  "现场": {
+   "待实机验证": 8
+  }
+ },
+ "severity": {
+  "P0": {
+   "通过": 6049
+  },
+  "P1": {
+   "通过": 850
+  },
+  "P2": {
+   "通过": 133
+  }
+ },
+ "inventory": {
+  "books": 5,
+  "pages": 778,
+  "anchors": 18,
+  "lessons": 65,
+  "assets": 1291,
+  "kinds": {
+   "mol": 391,
+   "solid": 11,
+   "cloud": 7,
+   "compare": 198,
+   "demo": 210,
+   "board": 17,
+   "table": 1,
+   "extra": 456
+  },
+  "figures": 4874,
+  "tables": 56,
+  "cells": 1127,
+  "modelRows": 409,
+  "atomRows": 6043,
+  "bondRows": 5840,
+  "angleRows": 9757,
+  "citations": 195,
+  "topics": 753,
+  "curationLinks": 272,
+  "reactionRows": 200,
+  "speciesRows": 727
+ },
+ "archiveSha256": "bde96a8c86466a8ff7806364ca45629db3056390d6b46443e22d4c5a0f5333b7",
+ "status": "未取得真实希沃设备的现场证据，无法确认课堂可交付。"
+}

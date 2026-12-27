@@ -1,0 +1,5 @@
+/* Keep line breaks in formulae and timelines independent of the host font. */
+.xh .xc12-board text { font-variant-numeric:tabular-nums; }
+.xh .xc12-board [data-choose] { touch-action:manipulation; }
+.xh .xc12-board [data-choose]:focus-visible { outline:3px solid #215e97; outline-offset:1px; }
+

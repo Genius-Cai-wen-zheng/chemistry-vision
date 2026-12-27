@@ -1,0 +1,69 @@
+/* Large physical boards with Windows display scaling left at 100%.
+   Match the effective type scale of a 1920 × 1080 board. Keep one CSS
+   coordinate system for the renderer, touch picking and ink. Never stretch
+   the scene or scale a bitmap of the page. */
+@media (min-width:2000px) and (min-height:1120px) {
+  :root {
+    font-size:clamp(21px,min(1.045vw,1.86vh),42px);
+    --head:4.45rem;
+    --tap:2.82rem;
+    --side:22.45rem;
+    --gap:1.06rem;
+    --pad:1.4rem;
+  }
+  header .brand svg{width:2.26rem;height:2.26rem}
+  header nav{gap:1.22rem}
+  dialog{width:min(31rem,94vw)}
+  dialog.bigmodal{width:min(48rem,94vw)}
+  dialog.kimiInfo{width:min(66rem,94vw)}
+  dialog.reader{width:min(65rem,96vw)}
+  .libgrid{grid-template-columns:repeat(auto-fill,minmax(6.8rem,1fr))}
+  .labGrid .stage::before,.relationMap{background-size:1.08rem 1.08rem,auto}
+  .dGrid{grid-template-columns:minmax(0,1fr) 23.2rem}
+  .stageD .energySVG:not(.ico){height:min(7.5vh,4.5rem)}
+  .orgTitle{font-size:min(1.68rem,1.78vw)}
+  .graphSplit{grid-template-columns:minmax(0,1fr) 25rem}
+  .relationMap .mapNode{font-size:min(1.92cqw,1.26rem);min-height:min(10vh,6.3rem)}
+  .relationMap .graphCenter{font-size:min(2.18cqw,1.48rem);min-height:min(12vh,7.7rem)}
+  .relationMap .lineText{font-size:min(1.45cqw,.97rem)}
+  .exGallery{grid-template-columns:repeat(auto-fill,minmax(min(16rem,100%),1fr))}
+  .explorePicker{height:min(90vh,42rem)}
+  dialog.cmDialog{width:min(63rem,96vw);height:min(42rem,94vh)}
+  .cmShell{grid-template-columns:min(29%,18.8rem) 1fr}
+  .prepLayout{grid-template-columns:21.5rem minmax(0,1fr)}
+  .mediaCards{grid-template-columns:repeat(auto-fill,minmax(min(13rem,100%),1fr))}
+  .materialPages{grid-template-columns:repeat(auto-fill,minmax(min(17.5rem,100%),1fr))}
+  .elwrap{grid-template-columns:minmax(0,1fr) 20.4rem}
+  .el,.jump{font-size:min(1.08vw,1.15rem)}
+  .elGrid{gap:.24rem}
+  .black .bigEq{font-size:min(4vw,calc(90vw / var(--chars)),4rem)}
+  .cartModal{height:min(41rem,91vh)}
+  .mineRoot{max-width:124rem}
+  .mineDesk{grid-template-columns:18.4rem minmax(0,1fr)}
+  .rhStage{grid-template-columns:16.5rem minmax(0,1fr)}
+}
+
+@media (min-width:2000px) and (min-height:1120px) {
+  .lab .stage button,.lab .stage #measured button,.lab .libraryFrame .icononly,.lab .libraryTitle button,.lab .structureMarkers button,.lab .layerChoice button{min-height:var(--tap);min-width:var(--tap)}
+  .x45-body,.rx3-grid{grid-template-columns:minmax(0,1fr) min(29%,22rem)}
+  .orgHeading.dTitle h2{font-size:min(1.48vw,1.48rem)}
+  .orgStage .orgTitle{font-size:min(2.73cqw,2rem)}
+  .orgStage .orgTitle.orgWide{font-size:min(2.12cqw,1.7rem)}
+  .orgNotation{font-size:min(2.6cqw,1.85rem)}
+  .orgGuess p{font-size:min(2.13cqw,1.43rem)}
+  dialog.stockroom,dialog.stockSingle{width:min(94vw,72rem);height:min(45rem,93vh)}
+  .stockTools select{max-width:9rem}
+  .stockGrid{grid-template-columns:repeat(auto-fill,minmax(max(12rem,21%),1fr))}
+  .stockSplit{grid-template-columns:minmax(0,1fr) 21rem}
+  .atNode .atLabel{font-size:min(1.7cqw,1.12rem)}
+  .allThemes{grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr))}
+  .searchModal{height:min(92vh,45rem)}
+  .rowUnit>div{grid-template-columns:repeat(auto-fit,minmax(9rem,1fr))}
+  dialog.auditModal{width:min(96vw,90rem)}
+  .auditView{grid-template-columns:minmax(0,1fr) 23rem}
+  main#app.inline3D{--touch:min(4vw,3.3rem)}
+  .inline3D button{font-size:min(1.4vw,1.15rem)}
+  .inlineLabel b{font-size:min(2.2vw,1.85rem)}
+  .inlineLabel span{font-size:min(1.5vw,1.2rem)}
+  .inlineNote{font-size:min(1.45vw,1.1rem)}
+}

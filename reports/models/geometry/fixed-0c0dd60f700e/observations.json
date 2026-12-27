@@ -1,0 +1,94 @@
+{
+  "start": {
+    "dist/app.js": "0c0dd60f700ecb36f5e0dbc4d3af9d09a86bc34477a2c03bff5e743e036fc63f",
+    "dist/data/models.json": "22a42df05e535d6e838a2e6ac0ced11003e00d3b62a496a7c2f6c2ee0fb41b48",
+    "src/render3d.js": "d06391048241763c114debb5acd20dc6cae6f0c117027abefd352d9c51ab421f",
+    "src/raycast.js": "eeee4db4dc32cfd9d071b2880e1a6ca007c8dfa89036b2e1dc8ab2e383b7842f"
+  },
+  "end": {
+    "dist/app.js": "e5b2758478721c941aa5d7384e09d6749cfad6b7b04c839e3123a2253ddac165",
+    "dist/data/models.json": "22a42df05e535d6e838a2e6ac0ced11003e00d3b62a496a7c2f6c2ee0fb41b48",
+    "src/render3d.js": "71ea37bff323ca23b7658ffa021223c9442e3d8403771b6032ed064cb9c72414",
+    "src/raycast.js": "eeee4db4dc32cfd9d071b2880e1a6ca007c8dfa89036b2e1dc8ab2e383b7842f"
+  },
+  "checks": [
+    {
+      "mode": "software",
+      "pipeline": "raycast-zbuffer",
+      "browser": "156.0.8078.79",
+      "renderer": "CPU ray",
+      "hiddenSymbolPixels": 0,
+      "visibleSymbolPixels": 94,
+      "visibleAtom": 1,
+      "blockedClick": {
+        "point": [
+          469.12891843362644,
+          547.8408515746352
+        ],
+        "clear": 0,
+        "text": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+        "atom": 58
+      },
+      "frontClick": {
+        "point": [
+          669.2338277995314,
+          439.4260192989933
+        ],
+        "clear": 1,
+        "text": "C·#1　再选一点测距",
+        "atom": 1
+      },
+      "exposedClick": {
+        "point": [
+          468.12891843362644,
+          567.8408515746352
+        ],
+        "clear": 1,
+        "text": "C·#58　再选一点测距",
+        "atom": 58
+      },
+      "errors": [],
+      "external": [],
+      "pass": true
+    },
+    {
+      "mode": "gpu",
+      "pipeline": "webgl-mesh",
+      "browser": "156.0.8078.79",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "hiddenSymbolPixels": 0,
+      "visibleSymbolPixels": 94,
+      "visibleAtom": 1,
+      "blockedClick": {
+        "point": [
+          469.12891843362644,
+          547.8408515746352
+        ],
+        "clear": 0,
+        "text": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+        "atom": 58
+      },
+      "frontClick": {
+        "point": [
+          669.2338277995314,
+          439.4260192989933
+        ],
+        "clear": 1,
+        "text": "C·#1　再选一点测距",
+        "atom": 1
+      },
+      "exposedClick": {
+        "point": [
+          468.12891843362644,
+          567.8408515746352
+        ],
+        "clear": 1,
+        "text": "C·#58　再选一点测距",
+        "atom": 58
+      },
+      "errors": [],
+      "external": [],
+      "pass": true
+    }
+  ]
+}

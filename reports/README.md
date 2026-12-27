@@ -1,0 +1,24 @@
+# 化学视界 1.0.0 验收记录
+
+**目前可以离线试讲，希沃教室现场尚未验收。** 先看[独立结论](independent/REPORT.md)，到校后带上[双面打印单](Seewo-field-sheet.pdf)和[操作说明](independent/SEEWOCHECK.md)。所有试验在授权范围内使用，截图、表单和原页不得公开转发。
+
+| 需要核对的内容 | 记录 | 如何查看 |
+| --- | --- | --- |
+| 独立复验 | [报告](independent/REPORT.md) · [逐项记录](independent/index.html) · [逐资产来源](independent/assets.csv) | 在本机保留整个目录，打开 index.html。可用资源编号、页码和严重程度筛选，核对预期、实际、复现步骤和证据。 |
+| 初次发现的问题 | [原始报告](stage1/REPORT.md) · [复验对照](independent/unchanged.json) | 旧报告反映当时的快照，最新版本和沿用条件见本版独立报告。 |
+| 三维资产 | [模型与核验](models/README.md) · [Blender 独立导入](models/blender-audit/results/report.md) · [遮挡与点取](models/geometry/REPORT.md) | 核对真实网格、内嵌模型、三维坐标与双视角渲染。 |
+| 课程覆盖 | [可检索总表](coverage/index.html) · [按主题](coverage/topics.csv) · [按步骤](coverage/steps.csv) · [按图表](coverage/figures.csv) | 5 册、15 章、65 课目，753 个主题，1,369 个课堂资源，3,535 个可定位状态。 |
+| 教材审读 | [必修两册](books/reading12.md) · [反应原理](books/reading3.md) · [结构与有机](books/reading45.md) | 按教材章节查看示范内容、适用条件、表述限制和出处。 |
+| 动态演示 | [十项演示的原片与分帧](motion/README.md) · [200 个有机反应示意](organic/README.md) | 结合对应的模型、方程式、反应条件和步骤复查，避免以元素守恒替代化学可行性。 |
+| 教师入口 | [随堂包与离线试用](classroom/README.md) | 直接打开样课，比较 PPTX 中的模型与网页版可做的操作。 |
+| Kimi 使用范围 | [触发与跳过](scope/README.md) · [安装及检索独立复验](../source/acceptance/installer/results/741d29b7e8/README.md) | 两套样本有交集，340 条来自版本库，独立去重后合计 347 条。 |
+
+## 如何读这些数字
+
+- 依据提供的规格独立重写了 38 个检测器样例，其中 17 个应接受、21 个应拒绝。38 项都符合预期。另有 11 个故障注入。没有拿到 Siri 的程序，历史成绩没有并入项目。
+- 独立代理在项目上共记录 11,224 项内容和功能检查，在该范围内没有遗留的已知 P0 或 P1。每份资源可以有多项检查。覆盖和抽检的区别见[科学核查范围](independent/REPORT.md)。不能据此推断每行教材、每种构象和所有可能输入均经人工逐项认证。
+- Linux 浏览器的 24 项性能观察中有 19 项未达到项目建议值，保留为 P2。真实希沃教室另有 3 项 P0、4 项 P1、1 项 P2 待验证。Windows PowerPoint、学校策略、实际触控延迟与末排可读性均须现场试用。未测项目不得记为通过。
+
+## 复跑
+
+核对 `distribution.json` 的 SHA-256 为 `741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e`。网页构建 `fb37c21bd6369d8c`，场景 `75ca6398b267311f`。在 `reports/independent` 内运行 `sha256sum -c SHA256SUMS.txt`，原始记录保留生成时的文件名和测试路径。详见[源码构建](../source/README.md)、[独立测试命令](../source/acceptance/README.md)和[版本差异](independent/native-retest.json)。

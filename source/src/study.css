@@ -1,0 +1,22 @@
+.authored #visual-controls{border-top:5px solid var(--card-accent)}
+#app.study{background:var(--card-background);color:var(--card-ink);padding:2.3vh 4vw;overflow:auto;gap:1.9vh}
+.studyTop>span,.studyText h3{color:var(--card-accent);font-weight:650;letter-spacing:.03em}
+.studyTitle{font-size:calc(clamp(1.65rem,3.3vw,4rem) * var(--card-size));line-height:1.3}
+.studyLayout{display:flex;align-items:stretch;gap:3.2vw;min-height:240px;padding-block:2vh;border-block:2px solid var(--card-accent)}
+.studyArt{flex:1.2;min-width:0;min-height:0;position:relative;background:#fff;border-radius:1rem}
+.studyArt img{position:absolute;inset:3%;width:94%;height:94%;object-fit:contain}
+.studyText{flex:1;min-width:0;display:flex;padding:.35em}
+.studyText>div{margin:auto 0;width:100%;word-break:break-word}
+.studyText h3{font-size:calc(1.06rem * var(--card-size))}
+.studyText p{font-size:calc(clamp(1.25rem,1.7vw,2.8rem) * var(--card-size));line-height:1.72;margin:.4em 0 1em}
+.studyEq{font-weight:700;font-size:calc(clamp(1.6rem,2.5vw,3.2rem) * var(--card-size));line-height:1.5;margin:.2em 0 .75em}
+.study button{color:var(--ink)}
+.study button.primary{color:white}
+.studyLayout.layout_left{flex-direction:row-reverse}
+.studyLayout.layout_center .studyText{text-align:center}
+.studyLayout.noArt .studyText>div{max-width:65em;margin:auto}
+.studyLayout.layout_stack,.studyLayout.layout_center:not(.noArt){flex-direction:column;gap:.5em;min-height:360px}
+.studyLayout.layout_stack .studyText p,.studyLayout.layout_center .studyText p{margin:.3em 0}
+.studyFoot{font-size:1.03rem}
+@media(max-width:830px){.studyLayout{flex-direction:column!important;gap:1rem;min-height:480px}.studyText p{font-size:1.12rem}}
+

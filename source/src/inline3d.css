@@ -1,0 +1,44 @@
+.modelOnly #visual-controls{display:none}
+main#app.inline3D{
+ --field:#fff;--letter:#172f45;--tone:#476377;--edge3:#dce8ed;--tools:#f2f7f8;--cue:#057565;
+ --touch:clamp(44px,4vw,68px);
+ gap:0;padding:0;background:var(--field);color:var(--letter);overflow:hidden;
+}
+main#app.inlineDark{
+ --field:#102235;--letter:#f7fbff;--tone:#c5d5df;--edge3:#395268;--tools:#1a354a;--cue:#78e2ce;
+}
+.inline3D button{font-size:clamp(16px,1.4vw,23px);min-height:var(--touch);min-width:var(--touch);padding:0 .53em;gap:.36em}
+.inline3D button.ghost{color:var(--tone)}
+.inline3D button.ghost:active{color:#046b5f}
+.inline3D button.icononly{padding:0}
+.inline3D .ico{width:clamp(22px,1.66vw,28px);height:clamp(22px,1.66vw,28px)}
+.inlineTop,.inlineTools,.inlineTools>div,.inlineNames,.inlineScenes,.inlineSpin{display:flex;align-items:center}
+.inlineTop{padding:clamp(3px,1vh,12px) clamp(4px,1.6vw,26px) 0}
+.inlineNames{flex:1;gap:clamp(8px,2vw,22px);min-width:0;overflow:auto;scrollbar-width:thin;padding-left:.4em;white-space:nowrap;user-select:text}
+.inlineLabel{display:inline-flex;align-items:baseline;gap:.55em}
+.inlineLabel b{font-size:clamp(21px,2.2vw,38px);line-height:1.3;color:var(--letter)}
+.inlineLabel span{font-size:clamp(15px,1.5vw,24px);color:var(--tone)}
+.inlineLabel+.inlineLabel:before{content:"/";color:var(--tone);margin:0 .36em 0 0}
+.inlineScenes{flex:1;min-height:0;align-items:stretch}
+.inlineScenes .viewport{min-width:0}
+.inlineScenes .viewport+.viewport{border-left:1px dashed var(--edge3)}
+.inlineNote{text-align:center;font-size:clamp(15px,1.45vw,22px);color:var(--cue);padding-bottom:.35em}
+.inlineTools{flex-wrap:wrap;align-self:center;justify-content:center;gap:0 .55em;padding:3px 6px;margin:clamp(4px,1.2vh,14px) 0;border-radius:16px;background:var(--tools);max-width:100%}
+.inlineTools>div{display:flex;justify-content:center;gap:clamp(0px,calc(1.9vw - 8px),14px)}
+.inlineTools>div+div{padding-left:.45em;border-left:1px solid var(--edge3)}
+.inline3D button:focus-visible{outline-offset:-3px}
+@media(max-width:530px){
+ .inlineTools button span,.inlineDouble .inlineLabel span{display:none}
+ .inlineTools>div+div{padding-left:0;border:0}
+ .inlineTop{padding:2px 4px}
+ .inlineTools{padding:2px;margin:2px 0;gap:0}
+}
+@media(max-width:365px){
+ .inlineTools{border-radius:0;width:100%;margin-bottom:0}
+ .inlineTools>div{width:100%;gap:clamp(6px,7vw,24px)}
+}
+@media(max-height:360px){
+ .inlineTools{padding-top:0;padding-bottom:0;margin:0}
+ .inlineTop{padding-top:0}
+ .inlineNote{padding:0}
+}

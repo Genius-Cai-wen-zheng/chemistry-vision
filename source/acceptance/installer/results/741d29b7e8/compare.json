@@ -1,0 +1,48 @@
+{
+  "manifestSha256": "741d29b7e84d9ccf7ec264757a7cb5ff02da133832893ecd753564e26bf9338e",
+  "previousManifestSha256": "513e7abef9d5895704c940fd5a58cbc7481cf6a30758d18ac3c7faf93802b3db",
+  "previousManifestRead": true,
+  "byteIdenticalAfterReplacingBinaryDigests": true,
+  "delta": {
+    "files": {
+      "old": 17215,
+      "new": 17215,
+      "changed": 0
+    },
+    "payload": {
+      "old": 49,
+      "new": 49,
+      "changed": 0
+    },
+    "binaries": {
+      "old": 6,
+      "new": 6,
+      "changed": 6
+    }
+  },
+  "changedPrograms": [
+    "darwin-amd64",
+    "darwin-arm64",
+    "linux-amd64",
+    "linux-arm64",
+    "windows-amd64",
+    "windows-arm64"
+  ],
+  "sourceSnapshot": {
+    "currentSha256": "def68ca9d55500f1b525f562f0e538a44da05270b823ef958324bce7146202f4",
+    "previousSha256": "a8104d8adba0dc2d171c8dfff889bc5deb823de464a9b270ddad94f8a5154187",
+    "changedHunks": [
+      "@@ -23,7 +23,7 @@\n",
+      "@@ -58,7 +58,7 @@\n",
+      "@@ -102,6 +102,38 @@\n",
+      "@@ -109,7 +141,7 @@\n",
+      "@@ -242,10 +274,24 @@\n"
+    ],
+    "added": 50,
+    "removed": 4
+  },
+  "priorScopeRows": 280,
+  "priorNeighbors": 20,
+  "newScopeRows": 40,
+  "ok": true
+}

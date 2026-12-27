@@ -1,0 +1,156 @@
+{
+  "manifestSha256": "513e7abef9d5895704c940fd5a58cbc7481cf6a30758d18ac3c7faf93802b3db",
+  "ok": false,
+  "regressionPassed": true,
+  "manifestUnchanged": true,
+  "host": "linux-amd64",
+  "stageExitCodes": {
+    "check": 0,
+    "scope": 0,
+    "legacy": 0,
+    "modes": 0,
+    "crosspage": 0,
+    "mcpqa": 0,
+    "courseware": 0,
+    "repair": 0
+  },
+  "install": {
+    "volumes": 49,
+    "files": 17215,
+    "verifiedBinaries": 6,
+    "preservedFiles": 8,
+    "shortcuts": {
+      "explicitLegacy": true,
+      "autoLegacyThenMissing": true,
+      "v2ThenLegacy": true,
+      "checkedLaunchers": [
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "realCLI": false
+    },
+    "repair": {
+      "oldFilesRetained": true,
+      "oldBridgeVerified": true,
+      "reusedWithOriginal": true,
+      "reusedWithoutOriginal": true
+    },
+    "temporaryInstallRemoved": true,
+    "highestSampledBytes": 1685291008
+  },
+  "originalScopes": {
+    "original": {
+      "total": 86,
+      "correct": 86
+    },
+    "added": {
+      "total": 40,
+      "correct": 40
+    },
+    "adjacent": {
+      "total": 32,
+      "correct": 32
+    }
+  },
+  "profileHookPairs": 34,
+  "fixedScope": {
+    "total": 280,
+    "positive": 130,
+    "negative": 150,
+    "correct": 280,
+    "mismatches": [],
+    "ok": true
+  },
+  "independentScope": {
+    "total": 20,
+    "positive": 10,
+    "negative": 10,
+    "correct": 18,
+    "mismatches": [
+      {
+        "row": 1,
+        "expected": true,
+        "prefilter": true,
+        "scope": false,
+        "context": false
+      },
+      {
+        "row": 9,
+        "expected": true,
+        "prefilter": true,
+        "scope": false,
+        "context": false
+      }
+    ],
+    "ok": false
+  },
+  "textbook": {
+    "localStdio": [
+      "Code",
+      "Legacy",
+      "Work"
+    ],
+    "toolsListedPerEntry": 17,
+    "citationChecks": 195,
+    "distinctOriginalPdfPages": 195,
+    "byBook": [
+      36,
+      36,
+      45,
+      39,
+      39
+    ],
+    "sourceMapping": {
+      "visualCount": 488,
+      "stepCount": 2877,
+      "crossPageVisualCount": 68,
+      "crossPageStepCount": 180,
+      "matched": true
+    },
+    "bromoethane": {
+      "firstPage": "B5-P117",
+      "queries": 5,
+      "accepted": 6,
+      "rejected": 3
+    }
+  },
+  "personal": {
+    "tools": [
+      "get_lesson",
+      "prepare_lesson",
+      "search_chemistry"
+    ],
+    "excludedWithoutAccess": 9,
+    "controlsWithAccess": 6,
+    "recordsUnchanged": true
+  },
+  "fieldSheet": {
+    "offlineRequests": 0,
+    "paper": "A4",
+    "pages": 2,
+    "boxes": 24,
+    "offlineAndSuppliedPdfMatch": true,
+    "directFileNavigation": false
+  },
+  "courseware": {
+    "slides": 3,
+    "embedded": {
+      "glb": 2,
+      "png": 1,
+      "svg": 2,
+      "mp4": 1
+    },
+    "relativeLinks": 1,
+    "templateUnchanged": true
+  },
+  "excluded": [
+    "在线模型自动决策",
+    "Kimi Work 桌面界面",
+    "实际 Kimi CLI 代际检测",
+    "macOS 与 Windows 运行",
+    "PowerPoint 与希沃放映",
+    "实体打印"
+  ]
+}

@@ -1,0 +1,160 @@
+# 化学视界开发与复验
+
+本目录供维护者与审查者阅读。老师安装请看[仓库首页](../README.md)，日常备课请看[高中化学 Skill](pack/skill/SKILL.md)。完整克隆含个人授权使用的教材、原图和演示，请保留在有读取权限的私有环境。测试请在独立检出目录进行，不要把教师的个人资料目录作为测试工作区。
+
+## 在干净环境重建
+
+使用 Linux、Bash、Python 3.12、Node.js 24 与 Go 1.26.12。在仓库的 `source` 目录中执行。留出约 5 GB 供展开与编译，完整浏览器验收和跨平台打包需要更多空间。首次获取 npm 和 Go 依赖需要联网，常规课堂演示无需构建环境。
+
+```bash
+source env.sh
+python tools/restore.py
+npm ci
+bash build.sh
+python tools/restore.py --verify
+bash tools/server.sh
+npm test
+npm run test:server
+work/chemview --root "$PWD/dist" verify
+work/chemview --root "$PWD/dist" serve --no-open
+```
+
+`restore.py` 使用 Python 标准库，逐卷校验 `../distribution.json` 中的 SHA-256，再校验每个文件的路径、长度上限及摘要。它要求空白的目标位置。`--verify` 对已展开目录重算全部清单文件的摘要，便于确认未改动源码时的重建结果。它不下载资料，也不写 Kimi 配置。校验的一致性以受信任的仓库版本为基础。改动源文件后应检查差异，不能再要求新产物和旧摘要相等。
+
+`build.sh` 以已审核的源数据和媒体为输入，重建网页、独立交互页外壳、GLB、索引和 SQLite。它复用随库交付的教材、切图、字体、静态图和视频。重绘或更换素材需要相应生成工具及重新复核。`tools/server.sh` 编译 Linux 本机服务和 Windows x64 程序。正式发行会另为每个平台编译精简版。可在本机浏览器打开终端输出的回环地址，用 Ctrl+C 结束。
+
+## 直接读取与嵌入
+
+| 用途 | 入口 |
+| --- | --- |
+| 查询语法、课目 ID、模型 ID | [Skill 与参考](pack/skill/) |
+| 只读 SQLite、教学分步、素材与出处 | `dist/data/chemistry.sqlite` 和 [建表及填充逻辑](tools/database.py) |
+| 教材页、图表裁切、文字稿与页码 | `dist/data/library.json`、`dist/books/`、`dist/pages/`。公式、键线与上下标需回查原页 |
+| 结构数据和来源 | `dist/data/models.json`、[原始分子](src/models.json)、[晶体](src/solid.js)、[局部配位](src/localSites.json) |
+| 三维渲染 | [WebGL 网格与场景](src/render3d.js)、[逐射线求交](src/raycast.js)、[点选及标注](src/pickLabels.js)、[GLB 导出](tools/modeldata.js) |
+| 课件组装 | [MCP 工具](server/mcp.go)、[原生 3D](server/pptx_model.go)、[视频](server/pptx_media.go)、[分步控制](server/pptx_interaction.go)、[交互页](src/stage.js) |
+| 个性化 | [资料版本](server/personal_record.go)、[科学检查](server/personal_science.go)、[来源](server/personal_reading.go)、[扩充规范](pack/skill/references/extension.md) |
+| Kimi Code 与 Work | [本机注册](server/user_config.go)、[课程识别](server/scope.go)、[Work 桥](server/cmd/workbridge/)、[安装流程](../AGENTS.md) |
+| 题库 | [规划](../ROADMAP.md)。未开放自动出题或导入 |
+
+在浏览器中直接拖拽模型时，球、杆和视点在三维坐标系中实时参与投影与遮挡。GLB 可独立导入兼容的桌面软件。MP4 是为无三维支持的放映端单独输出的固定视角动画，不能拖动或量角。选择 HTML 可保留测量、视角、教学步骤等交互。页面外壳允许教师在课件中选择明暗与布局，化学内容和来源由素材提供。模型和文本的差异需要先核定物相、测量方法与教材近似值。离散教学帧不能用作实验原始数据。
+
+## 运行示范教案
+
+[示例源码](examples/polarity/) 在资源服务之外，演示客户端如何读取 DOCX、分段查询、选择图文和可旋转场景、再把多个 HTML 素材嵌入本地演示。示例对讲课顺序有显式选择，未内置 PPT 风格生成器。Kimi 可以自己设计每节课。示例测试使用隔离的临时教师目录，不需要登录模型。
+
+```bash
+source env.sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r acceptance/requirements.txt python-docx
+python -m playwright install firefox
+cp -R examples/polarity work/lesson-demo
+python work/lesson-demo/kit.py
+python work/lesson-demo/bundle.py
+python work/lesson-demo/liveqa.py
+```
+
+单文件示例生成在 `output/Polarity-Live.html`。浏览器脚本使用系统 Chromium，默认路径 `/usr/bin/chromium`。需安装中文字体、FFmpeg 和 ffprobe。完整独立复核还用到 LibreOffice。参考脚本 [tools/session.py](tools/session.py) 只用标准 stdio MCP 调用。不会启动或向在线模型发出请求。
+
+## 验收顺序
+
+1. 按[独立验收说明](acceptance/README.md)冻结本次构建。合成反例、实物数据与教室设备记录分开计数。课堂交付仍需[希沃教师现场检查](acceptance/SEEWOCHECK.md)。
+2. 用下列命令复核关键操作。`spinsqa.py` 逐帧解码检查 H.264 旋转视频与双模型时间对齐。其缩小的亮度图只检查视频，几何数据在模型世界坐标上测量。桌面端画面通过只说明该机型、视口和驱动的结果。
+3. 教材、示意和分子编辑后，先重算相关模型与派生资源，再生成索引。保留来源和变更前后差异。原始页面、图号、条件或离子电荷不一致时停止发放相关素材，等待修复复验。
+
+```bash
+source env.sh
+source .venv/bin/activate
+python tools/mcpcheck.py --all
+python tools/stepqa.py
+python tools/entryqa.py --all
+python tools/inlineqa.py
+python tools/inkqa.py
+python tools/portable3d.py --export
+python tools/spinsqa.py
+python tools/native_stereo.py
+python tools/site_models.py
+python tools/organic_index.py
+```
+
+`entryqa.py` 用 MCP 实际导出的单文件课件复现指定步骤和父窗口控制。另开终端运行 `npm run serve` 供下列纯网页检查，默认只监听 127.0.0.1 的 3547 端口。与教师导出、下载有关的 GUI 测试请改用上方本机服务打印的地址，将其不带井号的根地址赋给环境变量 `URL`。
+
+```bash
+source env.sh
+source .venv/bin/activate
+python tools/measurementqa.py
+python tools/angle_controls.py
+python tools/boardqa.py
+python tools/companionqa.py --all
+python tools/gallery.py
+CPU=1 OUT=galleryCPU python tools/gallery.py
+```
+
+在已构建的项目里运行 `python -B acceptance/personal_materials.py --all --strict`，按[个人资料验收说明](acceptance/PERSONAL.md)核对素材引用、改写、量纲、审核状态和原始版本保留。
+
+个人资料测试仅在测试目录工作。联网核验须明确运行 `python tools/personalqa.py --online`，或为 Go 测试设置 `TEST_NIST=yes`、`TEST_PUBCHEM=yes`。这些复核依赖外部数据的可用性。科学准确性仍需要核对具体来源和适用范围。无法联系数据源或缺少真实设备时请记录未核验项目。
+
+### 索引和触控录屏
+
+`python tools/field_sheet.py` 离线生成两页 A4 教师现场空白记录单。使用 Noto Sans CJK SC。检查排版和项目编号后，将 `output/Seewo-field-sheet.pdf` 复制到发行仓库的 `reports/`。便携包 guides 中另有可打印的同版 HTML。
+
+运行 `python tools/coverage_report.py --zip output/Course-index.zip` 从数据库、教材和导出清单生成离线 HTML 目录及四份 CSV。生成过程会逐一核对主题、关联、原书、分步文件、课堂讲评插图上的页码和数据库定位。运行 `python tools/coverageqa.py` 验证浏览器缩放、条目切换与给 Kimi 的取材要求。发布时复制 `work/coverage/` 到仓库的 `reports/coverage/`。
+
+启动本机站点后，`python tools/classroom_tour.py` 录制真实网页操作并在原画面下方附字幕。需要安装 Playwright 的 FFmpeg、带 libass 的系统 FFmpeg 和 Noto Sans CJK SC。脚本使用模拟触摸，拒绝访问本机站点之外的资源。可用 `--gpu` 指定 WebGL，`--quick` 只检验流程。记录不要当作设备性能实测。
+
+### PowerPoint 文件验证
+
+从已构建的源码目录执行 `python tools/pptxqa.py`。脚本先构造带备注和预设对象的九页母稿，再经真实 MCP 插入原生 GLB、图片、矢量图、视频和内部跳转。需要 LibreOffice、FFmpeg、.NET 8 SDK 与 Python 检查依赖。首次运行会通过 NuGet 还原 Open XML SDK。仅在无法使用 SDK 时才传 `--skip-sdk`，并保留该项未验证记录。
+
+`python tools/pptxqa.py --full` 扩大到全部模型、矢量图、视频与分步图，耗时和存储需求显著增加。`--wine` 运行 Windows 构建，`--rerender work/pptxqa/某次输出目录` 复核既有批次。用 `--template` 指定自有且受信任的兼容测试模板。Office 的实际旋转、自动播放和跳转需要在现场放映软件另测。
+
+若要核对导出后的立体化学，用 NumPy 和 RDKit 运行 `python tools/native_stereo.py`。在全量 PPTX 验证后，再运行 `python tools/native_stereo.py --pptx-dir work/pptxqa/某次输出目录 --out work/native-stereo-pptx.json`。这一步解析每页模型对象的实际关系，定位 GLB，检查显示变换，重新根据三维原子中心和配套键表分配立体标记，对照目录中的结构标识，并执行镜像与双键位置错误的负对照。限有明确立体标记的条目。模型球心与化学键表分别来自 GLB 和同版配套数据。
+
+### 导出和复测离线三维模型库
+
+在已完成资源还原和构建的目录运行以下命令。
+
+```bash
+source env.sh
+python tools/model_pack.py
+python tools/model_pack_qa.py
+```
+
+第一条构建命令复用实验室与批注组件。它重建并校验每个原始 GLB 的 SHA-256，输出 `output/ChemistryVision-3D.html` 和 `output/ChemistryVision-3D.zip`。压缩包另含按中文命名的 GLB、模型表和原始结构数据。第二条使用 Playwright、Pillow 和浏览器环境。Firefox 直接打开本机文件，Chromium 只响应测试夹具提供的文件字节。结果写到 `work/model-pack/qa/browser.json`。通过 `SHELF_BROWSERS=firefox` 可只跑文件入口。
+
+[Blender 复核脚本](../reports/models/blender-audit/README.md)使用独立的 glTF 导入器验证全部 GLB 和样课里的嵌入对象，不依赖网页渲染器。
+
+### 生成随堂包与操作录屏
+
+先还原并构建资源，运行 `bash tools/server.sh` 和上方的 `python tools/model_pack.py`。确认 `dist/examples` 中包含同版示范课。需要浏览器及 PDF 测试依赖，打印到校记录表时要有中文字体。
+
+```bash
+python tools/coverage_report.py
+python tools/field_sheet.py
+python tools/classroom_pack.py
+python tools/classroom_pack_qa.py
+```
+
+程序从课程索引、同版模型库和本机 MCP 取材，把五册演示选集与示范课写入 `output/ChemistryVision-Classroom.zip`。测试独立解压、检查每个文件、核对原生 PPTX 关系，使用 Firefox 在离线状态打开本机文件，再用 Chromium 检查 WebGL 路径。记录在 `work/classroom-pack/qa/status.json`。PDF 生成时间可能随环境改变，请按同一包的校验表检查。
+
+本机服务启动后，可用 `URL=http://127.0.0.1:3547/ python tools/classroom_tour.py` 录制主程序操作。端口按实际服务填写。录屏需要 Playwright 录制组件、带 libass 的 FFmpeg、ffprobe 和 Noto Sans CJK SC。输出是 `output/Classroom-tour.mp4` 和 `work/classroom-tour/checks.json`。自动触摸与浏览器录屏不代表希沃面板的触控延迟或实机流畅度。
+
+### 连接与安装复验
+
+- `python tools/scopeqa.py server/testdata/scope.json` 同时检查宿主正则、实际范围判断和文本或数组两种提示事件。`python tools/personalqa.py` 在隔离用户目录中核对个人版本启用和禁用，检查三种检索都能跳过个人库。
+- [独立安装验收](acceptance/installer/README.md) 可从新的发行目录模拟全新配置、跨页资料、代码版或 Work 插件入口、引用校验、插入课件、断开与修复。包含从五册 PDF 复核引文的独立命令。
+- 需要在 Linux 验证真实 Kimi Code 2 的工具发现时，先为测试进程指定 `KIMI_TEST_CLI` 为本机官方客户端路径，`TEST_REPO` 为本发行仓库的根目录。运行 `python tools/kimi_smoke.py --installed --build`。用 `python tools/kimi_smoke.py --plugin --build` 改走插件宿主，需要 Python 的 pexpect、pyte 和交互终端支持。临时 HOME 和回环模型服务隔离真实用户。测试按固定请求检查接线，不检验云端模型质量或 Work 桌面客户端。
+- 生成 Windows 便携包后，可运行 `python tools/portableqa.py`。加 `--wine` 可在独立 WINEPREFIX 中执行已信任的 Windows 程序，Windows 测试机用 `--native`。在其他目录验证时以 `--repo` 指定同版发行根目录。
+
+## 生成发行文件
+
+在测试通过后，于干净的源码工作区执行以下命令。在 `work/repo` 生成新的私有分发树，在 `output` 生成 Windows 便携包及 Work 插件包。命令不会推送到 GitHub。更换教学内容后还需同步示例文件和手册，避免新旧版本混用。
+
+```bash
+source env.sh
+python tools/release.py --portable
+python tools/publish_source.py
+```
+
+开发脚本还保留 PDF 页面转换、媒体生成、晶体和公开数据整理路径。部分历史研究工具需要另行获取公开数据、结构研究环境或早期人工工作文件，不属于重建发行版所需的输入。教材原文及五册图像仅供有权限的教师与维护人员使用，请勿放入公共网站、公开仓库或错误报告。第三方软件及数据许可见[使用说明](pack/licenses/NOTICE.md)。

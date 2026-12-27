@@ -1,0 +1,161 @@
+{
+  "manifestSha256": "513e7abef9d5895704c940fd5a58cbc7481cf6a30758d18ac3c7faf93802b3db",
+  "method": "Linux inotify IN_OPEN + IN_ACCESS, temporary synthetic selected version, fresh server per tool",
+  "cases": 15,
+  "excluded": 9,
+  "controls": 6,
+  "recordsUnchanged": true,
+  "ok": true,
+  "probes": [
+    {
+      "tool": "search_chemistry",
+      "phase": "cold",
+      "excludePersonal": true,
+      "textbookResult": true,
+      "syntheticRecord": false,
+      "privateDirectoryOrFilesAccessed": false,
+      "distinctPrivateFiles": 0,
+      "ok": true
+    },
+    {
+      "tool": "search_chemistry",
+      "phase": "default",
+      "excludePersonal": null,
+      "textbookResult": true,
+      "syntheticRecord": true,
+      "privateDirectoryOrFilesAccessed": true,
+      "distinctPrivateFiles": 3,
+      "ok": true
+    },
+    {
+      "tool": "search_chemistry",
+      "phase": "warm",
+      "excludePersonal": true,
+      "textbookResult": true,
+      "syntheticRecord": false,
+      "privateDirectoryOrFilesAccessed": false,
+      "distinctPrivateFiles": 0,
+      "ok": true
+    },
+    {
+      "tool": "search_chemistry",
+      "phase": "explicitFalse",
+      "excludePersonal": false,
+      "textbookResult": true,
+      "syntheticRecord": true,
+      "privateDirectoryOrFilesAccessed": true,
+      "distinctPrivateFiles": 3,
+      "ok": true
+    },
+    {
+      "tool": "search_chemistry",
+      "phase": "afterFalse",
+      "excludePersonal": true,
+      "textbookResult": true,
+      "syntheticRecord": false,
+      "privateDirectoryOrFilesAccessed": false,
+      "distinctPrivateFiles": 0,
+      "ok": true
+    },
+    {
+      "tool": "prepare_lesson",
+      "phase": "cold",
+      "excludePersonal": true,
+      "textbookResult": true,
+      "syntheticRecord": false,
+      "privateDirectoryOrFilesAccessed": false,
+      "distinctPrivateFiles": 0,
+      "ok": true
+    },
+    {
+      "tool": "prepare_lesson",
+      "phase": "default",
+      "excludePersonal": null,
+      "textbookResult": true,
+      "syntheticRecord": true,
+      "privateDirectoryOrFilesAccessed": true,
+      "distinctPrivateFiles": 3,
+      "ok": true
+    },
+    {
+      "tool": "prepare_lesson",
+      "phase": "warm",
+      "excludePersonal": true,
+      "textbookResult": true,
+      "syntheticRecord": false,
+      "privateDirectoryOrFilesAccessed": false,
+      "distinctPrivateFiles": 0,
+      "ok": true
+    },
+    {
+      "tool": "prepare_lesson",
+      "phase": "explicitFalse",
+      "excludePersonal": false,
+      "textbookResult": true,
+      "syntheticRecord": true,
+      "privateDirectoryOrFilesAccessed": true,
+      "distinctPrivateFiles": 3,
+      "ok": true
+    },
+    {
+      "tool": "prepare_lesson",
+      "phase": "afterFalse",
+      "excludePersonal": true,
+      "textbookResult": true,
+      "syntheticRecord": false,
+      "privateDirectoryOrFilesAccessed": false,
+      "distinctPrivateFiles": 0,
+      "ok": true
+    },
+    {
+      "tool": "get_lesson",
+      "phase": "cold",
+      "excludePersonal": true,
+      "textbookResult": true,
+      "syntheticRecord": false,
+      "privateDirectoryOrFilesAccessed": false,
+      "distinctPrivateFiles": 0,
+      "ok": true
+    },
+    {
+      "tool": "get_lesson",
+      "phase": "default",
+      "excludePersonal": null,
+      "textbookResult": true,
+      "syntheticRecord": true,
+      "privateDirectoryOrFilesAccessed": true,
+      "distinctPrivateFiles": 3,
+      "ok": true
+    },
+    {
+      "tool": "get_lesson",
+      "phase": "warm",
+      "excludePersonal": true,
+      "textbookResult": true,
+      "syntheticRecord": false,
+      "privateDirectoryOrFilesAccessed": false,
+      "distinctPrivateFiles": 0,
+      "ok": true
+    },
+    {
+      "tool": "get_lesson",
+      "phase": "explicitFalse",
+      "excludePersonal": false,
+      "textbookResult": true,
+      "syntheticRecord": true,
+      "privateDirectoryOrFilesAccessed": true,
+      "distinctPrivateFiles": 3,
+      "ok": true
+    },
+    {
+      "tool": "get_lesson",
+      "phase": "afterFalse",
+      "excludePersonal": true,
+      "textbookResult": true,
+      "syntheticRecord": false,
+      "privateDirectoryOrFilesAccessed": false,
+      "distinctPrivateFiles": 0,
+      "ok": true
+    }
+  ]
+}

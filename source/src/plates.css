@@ -1,0 +1,63 @@
+.plateModal,.plateViewer{width:min(94vw,76rem);height:92vh;max-height:95dvh}
+.plateViewer{width:96vw;height:95vh}
+.plateModal .modalBody,.plateViewer .modalBody{display:flex;flex-direction:column;overflow:hidden;min-height:0;padding:0;flex:auto}
+.plateModal .plateFilters{padding:.9em 1.4em;border-bottom:1px solid var(--edge);flex:none}
+#plateScroll{background:#f3f7fa;padding:1.05rem 1.35rem 1.25rem;overscroll-behavior:contain}
+#plateBooks{max-width:100%;min-width:0}
+#plateTotal{font-size:.9em;color:var(--muted)}
+.plateGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(14rem,100%),1fr));gap:.86rem}
+.plateTile{display:flex;flex-direction:column;min-width:0;background:white;border:1px solid var(--edge);border-radius:14px;overflow:hidden;box-shadow:0 3px 9px #233b5106}
+.plateTile>.row{padding:.1rem .46rem;border-top:1px solid #edf1f4}
+.plateTile>.row button{font-size:.92rem;padding-inline:.53em}
+.plateMain{flex:auto;display:flex;flex-direction:column;text-align:left;justify-content:flex-start;align-items:stretch;white-space:normal;border-radius:0;gap:0;background:white;padding:0;border:0}
+.plateMain img{display:block;width:100%;height:8.9rem;object-fit:contain;background:#f8fafb;padding:4px}
+.plateLabel{display:block;padding:.65rem .85rem .8rem}
+.plateLabel small{display:block;margin-bottom:.35rem;font-size:.83rem;color:var(--book,var(--deep))}
+.plateLabel b{line-height:1.55;font-weight:600;color:var(--ink);overflow-wrap:anywhere;display:block}
+#plateMore:not(:empty){margin-top:1rem}
+.plateEmpty{grid-column:1/-1;text-align:center;padding:3em 0}
+.plateEmpty p{color:var(--muted);margin:.5em auto 1em}
+.plateDisplay{min-height:0;overflow:hidden}
+.plateStage{overflow:hidden;min-height:0;position:relative;touch-action:none;user-select:none;cursor:grab;background:white}
+.plateStage:active{cursor:grabbing}
+.plateStage img{position:absolute;max-width:none;left:50%;top:50%;pointer-events:none}
+.plateInfo{border-top:1px solid var(--edge);padding:.7rem 1.2rem 1rem;flex:none}
+.plateInfo h3{font-size:1.16rem;line-height:1.5}
+.plateStage:empty:before{content:'正在读取原图…';color:var(--muted);position:absolute;inset:46% 0 auto;text-align:center}
+.plateHeader{margin-bottom:.85rem}
+.plateHeader .seg button{padding:.4em .76em}
+.plateContext{font-size:.89em;color:var(--teal)}
+.platePicked{width:100%;background:var(--base);border-radius:12px;display:flex;gap:.38em;flex-direction:column;padding:.68em;align-items:stretch;white-space:normal;text-align:left}
+.platePicked img{width:100%;height:8.6rem;object-fit:contain}
+.platePicked b{font-size:.9em;line-height:1.55;overflow-wrap:anywhere}
+@media(max-width:900px){
+ .plateModal .plateFilters{padding:.6rem}.plateInfo button{padding:.4em .52em}#plateScroll{padding:.72rem}
+ .plateInfo{padding:.5rem .72rem}.plateInfo h3{font-size:1.02em}
+ .plateInfo .row>.row{flex-wrap:wrap}
+}
+@media(max-width:610px){
+ .plateModal,.plateViewer{width:97vw;max-height:96dvh;height:96dvh}
+ .plateInfo button{font-size:.92rem}
+ .plateFilters .row .seg button{font-size:.95rem;padding:.32em .45em}
+ .plateInfo{max-height:48%;overflow:auto}
+}
+
+.placedImage{position:relative;overflow:hidden;touch-action:none;cursor:grab;background:#e7eef3;user-select:none}
+.placedImage:active{cursor:grabbing}
+.placedImage img{position:absolute;left:50%;top:50%;pointer-events:none;box-shadow:0 3px 12px #213d5b16}
+.placedImage.detailCrop{background:#fff;border-left:1px solid var(--edge)}
+.rowWrap{padding:1rem 1.45rem 1.2rem;overflow:auto;min-height:0}
+.rowData{border:1px solid var(--edge);border-radius:11px;min-height:168px}
+.rowData table{width:100%;text-align:left;border-spacing:0;font-variant-numeric:tabular-nums;font-size:1.06rem;line-height:1.64}
+.rowData td,.rowData th{min-width:6.8em;overflow-wrap:anywhere;padding:.7em 1em;border-right:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.rowData th{position:sticky;top:0;background:#e3f4ef;color:var(--deep)}
+.rowData tbody>tr:nth-child(even){background:#f5f8fb}
+.rowData tbody>tr:hover{background:#fff5d9}
+.rowData tr>*:last-child{border-right:0}
+.rowData td:first-child{font-weight:620;color:#21455f}
+.tableHints{max-height:26vh;min-height:50px;color:var(--sub);font-size:.94em}
+.tableHints p+p{margin-top:.2rem}
+.rowViewer .modalHead h2{max-height:13vh;overflow:auto}
+.plateTable{padding-inline:.67em;background:#eff9f6;color:var(--teal)}
+@media(max-height:650px){.rowWrap{padding:.7em}.tableHints{max-height:20vh}.rowWrap>.row:first-child{font-size:.9rem}}
+

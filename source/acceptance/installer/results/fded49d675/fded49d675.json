@@ -1,0 +1,141 @@
+{
+  "manifestSha256": "fded49d675f139256c23083c9abf006a3ae4f585c96eef236fb26980afe63e57",
+  "host": "linux-amd64",
+  "ok": true,
+  "manifestUnchanged": true,
+  "stageExitCodes": {
+    "check": 0,
+    "scope": 0,
+    "legacy": 0,
+    "modes": 0,
+    "crosspage": 0,
+    "mcpqa": 0,
+    "courseware": 0,
+    "repair": 0
+  },
+  "installer": {
+    "payloadVolumes": 49,
+    "files": 17214,
+    "uncompressedBytes": 1601765912,
+    "platformBinariesHashChecked": 6,
+    "sameBinariesAs": "f5269e1fa3fe0d7e909cadb14c99a7a6b28184e74bf51aa4ceb88d9f4a00f501",
+    "skillFilesChecked": 7,
+    "existingFilesPreserved": 8,
+    "shortcuts": {
+      "explicitLegacy": true,
+      "autoLegacyThenMissing": true,
+      "v2ThenLegacy": true,
+      "checkedLaunchers": [
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "realCLI": false
+    },
+    "repair": {
+      "oldFilesRetained": true,
+      "oldBridgeVerified": true,
+      "reusedWithOriginal": true,
+      "reusedWithoutOriginal": true
+    },
+    "temporaryInstallRemoved": true
+  },
+  "intent": {
+    "groups": {
+      "original": {
+        "total": 86,
+        "correct": 86
+      },
+      "added": {
+        "total": 40,
+        "correct": 40
+      },
+      "adjacent": {
+        "total": 32,
+        "correct": 32
+      }
+    },
+    "positive": 84,
+    "negative": 74,
+    "priorMissesRetested": 11,
+    "hookPairs": 34,
+    "sampleSha256": "1a032749ca9867d207edbd00baddbe6699f53e017417e844cf6ac8488b89b74e"
+  },
+  "mcp": {
+    "localStdio": [
+      "Code",
+      "Legacy",
+      "Work"
+    ],
+    "toolsListedPerEntry": 17,
+    "sqlExamples": 7,
+    "citationsAccepted": 195
+  },
+  "originalPdf": {
+    "method": "PyMuPDF 直接读取原 PDF 文字，按纸书至 PDF 的页码偏移逐条定位。比较前统一 Unicode NFKC 并去除空白。",
+    "distinctPages": 195,
+    "matched": 195,
+    "byBook": [
+      {
+        "book": 1,
+        "matched": 36
+      },
+      {
+        "book": 2,
+        "matched": 36
+      },
+      {
+        "book": 3,
+        "matched": 45
+      },
+      {
+        "book": 4,
+        "matched": 39
+      },
+      {
+        "book": 5,
+        "matched": 39
+      }
+    ],
+    "recordsSha256": "1d0c93c1453a397f1f27afa7016fb0821c8bbefcb76d3efca66d0aef2cd2ace0"
+  },
+  "bromoethane": {
+    "topResult": "B5-P117",
+    "queries": 5,
+    "paperToPdf": {
+      "55": 62,
+      "56": 63,
+      "57": 64,
+      "117": 124
+    },
+    "validAccepted": 6,
+    "invalidRejected": 3
+  },
+  "courseware": {
+    "slides": 3,
+    "embeddedFiles": {
+      "glb": 2,
+      "png": 1,
+      "svg": 2,
+      "mp4": 1
+    },
+    "relativeHtmlLinks": 1,
+    "templatePreserved": true,
+    "liveSlideshow": false
+  },
+  "excluded": [
+    "在线模型自动调用",
+    "Kimi Work 桌面界面",
+    "真实 Kimi CLI 版本检测",
+    "Windows 与 macOS 运行",
+    "PowerPoint 及希沃实机放映"
+  ],
+  "stepSourceConsistency": {
+    "visualCount": 488,
+    "stepCount": 2877,
+    "crossPageVisualCount": 68,
+    "crossPageStepCount": 180,
+    "matched": true
+  }
+}

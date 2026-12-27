@@ -1,0 +1,86 @@
+{
+  "geometry": {
+    "unique_indexed_geometries": 876,
+    "triangles_in_binary": 1236912,
+    "molecules": 414,
+    "atoms": 6981,
+    "rods": 12577,
+    "guides": 156,
+    "bond_1": 5892,
+    "bond_2": 367,
+    "inner_circles": 88,
+    "bond_3": 23,
+    "solids": 24
+  },
+  "maximumGeometryError": {
+    "normal_len": 5.960464477539063e-08,
+    "accessor_min": 0.0,
+    "accessor_max": 0.0,
+    "sphere_len": 5.960464477539063e-08,
+    "rod_y": 0.0,
+    "rod_rad": 5.960464477539063e-08,
+    "sphere_uniform_scale": 0.0,
+    "rotation_len": 3.3306690738754696e-16,
+    "cyl_uniform_radius": 0.0,
+    "pairwise_centres": 7.105427357601002e-15,
+    "atom_r": 0.0,
+    "runtime_root_R": 0.0,
+    "rod_endpoint_and_radius": 3.3976540317662805e-12,
+    "line_endpoints": 2.220446049250313e-16,
+    "view_radius": 1.7763568394002505e-15,
+    "json_rounding_pm": 0.0004997571113847243,
+    "rod_parallel": 6.795308063532561e-12,
+    "rod_perp": 1.8525750378195478e-15,
+    "rod_centred": 3.397654024990017e-12,
+    "ring_closure": 5.995204332975845e-15,
+    "ring_centre": 1.7763568394002505e-15,
+    "benzene_plane": 0.0
+  },
+  "intersections": [],
+  "captures": {
+    "software": {
+      "bundles": [
+        "e5b2758478721c941aa5d7384e09d6749cfad6b7b04c839e3123a2253ddac165",
+        "1eb153f566a2d27dbec02bd2e80950d733a551956ec2735c9ce3eb02e1e42e60"
+      ],
+      "frames": 88,
+      "totals": {
+        "n": 276586,
+        "filled": 57287,
+        "sphere": 41974,
+        "rod": 15097,
+        "guides": 216,
+        "raw": 0,
+        "far": 0,
+        "picks": 26,
+        "overlapping_sphere_picks": 7,
+        "foremost_diff_from_centred": 6
+      }
+    },
+    "gpu": {
+      "bundles": [
+        "e5b2758478721c941aa5d7384e09d6749cfad6b7b04c839e3123a2253ddac165",
+        "1eb153f566a2d27dbec02bd2e80950d733a551956ec2735c9ce3eb02e1e42e60"
+      ],
+      "frames": 88,
+      "totals": {
+        "n": 276156,
+        "filled": 56812,
+        "sphere": 41774,
+        "rod": 14795,
+        "guides": 243,
+        "raw": 496,
+        "far": 0,
+        "picks": 26,
+        "overlapping_sphere_picks": 7,
+        "foremost_diff_from_centred": 6
+      }
+    }
+  },
+  "axes": "axes-9e1c24b00116/checks.json",
+  "ui_bundles": [
+    "9e1c24b001162debf27d619dfdda41c46ed240a4d1d5e6edc2f3f20bfa25c72a",
+    "1eb153f566a2d27dbec02bd2e80950d733a551956ec2735c9ce3eb02e1e42e60"
+  ],
+  "snapshot_sha256": "efe2b07d811f3dd993b94ef9dd2cd9be3654988629dd3d0341d55548942ac70b"
+}

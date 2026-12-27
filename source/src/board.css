@@ -1,0 +1,23 @@
+.boardEntry h1{font-size:1.5rem}.boardEntry input{min-width:17em;font-size:1.12em}
+.black{color:#f8fffa;background:radial-gradient(ellipse at top,#214e4a,#123835 85%);border-radius:18px;box-shadow:inset 0 0 34px #041f2336;padding:1.32rem;position:relative;min-width:0}
+.black .seg{background:#0e322f80}.black button.ghost,.black .seg button,.black .ref{color:#d8edeb;background:transparent;border-color:transparent}.black .seg .chosen,.black .primary{background:#e5fbf3;color:#0b574e}.black button.ghost:hover,.black .ref:hover{background:#135b52;color:white}
+.blackInner{text-align:center;align-items:center;justify-content:safe center;gap:1.7rem;padding:1em 0}
+.blackInner>*{flex:none}
+.bigEq{font:550 clamp(22px,min(4vw,calc(90vw / var(--chars))),84px)/1.65 "Segoe UI",Arial,"Microsoft YaHei",sans-serif;letter-spacing:.015em;max-width:100%;overflow-wrap:anywhere}
+.bigEq span{display:inline-block;max-width:100%}.bigEq i{font-style:normal;color:#bbd3cf;margin:0 .37em;font-weight:400}.bigEq b,.chalkTip b{color:#ffe49a}
+.condition{font-size:1.05rem;color:#cfdfd7}.chalkTip{font-size:1.28rem;color:#bcf6e5}
+.chalkNote{color:#c5ddd9}
+.chkTable{color:#ecfff5;text-align:left;min-width:66%;font-size:1.14rem;border-collapse:collapse}.chkTable :is(td,th){border-bottom:1px solid #e7ffff30;padding:.35em 1.15em}.chkTable th,.chkTable td:last-child{font-size:.86em;font-weight:500;color:#ade7d2}
+.bAnalysis{text-align:left;display:grid;gap:.6rem;font-size:1.16rem}.bAnalysis strong{color:#ffe49a;margin-right:.8em}.bAnalysis p{max-width:35em;color:#dbeee5;margin-top:.6em}
+.boardSide{padding:1rem 1.1rem}.eqList{padding:0 .78rem .65rem;display:flex;flex-direction:column;gap:.18rem}.eqList button{flex:none;border-color:transparent;align-items:flex-start;text-align:left;white-space:normal;flex-direction:column;gap:.35rem;margin:.15rem 0;padding:.76rem}.eqList span{font-size:.88rem;color:var(--muted);font-weight:450}.eqList button.active{background:var(--mint);color:var(--teal)}
+@media(max-width:800px){.black{padding:.8rem;min-height:480px}.black .seg button{font-size:.8rem}.chkTable{font-size:.9rem}.chkTable :is(td,th){padding:.4em}.boardEntry input{min-width:170px}.blackInner{gap:.9rem}.bigEq{font-size:clamp(18px,4.9vw,42px)}}
+
+.written .chkTable .mismatch td{color:#ffd799;background:#c9822d24}
+.written .chkTable .mismatch td:first-child{border-radius:6px 0 0 6px}
+.written .chkTable .mismatch td:last-child{border-radius:0 6px 6px 0}
+.written .condition{font-size:1.2rem;font-weight:650;color:#ffe49a}
+.writtenHint{font-size:.94rem;color:#c4e8db}
+.written.blackInner{gap:.9rem}
+.written .chkTable{max-width:100%;overflow-wrap:anywhere}
+@media(max-width:1100px){.boardEntry button{padding-inline:.58em}.boardEntry input{min-width:15em}.written .chkTable td{padding:.35em .85em}}
+@media(max-height:695px){.written.blackInner{gap:.55rem;padding:.4em 0}.written .bigEq{font-size:clamp(22px,min(3.3vw,calc(83vw / var(--chars))),53px)}.written .chkTable{font-size:1.04rem}.written .chkTable td{padding-block:.19em}.boardSplit .black{padding:.85em 1em}}

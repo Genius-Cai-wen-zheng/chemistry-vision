@@ -1,0 +1,69 @@
+/* 选择性必修 2、3 课堂插图。所有控制局限于当前图。 */
+.x45{
+ width:100%;height:100%;container-type:inline-size;min-width:0;min-height:0;overflow:auto;
+ color:var(--ink);font-variant-numeric:tabular-nums;--xgap:clamp(.55rem,1vw,1.12rem)
+}
+.x45-body{display:grid;grid-template-columns:minmax(0,1fr) clamp(287px,29%,450px);min-height:100%;gap:var(--gap)}
+.x45-main,.x45-side{display:flex;flex-direction:column;min-width:0;background:white;border:1px solid var(--edge);border-radius:16px;padding:1.15rem;gap:var(--xgap)}
+.x45-main{padding:1rem 1.38rem}
+.x45-heading{display:flex;align-items:start;flex-wrap:wrap;gap:.35rem;justify-content:space-between;color:#19344b}
+.x45-heading h2{font-size:1.32em;font-weight:680;letter-spacing:.01em;overflow-wrap:anywhere}
+.x45-heading span{color:var(--muted);padding-top:.22em;font-size:.92em}
+.x45[data-current-page] .x45-heading{align-items:center}
+.x45 .x45-source{min-height:44px;background:#eff8f6;border-color:#cbe6e1;color:var(--deep);font-size:.95em;padding:.28em .65em;white-space:normal}
+.x45 .x45-source span{font-size:1em;color:inherit;padding:0}
+.x45-figure{min-height:245px;min-width:0;position:relative;flex:1;user-select:none}
+.x45-figure>svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:visible}
+.x45-figure text{font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif}
+.x45-figure [data-choose]{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.x45-figure [data-choose]:focus-visible{outline:3px solid #18a68f;outline-offset:2px}
+.x45-stat{display:flex;padding:.26em 0;gap:.24em;flex-wrap:wrap}
+.x45-stat>div{display:flex;flex-direction:column;align-items:center;flex:1;text-align:center;color:var(--sub);font-size:.92em;padding:0 .15em}
+.x45-stat>div+div{border-left:1px solid var(--edge)}
+.x45-stat b{color:#223f58;font-size:1.49em;line-height:1.45;overflow-wrap:anywhere}
+.x45-stat>div:first-child b,.x45 label b{color:var(--deep)}
+.x45-caption{display:flex;align-items:start;gap:.55em;padding-top:.74em;border-top:1px solid var(--edge);line-height:1.65;color:var(--sub);font-size:.96em}
+.x45-caption .ico{color:var(--teal);margin-top:.14em}
+.x45-controls{display:grid;gap:var(--xgap)}
+.x45-side label,.x45-q>strong{display:flex;justify-content:space-between;align-items:center;font-weight:630;color:#294359;gap:.35em;font-size:.96em}
+.x45 button{padding:.4em .45em;min-height:max(44px,var(--tap));touch-action:manipulation}
+.x45-row{display:grid;grid-template-columns:repeat(var(--xcols),minmax(0,1fr));gap:.35em;margin-top:.4em}
+.x45-row button{white-space:normal;line-height:1.3;padding:.28em .14em;border-radius:9px;font-size:.96em}
+.x45-row button[aria-pressed=true]{background:#dff4ed;border-color:#78c6b4;color:#00665d;font-weight:680}
+.x45-range{display:flex;align-items:center;gap:.55em;margin-top:.2em}
+.x45-range button{width:var(--tap);padding:0}
+.x45 input[type=range]{flex:1;min-width:0;min-height:44px;padding:0;margin:0}
+.x45-q{padding-top:.62em;border-top:1px solid var(--edge);font-size:.98em}
+.x45-q>strong{color:var(--deep);justify-content:flex-start}
+.x45-q p{line-height:1.6;margin-top:.4em}
+.x45-note{background:#eef6f7;color:#244259;border-radius:12px;padding:.45em .8em}
+.x45-bottom{display:flex;align-items:center;gap:.48em;margin-top:auto;flex-wrap:wrap}
+.x45-bottom button{flex:1;min-width:5.2em}
+.x45-bottom button:first-child{flex:1.5}
+.x45-play{color:var(--teal)}
+.x45-pulse{animation:x45-pulse 1.5s ease-in-out infinite}
+@keyframes x45-pulse{0%,100%{opacity:.16}50%{opacity:.85}}
+@media (prefers-reduced-motion:reduce){.x45-pulse{animation:none;opacity:.6}}
+@container(max-width:1100px){
+ .x45-body{gap:12px;--xgap:.7rem}
+ .x45-main,.x45-side{padding:.85rem .95rem}
+ .x45-figure{min-height:214px}
+ .x45-heading h2{font-size:1.19em}
+ .x45-stat b{font-size:1.38em}
+}
+@container(max-width:835px){
+ .x45-body{grid-template-columns:minmax(0,1fr)}
+ .x45-figure{min-height:245px;aspect-ratio:780/320}
+ .x45-side{display:grid;grid-template-columns:1fr 1fr;align-items:start}
+ .x45-q{border:none;padding:0}
+ .x45-bottom{grid-column:1/-1}
+}
+@container(max-width:605px){
+ .x45-body{font-size:.92rem}
+ .x45-main,.x45-side{padding:.65rem}
+ .x45-figure{width:100%;overflow:auto;min-height:233px}
+ .x45-figure>svg{min-width:558px;overflow:hidden}
+ .x45-stat>div{min-width:7em}
+ .x45-side{display:flex}
+ .x45-side>*{width:100%}
+}

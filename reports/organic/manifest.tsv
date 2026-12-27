@@ -1,0 +1,201 @@
+route	key	name	primary	all_pages	equation	conditions	scope
+demos/organic/0	c66bbc20b1b8ceb33c	乙烯水合	B5-P49	B5-P49 B2-P107 B5-P70 B5-P117	CH₂=CH₂ + H₂O → CH₃CH₂OH	酸催化，适宜温度和压强	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/1	466a9812d702773748	乙醇消去	B5-P52	B5-P52 B5-P63 B5-P70 B5-P117	CH₃CH₂OH → CH₂=CH₂↑ + H₂O	浓硫酸，迅速加热至约 170 ℃	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/2	d8e599eb073c332e75	乙醇氧化	B2-P110	B2-P110 B5-P48 B5-P64 B5-P117 B5-P70 B5-P130	2CH₃CH₂OH + O₂ → 2CH₃CHO + 2H₂O	铜或银催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/3	9863505b5900706bc4	乙醛还原	B5-P53	B5-P53 B5-P78 B5-P86 B5-P117	CH₃CHO + H₂ → CH₃CH₂OH	催化剂，适宜条件下加氢	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/4	34127948768f4fb2c3	乙醛氧化	B5-P53	B5-P53 B5-P117	2CH₃CHO + O₂ → 2CH₃COOH	催化剂，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/5	7546f2fe7c803683de	乙酸酯化	B5-P64	B5-P64 B2-P113 B5-P70 B5-P92 B5-P13	CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O	浓硫酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/6	fa33fb1c1635a8a2a0	酯的水解	B5-P92	B5-P92 B5-P64 B5-P70	CH₃COOCH₂CH₃ + H₂O ⇌ CH₃COOH + CH₃CH₂OH	稀酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/7	7d42bac4974b24efdd	烯烃加氢	B5-P30	B5-P30 B2-P99	CH₂=CH₂ + H₂ → CH₃CH₃	镍等催化剂，适宜温度	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/8	a995fb8bfd422b65c0	氯化氢加成	B5-P48	B5-P48 B5-P117	CH₂=CH₂ + HCl → CH₃CH₂Cl	催化剂，适宜条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/9	3843ce24eb3b97cca3	甲烷取代	B2-P87	B2-P87 B5-P26 B5-P48 B5-P13	CH₄ + Cl₂ → CH₃Cl + HCl	光照，列出第一次取代	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/10	95d78c5d2078298bb2	甲烷燃烧	B2-P94	B2-P94 B5-P27 B2-P58	CH₄ + 2O₂ → CO₂ + 2H₂O	氧气充足，点燃	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/11	72f19b48d38e80458b	乙醇燃烧	B2-P110	B2-P110 B5-P64	CH₃CH₂OH + 3O₂ → 2CO₂ + 3H₂O	氧气充足，点燃	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/12	b5079171ce75a0e5f0	一氯甲烷继续氯代	B2-P87	B2-P87 B5-P27	CH₃Cl + Cl₂ → CH₂Cl₂ + HCl	光照，列出第二次取代	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/13	30135604436ea842e7	二氯甲烷继续氯代	B2-P87	B2-P87 B5-P27	CH₂Cl₂ + Cl₂ → CHCl₃ + HCl	光照，列出第三次取代	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/14	f6592ce401d1df9a32	三氯甲烷继续氯代	B2-P87	B2-P87 B5-P27	CHCl₃ + Cl₂ → CCl₄ + HCl	光照，列出第四次取代	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/15	76c580aa812b17044d	乙烷的一氯取代	B5-P26	B5-P26 B5-P27	CH₃CH₃ + Cl₂ → CH₃CH₂Cl + HCl	光照，列出一氯取代	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/16	e7f8aae503833093e7	十六烷裂化	B2-P96	B2-P96 B2-P97	CH₃(CH₂)₁₄CH₃ → CH₃(CH₂)₆CH₃ + CH₂=CH(CH₂)₅CH₃	催化剂，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/17	854f1a0814c2cca51e	辛烷完全燃烧	B2-P96	B2-P96 B5-P27	2CH₃(CH₂)₆CH₃ + 25O₂ → 16CO₂ + 18H₂O	氧气充足，点燃	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/18	2aeb86e1ff1a0c9d17	丙烷完全燃烧	B2-P107	B2-P107 B5-P27	CH₃CH₂CH₃ + 5O₂ → 3CO₂ + 4H₂O	氧气充足，点燃	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/19	11cef310bc4876ca31	丁烷完全燃烧	B2-P107	B2-P107 B5-P27	2CH₃CH₂CH₂CH₃ + 13O₂ → 8CO₂ + 10H₂O	氧气充足，点燃	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/20	0e88f253e5ea316e99	乙烯完全燃烧	B2-P98	B2-P98	CH₂=CH₂ + 3O₂ → 2CO₂ + 2H₂O	氧气充足，点燃	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/21	46b9d2c19db59a498e	乙烯与溴加成	B2-P98	B2-P98 B5-P29 B5-P48 B5-P13	CH₂=CH₂ + Br₂ → BrCH₂CH₂Br	溴的四氯化碳溶液，常温	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/22	d70282f7067595b35c	乙烯与氯气加成	B2-P107	B2-P107 B5-P44 B5-P30	CH₂=CH₂ + Cl₂ → ClCH₂CH₂Cl	适宜的加成条件，避开强光	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/23	5b7f732bf6e12caced	乙烯与溴化氢加成	B5-P49	B5-P49 B5-P117	CH₂=CH₂ + HBr → CH₃CH₂Br	按教材示例，催化条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/24	94cc160cf43b7288f1	丙烯加氢	B5-P30	B5-P30	CH₃CH=CH₂ + H₂ → CH₃CH₂CH₃	镍、铂或钯等催化剂	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/25	fd0a60ed2f10aed786	丙烯与溴加成	B5-P30	B5-P30	CH₃CH=CH₂ + Br₂ → CH₃CHBrCH₂Br	溴的四氯化碳溶液，常温	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/26	e2695663a3a8859235	丙烯与氯气加成	B5-P37	B5-P37 B5-P125 B5-P51	CH₃CH=CH₂ + Cl₂ → CH₃CHClCH₂Cl	四氯化碳作溶剂，常温避光	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/27	ecfbfdb9bf5f0d59c7	丙烯的烯丙位氯代	B5-P51	B5-P51 B5-P125	CH₃CH=CH₂ + Cl₂ → CH₂=CHCH₂Cl + HCl	约 500 ℃，主要发生烯丙位取代	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/28	c98aae81f6c3ae6ed7	丙烯与氯化氢加成	B5-P50	B5-P50	CH₃CH=CH₂ + HCl → CH₃CHClCH₃	通常的离子型加成条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/29	f2eee7a4f2513b4b86	反-2-丁烯与溴加成	B5-P44	B5-P44 B5-P45 B5-P30	反-CH₃CH=CHCH₃ + Br₂ → CH₃CHBrCHBrCH₃	溴的四氯化碳溶液，常温	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/30	6b3e345921f9e571a5	乙炔与溴第一次加成	B5-P29	B5-P29 B5-P30	HC≡CH + Br₂ → CHBr=CHBr	溴的四氯化碳溶液，列出第一步	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/31	81120afe7e3ee50d46	二溴乙烯继续加成	B5-P30	B5-P30	CHBr=CHBr + Br₂ → CHBr₂CHBr₂	继续与溴反应，列出第二步	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/32	b056b75bdeb072299f	乙炔与氯化氢加成	B5-P30	B5-P30	HC≡CH + HCl → CH₂=CHCl	催化剂，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/33	205aaa02b3e1e50dd4	乙炔与氢氰酸加成	B5-P49	B5-P49	HC≡CH + HC≡N → CH₂=CHCN	工业催化条件，仅作原理分析	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/34	a44c3f65e0afc7129d	乙炔充分加氢	B5-P30	B5-P30	HC≡CH + 2H₂ → CH₃CH₃	镍等催化剂，氢气充足	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/35	ba0397de2e4dfedbb9	丙炔与溴一次加成	B5-P37	B5-P37 B5-P30	CH₃C≡CH + Br₂ → CH₃CBr=CHBr	列出三键与一分子溴加成的步骤	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/36	2b339e7d76b4bfac5f	丁二烯的 1,2-加成	B5-P31	B5-P31	CH₂=CHCH=CH₂ + Br₂ → CH₂=CHCHBrCH₂Br	共轭二烯与溴加成，列一种方向	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/37	cb9552c416cc8cb934	丁二烯的 1,4-加成	B5-P31	B5-P31	CH₂=CHCH=CH₂ + Br₂ → BrCH₂CH=CHCH₂Br	共轭二烯与溴加成，列另一种方向	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/38	0ac508a923c45d0988	乙烯的氧化断裂	B5-P57	B5-P57 B5-P32 B2-P98	5CH₂=CH₂ + 12MnO₄⁻ + 36H⁺ → 10CO₂↑ + 12Mn²⁺ + 28H₂O	足量酸性高锰酸钾溶液，充分氧化	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/39	b374be3b2a5ad56d6f	2-丁烯的氧化断裂	B5-P38	B5-P38 B5-P32 B5-P44	5反-CH₃CH=CHCH₃ + 8MnO₄⁻ + 24H⁺ → 10CH₃COOH + 8Mn²⁺ + 12H₂O	足量酸性高锰酸钾溶液，充分氧化	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/40	9f09677440e24f8261	乙烯的选择性氧化	B5-P57	B5-P57 B5-P124	2CH₂=CH₂ + O₂ → 2C₂H₄O（环氧乙烷）	银催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/41	3b3772424b814e7b36	乙炔与乙酸加成	B5-P58	B5-P58	HC≡CH + CH₃COOH → CH₃COOCH=CH₂	催化条件，以教材练习的目标产物为准	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/42	420bc5354e56855a33	苯与液溴取代	B2-P101	B2-P101 B5-P45 B5-P46	C₆H₆ + Br₂ → C₆H₅Br + HBr↑	液溴，铁粉参与生成催化剂 FeBr₃	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/43	91a05ba96bdcc14814	苯的一硝化	B5-P34	B5-P34 B5-P35 B5-P48	C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O	浓硝酸，浓硫酸催化，50～60 ℃	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/44	f8fecefdd9078047c2	苯的磺化	B5-P35	B5-P35	C₆H₆ + H₂SO₄ ⇌ C₆H₅SO₃H + H₂O	浓硫酸，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/45	144d40fd402d651333	苯催化加氢	B5-P36	B5-P36	C₆H₆ + 3H₂ → 环-C₆H₁₂	催化剂，加热，适宜压强	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/46	bbc3fdd16efab4a452	甲苯的苯环加氢	B5-P36	B5-P36	C₆H₅CH₃ + 3H₂ → C₆H₁₁CH₃	催化剂，加热，适宜压强	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/47	1dae124d8034696099	苯乙烯的侧链加氢	B5-P38	B5-P38 B5-P30	C₆H₅CH=CH₂ + H₂ → C₆H₅CH₂CH₃	镍催化，先使侧链双键加氢	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/48	0cace6c490544ec8fa	甲苯的邻位硝化	B5-P51	B5-P51 B5-P35	C₆H₅CH₃ + HNO₃ → 邻-CH₃C₆H₄NO₂ + H₂O	浓硝酸与浓硫酸，约 30 ℃，列邻位产物	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/49	eb900c735b2d2eb06c	甲苯的对位硝化	B5-P35	B5-P35 B5-P51	C₆H₅CH₃ + HNO₃ → 对-CH₃C₆H₄NO₂ + H₂O	浓硝酸与浓硫酸，约 30 ℃，列对位产物	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/50	72a2e00a3c6b84c9d1	甲苯的侧链强氧化	B5-P34	B5-P34 B5-P120	5C₆H₅CH₃ + 6MnO₄⁻ + 18H⁺ → 5C₆H₅COOH + 6Mn²⁺ + 14H₂O	酸性高锰酸钾溶液，适当加热	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/51	0be7c62002ada743f7	乙苯的侧链强氧化	B5-P34	B5-P34 B5-P71	5C₆H₅CH₂CH₃ + 12MnO₄⁻ + 36H⁺ → 5C₆H₅COOH + 5CO₂↑ + 12Mn²⁺ + 28H₂O	足量酸性高锰酸钾溶液，充分氧化	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/52	4bf2a6cc32a63ce6b8	1-溴丙烷的水解	B5-P55	B5-P55 B5-P56	CH₃CH₂CH₂Br + NaOH → CH₃CH₂CH₂OH + NaBr	氢氧化钠水溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/53	9538506c931aef0148	1-溴丙烷的消去	B5-P56	B5-P56 B5-P55	CH₃CH₂CH₂Br + NaOH → CH₃CH=CH₂↑ + NaBr + H₂O	氢氧化钠的乙醇溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/54	fedf8c665d3669a93d	2-溴丙烷的消去	B5-P58	B5-P58 B5-P56	CH₃CHBrCH₃ + KOH → CH₃CH=CH₂↑ + KBr + H₂O	氢氧化钾的乙醇溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/55	a0b41f9e46ff01ae31	溴乙烷的水解	B5-P117	B5-P117 B5-P55 B5-P57	CH₃CH₂Br + NaOH → CH₃CH₂OH + NaBr	氢氧化钠水溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/56	48a8299f9b2cb5cec1	溴乙烷的消去	B5-P117	B5-P117 B5-P52 B5-P56	CH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O	氢氧化钾的乙醇溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/57	b8200c9684171c4ea8	氯乙烷的水解	B5-P70	B5-P70 B5-P117 B5-P55	CH₃CH₂Cl + NaOH → CH₃CH₂OH + NaCl	氢氧化钠水溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/58	129c11a8c37c01c057	1,2-二氯乙烷的水解	B5-P58	B5-P58 B5-P55	ClCH₂CH₂Cl + 2NaOH → HOCH₂CH₂OH + 2NaCl	足量氢氧化钠水溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/59	7887ac193e1edf37e8	氯乙烷与氨反应	B5-P50	B5-P50 B5-P56	CH₃CH₂Cl + 2NH₃ → CH₃CH₂NH₂ + NH₄Cl	氨过量，适宜条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/60	8655b8e074d3a93b02	溴乙烷转化为丙腈	B5-P50	B5-P50 B5-P115 B5-P124	CH₃CH₂Br + NaCN → CH₃CH₂CN + NaBr	按教材列取代反应，仅作结构分析	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/61	e98ca000d97a6332fe	1-溴丙烷转化为醚	B5-P56	B5-P56	CH₃CH₂CH₂Br + CH₃CH₂ONa → CH₃CH₂CH₂OCH₂CH₃ + NaBr	乙醇钠参与，取代反应条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/62	6615f85a8b5852a74a	乙醇与溴化氢取代	B5-P51	B5-P51 B5-P63	CH₃CH₂OH + HBr → CH₃CH₂Br + H₂O	氢溴酸，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/63	8765994c9286c3d37a	乙醇与氯化氢取代	B5-P70	B5-P70 B5-P63	CH₃CH₂OH + HCl → CH₃CH₂Cl + H₂O	浓盐酸，氯化锌催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/64	278a052972832e40f9	1-丙醇与溴化氢取代	B5-P63	B5-P63 B5-P57	CH₃CH₂CH₂OH + HBr → CH₃CH₂CH₂Br + H₂O	氢溴酸，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/65	1a1d99fc51480b3946	乙醇分子间脱水	B5-P63	B5-P63 B5-P124	2CH₃CH₂OH → CH₃CH₂OCH₂CH₃ + H₂O	浓硫酸催化，约 140 ℃	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/66	aec2c5084c463bb1ba	1-丙醇消去	B5-P63	B5-P63	CH₃CH₂CH₂OH → CH₃CH=CH₂↑ + H₂O	浓硫酸，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/67	c364a8a95ff543d8a5	2-丙醇消去	B5-P58	B5-P58 B5-P63	CH₃CH(OH)CH₃ → CH₃CH=CH₂↑ + H₂O	浓硫酸，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/68	8cf52e7cdba45c2b2f	叔丁醇消去	B5-P70	B5-P70 B5-P63	(CH₃)₃COH → CH₂=C(CH₃)₂↑ + H₂O	酸催化，适当加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/69	75fdd6f5f8595005b6	乙醇与钠	B2-P110	B2-P110 B5-P63 B5-P13	2CH₃CH₂OH + 2Na → 2CH₃CH₂ONa + H₂↑	无水乙醇与金属钠接触	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/70	d4b1b9978a46d69dc1	1-丙醇催化氧化	B5-P64	B5-P64	2CH₃CH₂CH₂OH + O₂ → 2CH₃CH₂CHO + 2H₂O	铜催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/71	17525e587b6de2b557	2-丙醇催化氧化	B5-P64	B5-P64 B5-P159 B5-P160	2CH₃CH(OH)CH₃ + O₂ → 2CH₃COCH₃ + 2H₂O	铜催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/72	57d5e149f55e562c50	乙醇与重铬酸根反应	B2-P111	B2-P111 B2-P129 B2-P110	3CH₃CH₂OH + Cr₂O₇²⁻ + 8H⁺ → 3CH₃CHO + 2Cr³⁺ + 7H₂O	酸性条件，按教材的传统检测原理列式	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/73	d8be5b17af54786be1	苯酚的微弱电离	B5-P67	B5-P67	C₆H₅OH ⇌ C₆H₅O⁻ + H⁺	水溶液，建立电离平衡	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/74	413d86e2227e6e437f	苯酚与氢氧化钠	B5-P67	B5-P67 B5-P71	C₆H₅OH + NaOH → C₆H₅ONa + H₂O	氢氧化钠水溶液	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/75	fbebf714c7ad5bae27	苯酚钠通入二氧化碳	B5-P67	B5-P67	C₆H₅ONa + CO₂ + H₂O → C₆H₅OH + NaHCO₃	向苯酚钠水溶液通入二氧化碳	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/76	a916ac2c246bdd272b	苯酚与浓溴水	B5-P68	B5-P68 B5-P67	C₆H₅OH + 3Br₂ → C₆H₂Br₃OH↓ + 3HBr	浓溴水，溴足量	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/77	d39e4747622c840008	乙醛的银镜反应	B5-P77	B5-P77	CH₃CHO + 2[Ag(NH₃)₂]OH → CH₃COONH₄ + 2Ag↓ + 3NH₃ + H₂O	银氨溶液，温水浴加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/78	efed487c54fb1e17dc	乙醛与新制氢氧化铜	B5-P78	B5-P78 B5-P86	CH₃CHO + 2Cu(OH)₂ + NaOH → CH₃COONa + Cu₂O↓ + 3H₂O	新制氢氧化铜，碱性条件下加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/79	4f7e7bee8efda3dade	乙醛与氢氰酸加成	B5-P76	B5-P76 B5-P86	CH₃CHO + HC≡N → CH₃CH(OH)CN	催化条件，仅作结构分析	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/80	c46fe216f45e644929	丙酮与氢氰酸加成	B5-P76	B5-P76 B5-P159 B5-P160	CH₃COCH₃ + HC≡N → (CH₃)₂C(OH)CN	催化条件，仅作结构分析	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/81	19d7037941e51b750d	丙醛催化加氢	B5-P78	B5-P78 B5-P64	CH₃CH₂CHO + H₂ → CH₃CH₂CH₂OH	镍或铂等催化剂，适宜条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/82	8f30412cebacf9d775	丙酮催化加氢	B5-P78	B5-P78 B5-P64	CH₃COCH₃ + H₂ → CH₃CH(OH)CH₃	镍或铂等催化剂，适宜条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/83	7cb248616361a33370	2-丁酮催化加氢	B5-P86	B5-P86 B5-P78	CH₃COCH₂CH₃ + H₂ → CH₃CH(OH)CH₂CH₃	非手性催化剂，如镍，适宜条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/84	1c0059797d2525131d	乙醛的羟醛加成	B5-P116	B5-P116	2CH₃CHO → CH₃CH(OH)CH₂CHO	稀碱催化，列出加成阶段	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/85	0f48fe19f465a95e89	羟醛缩合中的脱水	B5-P116	B5-P116	CH₃CH(OH)CH₂CHO → CH₃CH=CHCHO + H₂O	碱催化，适当加热，列出脱水阶段	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/86	f520f1fc1ac86bb5c2	甲醇催化氧化制甲醛	B5-P64	B5-P64	2CH₃OH + O₂ → 2HCHO + 2H₂O	催化剂，适当加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/87	f161a214e62467eacb	葡萄糖形成 α 环式	B5-P81	B5-P81	C₆H₁₂O₆（葡萄糖） ⇌ C₆H₁₂O₆（α 环式）	水溶液，环链平衡	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/88	86ee2027344146333a	葡萄糖形成 β 环式	B5-P81	B5-P81	C₆H₁₂O₆（葡萄糖） ⇌ C₆H₁₂O₆（β 环式）	水溶液，环链平衡	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/89	8062490199b22c1fa4	葡萄糖的银镜反应	B5-P79	B5-P79 B5-P81 B5-P77	C₆H₁₂O₆（葡萄糖） + 2[Ag(NH₃)₂]OH → CH₂OH(CHOH)₄COONH₄ + 2Ag↓ + 3NH₃ + H₂O	银氨溶液，温水浴加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/90	ea3a46da72434bd12e	葡萄糖与新制氢氧化铜	B5-P79	B5-P79 B2-P115 B5-P78	C₆H₁₂O₆（葡萄糖） + 2Cu(OH)₂ + NaOH → CH₂OH(CHOH)₄COONa + Cu₂O↓ + 3H₂O	新制氢氧化铜，碱性条件下加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/91	b703fe54214fb654c4	麦芽糖水解	B5-P82	B5-P82 B5-P86	C₁₂H₂₂O₁₁（麦芽糖） + H₂O → 2C₆H₁₂O₆（葡萄糖）	稀酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/92	790a39c2d7c143c06c	蔗糖水解	B5-P82	B5-P82 B5-P79	C₁₂H₂₂O₁₁（蔗糖） + H₂O → C₆H₁₂O₆（葡萄糖） + C₆H₁₂O₆（果糖）	稀酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/93	b382074e942c037258	淀粉完全水解	B5-P82	B5-P82 B2-P115 B2-P123	(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆（葡萄糖）	稀酸催化并加热，或适宜的酶催化	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/94	c3a635d30a245cbed9	纤维素完全水解	B5-P82	B5-P82 B5-P83 B5-P81	(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆（葡萄糖）	酸催化，充分加热等适宜条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/95	ce89a416947425383f	葡萄糖酒精发酵	B5-P82	B5-P82 B2-P123	C₆H₁₂O₆（葡萄糖） → 2CH₃CH₂OH + 2CO₂↑	酵母中的酶，缺氧及适宜温度	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/96	055e63a3120b5147a3	葡萄糖在体内氧化	B2-P115	B2-P115 B5-P83	C₆H₁₂O₆（葡萄糖） + 6O₂ → 6CO₂ + 6H₂O	有氧呼吸，多种酶参与	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/97	6cf7cc2785651b53a6	乙醇氧化酿醋	B2-P123	B2-P123 B2-P110 B5-P53	CH₃CH₂OH + O₂ → CH₃COOH + H₂O	供氧，醋酸菌的酶参与	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/98	577c6a7c3796f1e0ac	乙酸的电离	B2-P112	B2-P112 B2-P113	CH₃COOH ⇌ CH₃COO⁻ + H⁺	乙酸水溶液，建立电离平衡	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/99	60d447b71770563323	乙酸与氢氧化钠	B2-P112	B2-P112 B2-P113 B5-P13	CH₃COOH + NaOH → CH₃COONa + H₂O	水溶液	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/100	12773a13ff407bc836	乙酸与碳酸钠	B2-P112	B2-P112 B2-P113	2CH₃COOH + Na₂CO₃ → 2CH₃COONa + CO₂↑ + H₂O	水溶液，乙酸足量	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/101	e821b95e5101bcf19e	乙酸与碳酸氢钠	B5-P90	B5-P90 B2-P113	CH₃COOH + NaHCO₃ → CH₃COONa + CO₂↑ + H₂O	水溶液	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/102	eefd573d1b47089315	乙酸与碳酸钙	B2-P112	B2-P112 B2-P113	2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + CO₂↑ + H₂O	乙酸水溶液，乙酸足量	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/103	490b11c78eb354692b	乙酸与锌	B2-P112	B2-P112 B2-P113	2CH₃COOH + Zn → (CH₃COO)₂Zn + H₂↑	乙酸水溶液与锌接触	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/104	35683edf8d16531a32	丙酸的 α-氯代	B5-P91	B5-P91 B5-P102	CH₃CH₂COOH + Cl₂ → CH₃CHClCOOH + HCl	催化剂，加热，列出一氯取代	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/105	b0aa7b0b4ddb9321d6	丙酸与甲醇酯化	B5-P102	B5-P102 B5-P90	CH₃CH₂COOH + CH₃OH ⇌ CH₃CH₂COOCH₃ + H₂O	浓硫酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/106	2825bf22e6fc483b14	乙酸与甲醇酯化	B5-P90	B5-P90 B5-P102	CH₃COOH + CH₃OH ⇌ CH₃COOCH₃ + H₂O	浓硫酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/107	315c6716d403e6eee7	乙酸乙酯的碱性水解	B5-P92	B5-P92 B5-P94	CH₃COOCH₂CH₃ + NaOH → CH₃COONa + CH₃CH₂OH	足量氢氧化钠溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/108	cc455b2cc6ee7dbd56	甲酸乙酯的酸性水解	B5-P92	B5-P92	HCOOCH₂CH₃ + H₂O ⇌ HCOOH + CH₃CH₂OH	稀酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/109	dcac6ad0aa9ee5f7ab	苯甲酸甲酯的酸性水解	B5-P92	B5-P92	C₆H₅COOCH₃ + H₂O ⇌ C₆H₅COOH + CH₃OH	稀酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/110	46f4faefd42bf69616	阿司匹林的水解	B2-P130	B2-P130 B5-P132 B5-P92	邻-CH₃COOC₆H₄COOH + H₂O ⇌ 邻-HOC₆H₄COOH + CH₃COOH	水中缓慢水解，酸催化、加热可加快	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/111	bedd475c19bd989b63	苯酚与乙酸酐反应	B5-P112	B5-P112 B5-P97	C₆H₅OH + (CH₃CO)₂O → CH₃COOC₆H₅ + CH₃COOH	乙酸酐参与的酰化条件	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/112	7892bb56264f67d846	乙酸乙酯与甲醇换酯	B5-P107	B5-P107	CH₃COOCH₂CH₃ + CH₃OH ⇌ CH₃COOCH₃ + CH₃CH₂OH	催化剂，适宜温度	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/113	28a77b88ae86bce5ec	三硬脂酸甘油酯皂化	B5-P93	B5-P93 B5-P103	(C₁₇H₃₅COO)₃C₃H₅ + 3NaOH → CH₂OHCHOHCH₂OH + 3C₁₇H₃₅COONa	氢氧化钠溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/114	2a0e54650023721cf3	三油酸甘油酯的氢化	B5-P94	B5-P94 B5-P30	(C₁₇H₃₃COO)₃C₃H₅ + 3H₂ → (C₁₇H₃₅COO)₃C₃H₅	催化剂，加热，充分加氢	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/115	ea7f104acc1ab787d0	油酸加氢生成硬脂酸	B5-P94	B5-P94 B5-P93 B5-P30	顺-CH₃(CH₂)₇CH=CH(CH₂)₇COOH + H₂ → CH₃(CH₂)₁₆COOH	催化剂，加热，对碳碳双键加氢	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/116	96041b9ff41ef8dbfa	乙酸与氨制乙酰胺	B5-P90	B5-P90 B5-P97	CH₃COOH + NH₃ → CH₃CONH₂ + H₂O	先成铵盐，再加热脱水	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/117	3c248960fe23d976c0	丙酸与氨制丙酰胺	B5-P102	B5-P102 B5-P90	CH₃CH₂COOH + NH₃ → CH₃CH₂CONH₂ + H₂O	形成铵盐后加热脱水	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/118	3d898442c51c898b55	乙酰胺的酸性水解	B5-P97	B5-P97	CH₃CONH₂ + H₂O + HCl → CH₃COOH + NH₄Cl	盐酸，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/119	0bf592b4535df8f87d	乙酰胺的碱性水解	B5-P97	B5-P97	CH₃CONH₂ + NaOH → CH₃COONa + NH₃↑	氢氧化钠溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/120	e2533b47ca2d079d5a	苯胺与盐酸成盐	B5-P97	B5-P97	C₆H₅NH₂ + HCl → [C₆H₅NH₃]Cl	盐酸，水溶液	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/121	08f586a346ea1f06c7	甘氨酸在酸性溶液中	B5-P98	B5-P98	⁺H₃NCH₂COO⁻ + H⁺ ⇌ ⁺H₃NCH₂COOH	加入酸，平衡向阳离子方向移动	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/122	15ad726a6903a6dd4f	甘氨酸在碱性溶液中	B5-P98	B5-P98	⁺H₃NCH₂COO⁻ + OH⁻ → H₂NCH₂COO⁻ + H₂O	加入强碱，形成阴离子	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/123	70deae32500d9c432a	甘氨酰丙氨酸的形成	B5-P99	B5-P99	H₂NCH₂COOH + CH₃CH(NH₂)COOH → H₂NCH₂CONHCH(CH₃)COOH + H₂O	按指定次序成肽，列脱水缩合总式	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/124	7bd7885bc44ae391a2	丙氨酰甘氨酸的形成	B5-P99	B5-P99	CH₃CH(NH₂)COOH + H₂NCH₂COOH → H₂NCH(CH₃)CONHCH₂COOH + H₂O	按指定次序成肽，列脱水缩合总式	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/125	9762fb7b4f7602318b	丙氨酸缩合成二肽	B5-P24	B5-P24 B5-P99	2CH₃CH(NH₂)COOH → H₂NCH(CH₃)CONHCH(CH₃)COOH + H₂O	指定两分子丙氨酸成肽，列缩合总式	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/126	56f3bceb34f5d09362	丙腈水解制丙酸	B5-P115	B5-P115 B5-P154 B5-P124	CH₃CH₂CN + 2H₂O + HCl → CH₃CH₂COOH + NH₄Cl	盐酸，加热，充分水解	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/127	f3b0369cb1a79c8e09	乙酸钠脱羧制甲烷	B5-P116	B5-P116	CH₃COONa + NaOH → CH₄↑ + Na₂CO₃	无水乙酸钠与碱石灰共热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/128	77a336e2c4ebe5983f	乙酸的 α-氯代	B5-P117	B5-P117 B5-P91	CH₃COOH + Cl₂ → ClCH₂COOH + HCl	催化剂，加热，取一氯代产物	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/129	2f0b80319b60fe46ad	氯乙酸与正丁醇酯化	B5-P117	B5-P117 B5-P90	ClCH₂COOH + CH₃CH₂CH₂CH₂OH ⇌ ClCH₂COOC₄H₉ + H₂O	酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/130	1cafa4332c35d2bdb3	氯乙酸丁酯引入氰基	B5-P117	B5-P117 B5-P115	ClCH₂COOC₄H₉ + NaCN → NCCH₂COOC₄H₉ + NaCl	按教材路线分析官能团转化	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/131	bfc890ad551f3d9689	氰乙酸丁酯与甲醛加成	B5-P117	B5-P117	NCCH₂COOC₄H₉ + HCHO → HOCH₂CH(CN)COOC₄H₉	按教材路线，列出生成羟基化合物的一步	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/132	a289495a2c664ecd22	医用胶单体的脱水形成	B5-P117	B5-P117 B5-P106	HOCH₂CH(CN)COOC₄H₉ → CH₂=C(CN)COOC₄H₉ + H₂O	按教材合成图，列脱水阶段	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/133	a760dd24abc9f1ab6a	甲苯的侧链一氯代	B5-P120	B5-P120 B5-P112 B5-P157	C₆H₅CH₃ + Cl₂ → C₆H₅CH₂Cl + HCl	光照，列侧链一氯代	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/134	32acf59ef91774bef0	苄氯水解制苯甲醇	B5-P120	B5-P120 B5-P55 B5-P157	C₆H₅CH₂Cl + NaOH → C₆H₅CH₂OH + NaCl	氢氧化钠水溶液，适当加热	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/135	59256fa14226084e88	苄氯继续发生侧链取代	B5-P120	B5-P120 B5-P26	C₆H₅CH₂Cl + Cl₂ → C₆H₅CHCl₂ + HCl	光照，列侧链第二次取代	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/136	592c555c6870fdc258	二氯甲基苯水解制苯甲醛	B5-P120	B5-P120	C₆H₅CHCl₂ + 2NaOH → C₆H₅CHO + 2NaCl + H₂O	氢氧化钠水溶液，适当加热	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/137	97f09cbba8d81b61a0	苯甲醛加氢制苯甲醇	B5-P120	B5-P120 B5-P78	C₆H₅CHO + H₂ → C₆H₅CH₂OH	催化剂，选择性还原醛基	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/138	440ca0c239f365a594	苯甲醛氧化制苯甲酸	B5-P120	B5-P120 B5-P53	2C₆H₅CHO + O₂ → 2C₆H₅COOH	用氧气作氧化剂，适宜催化条件	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/139	2746ac414adfbac047	甲苯的空气氧化	B5-P121	B5-P121	2C₆H₅CH₃ + 3O₂ → 2C₆H₅COOH + 2H₂O	空气中的氧气，工业催化条件	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/140	dba909ec6b4de35150	苯甲酸与苯甲醇酯化	B5-P119	B5-P119 B5-P120 B5-P121	C₆H₅COOH + C₆H₅CH₂OH ⇌ C₆H₅COOCH₂C₆H₅ + H₂O	浓硫酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/141	c6590a484f5622f64a	苯甲酸制苯甲酸钠	B5-P121	B5-P121	C₆H₅COOH + NaHCO₃ → C₆H₅COONa + H₂O + CO₂↑	苯甲酸与碳酸氢钠水溶液反应	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/142	76d52542277608c6f9	苯甲酸苄酯的工业合成	B5-P121	B5-P121	C₆H₅CH₂Cl + C₆H₅COONa → C₆H₅COOCH₂C₆H₅ + NaCl	催化剂，适宜条件	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/143	e6e7fa01512694a238	乙烯制 2-氯乙醇	B5-P124	B5-P124	CH₂=CH₂ + Cl₂ + H₂O → ClCH₂CH₂OH + HCl	氯气和水参与，列氯醇法第一步	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/144	9c1be2a94325eeed21	2-氯乙醇闭环	B5-P124	B5-P124	2ClCH₂CH₂OH + Ca(OH)₂ → 2C₂H₄O（环氧乙烷） + CaCl₂ + 2H₂O	氢氧化钙，列氯醇法第二步	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/145	e38a08fbfb592e29ea	3-氯丙烯与氯气加成	B5-P125	B5-P125	CH₂=CHCH₂Cl + Cl₂ → ClCH₂CHClCH₂Cl	四氯化碳作溶剂，按加成条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/146	30072f532c62cb14eb	三氯丙烷水解制甘油	B5-P125	B5-P125 B5-P55	ClCH₂CHClCH₂Cl + 3NaOH → CH₂OHCHOHCH₂OH + 3NaCl	足量氢氧化钠水溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/147	712c5394a259f3dd8c	水杨醛与乙醛的羟醛加成	B5-P124	B5-P124 B5-P116	邻-HOC₆H₄CHO + CH₃CHO → 邻-HOC₆H₄CH(OH)CH₂CHO	按合成图，稀碱催化的羟醛加成	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/148	6c89570aebe4810d85	邻羟基肉桂醛的形成	B5-P124	B5-P124 B5-P116	邻-HOC₆H₄CH(OH)CH₂CHO → 顺-邻-HOC₆H₄CH=CHCHO + H₂O	羟醛加成后脱水，适当加热	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/149	aad822829c5216af62	邻羟基肉桂醛选择性氧化	B5-P124	B5-P124 B5-P53	2顺-邻-HOC₆H₄CH=CHCHO + O₂ → 2顺-邻-HOC₆H₄CH=CHCOOH	按合成图保留双键，以氧气配平目标净变化	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/150	9821a38450a666c2fc	香豆素闭环	B5-P124	B5-P124	顺-邻-HOC₆H₄CH=CHCOOH → C₉H₆O₂（香豆素） + H₂O	顺式邻羟基肉桂酸，适宜的内酯化条件	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/151	34417c1a6f5bd2555c	环氧乙烷水合开环	B5-P154	B5-P154 B5-P153	C₂H₄O（环氧乙烷） + H₂O → HOCH₂CH₂OH	水参与开环，适宜反应条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/152	4a8a30fac4887f04b3	乙二醇与环氧乙烷开环加成	B5-P154	B5-P154 B5-P153	HOCH₂CH₂OH + C₂H₄O（环氧乙烷） → HO(CH₂CH₂O)₂H	醇与环氧乙烷开环反应，控制加成程度	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/153	bd618b822659905dd5	二缩三乙二醇的合成	B5-P154	B5-P154 B5-P153	HO(CH₂CH₂O)₂H + C₂H₄O（环氧乙烷） → HO(CH₂CH₂O)₃H	再与环氧乙烷反应，控制加成程度	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/154	969a8c8d36060f7f42	丙烯选择性氧化制丙烯醛	B5-P154	B5-P154	CH₃CH=CH₂ + O₂ → CH₂=CHCHO + H₂O	钼、铋等组成的复合催化剂	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/155	55dc868636f8e9552d	丙烯醛氧化制丙烯酸	B5-P154	B5-P154 B5-P153 B5-P53	2CH₂=CHCHO + O₂ → 2CH₂=CHCOOH	选择性催化氧化，保留碳碳双键	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/156	804b99b91de5489051	丙烯氢甲酰化制正丁醛	B5-P154	B5-P154	CH₃CH=CH₂ + CO + H₂ → CH₃CH₂CH₂CHO	钴或铑催化剂，列直链产物	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/157	9b4ba353f7643a96cc	丙烯氢甲酰化制异丁醛	B5-P154	B5-P154	CH₃CH=CH₂ + CO + H₂ → (CH₃)₂CHCHO	钴或铑催化剂，列支链产物	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/158	05dd7d93f15757c698	正丁醛催化加氢制正丁醇	B5-P154	B5-P154 B5-P153 B5-P78	CH₃CH₂CH₂CHO + H₂ → CH₃CH₂CH₂CH₂OH	镍等催化剂，适宜条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/159	4f80f4fc82cdd41c89	丙烯酸丁酯的合成	B5-P153	B5-P153 B5-P154 B5-P90 B5-P158	CH₂=CHCOOH + CH₃CH₂CH₂CH₂OH ⇌ CH₂=CHCOOCH₂CH₂CH₂CH₃ + H₂O	酸催化，适当加热，控制单体聚合	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/160	e582f5623292c8350b	二缩三乙二醇的双酯化	B5-P153	B5-P153 B5-P154 B5-P90	HO(CH₂CH₂O)₃H + 2CH₂=CHCOOH ⇌ CH₂=CHCOO(CH₂CH₂O)₃COCH=CH₂ + 2H₂O	酸催化，控制两端酯化及单体聚合	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/161	058205be2522d9d0a2	1,2-二溴乙烷水解制乙二醇	B5-P159	B5-P159 B5-P55	BrCH₂CH₂Br + 2NaOH → HOCH₂CH₂OH + 2NaBr	氢氧化钠水溶液，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/162	a748349e25f2f7fab7	对苯二甲酸二甲酯换酯	B5-P159	B5-P159 B5-P160 B5-P107	对-C₆H₄(COOCH₃)₂ + 2HOCH₂CH₂OH ⇌ 对-C₆H₄(COOCH₂CH₂OH)₂ + 2CH₃OH	催化剂，加热，乙二醇参与	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/163	112ffc6d0331b1dcc6	丙酮氰醇水解	B5-P159	B5-P159 B5-P160 B5-P154	(CH₃)₂C(OH)CN + 2H₂O + HCl → (CH₃)₂C(OH)COOH + NH₄Cl	酸性水解，加热，以盐酸示例	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/164	29d3cea26b30fdf6b5	羟基酸消去制甲基丙烯酸	B5-P159	B5-P159 B5-P160 B5-P63	(CH₃)₂C(OH)COOH → CH₂=C(CH₃)COOH + H₂O	浓硫酸，加热，列目标脱水反应	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/165	029f7c0511d4add1a4	甲基丙烯酸甲酯的合成	B5-P159	B5-P159 B5-P160 B5-P90	CH₂=C(CH₃)COOH + CH₃OH ⇌ CH₂=C(CH₃)COOCH₃ + H₂O	酸催化，适当加热，控制单体聚合	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/166	eeace31f2a1345369e	苯甲酰乙酸还原	B5-P159	B5-P159 B5-P78	C₆H₅COCH₂COOH + H₂ → C₆H₅CH(OH)CH₂COOH	据题意选择性还原酮羰基，以催化加氢配平	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/167	6ff2fc5a1a229970ca	羟基酸脱水制肉桂酸	B5-P159	B5-P159 B5-P63	C₆H₅CH(OH)CH₂COOH → C₆H₅CH=CHCOOH + H₂O	浓硫酸，加热，列消去分支	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/168	3f0b0199ac072ec0ee	乙酸与苯甲醇酯化	B5-P157	B5-P157 B5-P90	C₆H₅CH₂OH + CH₃COOH ⇌ CH₃COOCH₂C₆H₅ + H₂O	浓硫酸催化，加热	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/169	b673bdf2115640a099	乙烯的加聚	B5-P31	B5-P31 B2-P101 B2-P102	nCH₂=CH₂ → [—CH₂—CH₂—]ₙ	适宜温度、压强及引发或催化条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/170	9ee91b31155e07b09f	丙烯的加聚	B5-P31	B5-P31 B2-P106	nCH₃CH=CH₂ → [—CH₂—CH(CH₃)—]ₙ	适宜的聚合催化条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/171	d388eb3c0cb0e97f67	氯乙烯的加聚	B5-P149	B5-P149 B2-P106 B2-P99	nCH₂=CHCl → [—CH₂—CHCl—]ₙ	适宜的引发及聚合条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/172	5805903ba0b715047e	四氟乙烯的加聚	B2-P106	B2-P106 B5-P147	nCF₂=CF₂ → [—CF₂—CF₂—]ₙ	适宜的引发及聚合条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/173	f5e5c4f36ba9c04e14	苯乙烯的加聚	B5-P140	B5-P140 B2-P107 B5-P38	nC₆H₅CH=CH₂ → [—CH₂—CH(C₆H₅)—]ₙ	引发剂，适宜聚合条件	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/174	0231c2638eb161b70a	乙炔的加聚	B5-P31	B5-P31 B5-P147	nHC≡CH → [—CH=CH—]ₙ	特殊的催化聚合条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/175	be17f4297dfc22d8f9	丙烯腈的加聚	B5-P141	B5-P141 B5-P49	nCH₂=CHCN → [—CH₂—CH(CN)—]ₙ	适宜的引发及聚合条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/176	8b29e107afa8eaaa9a	甲基丙烯酸甲酯的加聚	B5-P141	B5-P141 B5-P159 B5-P160	nCH₂=C(CH₃)COOCH₃ → [—CH₂—C(CH₃)(COOCH₃)—]ₙ	适宜的引发及聚合条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/177	303a01e2e91c03f472	丙烯酸的加聚	B5-P148	B5-P148	nCH₂=CHCOOH → [—CH₂—CH(COOH)—]ₙ	适宜的引发及聚合条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/178	2630cb9fd3ee6abb2b	乙酸乙烯酯的加聚	B2-P99	B2-P99 B5-P143 B5-P58	nCH₃COOCH=CH₂ → [—CH₂—CH(OCOCH₃)—]ₙ	适宜的引发及聚合条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/179	0b1e67994c1dd36f17	聚乙酸乙烯酯的醇解	B5-P143	B5-P143 B5-P107	[—CH₂—CH(OCOCH₃)—]ₙ + nCH₃OH → [—CH₂—CH(OH)—]ₙ + nCH₃COOCH₃	甲醇，氢氧化钠催化	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/180	3b54a14e8e3579b6da	聚苯乙烯的磺化	B5-P143	B5-P143 B5-P35	[—CH₂—CH(C₆H₅)—]ₙ + nH₂SO₄ → [—CH₂—CH(C₆H₄SO₃H)—]ₙ + nH₂O	浓硫酸，适宜磺化条件	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/181	b85aac6b3b848449a3	异戊二烯的 1,4-加聚	B5-P141	B5-P141 B2-P103	nCH₂=C(CH₃)CH=CH₂ → [—CH₂—C(CH₃)=CH—CH₂—]ₙ	促进顺式 1,4-加聚的催化条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/182	eb6a4f9d8011c69148	丁二烯的 1,4-加聚	B2-P103	B2-P103 B5-P157	nCH₂=CHCH=CH₂ → [—CH₂—CH=CH—CH₂—]ₙ	促进顺式 1,4-加聚的催化条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/183	4b2e261f7a87f9470f	氯丁二烯的 1,4-加聚	B5-P149	B5-P149	nCH₂=CClCH=CH₂ → [—CH₂—CCl=CH—CH₂—]ₙ	有利于 1,4-加聚的条件	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/184	de1c9e83fb1bbe83c9	苯乙烯与丙烯腈交替共聚	B5-P150	B5-P150	nC₆H₅CH=CH₂ + nCH₂=CHCN → [—CH₂—CH(C₆H₅)—CH₂—CH(CN)—]ₙ	按题设，两种结构单元交替排列	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/185	03fd960a0f5f402203	三种单体的共聚	B5-P149	B5-P149	nCH₂=CHCN + nCH₂=CHCH=CH₂ + nC₆H₅CH=CH₂ → [—CH₂—CH(CN)—CH₂—CH=CH—CH₂—CH₂—CH(C₆H₅)—]ₙ	按教材题设的三单体排列聚合	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/186	828a8cd100dee9f7e2	α-氰基丙烯酸正丁酯的加聚	B5-P106	B5-P106 B5-P105 B5-P145	nCH₂=C(CN)COOC₄H₉ → [—CH₂—C(CN)(COOC₄H₉)—]ₙ	微量水分等引发聚合，仅作原理分析	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/187	9379f2b06eb1b5f3f1	α-氰基丙烯酸乙酯的加聚	B5-P105	B5-P105 B5-P106 B5-P145	nCH₂=C(CN)COOC₂H₅ → [—CH₂—C(CN)(COOC₂H₅)—]ₙ	微量水分等引发聚合，仅作原理分析	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/188	1fd0837f85bf4abede	己二胺与己二酸缩聚	B5-P142	B5-P142	nH₂N(CH₂)₆NH₂ + nHOOC(CH₂)₄COOH → H[—NH(CH₂)₆NHCO(CH₂)₄CO—]ₙOH + (2n−1)H₂O	适宜的缩聚条件，连续脱水	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/189	4b7c6628b85d5f6c12	6-氨基己酸缩聚	B5-P149	B5-P149 B5-P142	nH₂N(CH₂)₅COOH → H[—NH(CH₂)₅CO—]ₙOH + (n−1)H₂O	适宜的缩聚条件，连续脱水	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/190	f86e7f1d890902d5f3	乳酸缩聚	B5-P148	B5-P148 B5-P149 B2-P130	nCH₃CH(OH)COOH → H[—OCH(CH₃)CO—]ₙOH + (n−1)H₂O	按教材的直接缩聚路线，适宜条件下脱水	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/191	78c6f637eefd4fa302	对苯二甲酸与乙二醇缩聚	B5-P149	B5-P149 B5-P157	nHOCH₂CH₂OH + n对-HOOCC₆H₄COOH → H[—OCH₂CH₂OCOC₆H₄CO—]ₙOH + (2n−1)H₂O	直接酯化缩聚，适宜温度并移出水	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/192	b9fe53eb5c3f9799be	双羟乙酯缩聚制 PET	B5-P159	B5-P159 B5-P160 B5-P143	n对-C₆H₄(COOCH₂CH₂OH)₂ → H[—OCH₂CH₂OCOC₆H₄CO—]ₙOCH₂CH₂OH + (n−1)HOCH₂CH₂OH	催化剂，加热，移出乙二醇	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/193	c593cdfdb2fd1de996	对苯二甲酸与对苯二胺缩聚	B5-P148	B5-P148	n对-HOOCC₆H₄COOH + n对-H₂NC₆H₄NH₂ → HO[—COC₆H₄CONHC₆H₄NH—]ₙH + (2n−1)H₂O	按教材给出的理想缩聚条件	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/194	b5be944e11583437a5	苯酚与甲醛缩聚	B5-P68	B5-P68 B5-P157	nC₆H₅OH + nHCHO → H[—C₆H₃(OH)CH₂—]ₙOH + (n−1)H₂O	酸催化，列线型酚醛树脂示例	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/195	06bd5abb401be7821c	呋喃二甲酸与乙二醇缩聚	B5-P157	B5-P157 B5-P149	nHOCH₂CH₂OH + nHOOC(C₄H₂O)COOH → H[—OCH₂CH₂OCO(C₄H₂O)CO—]ₙOH + (2n−1)H₂O	按题意，以二元酸和二元醇缩聚	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/196	2b272f8e2ad89a2716	苯基羟基酸的分子间缩聚	B5-P159	B5-P159 B5-P148	nC₆H₅CH(OH)CH₂COOH → H[—OCH(C₆H₅)CH₂CO—]ₙOH + (n−1)H₂O	据题意，适宜的分子间脱水条件	微观示意 · 分步表征，不代表实际机理或时间尺度。苯环的凯库勒式只是一种表示方法，双键不会实际轮换。
+demos/organic/197	f07c37f166c5310f97	乙醇被酸性高锰酸钾氧化	B5-P117	B5-P117 B2-P110	5CH₃CH₂OH + 4MnO₄⁻ + 12H⁺ → 5CH₃COOH + 4Mn²⁺ + 11H₂O	酸性高锰酸钾溶液，按教材氧化至乙酸	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/198	6dd7e13e84137cbaaa	丙烯水合制 2-丙醇	B5-P124	B5-P124 B5-P49 B5-P50	CH₃CH=CH₂ + H₂O → CH₃CH(OH)CH₃	酸催化，适宜温度与压强	微观示意 · 分步表征，不代表实际机理或时间尺度。
+demos/organic/199	52723d140dbd9d5000	二氯丁烯水解保留双键	B5-P125	B5-P125 B5-P55	顺-ClCH₂CH=CHCH₂Cl + 2NaOH → 顺-HOCH₂CH=CHCH₂OH + 2NaCl	氢氧化钠水溶液，列题给路线的第一步	微观示意 · 分步表征，不代表实际机理或时间尺度。

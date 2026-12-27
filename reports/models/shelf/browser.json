@@ -1,0 +1,962 @@
+{
+ "stamp": {
+  "version": "1.0.0",
+  "build": "fb37c21bd6369d8c",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "file": "ChemistryVision-3D.html",
+ "sha256": "94fd25079d80972c95db35938bb68f4ac320b59167a27a148b307d2cc0cb8da9",
+ "tests": [
+  {
+   "engine": "firefox",
+   "version": "153.0",
+   "size": [
+    1366,
+    768
+   ],
+   "transport": "file",
+   "blocked": [],
+   "errors": [],
+   "checks": [
+    {
+     "view": "lab/mol/CH4",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "firefox-1366-methane.png",
+     "sha256": "dfa0036ce112f47e12415bf1a676f72c11a7e0c25123c34f9d3627cd8e012dd4"
+    },
+    {
+     "buttons": [
+      [
+       "help",
+       21.166671752929688,
+       153.61666870117188,
+       132.4499969482422,
+       44,
+       0
+      ],
+      [
+       "help",
+       972.0833129882812,
+       1092.4666442871094,
+       120.38333129882812,
+       44,
+       0
+      ],
+      [
+       "fileInfo",
+       1099.4166259765625,
+       1242.9332885742188,
+       143.51666259765625,
+       44,
+       0
+      ],
+      [
+       "ink",
+       1249.88330078125,
+       1293.88330078125,
+       44,
+       44,
+       0
+      ],
+      [
+       "full",
+       1300.8333740234375,
+       1344.8333740234375,
+       44,
+       44,
+       0
+      ]
+     ],
+     "overflow": 0
+    },
+    {
+     "file": "firefox-1366-menu.png",
+     "sha256": "119e982d52fbcb1db591ef7785455d4bc43ad98eaef7e4db33c2540afe1abcb3"
+    },
+    {
+     "download": "002_甲烷 · CH4.glb",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "bytes": 59704
+    },
+    {
+     "download": "002_甲烷 · CH4.json",
+     "sha256": "5ddbb34406e195933b1e07a6fd49b3bf57d15892b0fb59256134bccad80f1eb2",
+     "bytes": 2430
+    },
+    {
+     "initial": "559c894ddb9d192b5bd7cd7949b4b0b0727260e9839c83706cbb6c70daedc468",
+     "turned": "5f0564eecb63000529411d1c1b8d5a93777419de554e534183f046b043c845bd",
+     "zoom": "38603827898b64fadd735db2b5c1d5cecad76857ad7f5ca8e88eceab5f2f8218",
+     "reset": "559c894ddb9d192b5bd7cd7949b4b0b0727260e9839c83706cbb6c70daedc468",
+     "spin": "f70cdf62759e4562210f1307dd3b954d61fd7a26e1cf0f6dfeba823d8a8e2c79"
+    },
+    {
+     "view": "lab/mol/H2O",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "firefox-1366-measured.png",
+     "sha256": "b05469eda1dd538690949a7b3aecc37c14be55ce458a1ec390b96fa3a9f46e20"
+    },
+    {
+     "measured": [
+      "H·#2　再选一点测距",
+      "H·#2 — O·#1　95.8 pm　再选一点测角",
+      "H·#2 — O·#1 — H·#3　104.5°"
+     ]
+    },
+    {
+     "view": "lab/mol/H2O/NH3",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "download": "003_水 · H2O.glb",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "bytes": 59052
+    },
+    {
+     "download": "003_水 · H2O.json",
+     "sha256": "574424418a012c0bc27610f22d27ac9e29a4da4cd0ca29ea7e4d0138d1b896eb",
+     "bytes": 1887
+    },
+    {
+     "download": "004_氨 · NH3.glb",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "bytes": 59392
+    },
+    {
+     "download": "004_氨 · NH3.json",
+     "sha256": "da28d4fbb258f51bdbdbf174424517f9b10482b48b892ef35edf5bad073b6f5a",
+     "bytes": 2242
+    },
+    {
+     "download": "003_水 · H2O 与 004_氨 · NH3.html",
+     "sha256": "270696564a19c5f307e25ffeff4c1c2b3ab7be2d1678c84fd4e6629d450f6c7a",
+     "bytes": 8682493
+    },
+    {
+     "view": "lab/mol/H2O/NH3",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "firefox-1366-saved.png",
+     "sha256": "4ea94743bcbde42c99bd1f166f9866b83bf1bdb831e4216e22131afa004e15a9"
+    },
+    {
+     "view": "lab/solid/NaCl",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "firefox-1366-solid.png",
+     "sha256": "62e3ba2590f163d35ce3a28efd8ff3aab12c99e9f4883482e7462d8aa10efeaa"
+    },
+    {
+     "download": "001_氯化钠.glb",
+     "sha256": "0b484beb77a25d46d20f3591bec769b868a7cb233ced22239bce7654519f37c0",
+     "bytes": 70360
+    },
+    {
+     "download": "001_氯化钠.json",
+     "sha256": "75d962cac390e15b59c69d8bcddd1b4ca4117eeacf0496891f9bd0ea0a041065",
+     "bytes": 7352
+    },
+    {
+     "view": "lab/cloud/1s",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "firefox-1366-orbital.png",
+     "sha256": "92c6cc8e6acef433623855b653f6f31e552212133814305598458cfe2a53c036"
+    },
+    {
+     "download": "001_1s 原子轨道.json",
+     "sha256": "a2718b2d597c015c338f75ca2297c25a7432f810ed7c2ed18e5073ae65797b88",
+     "bytes": 588
+    },
+    {
+     "view": "lab/mol/CH3CH2OH",
+     "pipeline": "raycast-zbuffer"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "engine": "software",
+   "version": "156.0.8078.79",
+   "size": [
+    1366,
+    768
+   ],
+   "transport": "intercepted exact bytes",
+   "blocked": [],
+   "errors": [],
+   "checks": [
+    {
+     "view": "lab/mol/CH4",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-1366-methane.png",
+     "sha256": "a83d13956e5801a9712a2e9315ff0414a603f771f050a7f59fbc3a9b3c4a9a2f"
+    },
+    {
+     "buttons": [
+      [
+       "help",
+       21.171875,
+       153.546875,
+       132.375,
+       44,
+       0
+      ],
+      [
+       "help",
+       972.25,
+       1092.5625,
+       120.3125,
+       44,
+       0
+      ],
+      [
+       "fileInfo",
+       1099.5,
+       1242.953125,
+       143.453125,
+       44,
+       0
+      ],
+      [
+       "ink",
+       1249.890625,
+       1293.890625,
+       44,
+       44,
+       0
+      ],
+      [
+       "full",
+       1300.828125,
+       1344.828125,
+       44,
+       44,
+       0
+      ]
+     ],
+     "overflow": 0
+    },
+    {
+     "file": "software-1366-menu.png",
+     "sha256": "7f9dbd6384c77153bce19d9cd2f59dd511e4d6fe762bdac8b8662af2b9b75c52"
+    },
+    {
+     "download": "002_甲烷 · CH4.glb",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "bytes": 59704
+    },
+    {
+     "download": "002_甲烷 · CH4.json",
+     "sha256": "5ddbb34406e195933b1e07a6fd49b3bf57d15892b0fb59256134bccad80f1eb2",
+     "bytes": 2430
+    },
+    {
+     "initial": "f1694ac1c5bf6e9d0b3dfb368c02a4327b55a1f8bbe39215014c1a446932887e",
+     "turned": "c0747fa6c7312bc0c218a24b2b0ecaf1b557719f66f1c488c94652c1e5c08985",
+     "zoom": "e12d8d82bb137fc8075298ddc1887c19a71ea2aac23c202ec3e1230281b9a0a4",
+     "reset": "f1694ac1c5bf6e9d0b3dfb368c02a4327b55a1f8bbe39215014c1a446932887e",
+     "spin": "bdd6e4dc0954291fdd7d548859a4eb38068249b74030415bb6d857b975fbca47"
+    },
+    {
+     "view": "lab/mol/H2O",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-1366-measured.png",
+     "sha256": "37a3edf0ec6e528408d5ba55c794956f5211fa1253158a8189252c38a3ed3bc9"
+    },
+    {
+     "measured": [
+      "H·#2　再选一点测距",
+      "H·#2 — O·#1　95.8 pm　再选一点测角",
+      "H·#2 — O·#1 — H·#3　104.5°"
+     ]
+    },
+    {
+     "view": "lab/mol/H2O/NH3",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "download": "003_水 · H2O.glb",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "bytes": 59052
+    },
+    {
+     "download": "003_水 · H2O.json",
+     "sha256": "574424418a012c0bc27610f22d27ac9e29a4da4cd0ca29ea7e4d0138d1b896eb",
+     "bytes": 1887
+    },
+    {
+     "download": "004_氨 · NH3.glb",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "bytes": 59392
+    },
+    {
+     "download": "004_氨 · NH3.json",
+     "sha256": "da28d4fbb258f51bdbdbf174424517f9b10482b48b892ef35edf5bad073b6f5a",
+     "bytes": 2242
+    },
+    {
+     "download": "003_水 · H2O 与 004_氨 · NH3.html",
+     "sha256": "270696564a19c5f307e25ffeff4c1c2b3ab7be2d1678c84fd4e6629d450f6c7a",
+     "bytes": 8682493
+    },
+    {
+     "view": "lab/mol/H2O/NH3",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-1366-saved.png",
+     "sha256": "a497b86ad9b075c7792cd1651a98e90d62b09cb658d9667763cea4944c3d28de"
+    },
+    {
+     "view": "lab/solid/NaCl",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-1366-solid.png",
+     "sha256": "ca2a124f39a905db2d4c13a65f1f0c1b61c7cb7112b64c039f6ed6e830c1176b"
+    },
+    {
+     "download": "001_氯化钠.glb",
+     "sha256": "0b484beb77a25d46d20f3591bec769b868a7cb233ced22239bce7654519f37c0",
+     "bytes": 70360
+    },
+    {
+     "download": "001_氯化钠.json",
+     "sha256": "75d962cac390e15b59c69d8bcddd1b4ca4117eeacf0496891f9bd0ea0a041065",
+     "bytes": 7352
+    },
+    {
+     "view": "lab/cloud/1s",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-1366-orbital.png",
+     "sha256": "efb910354ff5745b48ba15847604e66a96a3afc4d254c3407331e547d2cc367c"
+    },
+    {
+     "download": "001_1s 原子轨道.json",
+     "sha256": "a2718b2d597c015c338f75ca2297c25a7432f810ed7c2ed18e5073ae65797b88",
+     "bytes": 588
+    },
+    {
+     "view": "lab/mol/CH3CH2OH",
+     "pipeline": "raycast-zbuffer"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "engine": "software",
+   "version": "156.0.8078.79",
+   "size": [
+    1024,
+    600
+   ],
+   "transport": "intercepted exact bytes",
+   "blocked": [],
+   "errors": [],
+   "checks": [
+    {
+     "view": "lab/mol/CH4",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-1024-methane.png",
+     "sha256": "a8e55acb7afd4e876e676e1f66a8d79fc1dc04ba9842a367de435231766bf138"
+    },
+    {
+     "buttons": [
+      [
+       "help",
+       15.859375,
+       131.90625,
+       116.046875,
+       44,
+       0
+      ],
+      [
+       "help",
+       662.765625,
+       760.328125,
+       97.5625,
+       44,
+       0
+      ],
+      [
+       "fileInfo",
+       767.078125,
+       906.640625,
+       139.5625,
+       44,
+       0
+      ],
+      [
+       "ink",
+       913.390625,
+       957.390625,
+       44,
+       44,
+       0
+      ],
+      [
+       "full",
+       964.140625,
+       1008.140625,
+       44,
+       44,
+       0
+      ]
+     ],
+     "overflow": 0
+    },
+    {
+     "file": "software-1024-menu.png",
+     "sha256": "8c2e533cdff8a68b48cb33152462f66ce3d755c27f00c487913fca58c7afbe9f"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "engine": "software",
+   "version": "156.0.8078.79",
+   "size": [
+    1280,
+    720
+   ],
+   "transport": "intercepted exact bytes",
+   "blocked": [],
+   "errors": [],
+   "checks": [
+    {
+     "view": "lab/mol/CH4",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-1280-methane.png",
+     "sha256": "0f20f1c98255dda3437cfbee9e7d32e579a27a4a6be475785cf3fcb9a8c23f2f"
+    },
+    {
+     "buttons": [
+      [
+       "help",
+       19.828125,
+       148.5,
+       128.671875,
+       44,
+       0
+      ],
+      [
+       "help",
+       895.296875,
+       1012.359375,
+       117.0625,
+       44,
+       0
+      ],
+      [
+       "fileInfo",
+       1019.109375,
+       1158.671875,
+       139.5625,
+       44,
+       0
+      ],
+      [
+       "ink",
+       1165.421875,
+       1209.421875,
+       44,
+       44,
+       0
+      ],
+      [
+       "full",
+       1216.171875,
+       1260.171875,
+       44,
+       44,
+       0
+      ]
+     ],
+     "overflow": 0
+    },
+    {
+     "file": "software-1280-menu.png",
+     "sha256": "1c72020105329ba51de400e2d905d387ddfd5bfb4fd35fa8d8328886a127d9ee"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "engine": "software",
+   "version": "156.0.8078.79",
+   "size": [
+    3840,
+    2160
+   ],
+   "transport": "intercepted exact bytes",
+   "blocked": [],
+   "errors": [],
+   "checks": [
+    {
+     "view": "lab/mol/CH4",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-3840-methane.png",
+     "sha256": "fa22255bd2b69fb5780f92225e45c75d8319a3156d30e70cb859f5ab0cd214e8"
+    },
+    {
+     "buttons": [
+      [
+       "help",
+       56.171875,
+       386.296875,
+       330.125,
+       90.6875,
+       0
+      ],
+      [
+       "help",
+       2851.953125,
+       3161.640625,
+       309.6875,
+       94.265625,
+       0
+      ],
+      [
+       "fileInfo",
+       3179.6875,
+       3549.546875,
+       369.859375,
+       86.234375,
+       0
+      ],
+      [
+       "ink",
+       3567.59375,
+       3666.6875,
+       99.09375,
+       54.96875,
+       0
+      ],
+      [
+       "full",
+       3684.734375,
+       3783.828125,
+       99.09375,
+       54.96875,
+       0
+      ]
+     ],
+     "overflow": 0
+    },
+    {
+     "file": "software-3840-menu.png",
+     "sha256": "d2e00fcfa3751d68bc98a4f7a8cf427664c8f1ef47f3c9c21d61d59679704a5a"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "engine": "software",
+   "version": "156.0.8078.79",
+   "size": [
+    800,
+    640
+   ],
+   "transport": "intercepted exact bytes",
+   "blocked": [],
+   "errors": [],
+   "checks": [
+    {
+     "view": "lab/mol/CH4",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-800-methane.png",
+     "sha256": "323d702770f998521a3057b1f38e09ec9c92ed6c4e14df37ed33b1b879ce64e9"
+    },
+    {
+     "buttons": [
+      [
+       "help",
+       9.75,
+       125.796875,
+       116.046875,
+       44,
+       0
+      ],
+      [
+       "help",
+       524.09375,
+       568.09375,
+       44,
+       44,
+       0
+      ],
+      [
+       "fileInfo",
+       571.09375,
+       696.25,
+       125.15625,
+       44,
+       0
+      ],
+      [
+       "ink",
+       699.25,
+       743.25,
+       44,
+       44,
+       0
+      ],
+      [
+       "full",
+       746.25,
+       790.25,
+       44,
+       44,
+       0
+      ]
+     ],
+     "overflow": 0
+    },
+    {
+     "file": "software-800-menu.png",
+     "sha256": "31403c451918f9ee145659cdce018065573485c3959940e24ec64fe4c39d7c13"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "engine": "software",
+   "version": "156.0.8078.79",
+   "size": [
+    390,
+    844
+   ],
+   "transport": "intercepted exact bytes",
+   "blocked": [],
+   "errors": [],
+   "checks": [
+    {
+     "view": "lab/mol/CH4",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-390-methane.png",
+     "sha256": "0c9bdb07502c2320aa97646e14f34985517fb500c5a0270fe0b08e680033b813"
+    },
+    {
+     "buttons": [
+      [
+       "help",
+       9.75,
+       53.75,
+       44,
+       44,
+       0
+      ],
+      [
+       "help",
+       118.3125,
+       162.3125,
+       44,
+       44,
+       0
+      ],
+      [
+       "fileInfo",
+       165.3125,
+       286.25,
+       120.9375,
+       44,
+       0
+      ],
+      [
+       "ink",
+       289.25,
+       333.25,
+       44,
+       44,
+       0
+      ],
+      [
+       "full",
+       336.25,
+       380.25,
+       44,
+       44,
+       0
+      ]
+     ],
+     "overflow": 0
+    },
+    {
+     "file": "software-390-menu.png",
+     "sha256": "76d2a0709807a671280b1a484aee0641aa4d620464986fd756a6a84e80c7050a"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "engine": "software",
+   "version": "156.0.8078.79",
+   "size": [
+    320,
+    670
+   ],
+   "transport": "intercepted exact bytes",
+   "blocked": [],
+   "errors": [],
+   "checks": [
+    {
+     "view": "lab/mol/CH4",
+     "pipeline": "raycast-zbuffer"
+    },
+    {
+     "file": "software-320-methane.png",
+     "sha256": "dd8bd341325311bcdee66ab604a41bf49e239d149d17a908f27a8d9bc2b16128"
+    },
+    {
+     "buttons": [
+      [
+       "help",
+       9.75,
+       53.75,
+       44,
+       44,
+       0
+      ],
+      [
+       "help",
+       89.234375,
+       133.234375,
+       44,
+       44,
+       0
+      ],
+      [
+       "fileInfo",
+       133.234375,
+       222.25,
+       89.015625,
+       44,
+       0
+      ],
+      [
+       "ink",
+       222.25,
+       266.25,
+       44,
+       44,
+       0
+      ],
+      [
+       "full",
+       266.25,
+       310.25,
+       44,
+       44,
+       0
+      ]
+     ],
+     "overflow": 0
+    },
+    {
+     "file": "software-320-menu.png",
+     "sha256": "6351d90d463e3b749d6424970ee976ca22e75c611f52695f1097b04cc6e0e64d"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "engine": "webgl",
+   "version": "156.0.8078.79",
+   "size": [
+    1920,
+    1080
+   ],
+   "transport": "intercepted exact bytes",
+   "blocked": [],
+   "errors": [],
+   "checks": [
+    {
+     "view": "lab/mol/CH4",
+     "pipeline": "webgl-mesh"
+    },
+    {
+     "file": "webgl-1920-methane.png",
+     "sha256": "7bc2c0c2bead471d3f0391bc265d5defdf0883e87f954892393fb122dedae122"
+    },
+    {
+     "buttons": [
+      [
+       "help",
+       29.75,
+       209.875,
+       180.125,
+       54.859375,
+       0
+      ],
+      [
+       "help",
+       1398.75,
+       1561.78125,
+       163.03125,
+       50.265625,
+       0
+      ],
+      [
+       "fileInfo",
+       1571.21875,
+       1765.75,
+       194.53125,
+       46.078125,
+       0
+      ],
+      [
+       "ink",
+       1775.1875,
+       1828,
+       52.8125,
+       44,
+       0
+      ],
+      [
+       "full",
+       1837.4375,
+       1890.25,
+       52.8125,
+       44,
+       0
+      ]
+     ],
+     "overflow": 0
+    },
+    {
+     "file": "webgl-1920-menu.png",
+     "sha256": "b3cd19c06b84c041b788427d81294280c94ebd9a2f81a5f95dce323a071c1110"
+    },
+    {
+     "download": "002_甲烷 · CH4.glb",
+     "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+     "bytes": 59704
+    },
+    {
+     "download": "002_甲烷 · CH4.json",
+     "sha256": "5ddbb34406e195933b1e07a6fd49b3bf57d15892b0fb59256134bccad80f1eb2",
+     "bytes": 2430
+    },
+    {
+     "initial": "c7fecbea9435848461e1af99031c7615f87e233244edd49233b325a324d61b92",
+     "turned": "7ae8bad3042afa8fa6144b0a6ef2b2ecdd7a8bd6b91a993c17ade910f3c07084",
+     "zoom": "0630157efa0b34b2170e58fc64305c93dc3e5f7e9616947e4da9b5e94e5c27a1",
+     "reset": "c7fecbea9435848461e1af99031c7615f87e233244edd49233b325a324d61b92",
+     "spin": "11ef047480acd57bd0f324134bb1b43aa63e19828ab184ee27f21e1c54e579e1"
+    },
+    {
+     "view": "lab/mol/H2O",
+     "pipeline": "webgl-mesh"
+    },
+    {
+     "file": "webgl-1920-measured.png",
+     "sha256": "c30e2ddbe38e7cf9d84cb3a424fa200d4b05fb041a9b381313c2f9a25816f1df"
+    },
+    {
+     "measured": [
+      "H·#2　再选一点测距",
+      "H·#2 — O·#1　95.8 pm　再选一点测角",
+      "H·#2 — O·#1 — H·#3　104.5°"
+     ]
+    },
+    {
+     "view": "lab/mol/H2O/NH3",
+     "pipeline": "webgl-mesh"
+    },
+    {
+     "download": "003_水 · H2O.glb",
+     "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+     "bytes": 59052
+    },
+    {
+     "download": "003_水 · H2O.json",
+     "sha256": "574424418a012c0bc27610f22d27ac9e29a4da4cd0ca29ea7e4d0138d1b896eb",
+     "bytes": 1887
+    },
+    {
+     "download": "004_氨 · NH3.glb",
+     "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+     "bytes": 59392
+    },
+    {
+     "download": "004_氨 · NH3.json",
+     "sha256": "da28d4fbb258f51bdbdbf174424517f9b10482b48b892ef35edf5bad073b6f5a",
+     "bytes": 2242
+    },
+    {
+     "download": "003_水 · H2O 与 004_氨 · NH3.html",
+     "sha256": "270696564a19c5f307e25ffeff4c1c2b3ab7be2d1678c84fd4e6629d450f6c7a",
+     "bytes": 8682493
+    },
+    {
+     "view": "lab/mol/H2O/NH3",
+     "pipeline": "webgl-mesh"
+    },
+    {
+     "file": "webgl-1920-saved.png",
+     "sha256": "f5456bcee2b0b7edfe4273402bca955150cf122adb5680d64418f95a5e9f4401"
+    },
+    {
+     "view": "lab/solid/NaCl",
+     "pipeline": "webgl-mesh"
+    },
+    {
+     "file": "webgl-1920-solid.png",
+     "sha256": "627e0cb8e355ba16427ce24a66164a04b617adb1e431f86870e2698a2249f139"
+    },
+    {
+     "download": "001_氯化钠.glb",
+     "sha256": "0b484beb77a25d46d20f3591bec769b868a7cb233ced22239bce7654519f37c0",
+     "bytes": 70360
+    },
+    {
+     "download": "001_氯化钠.json",
+     "sha256": "75d962cac390e15b59c69d8bcddd1b4ca4117eeacf0496891f9bd0ea0a041065",
+     "bytes": 7352
+    },
+    {
+     "view": "lab/cloud/1s",
+     "pipeline": "webgl-mesh"
+    },
+    {
+     "file": "webgl-1920-orbital.png",
+     "sha256": "660e528ca5eb6a08f5ea5566318bb2ed3adcb1d5196394c68a873571aa6de719"
+    },
+    {
+     "download": "001_1s 原子轨道.json",
+     "sha256": "a2718b2d597c015c338f75ca2297c25a7432f810ed7c2ed18e5073ae65797b88",
+     "bytes": 588
+    },
+    {
+     "view": "lab/mol/CH3CH2OH",
+     "pipeline": "webgl-mesh"
+    }
+   ],
+   "ok": true
+  }
+ ]
+}

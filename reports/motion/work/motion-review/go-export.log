@@ -1,0 +1,15 @@
+=== RUN   TestMotionStepsExport
+    motion_export_test.go:106: demos/motion 6 rendered 10902147
+    motion_export_test.go:106: demos/motion/1 6 rendered 10870679
+    motion_export_test.go:106: demos/motion/2 5 rendered 9590102
+    motion_export_test.go:106: demos/motion/3 5 rendered 9383487
+    motion_export_test.go:106: demos/motion/4 6 rendered 10688573
+    motion_export_test.go:106: demos/ph 9 rendered 15619548
+    motion_export_test.go:106: demos/ions 5 rendered 10743567
+    motion_export_test.go:106: demos/cell 5 rendered 9261201
+    motion_export_test.go:106: demos/cell/electrolysis 5 rendered 8705660
+    motion_export_test.go:106: demos/balance 6 rendered 9589188
+    motion_export_test.go:119: Real server material export 58 PNG 30 SVG /workspace/chemistry/work/motion-review/export/备课素材/20261227-021936-动态演示核验
+--- PASS: TestMotionStepsExport (73.64s)
+PASS
+ok  	chemview	73.674s

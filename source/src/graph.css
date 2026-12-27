@@ -1,0 +1,43 @@
+.graphSplit{grid-template-columns:minmax(0,1fr) clamp(324px,26.7vw,520px)}
+#graphForm{position:relative;flex:1;max-width:42vw;margin-right:auto;margin-left:1.1em}.graphFind{background:#fff;border:1px solid var(--edge);padding:0 .82em;border-radius:11px;color:var(--muted)}
+.graphFind input{border:0;color:var(--ink);padding:.54em .27em}.gHead h1{font-size:1.55em}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + .36rem);z-index:4;box-shadow:0 8px 34px #2244612e;padding:1em}
+.suggestions>.row{margin-top:.56em}
+.graphPanel{overflow:hidden}.graphTop,.mapLegends{padding:.7rem 1.24rem}.graphTop b{font-size:1.1rem}.mapScroll{min-height:350px}
+.relationMap{position:relative;width:100%;min-width:630px;height:100%;min-height:346px;background:radial-gradient(#d9e6ebc4 1px,transparent 1.25px) 0 0/22px 22px,radial-gradient(ellipse,#f4fbfa,#f9fbfc);border-block:1px solid #edf2f4;container-type:inline-size}
+.linkMap{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#a0b6c0;pointer-events:none}
+.linkMap path{vector-effect:non-scaling-stroke;stroke-width:2px}
+.linkMap path.edgeActive{stroke:#159982;stroke-width:3px;stroke-dasharray:8 6;animation:graph-move 3.8s linear infinite}
+@keyframes graph-move{to{stroke-dashoffset:-56}}
+.relationMap button{position:absolute;transform:translate(-50%,-50%);white-space:normal;padding:.68em .4em}
+.relationMap .mapNode,.relationMap .graphCenter{width:22.4%;min-height:clamp(76px,10vh,131px);flex-direction:column;gap:.28em;line-height:1.4;font-size:clamp(14px,1.27vw,24px);font-size:clamp(14px,1.92cqw,26px);border-radius:15px;box-shadow:var(--shade)}
+.relationMap .mapNode span,.relationMap .graphCenter span{color:var(--book);font-size:.81em;font-weight:600}
+.relationMap .mapNode{border:1.5px solid var(--edge);border-top:3px solid var(--book);color:var(--ink)}
+.relationMap .mapNode:hover,.relationMap .mapNode.isPicked{border-color:var(--teal);box-shadow:0 0 0 3px #16a68b2e;background:#f1fbf7}
+.relationMap .graphCenter{left:50%;top:50%;background:#087969;color:white;border:0;min-height:clamp(86px,12vh,162px);font-size:clamp(15px,1.44vw,27px);font-size:clamp(15px,2.18cqw,31px);width:24%;border-radius:23px;box-shadow:0 0 0 8px #07857214,0 5px 17px #12685d20;overflow-wrap:anywhere}
+.relationMap .graphCenter.mapTerm{background:#244665;box-shadow:0 0 0 8px #24466511}.relationMap .graphCenter:hover{color:white;background:#066658}
+.relationMap .graphCenter span{color:#def3ed}.relationMap .lineText{font-size:.83em;font-size:clamp(12px,1.45cqw,20px);color:var(--sub);border:none;background:#f8fbfcf7;padding:.3em .18em;border-radius:6px;max-width:11.5%;min-height:2.4em}
+.lineText.isPicked{color:var(--deep);font-weight:700;background:#e4f5ee}
+.noRel{position:absolute;left:0;width:100%;bottom:10%;text-align:center;color:var(--muted)}
+.mapLegends{flex:none;font-size:.88rem;color:var(--muted);min-height:3.8rem;padding-block:.4rem;gap:.56rem}
+.mapLegends i{display:inline-block;background:var(--book);width:.67em;height:.67em;border-radius:2px;margin-right:.4em}
+.mapTerms{padding:.68rem 1.18rem 1rem;border-top:1px solid var(--edge);flex:none;overflow-x:auto;align-items:center}
+.mapTerms>*{flex:none;white-space:nowrap}.mapTerms b{margin-right:.45em;font-size:.93em}
+.graphDetails{padding:1.2rem;gap:.75em}.detailBook{color:var(--book);font-size:.94rem}
+.graphFocus h2{margin-top:.4em}.graphDetails .seg{width:100%}.graphDetails .seg button{font-size:.94rem;padding:.35em .65em}
+#relBody{overscroll-behavior:contain;padding-right:.32em}#relBody p{line-height:1.78;margin-bottom:.62em;color:var(--sub)}
+.whyBox{background:#f1f7f7;padding:.88rem;border-radius:12px;margin-bottom:1em}.whyBox b{color:var(--deep);overflow-wrap:anywhere}#relBody .whyBox p{margin:.45em 0 0}
+#relBody .actLink,#relFoot button{flex:none;min-height:max(var(--tap),3em)}
+.stepList{margin-bottom:.88em}
+.stepList button{border-width:0 0 1px;white-space:normal;text-align:left;min-height:max-content;padding:.8em 0;border-radius:0}
+.stepList i{display:inline-flex;justify-content:center;align-items:center;font-size:.84rem;font-style:normal;color:var(--teal);width:1.8em;height:1.8em;border-radius:50%;background:var(--mint)}
+#relFoot{border-top:1px solid var(--edge);padding-top:.9rem}#relFoot button{flex:1;padding:.42em}
+.routeBox label{display:flex;gap:.78rem;align-items:center;white-space:nowrap}.routeBox label select{flex:1}
+#routePlan{margin-top:1.12rem}.walkItem{padding:.86em;border:1px solid var(--edge);border-radius:13px}.walkItem>b{color:var(--book);font-size:1.2em}.walkLink{border-left:2px solid #accac2;margin-left:1.5rem;padding:.65em 1.15rem;color:var(--sub)}.walkLink strong{color:var(--deep)}
+#routePlan>.row:last-child{margin-top:.8em}
+@media(max-height:760px){.graphTop{padding:.35em 1em}.graphDetails{padding:1em;gap:.53em}.mapTerms{padding:.54em 1em}.mapLegends{min-height:3em}.graphPanel,.graphDetails{min-height:525px}}
+@media(max-width:1160px){.graphSplit{grid-template-columns:minmax(0,1fr) 310px}.graphDetails{padding:1rem}.mapLegends{padding:.35rem .8rem}.mapLegends .row{gap:.52em}#graphForm{margin-left:.4em}.graphHead button{padding-inline:.5em}}
+@media(max-width:960px){#graphForm{max-width:none}.gHead h1{font-size:1.26rem}.gHead button{padding-inline:.56em}.graphSplit{grid-template-columns:minmax(0,1fr) 274px}.graphDetails{padding:.8em}}
+@media(max-width:800px){.graph .graphPanel{overflow:hidden}.graphPanel{min-height:520px}.mapScroll{height:380px;flex:none}.graphDetails{min-height:450px}.graphDetails #relBody{flex:auto;max-height:70vh}#graphForm{min-width:210px}.gHead>.row{flex:1}.gHead>.row button{flex:auto}.walkItem{flex-wrap:wrap}.walkItem>.flex{flex-basis:70%}}
+@media(prefers-reduced-motion){.linkMap path.edgeActive{animation:none}}
+@media(min-width:801px) and (max-height:829px){.shortBoard{display:none}}

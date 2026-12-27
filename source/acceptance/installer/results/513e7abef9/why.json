@@ -1,0 +1,52 @@
+[
+  {
+    "question": "不读取个人资料，只查原书里分子的空间结构。",
+    "matched": false,
+    "reason": "未要求引用课程库"
+  },
+  {
+    "question": "不读取个人资料，按高中化学教材讲分子极性。",
+    "matched": false,
+    "reason": "未要求引用课程库"
+  },
+  {
+    "question": "不读个人资料，请用鲁科版解释分子极性。",
+    "matched": false,
+    "reason": "未要求引用课程库"
+  },
+  {
+    "question": "请用鲁科版解释分子极性。",
+    "matched": true,
+    "reason": "课程术语或化学式"
+  },
+  {
+    "question": "只查原书里分子的空间结构。",
+    "matched": true,
+    "reason": "化学问题或教学材料"
+  },
+  {
+    "question": "请做铜锌原电池的 HTML 互动演示，保持模板的版式。",
+    "matched": false,
+    "reason": "其他场景或学段"
+  },
+  {
+    "question": "请做铜锌原电池的 HTML 互动演示。",
+    "matched": false,
+    "reason": "其他场景或学段"
+  },
+  {
+    "question": "请做铜锌原电池的 HTML 互动课件。",
+    "matched": true,
+    "reason": "课程术语或化学式"
+  },
+  {
+    "question": "请做铜锌原电池的互动演示。",
+    "matched": true,
+    "reason": "课程术语或化学式"
+  },
+  {
+    "question": "请做铜锌原电池的 HTML 互动课件，保持模板的版式。",
+    "matched": true,
+    "reason": "课程术语或化学式"
+  }
+]

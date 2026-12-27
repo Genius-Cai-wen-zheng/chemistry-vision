@@ -1,0 +1,19 @@
+dialog.reader{width:min(1360px,96vw);height:96vh;max-height:96vh}
+.reader .modalHead{padding:.5em 1.1em}.reader .modalHead h2{font-size:1.07em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.reader .modalBody{display:flex;flex:1;flex-direction:column;padding:0;overflow:hidden}
+.readerMain{display:flex;flex:1;min-height:0}
+.readFrame{position:relative;flex:1;min-width:0;overflow:hidden;background:#e7edf2}
+.readerMedia{height:100%;position:relative;overflow:hidden;user-select:none;touch-action:none;cursor:grab}
+.readerMedia:active{cursor:grabbing}
+.readerMedia img,.rWait{position:absolute;left:50%;top:50%;pointer-events:none;transform:translate(-50%,-50%);box-shadow:0 2px 12px #0f2c4217}
+.readerMedia.textpage{padding:1em;cursor:text;user-select:text;touch-action:auto;overflow:auto}
+.readerMedia.textpage .excerpt{background:white}
+.curtain{position:absolute;left:0;top:57%;width:100%;bottom:0;background:#233e52;border-top:3px solid var(--teal)}
+.curtain button{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);touch-action:none;cursor:ns-resize;box-shadow:var(--shade)}
+.rRail{padding:1.1rem;max-width:17rem;border-left:1px solid var(--edge)}
+.rRail>*{flex:none}
+.rRail input{width:5.8em;text-align:center;flex:1}
+.rRail .row button{flex:auto}
+@media(max-width:800px){.readerMain{flex-direction:column}.rRail{flex-direction:row;max-width:none;align-items:center;padding:.6rem}.rRail p,.rRail small{display:none}.rRail input{width:4em}}
+.rHint{font-size:.93rem;padding:.85em;border-radius:.8em;background:#f0f6f8;color:#334c62}.rHint .rWarn{font-size:.97em;color:#824417}
+

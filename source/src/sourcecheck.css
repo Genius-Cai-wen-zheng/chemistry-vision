@@ -1,0 +1,25 @@
+.auditModal{width:min(96vw,1900px);height:94vh;max-height:96vh}
+.auditModal .modalBody{display:flex;min-height:0;flex:auto;padding:0}
+.auditView{width:100%;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,28vw,475px);grid-template-rows:minmax(0,1fr) auto}
+.auditPicture{display:flex;flex-direction:column;gap:.65em;min-height:0;background:var(--bg,#eef4f7);padding:.85em;overflow:hidden}
+.auditSurface{flex:1;border-radius:12px;min-height:0;overflow:hidden;position:relative;cursor:grab;touch-action:none}
+.auditSurface img{position:absolute;left:50%;top:50%;max-width:none;pointer-events:none;box-shadow:0 5px 18px #092d501f}
+.auditView footer{grid-column:1/-1;border-top:1px solid var(--edge);padding:.75rem 1.4rem}
+.auditMeter{max-width:38vw;min-width:0;display:grid;gap:.4em;text-align:center}
+.auditMeter small{line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.auditMeter progress{display:block;width:100%;accent-color:var(--teal);height:.64em}
+.auditAside{padding:1.3em 1.5em;border-left:1px solid var(--edge);overflow-wrap:anywhere}
+.auditKind{font-weight:600;background:#e5f5ef;color:#006c5e;padding:.3em .75em;border-radius:50px;font-size:.88rem}
+.auditAside h2{font-size:1.2rem;line-height:1.55;margin-top:.8em}
+.auditAside article{margin:1em 0;padding-top:.8em;border-top:1px solid var(--edge)}
+.auditAside h3{font-size:.98rem;color:var(--teal)}
+.auditAside p,.auditPublic p,.auditPublic pre{font:inherit;line-height:1.75;white-space:pre-wrap;margin-top:.5em;overflow-wrap:anywhere}
+.auditWarning{background:#fff5df;padding:.85em;border-radius:14px;color:#723d07}.auditWarning h3{color:#8b4804}
+.auditPublic{padding:1.5em;background:white;border-radius:16px}.auditPublic .row{margin:1em 0}
+.auditPending{margin:auto;max-width:24em;line-height:1.7;text-align:center}
+.auditView button,.auditView .btn{min-height:48px}
+@media(max-width:760px){
+ .auditView{grid-template-columns:1fr;grid-template-rows:minmax(220px,1.35fr) minmax(135px,1fr) auto}
+ .auditAside,.auditView footer{padding:.55rem .8rem}.auditView footer button{font-size:14px;padding:.35em .5em}
+ .auditView footer .ico{display:none}.auditSurface+div button{min-height:36px}
+}

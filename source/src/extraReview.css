@@ -1,0 +1,43 @@
+/* Teacher-led textbook discussions. Keep the x45 source and export hooks. */
+.x45.xr .x45-heading { align-items:center }
+.xr .xr-source{font-size:.95em;background:#f3f9f8;color:var(--deep);border-color:#c4e3de;padding:.28em .6em;white-space:normal}
+.xr .xr-source span{padding:0;color:inherit;font-size:1em}
+.xr .x45-stat>div { justify-content:flex-start }
+.xr .x45-stat b { font-size:1.34em }
+.xr .x45-caption { align-items:flex-start }
+.xr .x45-caption div { flex:1 }
+.xr .x45-caption button{ font-size:.95em;padding:.25em .58em }
+.xr .x45-figure { min-height:244px }
+.xr .x45-figure [data-choose]:active {opacity:.8}
+.xr .xr-nav { display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.44em }
+.xr .xr-nav button { color:var(--deep);gap:.14em;padding:.28em .15em;border-color:#c3dedc }
+.xr .xr-nav output { text-align:center;min-width:3.6em;color:var(--sub);font-weight:650 }
+.xr .x45-row button[aria-pressed=true] {color:white;background:#096e66;border-color:#096e66}
+.xr .x45-q p {line-height:1.56}
+.xr .x45-note {border-left:.25em solid #81c8b4}
+@media(hover:hover){
+ .xr .x45-figure [data-choose]:hover {outline:2px solid #85bbbe;outline-offset:2px}
+ .xr .xr-nav button:hover:not(:disabled),.xr .xr-source:hover {background:#def4ed}
+}
+@container(max-width:1100px){
+ .xr .x45-heading h2 {font-size:1.14em}
+ .xr .x45-stat b {font-size:1.18em}
+ .xr .x45-figure {min-height:201px}
+ .xr .x45-side {gap:.62rem}
+}
+@container(max-width:835px){
+ .xr .xr-nav { grid-column:1/-1 }
+}
+@media(max-height:810px){
+ .xr .x45-main,.xr .x45-side {gap:.5rem;padding:.75rem .88rem}
+ .xr .x45-figure {min-height:202px}
+ .xr .x45-controls {gap:.55rem}
+ .xr .x45-q {padding-top:.5em}
+ .xr .x45-stat {padding:.12em 0}
+ .xr .x45-caption {padding-top:.42em;line-height:1.48}
+}
+@media(max-height:700px){
+ .xr .x45-side,.xr .x45-main {padding:.54rem .7rem;gap:.4rem}
+ .xr .x45-q p {line-height:1.43;margin-top:.3em}
+ .xr .x45-row {gap:.32em;margin-top:.26em}
+}

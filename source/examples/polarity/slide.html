@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>分子的空间结构与极性 · 互动课件</title>
+<style>
+__CSS__
+</style>
+</head>
+<body>
+<div id="line"></div>
+<main id="sheet" aria-labelledby="title">
+ <section id="page"></section>
+ <canvas id="ink" hidden aria-label="板书笔迹"></canvas>
+</main>
+<nav id="nav" aria-label="课件控制">
+ <button data-action="index" title="按页选择" aria-label="选择页码">__ICON_Grid2x2__<span id="counter"></span></button>
+ <button data-action="notes">__ICON_BookOpen__<span>讲稿</span></button>
+ <button data-action="pen" aria-pressed="false">__ICON_PenLine__<span>批注</span></button>
+ <div id="tools" hidden><button data-action="undo">__ICON_Undo2__<span>撤销</span></button><button data-action="clear">__ICON_Eraser__<span>清空</span></button></div>
+ <button data-action="full">__ICON_Maximize__<span id="full">全屏</span></button>
+ <span class="grow"></span>
+ <button data-action="prev" aria-label="上一页">__ICON_ChevronLeft__<span>上一页</span></button>
+ <button data-action="next" class="primary"><span id="next">下一页</span>__ICON_ChevronRight__</button>
+</nav>
+<dialog id="dialog" aria-labelledby="dialogTitle"><header><h2 id="dialogTitle"></h2><button id="done" class="primary" data-action="close">__ICON_X__返回</button></header><section id="dialogBody"></section></dialog>
+<div id="live" role="status" aria-live="polite"></div>
+<noscript>这份课件需在启用 JavaScript 的浏览器中打开，内容可离线使用。</noscript>
+<script id="source" type="application/json">__DATA__</script>
+<script>__CODE__</script>
+</body></html>

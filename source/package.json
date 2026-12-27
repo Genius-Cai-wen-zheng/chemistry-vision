@@ -1,0 +1,23 @@
+{
+  "name": "chemistry-vision",
+  "version": "1.0.0",
+  "private": true,
+  "description": "高中化学教学演示、教材检索与本机课件素材服务",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "build": "bash build.sh",
+    "test": "node tools/model_classes.cjs && node tools/boardcheck.cjs && node tools/glbcheck.cjs",
+    "test:server": "cd server && go test -count=1 ./...",
+    "serve": "python -m http.server 3547 --directory dist --bind 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide": "0.544.0",
+    "three": "0.174.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "gltf-validator": "2.0.0-dev.3.10"
+  }
+}

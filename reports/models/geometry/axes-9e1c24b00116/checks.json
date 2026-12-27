@@ -1,0 +1,384 @@
+{
+  "before": {
+    "dist/app.js": "9e1c24b001162debf27d619dfdda41c46ed240a4d1d5e6edc2f3f20bfa25c72a",
+    "dist/data/models.json": "a0eaecda54662788c9f4dd14b9fffcc77befa866537e48de8394233ccc049819",
+    "src/render3d.js": "4f034332acbe668f331f27d1614dcd9acadd055292210486befcf78334b1e899",
+    "src/raycast.js": "eeee4db4dc32cfd9d071b2880e1a6ca007c8dfa89036b2e1dc8ab2e383b7842f"
+  },
+  "after": {
+    "dist/app.js": "1eb153f566a2d27dbec02bd2e80950d733a551956ec2735c9ce3eb02e1e42e60",
+    "dist/data/models.json": "a0eaecda54662788c9f4dd14b9fffcc77befa866537e48de8394233ccc049819",
+    "src/render3d.js": "d906120fe317a6d7b49c05b0b961887952f98b0aa816618c9b1373467e7126ce",
+    "src/raycast.js": "eeee4db4dc32cfd9d071b2880e1a6ca007c8dfa89036b2e1dc8ab2e383b7842f"
+  },
+  "batch": [
+    {
+      "c60": {
+        "app_sha256": "9e1c24b001162debf27d619dfdda41c46ed240a4d1d5e6edc2f3f20bfa25c72a",
+        "mode": "software",
+        "pipeline": "raycast-zbuffer",
+        "browser": "156.0.8078.79",
+        "renderer": "CPU ray",
+        "hiddenSymbolPixels": 0,
+        "visibleSymbolPixels": 94,
+        "visibleAtom": 1,
+        "blockedClick": {
+          "point": [
+            469.12891843362644,
+            547.8408515746352
+          ],
+          "clear": 0,
+          "text": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+          "atom": 58
+        },
+        "frontClick": {
+          "point": [
+            669.2338277995314,
+            439.4260192989933
+          ],
+          "clear": 1,
+          "text": "C·#1　再选一点测距",
+          "atom": 1
+        },
+        "exposedClick": {
+          "point": [
+            468.12891843362644,
+            567.8408515746352
+          ],
+          "clear": 1,
+          "text": "C·#58　再选一点测距",
+          "atom": 58
+        },
+        "errors": [],
+        "external": [],
+        "pass": true
+      },
+      "axes": {
+        "app_sha256": "9e1c24b001162debf27d619dfdda41c46ed240a4d1d5e6edc2f3f20bfa25c72a",
+        "renderer": "CPU ray",
+        "checks": [
+          {
+            "name": "C2H2",
+            "defaultCount": 3,
+            "alignedCount": 1,
+            "overlapDrag": [
+              -15.918145904247137,
+              -176.39048537478425
+            ],
+            "axialDrag": [
+              -157.2111389059433,
+              14.187328990906046
+            ],
+            "axisExpected": 3,
+            "axisPicked": 3,
+            "axisMessage": "乙炔 · 氢原子 · 模型序号 #3",
+            "stepDeg": 0.40174093919324466,
+            "uniqueFrames": 9,
+            "samplingGrids": [
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ]
+            ],
+            "changedPixels": [
+              69,
+              301,
+              82,
+              56,
+              82,
+              86,
+              54,
+              78
+            ],
+            "pass": true
+          },
+          {
+            "name": "C2H4",
+            "defaultCount": 2,
+            "alignedCount": 1,
+            "overlapDrag": [
+              32.275404771654706,
+              -174.14157730595738
+            ],
+            "axialDrag": [
+              -141.13102143405595,
+              -26.15722743005961
+            ],
+            "axisExpected": 1,
+            "axisPicked": 1,
+            "axisMessage": "乙烯 · 碳原子 · 模型序号 #1",
+            "stepDeg": 0.40174093919324466,
+            "uniqueFrames": 9,
+            "samplingGrids": [
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ],
+              [
+                383,
+                692
+              ]
+            ],
+            "changedPixels": [
+              199,
+              457,
+              164,
+              192,
+              193,
+              184,
+              186,
+              162
+            ],
+            "pass": true
+          }
+        ],
+        "errors": [],
+        "external": []
+      }
+    },
+    {
+      "c60": {
+        "app_sha256": "9e1c24b001162debf27d619dfdda41c46ed240a4d1d5e6edc2f3f20bfa25c72a",
+        "mode": "gpu",
+        "pipeline": "webgl-mesh",
+        "browser": "156.0.8078.79",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "hiddenSymbolPixels": 0,
+        "visibleSymbolPixels": 94,
+        "visibleAtom": 1,
+        "blockedClick": {
+          "point": [
+            469.12891843362644,
+            547.8408515746352
+          ],
+          "clear": 0,
+          "text": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+          "atom": 58
+        },
+        "frontClick": {
+          "point": [
+            669.2338277995314,
+            439.4260192989933
+          ],
+          "clear": 1,
+          "text": "C·#1　再选一点测距",
+          "atom": 1
+        },
+        "exposedClick": {
+          "point": [
+            468.12891843362644,
+            567.8408515746352
+          ],
+          "clear": 1,
+          "text": "C·#58　再选一点测距",
+          "atom": 58
+        },
+        "errors": [],
+        "external": [],
+        "pass": true
+      },
+      "axes": {
+        "app_sha256": "1eb153f566a2d27dbec02bd2e80950d733a551956ec2735c9ce3eb02e1e42e60",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "checks": [
+          {
+            "name": "C2H2",
+            "defaultCount": 3,
+            "alignedCount": 1,
+            "overlapDrag": [
+              -15.918145904247137,
+              -176.39048537478425
+            ],
+            "axialDrag": [
+              -157.2111389059433,
+              14.187328990906046
+            ],
+            "axisExpected": 3,
+            "axisPicked": 3,
+            "axisMessage": "乙炔 · 氢原子 · 模型序号 #3",
+            "stepDeg": 0.40174093919324466,
+            "uniqueFrames": 9,
+            "samplingGrids": [
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ]
+            ],
+            "changedPixels": [
+              72,
+              76,
+              74,
+              72,
+              67,
+              70,
+              65,
+              75
+            ],
+            "pass": true
+          },
+          {
+            "name": "C2H4",
+            "defaultCount": 2,
+            "alignedCount": 1,
+            "overlapDrag": [
+              32.275404771654706,
+              -174.14157730595738
+            ],
+            "axialDrag": [
+              -141.13102143405595,
+              -26.15722743005961
+            ],
+            "axisExpected": 1,
+            "axisPicked": 1,
+            "axisMessage": "乙烯 · 碳原子 · 模型序号 #1",
+            "stepDeg": 0.40174093919324466,
+            "uniqueFrames": 9,
+            "samplingGrids": [
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ],
+              [
+                451,
+                814
+              ]
+            ],
+            "changedPixels": [
+              203,
+              177,
+              194,
+              200,
+              188,
+              176,
+              203,
+              174
+            ],
+            "pass": true
+          }
+        ],
+        "errors": [],
+        "external": []
+      }
+    }
+  ]
+}

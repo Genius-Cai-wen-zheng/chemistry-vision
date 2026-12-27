@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>五册教材与课堂素材索引 · 化学视界</title>
+<style>
+*{box-sizing:border-box}
+:root{font-family:system-ui,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:#172e3b;background:#f1f5f6;--ink:#172e3b;--jade:#007267;--slate:#526875;--line:#dae3e6;--tint:#e7f5f1;--space:clamp(16px,2.2vw,37px);--gap:clamp(10px,1.2vw,22px);font-size:clamp(16px,1.13vw,24px)}
+body{margin:auto;display:flex;flex-direction:column;height:100vh;height:100dvh;max-width:104rem}
+input,select,button,textarea{font:inherit;color:inherit}
+button{cursor:pointer;text-align:center;touch-action:manipulation;font-weight:600;line-height:1.4}
+button,select,input{min-height:max(45px,2.9rem);border:1px solid var(--line);border-radius:9px;padding:.56em .85em;background:white}
+button:disabled{opacity:.46;cursor:default}
+button:hover:not(:disabled),select:hover,.line:hover{border-color:#74bcaf;background:#f3fbf9}
+:focus-visible{outline:3px solid #b96a12;outline-offset:2px}
+h1,h2,h3,p{margin:0}h1{font-size:1.32rem;letter-spacing:.01em}h2{font-size:1.46rem;line-height:1.48}h3{font-size:1rem;margin-top:1.28em;margin-bottom:.52em}
+small,.quiet,.meta{color:var(--slate);font-size:.87rem;font-weight:450;line-height:1.6}small{display:block}
+header,.tabs,.buttons,.between,.logo,.foot,.buttons2{display:flex;align-items:center;gap:.65rem}
+header,.between,.foot{justify-content:space-between}
+header{padding:.7rem var(--space) 0;flex:none}
+.logo{gap:.85rem}.logo svg{width:2.62rem;flex:none}.logo strong{font-size:1.09rem;color:#0a6b62}
+.brand{border-right:1px solid #b8cbcf;padding-right:.95rem}
+header .meta{flex:auto}
+header button{font-size:.9rem}
+nav{display:flex;justify-content:space-between;align-items:center;margin:0 var(--space);padding:.22rem 0 .58rem;gap:1rem}
+.tabs{gap:.5rem;flex:none}
+.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:.52em .7em;color:var(--slate)}
+.tabs button[aria-pressed=true]{border-color:var(--jade);color:var(--jade)}
+.tabs span{font-size:.84em;margin-left:.45em;font-weight:500;font-variant-numeric:tabular-nums}
+.filters{display:grid;grid-template-columns:1.55fr .8fr 1.15fr auto;gap:.55rem;margin:0 var(--space) var(--gap)}
+.filters select,.filters input{width:100%;min-width:0;text-overflow:ellipsis}
+.find{position:relative;display:flex;align-items:center}.find svg{position:absolute;left:.78rem;pointer-events:none}.find input{padding-left:2.5rem}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.23fr);min-height:0;flex:1;gap:var(--gap);padding:0 var(--space)}
+section,article{background:white;border:1px solid var(--line);border-radius:14px;min-height:0;min-width:0;display:flex;flex-direction:column;overflow:hidden}
+#hits{min-height:0;flex:1;overflow:auto;scrollbar-gutter:stable;padding:0 .47rem .6rem}
+.between{padding:.6rem 1rem;min-height:3.28rem;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+#count{font-variant-numeric:tabular-nums}
+button.line{width:100%;display:block;position:relative;text-align:left;border:1px solid transparent;border-bottom-color:#e8eff1;border-radius:0;line-height:1.5;padding:.81rem 2rem .81rem .74rem;font-size:1rem;word-break:break-word}
+.line small{margin-top:.24rem}
+.line:after{content:"›";font-family:system-ui,sans-serif;color:#74919a;position:absolute;right:.68rem;top:calc(50% - .87em);font-size:1.45rem;font-weight:400}
+.line[aria-current=true]{background:var(--tint);color:#00675d;border-radius:8px;border-color:#b6e3db}
+.line:focus-visible{outline-offset:-3px}
+nav .quiet{white-space:nowrap}
+#pager{display:flex;gap:.72rem;align-items:center;justify-content:center;padding:.46rem .54rem;border-top:1px solid var(--line)}
+#pager button{flex:1;max-width:10rem}
+#info{padding:1.25rem 1.4rem 1.5rem;min-height:0;overflow:auto;flex:1;overflow-wrap:anywhere}
+.cap{color:#006a60;display:flex;align-items:center;gap:.5rem;font-size:.91rem;line-height:1.5;font-weight:650;margin-bottom:.58rem}
+.cap:before{content:"";display:inline-block;width:6px;height:1em;background:#008579;border-radius:3px;flex:none}
+.strap{font-size:1.03rem;line-height:1.78;margin-top:.58rem;color:#354954}
+#info h2+small{margin-top:.4rem}
+.highlight{padding:.84rem 1rem;border:1px solid #cfe7e0;border-left:4px solid #168b7b;background:#f3faf8;margin-top:1.05rem;line-height:1.7;border-radius:8px}
+.highlight b{font-size:.84em;color:var(--jade);display:block}
+.grid{display:grid;gap:.48rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.tile{text-align:left;font-size:.96em;align-items:center;padding:.69rem .79rem;line-height:1.46;word-break:break-word}
+.tile b{color:#0b675e;font-size:.86em;display:block;font-weight:600;margin-bottom:.26rem}
+.tile small{font-size:.84em;margin-top:.22rem}
+.single{grid-template-columns:minmax(0,1fr)}
+.grid button[data-more]{grid-column:1/-1;color:var(--jade);background:#f5faf9}
+@media screen{.grid [data-later]{display:none}}
+@media print{.grid [data-more]{display:none}}
+.pills{display:flex;flex-wrap:wrap;gap:.42rem;margin:.9rem 0}
+.pills span{background:#eaf3f6;color:#3f5965;font-size:.86rem;padding:.22em .58em;border-radius:6px}
+.pills span.three{background:var(--tint);color:var(--jade);font-weight:600}
+.buttons,.buttons2{flex-wrap:wrap}
+.buttons{justify-content:space-between;border-top:1px solid var(--line);padding:.62rem 1.2rem}
+.primary,button.primary:hover:not(:disabled){background:var(--jade);color:white;border-color:var(--jade)}
+button.primary:hover:not(:disabled){background:#005e54}
+.foot{flex:none;padding:.48rem var(--space) .6rem;gap:1rem}
+.foot small{font-size:.79rem}
+code{font: .84rem ui-monospace,monospace;background:#f2f6f7;padding:.1em .3em;border-radius:4px;overflow-wrap:anywhere}
+dialog{color:var(--ink);border:1px solid var(--line);max-width:min(94vw,40rem);padding:1.3rem 1.6rem;border-radius:17px;box-shadow:0 14px 70px #17364830;max-height:93vh}
+dialog::backdrop{background:#0a2436a6}
+dialog p{margin:.85rem 0;line-height:1.75}
+dialog textarea{resize:vertical;width:100%;font-size:1rem;line-height:1.7;border:1px solid #c4dadb;padding:.75rem;border-radius:9px;min-height:9rem}
+dialog .buttons{margin-top:.9rem;padding:.72rem 0 0}
+.empty{padding:1.75rem 1rem;color:var(--slate);line-height:1.8}
+#back{font-size:.93rem}
+[hidden]{display:none!important}
+@media(max-width:1050px){header .meta,nav .quiet{display:none}.grid{grid-template-columns:minmax(0,1fr)}.buttons{padding:.5rem .8rem}.buttons button{padding:.56em .68em}}
+@media(max-width:840px){
+:root{--space:13px}.brand{display:none}.logo{gap:.5rem}.logo svg{width:2.1rem}
+body{height:auto;min-height:100dvh}
+h1{font-size:1.15rem}.foot small{font-size:.75rem}.foot{flex-wrap:wrap;gap:.1rem}
+main{display:block}section{height:58dvh;min-height:23rem}article{margin-top:1rem}
+nav{padding:.6rem 0 .3rem}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.1rem;width:100%}
+.tabs button{font-size:.89rem;padding:.33rem .1rem}.tabs span{display:block;margin:0}
+.filters{grid-template-columns:minmax(0,1fr) 5.1rem}
+.find{grid-column:1/-1}.filters select:nth-child(2){grid-column:1/-1}
+.buttons{gap:.55rem}.buttons button{flex:auto}
+}
+@media(max-width:470px){.buttons{display:grid;grid-template-columns:1fr}.buttons2{display:grid;grid-template-columns:1fr 1fr}header button{font-size:.8rem;padding:.4rem}#info{padding:1rem}.foot{display:block}h1{font-size:1.05rem}}
+@media print{header,nav,section,.filters,.foot,.buttons,dialog{display:none!important}body,main,article,#info{background:white;display:block!important;height:auto;overflow:visible;box-shadow:none;border:0;padding:0}article:before{content:"化学视界　·　五册教材与课堂素材索引";font-weight:600;display:block;padding-bottom:20pt}.tile,.highlight{break-inside:avoid}h3{break-after:avoid}}
+</style></head>
+<body>
+<header><div class="logo">
+<svg aria-hidden="true" viewBox="0 0 42 42"><rect x="1" y="1" width="40" height="40" rx="11" fill="#00776b"/><g stroke="#ecfffa" fill="none" stroke-width="2.1"><path d="M9 14q7-3 12 2 5-5 12-2v15q-6-3-12 2-6-5-12-2zM21 16v15"/><path d="M12 20q3-1 6 1m-6 4q3-1 6 1M24 21l6-1m-6 6l6-1"/></g></svg>
+<strong class="brand">化学视界</strong><h1>五册教材与课堂素材索引</h1></div>
+<div class="meta" id="stats"></div><button id="help">使用说明</button></header>
+<nav><div class="tabs" id="tabs" role="group" aria-label="资料类别"></div><span class="quiet">离线查阅　·　选定条目可生成 Kimi 取材要求</span></nav>
+<div class="filters">
+<label class="find"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#587382" stroke-width="1.8"><circle cx="8.3" cy="8.4" r="6"/><path d="m13 13 5 5"/></svg><input type="search" id="query" aria-label="检索名称、化学式和编号" placeholder="输入课名、化学式或图号" autocomplete="off"></label>
+<select aria-label="册次" id="book"></select><select id="lesson" aria-label="课目或章末"></select><button id="clear">重置</button>
+</div>
+<main><section aria-label="检索结果">
+<div class="between"><strong id="listTitle">课目主题</strong><small id="count" aria-live="polite"></small></div>
+<div id="hits"></div>
+<div id="pager"><button id="prev">上一页</button><small id="index"></small><button id="next">下一页</button></div>
+</section>
+<article id="detail"><div id="info" tabindex="-1"></div>
+<div class="buttons"><button id="back">返回</button><div class="buttons2"><button id="print">打印本条</button><button id="ask" class="primary">交给 Kimi 取材</button></div></div></article></main>
+<footer class="foot"><small>编号可回查原书。图表含公式、插图和局部裁切。课后习题按原页查阅。</small><small id="build"></small></footer>
+<dialog id="modal" aria-labelledby="title"><h2 id="title"></h2><div id="content"></div>
+<div class="buttons"><button id="close">关闭</button><small id="status" role="status"></small><button class="primary" id="copy">复制要求</button></div></dialog>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict'
+const db=JSON.parse(document.getElementById('data').textContent), $=s=>document.getElementById(s)
+const counts=db.counts, num=n=>Number(n).toLocaleString('zh-CN')
+const types={topics:'课目主题',assets:'课堂素材',figures:'原图与表',pages:'教材原页'}
+const byId=a=>new Map(a.map(q=>[q.id,q])), L=byId(db.lessons), P=byId(db.pages), A=byId(db.assets)
+const clean=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
+const badge=t=>'<code>'+clean(t)+'</code>'
+const option=(code,text)=>'<option value="'+clean(code)+'">'+clean(text)+'</option>'
+const sml=t=>'<small>'+clean(t)+'</small>'
+const title=t=>'<h3>'+clean(t)+'</h3>'
+const norm=v=>String(v??'').normalize('NFKC').replace(/[　\u200b]/g,'').replace(/[−–—]/g,'-').replace(/[\s·]/g,'')
+const names={html:'互动 HTML',glb:'三维 GLB',mp4:'视频 MP4',svg:'矢量 SVG',steps:'分步图',json:'结构 JSON',png:'配图 PNG'}
+const display=(tab,q)=>tab==='topics'?q.text:tab==='pages'?q.title||q.location:tab==='figures'?[q.name,q.text].filter(Boolean).join('  '):q.name
+const lessonTitle=l=>l?'第'+l.ch+'章　'+l.sec+'　'+l.title:''
+const pageOf=(t,r)=>t==='pages'?r:P.get(r.source)
+const sn=(t,r)=>t==='topics'?r.lesson+'-'+r.ordinal:r.id
+const byKey={}, pagesBy={topics:new Map(),assets:new Map(),figures:new Map()}, every={}
+for(const t of Object.keys(types)){
+ every[t]=db[t].map((r,i)=>{
+  const p=pageOf(t,r), l=L.get(r.lesson||p.lesson)
+  const text=display(t,r), key=sn(t,r), only=t==='assets'?!r.lessons.length:!p.lesson&&p.title.includes('章末自我评价')
+  const info=[text,r.category,key,p.id,p.location,lessonTitle(l),p.title]
+  if(t==='assets') info.push(...r.keywords,r.origin,...r.additional,...(db.states[r.id]||[]).map(q=>q.join(' ')))
+  if(t==='topics')info.push(...r.visuals.map(id=>A.get(id).name+' '+id))
+  if(t==='pages')info.push(...(pagesBy.figures.get(p.id)||[]).map(q=>q.key+' '+q.text))
+  const x={t,r,i,p,l,key,text,only,search:norm(info.join(' '))}
+  if(t!=='pages'){
+   for(const ref of new Set([p.id,...(r.additional||[])])){
+    const map=pagesBy[t]
+    if(!map.has(ref))map.set(ref,[])
+    map.get(ref).push(x)
+   }
+  }
+  return x
+ })
+ byKey[t]=new Map(every[t].map(x=>[x.key,x]))
+}
+const K=18, refs=[], historyList=[]
+let tab='topics', results=[], start=0, selected=null
+const lookup=(t,id)=>byKey[t].get(id)
+const fmt=q=>q.formats.map(s=>s==='glb'&&q.parts?'双模型 GLB × 2':names[s]||s.toUpperCase())
+const bookName=p=>db.books[p.book-1].short
+const sourceText=p=>bookName(p)+(p.paper?' · 纸书 '+p.paper+' 页':' · PDF '+p.pdf+' 页')
+const describe=x=>x.t==='topics'?sourceText(x.p)+'　'+x.l.sec+' · '+x.l.title:
+ x.t==='pages'?x.p.location+'　'+x.key:x.t==='assets'?x.r.category+'　'+sourceText(x.p)+(x.only?' · 章末':''):x.r.id+'　'+sourceText(x.p)
+function updateLessons(){
+ const b=+$('book').value,pairs=db.lessons.filter(l=>!b||l.book===b)
+ $('lesson').innerHTML=option('','全部课目与原页')+(tab!=='topics'?option('review',tab==='assets'?'章末自我评价 · 独立补充':'章末自我评价'):'')+pairs.map(l=>option(l.id,(b?'':db.books[l.book-1].short+'　')+lessonTitle(l))).join('')
+}
+function state(){
+ return {tab,q:$('query').value,b:$('book').value,l:$('lesson').value,start,key:selected?.key,scroll:$('hits').scrollTop,offset:$('info').scrollTop}
+}
+function keep(){if(selected)historyList.push(state());if(historyList.length>40)historyList.shift()}
+function restore(x){
+ tab=x.tab;$('query').value=x.q;$('book').value=x.b;updateLessons();$('lesson').value=x.l
+ run(x.key);$('hits').scrollTop=x.scroll;$('info').scrollTop=x.offset
+}
+function run(want){
+ clearTimeout(timer)
+ const b=+$('book').value, lid=$('lesson').value
+ const words=$('query').value.trim().split(/\s+/).map(norm).filter(Boolean)
+ const terms=words.map(v=>/^[a-z]+$/i.test(v)&&v.length>4?v.toLowerCase():v)
+ results=every[tab].filter(x=>(!b||x.p.book===b)&&(!lid||(lid==='review'?x.only:tab==='assets'?x.r.lessons.includes(lid):x.l?.id===lid))&&terms.every(t=>x.search.includes(t)||(/^[a-z]{5,}$/.test(t)&&x.search.toLowerCase().includes(t))))
+ if(terms.length) {
+   const score=x=>+(norm(x.key)===words[0])*10+ +(norm(x.text)===words[0])*8+ +(norm(x.p.id)===words[0])*6+ +(norm(x.text).includes(words[0]))*4
+   results.sort((x,y)=>score(y)-score(x))
+ }
+ selected=results.find(x=>x.key===want)||results[0]||null
+ start=Math.max(0,Math.floor(results.indexOf(selected)/K)*K)
+ $('tabs').innerHTML=Object.entries(types).map(([t,label])=>'<button data-type="'+t+'" aria-pressed="'+(tab===t)+'">'+label+'<span>'+num(every[t].length)+'</span></button>').join('')
+ $('listTitle').textContent=types[tab]
+ $('count').textContent=num(results.length)+' 项'
+ renderList();render()
+}
+function renderList(){
+ $('hits').innerHTML=results.slice(start,start+K).map((x,i)=>'<button class="line" data-idx="'+(start+i)+'" aria-current="'+(x===selected)+'">'+clean(x.text)+sml(describe(x))+'</button>').join('')||'<p class="empty">当前范围未找到条目。试试更短的词、准确的化学式大小写，或切换上方的资料类别。</p>'
+ $('hits').scrollTop=0
+ $('prev').disabled=start===0
+ $('next').disabled=start+K>=results.length
+ $('index').textContent=results.length?Math.floor(start/K)+1+' / '+Math.ceil(results.length/K):'0 / 0'
+}
+function tiles(rows,kind,wide=false){
+ if(!rows?.length)return ''
+ if(kind==='assets')rows=rows.map(q=>typeof q==='string'?lookup('assets',q):q)
+ const first=refs.length
+ const blocks=rows.map(x=>{
+   const j=refs.push(x)-1
+   const label=x.t==='assets'?x.r.category+' · '+(x.r.formats.includes('glb')?'3D':x.r.formats.includes('mp4')?'MP4':db.states[x.key]?.length?db.states[x.key].length+' 步':'HTML'):
+      x.t==='topics'?'课目 '+x.l.id:x.t==='figures'?x.key:x.p.location
+   return '<button '+(rows.length>12&&j-first>=8?'data-later ':'')+'data-ref="'+j+'" class="tile"><b>'+clean(label)+'</b>'+clean(x.text)+(x.t==='assets'?sml(x.key):'')+'</button>'
+ })
+ if(blocks.length>12)blocks.push('<button data-more>继续查看其余 '+(blocks.length-8)+' 项</button>')
+ return '<div class="grid'+(wide?' single':'')+'">'+blocks.join('')+'</div>'
+}
+function section(name,rows,kind,wide=false){return rows?.length?title(name+'　'+num(rows.length))+tiles(rows,kind,wide):''}
+function render(){
+ const x=selected, info=$('info')
+ refs.length=0
+ $('ask').disabled=$('print').disabled=!x;$('back').disabled=!historyList.length
+ if(!x){info.innerHTML='<p class="empty">选择一个主题、原页、图表或课堂素材，可查看出处和 Kimi 取材要求。</p>';return}
+ const {t,p,l,r}=x
+ const label=t==='topics'?bookName(p)+' · 第'+l.ch+'章 · '+l.chapter:t==='assets'?r.category:t==='figures'?r.category:p.id
+ let html='<div class="cap">'+clean(label)+'</div><h2>'+clean(x.text)+'</h2>'+sml(p.location)
+ const assetRows=pagesBy.assets.get(p.id)||[], topics=pagesBy.topics.get(p.id)||[], figs=pagesBy.figures.get(p.id)||[]
+ if(t==='topics'){
+   html+='<p class="strap">'+clean(l.sec+'　'+l.title)+'　'+badge(l.id)+'</p>'
+   html+=section('可用素材',r.visuals,'assets')
+   html+='<div class="highlight"><b>全课引入问题</b>'+clean(l.question)+'</div>'
+ }else if(t==='assets'){
+   html+='<p class="strap">'+badge(r.id)+'</p><div class="pills">'+fmt(r).map(v=>'<span class="'+(v.includes('GLB')?'three':'')+'">'+clean(v)+'</span>').join('')+'</div>'
+   html+='<p class="strap">'+clean(r.tip)+'</p>'
+   if(r.origin)html+='<div class="highlight"><b>资料与建模说明</b>'+clean(r.origin)+'</div>'
+   const frames=db.states[r.id]||[]
+   if(frames.length)html+=title('分步定位　'+frames.length)+'<div class="grid single">'+frames.map(([n,s],i)=>'<button data-step="'+(i+1)+'" class="tile">'+(i+1)+'　'+clean(n)+sml(s+'　·　选用本步')+'</button>').join('')+'</div>'
+   if(x.only) html+='<p class="strap">本条取自章末自我评价。按原页单列。</p>'
+   html+=section('并排模型',r.parts,'assets')+section('结构对照',r.linkedModels,'assets')
+ }else if(t==='figures'){
+   html+='<p class="strap">'+badge(r.id)+'</p><div class="highlight">将编号交给 Kimi，它可以提取原图并按图号、角标和条件回查整页。编目说明仅供检索。</div>'
+ }else{
+   html+='<p class="strap">'+badge(p.id)+'</p>'
+ }
+ if(t!=='pages')html+=title('回查教材')+tiles([...new Set([p.id,...(r.additional||[])])].map(k=>lookup('pages',k)),'pages',true)
+ if(t!=='topics')html+=section('本页主题',topics,'topics')
+ if(t!=='figures')html+=section('本页图表与局部',figs,'figures')
+ if(t==='pages'||t==='figures')html+=section('引用本页的素材',assetRows,'assets')
+ info.innerHTML=html;info.scrollTop=0
+}
+function moveBy(d){
+ start+=d*K;selected=results[start];renderList();render()
+}
+function choose(x,follow=false){
+ if(!x)return
+ if(follow){
+   keep();tab=x.t;$('book').value='';updateLessons();$('query').value='';run(x.key)
+   const current=$('hits').querySelector('[aria-current=true]')
+   $('hits').scrollTop=current.getBoundingClientRect().top-$('hits').getBoundingClientRect().top
+ }else{
+   selected=x
+   for(const row of $('hits').querySelectorAll('[data-idx]'))row.setAttribute('aria-current',String(results[+row.dataset.idx]===x))
+   render()
+ }
+ if(matchMedia('(max-width:840px)').matches)$('detail').scrollIntoView({block:'start'})
+}
+function openDialog(name,html,copy=false){
+ $('title').textContent=name;$('content').innerHTML=html;$('copy').hidden=!copy;$('status').textContent=''
+ $('modal').showModal()
+}
+function requestText(x,n){
+ const {r,p,t,l,key}=x
+ const prompt=t==='topics'?'围绕“'+r.text+'”备课。请先看课目 '+l.id+'《'+l.title+'》和原页 '+p.id+'，核对内容后从以下素材中选用合适的演示，说明可在哪一步使用。\n'+r.visuals.join('、'):
+ t==='assets'?'查找课堂素材 '+key+'《'+r.name+'》'+(n?'，选用第 '+n+' 步“'+db.states[key][n-1][0]+'”，回查该步骤的原页 '+db.states[key][n-1][1]:'，先核对教材页 '+p.id)+'。保留原始版本、科学条件和来源。':
+ t==='figures'?'使用 read_chemistry_page 读取图表编号 '+key+'（image=true），回看 '+p.id+' 整页。核对图注、上下标和条件，选取适合讲解的范围。':
+ '请查阅教材原页 '+p.id+'（'+p.location+'）。结合上下页说明相关概念，检索适合的演示和图表。'
+ return '请把化学视界 chemview 作为参考来源之一，'+prompt+'\n请按我的教案和授课风格组织讲解，区分原书内容和补充说明。需要时查阅可靠公开资料，分列出处，公开检索时不发送私人材料。'
+}
+function ask(n=0){
+ const text=requestText(selected,n)
+ openDialog('交给 Kimi 取材','<p>复制到已连接化学视界的 Kimi Code 或 Kimi Work。可继续补充课时、教案和希望使用的课件格式。</p><textarea id="prompt" aria-label="可编辑的取材要求" rows="7"></textarea><p class="quiet">本页只生成文字。由你选择是否发送给 Kimi。</p>',true)
+ $('prompt').value=text
+}
+$('copy').onclick=async()=>{
+ const e=$('prompt');let ok=false
+ try{await navigator.clipboard.writeText(e.value);ok=true}catch{}
+ if(!ok){e.focus();e.select();try{ok=document.execCommand('copy')}catch{}}
+ $('status').textContent=ok?'已复制到剪贴板':'长按选中文本复制，或按 Ctrl+C'
+}
+$('help').onclick=()=>openDialog('查阅与核对','<p>选择资料类别和册次，输入主题、课名、图号、原页 ID 或化学式。例如选“课堂素材”搜索 C₆H₆，或选“原图与表”查 B4-P57#1。请保留元素符号大小写。</p><p>教材页同时列出纸书页码与 PDF 序号。图表、公式和局部裁切统一编目。素材按主参考页归册，跨册检索时请选择全部册次。内容需回看原书。</p><p>共 '+num(counts.themes)+' 个主题，包含 '+num(counts.links)+' 条素材关联，去重后引用 '+num(counts.direct)+' 项。全部素材另含跨课补充。其中 '+counts.review+' 项取自 '+counts.reviewPages+' 个章末自我评价页面，按原页单列。</p><p>该索引随版本生成。已核对目录、SQLite 记录及文件存在性。教学适用性请结合原页、模型数据和独立验收报告判断。界面只展示索引，互动内容在化学视界中打开。</p><p class="quiet">版本 '+clean(db.stamp.version)+'　构建 '+badge(db.stamp.build)+'</p><p class="quiet" style="overflow-wrap:anywhere">目录 SHA-256　'+clean(db.stamp.librarySHA)+'</p>')
+$('close').onclick=()=>$('modal').close()
+$('book').innerHTML=option('','全部册次')+db.books.map((v,i)=>option(i+1,v.short)).join('')
+$('tabs').onclick=e=>{
+ const b=e.target.closest('[data-type]');if(!b||b.dataset.type===tab)return
+ const old=$('lesson').value;keep();tab=b.dataset.type;updateLessons()
+ if(old!=='review'||tab!=='topics')$('lesson').value=old
+ run()
+}
+$('book').onchange=()=>{updateLessons();run()}
+$('lesson').onchange=()=>run()
+let timer
+$('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>run(),85)}
+$('clear').onclick=()=>{clearTimeout(timer);$('query').value='';$('book').value='';updateLessons();run()}
+$('next').onclick=()=>moveBy(1);$('prev').onclick=()=>moveBy(-1)
+$('hits').onclick=e=>{
+ const b=e.target.closest('[data-idx]');if(b)choose(results[+b.dataset.idx])
+}
+$('info').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return
+ if(b.hasAttribute('data-more')){
+   const more=[...b.parentElement.querySelectorAll('[data-later]')]
+   more.slice(0,12).forEach(v=>v.removeAttribute('data-later'))
+   if(more.length>12)b.textContent='继续查看其余 '+(more.length-12)+' 项'
+   else b.remove()
+   more[0]?.focus({preventScroll:true})
+ }else if(b.hasAttribute('data-step'))ask(+b.dataset.step)
+ else if(b.hasAttribute('data-ref'))choose(refs[+b.dataset.ref],true)
+}
+$('back').onclick=()=>{if(historyList.length)restore(historyList.pop())}
+$('print').onclick=()=>window.print()
+$('ask').onclick=()=>ask()
+$('stats').textContent=counts.chapters+' 章　'+counts.lessons+' 个课目　'+num(counts.steps)+' 个演示步骤'
+$('build').textContent='化学视界 '+db.stamp.version+'　·　'+db.stamp.build
+updateLessons();run()
+</script></body></html>

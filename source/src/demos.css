@@ -1,0 +1,86 @@
+.demoHead h1{font-size:1.5em}
+.demoHead .seg{gap:.35rem}.demoHead .seg button{padding:.55rem 1rem}
+.dGrid{grid-template-columns:minmax(0,1fr) clamp(318px,25vw,480px)}
+.demoDisplay{padding:1.1em 1.35em;gap:.5em;min-height:500px}
+.dTitle{color:#263d52;border-bottom:1px solid var(--edge);padding-bottom:.75em}.dTitle h2{font-size:1.34em}
+.stageD{display:flex;flex-direction:column;justify-content:center;gap:.7em;min-height:0}
+.dFoot{border-top:1px solid var(--edge);padding-top:.85em}.controlD{padding:1.28em;gap:1em;line-height:1.6}
+.controlD>.notebox{margin:.1em 0 0}
+.controlD>*{flex:none}.controlD .seg button{font-size:.95rem;padding:.3rem .56rem}
+.dSlider output{font-weight:650;color:var(--teal);font-variant-numeric:tabular-nums}
+.dSlider input{display:block;margin:0;min-height:34px}
+.stageD svg:not(.ico){width:100%;flex:1;min-height:0;overflow:visible;user-select:none}
+.stageD text{font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+.readouts{display:flex;align-items:stretch;justify-content:space-evenly;gap:.5rem;margin-top:.42rem;text-align:center;font-variant-numeric:tabular-nums}
+.readouts>div{flex:1}.readouts>div+div{border-left:1px solid var(--edge)}
+.readouts b{display:block;color:#12374c;font-size:1.6rem;line-height:1.5}.readouts>div:first-child b{color:var(--teal)}
+.chartKey{font-size:.93em}.amounts{display:flex;align-items:center;gap:1.2em;padding:0 .5rem .65rem;font-variant-numeric:tabular-nums}
+.amounts>div{flex:1;display:flex;gap:.6em;align-items:center;white-space:nowrap}
+.amounts>div div{flex:1;background:#e5edf5;border-radius:5px;height:.52em}.amounts span{display:block;border-radius:inherit;height:100%}
+.amounts small{min-width:5.5em;text-align:right}
+#swatchPH{display:flex;align-items:center;font-size:.95rem}#swatchPH i{display:block;border-radius:50%;width:1.25em;height:1.25em;margin-right:.5em;box-shadow:inset 0 0 0 1px #33465524}
+.pHSlide{padding:.25em .8em .5em;font-size:.9rem}.pHSlide input{margin:0}
+@media(max-height:810px){.demoDisplay{gap:.4em;padding:.85em 1.1em}.controlD{gap:.78em;padding:1em 1.2em}.dTitle{padding-bottom:.4em}.stageD{gap:.4em}.dFoot{padding-top:.55em}.readouts b{font-size:1.4em}.pHSlide{padding:.05em .8em}}
+@media(max-width:1180px){.demoHead .seg button{padding:.35em .65em}.dGrid{grid-template-columns:1fr 285px}.demoDisplay{padding:.8em}.controlD{padding:1em}.amounts{gap:.25rem}.amounts>div{gap:.3em}.chartKey{font-size:.82em}}
+@media(max-width:1000px){.demoHead h1{display:none}.dTitle h2{font-size:1rem}.demoHead .seg{flex:1}.dFoot button{padding:.35em .5em}}
+@media(max-width:800px){.demoDisplay{min-height:0;overflow:auto!important}.stageD{flex:none;min-height:320px;overflow:auto}.stageD svg:not(.ico){min-width:540px;min-height:260px}.readouts b{font-size:1rem}.amounts{min-width:510px}.dGrid .controlD{overflow:visible}.dTitle,.dFoot{font-size:.84rem}.demoHead .seg button{font-size:.85rem;flex-direction:column}.chartKey{justify-content:flex-start}.demoHead .seg{gap:0}}
+.halfEq{display:grid;gap:.25em}.halfEq b{font-size:.87em;color:var(--muted)}.halfEq p{font-size:1.13em;font-weight:600}.halfEq p+b{margin-top:.6em}
+.cellData{display:flex;justify-content:space-around;gap:.7em;flex-wrap:wrap;margin:.6rem 0;color:var(--sub);font-size:.94em;font-variant-numeric:tabular-nums}.cellData b{color:var(--teal)}
+.statusCell{font-size:.92em;color:var(--teal)}.ionTally{background:#eef6f9;padding:1em;border-radius:12px}.ionTally>div{display:grid;grid-template-columns:1fr 1fr;gap:.6em;margin:.8em 0}.ionTally>b{color:var(--teal)}
+#mixProgress{flex:1;min-width:120px}.mixEq{text-align:center;display:grid;gap:.4em;padding-bottom:.65rem}.mixEq b{font-size:1.6em}
+.orgPath{text-align:center;line-height:1.55}.orgTitle{font-family:"Segoe UI",sans-serif;font-size:clamp(18px,1.78vw,36px);font-weight:600;color:var(--deep)}
+.orgScenes{flex:1;min-height:145px;display:flex;align-items:center}.orgMain{display:flex;flex-direction:column;flex:1;min-width:0;align-items:center;height:100%}.orgMain button{font-size:.92em}.reactionArr{font-size:3em;color:var(--teal)}
+.orgTotals{display:flex;align-items:center;justify-content:center;gap:.7rem;flex-wrap:wrap}.molPart{font-size:.89em;padding:.3em .7em;background:#f5f9fb}.molPart img{width:3em}.orgCheck span{display:inline-flex;align-items:center;font-size:.9em;color:#2c6d6a;margin:0 .8em}
+.routeList{display:grid;grid-template-columns:1fr 1fr;gap:.45rem}
+.routeList button{font-size:.92em;padding:.3em .25em}
+@media(max-width:1250px){.molPart img{display:none}.orgTotals{gap:.4rem}.molPart{padding:.25em .4em}.routeList{font-size:.94em}}
+@media(max-width:800px){.orgScenes{min-height:220px;flex:none}.orgMain button{font-size:.8em;white-space:normal}.orgTotals{flex-wrap:wrap}.reactionArr{font-size:1.5rem}.orgCheck span{font-size:.78em}}
+@media(max-width:1220px){.demoHead h1{display:none}.demoHead .seg{flex:1}}
+@media(max-width:925px){.demoHead .seg button{font-size:.88em;gap:.24em}.demoHead .seg button svg{display:none}}
+@media(max-width:680px){.demoHead .seg{flex-basis:100%}}
+
+.dFoot #eqProgress,.dFoot #cellProgress{flex:1 1 8em;min-width:4em;min-height:42px;margin-inline:.2em}
+.dFoot #eqState,.dFoot .statusCell{line-height:1.4;text-align:end;max-width:17em}
+@media(max-width:1100px){.dFoot #eqState,.dFoot .statusCell{max-width:9em;font-size:.86em}}
+
+@media(min-width:1001px) and (max-height:820px){
+ [data-visual="demos/balance"] .controlD{gap:.55em;line-height:1.48;padding:.85em 1em}
+ [data-visual="demos/balance"] .controlD .notebox{padding:.66em}
+ [data-visual="demos/balance"] .controlD .notebox p{margin-bottom:.35em}
+}
+
+.dTitle .microNote{color:var(--muted);letter-spacing:.02em}
+.demos .trajSlider button,.demos .controlD button,.demos .trajSlider input,.demos .dSlider input,.demos .pHSlide input,.demos #mixProgress{min-height:44px}
+.demos .trajSlider button{min-width:44px}
+@media(max-width:1120px){.demos .dTitle .microNote{font-size:.82em}.demos .dTitle{gap:.45em}}
+
+/* Keep the playback controls in view at 1024 × 600 and at common Windows scales. */
+@media(min-width:801px) and (max-height:745px){
+ .demos .dGrid{min-height:422px;grid-template-rows:minmax(0,1fr)}
+ .demos .demoDisplay{min-height:0}
+ .demos .dTitle,.demos .dFoot{flex:none}
+ .demos .dFoot #eqProgress,.demos .dFoot #cellProgress{min-height:44px}
+}
+@media(min-width:801px) and (max-height:695px){
+ main#app.demos{gap:7px;padding-block:7px;--tap:44px;font-size:15px}
+ main#app.demos .demoDisplay{gap:5px;padding:7px 12px}
+ .demos .dTitle{padding-bottom:4px}
+ .demos .dFoot{padding-top:4px}
+ .demos .stageD{gap:4px}
+ .demos .demoHead .seg{padding:3px}
+ .demos .demoHead .seg button{padding-block:4px}
+ .demos .orgStage .orgPath{gap:3px;padding:0}
+ .demos .orgStage .orgReading{padding:.36em .72em}
+ .demos .cellData{margin:.18rem 0}
+ .demos .mixEq{gap:3px;padding-bottom:.25rem}
+ .demos .stageD .energySVG:not(.ico){height:44px;margin-top:2px}
+ .demos .trajEnergy{font-size:13.5px}
+ .demos .trajReadouts{font-size:14px}
+ .demos .trajSlider{gap:.25rem}
+}
+@media(min-width:801px) and (max-height:580px){
+ .demos .dGrid{min-height:405px}
+ .demos .orgStage .orgScenes{min-height:120px}
+ .demos .trajMain{min-height:131px}
+ .demos .trajectory{min-height:100px}
+}

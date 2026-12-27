@@ -1,0 +1,88 @@
+/* 选择性必修 1 · 可投屏、可触摸的讲解图 */
+.rx3{
+ --rx3-m:#08796d;
+ --rx3-n:#21415b;
+ --rx3-p:#ae531d;
+ --rx3-b:#2c66a7;
+ width:100%;height:100%;min-width:0;min-height:0;container-type:inline-size;
+ color:var(--ink);font-variant-numeric:tabular-nums;overflow:auto;overscroll-behavior:contain;
+}
+.rx3-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(285px,29%,445px);height:100%;min-height:435px;gap:var(--gap)}
+.rx3-stage,.rx3-tools{display:flex;flex-direction:column;min-width:0;background:var(--paper);border:1px solid var(--edge);border-radius:15px}
+.rx3-stage{gap:.55em;padding:.9em 1.25em;justify-content:space-between}
+.rx3-tools{overflow:auto;gap:1em;padding:1em 1.2em}
+.rx3-equ{display:flex;flex-direction:column;align-items:center;gap:.2em;text-align:center}
+.rx3-equ strong{font-size:1.28em;color:var(--rx3-n);max-width:100%;overflow-wrap:anywhere}
+.rx3-equ span{font-size:.92em;color:var(--muted)}
+.rx3-numbers{display:flex;align-items:center;justify-content:space-evenly;gap:.3em;text-align:center}
+.rx3-numbers div{flex:1;min-width:0}
+.rx3-numbers div+div{border-left:1px solid var(--edge)}
+.rx3-numbers span{display:block;font-size:.92em;color:var(--sub)}
+.rx3-numbers strong{display:block;line-height:1.55;font-size:1.42em;color:var(--rx3-n);white-space:nowrap}
+.rx3-numbers div:first-child strong{color:var(--rx3-m)}
+.rx3-drawing{position:relative;min-height:260px;flex:1;user-select:none}
+.rx3-drawing>svg{position:absolute;inset:0;display:block;height:100%;width:100%;overflow:visible}
+.rx3-drawing text{font-family:"Segoe UI","Microsoft YaHei UI","Noto Sans CJK SC",sans-serif}
+.rx3-tools.rx3-dense{gap:.46em;padding:.70em 1em}
+.rx3-dense .rx3-hint{gap:.25em;padding-top:.5em}
+.rx3-dense .rx3-option{gap:.2em}
+.rx3-option[hidden]{display:none}
+.rx3-option{display:grid;gap:.35em;min-width:0}
+.rx3-option>strong,.rx3-option>label{font-size:.97em;display:flex;justify-content:space-between;align-items:center;gap:.6em;color:var(--sub);font-weight:600}
+.rx3 .rx3-option output{color:var(--rx3-m);white-space:nowrap;font-size:1.07em}
+.rx3-picks{display:grid;gap:5px;grid-template-columns:repeat(var(--count),minmax(0,1fr))}
+.rx3-picks button{padding:.34em .1em;white-space:pre-line;font-size:.98em}
+.rx3-picks button[aria-pressed=true]{background:#e0f4ed;color:#00685d;border-color:#8fcfbd;font-weight:700}
+.rx3 input[type=range]{display:block;min-height:var(--tap);margin:0}
+.rx3 .rx3-rangeline{display:flex;align-items:center;gap:.65em}
+.rx3-rangeline input{flex:1}
+.rx3-rangeline button{padding:0;min-width:var(--tap)}
+.rx3-hint{border-top:1px solid var(--edge);padding-top:.85em;display:grid;gap:.4em;overflow-wrap:anywhere}
+.rx3-hint strong{display:flex;gap:.42em;align-items:center;color:var(--rx3-n);font-size:1.02em}
+.rx3-hint strong .ico{color:#bf6a20}
+.rx3-hint p{color:var(--sub);line-height:1.72}
+.rx3-actions{margin-top:auto;display:flex;gap:.55em;align-items:center;flex-wrap:wrap}
+.rx3-actions button{flex:1;padding:.42em .52em}
+.rx3-player{border-top:1px solid var(--edge);display:flex;align-items:center;gap:.78em;padding-top:.72em}
+.rx3-player button{min-width:6em}
+.rx3-player input{flex:1}
+.rx3-player output{min-width:5em;text-align:right;color:var(--rx3-m);font-weight:650}
+.rx3-stream{animation:rx3-march 2.8s linear infinite}
+.rx3-stop .rx3-stream{animation-play-state:paused}
+@keyframes rx3-march{to{stroke-dashoffset:-96}}
+@container (min-width:1410px){.rx3-grid{font-size:1.03em}.rx3-drawing{min-height:310px}}
+@container (max-width:1120px){
+ .rx3-grid{gap:12px}
+ .rx3-stage{padding:.85em .9em}
+ .rx3-tools{padding:.8em 1em;gap:.65em}
+ .rx3-numbers strong{font-size:1.26em}
+ .rx3-numbers span{font-size:.88em}
+ .rx3-equ strong{font-size:1.18em}
+ .rx3-hint p{line-height:1.55}
+ .rx3-drawing{min-height:225px}
+ .rx3-player{gap:.48em}
+ .rx3-player button{min-width:5em;padding:.4em .7em}
+}
+@container (max-width:845px){
+ .rx3-grid{grid-template-columns:1fr;height:auto}
+ .rx3-stage{min-height:410px}
+ .rx3-drawing{min-height:230px;aspect-ratio:760/320}
+ .rx3-tools{display:grid;overflow:visible;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+ .rx3-hint{grid-column:1/-1}
+ .rx3-actions{grid-column:1/-1}
+}
+@container (max-width:595px){
+ .rx3-stage{padding:.75em .45em;gap:.36em;min-height:0}
+ .rx3-grid{font-size:.88rem}
+ .rx3-equ strong{font-size:1.1em}
+ .rx3-numbers{flex-wrap:wrap;row-gap:.5em}
+ .rx3-numbers div{min-width:8.1em}
+ .rx3-numbers strong{font-size:1.1em}
+ .rx3-tools{display:flex}
+ .rx3-tools>*{width:100%}
+ .rx3-drawing{overflow:auto;min-height:235px}
+ .rx3-drawing>svg{min-width:545px;overflow:hidden}
+ .rx3-player{flex-wrap:wrap}
+ .rx3-player input{order:5;flex:1 0 100%}
+ .rx3-player output{margin-left:auto}
+}

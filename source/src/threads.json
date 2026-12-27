@@ -1,0 +1,484 @@
+[
+  {
+    "summary": "光谱线的能量与两个允许能级之差对应。单条谱线不能唯一确定整个原子结构，还要结合更多谱线和其他实验证据。",
+    "group": "微观结构与性质",
+    "title": "原子模型的证据",
+    "question": "一条光谱线能告诉我们什么，不能告诉我们什么？",
+    "ids": [
+      "111",
+      "211",
+      "411",
+      "412"
+    ],
+    "visuals": [
+      "explore/x1-milestones",
+      "explore/x2-rutherford",
+      "explore/x4-lines",
+      "explore/x4-fill"
+    ]
+  },
+  {
+    "summary": "同一周期的核电荷数依次增大，电子排布随之变化。最外层电子排布的周期性变化，是元素性质周期性变化的重要原因。",
+    "group": "微观结构与性质",
+    "title": "周期律从何而来",
+    "question": "为什么同一周期元素的性质有规律地变化？",
+    "ids": [
+      "211",
+      "212",
+      "412",
+      "413"
+    ],
+    "visuals": [
+      "explore/x2-shell",
+      "explore/x2-radius",
+      "explore/x4-levels",
+      "explore/x4-trend"
+    ]
+  },
+  {
+    "summary": "二氧化碳中两个 C＝O 键方向相反、键偶极矩抵消。水为 V 形，两个 O—H 键的偶极矩不能完全抵消。",
+    "group": "微观结构与性质",
+    "title": "从轨道到分子极性",
+    "question": "水和二氧化碳都有极性键，为什么分子极性不同？",
+    "ids": [
+      "411",
+      "421",
+      "422",
+      "424"
+    ],
+    "visuals": [
+      "lab/cloud/2p_z",
+      "explore/x4-overlap",
+      "lab/mol/H2O/CO2",
+      "explore/x4-dipole"
+    ]
+  },
+  {
+    "summary": "分子式相同的物质可能连接方式不同。乙醇分子之间可形成氢键，二甲醚分子之间通常不能，因此两者沸点不同。",
+    "group": "微观结构与性质",
+    "title": "氢键与沸点",
+    "question": "为什么分子组成相同，沸点也可能差别很大？",
+    "ids": [
+      "231",
+      "522",
+      "424"
+    ],
+    "visuals": [
+      "lab/mol/CH3CH2OH/CH3OCH3",
+      "explore/x5-boiling",
+      "explore/x4-hbonds"
+    ]
+  },
+  {
+    "summary": "晶体中每个 Na⁺ 都和六个 Cl⁻ 等距相邻，反之亦然。NaCl 表示离子数之比，不能从晶格中截出一个独立的 NaCl 分子。",
+    "group": "微观结构与性质",
+    "title": "化学键与晶体",
+    "question": "离子晶体里可以找到独立的氯化钠分子吗？",
+    "ids": [
+      "221",
+      "423",
+      "432",
+      "431"
+    ],
+    "visuals": [
+      "explore/x2-dots",
+      "explore/x4-neighbor",
+      "lab/solid/NaCl",
+      "explore/x4-share"
+    ]
+  },
+  {
+    "summary": "按分散质粒子尺度划分分散系，与按微粒排列有序程度描述聚集状态是不同的分类角度。液晶可流动，同时具有一定的取向有序性。",
+    "group": "微观结构与性质",
+    "title": "物质的聚集状态",
+    "question": "观察尺度改变后，用什么证据区分分散系、晶体和液晶？",
+    "ids": [
+      "121",
+      "433",
+      "431"
+    ],
+    "visuals": [
+      "explore/x1-dispersion",
+      "explore/x4-order",
+      "explore/x4-anisotropy"
+    ]
+  },
+  {
+    "summary": "海水中的溴主要以 Br⁻ 存在。将 Br⁻ 氧化为 Br₂ 后，再利用溴在不同介质中的分配或挥发性差异分离、富集。",
+    "group": "元素转化与环境",
+    "title": "卤素与海水资源",
+    "question": "海水中的溴以什么形式存在，怎样将其转化并分离？",
+    "ids": [
+      "112",
+      "213",
+      "21P"
+    ],
+    "visuals": [
+      "explore/x1-chlorides",
+      "explore/x2-displace",
+      "explore/x2-partition"
+    ]
+  },
+  {
+    "summary": "有效氯含量、含氯物质的存在形式和消毒条件都要考虑。次氯酸与次氯酸根的比例随 pH 改变。含氯消毒剂严禁与酸性清洁剂混用。",
+    "group": "元素转化与环境",
+    "title": "含氯消毒剂",
+    "question": "消毒剂的有效成分和消毒效果跟哪些条件有关？",
+    "ids": [
+      "112",
+      "12P",
+      "332"
+    ],
+    "visuals": [
+      "explore/x1-chlorine",
+      "explore/x1-label",
+      "explore/x3-hydrolysis"
+    ]
+  },
+  {
+    "summary": "离子的颜色、沉淀或配合物可提供证据。检验前后的氧化还原、试剂引入和干扰离子都可能改变结论，要用对照辨别。",
+    "group": "元素转化与环境",
+    "title": "铁元素的检验",
+    "question": "出现颜色或沉淀，能否直接证明原样品里铁元素的价态？",
+    "ids": [
+      "121",
+      "131",
+      "42P",
+      "423"
+    ],
+    "visuals": [
+      "explore/x1-classify",
+      "explore/x1-ferrous",
+      "explore/x4-iron",
+      "explore/x4-ligands"
+    ]
+  },
+  {
+    "summary": "区分污染源、化学转化和减排手段。浓度变化还受气象与其他排放源影响，比较限行前后时要控制可比条件。",
+    "group": "元素转化与环境",
+    "title": "汽车尾气与空气质量",
+    "question": "怎样把污染物的转化、数据证据和交通方案联系起来？",
+    "ids": [
+      "132",
+      "13P",
+      "22P"
+    ],
+    "visuals": [
+      "explore/x1-scrubber",
+      "explore/x1-emission",
+      "explore/x2-exhaust"
+    ]
+  },
+  {
+    "summary": "氮气和氢气合成氨是放热可逆反应。较低温度有利于平衡产率，但反应较慢。催化剂能加快达到平衡，不能改变同温下的平衡常数。",
+    "group": "元素转化与环境",
+    "title": "氮循环与工业固氮",
+    "question": "合成氨的反应条件为什么要在速率和产率之间折中？",
+    "ids": [
+      "133",
+      "324",
+      "323"
+    ],
+    "visuals": [
+      "explore/x1-cycle",
+      "demos/balance",
+      "explore/x3-catalyst"
+    ]
+  },
+  {
+    "summary": "比较放热量要统一燃料用量的基准，说明初末态和产物物态。能量利用还涉及转换效率，不能只看反应热的数值。",
+    "group": "反应原理与能量",
+    "title": "燃料与能量衡算",
+    "question": "比较燃料的放热量前，需要统一哪些条件？",
+    "ids": [
+      "22P",
+      "222",
+      "311",
+      "31P"
+    ],
+    "visuals": [
+      "explore/x2-fuel",
+      "explore/x2-bondenergy",
+      "explore/x3-combustion",
+      "explore/x3-power"
+    ]
+  },
+  {
+    "summary": "氧化与还原分开后，电子沿外电路转移，电解质中离子迁移维持电荷平衡。原电池输出电能，电解池借外加电源推动反应。",
+    "group": "反应原理与能量",
+    "title": "氧化还原与电池",
+    "question": "能否把电子转移的过程分开，让电子经过外电路？",
+    "ids": [
+      "123",
+      "312",
+      "313"
+    ],
+    "visuals": [
+      "explore/x1-copper",
+      "demos/cell",
+      "explore/x3-discharge"
+    ]
+  },
+  {
+    "summary": "铁作阳极时失电子而腐蚀。用更易被氧化的金属作牺牲阳极，或通过外加电流使钢铁作阴极，可减缓相应电化学腐蚀。",
+    "group": "反应原理与能量",
+    "title": "金属腐蚀与保护",
+    "question": "同样是金属相连，为什么有的组合会保护铁，有的会加快腐蚀？",
+    "ids": [
+      "131",
+      "314",
+      "312"
+    ],
+    "visuals": [
+      "explore/x1-iron",
+      "explore/x3-protection",
+      "explore/x3-interface"
+    ]
+  },
+  {
+    "summary": "自发方向取决于给定条件和当前组成。可逆反应达到平衡时，正逆反应仍在进行，反应物不必耗尽。",
+    "group": "反应原理与能量",
+    "title": "反应方向与限度",
+    "question": "一个反应能够自发进行，是否意味着反应物一定耗尽？",
+    "ids": [
+      "311",
+      "321",
+      "322",
+      "32P"
+    ],
+    "visuals": [
+      "explore/x3-piston",
+      "explore/x3-gibbs",
+      "explore/x3-conversion",
+      "explore/x3-yieldplot"
+    ]
+  },
+  {
+    "summary": "速率与平衡是两个问题。升温通常使反应加快，而放热反应的平衡常数随温度升高而减小，在其他条件相同时平衡产率可降低。",
+    "group": "反应原理与能量",
+    "title": "从碰撞到化工生产",
+    "question": "为什么升高温度可能加快反应，却降低某些产物的平衡含量？",
+    "ids": [
+      "223",
+      "323",
+      "324",
+      "322"
+    ],
+    "visuals": [
+      "explore/x2-variable",
+      "demos/motion",
+      "explore/x3-nh3rate",
+      "explore/x3-so2"
+    ]
+  },
+  {
+    "summary": "用物质的量关系连接标准液浓度、滴定体积和待测液体积。先判断偏差影响哪个量，再代入计量关系分析最终结果。",
+    "group": "水溶液与定量分析",
+    "title": "溶液配制与滴定",
+    "question": "一次量取或读数偏差，会怎样传到浓度测量结果中？",
+    "ids": [
+      "113",
+      "122",
+      "331",
+      "334"
+    ],
+    "visuals": [
+      "explore/x1-flask",
+      "explore/x1-net",
+      "explore/x3-phscale",
+      "demos/ph"
+    ]
+  },
+  {
+    "summary": "盐溶液的酸碱性与相关离子的水解有关。比较电离平衡、水解平衡并结合电荷守恒，才能解释离子浓度的关系。",
+    "group": "水溶液与定量分析",
+    "title": "水解与酸碱性",
+    "question": "盐的水溶液一定呈中性吗？怎样用电离平衡和守恒判断？",
+    "ids": [
+      "122",
+      "331",
+      "332",
+      "334"
+    ],
+    "visuals": [
+      "explore/x1-saltions",
+      "explore/x3-water",
+      "explore/x3-hydrolysis",
+      "explore/x3-ionk"
+    ]
+  },
+  {
+    "summary": "有沉淀生成不等于某种离子消失。在给定温度的饱和溶液中，相关离子的平衡浓度受溶度积和共存离子影响。",
+    "group": "水溶液与定量分析",
+    "title": "沉淀和分离",
+    "question": "写下沉淀符号后，溶液里的相应离子就全部消失了吗？",
+    "ids": [
+      "122",
+      "333",
+      "334"
+    ],
+    "visuals": [
+      "explore/x1-ions",
+      "explore/x3-ksp",
+      "explore/x3-gravimetric"
+    ]
+  },
+  {
+    "summary": "食品膨松利用碳酸氢钠受热或与酸反应释放的 CO₂。制碱时，利用氨盐水吸收 CO₂ 后碳酸氢钠能在相应条件下结晶分离。",
+    "group": "水溶液与定量分析",
+    "title": "碳酸氢钠的用途与制备",
+    "question": "同一种物质在食品膨松与工业制碱中分别利用了什么性质？",
+    "ids": [
+      "113",
+      "11P",
+      "33P",
+      "333"
+    ],
+    "visuals": [
+      "explore/x1-stoichiometry",
+      "explore/x1-bubbles",
+      "explore/x3-carbonation",
+      "explore/x3-common"
+    ]
+  },
+  {
+    "summary": "同一分子式可对应多个构造异构体。先用组成限制可能结构，再以官能团反应和谱图证据逐步排除，必要时还要区分立体异构。",
+    "group": "有机结构与材料",
+    "title": "有机物分类与结构",
+    "question": "给出一个分子式，怎样确定可能的官能团和连接顺序？",
+    "ids": [
+      "231",
+      "511",
+      "512",
+      "51P"
+    ],
+    "visuals": [
+      "explore/x2-isomers",
+      "explore/x5-groups",
+      "explore/x5-cis",
+      "explore/x5-butanol"
+    ]
+  },
+  {
+    "summary": "以乙烯为例，加聚时碳碳双键转化为单键，相邻单体之间形成新的碳碳单键。比较链节与单体时还要核对侧基位置。",
+    "group": "有机结构与材料",
+    "title": "烃和合成材料",
+    "question": "烯烃单体中的双键在加聚后去了哪里？",
+    "ids": [
+      "232",
+      "513",
+      "521",
+      "52P",
+      "533"
+    ],
+    "visuals": [
+      "lab/mol/C2H6/C2H4",
+      "explore/x5-bromine",
+      "explore/x5-addition",
+      "explore/x5-interface",
+      "explore/x5-monomer"
+    ]
+  },
+  {
+    "summary": "在教材讨论的乙酸与乙醇酯化中，乙醇的氧保留在酯中。氧同位素标记能辨别仅凭总反应式无法判断的原子去向。",
+    "group": "有机结构与材料",
+    "title": "乙醇、乙酸和酯",
+    "question": "酯化时各原子去了哪里，怎样用实验证据区分解释？",
+    "ids": [
+      "233",
+      "522",
+      "524"
+    ],
+    "visuals": [
+      "lab/mol/CH3COOH/CH3COOCH2CH3",
+      "explore/x5-tracer",
+      "explore/x5-esterbalance"
+    ]
+  },
+  {
+    "summary": "麦芽糖有游离半缩醛羟基，可开环形成醛基。蔗糖的两个异头碳都参与糖苷键，未水解时没有这样的还原端。",
+    "group": "有机结构与材料",
+    "title": "糖类与食品",
+    "question": "麦芽糖和蔗糖分子式相同，为什么还原性不同？",
+    "ids": [
+      "23P",
+      "233",
+      "523"
+    ],
+    "visuals": [
+      "explore/x2-foodcarbon",
+      "explore/x2-sugars",
+      "lab/mol/alphamaltose/sucrose"
+    ]
+  },
+  {
+    "summary": "羰基的极性有助于解释甲醛的反应性。显色检验要有空白和标准作参照，不能只凭颜色深浅判断空气中甲醛造成的实际风险。",
+    "group": "有机结构与材料",
+    "title": "甲醛与人体健康",
+    "question": "怎样区分羰基的结构特征、检验证据和健康风险？",
+    "ids": [
+      "413",
+      "41P",
+      "523",
+      "524"
+    ],
+    "visuals": [
+      "explore/x4-neutral",
+      "explore/x4-mbth",
+      "explore/x5-polaraddition",
+      "explore/x5-fold"
+    ]
+  },
+  {
+    "summary": "合成目标决定成键、断键和反应次序。产物分离后还需用组成、光谱等独立证据验证结构，不能只凭反应路线认定产物。",
+    "group": "有机结构与材料",
+    "title": "合成路线与结构验证",
+    "question": "得到一种产物后，什么证据能支持我们原先的结构设想？",
+    "ids": [
+      "521",
+      "531",
+      "532",
+      "43P"
+    ],
+    "visuals": [
+      "explore/x5-beta",
+      "explore/x5-retro",
+      "explore/x5-evidence",
+      "explore/x4-methods"
+    ]
+  },
+  {
+    "summary": "聚合物中的配位环境、链段运动等会影响离子迁移。电池工作时，电解质中的离子传导与外电路的电子转移相配合。",
+    "group": "有机结构与材料",
+    "title": "从单体到电池材料",
+    "question": "为什么离子导体的结构和电池中的电荷迁移需要一起考虑？",
+    "ids": [
+      "52P",
+      "533",
+      "53P",
+      "312"
+    ],
+    "visuals": [
+      "explore/x5-network",
+      "explore/x5-alternating",
+      "explore/x5-lithium",
+      "explore/x3-fuel"
+    ]
+  },
+  {
+    "summary": "相同连接顺序不保证空间排列相同。真正的对映体互为镜像，不能只靠平移和旋转完全重合。比较时要把单键旋转造成的构象差异分开。",
+    "group": "有机结构与材料",
+    "title": "手性与分子建模",
+    "question": "两个模型外形相似，怎样判断是旋转关系还是镜像关系？",
+    "ids": [
+      "422",
+      "512",
+      "51P"
+    ],
+    "visuals": [
+      "lab/mol/halogenS/halogenR",
+      "lab/mol/alanineS/alanineR",
+      "lab/mol/2butanolS/2butanolR"
+    ]
+  }
+]

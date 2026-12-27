@@ -1,0 +1,198 @@
+{
+ "106978": {
+  "name": "Butane",
+  "rawSha256": "2e86fcb7536a0c502e1889ad17a414a563ac37138c42fe26d11fc834442f00b7",
+  "source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Units=SI&Mask=4",
+  "fus": [
+   {
+    "kelvin": 136.0,
+    "uncertainty": 3.0,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 8
+   }
+  ],
+  "boil": [
+   {
+    "kelvin": 273.0,
+    "uncertainty": 1.0,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 33
+   }
+  ]
+ },
+ "1120214": {
+  "name": "Undecane",
+  "rawSha256": "d3a4df0948b9a9ac3d8f14d18bba25807ae4dca90743c27aaae00524ddd76f1b",
+  "source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1120214&Units=SI&Mask=4",
+  "fus": [
+   {
+    "kelvin": 247.4,
+    "uncertainty": 0.8,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 25
+   }
+  ],
+  "boil": [
+   {
+    "kelvin": 468.0,
+    "uncertainty": 2.0,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 39
+   }
+  ]
+ },
+ "629505": {
+  "name": "Tridecane",
+  "rawSha256": "9ba8e6d4bfc2fbcd2f16d9598a03f8f634a2b041aa3f909e72407556d863b14a",
+  "source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C629505&Units=SI&Mask=4",
+  "fus": [
+   {
+    "kelvin": 268.0,
+    "uncertainty": 1.0,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 19
+   }
+  ],
+  "boil": [
+   {
+    "kelvin": 507.0,
+    "uncertainty": 2.0,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 9
+   }
+  ]
+ },
+ "593497": {
+  "name": "Heptacosane",
+  "rawSha256": "66d9d7bc01d3e3f4bd3673f972e9956ed3302e5eed01e7be5f95850fc6aa4744",
+  "source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C593497&Units=SI&Mask=4",
+  "fus": [
+   {
+    "kelvin": 332.0,
+    "uncertainty": 1.0,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 19
+   }
+  ]
+ },
+ "630035": {
+  "name": "Nonacosane",
+  "rawSha256": "f79f8d015819c64361899c3586302fe7511a33b0e0e17729b6c609073a22fe5f",
+  "source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C630035&Units=SI&Mask=4",
+  "fus": [
+   {
+    "kelvin": 337.0,
+    "uncertainty": 2.0,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 10
+   }
+  ],
+  "boil": [
+   {
+    "kelvin": 714.0,
+    "uncertainty": null,
+    "method": "N/A",
+    "reference": "Weast and Grasselli, 1989",
+    "averaged": null
+   }
+  ]
+ },
+ "71432": {
+  "name": "Benzene",
+  "rawSha256": "be29308c7e094fff684e077e57891f9240591e478a095c66d7e9c5c798b6a17c",
+  "source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Units=SI&Mask=4",
+  "fus": [
+   {
+    "kelvin": 278.64,
+    "uncertainty": 0.08,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 57
+   }
+  ],
+  "boil": [
+   {
+    "kelvin": 353.3,
+    "uncertainty": 0.1,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 147
+   }
+  ]
+ },
+ "106423": {
+  "name": "p-Xylene",
+  "rawSha256": "f993c147dcdbe57fbc3337eb580b739c17587d8439929e87c83f32e0a1425619",
+  "source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106423&Units=SI&Mask=4",
+  "fus": [
+   {
+    "kelvin": 286.3,
+    "uncertainty": 0.2,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 18
+   }
+  ],
+  "boil": [
+   {
+    "kelvin": 411.4,
+    "uncertainty": 0.5,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 59
+   }
+  ]
+ },
+ "106945": {
+  "name": "Propane, 1-bromo-",
+  "rawSha256": "d5187b0518a2d52eb9d054303a5d2aa2d6cff81cf33c3cfb73d3c2fcde1c286a",
+  "source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106945&Units=SI&Mask=4",
+  "fus": [
+   {
+    "kelvin": 162.7,
+    "uncertainty": null,
+    "method": "N/A",
+    "reference": "Van de Vloed, 1939",
+    "averaged": null
+   },
+   {
+    "kelvin": 163.0,
+    "uncertainty": null,
+    "method": "N/A",
+    "reference": "Timmermans, 1935",
+    "averaged": null
+   },
+   {
+    "kelvin": 163.15,
+    "uncertainty": null,
+    "method": "N/A",
+    "reference": "Timmermans, 1934",
+    "averaged": null
+   },
+   {
+    "kelvin": 163.2,
+    "uncertainty": null,
+    "method": "N/A",
+    "reference": "Sapgir, 1929",
+    "averaged": null
+   }
+  ],
+  "boil": [
+   {
+    "kelvin": 343.9,
+    "uncertainty": 0.5,
+    "method": "AVG",
+    "reference": "N/A",
+    "averaged": 26
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "binary": "491ea1ee50da0e5bedb7499e0b1b776663c39598ad78aae4c915ffff71839100",
+ "index": "6cc0d9d73a5398753150e24c038ec614b6faa23f0340421938d2f349308824c3",
+ "cases": [
+  {
+   "question": "仅限附件，解释分子极性",
+   "expected": false,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": false
+  },
+  {
+   "question": "这次不要调本机库，解释分子极性",
+   "expected": false,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": false
+  },
+  {
+   "question": "只看网上资料，解释分子极性",
+   "expected": false,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": false
+  },
+  {
+   "question": "这次不允许使用本机库，解释分子极性",
+   "expected": false,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": false
+  },
+  {
+   "question": "禁止调用本机插件，解释分子极性",
+   "expected": false,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": false
+  },
+  {
+   "question": "仅从附件中找答案，解释分子极性",
+   "expected": false,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": false
+  },
+  {
+   "question": "只依据我的课件，解释分子极性",
+   "expected": false,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": false
+  }
+ ],
+ "failed": 7
+}

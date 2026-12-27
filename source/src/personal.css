@@ -1,0 +1,154 @@
+/* Teacher library and the non-destructive revision editor. */
+.mineRoot{flex:1;min-height:0;gap:var(--gap);width:100%;max-width:2600px;margin-inline:auto}
+.mineTop,.mineLead,.mineBar{flex:none}
+.mineTop h1{font-size:1.48rem}
+.mineTop button:first-child{padding-left:0;color:var(--sub)}
+.mineTrail{height:1.3em;width:1px;background:#bacad3;margin-right:.7em}
+.mineDesk,.mineEdit,.mineSpread{display:grid;gap:var(--gap);grid-template-rows:minmax(0,1fr)}
+.mineDesk{grid-template-columns:clamp(262px,23vw,380px) minmax(0,1fr)}
+.mineShelf,#mineSheet,.meForm,.meSight,.mineStandalone{background:white;border:1px solid var(--edge);border-radius:18px;box-shadow:var(--shade);overflow:hidden;min-width:0}
+.mineShelf{padding:1em 1em .5em;gap:.8em}
+.mineSearch{padding-inline:.65em;border:1px solid #d7e3e9;border-radius:11px;min-height:var(--tap);background:var(--base);flex:none}
+.mineSearch:focus-within{outline:2px solid #62b7a6}
+.mineSearch input{outline:none;padding:0;min-width:0;width:100%;border:0;background:none}
+.mineSearch .ico{color:var(--muted)}
+.mineScopes{justify-content:space-between;flex:none}
+.mineScopes .seg{flex:1}
+.mineScopes .seg button{padding-inline:.35em}
+#mineHint:empty{display:none}
+#mineList{margin:0 -.65em;padding:0 .4em;overflow-y:auto}
+#mineList>button{width:100%;display:flex;align-items:stretch;justify-content:center;flex-direction:column;gap:.42em;border-radius:13px;padding:.82em .86em;border:1px solid transparent;border-bottom:1px solid var(--edge);text-align:left;white-space:normal;line-height:1.45}
+#mineList>button:hover{background:#f3f7fa}
+#mineList>button.here{background:#e9f6f2;border-color:#acd9cf}
+#mineList b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;font-size:1.08rem}
+#mineList time{font-size:.8em;color:var(--muted);font-variant-numeric:tabular-nums}
+.mineMark{background:#eff2f5;color:#465c6e;padding:.16em .62em;font-size:.83rem;border-radius:6px;font-weight:650}
+.mineMark.active{background:#d5f1e8;color:#005947}
+.mineMark.new{background:#fff0d4;color:#824812}
+#minePager>div{border-top:1px solid var(--edge);min-height:2.4em;padding-top:.25em}
+#mineSheet{padding:0 1.35em}
+.mineLead{padding:.58em 0 .86em}
+.mineLead h2{font-size:clamp(1.3rem,1.7vw,2rem);overflow-wrap:anywhere;line-height:1.3}
+.mineLead button{padding-block:.2em}
+.mineChange{color:var(--deep)}
+.mineSpread{grid-template-columns:minmax(0,1.75fr) minmax(290px,1fr);gap:1.25em}
+.minePicture{min-width:0;margin-bottom:.55em}
+.minePreview,.meViewport{position:relative;min-width:0;overflow:hidden;padding:0;border-radius:14px;border:1px solid #dfebf0;background-color:#edf3f6;background-image:radial-gradient(#cddae1 .85px,transparent .85px);background-size:16px 16px}
+.minePreview img,.meViewport img{position:absolute;top:4%;left:3%;height:92%;width:94%;object-fit:contain;filter:drop-shadow(0 3px 4px #142b4222)}
+.minePreview i{position:absolute;bottom:10px;right:10px;border:1px solid var(--edge);background:#fff;border-radius:9px;padding:.48em;color:var(--sub)}
+#mineStepLabel{font-size:.95em;text-align:center;color:var(--sub)}
+.mineActions>button{flex:auto;padding-inline:.55em}
+.mineActions>button:first-child{background:#f0f8f6;border-color:#c9e3dc}
+.mineDetails{min-width:0;gap:.68em}
+.mineDetails .seg{flex:none}
+#mineInfo{overflow:auto;overflow-wrap:anywhere;padding:0 .35em .6em .15em}
+#mineInfo article{border-bottom:1px solid var(--edge);padding:1em .1em}
+#mineInfo article:first-child{padding-top:.35em}
+#mineInfo h3{font-size:.98rem;line-height:1.6}
+#mineInfo article p,.minePath,.mineApprove p,.mineCompare p{white-space:pre-wrap;margin:.4em 0;color:var(--sub);line-height:1.7;overflow-wrap:anywhere}
+.mineRef h3>i{font-style:normal;background:var(--mint);color:var(--deep);font-size:.84em;padding:.2em .56em;border-radius:5px}
+.mineRef blockquote{padding-left:1em;margin:.5em 0;border-left:3px solid var(--teal)}
+.mineRef .btn,.mineRef button{font-size:.92rem;padding-inline:.6em}
+.mineEquation{font-family:"Cambria Math","Segoe UI",sans-serif;font-size:1.28em;font-weight:500}
+.mineBar{border-top:1px solid var(--edge);padding:.73em 0;margin-top:.4em}
+.mineBar small{font-size:.93em;line-height:1.25}
+.mineStandalone,.mineFiller{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.2em;padding:1.8em;min-height:270px;overflow:auto}
+.mineStandalone p,.mineFiller p{max-width:33em;line-height:1.93;color:var(--sub)}
+.mineFiller h2,.mineStandalone h2{font-size:1.64rem;letter-spacing:.02em}
+.minePolicy{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6em;width:100%;margin-top:2.2em;color:var(--muted);font-size:.9em}
+.mineSign{display:grid;place-content:center;color:var(--deep);background:#e2f5ee;border-radius:22px;width:4em;height:4em;font-size:1.32em}
+.mineSign svg{width:2em;height:2em;stroke-width:1.4}
+.mineWide,.mineStage{max-height:96vh;width:94vw}
+.mineWide .modalBody{padding:1em}
+.mineLarge{display:block;object-fit:contain;width:100%;max-height:calc(96vh - 126px);border-radius:10px}
+.mineCompare{display:grid;grid-template-columns:1fr 1fr;gap:2em;margin-bottom:1em}
+.mineCompare img{width:100%;height:min(50vh,29vw);object-fit:contain;display:block;margin:1em 0;border-radius:1em;background:var(--base)}
+.mineCompare section{overflow-wrap:anywhere;min-width:0}
+.mineStage{width:98vw;height:98dvh;max-height:none}
+.mineStage .modalBody{flex:1;min-height:0;padding:0}
+.mineStage iframe{width:100%;height:100%;display:block;border:0}
+.minePath{padding:.9em 1em;border-radius:10px;background:var(--base)}
+.mineAsk label,.mineApprove label,.mineEdit label{font-size:.96em;font-weight:600;line-height:1.6;color:var(--sub);min-width:0}
+:is(.mineAsk,.mineApprove,.mineEdit,.mineSelect) :is(input[type=text],input[type=number],textarea,select){display:block;width:100%;border:1px solid #cbdbe3;background:#fbfcfd;border-radius:.65em;padding:.55em .72em;font-size:1rem;color:var(--ink);font-weight:400;min-height:var(--tap);resize:vertical;margin-top:.34em;line-height:1.56}
+:is(.mineAsk,.mineApprove,.mineEdit) [hidden]{display:none!important}
+.mineApprove input[type=checkbox],.meCheck input{flex:none;width:24px;height:24px;accent-color:var(--teal)}
+.mineApprove label.row,.meCheck{min-height:60px;border-radius:.7em;background:#eef6f3;padding:.55em .8em;cursor:pointer}
+.mineEdit{grid-template-columns:minmax(410px,40%) minmax(0,1fr)}
+.meForm{overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+.meHeading{padding:1em 1.35em .85em}
+.meHeading p{margin:.4em 0;color:var(--sub);font-size:.95em}
+.meHeading small.row{margin-top:.6em;color:var(--deep)}
+.meForm summary{display:flex;align-items:center;justify-content:space-between;padding:.8em 1.3em;cursor:pointer;font-weight:650;border-top:1px solid var(--edge);min-height:calc(var(--tap) + 6px)}
+.meForm details[open] summary{background:#f3f8f8;color:var(--deep)}
+.meForm details[open] summary .ico{transform:rotate(180deg)}
+.meBlock,.meEnd{padding:1.25em 1.35em}
+.meRows:not(:empty){display:flex;flex-direction:column;gap:.9em}
+.meRows:empty,.meOpenRef:empty{display:none}
+.meRow{border:1px solid var(--edge);background:#f6f9fc;border-radius:12px;padding:.6em 1em .95em;min-height:auto}
+.meRow .meOpenRef button,.meOpenRef a{width:100%}
+.meRow .meOpenRef{padding:.12em}
+.meThemes button{flex:auto;padding-inline:.55em}
+.meThemes i{display:block;width:.85em;height:.85em;border-radius:50%}
+.meInks input{height:var(--tap);width:var(--tap);background:transparent;padding:.25em;border-radius:9px;border:1px solid var(--edge)}
+.meInks label{justify-content:center;min-width:5.5em}
+.meForm input[type=range]{display:block;width:100%}
+.meSight{padding:1.32em}
+.meViewport{display:grid;place-items:center}
+#me-status{flex:none;line-height:1.6;color:var(--deep)}
+#me-status.warn{color:#a3471e}
+@media(max-width:1160px){
+ .mineShelf{padding:.72em}
+ #mineSheet{padding-inline:.9em}
+ .mineSpread{grid-template-columns:minmax(0,1.48fr) minmax(236px,1fr);gap:.85em}
+ .mineActions>button{font-size:.9em;padding:.45em .38em;gap:.24em}
+ .mineRef .row>button{font-size:.86em}
+ .mineBar{margin-top:.15em}
+ .mineDetails .seg button{padding-inline:.52em}
+ .mineEdit{grid-template-columns:minmax(400px,44%) minmax(0,1fr)}
+}
+@media(max-height:680px) and (min-width:946px){
+ .mineLead{padding:.2em 0 .6em}
+ .mineBar{padding:.45em 0}
+ .mineTop h1,.mineLead h2{font-size:1.2em}
+ .minePicture{gap:.33em;margin-bottom:.15em}
+ .mineSpread{min-height:235px}
+ #mineSheet{overflow:auto}
+}
+@media(max-width:945px){
+ .mineRoot{flex:none;min-height:100%}
+ .mineDesk,.mineSpread,.mineEdit{display:flex;flex-direction:column}
+ .mineDesk{gap:1em}
+ .mineShelf{min-height:254px;max-height:365px;gap:.5em}
+ #mineList{display:flex;gap:.6em;min-height:116px;overflow-x:auto}
+ #mineList>button{min-width:245px}
+ #minePager{flex:none}
+ .mineScopes .seg{width:15em;flex:none}
+ .mineLead h2{font-size:1.2em}
+ .minePreview{flex:none;min-height:260px;height:min(60vw,65vh)}
+ .mineBar{padding-block:1em}
+ .mineDetails{min-height:260px}
+ #mineInfo{max-height:65vh}
+ .mineEdit{flex-direction:column-reverse}
+ .meSight{min-height:370px}
+ .meForm{min-height:max-content;overflow:auto}
+ .mineCompare{grid-template-columns:1fr}
+ .mineCompare img{height:45vw}
+}
+@media(max-width:620px){
+ .mineTop{display:grid;grid-template-columns:1fr 1fr}
+ .mineTop>.flex,.mineTrail{display:none}
+ .mineTop .icononly{display:none}
+ .minePolicy{margin-top:.5em}
+ .mineBar>.flex{width:100%;flex:none}
+ .mineActions{gap:.4em}
+ .mineActions .ico{display:none}
+ .mineTop h1{font-size:1.25em}
+ .meBlock,.meEnd{padding:.8em}
+ .mineRef .btn,.mineRef button{padding-inline:.38em}
+}
+
+
+.meStepThumb:empty{display:none}
+.meStepThumb img{background:white;width:100%;height:clamp(8rem,21vh,16rem);border-radius:.6em;object-fit:contain;display:block}
+.meRow :read-only:is(input[type="text"],textarea){color:#40586c;background:#f4f8fb}
+.meRow select,.meRotate select{min-width:0;max-width:100%;text-overflow:ellipsis}

@@ -1,0 +1,16 @@
+.themeUnit{border:1px solid var(--edge);border-radius:12px;padding:.34rem .48rem .34rem .12rem;gap:.25rem}
+.themeLead{white-space:normal;min-width:210px;justify-content:flex-start;gap:1rem;border-color:transparent;text-align:left}
+.themeLead .themePage{min-width:4.9em;text-align:center;font-size:.88rem;color:var(--teal);padding:.65rem .24rem;border-radius:9px;background:#eaf6f5}
+.themeLead b{line-height:1.4;font-size:1.03rem}
+.themeLead small{display:flex;gap:.34rem;align-items:center;font-size:.84rem;font-weight:450;margin-top:.3rem}
+.themeLead .emphasis{color:#226b81}
+.themeLead>.ico{color:#7292a7}
+.themeLead .flex{min-width:0;overflow-wrap:anywhere}
+.themeUnit>.ghost{border:1px solid var(--edge)}
+.topicBar{margin-bottom:.62rem}
+.allThemes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(410px,100%),1fr));gap:.6rem}
+.lessonAsset{border:1px solid var(--edge);padding:1rem;border-radius:12px}
+.lessonAsset p{color:var(--sub);margin:.45rem 0 .78rem;line-height:1.65;white-space:pre-line}
+.topicNote{background:#eef6fd;border-radius:12px;padding:.9rem 1.1rem;color:#275378}
+.topicNote p{line-height:1.6;margin-top:.26rem}
+@media(max-width:1060px){.themeLead{gap:.72rem}.themeLead .themePage{font-size:.84rem}}
