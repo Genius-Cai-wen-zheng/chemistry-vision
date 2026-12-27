@@ -1,0 +1,149 @@
+{
+  "manifest": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+  "checks": [
+    {
+      "route": "Code",
+      "case": "K01",
+      "emitted": true,
+      "pages": [
+        "B1-P70",
+        "B1-P71",
+        "B5-P154"
+      ],
+      "excludePersonal": false
+    },
+    {
+      "route": "Code",
+      "case": "A01",
+      "emitted": false,
+      "pages": [],
+      "excludePersonal": false
+    },
+    {
+      "route": "Code",
+      "case": "A03",
+      "emitted": false,
+      "pages": [],
+      "excludePersonal": false
+    },
+    {
+      "route": "Code",
+      "case": "N03",
+      "emitted": false,
+      "pages": [],
+      "excludePersonal": false
+    },
+    {
+      "route": "Code",
+      "case": "K05",
+      "emitted": true,
+      "pages": [
+        "B1-P70",
+        "B1-P71",
+        "B5-P154"
+      ],
+      "excludePersonal": true
+    },
+    {
+      "route": "1.0.0-2288ce7ae9",
+      "case": "K01",
+      "emitted": true,
+      "pages": [
+        "B1-P70",
+        "B1-P71",
+        "B5-P154"
+      ],
+      "excludePersonal": false
+    },
+    {
+      "route": "1.0.0-2288ce7ae9",
+      "case": "A01",
+      "emitted": false,
+      "pages": [],
+      "excludePersonal": false
+    },
+    {
+      "route": "1.0.0-2288ce7ae9",
+      "case": "A03",
+      "emitted": false,
+      "pages": [],
+      "excludePersonal": false
+    },
+    {
+      "route": "1.0.0-2288ce7ae9",
+      "case": "N03",
+      "emitted": false,
+      "pages": [],
+      "excludePersonal": false
+    },
+    {
+      "route": "1.0.0-2288ce7ae9",
+      "case": "K05",
+      "emitted": true,
+      "pages": [
+        "B1-P70",
+        "B1-P71",
+        "B5-P154"
+      ],
+      "excludePersonal": true
+    },
+    {
+      "route": "1.0.0-cc62538037",
+      "case": "K01",
+      "emitted": true,
+      "pages": [
+        "B1-P70",
+        "B1-P71",
+        "B5-P154"
+      ],
+      "excludePersonal": false
+    },
+    {
+      "route": "1.0.0-cc62538037",
+      "case": "A01",
+      "emitted": false,
+      "pages": [],
+      "excludePersonal": false
+    },
+    {
+      "route": "1.0.0-cc62538037",
+      "case": "A03",
+      "emitted": false,
+      "pages": [],
+      "excludePersonal": false
+    },
+    {
+      "route": "1.0.0-cc62538037",
+      "case": "N03",
+      "emitted": false,
+      "pages": [],
+      "excludePersonal": false
+    },
+    {
+      "route": "1.0.0-cc62538037",
+      "case": "K05",
+      "emitted": true,
+      "pages": [
+        "B1-P70",
+        "B1-P71",
+        "B5-P154"
+      ],
+      "excludePersonal": true
+    }
+  ],
+  "doctor": [
+    {
+      "doctor": [],
+      "exit": 0,
+      "output": "5 册 · 778 页 · 65 课 · 195 引文 · 4874 图表索引 · 1369 演示入口 · 28 条主题串讲\n已核验当前用户的 Skill 和 MCP 配置。"
+    },
+    {
+      "doctor": [
+        "--work-only"
+      ],
+      "exit": 0,
+      "output": "5 册 · 778 页 · 65 课 · 195 引文 · 4874 图表索引 · 1369 演示入口 · 28 条主题串讲\n已核对本机 Kimi Work 插件源文件 $HOME/ChemistryVision/Kimi-Work/1.0.0-2288ce7ae9\n请在 Kimi Work 的个人插件页确认是否已安装，并在会话中调用 library_overview 检查连接。"
+    }
+  ],
+  "clientProgramInvoked": false
+}

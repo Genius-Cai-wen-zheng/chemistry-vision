@@ -1,0 +1,211 @@
+{
+ "started": "2026-12-27T11:33:01.495577+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/launchers.py --out work/seewo-audit/current",
+ "input": {
+  "work/chemview": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+  "dist/chemview.exe": "8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733",
+  "dist/01-打开化学视界.cmd": "dff5ad37cfe75a7ed6194359c0957f09c942e398624294ad5207137e1e8393a2",
+  "dist/10-希沃课堂演练.cmd": "ea224dc171c294648a2dfd3edbba39f492edf9daeff9c70c8f7863af29592c96",
+  "dist/11-分子的空间结构与极性.cmd": "275b132b645f0d23ad3cd07a675f557c0aa5cea47a9c5bff681862edaa905357",
+  "dist/app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "dist/index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+  "dist/app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "dist/examples/polarity.html": "324a85b77cd9de96c8cedd3e8ad43f7f944c5a6e9b25ee249423950d02035204",
+  "dist/examples/preview.pdf": "a4d2aa9c82540a4bcc37052313b69ec8d6c28b9a83270e69a9e0b132fd8505d2",
+  "dist/examples/plan.docx": "664088a4787eb39d7b4804d769ef1834ce02cf8634ea23efff75ebbd6bdee303",
+  "dist/examples/powerpoint.zip": "dce8ef6e55280217a368de7768a7a5963e6389f5530ef85f6785039317e04a8c"
+ },
+ "cases": [
+  {
+   "id": "dist/chemview.exe",
+   "severity": "P0",
+   "expected": "Windows 教室包的目标程序存在且为 64 位 PE 格式。",
+   "actual": {
+    "machine": "0x8664",
+    "size": 22109696,
+    "sha256": "8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733"
+   },
+   "evidence": "launchers.json",
+   "steps": "只读检查压缩包内的 chemview.exe 文件与类型。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "dist/01-打开化学视界.cmd",
+   "severity": "P0",
+   "expected": "命令以课件目录为工作目录，启动相对路径下的播放器和正确入口。",
+   "actual": {
+    "sha256": "dff5ad37cfe75a7ed6194359c0957f09c942e398624294ad5207137e1e8393a2",
+    "text": "@echo off\nsetlocal DisableDelayedExpansion\nchcp 65001 >nul\npushd \"%~dp0\" || exit /b 1\n\"%~dp0chemview.exe\" serve --lab\nif errorlevel 1 pause\npopd\nendlocal\n"
+   },
+   "evidence": "launchers.json",
+   "steps": "查看随包命令行和对应的 Linux 服务路由。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "work/chemview/serve/--lab",
+   "severity": "P0",
+   "expected": "服务能在隔离目录启动，访问仅指向本机，返回入口及静态资源与指定版本一致。",
+   "actual": {
+    "expectedPath": "/#lab",
+    "files": {
+     "index.html": {
+      "status": 200,
+      "length": 656,
+      "sha256": "3a5993bb061570f1add3ef2bc8203562ca6be935f8c05f72f49444650702d408",
+      "mime": "text/html"
+     },
+     "app.js": {
+      "status": 200,
+      "length": 7037052,
+      "sha256": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+      "mime": "application/javascript"
+     },
+     "app.css": {
+      "status": 200,
+      "length": 126829,
+      "sha256": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+      "mime": "text/css"
+     }
+    },
+    "printedAddressMs": 3284.2,
+    "host": "127.0.0.1",
+    "route": "/#lab"
+   },
+   "evidence": "launchers.json",
+   "steps": "使用独立临时目录启动 work/chemview --root 临时目录 serve --lab --no-open，读取终端给出的本机地址。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "dist/10-希沃课堂演练.cmd",
+   "severity": "P0",
+   "expected": "命令以课件目录为工作目录，启动相对路径下的播放器和正确入口。",
+   "actual": {
+    "sha256": "ea224dc171c294648a2dfd3edbba39f492edf9daeff9c70c8f7863af29592c96",
+    "text": "@echo off\nsetlocal DisableDelayedExpansion\nchcp 65001 >nul\npushd \"%~dp0\" || exit /b 1\n\"%~dp0chemview.exe\" serve --rehearsal\nif errorlevel 1 pause\npopd\nendlocal\n"
+   },
+   "evidence": "launchers.json",
+   "steps": "查看随包命令行和对应的 Linux 服务路由。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "work/chemview/serve/--rehearsal",
+   "severity": "P0",
+   "expected": "服务能在隔离目录启动，访问仅指向本机，返回入口及静态资源与指定版本一致。",
+   "actual": {
+    "expectedPath": "/#rehearsal",
+    "files": {
+     "index.html": {
+      "status": 200,
+      "length": 656,
+      "sha256": "3a5993bb061570f1add3ef2bc8203562ca6be935f8c05f72f49444650702d408",
+      "mime": "text/html"
+     },
+     "app.js": {
+      "status": 200,
+      "length": 7037052,
+      "sha256": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+      "mime": "application/javascript"
+     },
+     "app.css": {
+      "status": 200,
+      "length": 126829,
+      "sha256": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+      "mime": "text/css"
+     }
+    },
+    "printedAddressMs": 2549.1,
+    "host": "127.0.0.1",
+    "route": "/#rehearsal"
+   },
+   "evidence": "launchers.json",
+   "steps": "使用独立临时目录启动 work/chemview --root 临时目录 serve --rehearsal --no-open，读取终端给出的本机地址。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "dist/11-分子的空间结构与极性.cmd",
+   "severity": "P0",
+   "expected": "命令以课件目录为工作目录，启动相对路径下的播放器和正确入口。",
+   "actual": {
+    "sha256": "275b132b645f0d23ad3cd07a675f557c0aa5cea47a9c5bff681862edaa905357",
+    "text": "@echo off\nsetlocal DisableDelayedExpansion\nchcp 65001 >nul\npushd \"%~dp0\" || exit /b 1\n\"%~dp0chemview.exe\" serve --example\nif errorlevel 1 pause\npopd\nendlocal\n"
+   },
+   "evidence": "launchers.json",
+   "steps": "查看随包命令行和对应的 Linux 服务路由。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "work/chemview/serve/--example",
+   "severity": "P0",
+   "expected": "服务能在隔离目录启动，访问仅指向本机，返回入口及静态资源与指定版本一致。",
+   "actual": {
+    "expectedPath": "/examples/polarity.html",
+    "files": {
+     "examples/polarity.html": {
+      "status": 200,
+      "length": 15715403,
+      "sha256": "324a85b77cd9de96c8cedd3e8ad43f7f944c5a6e9b25ee249423950d02035204",
+      "mime": "text/html"
+     },
+     "examples/preview.pdf": {
+      "status": 200,
+      "length": 1144443,
+      "sha256": "a4d2aa9c82540a4bcc37052313b69ec8d6c28b9a83270e69a9e0b132fd8505d2",
+      "mime": "application/pdf"
+     },
+     "examples/powerpoint.zip": {
+      "status": 200,
+      "length": 19470266,
+      "sha256": "dce8ef6e55280217a368de7768a7a5963e6389f5530ef85f6785039317e04a8c",
+      "mime": "application/zip"
+     },
+     "examples/plan.docx": {
+      "status": 200,
+      "length": 38785,
+      "sha256": "664088a4787eb39d7b4804d769ef1834ce02cf8634ea23efff75ebbd6bdee303",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+     }
+    },
+    "printedAddressMs": 2664.5,
+    "host": "127.0.0.1",
+    "route": "/examples/polarity.html"
+   },
+   "evidence": "launchers.json",
+   "steps": "使用独立临时目录启动 work/chemview --root 临时目录 serve --example --no-open，读取终端给出的本机地址。",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "launchers.py": "8c489e68a333854c8685b83c09f1425025a603764ea58ed3622d212f37bf3ece",
+  "movie_stream.py": "f5e6bdfb434fa20c8e78681027539b68b3164c0869da2995467907df2c534400",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab",
+  "lesson_files.py": "aafc630c831a4411f06271ac36aff75c136ed4e2f46662c5263a1b7404f3338b"
+ },
+ "scope": "Windows 批处理检查文件、命令及目标程序格式。Linux 使用快照内可执行程序隔离启动同一服务，核对本机返回地址、内容和 MIME。地址出现耗时不等同于可交互耗时。未在 Windows 执行 EXE。",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 7
+ },
+ "finished": "2026-12-27T11:33:15.478850+00:00"
+}

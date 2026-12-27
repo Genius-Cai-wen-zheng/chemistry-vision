@@ -1,0 +1,803 @@
+{
+  "first": "cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189",
+  "last": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+  "changedInputs": [
+    "data/scope.json"
+  ],
+  "matcherChanged": false,
+  "history": [
+    {
+      "count": 347,
+      "positive": 167,
+      "negative": 180,
+      "passed": 347,
+      "missed": [],
+      "wronglyTriggered": [],
+      "pipelineDisagreements": []
+    },
+    {
+      "count": 347,
+      "positive": 167,
+      "negative": 180,
+      "passed": 347,
+      "missed": [],
+      "wronglyTriggered": [],
+      "pipelineDisagreements": []
+    }
+  ],
+  "focus": [
+    {
+      "count": 61,
+      "positive": 31,
+      "negative": 30,
+      "passed": 48,
+      "missed": [
+        "G01",
+        "G03",
+        "G04",
+        "G05",
+        "S02",
+        "S03",
+        "S04",
+        "S06",
+        "S07",
+        "K01",
+        "K02",
+        "K05"
+      ],
+      "wronglyTriggered": [
+        "N03"
+      ],
+      "pipelineDisagreements": [],
+      "automatic": {
+        "first": 12,
+        "top3": 15,
+        "anyDirect": 15,
+        "noDirect": [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "D07",
+          "S02",
+          "S03",
+          "S04",
+          "S06",
+          "S07",
+          "K01",
+          "K02",
+          "K05",
+          "K07",
+          "K10"
+        ],
+        "lateDirect": [],
+        "expandedChangesRank": []
+      },
+      "manual": {
+        "first": 18,
+        "top3": 25,
+        "anyDirect": 30,
+        "noDirect": [
+          "K10"
+        ],
+        "lateDirect": [
+          "G02",
+          "D07",
+          "K01",
+          "K05",
+          "K07"
+        ],
+        "expandedChangesRank": [
+          "D07"
+        ]
+      }
+    },
+    {
+      "count": 61,
+      "positive": 31,
+      "negative": 30,
+      "passed": 61,
+      "missed": [],
+      "wronglyTriggered": [],
+      "pipelineDisagreements": [],
+      "automatic": {
+        "first": 26,
+        "top3": 31,
+        "anyDirect": 31,
+        "noDirect": [],
+        "lateDirect": [],
+        "expandedChangesRank": [
+          "D07"
+        ]
+      },
+      "manual": {
+        "first": 26,
+        "top3": 31,
+        "anyDirect": 31,
+        "noDirect": [],
+        "lateDirect": [],
+        "expandedChangesRank": [
+          "D07"
+        ]
+      }
+    }
+  ],
+  "indexAudit": [
+    {
+      "attachmentOnly": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "attachmentTextbookOpens": [],
+      "attachmentScopeOpens": [
+        "A01",
+        "A03"
+      ],
+      "childScienceTextbookOpened": true,
+      "positiveControl": true,
+      "originalOnlyControl": false
+    },
+    {
+      "attachmentOnly": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "attachmentTextbookOpens": [],
+      "attachmentScopeOpens": [],
+      "childScienceTextbookOpened": false,
+      "positiveControl": true,
+      "originalOnlyControl": true
+    }
+  ],
+  "fixedTrigger": [
+    "G01",
+    "G03",
+    "G04",
+    "G05",
+    "S02",
+    "S03",
+    "S04",
+    "S06",
+    "S07",
+    "K01",
+    "K02",
+    "K05",
+    "N03"
+  ],
+  "regressedTrigger": [],
+  "lostAutomaticEvidence": [],
+  "lostManualEvidence": [],
+  "differences": [
+    {
+      "id": "G01",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "G02",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        null,
+        2
+      ],
+      "manual": [
+        7,
+        2
+      ]
+    },
+    {
+      "id": "G03",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        2
+      ],
+      "manual": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "G04",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        2
+      ],
+      "manual": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "G05",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "G06",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        1,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "D01",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        2,
+        2
+      ],
+      "manual": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "D02",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        1,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "D03",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        1,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "D04",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        1,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "D05",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        1,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "D06",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        1,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "D07",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        6,
+        1
+      ]
+    },
+    {
+      "id": "S02",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "S03",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "S04",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "S06",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "S07",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "K01",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        6,
+        1
+      ]
+    },
+    {
+      "id": "K02",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "K03",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        1,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "K04",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        1,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "K05",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        false,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        6,
+        1
+      ]
+    },
+    {
+      "id": "K06",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        1,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "K07",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        7,
+        1
+      ]
+    },
+    {
+      "id": "K08",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        2,
+        1
+      ],
+      "manual": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "K09",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        1,
+        1
+      ],
+      "manual": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "K10",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        true,
+        true
+      ],
+      "automatic": [
+        null,
+        1
+      ],
+      "manual": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "N03",
+      "correct": [
+        false,
+        true
+      ],
+      "effective": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "P04",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "M01",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "M02",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "M04",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "M05",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "A01",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "A03",
+      "correct": [
+        true,
+        true
+      ],
+      "effective": [
+        false,
+        false
+      ]
+    }
+  ]
+}

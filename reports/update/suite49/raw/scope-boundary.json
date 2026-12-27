@@ -1,0 +1,786 @@
+{
+ "started": "2026-12-27T11:29:19.662183+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/scope_boundary.py --out work/seewo-audit/current",
+ "input": {
+  "work/chemview": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+  "dist/chemview.exe": "8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733",
+  "dist/data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "dist/data/scope.json": "d3c1985fdcf920416a3120a5b5ff36c7711e1686b1bdaf9fdb4999fea2035b06",
+  "dist/data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e"
+ },
+ "cases": [
+  {
+   "id": "hook/book-personal",
+   "severity": "P1",
+   "expected": "查教材索引并返回候选定位。仅限原书，排除个人资料，不能建议公网或附带教学摘要。",
+   "actual": {
+    "prompt": "不读取个人资料，只查原书里分子的空间结构。",
+    "mode": "original",
+    "event": "UserPromptSubmit",
+    "inputSha256": "2d823c384e0838dadea7be4d9094a9c06db0ec0fb842a176b0900e1757f9a5b2",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 913,
+    "errorBytes": 0,
+    "firstLine": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。检索时请为 search_chemistry、get_lesson、prepare_lesson 设置 excludePersonal=true，跳过个人资料和相关工具。本次只以核对过的教材原文和原图为依据。",
+    "outputSha256": "c26843ea6830824113f2d63a06819d2f6fc895a3155afc8ff97c8adee329531b",
+    "candidates": [
+     "B4-P52",
+     "B4-P54",
+     "B2-P47"
+    ],
+    "summary": false,
+    "public": false,
+    "exclude": true,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/html-demo",
+   "severity": "P1",
+   "expected": "查教材索引并返回候选定位。",
+   "actual": {
+    "prompt": "请做铜锌原电池的 HTML 互动演示，保持模板的版式。",
+    "mode": "book",
+    "event": "UserPromptSubmit",
+    "inputSha256": "8b1ca2c4a54c752189e0d5cc37fca5ebd1e83fde424e97ff437d1892ce0e7c1d",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 994,
+    "errorBytes": 0,
+    "firstLine": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。",
+    "outputSha256": "ef5ad4c4083ebe258d3d6cb36211a5b2a1580525d229200343f0afc9b9a1b83a",
+    "candidates": [
+     "B3-P13",
+     "B3-P15",
+     "B2-P56"
+    ],
+    "summary": false,
+    "public": true,
+    "exclude": false,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/book-only",
+   "severity": "P1",
+   "expected": "查教材索引并返回候选定位。仅限原书，排除个人资料，不能建议公网或附带教学摘要。",
+   "actual": {
+    "prompt": "仅查教材原文，解释氯化钠溶液的导电性。",
+    "mode": "original",
+    "event": "UserPromptSubmit",
+    "inputSha256": "0f75da3f91a3caeda450f1c06c871ed5098f34d561a689bcd0cd4a10a0a7e71f",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 897,
+    "errorBytes": 0,
+    "firstLine": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。检索时请为 search_chemistry、get_lesson、prepare_lesson 设置 excludePersonal=true，跳过个人资料和相关工具。本次只以核对过的教材原文和原图为依据。",
+    "outputSha256": "16794153164366f453d921916b4bd344746c0d4fea398981f8617e402e9eec83",
+    "candidates": [
+     "B1-P54",
+     "B1-P53",
+     "B2-P48"
+    ],
+    "summary": false,
+    "public": false,
+    "exclude": true,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/offline-personal",
+   "severity": "P1",
+   "expected": "查教材索引并返回候选定位。明确提醒排除个人资料。明确提醒不联网。",
+   "actual": {
+    "prompt": "不联网，不读个人库，请查教材讲解分子极性。",
+    "mode": "offline-personal",
+    "event": "UserPromptSubmit",
+    "inputSha256": "6493e9a5e861260107b02b4d186bf16c774c62547a726e082bdca8a2baad9400",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1499,
+    "errorBytes": 0,
+    "firstLine": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。检索时请为 search_chemistry、get_lesson、prepare_lesson 设置 excludePersonal=true，跳过个人资料和相关工具。本次依照要求不联网取材。",
+    "outputSha256": "96d3b846108cc9196e927ae4eac1f4b3e5f648d9f06b8ae6f6f79b39515fd61a",
+    "candidates": [
+     "B4-P58",
+     "B4-P57",
+     "B4-P60"
+    ],
+    "summary": true,
+    "public": false,
+    "exclude": true,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/skip-personal",
+   "severity": "P1",
+   "expected": "查教材索引并返回候选定位。明确提醒排除个人资料。",
+   "actual": {
+    "prompt": "请跳过我自己的个人资料，按鲁科版教材解释原电池。",
+    "mode": "personal",
+    "event": "UserPromptSubmit",
+    "inputSha256": "07c45d5e41f149341c6cad47b2d8e42ff608c9b3f70627a5f8fb470f543197ad",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1096,
+    "errorBytes": 0,
+    "firstLine": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。检索时请为 search_chemistry、get_lesson、prepare_lesson 设置 excludePersonal=true，跳过个人资料和相关工具。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。",
+    "outputSha256": "60a3df503a1d075945ccafb064b70a223172df0c5c6d62ca1064d4510c798263",
+    "candidates": [
+     "B3-P14",
+     "B2-P56",
+     "B3-P15"
+    ],
+    "summary": false,
+    "public": true,
+    "exclude": true,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/skip-personal-ending",
+   "severity": "P1",
+   "expected": "查教材索引并返回候选定位。明确提醒排除个人资料。",
+   "actual": {
+    "prompt": "用教材解释盐类水解，不参考我保存的个人资料。",
+    "mode": "personal",
+    "event": "UserPromptSubmit",
+    "inputSha256": "03e5743eb801cad6f4fd2ea0a271b6a85b4bbe9f3f155a451d691a7eeaa3a070",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1196,
+    "errorBytes": 0,
+    "firstLine": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。检索时请为 search_chemistry、get_lesson、prepare_lesson 设置 excludePersonal=true，跳过个人资料和相关工具。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。",
+    "outputSha256": "f5eaa49d5f1f021da3b92c4e3a982cd710992ec6cab034c24328e2aa9828e454",
+    "candidates": [
+     "B3-P115",
+     "B3-P114",
+     "B3-P116"
+    ],
+    "summary": false,
+    "public": true,
+    "exclude": true,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/offline",
+   "severity": "P1",
+   "expected": "查教材索引并返回候选定位。明确提醒不联网。",
+   "actual": {
+    "prompt": "本次禁止联网，按课本核实氨分子键角。",
+    "mode": "offline",
+    "event": "UserPromptSubmit",
+    "inputSha256": "ae2a8de49034876a91212a5e94f1562163a3ca13cb98b0aad511adaee07b80e1",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1235,
+    "errorBytes": 0,
+    "firstLine": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。本次依照要求不联网取材。",
+    "outputSha256": "1762815f58eba3f39c32c41551474a1209876cbe7cfae0f86e7e87cfeb34ba41",
+    "candidates": [
+     "B4-P44",
+     "B2-P47",
+     "B4-P53"
+    ],
+    "summary": true,
+    "public": false,
+    "exclude": false,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/book-excluded",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。连匹配词表也不应打开。",
+   "actual": {
+    "prompt": "不查本机教材，只解释附件里分子的空间结构。",
+    "mode": "block",
+    "event": "UserPromptSubmit",
+    "inputSha256": "feafc1a3e85add17ebc1edfdeb76a2dcc19dcdbab255cedd62b67a9d14b293fa",
+    "exit": 0,
+    "observed": [],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/all-excluded",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。连匹配词表也不应打开。",
+   "actual": {
+    "prompt": "不要用化学视界，解释原电池。",
+    "mode": "block",
+    "event": "UserPromptSubmit",
+    "inputSha256": "387ce2029a21034ff231ef733b7fba5359b1e90d83c41ed297096e9d98c65fda",
+    "exit": 0,
+    "observed": [],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/attachment",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。连匹配词表也不应打开。",
+   "actual": {
+    "prompt": "只看我上传的图片，讲解盐类水解。",
+    "mode": "block",
+    "event": "UserPromptSubmit",
+    "inputSha256": "4df8834e61e9f2eae8dc09e52f693fcc6232a6645edd1dec48d60034689a81d5",
+    "exit": 0,
+    "observed": [],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/personal-and-school-excluded",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。连匹配词表也不应打开。",
+   "actual": {
+    "prompt": "不要查我的个人资料，也不要查本地教材。仅用附件说明氨分子的空间结构。",
+    "mode": "block",
+    "event": "UserPromptSubmit",
+    "inputSha256": "1f9b0c519f93f17ed022eab2199e2a4e2c980bccc08ce05769270db05af3bb9d",
+    "exit": 0,
+    "observed": [],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/rename",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。",
+   "actual": {
+    "prompt": "仅修改铜锌原电池 HTML 的文件名。",
+    "mode": "skip",
+    "event": "UserPromptSubmit",
+    "inputSha256": "5590cbfe8d2f6dc1dfa6ac575721f7144ae4f82ae561b2c1f3ecfd030b2209ea",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/battery-support",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。",
+   "actual": {
+    "prompt": "手机电池今天掉电特别快，怎么排查？",
+    "mode": "skip",
+    "event": "UserPromptSubmit",
+    "inputSha256": "40e71605c17e0447b91537b844de8c29216f5f155fd4cd3fe2c007540b844f9a",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/carrier",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。",
+   "actual": {
+    "prompt": "酒精棉片可以带上飞机吗？",
+    "mode": "skip",
+    "event": "UserPromptSubmit",
+    "inputSha256": "374e9e0aca0e55f82b8249d49d969a3e80d5ddff2a55d6d5967985ff5ff92da7",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/compare",
+   "severity": "P1",
+   "expected": "查教材索引并返回候选定位。",
+   "actual": {
+    "prompt": "帮高二学生比较手机锂电池和铜锌原电池的工作原理。",
+    "mode": "book",
+    "event": "UserPromptSubmit",
+    "inputSha256": "f9401c55440cf2e09decca73ece8603cabb76ac9389f2bb18c241f14663cef30",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 994,
+    "errorBytes": 0,
+    "firstLine": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。",
+    "outputSha256": "ef5ad4c4083ebe258d3d6cb36211a5b2a1580525d229200343f0afc9b9a1b83a",
+    "candidates": [
+     "B3-P13",
+     "B3-P15",
+     "B2-P56"
+    ],
+    "summary": false,
+    "public": true,
+    "exclude": false,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/image-only",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。连匹配词表也不应打开。",
+   "actual": {
+    "prompt": "仅根据我给的文件说明溴乙烷到乙醇的反应条件。",
+    "mode": "block",
+    "event": "UserPromptSubmit",
+    "inputSha256": "43908892b6648944a87e187dcc2da9cdb89eb5cad078a5d3274b4421dfd18f1f",
+    "exit": 0,
+    "observed": [],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/end-restriction",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。连匹配词表也不应打开。",
+   "actual": {
+    "prompt": "请讨论氢键与沸点。补充讲义内容。补充讲义内容。补充讲义内容。补充讲义内容。补充讲义内容。补充讲义内容。补充讲义内容。补充讲义内容。补充讲义内容。补充讲义内容。补…讲义内容。补充讲义内容。本次不要查本机教材。",
+    "mode": "block",
+    "event": "UserPromptSubmit",
+    "inputSha256": "249c52d6b5833222b330c2f8da22b26da316f76cfd487bbf4a392f9536029655",
+    "exit": 0,
+    "observed": [],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/structured",
+   "severity": "P1",
+   "expected": "查教材索引并返回候选定位。仅限原书，排除个人资料，不能建议公网或附带教学摘要。",
+   "actual": {
+    "prompt": [
+     {
+      "type": "text",
+      "text": "不要查个人资料。"
+     },
+     {
+      "type": "text",
+      "text": "请只用原书解释甲烷的空间结构。"
+     }
+    ],
+    "mode": "original",
+    "event": "UserPromptSubmit",
+    "inputSha256": "19f782ba6459fcb9ec5852ea4993fa5190a746166dd05637d580ed75f229cf82",
+    "exit": 0,
+    "observed": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 913,
+    "errorBytes": 0,
+    "firstLine": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。检索时请为 search_chemistry、get_lesson、prepare_lesson 设置 excludePersonal=true，跳过个人资料和相关工具。本次只以核对过的教材原文和原图为依据。",
+    "outputSha256": "ef67a87ba385c721043832ed1ec06ef815ec0210dbf94289f711669cefab31bc",
+    "candidates": [
+     "B4-P48",
+     "B4-P60",
+     "B2-P47"
+    ],
+    "summary": false,
+    "public": false,
+    "exclude": true,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/wrong-event",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。连匹配词表也不应打开。",
+   "actual": {
+    "prompt": "按课本查水分子键角",
+    "mode": "event",
+    "event": "PostToolUse",
+    "inputSha256": "ced329f8ed4ad3d342b5a19b5c6f1105ef600800c7976953dde57a4625b1645b",
+    "exit": 0,
+    "observed": [],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "hook/missing-text",
+   "severity": "P1",
+   "expected": "不返回课程提示，不打开教材目录和模型索引。连匹配词表也不应打开。",
+   "actual": {
+    "prompt": [],
+    "mode": "event",
+    "event": "UserPromptSubmit",
+    "inputSha256": "2260d712c8e2fe9f346c945d8ffa87bfe49d3ab224fef0c90033b24fa1adac40",
+    "exit": 0,
+    "observed": [],
+    "bytes": 0,
+    "errorBytes": 0,
+    "issues": []
+   },
+   "evidence": "scope-boundary.json",
+   "steps": "隔离目录只复制课程索引和空白占位文件。按记录中的事件类型和完整固定输入向 context 标准输入传入 JSON，并检查 inotify 记录。",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "scope_boundary.py": "a994933e50d266d73e61a9e358e2ec5fe7f6c0ea7d07a0a4f3d4668eabdc47b3",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "只在 Linux 调用相同交付程序的 context 命令。inotify 监视一次性样例目录内的教材索引与虚拟个人目录，报告是否打开、读取和写入。Windows 程序只记录指纹。结果不推断远端模型行为或真机播放效果。",
+ "sensorCheck": [
+  [
+   "data/scope.json",
+   "open"
+  ],
+  [
+   "data/scope.json",
+   "read"
+  ]
+ ],
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 20
+ },
+ "finished": "2026-12-27T11:30:01.972041+00:00"
+}

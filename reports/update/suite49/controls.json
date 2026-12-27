@@ -1,0 +1,368 @@
+{
+ "summary": {
+  "R48 失败": 5,
+  "R49 通过": 9,
+  "R48 通过": 3,
+  "R48 未完成": 1,
+  "R49 未完成": 1,
+  "R48 需查原图": 1
+ },
+ "evidence": [
+  {
+   "version": "R48",
+   "group": "page-control",
+   "engine": "chromium-1366",
+   "outcome": "失败",
+   "minTarget": 44.390625,
+   "widths": [
+    61,
+    65
+   ],
+   "ratio": [
+    0.5,
+    0.583,
+    0.419
+   ],
+   "overflow": [
+    "114",
+    "113",
+    "114b",
+    "100",
+    "152"
+   ]
+  },
+  {
+   "version": "R49",
+   "group": "page-control",
+   "engine": "chromium-1366",
+   "outcome": "通过",
+   "minTarget": 44.390625,
+   "widths": [
+    90,
+    90
+   ],
+   "ratio": [
+    0.875,
+    1.0,
+    0.95
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R48",
+   "group": "page-control",
+   "engine": "chromium-1024",
+   "outcome": "失败",
+   "minTarget": 44,
+   "widths": [
+    59,
+    64
+   ],
+   "ratio": [
+    0.375,
+    0.455,
+    0.333
+   ],
+   "overflow": [
+    "114",
+    "113",
+    "114b",
+    "100",
+    "152"
+   ]
+  },
+  {
+   "version": "R49",
+   "group": "page-control",
+   "engine": "chromium-1024",
+   "outcome": "通过",
+   "minTarget": 44,
+   "widths": [
+    87,
+    87
+   ],
+   "ratio": [
+    1.143,
+    1.0,
+    0.966
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R48",
+   "group": "page-control",
+   "engine": "chromium-1920",
+   "outcome": "通过",
+   "minTarget": 58,
+   "widths": [
+    84,
+    84
+   ],
+   "ratio": [
+    0.909,
+    1.0,
+    1.204
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R49",
+   "group": "page-control",
+   "engine": "chromium-1920",
+   "outcome": "通过",
+   "minTarget": 58,
+   "widths": [
+    123,
+    123
+   ],
+   "ratio": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R48",
+   "group": "page-control",
+   "engine": "chromium-3840",
+   "outcome": "未完成",
+   "problem": "Locator.screenshot: Timeout 29963ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+  },
+  {
+   "version": "R49",
+   "group": "page-control",
+   "engine": "chromium-3840",
+   "outcome": "未完成",
+   "problem": "Locator.screenshot: Timeout 29991ms exceeded.\nCall log:\n  - taking element screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+  },
+  {
+   "version": "R48",
+   "group": "page-control",
+   "engine": "firefox-1366",
+   "outcome": "失败",
+   "minTarget": 44.38334655761719,
+   "widths": [
+    19,
+    26
+   ],
+   "ratio": [
+    0.125,
+    0.167,
+    0.05
+   ],
+   "overflow": [
+    "114",
+    "113",
+    "114b",
+    "100",
+    "152"
+   ]
+  },
+  {
+   "version": "R49",
+   "group": "page-control",
+   "engine": "firefox-1366",
+   "outcome": "通过",
+   "minTarget": 44.38334655761719,
+   "widths": [
+    79,
+    79
+   ],
+   "ratio": [
+    1.0,
+    1.0,
+    0.975
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R48",
+   "group": "page-control",
+   "engine": "firefox-1024",
+   "outcome": "失败",
+   "minTarget": 44,
+   "widths": [
+    17,
+    25
+   ],
+   "ratio": [
+    0,
+    0,
+    0
+   ],
+   "overflow": [
+    "114",
+    "113",
+    "114b",
+    "100",
+    "152"
+   ]
+  },
+  {
+   "version": "R49",
+   "group": "page-control",
+   "engine": "firefox-1024",
+   "outcome": "通过",
+   "minTarget": 44,
+   "widths": [
+    77,
+    77
+   ],
+   "ratio": [
+    1.143,
+    1.0,
+    0.9
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R48",
+   "group": "page-control",
+   "engine": "firefox-1920",
+   "outcome": "需查原图",
+   "minTarget": 58,
+   "widths": [
+    33,
+    36
+   ],
+   "ratio": [
+    0.818,
+    1.0,
+    0.939
+   ],
+   "overflow": [
+    "114",
+    "113",
+    "114b",
+    "100",
+    "152"
+   ]
+  },
+  {
+   "version": "R49",
+   "group": "page-control",
+   "engine": "firefox-1920",
+   "outcome": "通过",
+   "minTarget": 58,
+   "widths": [
+    109,
+    109
+   ],
+   "ratio": [
+    1.0,
+    1.0,
+    1.015
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R48",
+   "group": "page-control",
+   "engine": "firefox-3840",
+   "outcome": "通过",
+   "minTarget": 113.13333129882812,
+   "widths": [
+    81,
+    81
+   ],
+   "ratio": [
+    1.05,
+    1.0,
+    1.142
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R49",
+   "group": "page-control",
+   "engine": "firefox-3840",
+   "outcome": "通过",
+   "minTarget": 113.13333129882812,
+   "widths": [
+    211,
+    211
+   ],
+   "ratio": [
+    1.05,
+    1.0,
+    1.142
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R48",
+   "group": "page-gpuoff",
+   "engine": "chromium-1024",
+   "outcome": "失败",
+   "minTarget": 44,
+   "widths": [
+    59,
+    64
+   ],
+   "ratio": [
+    0.375,
+    0.455,
+    0.333
+   ],
+   "overflow": [
+    "114",
+    "113",
+    "114b",
+    "100",
+    "152"
+   ]
+  },
+  {
+   "version": "R49",
+   "group": "page-gpuoff",
+   "engine": "chromium-1024",
+   "outcome": "通过",
+   "minTarget": 44,
+   "widths": [
+    87,
+    87
+   ],
+   "ratio": [
+    1.143,
+    1.0,
+    0.966
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R48",
+   "group": "page-gpuoff",
+   "engine": "chromium-3840",
+   "outcome": "通过",
+   "minTarget": 113.15625,
+   "widths": [
+    163,
+    163
+   ],
+   "ratio": [
+    1.0,
+    1.0,
+    0.99
+   ],
+   "overflow": []
+  },
+  {
+   "version": "R49",
+   "group": "page-gpuoff",
+   "engine": "chromium-3840",
+   "outcome": "通过",
+   "minTarget": 113.15625,
+   "widths": [
+    239,
+    239
+   ],
+   "ratio": [
+    1.0,
+    1.0,
+    1.009
+   ],
+   "overflow": []
+  }
+ ]
+}

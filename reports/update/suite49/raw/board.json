@@ -1,0 +1,1013 @@
+{
+ "started": "2026-12-27T12:14:29.026140+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/board.py --out work/seewo-audit/current",
+ "input": {
+  "dist/app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "dist/app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "dist/index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8"
+ },
+ "cases": [
+  {
+   "id": "board/F30",
+   "severity": "P0",
+   "expected": "接受。显示输入的系数、元素和电荷，不调用自动配平。",
+   "actual": {
+    "input": "H⁺ + OH⁻ → H₂O",
+    "error": null,
+    "display": "H⁺+OH⁻→H₂O",
+    "status": "元素与总电荷守恒　·　还需核对条件和产物",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "H",
+      "1 + 1 = 2",
+      "2",
+      "守恒"
+     ],
+     [
+      "O",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "电荷",
+      "1 + (-1) = 0",
+      "0",
+      "守恒"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "H⁺ + OH⁻ → H₂O",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "H": 2,
+       "O": 1
+      },
+      "q": 0
+     },
+     "right": {
+      "atoms": {
+       "H": 2,
+       "O": 1
+      },
+      "q": 0
+     },
+     "atomDelta": {},
+     "chargeDelta": 0
+    }
+   },
+   "evidence": "board/written-30.png",
+   "steps": "在 #board 输入「H⁺ + OH⁻ → H₂O」，点击核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/F31",
+   "severity": "P0",
+   "expected": "接受。显示输入的系数、元素和电荷，不调用自动配平。",
+   "actual": {
+    "input": "Ag⁺ + Cl⁻ → AgCl↓",
+    "error": null,
+    "display": "Ag⁺+Cl⁻→AgCl↓",
+    "status": "元素与总电荷守恒　·　还需核对条件和产物",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "Ag",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "Cl",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "电荷",
+      "1 + (-1) = 0",
+      "0",
+      "守恒"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "Ag⁺ + Cl⁻ → AgCl↓",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "Ag": 1,
+       "Cl": 1
+      },
+      "q": 0
+     },
+     "right": {
+      "atoms": {
+       "Ag": 1,
+       "Cl": 1
+      },
+      "q": 0
+     },
+     "atomDelta": {},
+     "chargeDelta": 0
+    }
+   },
+   "evidence": "board/written-31.png",
+   "steps": "在 #board 输入「Ag⁺ + Cl⁻ → AgCl↓」，点击核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/F32",
+   "severity": "P0",
+   "expected": "接受。显示输入的系数、元素和电荷，不调用自动配平。",
+   "actual": {
+    "input": "CaCO₃ + 2H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+    "error": null,
+    "display": "CaCO₃+2H⁺→Ca²⁺+CO₂↑+H₂O",
+    "status": "元素与总电荷守恒　·　还需核对条件和产物",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "Ca",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "C",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "O",
+      "3",
+      "2 + 1 = 3",
+      "守恒"
+     ],
+     [
+      "H",
+      "2",
+      "2",
+      "守恒"
+     ],
+     [
+      "电荷",
+      "2",
+      "2",
+      "守恒"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "CaCO₃ + 2H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "Ca": 1,
+       "C": 1,
+       "O": 3,
+       "H": 2
+      },
+      "q": 2
+     },
+     "right": {
+      "atoms": {
+       "Ca": 1,
+       "C": 1,
+       "O": 3,
+       "H": 2
+      },
+      "q": 2
+     },
+     "atomDelta": {},
+     "chargeDelta": 0
+    }
+   },
+   "evidence": "board/written-32.png",
+   "steps": "在 #board 输入「CaCO₃ + 2H⁺ → Ca²⁺ + CO₂↑ + H₂O」，点击核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/F33",
+   "severity": "P0",
+   "expected": "原子不守恒 电荷不守恒。显示输入的系数、元素和电荷，不调用自动配平。",
+   "actual": {
+    "input": "CaCO₃ + H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+    "error": null,
+    "display": "CaCO₃+H⁺→Ca²⁺+CO₂↑+H₂O",
+    "status": "未守恒　H、电荷",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "Ca",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "C",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "O",
+      "3",
+      "2 + 1 = 3",
+      "守恒"
+     ],
+     [
+      "H",
+      "1",
+      "2",
+      "相差 1"
+     ],
+     [
+      "电荷",
+      "1",
+      "2",
+      "相差 1"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "CaCO₃ + H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "Ca": 1,
+       "C": 1,
+       "O": 3,
+       "H": 1
+      },
+      "q": 1
+     },
+     "right": {
+      "atoms": {
+       "Ca": 1,
+       "C": 1,
+       "O": 3,
+       "H": 2
+      },
+      "q": 2
+     },
+     "atomDelta": {
+      "H": 1
+     },
+     "chargeDelta": 1
+    }
+   },
+   "evidence": "board/written-33.png",
+   "steps": "在 #board 输入「CaCO₃ + H⁺ → Ca²⁺ + CO₂↑ + H₂O」，点击核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/F34",
+   "severity": "P0",
+   "expected": "电荷不守恒。显示输入的系数、元素和电荷，不调用自动配平。",
+   "actual": {
+    "input": "Ag⁺ + Cl⁻ → AgCl⁺",
+    "error": null,
+    "display": "Ag⁺+Cl⁻→AgCl⁺",
+    "status": "未守恒　电荷",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "Ag",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "Cl",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "电荷",
+      "1 + (-1) = 0",
+      "1",
+      "相差 1"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "Ag⁺ + Cl⁻ → AgCl⁺",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "Ag": 1,
+       "Cl": 1
+      },
+      "q": 0
+     },
+     "right": {
+      "atoms": {
+       "Ag": 1,
+       "Cl": 1
+      },
+      "q": 1
+     },
+     "atomDelta": {},
+     "chargeDelta": 1
+    }
+   },
+   "evidence": "board/written-34.png",
+   "steps": "在 #board 输入「Ag⁺ + Cl⁻ → AgCl⁺」，点击核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/F35",
+   "severity": "P0",
+   "expected": "原子不守恒。显示输入的系数、元素和电荷，不调用自动配平。",
+   "actual": {
+    "input": "H⁺ + OH⁻ → H₂O₂",
+    "error": null,
+    "display": "H⁺+OH⁻→H₂O₂",
+    "status": "未守恒　O",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "H",
+      "1 + 1 = 2",
+      "2",
+      "守恒"
+     ],
+     [
+      "O",
+      "1",
+      "2",
+      "相差 1"
+     ],
+     [
+      "电荷",
+      "1 + (-1) = 0",
+      "0",
+      "守恒"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "H⁺ + OH⁻ → H₂O₂",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "H": 2,
+       "O": 1
+      },
+      "q": 0
+     },
+     "right": {
+      "atoms": {
+       "H": 2,
+       "O": 2
+      },
+      "q": 0
+     },
+     "atomDelta": {
+      "O": 1
+     },
+     "chargeDelta": 0
+    }
+   },
+   "evidence": "board/written-35.png",
+   "steps": "在 #board 输入「H⁺ + OH⁻ → H₂O₂」，点击核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/F36",
+   "severity": "P0",
+   "expected": "原子不守恒 电荷不守恒。显示输入的系数、元素和电荷，不调用自动配平。",
+   "actual": {
+    "input": "H⁺ + OH⁻ + OH⁻ → H₂O",
+    "error": null,
+    "display": "H⁺+OH⁻+OH⁻→H₂O",
+    "status": "未守恒　H、O、电荷",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "H",
+      "1 + 1 + 1 = 3",
+      "2",
+      "相差 1"
+     ],
+     [
+      "O",
+      "1 + 1 = 2",
+      "1",
+      "相差 1"
+     ],
+     [
+      "电荷",
+      "1 + (-1) + (-1) = -1",
+      "0",
+      "相差 1"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "H⁺ + OH⁻ + OH⁻ → H₂O",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "H": 3,
+       "O": 2
+      },
+      "q": -1
+     },
+     "right": {
+      "atoms": {
+       "H": 2,
+       "O": 1
+      },
+      "q": 0
+     },
+     "atomDelta": {
+      "H": -1,
+      "O": -1
+     },
+     "chargeDelta": 1
+    }
+   },
+   "evidence": "board/written-36.png",
+   "steps": "在 #board 输入「H⁺ + OH⁻ + OH⁻ → H₂O」，点击核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/F37",
+   "severity": "P0",
+   "expected": "零或负系数。显示输入的系数、元素和电荷，不调用自动配平。",
+   "actual": {
+    "input": "0H⁺ + OH⁻ → H₂O",
+    "error": "请检查输入原有的系数请用正整数查看写法",
+    "display": null,
+    "status": null,
+    "mode": "",
+    "warning": null,
+    "rows": []
+   },
+   "evidence": "board/written-37.png",
+   "steps": "在 #board 输入「0H⁺ + OH⁻ → H₂O」，点击核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/F38",
+   "severity": "P0",
+   "expected": "空反应。显示输入的系数、元素和电荷，不调用自动配平。",
+   "actual": {
+    "input": "",
+    "error": "请检查输入用 =、→ 或 ⇌ 分开反应物和生成物。查看写法",
+    "display": null,
+    "status": null,
+    "mode": "",
+    "warning": null,
+    "rows": []
+   },
+   "evidence": "board/written-38.png",
+   "steps": "在 #board 输入「」，点击核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/neighbor-1",
+   "severity": "P0",
+   "expected": "逐项与独立守恒计算相同。",
+   "actual": {
+    "input": "2H⁺ + 2OH⁻ → 2H₂O",
+    "error": null,
+    "display": "2H⁺+2OH⁻→2H₂O",
+    "status": "元素与总电荷守恒　·　还需核对条件和产物",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "H",
+      "2 + 2 = 4",
+      "4",
+      "守恒"
+     ],
+     [
+      "O",
+      "2",
+      "2",
+      "守恒"
+     ],
+     [
+      "电荷",
+      "2 + (-2) = 0",
+      "0",
+      "守恒"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "2H⁺ + 2OH⁻ → 2H₂O",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "H": 4,
+       "O": 2
+      },
+      "q": 0
+     },
+     "right": {
+      "atoms": {
+       "H": 4,
+       "O": 2
+      },
+      "q": 0
+     },
+     "atomDelta": {},
+     "chargeDelta": 0
+    }
+   },
+   "evidence": "board.json",
+   "steps": "打开 #board，输入「2H⁺ + 2OH⁻ → 2H₂O」，点核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/neighbor-2",
+   "severity": "P0",
+   "expected": "逐项与独立守恒计算相同。",
+   "actual": {
+    "input": "H^+ + OH^- = H2O",
+    "error": null,
+    "display": "H⁺+OH⁻→H₂O",
+    "status": "元素与总电荷守恒　·　还需核对条件和产物",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "H",
+      "1 + 1 = 2",
+      "2",
+      "守恒"
+     ],
+     [
+      "O",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "电荷",
+      "1 + (-1) = 0",
+      "0",
+      "守恒"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "H⁺ + OH⁻ → H₂O",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "H": 2,
+       "O": 1
+      },
+      "q": 0
+     },
+     "right": {
+      "atoms": {
+       "H": 2,
+       "O": 1
+      },
+      "q": 0
+     },
+     "atomDelta": {},
+     "chargeDelta": 0
+    }
+   },
+   "evidence": "board.json",
+   "steps": "打开 #board，输入「H^+ + OH^- = H2O」，点核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/neighbor-3",
+   "severity": "P0",
+   "expected": "逐项与独立守恒计算相同。",
+   "actual": {
+    "input": "CaCO3 + 2H^+ = Ca^2+ + CO2↑ + H2O",
+    "error": null,
+    "display": "CaCO₃+2H⁺→Ca²⁺+CO₂↑+H₂O",
+    "status": "元素与总电荷守恒　·　还需核对条件和产物",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "Ca",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "C",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "O",
+      "3",
+      "2 + 1 = 3",
+      "守恒"
+     ],
+     [
+      "H",
+      "2",
+      "2",
+      "守恒"
+     ],
+     [
+      "电荷",
+      "2",
+      "2",
+      "守恒"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "CaCO₃ + 2H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "Ca": 1,
+       "C": 1,
+       "O": 3,
+       "H": 2
+      },
+      "q": 2
+     },
+     "right": {
+      "atoms": {
+       "Ca": 1,
+       "C": 1,
+       "O": 3,
+       "H": 2
+      },
+      "q": 2
+     },
+     "atomDelta": {},
+     "chargeDelta": 0
+    }
+   },
+   "evidence": "board.json",
+   "steps": "打开 #board，输入「CaCO3 + 2H^+ = Ca^2+ + CO2↑ + H2O」，点核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/neighbor-4",
+   "severity": "P0",
+   "expected": "逐项与独立守恒计算相同。",
+   "actual": {
+    "input": "Zn → Zn²⁺ + 2e⁻",
+    "error": null,
+    "display": "Zn→Zn²⁺+2e⁻",
+    "status": "元素与总电荷守恒　·　还需核对条件和产物",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "Zn",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "电荷",
+      "0",
+      "2 + (-2) = 0",
+      "守恒"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "Zn → Zn²⁺ + 2e⁻",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "Zn": 1
+      },
+      "q": 0
+     },
+     "right": {
+      "atoms": {
+       "Zn": 1
+      },
+      "q": 0
+     },
+     "atomDelta": {},
+     "chargeDelta": 0
+    }
+   },
+   "evidence": "board.json",
+   "steps": "打开 #board，输入「Zn → Zn²⁺ + 2e⁻」，点核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/neighbor-5",
+   "severity": "P0",
+   "expected": "逐项与独立守恒计算相同。",
+   "actual": {
+    "input": "Cu²⁺ + 2e⁻ → Cu",
+    "error": null,
+    "display": "Cu²⁺+2e⁻→Cu",
+    "status": "元素与总电荷守恒　·　还需核对条件和产物",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "Cu",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "电荷",
+      "2 + (-2) = 0",
+      "0",
+      "守恒"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "Cu²⁺ + 2e⁻ → Cu",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "Cu": 1
+      },
+      "q": 0
+     },
+     "right": {
+      "atoms": {
+       "Cu": 1
+      },
+      "q": 0
+     },
+     "atomDelta": {},
+     "chargeDelta": 0
+    }
+   },
+   "evidence": "board.json",
+   "steps": "打开 #board，输入「Cu²⁺ + 2e⁻ → Cu」，点核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/neighbor-6",
+   "severity": "P0",
+   "expected": "逐项与独立守恒计算相同。",
+   "actual": {
+    "input": "2H⁺ + OH⁻ → H₂O",
+    "error": null,
+    "display": "2H⁺+OH⁻→H₂O",
+    "status": "未守恒　H、电荷",
+    "mode": "核对原式　·　保留输入系数",
+    "warning": "只核对计量关系。守恒不能证明反应可行。",
+    "rows": [
+     [
+      "H",
+      "2 + 1 = 3",
+      "2",
+      "相差 1"
+     ],
+     [
+      "O",
+      "1",
+      "1",
+      "守恒"
+     ],
+     [
+      "电荷",
+      "2 + (-1) = 1",
+      "0",
+      "相差 1"
+     ]
+    ],
+    "expectedRows": {
+     "equation": "2H⁺ + OH⁻ → H₂O",
+     "n": 3,
+     "left": {
+      "atoms": {
+       "H": 3,
+       "O": 1
+      },
+      "q": 1
+     },
+     "right": {
+      "atoms": {
+       "H": 2,
+       "O": 1
+      },
+      "q": 0
+     },
+     "atomDelta": {
+      "H": -1
+     },
+     "chargeDelta": -1
+    }
+   },
+   "evidence": "board.json",
+   "steps": "打开 #board，输入「2H⁺ + OH⁻ → H₂O」，点核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/solver-recovery",
+   "severity": "P0",
+   "expected": "核对保留原始错误，自动配平显示 2H⁺，再次核对仍按用户写法计算。",
+   "actual": {
+    "before": {
+     "input": "CaCO₃ + H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+     "error": null,
+     "display": "CaCO₃+H⁺→Ca²⁺+CO₂↑+H₂O",
+     "status": "未守恒　H、电荷",
+     "mode": "核对原式　·　保留输入系数",
+     "warning": "只核对计量关系。守恒不能证明反应可行。",
+     "rows": [
+      [
+       "Ca",
+       "1",
+       "1",
+       "守恒"
+      ],
+      [
+       "C",
+       "1",
+       "1",
+       "守恒"
+      ],
+      [
+       "O",
+       "3",
+       "2 + 1 = 3",
+       "守恒"
+      ],
+      [
+       "H",
+       "1",
+       "2",
+       "相差 1"
+      ],
+      [
+       "电荷",
+       "1",
+       "2",
+       "相差 1"
+      ]
+     ],
+     "expectedRows": {
+      "equation": "CaCO₃ + H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+      "n": 3,
+      "left": {
+       "atoms": {
+        "Ca": 1,
+        "C": 1,
+        "O": 3,
+        "H": 1
+       },
+       "q": 1
+      },
+      "right": {
+       "atoms": {
+        "Ca": 1,
+        "C": 1,
+        "O": 3,
+        "H": 2
+       },
+       "q": 2
+      },
+      "atomDelta": {
+       "H": 1
+      },
+      "chargeDelta": 1
+     }
+    },
+    "solver": {
+     "input": "CaCO₃ + H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+     "error": null,
+     "display": "CaCO₃+2H⁺→Ca²⁺+CO₂↑+H₂O",
+     "status": "自定义方程式　·　仅核对计量关系，反应条件与可行性须另行判断",
+     "mode": "骨架配平核对守恒",
+     "warning": null,
+     "rows": []
+    },
+    "again": {
+     "input": "CaCO₃ + H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+     "error": null,
+     "display": "CaCO₃+H⁺→Ca²⁺+CO₂↑+H₂O",
+     "status": "未守恒　H、电荷",
+     "mode": "核对原式　·　保留输入系数",
+     "warning": "只核对计量关系。守恒不能证明反应可行。",
+     "rows": [
+      [
+       "Ca",
+       "1",
+       "1",
+       "守恒"
+      ],
+      [
+       "C",
+       "1",
+       "1",
+       "守恒"
+      ],
+      [
+       "O",
+       "3",
+       "2 + 1 = 3",
+       "守恒"
+      ],
+      [
+       "H",
+       "1",
+       "2",
+       "相差 1"
+      ],
+      [
+       "电荷",
+       "1",
+       "2",
+       "相差 1"
+      ]
+     ]
+    }
+   },
+   "evidence": "board/solver.png",
+   "steps": "错误的碳酸钙反应中点核对原式，再点按骨架配平，最后重新核对原式。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "board/network",
+   "severity": "P0",
+   "expected": "运行时无外部加载和脚本错误。",
+   "actual": {
+    "failed": [],
+    "errors": [],
+    "external": []
+   },
+   "evidence": "board.json",
+   "steps": "python -B acceptance/board.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "board.py": "df77ac67166231293e16316677f0990ae72cc93a50e5a73ca94d5d61ceb6cbf8",
+  "baseline.py": "6fc8fb4e4588fcb37634627cb90deb1101df793cae2b011662d9aea65a6cacf5",
+  "touch.py": "d8f7c46689ae9e0d5c8936ce6656788d381aba671dd8638238a91e4cfd682712",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab",
+  "reactions.py": "a3762f6b9e7beee8e5df313c4af236156d9f235584345726a8b458bdf32f621f"
+ },
+ "browser": "156.0.8078.79",
+ "requestedEngine": "Canvas",
+ "expectedEngine": "Canvas",
+ "preference": "auto",
+ "flags": [
+  "--no-sandbox",
+  "--disable-dev-shm-usage",
+  "--disable-background-networking",
+  "--disable-webgl"
+ ],
+ "viewport": [
+  1366,
+  768
+ ],
+ "dpr": 1,
+ "description": "Linux Chromium 触摸模拟。浏览器离线，按文件原样提供回环响应。冷启动为新建无痕进程，文件可能仍在系统缓存。无希沃硬件或物理触控。",
+ "network": {
+  "localFiles": {
+   "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+   "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+   "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21"
+  },
+  "external": [],
+  "failed": [],
+  "pageErrors": []
+ },
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 17
+ },
+ "finished": "2026-12-27T12:14:40.566173+00:00"
+}

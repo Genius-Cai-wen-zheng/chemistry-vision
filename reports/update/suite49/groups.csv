@@ -1,0 +1,70 @@
+﻿原检查组,原项目数,P0,P1,P2,证据分类,依据,R48 实测位置,R48 组记录 SHA-256,R49 核对位置
+models,647,647,0,0,原件相同，保留旧测,逐项核对原记录的 2 份发行文件和 19 份源码或参考输入，均相同。,../science48/models.json,f0cec117ced741384b520e143a6ad0ff2b962d6e9dc142db6bccb002271a0432,assembly/contents.csv.gz
+crystals,78,78,0,0,原件相同，保留旧测,逐项核对原记录的 1 份发行文件和 29 份源码或参考输入，均相同。,../science48/crystals.json,236b72bac7ef1dafb6be4e921d96c833794852594eeeb3898a26d5a577b4696a,assembly/contents.csv.gz
+secondary,123,123,0,0,原件相同，保留旧测,逐项核对原记录的 1 份发行文件和 10 份源码或参考输入，均相同。,../science48/secondary.json,c98c8bb73df2106adee08597427a56dc45333a3860e5c5ccc128207077ce759c,assembly/contents.csv.gz
+crystal-pairs,107,107,0,0,原件相同，保留旧测,逐项核对原记录的 2 份发行文件和 7 份源码或参考输入，均相同。,../science48/crystal-pairs.json,84d4c8d85b7b4bac9092a184a2e91aa0f0bdf9f967317a33ffc956ff2039c5e1,assembly/contents.csv.gz
+material-values,12,12,0,0,原件相同，保留旧测,逐项核对原记录的 3 份发行文件和 1 份源码或参考输入，均相同。,../science48/material-values.json,d0fa842ac863fbb79d2ec0561b3c0080e56ac0c7c5b337050c9de10ad0bdeb6b,assembly/contents.csv.gz
+textbook-examples,23,23,0,0,原件相同，保留旧测,逐项核对原记录的 4 份发行文件和 1 份源码或参考输入，均相同。,../science48/textbook-examples.json,a94dff4aa7f2958f661f9f97473ad6680a537b15d14b7e5ab404eb5245cdbb66,assembly/contents.csv.gz
+reactions,218,218,0,0,原件相同，保留旧测,逐项核对原记录的 1 份发行文件和 2 份源码或参考输入，均相同。,../science48/reactions.json,70b4d613d5960480eece706fb377a6643feefb5e78e1d25695ea1a97d485d4b5,assembly/contents.csv.gz
+books,2412,2412,0,0,原件相同，保留旧测,逐项核对原记录的 8 份发行文件和 1 份源码或参考输入，均相同。,../science48/books.json,755d0ff1e6487b4e718501f3f5086f828b3f832bf33fbd794de4d065ef6e093d,assembly/contents.csv.gz
+explore,493,493,0,0,原件相同，保留旧测,逐项核对原记录的 1 份发行文件和 0 份源码或参考输入，均相同。,../science48/explore.json,d7bbda533238e2620bc69defe09e54569720fe4384828f6467ea84d68846a8cd,assembly/contents.csv.gz
+board,17,17,0,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/board.json,183c07c3b6d3a33be8b394884b8aa13421b14cac08a55c37f0859d872f442a9b,raw/board.json
+conditions,6,6,0,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/conditions.json,859e96219e316b5d39d47ab74fde92b48df4d9e0cd89f05ecd131152362b7b1b,differences.json
+categories,13,13,0,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js。,raw/categories.json,279f43cf453adbeabc58ebbf847d220b6c796706add5173b69686e9f3098eda8,differences.json
+monomer,15,15,0,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js。,raw/monomer.json,46bfabc3688f103682790b8f89d8e055c5d895243eee483bca95bd9065a2b4c9,differences.json
+diagram-labels,13,10,0,3,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/diagram-labels.json,0fc5cac59b25feb6999d3b7ec9e758df0ca717aa1149a8cc567e5dbc8b6ebfa2,differences.json
+dynamics,78,78,0,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/dynamics.json,de200df481c0765b4953154cfdef1563e1e0b92a081afc29b18f6291a76ac3a6,differences.json
+crystal-touch,31,16,15,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/crystal-touch.json,e01a82790a3119181b865bbc947356e5835fa1239d67dfe5647788d2f4d30f3f,differences.json
+ice-ih,8,7,1,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/ice-ih.json,5bc7792d879345d40af82735cfcdd24ccf9fe7dfaac0cd6388321cc6ad8807ee,differences.json
+lattice,25,25,0,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/lattice.json,343c89c4c3825040d36094af308b119a20b44839b7f461493bd4ded6ee7b59b8,differences.json
+units,438,0,0,438,原件相同，保留旧测,逐项核对原记录的 2 份发行文件和 0 份源码或参考输入，均相同。,raw/units.json,2843168b276cd0029d4aa546f486d513e2d9557af9f41abdb0a459484416a48d,assembly/contents.csv.gz
+fragment-touch-webgl,25,9,16,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/fragment-touch-webgl.json,e1c02a02e312374266510063126861e22fcf31e2d098d7a801dfac7693d487a3,differences.json
+fragment-touch-auto,25,9,16,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css、fragment-touch-webgl.json。,raw/fragment-touch-auto.json,0683dd6fa4322023c050dbaa5e0f63026dfed438887b52c570167286f0542b9b,differences.json
+readouts-webgl,38,11,16,11,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css、fragment-touch-webgl.json。,raw/readouts-webgl.json,73c71edb1117ef6c4279ac27950a4cfaa1cd3c27c743df5c17d85ee0a586d108,differences.json
+readouts-auto,38,11,16,11,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css、fragment-touch-webgl.json、readouts-webgl.json。,raw/readouts-auto.json,f777765145a69c0d59a3bc4624d302ce9e2c413b74c4af53dd389ea54e23c8c8,differences.json
+solid-readings-webgl,97,25,48,24,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/solid-readings-webgl.json,e5218f13cd57ec9a13ea9b1b29d9abd63189b512e5b3fced7a977feb3b24bd07,differences.json
+solid-readings-auto,97,25,48,24,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css、solid-readings-webgl.json。,raw/solid-readings-auto.json,caa403d154781c9587e9d09b193c3bbbb684dcc17407dc503edddcd43865a74f,differences.json
+field-export,2,2,0,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/field-export.json,51df7a5b082fd7c90315b686d927d2fb6977807709311b91ea2a4ebc001ae979,raw/field-export.json
+browser-modes,2,2,0,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/browser-modes.json,f34be0d10bc2f5c0b29b2b0320c0b50c8294aec5a54e82c7d951641bb42920e6,raw/browser-modes.json
+renderer,8,4,4,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/renderer.json,2cd05f70f234e75d908e4a5d3f0fccee673486778d964f81e22a6f88fbaee56c,differences.json
+depth-auto,13,11,2,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/depth-auto.json,f65bbfb35872c174b740af24676a48f9a719efd40c4862bdc54be9d5c90130e8,differences.json
+depth-canvas,13,11,2,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/depth-canvas.json,a29054f3e4173fdbfe563b637207bc3ea0fdc622c8091d02644f75a1d442147b,differences.json
+depth-webgl,13,11,2,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/depth-webgl.json,23a22d9e961f305c81edb1cdaa9c6477ebe38613a4dc4a6dd529a0dbeed7e1a2,differences.json
+mesh,16,15,0,1,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/mesh.json,d476a51aceb1ee9670d606684aed4f53116b59dcd043ce0e75f664fc6ef49f39,differences.json
+library,450,1,449,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/library.json,da2c527c90cd4e310edd572fdee06981e99a7c33fa47a6946f06bb6bc970d887,differences.json
+layout,210,10,101,99,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/layout.json,f23729d6acd97da4facc5b3746a656f2cec8f239b900b15d9f4aea6df93265af,differences.json
+overlays,426,3,351,72,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/overlays.json,799fe1a8b19707686f0105263b526aa5323107e444379ae8c25bbe8d163bb193,differences.json
+sweep,1370,1370,0,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/sweep.json,b897a36504326b62be24b2014915294ff78e466b72ec4f030e3e5614245631cf,differences.json
+semantics,414,414,0,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、sweep.json。,raw/semantics.json,0e59c2427c429dc098b6c82f7e08832deba727f93a4f410b6b8f8d98dd62db93,differences.json
+panels,489,489,0,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/panels.json,8a31425216696206338845cad04a4c6d9be65b6b4e201f08cfa062465d28823d,differences.json
+review-sources,47,47,0,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/review-sources.json,f11c8e29fcac227b6a7ad348dbfd4755708325a9c52833fe46f676e8d2c43575,raw/review-sources.json
+step-pages,108,108,0,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/step-pages.json,26a79362c541714b4483ebf3a5e30471f5a46f3db8c4b48e5cabd3c4b86ac501,raw/step-pages.json
+step-html,108,108,0,0,原件相同，保留旧测,单文件网页重新导出并逐件比对，旧浏览器操作仅作历史证据。,raw/step-html.json,39932c6d4b040f9f4a71e916d8bbddfa8e4f75bf401630dd499847c18609f9e1,html.csv
+printed-pages,74,74,0,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/printed-pages.json,ab08c8305010c43da79fdfd82eefe4914880f891865eec02d8ef3e4a0d7b34cb,raw/printed-pages.json
+launchers,7,7,0,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/launchers.json,057faf9637be7808dd1441830d37938e3ed30419157d1c49007ce3ffb31376d6,raw/launchers.json
+lesson-files,25,25,0,0,原件相同，保留旧测,逐项核对原记录的 7 份发行文件和 0 份源码或参考输入，均相同。,raw/lesson-files.json,3fdba6a048f5cabe05296a2645e390496a34fc623a6c57f1de23ce7426135dd7,assembly/contents.csv.gz
+lesson-layout,125,5,60,60,原件相同，保留旧测,逐项核对原记录的 1 份发行文件和 0 份源码或参考输入，均相同。,raw/lesson-layout.json,5604a38185ca22ba93a2858fb63dea12a8321931cb7ee69058f6e432deb21bec,assembly/contents.csv.gz
+lesson-offline,21,21,0,0,原件相同，保留旧测,逐项核对原记录的 6 份发行文件和 0 份源码或参考输入，均相同。,raw/lesson-offline.json,0bb4af49d55f6de3ce45c32e9317dde99a24e250766a8d65a3bbcd402fdf84cd,assembly/contents.csv.gz
+lesson-touch,5,1,4,0,原件相同，保留旧测,逐项核对原记录的 1 份发行文件和 0 份源码或参考输入，均相同。,raw/lesson-touch.json,b5fb80ff38e76e3584457a5afa758b16c7cb71404057d05aa85267117b3e7ce8,assembly/contents.csv.gz
+pen-repeat,21,1,20,0,原件相同，保留旧测,逐项核对原记录的 1 份发行文件和 0 份源码或参考输入，均相同。,raw/pen-repeat.json,c71833db6e36666fa61ab49477ae378b469101cab8bf59bd7317cc983e495638,assembly/contents.csv.gz
+pen-guards,7,1,6,0,原件相同，保留旧测,逐项核对原记录的 1 份发行文件和 0 份源码或参考输入，均相同。,raw/pen-guards.json,fe59f3d61ff762ab78b49df0dfbcf7c5dfcdeec94a98346662d4fb4acc144553,assembly/contents.csv.gz
+pen-actions,7,2,5,0,原件相同，保留旧测,逐项核对原记录的 1 份发行文件和 0 份源码或参考输入，均相同。,raw/pen-actions.json,f93f231119aaeb09c4fe1871525e683d59616ab14c7ca9774cc0c862412ef335,assembly/contents.csv.gz
+touch-auto,14,6,8,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/touch-auto.json,d460c2335af1881cb36a02a98b363f3625e4495c13b767f9559d8dbfe998964e,differences.json
+touch-canvas,14,6,8,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/touch-canvas.json,cb07d404179edd57803b2f07d7af2965db9990c32a7fa70f8faed0f8da12cae1,differences.json
+touch-webgl,14,6,8,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/touch-webgl.json,d946066fecf000fef4f0d5ffb5962955f398bfef53bb6b6ec7b6752c56e7a0eb,differences.json
+presentation,12,9,3,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/presentation.json,063ee32cd54e42237087f7700e7d8d045f0cbd883002e4a2f67f3a29fad36869,raw/presentation.json
+portable,9,9,0,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/portable.json,dbfd4771329707bef045b8449d427b331ddcde1046b57cb8cc7de751c6ad56df,raw/portable.json
+step-references,596,596,0,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/step-references.json,495bb9e4715b874d35a639ac72035a0b5bedeb70711fb0e716756cb721e1773c,raw/step-references.json
+inline-export,12,12,0,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/inline-export.json,69979e6ec639ede829b3b0721ea8699870643f895e62c835fe281432f57cda2b,raw/inline-export.json
+inline-view,33,14,19,0,原件相同，保留旧测,对应的精简网页重新导出，旧展示及触摸记录保留原版本。,raw/inline-view.json,a5b665e36a9afa89fe7858a5c390446ed16fab5e4e58d67bec5ca7d2bf860a3c,exported.csv
+inline-gestures-auto,5,2,3,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/inline-gestures-auto.json,28d98f222f88bf14911ebb80b9c895d99fa1f2fac8d3e3914ac7848c5522d37c,raw/inline-gestures-auto.json
+inline-gestures-canvas,5,2,3,0,原件相同，保留旧测,对应的精简网页重新导出，旧展示及触摸记录保留原版本。,raw/inline-gestures-canvas.json,07db3670fa40f1d92114dac694937264e01a2488cbc126ea47d23c3ce11cdb69,exported.csv
+inline-gestures-webgl,5,2,3,0,原件相同，保留旧测,对应的精简网页重新导出，旧展示及触摸记录保留原版本。,raw/inline-gestures-webgl.json,d66af8edb0b603c38fffcaeacb976e901b484f415d99a7b8eaa3fec6368a4cd7,exported.csv
+app-pen,21,1,20,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/app-pen.json,d8fae58c5a9c8f12dedb65da97d99b3148a73dd7d14bbd62c8217a337cc2f24c,raw/app-pen.json
+app-fast,13,1,12,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/app-fast.json,7374e6b0bb2863a8b20080e88a8b79c625dc5fd22554e20a2694a48ded5bcf82,raw/app-fast.json
+media,1369,1369,0,0,原件相同，保留旧测,"11,472 份媒体摘要一致。历史文件可能沿用更早的逐帧解码记录。",raw/media.json,5fcbe45db079a9c0d023604f335a5194a13c0f836b80b7055cef16f2b4706558,assembly/contents.csv.gz
+cold-recheck,4,4,0,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/cold-recheck.json,93f19a73aa87de54067953512edf2f1760f387fd3d24f34f113a612d01b03591,differences.json
+overlay-replay,8,0,8,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 app.js、app.css。,raw/overlay-replay.json,433d139363761375fb14acb3d20bc214a633ad7ba02c6fc877e2e0fd1379f7a9,differences.json
+scope-boundary,20,0,20,0,R49 实际复跑,相同编号、判据脚本和原主项目级别，本轮另有实测。,raw/scope-boundary.json,4d09cfefa98c141144153b090de650cace969bae3df4cd9d20adecb84c3bdd18,raw/scope-boundary.json
+organic-entry,10,5,0,5,原件相同，保留旧测,单文件网页重新导出并逐件比对，旧浏览器操作仅作历史证据。,raw/organic-entry.json,3da7cd072be58819ba9f79334e5e7ba6af7a2f04ce6060f1c777267d013229d7,html.csv
+service-speed,2,2,0,0,本版未直接复验,本轮未按原组完整复跑，输入涉及 work/chemview、app.js、app.css。,raw/service-speed.json,6d90fced4ded98821e01394f57d60c477a29cc3bd81a07d0fe34b92ff3edb02b,differences.json

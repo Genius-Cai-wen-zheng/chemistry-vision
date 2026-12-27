@@ -1,0 +1,156 @@
+{
+  "manifest": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+  "binary": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+  "indexDigests": {
+    "data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+    "data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+    "data/scope.json": "d3c1985fdcf920416a3120a5b5ff36c7711e1686b1bdaf9fdb4999fea2035b06",
+    "workplugin/unix.json": "e6782386d7161b017e10f11a31f5417d3e8b507a8eb1de47eaea705169cbfde4"
+  },
+  "matcher": "116edb43d4ed8af98f0cf38245466440718f79a6c5fdd8bc26ef2e8f72c1c3e9",
+  "testsSha256": "2eae3c14e5c73ff3ed46b546c99a0dbaa2b9daf28c1c6212376d983ebbc0426d",
+  "results": [
+    {
+      "id": "A01",
+      "expected": false,
+      "indexOpenCalls": [],
+      "observed": [],
+      "textbookIndexRequested": false,
+      "hook": false,
+      "excludePersonalInstruction": false,
+      "onlySourceInstruction": false,
+      "hasSummary": false,
+      "hookStdout": ""
+    },
+    {
+      "id": "A02",
+      "expected": false,
+      "indexOpenCalls": [],
+      "observed": [],
+      "textbookIndexRequested": false,
+      "hook": false,
+      "excludePersonalInstruction": false,
+      "onlySourceInstruction": false,
+      "hasSummary": false,
+      "hookStdout": ""
+    },
+    {
+      "id": "A03",
+      "expected": false,
+      "indexOpenCalls": [],
+      "observed": [],
+      "textbookIndexRequested": false,
+      "hook": false,
+      "excludePersonalInstruction": false,
+      "onlySourceInstruction": false,
+      "hasSummary": false,
+      "hookStdout": ""
+    },
+    {
+      "id": "A04",
+      "expected": false,
+      "indexOpenCalls": [],
+      "observed": [],
+      "textbookIndexRequested": false,
+      "hook": false,
+      "excludePersonalInstruction": false,
+      "onlySourceInstruction": false,
+      "hasSummary": false,
+      "hookStdout": ""
+    },
+    {
+      "id": "A05",
+      "expected": false,
+      "indexOpenCalls": [],
+      "observed": [],
+      "textbookIndexRequested": false,
+      "hook": false,
+      "excludePersonalInstruction": false,
+      "onlySourceInstruction": false,
+      "hasSummary": false,
+      "hookStdout": ""
+    },
+    {
+      "id": "A06",
+      "expected": false,
+      "indexOpenCalls": [],
+      "observed": [],
+      "textbookIndexRequested": false,
+      "hook": false,
+      "excludePersonalInstruction": false,
+      "onlySourceInstruction": false,
+      "hasSummary": false,
+      "hookStdout": ""
+    },
+    {
+      "id": "A07",
+      "expected": false,
+      "indexOpenCalls": [],
+      "observed": [],
+      "textbookIndexRequested": false,
+      "hook": false,
+      "excludePersonalInstruction": false,
+      "onlySourceInstruction": false,
+      "hasSummary": false,
+      "hookStdout": ""
+    },
+    {
+      "id": "K03",
+      "expected": true,
+      "indexOpenCalls": [
+        "openat(AT_FDCWD, \"data/scope.json\", O_RDONLY|O_CLOEXEC) = 4",
+        "openat(AT_FDCWD, \"data/library.json\", O_RDONLY|O_CLOEXEC) = 4",
+        "openat(AT_FDCWD, \"data/models.json\", O_RDONLY|O_CLOEXEC) = 4"
+      ],
+      "observed": [
+        "data/library.json",
+        "data/models.json",
+        "data/scope.json"
+      ],
+      "textbookIndexRequested": true,
+      "hook": true,
+      "excludePersonalInstruction": false,
+      "onlySourceInstruction": false,
+      "hasSummary": false,
+      "hookStdout": "{\"hookSpecificOutput\":{\"additionalContext\":\"化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\\n候选 B1-P69 必修一 · 纸书 69 页 · PDF 75 页　氧化还原反应　氧化剂和还原剂\\n候选 B1-P71 必修一 · 纸书 71 页 · PDF 77 页　氧化还原反应　氧化性、还原性与金属冶炼\\n候选 B3-P127 选择性必修 1 · 纸书 127 页 · PDF 133 页　离子反应　离子反应发生的条件\\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。\",\"hookEventName\":\"UserPromptSubmit\"}}\n"
+    },
+    {
+      "id": "K05",
+      "expected": true,
+      "indexOpenCalls": [
+        "openat(AT_FDCWD, \"data/scope.json\", O_RDONLY|O_CLOEXEC) = 4",
+        "openat(AT_FDCWD, \"data/library.json\", O_RDONLY|O_CLOEXEC) = 4",
+        "openat(AT_FDCWD, \"data/models.json\", O_RDONLY|O_CLOEXEC) = 4"
+      ],
+      "observed": [
+        "data/library.json",
+        "data/models.json",
+        "data/scope.json"
+      ],
+      "textbookIndexRequested": true,
+      "hook": true,
+      "excludePersonalInstruction": true,
+      "onlySourceInstruction": true,
+      "hasSummary": false,
+      "hookStdout": "{\"hookSpecificOutput\":{\"additionalContext\":\"化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。检索时请为 search_chemistry、get_lesson、prepare_lesson 设置 excludePersonal=true，跳过个人资料和相关工具。本次只以核对过的教材原文和原图为依据。\\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应\\n候选 B1-P71 必修一 · 纸书 71 页 · PDF 77 页　氧化还原反应\\n候选 B5-P154 选择性必修 3 · 纸书 154 页 · PDF 161 页　改进手机电池中的离子导体材料\\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。\",\"hookEventName\":\"UserPromptSubmit\"}}\n"
+    },
+    {
+      "id": "N03",
+      "expected": false,
+      "indexOpenCalls": [
+        "openat(AT_FDCWD, \"data/scope.json\", O_RDONLY|O_CLOEXEC) = 4"
+      ],
+      "observed": [
+        "data/scope.json"
+      ],
+      "textbookIndexRequested": false,
+      "hook": false,
+      "excludePersonalInstruction": false,
+      "onlySourceInstruction": false,
+      "hasSummary": false,
+      "hookStdout": ""
+    }
+  ],
+  "method": "Local CLI context. strace open/openat/openat2 output filtered to staged data files, stripping PID and test root.",
+  "scope": "Index opens only. No inference about any other process, cloud model, attachment access or network."
+}

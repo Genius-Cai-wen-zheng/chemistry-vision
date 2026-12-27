@@ -1,0 +1,881 @@
+{
+ "started": "2026-12-27T12:13:04.138606+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/inline_gestures.py --out work/seewo-audit/current --engine Auto",
+ "input": {
+  "dist/data/stage.html": "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c",
+  "src/inline3d.js": "b30bf0b0f2cbdb28a0360818f4c896aaaee54fbc46d8cb79496e9cf85fd9d7a1",
+  "src/render3d.js": "84a0ff2a900e018f1d88aba597430dcfaa41bf3b869a17e57ea1dc0e5af198ad",
+  "work/seewo-audit/suite49/raw/inline-export/V02.html": "3a245a02d21d692a94a0c68903976e5529f5b5475e0d3eb2a079fe8f89d5d33c",
+  "work/seewo-audit/suite49/raw/inline-export/V04.html": "5f1d168ec5fa014a2b6ed258f22bf1143963680ffa308e2ab7aadf135a58961e"
+ },
+ "cases": [
+  {
+   "id": "compact/lab/mol/CH4",
+   "severity": "P0",
+   "expected": "化学式与标注可见，静止、旋转、复位三种状态符合预期。",
+   "actual": {
+    "offline": {
+     "launchToSampleMs": 5782.21,
+     "canvas": {
+      "pixels": 5281,
+      "x0": 109,
+      "x1": 211,
+      "y0": 41,
+      "y1": 158,
+      "hash": 3131746894,
+      "meanRGB": 149,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     },
+     "environment": {
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "touchPoints": 5,
+      "viewport": [
+       640,
+       360
+      ],
+      "dpr": 1,
+      "online": false,
+      "navigation": [
+       {
+        "domContentLoaded": 1422.1999999955297,
+        "load": 1423.5
+       }
+      ],
+      "fonts": "loaded"
+     }
+    },
+    "title": "CH₄\n甲烷",
+    "start": {
+     "pixels": 5281,
+     "x0": 109,
+     "x1": 211,
+     "y0": 41,
+     "y1": 158,
+     "hash": 3131746894,
+     "meanRGB": 149,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "labels": {
+     "pixels": 250,
+     "x0": 120,
+     "x1": 200,
+     "y0": 51,
+     "y1": 146,
+     "hash": 2546463286,
+     "meanRGB": 101,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "auto"
+    },
+    "spin": {
+     "pixels": 5344,
+     "x0": 112,
+     "x1": 214,
+     "y0": 40,
+     "y1": 157,
+     "hash": 3661152164,
+     "meanRGB": 150,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "reset": {
+     "pixels": 5281,
+     "x0": 109,
+     "x1": 211,
+     "y0": 41,
+     "y1": 158,
+     "hash": 3131746894,
+     "meanRGB": 149,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    }
+   },
+   "evidence": "inline-gestures-auto/methane.png",
+   "steps": "断网进入 V02.html#model?theme=dark&labels=1，检查图层，自转后复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "compact/lab/mol/CH4/release",
+   "severity": "P1",
+   "expected": "在画布外仍能收到移动和终止事件，不误按工具栏，抬手无残留，再次触摸有效。",
+   "actual": {
+    "viewport": [
+     320.0,
+     180.0,
+     640,
+     272
+    ],
+    "base": {
+     "pixels": 5281,
+     "x0": 109,
+     "x1": 211,
+     "y0": 41,
+     "y1": 158,
+     "hash": 3131746894,
+     "meanRGB": 149,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "drag": {
+     "pixels": 5191,
+     "x0": 113,
+     "x1": 217,
+     "y0": 22,
+     "y1": 149,
+     "hash": 1627426439,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "settled": {
+     "pixels": 5191,
+     "x0": 113,
+     "x1": 217,
+     "y0": 22,
+     "y1": 149,
+     "hash": 1627426439,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "events": [
+     {
+      "type": "pointerdown",
+      "id": 5,
+      "kind": "touch",
+      "x": 320,
+      "y": 180,
+      "at": 4228.79999999702,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 13.399999998509884
+     },
+     {
+      "type": "gotpointercapture",
+      "id": 5,
+      "kind": "touch",
+      "x": 355,
+      "y": 205,
+      "at": 4275.79999999702,
+      "trusted": true,
+      "target": "viewport"
+     },
+     {
+      "type": "pointermove",
+      "id": 5,
+      "kind": "touch",
+      "x": 355,
+      "y": 205,
+      "at": 4275.79999999702,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 8.5
+     },
+     {
+      "type": "pointermove",
+      "id": 5,
+      "kind": "touch",
+      "x": 358,
+      "y": 334,
+      "at": 4342,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 7.699999995529652
+     },
+     {
+      "type": "pointerup",
+      "id": 5,
+      "kind": "touch",
+      "x": 358,
+      "y": 334,
+      "at": 4384.39999999851,
+      "trusted": true,
+      "target": "viewport"
+     },
+     {
+      "type": "lostpointercapture",
+      "id": 5,
+      "kind": "touch",
+      "x": 358,
+      "y": 334,
+      "at": 4384.69999999553,
+      "trusted": true,
+      "target": "viewport"
+     }
+    ],
+    "location": "http://127.0.0.1:3547/compact/V02.html#model?theme=dark&labels=1",
+    "types": {
+     "pointerdown": 1,
+     "gotpointercapture": 1,
+     "pointermove": 2,
+     "pointerup": 1,
+     "lostpointercapture": 1
+    },
+    "retouch": {
+     "pixels": 5191,
+     "x0": 113,
+     "x1": 217,
+     "y0": 22,
+     "y1": 149,
+     "hash": 1627426439,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "movedAgain": {
+     "pixels": 5246,
+     "x0": 100,
+     "x1": 208,
+     "y0": 40,
+     "y1": 170,
+     "hash": 3575520659,
+     "meanRGB": 150,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "reset": {
+     "pixels": 5281,
+     "x0": 109,
+     "x1": 211,
+     "y0": 41,
+     "y1": 158,
+     "hash": 3131746894,
+     "meanRGB": 149,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    }
+   },
+   "evidence": "inline-gestures-auto.json",
+   "steps": "从甲烷移入底部工具栏后抬起，再次触摸，然后点复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "compact/lab/mol/CH4/cancel",
+   "severity": "P1",
+   "expected": "在画布外仍能收到移动和终止事件，不误按工具栏，抬手无残留，再次触摸有效。",
+   "actual": {
+    "viewport": [
+     320.0,
+     180.0,
+     640,
+     272
+    ],
+    "base": {
+     "pixels": 5281,
+     "x0": 109,
+     "x1": 211,
+     "y0": 41,
+     "y1": 158,
+     "hash": 3131746894,
+     "meanRGB": 149,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "drag": {
+     "pixels": 5191,
+     "x0": 113,
+     "x1": 217,
+     "y0": 22,
+     "y1": 149,
+     "hash": 1627426439,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "settled": {
+     "pixels": 5191,
+     "x0": 113,
+     "x1": 217,
+     "y0": 22,
+     "y1": 149,
+     "hash": 1627426439,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "events": [
+     {
+      "type": "pointerdown",
+      "id": 9,
+      "kind": "touch",
+      "x": 320,
+      "y": 180,
+      "at": 6376.5999999940395,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 0.6000000014901161
+     },
+     {
+      "type": "gotpointercapture",
+      "id": 9,
+      "kind": "touch",
+      "x": 355,
+      "y": 205,
+      "at": 6426.29999999702,
+      "trusted": true,
+      "target": "viewport"
+     },
+     {
+      "type": "pointermove",
+      "id": 9,
+      "kind": "touch",
+      "x": 355,
+      "y": 205,
+      "at": 6426.5,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 4.5999999940395355
+     },
+     {
+      "type": "pointermove",
+      "id": 9,
+      "kind": "touch",
+      "x": 358,
+      "y": 334,
+      "at": 6476,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 2.5
+     },
+     {
+      "type": "pointercancel",
+      "id": 9,
+      "kind": "touch",
+      "x": 358,
+      "y": 334,
+      "at": 6511.39999999851,
+      "trusted": true,
+      "target": "viewport"
+     },
+     {
+      "type": "lostpointercapture",
+      "id": 9,
+      "kind": "touch",
+      "x": 358,
+      "y": 334,
+      "at": 6511.39999999851,
+      "trusted": true,
+      "target": "viewport"
+     }
+    ],
+    "location": "http://127.0.0.1:3547/compact/V02.html#model?theme=dark&labels=1",
+    "types": {
+     "pointerdown": 1,
+     "gotpointercapture": 1,
+     "pointermove": 2,
+     "pointercancel": 1,
+     "lostpointercapture": 1
+    },
+    "retouch": {
+     "pixels": 5191,
+     "x0": 113,
+     "x1": 217,
+     "y0": 22,
+     "y1": 149,
+     "hash": 1627426439,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "movedAgain": {
+     "pixels": 5246,
+     "x0": 100,
+     "x1": 208,
+     "y0": 40,
+     "y1": 170,
+     "hash": 3575520659,
+     "meanRGB": 150,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "reset": {
+     "pixels": 5281,
+     "x0": 109,
+     "x1": 211,
+     "y0": 41,
+     "y1": 158,
+     "hash": 3131746894,
+     "meanRGB": 149,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    }
+   },
+   "evidence": "inline-gestures-auto.json",
+   "steps": "从甲烷移入底部工具栏后模拟系统取消，再次触摸，然后点复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "compact/lab/mol/H2O/NH3",
+   "severity": "P1",
+   "expected": "两侧同步放大与旋转，抬起一指不突跳，水和氨同时复位。",
+   "actual": {
+    "base": [
+     {
+      "pixels": 9807,
+      "x0": 65,
+      "x1": 232,
+      "y0": 25,
+      "y1": 152,
+      "hash": 1257385604,
+      "meanRGB": 148,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     },
+     {
+      "pixels": 6963,
+      "x0": 82,
+      "x1": 227,
+      "y0": 33,
+      "y1": 153,
+      "hash": 643259570,
+      "meanRGB": 160,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     }
+    ],
+    "zoom": [
+     {
+      "pixels": 13509,
+      "x0": 48,
+      "x1": 245,
+      "y0": 12,
+      "y1": 162,
+      "hash": 3251451678,
+      "meanRGB": 148,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     },
+     {
+      "pixels": 9591,
+      "x0": 68,
+      "x1": 239,
+      "y0": 21,
+      "y1": 162,
+      "hash": 503901386,
+      "meanRGB": 160,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     }
+    ],
+    "oneLeft": [
+     {
+      "pixels": 13509,
+      "x0": 48,
+      "x1": 245,
+      "y0": 12,
+      "y1": 162,
+      "hash": 3251451678,
+      "meanRGB": 148,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     },
+     {
+      "pixels": 9591,
+      "x0": 68,
+      "x1": 239,
+      "y0": 21,
+      "y1": 162,
+      "hash": 503901386,
+      "meanRGB": 160,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     }
+    ],
+    "nudge4": [
+     {
+      "pixels": 13449,
+      "x0": 51,
+      "x1": 242,
+      "y0": 13,
+      "y1": 162,
+      "hash": 1534115107,
+      "meanRGB": 148,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     },
+     {
+      "pixels": 9563,
+      "x0": 65,
+      "x1": 235,
+      "y0": 21,
+      "y1": 162,
+      "hash": 3467346789,
+      "meanRGB": 160,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     }
+    ],
+    "dragged": [
+     {
+      "pixels": 12713,
+      "x0": 76,
+      "x1": 252,
+      "y0": 19,
+      "y1": 179,
+      "hash": 1836150380,
+      "meanRGB": 146,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     },
+     {
+      "pixels": 9282,
+      "x0": 46,
+      "x1": 209,
+      "y0": 23,
+      "y1": 170,
+      "hash": 2291806058,
+      "meanRGB": 157,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     }
+    ],
+    "events": [
+     {
+      "type": "pointerdown",
+      "id": 2,
+      "kind": "touch",
+      "x": 440,
+      "y": 168,
+      "at": 2940.3000000044703,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 14.599999994039536
+     },
+     {
+      "type": "pointerdown",
+      "id": 3,
+      "kind": "touch",
+      "x": 520,
+      "y": 168,
+      "at": 2955.7000000029802,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 15.199999995529652
+     },
+     {
+      "type": "gotpointercapture",
+      "id": 3,
+      "kind": "touch",
+      "x": 527,
+      "y": 168,
+      "at": 2988.7000000029802,
+      "trusted": true,
+      "target": "viewport"
+     },
+     {
+      "type": "pointermove",
+      "id": 3,
+      "kind": "touch",
+      "x": 527,
+      "y": 168,
+      "at": 2988.7000000029802,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 43.79999999701977
+     },
+     {
+      "type": "gotpointercapture",
+      "id": 2,
+      "kind": "touch",
+      "x": 433,
+      "y": 168,
+      "at": 2989.2000000029802,
+      "trusted": true,
+      "target": "viewport"
+     },
+     {
+      "type": "pointermove",
+      "id": 2,
+      "kind": "touch",
+      "x": 433,
+      "y": 168,
+      "at": 2989.2000000029802,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 43.29999999701977
+     },
+     {
+      "type": "pointerup",
+      "id": 3,
+      "kind": "touch",
+      "x": 527,
+      "y": 168,
+      "at": 3171.8000000044703,
+      "trusted": true,
+      "target": "viewport"
+     },
+     {
+      "type": "lostpointercapture",
+      "id": 3,
+      "kind": "touch",
+      "x": 527,
+      "y": 168,
+      "at": 3172.10000000149,
+      "trusted": true,
+      "target": "viewport"
+     },
+     {
+      "type": "pointermove",
+      "id": 2,
+      "kind": "touch",
+      "x": 437,
+      "y": 168,
+      "at": 3288,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 20.100000001490116
+     },
+     {
+      "type": "pointermove",
+      "id": 2,
+      "kind": "touch",
+      "x": 462,
+      "y": 187,
+      "at": 3470.7000000029802,
+      "trusted": true,
+      "target": "viewport",
+      "nextFrame": 5.399999998509884
+     },
+     {
+      "type": "pointerup",
+      "id": 2,
+      "kind": "touch",
+      "x": 462,
+      "y": 187,
+      "at": 3493.39999999851,
+      "trusted": true,
+      "target": "viewport"
+     },
+     {
+      "type": "lostpointercapture",
+      "id": 2,
+      "kind": "touch",
+      "x": 462,
+      "y": 187,
+      "at": 3493.5,
+      "trusted": true,
+      "target": "viewport"
+     }
+    ],
+    "location": "http://127.0.0.1:3547/compact/V04.html#model?pairs=1",
+    "types": {
+     "pointerdown": 2,
+     "gotpointercapture": 2,
+     "pointermove": 4,
+     "pointerup": 2,
+     "lostpointercapture": 2
+    },
+    "reset": [
+     {
+      "pixels": 9807,
+      "x0": 65,
+      "x1": 232,
+      "y0": 25,
+      "y1": 152,
+      "hash": 1257385604,
+      "meanRGB": 148,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     },
+     {
+      "pixels": 6963,
+      "x0": 82,
+      "x1": 227,
+      "y0": 33,
+      "y1": 153,
+      "hash": 643259570,
+      "meanRGB": 160,
+      "engine": "Canvas",
+      "pipeline": "raycast-zbuffer",
+      "preference": "auto",
+      "projection": "perspective",
+      "touchAction": "none"
+     }
+    ]
+   },
+   "evidence": "inline-gestures-auto/pair-reset.png",
+   "steps": "打开 V04.html#model?pairs=1。仅在右侧氨分子上双指放大、抬起右指、左指继续旋转，抬手再按复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "compact/offline",
+   "severity": "P0",
+   "expected": "仅取本机原始文件，未联网，无脚本错误。",
+   "actual": {
+    "online": false,
+    "files": {
+     "V02.html": "3a245a02d21d692a94a0c68903976e5529f5b5475e0d3eb2a079fe8f89d5d33c",
+     "V04.html": "5f1d168ec5fa014a2b6ed258f22bf1143963680ffa308e2ab7aadf135a58961e"
+    },
+    "external": [],
+    "failed": [],
+    "errors": []
+   },
+   "evidence": "inline-gestures-auto.json",
+   "steps": "查浏览器离线与网络记录。",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "inline_gestures.py": "71c595385fdebda5643529b45e5a5c6b0a17d2ac3a36d01a1d4408d460e6354f",
+  "touch.py": "d8f7c46689ae9e0d5c8936ce6656788d381aba671dd8638238a91e4cfd682712",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "browser": "156.0.8078.79",
+ "requestedEngine": "Auto",
+ "expectedEngine": "Canvas",
+ "preference": "auto",
+ "flags": [
+  "--no-sandbox",
+  "--disable-dev-shm-usage",
+  "--disable-background-networking",
+  "--enable-webgl",
+  "--enable-unsafe-swiftshader",
+  "--use-angle=swiftshader"
+ ],
+ "viewport": [
+  640,
+  360
+ ],
+ "dpr": 1,
+ "description": "Linux Chromium 触摸模拟。浏览器离线，按文件原样提供回环响应。冷启动为新建无痕进程，文件可能仍在系统缓存。无希沃硬件或物理触控。",
+ "environment": {
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+  "touchPoints": 5,
+  "viewport": [
+   640,
+   360
+  ],
+  "dpr": 1,
+  "online": false,
+  "navigation": [
+   {
+    "domContentLoaded": 1422.1999999955297,
+    "load": 1423.5
+   }
+  ],
+  "fonts": "loaded"
+ },
+ "network": {
+  "localFiles": {
+   "V02.html": "3a245a02d21d692a94a0c68903976e5529f5b5475e0d3eb2a079fe8f89d5d33c",
+   "V04.html": "5f1d168ec5fa014a2b6ed258f22bf1143963680ffa308e2ab7aadf135a58961e"
+  },
+  "external": [],
+  "failed": [],
+  "pageErrors": []
+ },
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 5
+ },
+ "finished": "2026-12-27T12:13:19.498726+00:00"
+}

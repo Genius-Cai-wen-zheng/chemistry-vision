@@ -1,0 +1,4505 @@
+{
+  "manifest": "cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189",
+  "binary": "f00447116dbb198306bdc84c9c01eb51d46bdc6ad18e07ebdc913e131a6628e6",
+  "indexDigests": {
+    "data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+    "data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+    "data/scope.json": "6cc0d9d73a5398753150e24c038ec614b6faa23f0340421938d2f349308824c3",
+    "workplugin/unix.json": "e6782386d7161b017e10f11a31f5417d3e8b507a8eb1de47eaea705169cbfde4"
+  },
+  "matcher": "116edb43d4ed8af98f0cf38245466440718f79a6c5fdd8bc26ef2e8f72c1c3e9",
+  "testsSha256": "417ea7661ac121a188d3f493837230ad2115bcb4bfd1244cc1b92ed841f10f38",
+  "recordsSha256": "cdc8d03b895d5d7440c993820a3f2a96f3fcd1fb21cac8081b304dc9e058adc9",
+  "forms": "alternating",
+  "count": 347,
+  "positive": 167,
+  "passed": 347,
+  "misses": [],
+  "results": [
+    {
+      "id": "R001",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P60",
+        "B4-P44",
+        "B4-P47"
+      ]
+    },
+    {
+      "id": "R002",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P28",
+        "B1-P45",
+        "B1-P98"
+      ]
+    },
+    {
+      "id": "R003",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P109",
+        "B3-P107",
+        "B3-P102"
+      ]
+    },
+    {
+      "id": "R004",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P88",
+        "B2-P111",
+        "B2-P123"
+      ]
+    },
+    {
+      "id": "R005",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P67",
+        "B1-P69",
+        "B3-P127"
+      ]
+    },
+    {
+      "id": "R006",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P125",
+        "B3-P120",
+        "B3-P121"
+      ]
+    },
+    {
+      "id": "R007",
+      "matcher": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P117",
+        "B3-P86",
+        "B3-P88"
+      ]
+    },
+    {
+      "id": "R008",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P13",
+        "B1-P16",
+        "B2-P98"
+      ]
+    },
+    {
+      "id": "R009",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P55",
+        "B5-P56",
+        "B5-P67"
+      ]
+    },
+    {
+      "id": "R010",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P88",
+        "B3-P115",
+        "B1-P86"
+      ]
+    },
+    {
+      "id": "R011",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P40",
+        "B4-P39",
+        "B2-P47"
+      ]
+    },
+    {
+      "id": "R012",
+      "matcher": true,
+      "scope": true,
+      "reason": "查教材图表或页码",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P117",
+        "B4-P92",
+        "B1-P89"
+      ]
+    },
+    {
+      "id": "R013",
+      "matcher": true,
+      "scope": true,
+      "reason": "查教材图表或页码",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P93",
+        "B3-P92",
+        "B3-P81"
+      ]
+    },
+    {
+      "id": "R014",
+      "matcher": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P84",
+        "B3-P85",
+        "B2-P52"
+      ]
+    },
+    {
+      "id": "R015",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P114",
+        "B3-P84",
+        "B3-P88"
+      ]
+    },
+    {
+      "id": "R016",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P3",
+        "B4-P122",
+        "B2-P6"
+      ]
+    },
+    {
+      "id": "R017",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P14",
+        "B2-P56",
+        "B3-P13"
+      ]
+    },
+    {
+      "id": "R018",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P134",
+        "B3-P133",
+        "B3-P132"
+      ]
+    },
+    {
+      "id": "R019",
+      "matcher": true,
+      "scope": true,
+      "reason": "明确的化学课程",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P9",
+        "B2-P45",
+        "B2-P46"
+      ]
+    },
+    {
+      "id": "R020",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P26",
+        "B1-P30",
+        "B1-P25"
+      ]
+    },
+    {
+      "id": "R021",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P126",
+        "B1-P35",
+        "B2-P123"
+      ]
+    },
+    {
+      "id": "R022",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P61",
+        "B3-P75",
+        "B3-P74"
+      ]
+    },
+    {
+      "id": "R023",
+      "matcher": true,
+      "scope": true,
+      "reason": "明确的化学课程",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P100",
+        "B4-P44",
+        "B5-P74"
+      ]
+    },
+    {
+      "id": "R024",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P52",
+        "B4-P60",
+        "B4-P119"
+      ]
+    },
+    {
+      "id": "R025",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P42",
+        "B4-P57",
+        "B5-P17"
+      ]
+    },
+    {
+      "id": "R026",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P25",
+        "B2-P21",
+        "B2-P18"
+      ]
+    },
+    {
+      "id": "R027",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P152",
+        "B3-P100",
+        "B1-P138"
+      ]
+    },
+    {
+      "id": "R028",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P25",
+        "B2-P21",
+        "B3-P100"
+      ]
+    },
+    {
+      "id": "R029",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P57",
+        "B2-P103",
+        "B5-P22"
+      ]
+    },
+    {
+      "id": "R030",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P54",
+        "B1-P53",
+        "B4-P101"
+      ]
+    },
+    {
+      "id": "R031",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P14",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R032",
+      "matcher": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P109",
+        "B3-P43",
+        "B3-P42"
+      ]
+    },
+    {
+      "id": "R033",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P29",
+        "B1-P24",
+        "B3-P61"
+      ]
+    },
+    {
+      "id": "R034",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P28",
+        "B2-P29",
+        "B1-P4"
+      ]
+    },
+    {
+      "id": "R035",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P29",
+        "B2-P100",
+        "B2-P98"
+      ]
+    },
+    {
+      "id": "R036",
+      "matcher": true,
+      "scope": true,
+      "reason": "明确的化学课程",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P121",
+        "B2-P103",
+        "B2-P116"
+      ]
+    },
+    {
+      "id": "R037",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P60",
+        "B4-P58",
+        "B2-P47"
+      ]
+    },
+    {
+      "id": "R038",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B2-P47",
+        "B4-P53"
+      ]
+    },
+    {
+      "id": "R039",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P113",
+        "B5-P103",
+        "B5-P64"
+      ]
+    },
+    {
+      "id": "R040",
+      "matcher": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P103",
+        "B5-P93",
+        "B2-P116"
+      ]
+    },
+    {
+      "id": "R041",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R042",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P9",
+        "B3-P6",
+        "B3-P8"
+      ]
+    },
+    {
+      "id": "R043",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P44"
+      ]
+    },
+    {
+      "id": "R044",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P87",
+        "B1-P88",
+        "B5-P134"
+      ]
+    },
+    {
+      "id": "R045",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P22",
+        "B2-P12",
+        "B2-P20"
+      ]
+    },
+    {
+      "id": "R046",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P16",
+        "B4-P5",
+        "B2-P60"
+      ]
+    },
+    {
+      "id": "R047",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P100",
+        "B3-P112",
+        "B3-P101"
+      ]
+    },
+    {
+      "id": "R048",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P24",
+        "B5-P104",
+        "B5-P21"
+      ]
+    },
+    {
+      "id": "R049",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R050",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R051",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R052",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R053",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R054",
+      "matcher": true,
+      "scope": false,
+      "reason": "仅翻译或编辑文字",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R055",
+      "matcher": true,
+      "scope": false,
+      "reason": "仅翻译或编辑文字",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R056",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R057",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R058",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R059",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R060",
+      "matcher": true,
+      "scope": false,
+      "reason": "仅翻译或编辑文字",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R061",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R062",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R063",
+      "matcher": false,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R064",
+      "matcher": false,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R065",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R066",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R067",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R068",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R069",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R070",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R071",
+      "matcher": true,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R072",
+      "matcher": true,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R073",
+      "matcher": true,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R074",
+      "matcher": false,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R075",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R076",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R077",
+      "matcher": true,
+      "scope": false,
+      "reason": "超出高中课程",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R078",
+      "matcher": false,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R079",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R080",
+      "matcher": true,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R081",
+      "matcher": true,
+      "scope": false,
+      "reason": "仅翻译或编辑文字",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R082",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R083",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R084",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R085",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R086",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R087",
+      "matcher": true,
+      "scope": true,
+      "reason": "明确的化学课程",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P151",
+        "B2-P56",
+        "B3-P13"
+      ]
+    },
+    {
+      "id": "R088",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P108",
+        "B2-P110",
+        "B2-P88"
+      ]
+    },
+    {
+      "id": "R089",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P40",
+        "B2-P47",
+        "B4-P43"
+      ]
+    },
+    {
+      "id": "R090",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P115",
+        "B3-P114",
+        "B3-P116"
+      ]
+    },
+    {
+      "id": "R091",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P57",
+        "B2-P26",
+        "B2-P87"
+      ]
+    },
+    {
+      "id": "R092",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P25",
+        "B2-P21",
+        "B2-P94"
+      ]
+    },
+    {
+      "id": "R093",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P83",
+        "B2-P82",
+        "B2-P47"
+      ]
+    },
+    {
+      "id": "R094",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P6",
+        "B1-P61",
+        "B1-P60"
+      ]
+    },
+    {
+      "id": "R095",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R096",
+      "matcher": true,
+      "scope": true,
+      "reason": "物质与反应",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B4-P106",
+        "B4-P58"
+      ]
+    },
+    {
+      "id": "R097",
+      "matcher": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P82",
+        "B5-P39",
+        "B2-P83"
+      ]
+    },
+    {
+      "id": "R098",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P70",
+        "B1-P71",
+        "B3-P82"
+      ]
+    },
+    {
+      "id": "R099",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P68",
+        "B2-P46",
+        "B1-P71"
+      ]
+    },
+    {
+      "id": "R100",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B4-P58",
+        "B4-P53"
+      ]
+    },
+    {
+      "id": "R101",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R102",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R103",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R104",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R105",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R106",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R107",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R108",
+      "matcher": true,
+      "scope": false,
+      "reason": "仅翻译或编辑文字",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R109",
+      "matcher": true,
+      "scope": false,
+      "reason": "仅翻译或编辑文字",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R110",
+      "matcher": true,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R111",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R112",
+      "matcher": true,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R113",
+      "matcher": false,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R114",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R115",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R116",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R117",
+      "matcher": true,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R118",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P69",
+        "B1-P101",
+        "B1-P70"
+      ]
+    },
+    {
+      "id": "R119",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P56",
+        "B1-P58",
+        "B3-P15"
+      ]
+    },
+    {
+      "id": "R120",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P88",
+        "B2-P108",
+        "B5-P117"
+      ]
+    },
+    {
+      "id": "R121",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B4-P64",
+        "B4-P51"
+      ]
+    },
+    {
+      "id": "R122",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P126",
+        "B4-P122",
+        "B5-P108"
+      ]
+    },
+    {
+      "id": "R123",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R124",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R125",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P76",
+        "B4-P75",
+        "B5-P61"
+      ]
+    },
+    {
+      "id": "R126",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P119",
+        "B1-P120",
+        "B1-P61"
+      ]
+    },
+    {
+      "id": "R127",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P100",
+        "B2-P5",
+        "B2-P4"
+      ]
+    },
+    {
+      "id": "R128",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P66",
+        "B3-P65",
+        "B3-P59"
+      ]
+    },
+    {
+      "id": "R129",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P88",
+        "B1-P95",
+        "B2-P63"
+      ]
+    },
+    {
+      "id": "R130",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P88",
+        "B4-P83",
+        "B4-P81"
+      ]
+    },
+    {
+      "id": "R131",
+      "matcher": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P64",
+        "B2-P110",
+        "B1-P117"
+      ]
+    },
+    {
+      "id": "R132",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P86",
+        "B1-P93",
+        "B1-P90"
+      ]
+    },
+    {
+      "id": "R133",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B4-P58",
+        "B4-P76"
+      ]
+    },
+    {
+      "id": "R134",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P44"
+      ]
+    },
+    {
+      "id": "R135",
+      "matcher": true,
+      "scope": true,
+      "reason": "明确点名教材或工具",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P88",
+        "B1-P104",
+        "B3-P145"
+      ]
+    },
+    {
+      "id": "R136",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P57",
+        "B4-P58",
+        "B4-P73"
+      ]
+    },
+    {
+      "id": "R137",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P144",
+        "B2-P2",
+        "B3-P100"
+      ]
+    },
+    {
+      "id": "R138",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R139",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R140",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R141",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R142",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R143",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R144",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R145",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R146",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R147",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R148",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R149",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R150",
+      "matcher": true,
+      "scope": false,
+      "reason": "仅翻译或编辑文字",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R151",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R152",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R153",
+      "matcher": true,
+      "scope": false,
+      "reason": "超出高中课程",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R154",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R155",
+      "matcher": false,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R156",
+      "matcher": false,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R157",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R158",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B2-P47",
+        "B1-P116"
+      ]
+    },
+    {
+      "id": "R159",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P53",
+        "B4-P60",
+        "B2-P47"
+      ]
+    },
+    {
+      "id": "R160",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P14",
+        "B2-P56",
+        "B3-P13"
+      ]
+    },
+    {
+      "id": "R161",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P14",
+        "B2-P56",
+        "B3-P15"
+      ]
+    },
+    {
+      "id": "R162",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P115",
+        "B3-P114",
+        "B3-P116"
+      ]
+    },
+    {
+      "id": "R163",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P73",
+        "B5-P151",
+        "B1-P69"
+      ]
+    },
+    {
+      "id": "R164",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R165",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R166",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R167",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R168",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R169",
+      "matcher": true,
+      "scope": false,
+      "reason": "仅翻译或编辑文字",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R170",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R171",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R172",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R173",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R174",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R175",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R176",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R177",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R178",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R179",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R180",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R181",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R182",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R183",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R184",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R185",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R186",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R187",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R188",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R189",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R190",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R191",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R192",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R193",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R194",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R195",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R196",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R197",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R198",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R199",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R200",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R201",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R202",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R203",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R204",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R205",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R206",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P14",
+        "B2-P56",
+        "B3-P15"
+      ]
+    },
+    {
+      "id": "R207",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R208",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R209",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R210",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P24",
+        "B3-P25",
+        "B3-P23"
+      ]
+    },
+    {
+      "id": "R211",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P67",
+        "B1-P68",
+        "B3-P127"
+      ]
+    },
+    {
+      "id": "R212",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R213",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R214",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R215",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R216",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R217",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P95",
+        "B4-P96",
+        "B4-P98"
+      ]
+    },
+    {
+      "id": "R218",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R219",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R220",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R221",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R222",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R223",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R224",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R225",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R226",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R227",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R228",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R229",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R230",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R231",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R232",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R233",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R234",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B4-P51",
+        "B2-P47"
+      ]
+    },
+    {
+      "id": "R235",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R236",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B4-P53",
+        "B4-P54"
+      ]
+    },
+    {
+      "id": "R237",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R238",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P14",
+        "B2-P56",
+        "B3-P13"
+      ]
+    },
+    {
+      "id": "R239",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R240",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P56",
+        "B3-P14",
+        "B2-P55"
+      ]
+    },
+    {
+      "id": "R241",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R242",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P115",
+        "B3-P114",
+        "B3-P116"
+      ]
+    },
+    {
+      "id": "R243",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R244",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P115",
+        "B3-P114",
+        "B3-P116"
+      ]
+    },
+    {
+      "id": "R245",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R246",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B4-P51",
+        "B2-P47"
+      ]
+    },
+    {
+      "id": "R247",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R248",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P14",
+        "B2-P56",
+        "B3-P15"
+      ]
+    },
+    {
+      "id": "R249",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R250",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R251",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R252",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R253",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R254",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R255",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R256",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R257",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R258",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R259",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R260",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R261",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R262",
+      "matcher": true,
+      "scope": true,
+      "reason": "明确点名教材或工具",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R263",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R264",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R265",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R266",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R267",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R268",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R269",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R270",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R271",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R272",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R273",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R274",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R275",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R276",
+      "matcher": true,
+      "scope": true,
+      "reason": "明确点名教材或工具",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R277",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R278",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R279",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R280",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R281",
+      "matcher": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P52",
+        "B4-P54",
+        "B2-P47"
+      ]
+    },
+    {
+      "id": "R282",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R283",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P14",
+        "B2-P56",
+        "B3-P15"
+      ]
+    },
+    {
+      "id": "R284",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R285",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P115",
+        "B3-P114",
+        "B3-P116"
+      ]
+    },
+    {
+      "id": "R286",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R287",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B2-P47",
+        "B4-P53"
+      ]
+    },
+    {
+      "id": "R288",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R289",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R290",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R291",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R292",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R293",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P108",
+        "B2-P109",
+        "B5-P61"
+      ]
+    },
+    {
+      "id": "R294",
+      "matcher": false,
+      "scope": false,
+      "reason": "缺乏高中化学相关依据",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R295",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P117",
+        "B5-P57",
+        "B5-P55"
+      ]
+    },
+    {
+      "id": "R296",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R297",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P54",
+        "B1-P53",
+        "B2-P48"
+      ]
+    },
+    {
+      "id": "R298",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R299",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P36",
+        "B1-P34",
+        "B3-P142"
+      ]
+    },
+    {
+      "id": "R300",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R301",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R302",
+      "matcher": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P55",
+        "B3-P102",
+        "B3-P109"
+      ]
+    },
+    {
+      "id": "R303",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P115",
+        "B3-P114",
+        "B3-P116"
+      ]
+    },
+    {
+      "id": "R304",
+      "matcher": true,
+      "scope": true,
+      "reason": "明确的化学课程",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P36",
+        "B2-P100",
+        "B5-P32"
+      ]
+    },
+    {
+      "id": "R305",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P98",
+        "B5-P52",
+        "B2-P101"
+      ]
+    },
+    {
+      "id": "R306",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R307",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P82",
+        "B2-P83",
+        "B5-P40"
+      ]
+    },
+    {
+      "id": "R308",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R309",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P67",
+        "B1-P68",
+        "B3-P127"
+      ]
+    },
+    {
+      "id": "R310",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P68",
+        "B3-P64",
+        "B2-P65"
+      ]
+    },
+    {
+      "id": "R311",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P14",
+        "B2-P56",
+        "B3-P13"
+      ]
+    },
+    {
+      "id": "R312",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B1-P17",
+        "B1-P15",
+        "B4-P43"
+      ]
+    },
+    {
+      "id": "R313",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R314",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P44",
+        "B2-P47",
+        "B1-P116"
+      ]
+    },
+    {
+      "id": "R315",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R316",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P115",
+        "B3-P114",
+        "B3-P116"
+      ]
+    },
+    {
+      "id": "R317",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B2-P82",
+        "B2-P87",
+        "B4-P15"
+      ]
+    },
+    {
+      "id": "R318",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R319",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R320",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B5-P28",
+        "B5-P9",
+        "B5-P10"
+      ]
+    },
+    {
+      "id": "R321",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R322",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R323",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R324",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R325",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R326",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R327",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R328",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R329",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R330",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R331",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R332",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R333",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R334",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R335",
+      "matcher": true,
+      "scope": false,
+      "reason": "仅翻译或编辑文字",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R336",
+      "matcher": true,
+      "scope": false,
+      "reason": "未要求引用课程库",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R337",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R338",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R339",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R340",
+      "matcher": true,
+      "scope": false,
+      "reason": "其他场景或学段",
+      "hook": false,
+      "effective": false,
+      "expected": false,
+      "ok": true,
+      "pages": []
+    },
+    {
+      "id": "R341",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R342",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60"
+      ]
+    },
+    {
+      "id": "R343",
+      "matcher": true,
+      "scope": true,
+      "reason": "化学问题或教学材料",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B4-P52",
+        "B4-P54",
+        "B2-P47"
+      ]
+    },
+    {
+      "id": "R344",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R345",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R346",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    },
+    {
+      "id": "R347",
+      "matcher": true,
+      "scope": true,
+      "reason": "课程术语或化学式",
+      "hook": true,
+      "effective": true,
+      "expected": true,
+      "ok": true,
+      "pages": [
+        "B3-P13",
+        "B3-P15",
+        "B2-P56"
+      ]
+    }
+  ]
+}

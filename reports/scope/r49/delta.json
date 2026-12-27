@@ -1,0 +1,93 @@
+{
+ "baseline": "cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189",
+ "candidate": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+ "changes": {
+  "files": {
+   "app.css": {
+    "before": "e2f77838a63a6e8d92abca5ac55753a544be85ab98c1ea1852db9966a927d418",
+    "after": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889"
+   },
+   "app.js": {
+    "before": "f7d64d12756145ea4543f1f52b63a47034bda0f8b70b24596cc37440979ae123",
+    "after": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21"
+   },
+   "data/scope.json": {
+    "before": "6cc0d9d73a5398753150e24c038ec614b6faa23f0340421938d2f349308824c3",
+    "after": "d3c1985fdcf920416a3120a5b5ff36c7711e1686b1bdaf9fdb4999fea2035b06"
+   }
+  },
+  "binaries": {
+   "darwin-amd64": {
+    "before": "3b5d709ba790c9f6e6aad61e051e0afe901fca81eb0e4800c54712a0558be3bb",
+    "after": "b3fbe42a0f2c549f5f42805f1f00813906e300f115f300cf66a7fbda842887b9"
+   },
+   "darwin-arm64": {
+    "before": "fd5014760540cc72a5e7377183004ecb07ab1e5a9b4945f99aa0960e96204a46",
+    "after": "2aa096174fa983a83eb32d4b1ec4bd871d24e4f112cb60955e9c802156136970"
+   },
+   "linux-amd64": {
+    "before": "f00447116dbb198306bdc84c9c01eb51d46bdc6ad18e07ebdc913e131a6628e6",
+    "after": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f"
+   },
+   "linux-arm64": {
+    "before": "2d210e9e05a64502db1f258762d4088267bf6b01b82d28b78eb160391f0d7dd3",
+    "after": "c34bbd507c814027b98c1bcdafc76b3b48450e4361c509b2c17ade96ce923a36"
+   },
+   "windows-amd64": {
+    "before": "b117ffa4d105d086600717adee61a2144e9815498eab53a16e8e7f39affd7a51",
+    "after": "8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733"
+   },
+   "windows-arm64": {
+    "before": "478c9115f67f784ea588892aabc1b05f16d256b18b524b7dc86abca317716bd0",
+    "after": "170037682bf777ba4cd1139dae04b61f6eaa2d4a6f57263dce9220e2f8c16e51"
+   }
+  },
+  "payload": {
+   "payload/viewer-01.zip": {
+    "before": "b1820b6caf420c7bc8d4cf7950a67053cb1e07083edd4bf406d7bcd9cec1be2b",
+    "after": "150ec5bba68e45992963af40962253b53eb02b4c4338cedfb04e7a14de1c57b5"
+   },
+   "payload/viewer-02.zip": {
+    "before": "aa3d67a5ab3d3cf8c1d1bd4322de3b11d40aa1b43bb7191bd8c1f2f09a5a1664",
+    "after": "1dba88b50ebb05865acc3dc629628a52e211da92946584d7c6690c800cfa8909"
+   }
+  }
+ },
+ "total": 17215,
+ "same": 17212,
+ "identicalExtensions": {
+  ".txt": 46,
+  ".pdf": 6,
+  ".sqlite": 1,
+  ".otf": 2,
+  ".json": 702,
+  ".svg": 3400,
+  ".webp": 11152,
+  ".glb": 438,
+  ".mp4": 663,
+  ".html": 4,
+  ".docx": 2,
+  ".zip": 1,
+  ".md": 11,
+  ".js": 778,
+  "": 6
+ },
+ "samples": {
+  "data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "data/chemistry.sqlite": "10a7368a1786c2f18d49f0eaf0a6245e703c44bf17f2daffe3fe1c9331409f98",
+  "data/stage.html": "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c",
+  "data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "examples/polarity.html": "324a85b77cd9de96c8cedd3e8ad43f7f944c5a6e9b25ee249423950d02035204",
+  "examples/powerpoint.zip": "dce8ef6e55280217a368de7768a7a5963e6389f5530ef85f6785039317e04a8c",
+  "examples/plan.docx": "664088a4787eb39d7b4804d769ef1834ce02cf8634ea23efff75ebbd6bdee303"
+ },
+ "payloadTotal": 49,
+ "payloadSame": 47,
+ "diskVerified": 17215,
+ "linkedUnchanged": {
+  "lab/mp4": 653,
+  "lab/glb": 438,
+  "demos/mp4": 10
+ },
+ "linkedPairs": 208
+}

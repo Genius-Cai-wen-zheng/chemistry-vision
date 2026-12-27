@@ -186,7 +186,7 @@ python tools/rotation_qa.py "$trace" --fallback
 
 - 先对全部单模型记录做多角度比较，后四个脚本对本版发现的七段疑点视频做针对性复核。重编码调用制作端工具，放在临时目录，可能因不同编码器或 CPU 得到不同字节。检测器的失败记录与独立光线复测分开保留。
 - `rotation_index.mjs` 从原 MP4 的 H.264 包读取显示次序和解码次序。生成的单页不依赖网络。WebCodecs 与兼容路径向右侧输出录像。左侧通过 `nativeMesh.js` 对原 GLB 做透视和深度比较。仅在收到对应图像后才报告定位完成。
-- 想仅重建已发布的同版核对页，可指定 `node tools/rotation_pack.mjs ../reports/models/rotation/analysis/observations.json output/Rotation-check.html`。本次成品绑定实测用的原始清单、目录、程序和逐文件摘要。`native_motion.py` 重跑会记录当时的运行环境与清单，重建后文件摘要可随之改变。应用的安装文件清单与独立证据页分开核算。
+- 想仅重建已发布的同版核对页，可指定 `node tools/rotation_pack.mjs ../reports/models/rotation/analysis/observations.json output/Rotation-check.html`。核对页和随堂包针对 R48 生成。独立复验及录屏都引用当时成品的原始摘要。R49 的程序、清单与课本阅读器有更新，模型、原片和场景数据不变。`native_motion.py` 重跑会记录当时的运行环境与清单，重建后文件摘要可随之改变。应用的安装文件清单与独立证据页分开核算。
 
 ### 生成随堂包与操作录屏
 
@@ -209,6 +209,29 @@ python tools/ref_taps.py --rounds 5
 ```bash
 python tools/native_tour.py
 python tools/classroom_tour_qa.py --raw-dir work/native-tour --movie output/Native-Objects.mp4 --out work/native-tour/replay.json
+```
+
+### 课程范围和从原页取材
+
+下面的用例运行合成提示、实际 MCP 与浏览器。分开记录触发是否合适、原页/素材排序和原文是否逐段相符。检索首位不代表自动核实了化学反应。老师可以限定来源，默认也可以结合公开权威资料复核。需先还原发行文件、安装浏览器和 MCP 依赖。
+
+```bash
+source env.sh
+mkdir -p work/recheck
+python tools/scopeqa.py server/testdata/scope.json server/testdata/crossover.json --out work/recheck/scopeqa.json
+python tools/intent_coverage.py --release .. --out work/recheck/scope.json
+python tools/title_recall.py --release .. --out work/recheck/quoted.json
+python tools/title_recall.py --release .. --plain --out work/recheck/plain.json
+python tools/reader_digits.py --app dist --out work/recheck/reader
+```
+
+- [R49 专项](../reports/scope/r49/README.md)包含对照表、旧版清单、相同脚本的两次执行、未命中的原始请求和标注方法。`title_results.py` 会按实际排名和命中的资源重新计算历史记录。`scope_delta.py` 只用于核对 R48 至 R49 特定允许列表，其他版本须先核清预期的功能变更。查看[R49 安装升级](../reports/installation/r49/README.md)和[阅读器三位页码](../reports/update/reader/README.md)的证据。
+- 本机 Linux 下对 1,369 个演示逐项从指定的发布程序导出并操作，可用以下两个浏览器分别执行。运行时生成的 HTML 带有授权素材，临时用户资料和导出应保存在本机。`entry_evidence.py` 核对运行程序摘要、SQLite 中的 2,833 条关联、原页与导出物摘要和操作记录，不能把历史版本自动记成当前版。
+
+```bash
+ENTRY_LOG=chromium-release python tools/entryqa.py --open-pages --all --release ..
+ENTRY_LOG=firefox-release python tools/entryqa.py --open-pages --all --firefox-file --release ..
+python tools/entry_evidence.py work/step-entry/chromium-release.json work/step-entry/firefox-release.json --repo .. --dist dist --out work/recheck/entry.json
 ```
 
 ### 连接与安装复验

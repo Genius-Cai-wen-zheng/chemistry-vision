@@ -1,0 +1,493 @@
+{
+  "selection": {
+    "title": "课堂演示集成验收",
+    "visuals": [
+      "lab/mol/H2O",
+      "lab/mol/C6H6",
+      "demos/motion",
+      "demos/ions",
+      "demos/organic/56",
+      "board/6"
+    ],
+    "resolution": 2000,
+    "visualFormats": [
+      "png",
+      "glb",
+      "mp4",
+      "html",
+      "json"
+    ]
+  },
+  "materials": [
+    {
+      "id": "lab/mol/H2O",
+      "type": "分子",
+      "name": "水 · H2O",
+      "source": "B4-P57",
+      "location": "选择性必修 2 · 纸书 57 页 · PDF 63 页",
+      "lesson": "422",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 57 页",
+      "related": [
+        "B4-P44",
+        "B4-P53",
+        "B4-P54"
+      ],
+      "origin": "NIST CCCBDB",
+      "width": 1500,
+      "height": 980,
+      "files": {
+        "glb": "V01.glb",
+        "html": "V01.html",
+        "json": "V01.json",
+        "mp4": "V01.mp4",
+        "png": "V01.png"
+      }
+    },
+    {
+      "id": "lab/mol/C6H6",
+      "type": "分子",
+      "name": "苯 · C6H6",
+      "source": "B4-P51",
+      "location": "选择性必修 2 · 纸书 51 页 · PDF 57 页",
+      "lesson": "422",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 51 页",
+      "origin": "NIST CCCBDB",
+      "width": 1500,
+      "height": 1406,
+      "files": {
+        "glb": "V02.glb",
+        "html": "V02.html",
+        "json": "V02.json",
+        "mp4": "V02.mp4",
+        "png": "V02.png"
+      }
+    },
+    {
+      "id": "demos/motion",
+      "type": "动态演示",
+      "name": "氯原子与氢分子碰撞",
+      "source": "B3-P78",
+      "location": "选择性必修 1 · 纸书 78 页 · PDF 84 页",
+      "lesson": "323",
+      "citation": "山东科学技术出版社《化学选择性必修1化学反应原理》第 78 页",
+      "related": [
+        "B3-P79"
+      ],
+      "origin": "微观示意 · 经典力学计算轨迹，G3 势能面（Allison 等，1996）。时间为模拟时间。",
+      "width": 1750,
+      "height": 891,
+      "files": {
+        "html": "V03.html",
+        "mp4": "V03.mp4",
+        "png": "V03.png"
+      }
+    },
+    {
+      "id": "demos/ions",
+      "type": "动态演示",
+      "name": "氯化银沉淀",
+      "source": "B1-P61",
+      "location": "必修一 · 纸书 61 页 · PDF 67 页",
+      "lesson": "122",
+      "citation": "山东科学技术出版社《化学必修第一册》第 61 页",
+      "related": [
+        "B1-P58",
+        "B3-P120"
+      ],
+      "origin": "微观示意 · 演示计量关系与晶格，运动路径及时间仅供讲解。",
+      "width": 2490,
+      "height": 1479,
+      "files": {
+        "html": "V04.html",
+        "mp4": "V04.mp4",
+        "png": "V04.png"
+      }
+    },
+    {
+      "id": "demos/organic/56",
+      "type": "动态演示",
+      "name": "溴乙烷的消去",
+      "source": "B5-P117",
+      "location": "选择性必修 3 · 纸书 117 页 · PDF 124 页",
+      "lesson": "531",
+      "citation": "山东科学技术出版社《化学选择性必修3有机化学基础》第 117 页",
+      "related": [
+        "B5-P52",
+        "B5-P56",
+        "B5-P54",
+        "B4-P50",
+        "B4-P57"
+      ],
+      "origin": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+      "width": 1763,
+      "height": 907,
+      "files": {
+        "html": "V05.html",
+        "png": "V05.png"
+      }
+    },
+    {
+      "id": "board/6",
+      "type": "智能黑板",
+      "name": "银离子沉淀 · 配平",
+      "source": "B1-P61",
+      "location": "必修一 · 纸书 61 页 · PDF 67 页",
+      "lesson": "122",
+      "citation": "山东科学技术出版社《化学必修第一册》第 61 页",
+      "width": 1858,
+      "height": 1219,
+      "files": {
+        "html": "V06.html",
+        "png": "V06.png"
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "asset": "26-Chemistry-01.pdf",
+      "sha256": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2",
+      "page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document\u0026contentId=88874a47-cd9b-4dbc-bd48-bb2ea5d63115\u0026catalogType=tchMaterial\u0026subCatalog=tchMaterial",
+      "periodic": 149,
+      "title": "化学必修第一册",
+      "short": "必修一",
+      "pages": 152,
+      "offset": 6,
+      "last": 142
+    },
+    {
+      "asset": "27-Chemistry-02.pdf",
+      "sha256": "9197cb89b46503836798a2e736664a9e922cadea45966af7b79cc4c6d494017b",
+      "page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document\u0026contentId=9c979989-5bdc-43ef-87f9-3b0007924996\u0026catalogType=tchMaterial\u0026subCatalog=tchMaterial",
+      "periodic": 143,
+      "title": "化学必修第二册",
+      "short": "必修二",
+      "pages": 146,
+      "offset": 7,
+      "last": 135
+    },
+    {
+      "asset": "28-Chemistry-03.pdf",
+      "sha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020",
+      "page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document\u0026contentId=97ac34e8-e154-44b3-9188-301d40a70501\u0026catalogType=tchMaterial\u0026subCatalog=tchMaterial",
+      "periodic": 159,
+      "title": "化学选择性必修1化学反应原理",
+      "short": "选择性必修 1",
+      "pages": 161,
+      "offset": 6,
+      "last": 153
+    },
+    {
+      "asset": "29-Chemistry-04.pdf",
+      "sha256": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5",
+      "page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document\u0026contentId=ec8efb84-29a5-441c-bcd6-8603c7bfe004\u0026catalogType=tchMaterial\u0026subCatalog=tchMaterial",
+      "periodic": 141,
+      "title": "化学选择性必修2物质结构与性质",
+      "short": "选择性必修 2",
+      "pages": 145,
+      "offset": 6,
+      "last": 135
+    },
+    {
+      "asset": "30-Chemistry-05.pdf",
+      "sha256": "ee437af18796525aacc98ebb261d02eaa90370236cda26cb120be4d515e64cf1",
+      "page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document\u0026contentId=6049934b-48f5-480c-909e-4f7b36eb3436\u0026catalogType=tchMaterial\u0026subCatalog=tchMaterial",
+      "periodic": 171,
+      "title": "化学选择性必修3有机化学基础",
+      "short": "选择性必修 3",
+      "pages": 174,
+      "offset": 7,
+      "last": 164
+    }
+  ],
+  "context": {
+    "board/6": {
+      "key": "06fbec8fabd638a657",
+      "kind": "board",
+      "formats": [
+        "html",
+        "png"
+      ],
+      "id": "board/6",
+      "name": "银离子沉淀 · 配平",
+      "category": "智能黑板",
+      "source": "B1-P61",
+      "keywords": [
+        "银离子沉淀",
+        "方程式",
+        "守恒",
+        "配平",
+        "Ag",
+        "Cl",
+        "AgCl"
+      ],
+      "tip": "Ag⁺ + Cl⁻ → AgCl↓　两种溶液混合，离子积超过溶度积。生成难溶物，各元素化合价不变。",
+      "lessons": [
+        "122"
+      ]
+    },
+    "demos/ions": {
+      "key": "c9173fb83788a532a4",
+      "stepCount": 5,
+      "kind": "demo",
+      "formats": [
+        "html",
+        "png",
+        "mp4",
+        "svg",
+        "steps"
+      ],
+      "additional": [
+        "B1-P58",
+        "B3-P120"
+      ],
+      "id": "demos/ions",
+      "name": "氯化银沉淀",
+      "category": "动态演示",
+      "source": "B1-P61",
+      "keywords": [
+        "银离子",
+        "氯离子",
+        "Ag+",
+        "Cl-",
+        "氯化银",
+        "离子反应",
+        "沉淀反应",
+        "离子方程式",
+        "旁观离子",
+        "硝酸银",
+        "AgCl"
+      ],
+      "tip": "改变混合比例，隐藏旁观离子，核对净离子反应中的配比。",
+      "lessons": [
+        "122",
+        "333",
+        "334"
+      ],
+      "origin": "微观示意 · 演示计量关系与晶格，运动路径及时间仅供讲解。"
+    },
+    "demos/motion": {
+      "key": "786b0d551b054dfb9d",
+      "stepCount": 6,
+      "kind": "demo",
+      "formats": [
+        "html",
+        "png",
+        "mp4",
+        "steps"
+      ],
+      "additional": [
+        "B3-P79"
+      ],
+      "id": "demos/motion",
+      "name": "氯原子与氢分子碰撞",
+      "category": "动态演示",
+      "source": "B3-P78",
+      "keywords": [
+        "活化能",
+        "基元反应",
+        "分子碰撞",
+        "有效碰撞",
+        "过渡态",
+        "速率",
+        "H2",
+        "HCl",
+        "氢分子",
+        "氯原子",
+        "势能面",
+        "能量守恒",
+        "反应历程"
+      ],
+      "tip": "跟踪氢核，比较不同入射条件下的交换和反弹。观察势能、动能和总能量的变化。",
+      "lessons": [
+        "323",
+        "223",
+        "111"
+      ],
+      "origin": "微观示意 · 经典力学计算轨迹，G3 势能面（Allison 等，1996）。时间为模拟时间。"
+    },
+    "demos/organic/56": {
+      "reaction": {
+        "group": "卤代烃",
+        "type": "消去",
+        "conditions": "氢氧化钾的乙醇溶液，加热",
+        "equation": "CH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O",
+        "reactants": [
+          {
+            "name": "溴乙烷",
+            "label": "CH₃CH₂Br",
+            "coefficient": "1",
+            "formula": "C2H5Br",
+            "model": "lab/mol/C2H5Br"
+          },
+          {
+            "name": "氢氧化钾",
+            "label": "KOH",
+            "coefficient": "1",
+            "formula": "KOH"
+          }
+        ],
+        "products": [
+          {
+            "symbol": "↑",
+            "name": "乙烯",
+            "label": "CH₂=CH₂",
+            "coefficient": "1",
+            "formula": "C2H4",
+            "model": "lab/mol/C2H4"
+          },
+          {
+            "name": "溴化钾",
+            "label": "KBr",
+            "coefficient": "1",
+            "formula": "KBr"
+          },
+          {
+            "name": "水",
+            "label": "H₂O",
+            "coefficient": "1",
+            "formula": "H2O",
+            "model": "lab/mol/H2O"
+          }
+        ],
+        "sources": [
+          "B5-P117",
+          "B5-P52",
+          "B5-P56"
+        ]
+      },
+      "key": "48a8299f9b2cb5cec1",
+      "stepCount": 3,
+      "kind": "demo",
+      "question": "能否从溴乙烷重新得到乙烯？",
+      "guide": "形式上相当于脱去 HBr。总式还要写出强碱与这部分氢和溴形成的水、溴化钾。",
+      "formats": [
+        "html",
+        "png",
+        "steps"
+      ],
+      "additional": [
+        "B5-P52",
+        "B5-P56",
+        "B5-P54",
+        "B4-P50",
+        "B4-P57"
+      ],
+      "id": "demos/organic/56",
+      "name": "溴乙烷的消去",
+      "category": "动态演示",
+      "source": "B5-P117",
+      "keywords": [
+        "溴乙烷的消去",
+        "消去",
+        "有机转化",
+        "卤代烃",
+        "溴乙烷制乙烯",
+        "卤代烃消去",
+        "溴乙烷",
+        "C2H5Br",
+        "CH₃CH₂Br",
+        "碳卤键",
+        "氢氧化钾",
+        "KOH",
+        "乙烯",
+        "C2H4",
+        "CH₂=CH₂",
+        "碳碳双键",
+        "溴化钾",
+        "KBr",
+        "水",
+        "H2O",
+        "H₂O"
+      ],
+      "tip": "CH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O　氢氧化钾的乙醇溶液，加热。取图 3-1-4 中的 X 为 Br。溴和相邻碳上的氢被消去，形成乙烯的双键。",
+      "lessons": [
+        "531",
+        "521"
+      ],
+      "origin": "微观示意 · 分步表征，不代表实际机理或时间尺度。"
+    },
+    "lab/mol/C6H6": {
+      "key": "bc0558825d3f9f2c31",
+      "kind": "mol",
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "id": "lab/mol/C6H6",
+      "name": "苯 · C6H6",
+      "category": "分子",
+      "source": "B4-P51",
+      "keywords": [
+        "苯",
+        "C6H6",
+        "平面六元环",
+        "非极性",
+        "苯环",
+        "空间结构",
+        "分子模型"
+      ],
+      "tip": "六个碳和六个氢共面。环内圆表示离域π体系，六条碳碳键等长。两种凯库勒式只是表示方法，单双键不会实际轮番切换。",
+      "lessons": [
+        "422",
+        "232",
+        "511",
+        "512",
+        "513",
+        "522",
+        "532",
+        "51P"
+      ],
+      "origin": "NIST CCCBDB"
+    },
+    "lab/mol/H2O": {
+      "key": "8b29e13e4e0de2a503",
+      "kind": "mol",
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "additional": [
+        "B4-P44",
+        "B4-P53",
+        "B4-P54"
+      ],
+      "id": "lab/mol/H2O",
+      "name": "水 · H2O",
+      "category": "分子",
+      "source": "B4-P57",
+      "keywords": [
+        "水",
+        "H2O",
+        "V形",
+        "极性",
+        "空间结构",
+        "分子模型",
+        "水分子",
+        "孤电子对",
+        "键角",
+        "角形"
+      ],
+      "tip": "氧有两对孤电子对。两条 O—H 键的极性作用不能相互抵消。键角约 104.5°，见教材第 44 页图 2-1-10。",
+      "lessons": [
+        "422",
+        "113",
+        "221",
+        "424",
+        "432"
+      ],
+      "origin": "NIST CCCBDB"
+    }
+  },
+  "warnings": [
+    "B4-P57　四氯化碳有毒，只看教材图。水有永久偶极，但液流偏转不能只用分子取向解释。控制电场和屏蔽条件的实验显示，液滴感应带电也会引起偏转。有关解释见后续对照研究。判断分子极性需结合空间结构。",
+    "B4-P53　坐标测出的键角随数据来源和条件而异。教材氨的键角取 107.3°，模型测量请标注为该组坐标的计算结果。",
+    "B5-P117　图中 X 为卤素原子。取 X 为 Br 是把通式具体化。另见第 55、56 页以 1-溴丙烷为例的对比，不要把乙醇溶剂误作反应产物。"
+  ],
+  "notes": "教材来源与模型来源分开列示。文本层可能漏字或损失角标，请按图核实。crop 为原始 PDF 的千分比 [左,上,宽,高]。"
+}

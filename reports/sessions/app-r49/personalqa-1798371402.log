@@ -1,0 +1,26 @@
+3 MCP tools, personal results included by default, excluded on request
+MCP + GUI + native revision PPTX pass ['CV-6789ea96d460b2b32623', 'CV-bb77afe50f90bb43875a'] $ISOLATED_TEST_DIR/work/tmp_3ff1bv_/备课素材/20261227-111828-课堂演示
+Traceback (most recent call last):
+  File "$ISOLATED_TEST_DIR/tools/personalqa.py", line 178, in <module>
+    inspect(folder,online)
+  File "$ISOLATED_TEST_DIR/tools/personalqa.py", line 154, in inspect
+    t.set_content((folder/f'U{i:02}.html').read_text())
+  File "$SITE_PACKAGES/playwright/sync_api/_generated.py", line 9807, in set_content
+    self._sync(
+  File "$SITE_PACKAGES/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "$SITE_PACKAGES/playwright/_impl/_page.py", line 551, in set_content
+    return await self._main_frame.set_content(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$SITE_PACKAGES/playwright/_impl/_frame.py", line 508, in set_content
+    await self._channel.send(
+  File "$SITE_PACKAGES/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$SITE_PACKAGES/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.set_content: Timeout 5000ms exceeded.
+Call log:
+  - setting frame content, waiting until "load"
+

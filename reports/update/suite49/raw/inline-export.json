@@ -1,0 +1,227 @@
+{
+ "started": "2026-12-27T12:13:03.015967+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/inline_export.py --out work/seewo-audit/current",
+ "input": {
+  "work/chemview": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+  "dist/data/stage.html": "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c",
+  "dist/data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "dist/data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "src/stage.js": "255fd66d2653d8f49569d5320ea84404e3313f2d2a6a970fe8d7c3791cf36c3d",
+  "src/inline3d.js": "b30bf0b0f2cbdb28a0360818f4c896aaaee54fbc46d8cb79496e9cf85fd9d7a1"
+ },
+ "cases": [
+  {
+   "id": "lab/mol/H2O",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V01.html",
+    "size": 4401417,
+    "sha256": "9c7c164b9a1dd8dec4e00d1539f13744b772dc243ab41bb24d7497e4964f1fa9",
+    "source": "B4-P57",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/CH4",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V02.html",
+    "size": 3824679,
+    "sha256": "3a245a02d21d692a94a0c68903976e5529f5b5475e0d3eb2a079fe8f89d5d33c",
+    "source": "B4-P49",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V03.html",
+    "size": 3892759,
+    "sha256": "1dadd722f7b00a6f2c192015c336d50572c029fc90459e574404f115eea986e2",
+    "source": "B4-P51",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/H2O/NH3",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V04.html",
+    "size": 4719144,
+    "sha256": "5f1d168ec5fa014a2b6ed258f22bf1143963680ffa308e2ab7aadf135a58961e",
+    "source": "B4-P44",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/graphite",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V05.html",
+    "size": 3822680,
+    "sha256": "042f0c08b0787709c07361dcb6db4ca508fe7bb58df64898836afbaf30be8106",
+    "source": "B4-P108",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/ice-Ih",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V06.html",
+    "size": 4140455,
+    "sha256": "6fcfbf910b45b7eb96a0242c0950b792f7653d8a58870e1b8da5abf1f00b3a2d",
+    "source": "B4-P77",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/cloud/2p_z",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V07.html",
+    "size": 3783165,
+    "sha256": "b87ce7613078ed2188942f3d2354c406ce70bb0033a12de0b543e85b2722799d",
+    "source": "B4-P7",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "demos/organic/56",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V08.html",
+    "size": 4928819,
+    "sha256": "e977ecbde3d8604c2fba46ba8910974752ebee45c644f2d45afebb227dd5bd62",
+    "source": "B5-P117",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/quartz",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V09.html",
+    "size": 3862405,
+    "sha256": "3151ffb84623e13234d0bfc11c001c34d3dce449cd9ed5adbdf5c9bfcf9309a4",
+    "source": "B4-P104",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SO3-ion",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V10.html",
+    "size": 3804298,
+    "sha256": "63cdf4164f03b4d0f237259d818f930c3461688370237167da7fa7ce4522fc07",
+    "source": "B4-P54",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/hexene3Z/hexene3E",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V11.html",
+    "size": 3805330,
+    "sha256": "6d5a53dc64236491f34a0c2d2fa8961e572aaa741a4ed8a1df7deaf9aaddb844",
+    "source": "B5-P138",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/mol/artemether",
+   "severity": "P0",
+   "expected": "导出独立 HTML，序号与教材页可定位，甲烷固定为本批 V02.html。",
+   "actual": {
+    "file": "V12.html",
+    "size": 3820030,
+    "sha256": "cc1de3341b04ac3cf9272cb6ace98072b526176721ed84f7ce74366e70ccda7a",
+    "source": "B5-P114",
+    "manifest": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9"
+   },
+   "evidence": "inline-export.json",
+   "steps": "通过本机 export_materials 按 TARGETS 选取指定项，仅导出 HTML。",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "inline_export.py": "10ee641da562d7cccbd198b1e6f66300a92a6567117b9d5c0f1d403134b5ee52",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "name": "chemview",
+ "serverVersion": "1.0.0",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 12
+ },
+ "finished": "2026-12-27T12:13:03.773259+00:00"
+}

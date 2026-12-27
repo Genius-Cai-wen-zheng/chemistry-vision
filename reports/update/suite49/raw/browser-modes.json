@@ -1,0 +1,220 @@
+{
+ "started": "2026-12-27T12:14:15.069171+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/browser_modes.py --out work/seewo-audit/current",
+ "input": {
+  "dist/app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "dist/index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+  "dist/app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "src/render3d.js": "84a0ff2a900e018f1d88aba597430dcfaa41bf3b869a17e57ea1dc0e5af198ad",
+  "dist/data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e"
+ },
+ "cases": [
+  {
+   "id": "browser/default",
+   "severity": "P0",
+   "expected": "新配置离线打开水模型，自动选择合适的三维后端，能触拖、复位和查阅说明。",
+   "actual": {
+    "requestedFlags": [
+     "--no-sandbox",
+     "--disable-dev-shm-usage",
+     "--disable-background-networking"
+    ],
+    "inputs": {
+     "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+     "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+     "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21"
+    },
+    "loadsFailed": [],
+    "network": [],
+    "errors": [],
+    "initial": {
+     "pixels": 4997,
+     "x0": 105,
+     "x1": 214,
+     "y0": 44,
+     "y1": 145,
+     "hash": 3853762612,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "dragged": {
+     "pixels": 4851,
+     "x0": 106,
+     "x1": 199,
+     "y0": 44,
+     "y1": 154,
+     "hash": 2326951120,
+     "meanRGB": 148,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "launchThroughRotationMs": 4511.23,
+    "environment": {
+     "online": false,
+     "savedMode": null,
+     "dpr": 1,
+     "fonts": "loaded",
+     "viewport": [
+      1366,
+      768
+     ]
+    },
+    "capability": {
+     "available": true,
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "vendor": "WebKit",
+     "renderer": "WebKit WebGL",
+     "driver": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "recognizedSoftware": true,
+    "reset": {
+     "pixels": 4997,
+     "x0": 105,
+     "x1": 214,
+     "y0": 44,
+     "y1": 145,
+     "hash": 3853762612,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "popup": "三维设置与模型来源\n渲染方式\n自动\n优先 WebGL 2\n软件三维\n\n自动模式优先使用硬件加速。无加速或识别到软件模拟时，改用三维光线求交。如果转动卡顿，可手动切换。两种方式都实时绘制三维结构，保留姿态和测量结果。\n\n当前使用　软件渲染 · 三维光线求交\n\n用于课件\n核对 PPTX 或 GLB\n水\n查看网格\n保存 GLB\n保存 MP4\nGLB 保存原始三维模型，可用支持三维的 PowerPoint 打开。MP4 播放预设旋转。需要测量和触控时，请在素材夹导出互动网页。\n\nNIST CCCBDB 模型通常采用实验数据页的 Cartesians 坐标，按内坐标重建的模型另有标注。部分几何参数是拟合或假定值，测量值按所列坐标计算，可能与同页内坐标表有小差异。计算构象来自 PubChem 3D、RDKit 的 ETKDGv3 与 MMFF94 优化，或 PySCF 气相计算。每个模型只显示一种构象，教学用颜色与连杆均为示意。双键与三键用固定的平行杆表示，沿某些方向观察会重叠，请转动模型查看。数值可能因实验方法、物态或取整与教材略有差异。模型中 1 Å = 100 pm。\n\n球棍和棍状模型突出成键关系。比例模型以常用范德华半径近似原子占据空间，模型自动适配画面，对比时独立缩放。测量模式中的 # 是模型内的原子序号，与有机物命名的位次无关。测量值来自原子核坐标，非成键原子间距不等于键长。孤电子对仅示意空间朝向。苯环内圆表示离域。稠合芳环和芳香杂环采用一种凯库勒式，实际存在电子离域。点亮结构会淡化其他原子，遇到遮挡可旋转观察。\n\n水\n\n氧有两对孤电子对。两条 O—H 键的极性作用不能相互抵消。键角约 104.5°，见教材第 44 页图 2-1-10。\n\nNIST CCCBDB ↗\n\n选择性必修 2 · 第 57 页\n\n透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。请用测量工具读取分子数据。"
+   },
+   "evidence": "browser-modes/default.png",
+   "steps": "启动带 [] 的独立 Chromium，保持初始默认设置，触拖 #lab/mol/H2O，再复位并点模型来源。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "browser/disabled",
+   "severity": "P0",
+   "expected": "新配置离线打开水模型，自动选择合适的三维后端，能触拖、复位和查阅说明。",
+   "actual": {
+    "requestedFlags": [
+     "--no-sandbox",
+     "--disable-dev-shm-usage",
+     "--disable-background-networking",
+     "--disable-gpu"
+    ],
+    "inputs": {
+     "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+     "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+     "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21"
+    },
+    "loadsFailed": [],
+    "network": [],
+    "errors": [],
+    "initial": {
+     "pixels": 4997,
+     "x0": 105,
+     "x1": 214,
+     "y0": 44,
+     "y1": 145,
+     "hash": 3853762612,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "dragged": {
+     "pixels": 4851,
+     "x0": 106,
+     "x1": 199,
+     "y0": 44,
+     "y1": 154,
+     "hash": 2326951120,
+     "meanRGB": 148,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "launchThroughRotationMs": 3658.8,
+    "environment": {
+     "online": false,
+     "savedMode": null,
+     "dpr": 1,
+     "fonts": "loaded",
+     "viewport": [
+      1366,
+      768
+     ]
+    },
+    "capability": {
+     "available": true,
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "vendor": "WebKit",
+     "renderer": "WebKit WebGL",
+     "driver": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "recognizedSoftware": true,
+    "reset": {
+     "pixels": 4997,
+     "x0": 105,
+     "x1": 214,
+     "y0": 44,
+     "y1": 145,
+     "hash": 3853762612,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "popup": "三维设置与模型来源\n渲染方式\n自动\n优先 WebGL 2\n软件三维\n\n自动模式优先使用硬件加速。无加速或识别到软件模拟时，改用三维光线求交。如果转动卡顿，可手动切换。两种方式都实时绘制三维结构，保留姿态和测量结果。\n\n当前使用　软件渲染 · 三维光线求交\n\n用于课件\n核对 PPTX 或 GLB\n水\n查看网格\n保存 GLB\n保存 MP4\nGLB 保存原始三维模型，可用支持三维的 PowerPoint 打开。MP4 播放预设旋转。需要测量和触控时，请在素材夹导出互动网页。\n\nNIST CCCBDB 模型通常采用实验数据页的 Cartesians 坐标，按内坐标重建的模型另有标注。部分几何参数是拟合或假定值，测量值按所列坐标计算，可能与同页内坐标表有小差异。计算构象来自 PubChem 3D、RDKit 的 ETKDGv3 与 MMFF94 优化，或 PySCF 气相计算。每个模型只显示一种构象，教学用颜色与连杆均为示意。双键与三键用固定的平行杆表示，沿某些方向观察会重叠，请转动模型查看。数值可能因实验方法、物态或取整与教材略有差异。模型中 1 Å = 100 pm。\n\n球棍和棍状模型突出成键关系。比例模型以常用范德华半径近似原子占据空间，模型自动适配画面，对比时独立缩放。测量模式中的 # 是模型内的原子序号，与有机物命名的位次无关。测量值来自原子核坐标，非成键原子间距不等于键长。孤电子对仅示意空间朝向。苯环内圆表示离域。稠合芳环和芳香杂环采用一种凯库勒式，实际存在电子离域。点亮结构会淡化其他原子，遇到遮挡可旋转观察。\n\n水\n\n氧有两对孤电子对。两条 O—H 键的极性作用不能相互抵消。键角约 104.5°，见教材第 44 页图 2-1-10。\n\nNIST CCCBDB ↗\n\n选择性必修 2 · 第 57 页\n\n透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。请用测量工具读取分子数据。"
+   },
+   "evidence": "browser-modes/disabled.png",
+   "steps": "启动带 ['--disable-gpu'] 的独立 Chromium，保持初始默认设置，触拖 #lab/mol/H2O，再复位并点模型来源。",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "renderer.py": "dc4b1fd99d91f3b82f32f72b982203beeb165949c62a836d409533d0a3c0775d",
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "browser_modes.py": "6a0cb44db873b4712ab667a47c6c672acc49225371d6cd01ccf887b575286335",
+  "touch.py": "d8f7c46689ae9e0d5c8936ce6656788d381aba671dd8638238a91e4cfd682712",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "Linux Chromium 新进程分别保留浏览器默认设置和传入 --disable-gpu。两个配置都不修改本地偏好，不显式指定 ANGLE 后端。使用真实返回的能力信息，无法据此证明 Windows 触控设备的行为。",
+ "browser": "156.0.8078.79",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 2
+ },
+ "finished": "2026-12-27T12:14:27.574023+00:00"
+}

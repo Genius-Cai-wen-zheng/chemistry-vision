@@ -1,0 +1,266 @@
+{
+ "id": "explore/x1-walk132/#pgNum",
+ "severity": "P2",
+ "expected": "114 及相邻三位数在页码框中完整可辨，翻页、输入和关闭正确。",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "input": {
+  "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+  "pages/1/114.js": "97a11d4ae4cdb7a3d6bc64067a2d899f58ee6a3c3d6e310f66614d90743c2ef0"
+ },
+ "source": "ee91485ee3ffa06f9fd65f2ed17a53d3993ff153cb4d547cad0f0df4b7c74af6",
+ "files": {
+  "chromium-1024-page.png": "6babe0fe7b50a263f75ea9413a8eeede516313d0773974bdc3d4e368622be4cd",
+  "chromium-1024-114.png": "ddb873d36fe65fe27ef3be77088cd556b813cfb50cfe18026f8f5651776b7b73",
+  "chromium-1024-113.png": "23c700bf92f6dbf92d7de3ddf43ac40357bd91fcaa5f84038f1cc24c0517f067",
+  "chromium-1024-114b.png": "c973538e4b8c411c9929f787c40670b877fd8f9d63c83990dea6793bcd29a0fc",
+  "chromium-1024-14.png": "e530196b2ad6c46b56c0c23c6e9e29869033dd99f80811a791ba94fc1ee39a25",
+  "chromium-1024-99.png": "223f2ed84e7d3777d4a19eabc8b44ad683148590c6ad48ae9572e71568b6bb23",
+  "chromium-1024-100.png": "bd90c86eed7c05e7a6f3fbe7108434a8e51aa08aa533c75416271df785cb2421",
+  "chromium-1024-152.png": "fcefc18e0eceb0baa6d11298e2a09c27e1910a6dc0d59f5dee07e0b7539be8c0",
+  "chromium-3840-rail.png": "8666ca7d75e45227a77c319254357caa9fb11ca2b10a4b450fc63e42736a0fd6",
+  "chromium-3840-114.png": "d92ff44dbfd057595b59497e6109a49147cfc9561925c0741f617ff44e4a0bd6",
+  "chromium-3840-113.png": "cc8deda15b784bb6070e106d3a01ebbc7fd3020b78bf6b42403de7a8fdc1622e",
+  "chromium-3840-114b.png": "0ffa09743eaf8baf1371b7511c6841ef89f01d5b92c2a2d1dffd7b0d662e39d4",
+  "chromium-3840-14.png": "b36460c90948530ea84e939e07b8ac04d0ab68e874a2adf34912780055da9a40",
+  "chromium-3840-99.png": "515b36acb8ee2d98cd8126a8f2309716db856e8b2e6cc77f5f0dff40753cf3b9",
+  "chromium-3840-100.png": "c5e4a8dc059e9543db4f6149bee80104a3b491d6352e595f87d543f1243fadf4",
+  "chromium-3840-152.png": "d4db55ea74b1d27f70d200da8a3e55fc2498270ba0e4f98d26fd39dcc05dc357"
+ },
+ "cases": [
+  {
+   "id": "chromium-1024",
+   "engine": "chromium",
+   "version": "156.0.8078.79",
+   "size": [
+    1024,
+    600
+   ],
+   "cssWidth": 89.140625,
+   "client": 87,
+   "scroll": 87,
+   "overflow": [],
+   "invariantMarks": [],
+   "inkRatios114vs14": [
+    1.143,
+    1.0,
+    0.966
+   ],
+   "numbers": {
+    "114": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 57,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 28,
+      "width": 8,
+      "height": 11
+     },
+     "file": "chromium-1024-114.png"
+    },
+    "113": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 29,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-1024-113.png"
+    },
+    "114b": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 57,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 28,
+      "width": 8,
+      "height": 11
+     },
+     "file": "chromium-1024-114b.png"
+    },
+    "14": {
+     "overflow": 0,
+     "glyph": {
+      "left": 46,
+      "right": 52,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 29,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-1024-14.png"
+    },
+    "99": {
+     "overflow": 0,
+     "glyph": {
+      "left": 46,
+      "right": 52,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 37,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-1024-99.png"
+    },
+    "100": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 33,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-1024-100.png"
+    },
+    "152": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 28,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-1024-152.png"
+    }
+   },
+   "conclusion": "通过"
+  },
+  {
+   "id": "chromium-3840",
+   "engine": "chromium",
+   "version": "156.0.8078.79",
+   "size": [
+    3840,
+    2160
+   ],
+   "cssWidth": 241.25,
+   "client": 239,
+   "scroll": 239,
+   "overflow": [],
+   "invariantMarks": [],
+   "inkRatios114vs14": [
+    1.0,
+    1.0,
+    1.009
+   ],
+   "numbers": {
+    "114": {
+     "overflow": 0,
+     "glyph": {
+      "left": 133,
+      "right": 153,
+      "top": 47,
+      "bottom": 75,
+      "pixels": 227,
+      "width": 21,
+      "height": 29
+     },
+     "file": "chromium-3840-114.png"
+    },
+    "113": {
+     "overflow": 0,
+     "glyph": {
+      "left": 134,
+      "right": 152,
+      "top": 46,
+      "bottom": 76,
+      "pixels": 207,
+      "width": 19,
+      "height": 31
+     },
+     "file": "chromium-3840-113.png"
+    },
+    "114b": {
+     "overflow": 0,
+     "glyph": {
+      "left": 133,
+      "right": 153,
+      "top": 47,
+      "bottom": 75,
+      "pixels": 227,
+      "width": 21,
+      "height": 29
+     },
+     "file": "chromium-3840-114b.png"
+    },
+    "14": {
+     "overflow": 0,
+     "glyph": {
+      "left": 122,
+      "right": 142,
+      "top": 47,
+      "bottom": 75,
+      "pixels": 225,
+      "width": 21,
+      "height": 29
+     },
+     "file": "chromium-3840-14.png"
+    },
+    "99": {
+     "overflow": 0,
+     "glyph": {
+      "left": 123,
+      "right": 141,
+      "top": 46,
+      "bottom": 76,
+      "pixels": 241,
+      "width": 19,
+      "height": 31
+     },
+     "file": "chromium-3840-99.png"
+    },
+    "100": {
+     "overflow": 0,
+     "glyph": {
+      "left": 135,
+      "right": 152,
+      "top": 46,
+      "bottom": 76,
+      "pixels": 242,
+      "width": 18,
+      "height": 31
+     },
+     "file": "chromium-3840-100.png"
+    },
+    "152": {
+     "overflow": 0,
+     "glyph": {
+      "left": 134,
+      "right": 152,
+      "top": 46,
+      "bottom": 75,
+      "pixels": 199,
+      "width": 19,
+      "height": 30
+     },
+     "file": "chromium-3840-152.png"
+    }
+   },
+   "conclusion": "通过"
+  }
+ ],
+ "counts": {
+  "通过": 2
+ }
+}

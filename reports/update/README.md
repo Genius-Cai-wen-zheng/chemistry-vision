@@ -1,12 +1,23 @@
 # 本次更新与复验
 
-**当前安装标识为 `1.0.0-cc62538037`。** 网页构建 `228b2e9e54286732`，场景 `75ca6398b267311f`。请用根目录 `distribution.json` 的 SHA-256 判断复验范围。独立科学记录、课堂操作记录、安装记录和真机记录分开保存。
+**当前安装标识为 `1.0.0-2288ce7ae9`。** 网页构建 `5771071e03461383`，场景 `75ca6398b267311f`。请用根目录 `distribution.json` 的 SHA-256 判断复验范围。独立科学记录、课堂操作记录、安装记录和真机记录分开保存。
 
-[科学检查与独立基准](science48/README.md) · [五种气相构型实测](science48/NUMBERS.md) · [三维课件与触控](r48/README.md) · [安装升级](../installation/r48/README.md) · [真机待测项](../independent/SEEWOCHECK.md)
+[R49 复验证据](suite49/README.md) · [R48 的 11,224 项独立复验](suite48/README.md) · [科学检查与独立基准](science48/README.md) · [五种气相构型实测](science48/NUMBERS.md) · [三维课件与触控](r48/README.md) · [安装升级](../installation/r48/README.md) · [真机待测项](../independent/SEEWOCHECK.md)
+
+## 先核对当前安装
+
+- 发行清单 SHA-256 为 `2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344`。在发行根目录运行 `sha256sum -c SHA256SUMS` 核对安装入口、主程序和分卷。[逐项对照](../scope/r49/delta.json)显示 17,215 个安装资源中只有 `app.css`、`app.js`、`data/scope.json` 更改。另有六个平台的主程序及 49 卷中的两卷更新。
+- [隔离构建](../build/r49/README.md)、[升级核验](../installation/r49/README.md)、[课程范围和排序](../scope/r49/README.md)、[原书页码](reader/README.md)、[GUI 与个人稿](../sessions/app-r49/README.md)、[流畅度](../performance/r49/README.md)使用 R49。浏览器初次打开个人稿曾超过 5 秒，原限时复验通过，保留两次日志。
+- 未更改原书、结构数据、GLB、教学动画、离线共用播放器或示例课件。R48 主程序的[独立科学复算](science48/README.md)、[单视图拖动](../models/rotation/r48/REPORT.md)和[样课触控](r48/README.md)注明了各自的构建。随堂包、单文件库和[转动核对页](../models/rotation/index.html)保留实际验收时的版本，不把先前的截图当作另一构建的实测。
+- 复现 R48 应单独检出[对应提交](https://github.com/Genius-Cai-wen-zheng/chemistry-vision/commit/6a0a26e72dcbfbef7157720be2cda01ae22dcdc2)，清单 SHA-256 为 `cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189`，网页构建 `228b2e9e54286732`。
+
+### 原检查的版本归属
+
+独立验收员对[原 69 组检查](suite49/groups.csv)逐项分类。其中 945 项在 R49 上重新执行并通过，6,292 项的输入原件相同，沿用原证据。其余 3,987 项未按原程序完整复跑，只保留 R48 结论。新增的 106 条提示、页码操作、2,877 步读源和 434 对分步图导出等另列，请勿叠加为新的通过率。首轮 4K 软件模拟截屏超时、复测和「适应页面」判据的纠正均见[独立报告](suite49/README.md)。教师现场项目仍待实机验证。
 
 ## 变更对应哪些证据
 
-R45 至 R48 是同一产品的四次验收编号。每次保留当时的失败和对应证据。修订后的结论以重新运行的结果为准。第一次复测时的课件和最新随堂包有差异。
+R45 至 R49 是同一产品的五次验收编号。每次保留当时的失败和对应证据。修订后的结论以重新运行的结果为准。第一次复测时的课件和最新随堂包有差异。
 
 | 发行清单前缀 | 操作和结果 | 记录 |
 | --- | --- | --- |
@@ -15,6 +26,7 @@ R45 至 R48 是同一产品的四次验收编号。每次保留当时的失败�
 | `358f62f460`，R46 | 补上模型说明中提到的三处原页。切换电解与原电池时切换相应讲解。在已导出的单文件里跨主题浏览，其他主题的侧栏仍有三处未提示只有定位。 | [独立对照](r46/README.md) · [差异](delta-r46.json) |
 | `722457fccd`，R47 | 上述定位提示已补。新增按幻灯片顺序查看原始三维网格、保存核对记录和个人旧稿另存复查。独立复查发现 4K 界面的两个 P2 布局问题。 | [三维检查](r47/NATIVE.md) · [独立结论](r47/README.md) · [差异](delta-r47.json) |
 | `cc62538037`，R48 | 重新安排核对窗口的按钮和模型区，更新使用指南和 Skill 的素材说明。在模拟视口复测原有 4K 问题。 | [布局前后对照](r48/LAYOUT.md) · [按页取回文件](r48/NATIVE.md) · [独立结论](r48/README.md) · [差异](delta.json) |
+| `2288ce7ae9`，R49 | 修复 Chromium 和 Firefox 的三位 PDF 页号裁切、补充跨科目提问判定、改进完整标题和正文片段的定位。 | [复验](../scope/r49/README.md) · [阅读器](reader/README.md) |
 
 ### 怎么找到教材依据
 
@@ -46,7 +58,7 @@ R45 至 R48 是同一产品的四次验收编号。每次保留当时的失败�
 
 ## 复跑与适用范围
 
-在[源码目录](../../source/README.md)还原同版资料与测试环境。旧版可通过[历史提交](https://github.com/Genius-Cai-wen-zheng/chemistry-vision/commit/252cdad296d014a12b4ced4f7e4d72d19544bd1a)在独立目录检出。发行目录、源码目录和临时输出分开存放。文件比对示例中的旧版路径请换成实际路径。
+在[源码目录](../../source/README.md)还原同版资料与测试环境。以下历史命令中的 `reference_delta.py` 用于比较 R48 与早期版本。R49 请从[版本对照与复跑](../scope/r49/README.md)进入。旧版可通过[历史提交](https://github.com/Genius-Cai-wen-zheng/chemistry-vision/commit/252cdad296d014a12b4ced4f7e4d72d19544bd1a)在独立目录检出。发行目录、源码目录和临时输出分开存放。文件比对示例中的旧版路径请换成实际路径。
 
 ```bash
 source env.sh

@@ -1,0 +1,5916 @@
+{
+ "started": "2026-12-27T12:00:27.516832+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/review_sources.py --out work/seewo-audit/current",
+ "input": {
+  "dist/data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "dist/data/chemistry.sqlite": "10a7368a1786c2f18d49f0eaf0a6245e703c44bf17f2daffe3fe1c9331409f98",
+  "dist/app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "dist/app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889"
+ },
+ "cases": [
+  {
+   "id": "explore/x1-walk112",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B1-P21",
+    "stepFile": "803f7a56430a8a20ca.steps.json",
+    "fileSha256": "58138e552b7f0bda9c7e9977866e489ba33aa7a817f5a6b7c30876d8ea615dce",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "读出溶剂"
+       ]
+      ],
+      "title": "蓝色沉淀从哪里来 · 读出溶剂",
+      "exercise": "原题 21 页 · 第 4 题（1）　教学图解",
+      "sourceButton": "page:0:21",
+      "bar": "必修一 · 第 21 页",
+      "barButton": "page:0:21",
+      "stepSource": "B1-P21",
+      "sqlSource": "B1-P21",
+      "original": "B1-P21",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 27,
+      "imageSha256": "318ae632b958d532a850c833565a628ede5b8043b8e4da51f5bf6f59d10c61c3"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "追踪钠"
+       ]
+      ],
+      "title": "蓝色沉淀从哪里来 · 追踪钠",
+      "exercise": "原题 21 页 · 第 4 题（1）　教学图解",
+      "sourceButton": "page:0:21",
+      "bar": "必修一 · 第 21 页",
+      "barButton": "page:0:21",
+      "stepSource": "B1-P21",
+      "sqlSource": "B1-P21",
+      "original": "B1-P21",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 27,
+      "imageSha256": "318ae632b958d532a850c833565a628ede5b8043b8e4da51f5bf6f59d10c61c3"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "追踪铜"
+       ]
+      ],
+      "title": "蓝色沉淀从哪里来 · 追踪铜",
+      "exercise": "原题 21 页 · 第 4 题（1）　教学图解",
+      "sourceButton": "page:0:21",
+      "bar": "必修一 · 第 21 页",
+      "barButton": "page:0:21",
+      "stepSource": "B1-P21",
+      "sqlSource": "B1-P21",
+      "original": "B1-P21",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 27,
+      "imageSha256": "318ae632b958d532a850c833565a628ede5b8043b8e4da51f5bf6f59d10c61c3"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "合并反应"
+       ]
+      ],
+      "title": "蓝色沉淀从哪里来 · 合并反应",
+      "exercise": "原题 21 页 · 第 4 题（1）　教学图解",
+      "sourceButton": "page:0:21",
+      "bar": "必修一 · 第 21 页",
+      "barButton": "page:0:21",
+      "stepSource": "B1-P21",
+      "sqlSource": "B1-P21",
+      "original": "B1-P21",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 27,
+      "imageSha256": "318ae632b958d532a850c833565a628ede5b8043b8e4da51f5bf6f59d10c61c3"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:0:21",
+     "bar": "page:0:21"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x1-walk112，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk113",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B1-P31",
+    "stepFile": "bc0d36877977bb1129.steps.json",
+    "fileSha256": "37b15f8362717b4a67532a6aaf080e897ed0bcd757c54e9ec3156d60f4e5cdf6",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "等质量"
+       ]
+      ],
+      "title": "等质量时数硫原子 · 等质量",
+      "exercise": "原题 31 页 · 第 4 题　教学图解",
+      "sourceButton": "page:0:31",
+      "bar": "必修一 · 第 31 页",
+      "barButton": "page:0:31",
+      "stepSource": "B1-P31",
+      "sqlSource": "B1-P31",
+      "original": "B1-P31",
+      "basis": "参看 32 页",
+      "basisButton": "page:0:32",
+      "pdf": 37,
+      "imageSha256": "494aeb9ba0d50a647055b09789749704b145f5765bd036bed369a96c07ac74e8"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "硫的质量"
+       ]
+      ],
+      "title": "等质量时数硫原子 · 硫的质量",
+      "exercise": "原题 31 页 · 第 4 题　教学图解",
+      "sourceButton": "page:0:31",
+      "bar": "必修一 · 第 31 页",
+      "barButton": "page:0:31",
+      "stepSource": "B1-P31",
+      "sqlSource": "B1-P31",
+      "original": "B1-P31",
+      "basis": "参看 32 页",
+      "basisButton": "page:0:32",
+      "pdf": 37,
+      "imageSha256": "494aeb9ba0d50a647055b09789749704b145f5765bd036bed369a96c07ac74e8"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "分子数"
+       ]
+      ],
+      "title": "等质量时数硫原子 · 分子数",
+      "exercise": "原题 31 页 · 第 4 题　教学图解",
+      "sourceButton": "page:0:31",
+      "bar": "必修一 · 第 31 页",
+      "barButton": "page:0:31",
+      "stepSource": "B1-P31",
+      "sqlSource": "B1-P31",
+      "original": "B1-P31",
+      "basis": "参看 32 页",
+      "basisButton": "page:0:32",
+      "pdf": 37,
+      "imageSha256": "494aeb9ba0d50a647055b09789749704b145f5765bd036bed369a96c07ac74e8"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "直接约分"
+       ]
+      ],
+      "title": "等质量时数硫原子 · 直接约分",
+      "exercise": "原题 32 页 · 第 4 题　教学图解",
+      "sourceButton": "page:0:32",
+      "bar": "必修一 · 第 32 页",
+      "barButton": "page:0:32",
+      "stepSource": "B1-P32",
+      "sqlSource": "B1-P32",
+      "original": "B1-P32",
+      "basis": "参看 31 页",
+      "basisButton": "page:0:31",
+      "pdf": 38,
+      "imageSha256": "1f75bb5037890f7cd9a65fcab7904cd631814f4bbbade878a3268f809ae5cb28"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:0:31",
+     "bar": "page:0:31"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x1-walk113，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk121",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B1-P51",
+    "stepFile": "b191d1b88672dbc584.steps.json",
+    "fileSha256": "8963765af547f6c852eec30dfd4cff6152ad1cffc02269d7f937b40b3f2a3e5e",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "分类依据",
+        "找单质"
+       ]
+      ],
+      "title": "十种纯净物怎么归类 · 找单质",
+      "exercise": "原题 51 页 · 第 1 题　教学图解",
+      "sourceButton": "page:0:51",
+      "bar": "必修一 · 第 51 页",
+      "barButton": "page:0:51",
+      "stepSource": "B1-P51",
+      "sqlSource": "B1-P51",
+      "original": "B1-P51",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 57,
+      "imageSha256": "bae3bc6a15b6f28c8bc682df18400b49ab1330c9f6544cd099362fa1fcd85746"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "分类依据",
+        "分氧化物"
+       ]
+      ],
+      "title": "十种纯净物怎么归类 · 分氧化物",
+      "exercise": "原题 51 页 · 第 1 题　教学图解",
+      "sourceButton": "page:0:51",
+      "bar": "必修一 · 第 51 页",
+      "barButton": "page:0:51",
+      "stepSource": "B1-P51",
+      "sqlSource": "B1-P51",
+      "original": "B1-P51",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 57,
+      "imageSha256": "bae3bc6a15b6f28c8bc682df18400b49ab1330c9f6544cd099362fa1fcd85746"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "分类依据",
+        "辨酸碱"
+       ]
+      ],
+      "title": "十种纯净物怎么归类 · 辨酸碱",
+      "exercise": "原题 51 页 · 第 1 题　教学图解",
+      "sourceButton": "page:0:51",
+      "bar": "必修一 · 第 51 页",
+      "barButton": "page:0:51",
+      "stepSource": "B1-P51",
+      "sqlSource": "B1-P51",
+      "original": "B1-P51",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 57,
+      "imageSha256": "bae3bc6a15b6f28c8bc682df18400b49ab1330c9f6544cd099362fa1fcd85746"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "分类依据",
+        "看盐的组成"
+       ]
+      ],
+      "title": "十种纯净物怎么归类 · 看盐的组成",
+      "exercise": "原题 51 页 · 第 1 题　教学图解",
+      "sourceButton": "page:0:51",
+      "bar": "必修一 · 第 51 页",
+      "barButton": "page:0:51",
+      "stepSource": "B1-P51",
+      "sqlSource": "B1-P51",
+      "original": "B1-P51",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 57,
+      "imageSha256": "bae3bc6a15b6f28c8bc682df18400b49ab1330c9f6544cd099362fa1fcd85746"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:0:51",
+     "bar": "page:0:51"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x1-walk121，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk122",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B1-P64",
+    "stepFile": "d0ceaacc715c7a3b52.steps.json",
+    "fileSha256": "8a6231041ece318732a3b68c2fb8a62fb1653c727e721a97e150afb737ed4889",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "固体遇酸"
+       ]
+      ],
+      "title": "逐式检查离子反应 · 固体遇酸",
+      "exercise": "原题 64 页 · 第 4 题（1）　教学图解",
+      "sourceButton": "page:0:64",
+      "bar": "必修一 · 第 64 页",
+      "barButton": "page:0:64",
+      "stepSource": "B1-P64",
+      "sqlSource": "B1-P64",
+      "original": "B1-P64",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 70,
+      "imageSha256": "b118faa2e393f9345527521e2e98e3f292213632a648a44b1d01ef556665c2de"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "两种沉淀"
+       ]
+      ],
+      "title": "逐式检查离子反应 · 两种沉淀",
+      "exercise": "原题 64 页 · 第 4 题（2）　教学图解",
+      "sourceButton": "page:0:64",
+      "bar": "必修一 · 第 64 页",
+      "barButton": "page:0:64",
+      "stepSource": "B1-P64",
+      "sqlSource": "B1-P64",
+      "original": "B1-P64",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 70,
+      "imageSha256": "b118faa2e393f9345527521e2e98e3f292213632a648a44b1d01ef556665c2de"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "离子共存"
+       ]
+      ],
+      "title": "逐式检查离子反应 · 离子共存",
+      "exercise": "原题 64 页 · 第 4 题（3）　教学图解",
+      "sourceButton": "page:0:64",
+      "bar": "必修一 · 第 64 页",
+      "barButton": "page:0:64",
+      "stepSource": "B1-P64",
+      "sqlSource": "B1-P64",
+      "original": "B1-P64",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 70,
+      "imageSha256": "b118faa2e393f9345527521e2e98e3f292213632a648a44b1d01ef556665c2de"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "悬浊液遇酸"
+       ]
+      ],
+      "title": "逐式检查离子反应 · 悬浊液遇酸",
+      "exercise": "原题 64 页 · 第 4 题（4）　教学图解",
+      "sourceButton": "page:0:64",
+      "bar": "必修一 · 第 64 页",
+      "barButton": "page:0:64",
+      "stepSource": "B1-P64",
+      "sqlSource": "B1-P64",
+      "original": "B1-P64",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 70,
+      "imageSha256": "b118faa2e393f9345527521e2e98e3f292213632a648a44b1d01ef556665c2de"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:0:64",
+     "bar": "page:0:64"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x1-walk122，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk123",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B1-P74",
+    "stepFile": "d16d0e54781bc0dda6.steps.json",
+    "fileSha256": "a3572e914f7f6889de712578c3db72cd70f2f9fe89d32f428eb05746fdc7661c",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "标出价态"
+       ]
+      ],
+      "title": "高锰酸钾中的两种角色 · 标出价态",
+      "exercise": "原题 74 页 · 第 1 题（4）　教学图解",
+      "sourceButton": "page:0:74",
+      "bar": "必修一 · 第 74 页",
+      "barButton": "page:0:74",
+      "stepSource": "B1-P74",
+      "sqlSource": "B1-P74",
+      "original": "B1-P74",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 80,
+      "imageSha256": "fa0bc72ae28188e60cb06531c4b796c9a7215ecf2fbf72035fc48466b477a992"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "两个锰"
+       ]
+      ],
+      "title": "高锰酸钾中的两种角色 · 两个锰",
+      "exercise": "原题 74 页 · 第 1 题（4）　教学图解",
+      "sourceButton": "page:0:74",
+      "bar": "必修一 · 第 74 页",
+      "barButton": "page:0:74",
+      "stepSource": "B1-P74",
+      "sqlSource": "B1-P74",
+      "original": "B1-P74",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 80,
+      "imageSha256": "fa0bc72ae28188e60cb06531c4b796c9a7215ecf2fbf72035fc48466b477a992"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "两个氧"
+       ]
+      ],
+      "title": "高锰酸钾中的两种角色 · 两个氧",
+      "exercise": "原题 74 页 · 第 1 题（4）　教学图解",
+      "sourceButton": "page:0:74",
+      "bar": "必修一 · 第 74 页",
+      "barButton": "page:0:74",
+      "stepSource": "B1-P74",
+      "sqlSource": "B1-P74",
+      "original": "B1-P74",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 80,
+      "imageSha256": "fa0bc72ae28188e60cb06531c4b796c9a7215ecf2fbf72035fc48466b477a992"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "核对得失"
+       ]
+      ],
+      "title": "高锰酸钾中的两种角色 · 核对得失",
+      "exercise": "原题 74 页 · 第 1 题（4）　教学图解",
+      "sourceButton": "page:0:74",
+      "bar": "必修一 · 第 74 页",
+      "barButton": "page:0:74",
+      "stepSource": "B1-P74",
+      "sqlSource": "B1-P74",
+      "original": "B1-P74",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 80,
+      "imageSha256": "fa0bc72ae28188e60cb06531c4b796c9a7215ecf2fbf72035fc48466b477a992"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:0:74",
+     "bar": "page:0:74"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x1-walk123，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk131",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B1-P94",
+    "stepFile": "f3e63bed35d738d14e.steps.json",
+    "fileSha256": "e46f05fde6bb03d8792bd90392c3e6ec10721c0725abcf4b138fed4b262beca7",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "与 FeCl₃ 溶液接触",
+        "碘化物试纸"
+       ]
+      ],
+      "title": "追踪原有的铁离子 · 碘化物试纸",
+      "exercise": "原题 94 页 · 第 4 题　教学图解",
+      "sourceButton": "page:0:94",
+      "bar": "必修一 · 第 94 页",
+      "barButton": "page:0:94",
+      "stepSource": "B1-P94",
+      "sqlSource": "B1-P94",
+      "original": "B1-P94",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 100,
+      "imageSha256": "40ae20b1f75e583289c22eaf5a11d16de06d3b02f834af3d9b0bfda30784ffc1"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "与 FeCl₃ 溶液接触",
+        "氢氧化钠"
+       ]
+      ],
+      "title": "追踪原有的铁离子 · 氢氧化钠",
+      "exercise": "原题 94 页 · 第 4 题　教学图解",
+      "sourceButton": "page:0:94",
+      "bar": "必修一 · 第 94 页",
+      "barButton": "page:0:94",
+      "stepSource": "B1-P94",
+      "sqlSource": "B1-P94",
+      "original": "B1-P94",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 100,
+      "imageSha256": "40ae20b1f75e583289c22eaf5a11d16de06d3b02f834af3d9b0bfda30784ffc1"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "与 FeCl₃ 溶液接触",
+        "硝酸银"
+       ]
+      ],
+      "title": "追踪原有的铁离子 · 硝酸银",
+      "exercise": "原题 94 页 · 第 4 题　教学图解",
+      "sourceButton": "page:0:94",
+      "bar": "必修一 · 第 94 页",
+      "barButton": "page:0:94",
+      "stepSource": "B1-P94",
+      "sqlSource": "B1-P94",
+      "original": "B1-P94",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 100,
+      "imageSha256": "40ae20b1f75e583289c22eaf5a11d16de06d3b02f834af3d9b0bfda30784ffc1"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "与 FeCl₃ 溶液接触",
+        "少量铁粉"
+       ]
+      ],
+      "title": "追踪原有的铁离子 · 少量铁粉",
+      "exercise": "原题 94 页 · 第 4 题　教学图解",
+      "sourceButton": "page:0:94",
+      "bar": "必修一 · 第 94 页",
+      "barButton": "page:0:94",
+      "stepSource": "B1-P94",
+      "sqlSource": "B1-P94",
+      "original": "B1-P94",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 100,
+      "imageSha256": "40ae20b1f75e583289c22eaf5a11d16de06d3b02f834af3d9b0bfda30784ffc1"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:0:94",
+     "bar": "page:0:94"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x1-walk131，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk132",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B1-P108",
+    "stepFile": "8d7e032db21236b0bb.steps.json",
+    "fileSha256": "55b5f529ae758142a45e70f6b203e34cadad40ecff39b165583d2f6b8cbf55b9",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "两种假设"
+       ]
+      ],
+      "title": "白色沉淀能否证明氧化 · 两种假设",
+      "exercise": "原题 108 页 · 第 9 题　教学图解",
+      "sourceButton": "page:0:108",
+      "bar": "必修一 · 第 108 页",
+      "barButton": "page:0:108",
+      "stepSource": "B1-P108",
+      "sqlSource": "B1-P108",
+      "original": "B1-P108",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 114,
+      "imageSha256": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "加入钡盐"
+       ]
+      ],
+      "title": "白色沉淀能否证明氧化 · 加入钡盐",
+      "exercise": "原题 108 页 · 第 9 题　教学图解",
+      "sourceButton": "page:0:108",
+      "bar": "必修一 · 第 108 页",
+      "barButton": "page:0:108",
+      "stepSource": "B1-P108",
+      "sqlSource": "B1-P108",
+      "original": "B1-P108",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 114,
+      "imageSha256": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "稀硫酸干扰"
+       ]
+      ],
+      "title": "白色沉淀能否证明氧化 · 稀硫酸干扰",
+      "exercise": "原题 108 页 · 第 9 题　教学图解",
+      "sourceButton": "page:0:108",
+      "bar": "必修一 · 第 108 页",
+      "barButton": "page:0:108",
+      "stepSource": "B1-P108",
+      "sqlSource": "B1-P108",
+      "original": "B1-P108",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 114,
+      "imageSha256": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "核对证据"
+       ]
+      ],
+      "title": "白色沉淀能否证明氧化 · 核对证据",
+      "exercise": "原题 108 页 · 第 9 题　教学图解",
+      "sourceButton": "page:0:108",
+      "bar": "必修一 · 第 108 页",
+      "barButton": "page:0:108",
+      "stepSource": "B1-P108",
+      "sqlSource": "B1-P108",
+      "original": "B1-P108",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 114,
+      "imageSha256": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    ],
+    "restore": true,
+    "clickBeforeReset": {
+     "sequence": 1,
+     "exercise": {
+      "label": "原题 108 页 · 第 9 题　教学图解",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "pixelHash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2",
+      "shot": "review-sources/x1-walk132-problem.png"
+     },
+     "bar": {
+      "label": "必修一 · 第 108 页",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "pixelHash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2",
+      "shot": "review-sources/x1-walk132-top.png"
+     }
+    },
+    "reset": {
+     "label": "page:0:108",
+     "bar": "page:0:108"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources/x1-walk132-1.png",
+   "steps": "打开 #explore/x1-walk132，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk211",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B2-P9",
+    "stepFile": "6fa6456660db0aa13c.steps.json",
+    "fileSha256": "3a0f00f73b2ee010a8ad2a9451772391dbcd05e347b73c6d5e73158265a423f9",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "碳原子"
+       ]
+      ],
+      "title": "按核素符号补全原子表 · 碳原子",
+      "exercise": "原题 9 页 · 第 1 题　教学图解",
+      "sourceButton": "page:1:9",
+      "bar": "必修二 · 第 9 页",
+      "barButton": "page:1:9",
+      "stepSource": "B2-P9",
+      "sqlSource": "B2-P9",
+      "original": "B2-P9",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 16,
+      "imageSha256": "8fcfd8717e8d582c4da44e623d945649b1cf633204d57516a8047f94f504ad68"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "由数写符号"
+       ]
+      ],
+      "title": "按核素符号补全原子表 · 由数写符号",
+      "exercise": "原题 9 页 · 第 1 题　教学图解",
+      "sourceButton": "page:1:9",
+      "bar": "必修二 · 第 9 页",
+      "barButton": "page:1:9",
+      "stepSource": "B2-P9",
+      "sqlSource": "B2-P9",
+      "original": "B2-P9",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 16,
+      "imageSha256": "8fcfd8717e8d582c4da44e623d945649b1cf633204d57516a8047f94f504ad68"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "氧 18"
+       ]
+      ],
+      "title": "按核素符号补全原子表 · 氧 18",
+      "exercise": "原题 9 页 · 第 1 题　教学图解",
+      "sourceButton": "page:1:9",
+      "bar": "必修二 · 第 9 页",
+      "barButton": "page:1:9",
+      "stepSource": "B2-P9",
+      "sqlSource": "B2-P9",
+      "original": "B2-P9",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 16,
+      "imageSha256": "8fcfd8717e8d582c4da44e623d945649b1cf633204d57516a8047f94f504ad68"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "对比氧原子"
+       ]
+      ],
+      "title": "按核素符号补全原子表 · 对比氧原子",
+      "exercise": "原题 9 页 · 第 1 题　教学图解",
+      "sourceButton": "page:1:9",
+      "bar": "必修二 · 第 9 页",
+      "barButton": "page:1:9",
+      "stepSource": "B2-P9",
+      "sqlSource": "B2-P9",
+      "original": "B2-P9",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 16,
+      "imageSha256": "8fcfd8717e8d582c4da44e623d945649b1cf633204d57516a8047f94f504ad68"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:1:9",
+     "bar": "page:1:9"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x2-walk211，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk212",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B2-P19",
+    "stepFile": "703da2f46de25e1e6c.steps.json",
+    "fileSha256": "65752b146e7723596dcb5bd68e0ac07c93f0fd88e98040bfe72ee05d45023f33",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "短周期"
+       ]
+      ],
+      "title": "从字母读周期表位置 · 短周期",
+      "exercise": "原题 19 页 · 第 1 题（1）　教学图解",
+      "sourceButton": "page:1:19",
+      "bar": "必修二 · 第 19 页",
+      "barButton": "page:1:19",
+      "stepSource": "B2-P19",
+      "sqlSource": "B2-P19",
+      "original": "B2-P19",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 26,
+      "imageSha256": "173df177a895b4d78d685b6f46fbf88c874357d1cf94dc069cca51e1d61541c1"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "主族"
+       ]
+      ],
+      "title": "从字母读周期表位置 · 主族",
+      "exercise": "原题 19 页 · 第 1 题（1）　教学图解",
+      "sourceButton": "page:1:19",
+      "bar": "必修二 · 第 19 页",
+      "barButton": "page:1:19",
+      "stepSource": "B2-P19",
+      "sqlSource": "B2-P19",
+      "original": "B2-P19",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 26,
+      "imageSha256": "173df177a895b4d78d685b6f46fbf88c874357d1cf94dc069cca51e1d61541c1"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "定位磷"
+       ]
+      ],
+      "title": "从字母读周期表位置 · 定位磷",
+      "exercise": "原题 19 页 · 第 1 题（3）　教学图解",
+      "sourceButton": "page:1:19",
+      "bar": "必修二 · 第 19 页",
+      "barButton": "page:1:19",
+      "stepSource": "B2-P19",
+      "sqlSource": "B2-P19",
+      "original": "B2-P19",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 26,
+      "imageSha256": "173df177a895b4d78d685b6f46fbf88c874357d1cf94dc069cca51e1d61541c1"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "比较半径"
+       ]
+      ],
+      "title": "从字母读周期表位置 · 比较半径",
+      "exercise": "原题 19 页 · 第 1 题（4）　教学图解",
+      "sourceButton": "page:1:19",
+      "bar": "必修二 · 第 19 页",
+      "barButton": "page:1:19",
+      "stepSource": "B2-P19",
+      "sqlSource": "B2-P19",
+      "original": "B2-P19",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 26,
+      "imageSha256": "173df177a895b4d78d685b6f46fbf88c874357d1cf94dc069cca51e1d61541c1"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:1:19",
+     "bar": "page:1:19"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x2-walk212，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk213",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B2-P31",
+    "stepFile": "250eb3bd7f1fe246d9.steps.json",
+    "fileSha256": "ab622bbbd4788c1b7f200fe042ed96fb99ed9eb0d455817c85a30ddfa11a71de",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "读稳定性"
+       ]
+      ],
+      "title": "卤素的两条证据 · 读稳定性",
+      "exercise": "原题 31 页 · 第 1 题　教学图解",
+      "sourceButton": "page:1:31",
+      "bar": "必修二 · 第 31 页",
+      "barButton": "page:1:31",
+      "stepSource": "B2-P31",
+      "sqlSource": "B2-P31",
+      "original": "B2-P31",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 38,
+      "imageSha256": "a674473d9f2ee1d0f0db77958d0e1748fc821d4c499d6c467b86d875fcdde9b0"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "联系位置"
+       ]
+      ],
+      "title": "卤素的两条证据 · 联系位置",
+      "exercise": "原题 31 页 · 第 1 题　教学图解",
+      "sourceButton": "page:1:31",
+      "bar": "必修二 · 第 31 页",
+      "barButton": "page:1:31",
+      "stepSource": "B2-P31",
+      "sqlSource": "B2-P31",
+      "original": "B2-P31",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 38,
+      "imageSha256": "a674473d9f2ee1d0f0db77958d0e1748fc821d4c499d6c467b86d875fcdde9b0"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "另看置换"
+       ]
+      ],
+      "title": "卤素的两条证据 · 另看置换",
+      "exercise": "原题 31 页 · 第 1 题　教学图解",
+      "sourceButton": "page:1:31",
+      "bar": "必修二 · 第 31 页",
+      "barButton": "page:1:31",
+      "stepSource": "B2-P31",
+      "sqlSource": "B2-P31",
+      "original": "B2-P31",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 38,
+      "imageSha256": "a674473d9f2ee1d0f0db77958d0e1748fc821d4c499d6c467b86d875fcdde9b0"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "核对方向"
+       ]
+      ],
+      "title": "卤素的两条证据 · 核对方向",
+      "exercise": "原题 31 页 · 第 1 题　教学图解",
+      "sourceButton": "page:1:31",
+      "bar": "必修二 · 第 31 页",
+      "barButton": "page:1:31",
+      "stepSource": "B2-P31",
+      "sqlSource": "B2-P31",
+      "original": "B2-P31",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 38,
+      "imageSha256": "a674473d9f2ee1d0f0db77958d0e1748fc821d4c499d6c467b86d875fcdde9b0"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:1:31",
+     "bar": "page:1:31"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x2-walk213，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk221",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B2-P49",
+    "stepFile": "a148ae0d96c4ce467b.steps.json",
+    "fileSha256": "37aeae50245e4a29e6b1a7c3b779e00c1acf8552ab685bb3d0809a538b69b0f9",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "按题中十种物质分组",
+        "单原子离子"
+       ]
+      ],
+      "title": "化学键和物质类别 · 单原子离子",
+      "exercise": "原题 49 页 · 第 5 题（1）（2）　教学图解",
+      "sourceButton": "page:1:49",
+      "bar": "必修二 · 第 49 页",
+      "barButton": "page:1:49",
+      "stepSource": "B2-P49",
+      "sqlSource": "B2-P49",
+      "original": "B2-P49",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 56,
+      "imageSha256": "b000f305fffe3c54e6f8b149264716425f91921215852573a9ed0dd7834cb74b"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "按题中十种物质分组",
+        "氢氧化钠"
+       ]
+      ],
+      "title": "化学键和物质类别 · 氢氧化钠",
+      "exercise": "原题 49 页 · 第 5 题（1）（2）　教学图解",
+      "sourceButton": "page:1:49",
+      "bar": "必修二 · 第 49 页",
+      "barButton": "page:1:49",
+      "stepSource": "B2-P49",
+      "sqlSource": "B2-P49",
+      "original": "B2-P49",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 56,
+      "imageSha256": "b000f305fffe3c54e6f8b149264716425f91921215852573a9ed0dd7834cb74b"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "按题中十种物质分组",
+        "共价化合物"
+       ]
+      ],
+      "title": "化学键和物质类别 · 共价化合物",
+      "exercise": "原题 49 页 · 第 5 题（1）（2）　教学图解",
+      "sourceButton": "page:1:49",
+      "bar": "必修二 · 第 49 页",
+      "barButton": "page:1:49",
+      "stepSource": "B2-P49",
+      "sqlSource": "B2-P49",
+      "original": "B2-P49",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 56,
+      "imageSha256": "b000f305fffe3c54e6f8b149264716425f91921215852573a9ed0dd7834cb74b"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "按题中十种物质分组",
+        "单质"
+       ]
+      ],
+      "title": "化学键和物质类别 · 单质",
+      "exercise": "原题 49 页 · 第 5 题（1）（2）　教学图解",
+      "sourceButton": "page:1:49",
+      "bar": "必修二 · 第 49 页",
+      "barButton": "page:1:49",
+      "stepSource": "B2-P49",
+      "sqlSource": "B2-P49",
+      "original": "B2-P49",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 56,
+      "imageSha256": "b000f305fffe3c54e6f8b149264716425f91921215852573a9ed0dd7834cb74b"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:1:49",
+     "bar": "page:1:49"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x2-walk221，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk222",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B2-P59",
+    "stepFile": "6ad01f8b261cc6ef25.steps.json",
+    "fileSha256": "b4dfccce3d1b9420475ab91a904236be52330f3b24012f165a00bd7133eb5aed",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "辨认装置"
+       ]
+      ],
+      "title": "银电极为何增重 · 辨认装置",
+      "exercise": "原题 59 页 · 第 8 题　教学图解",
+      "sourceButton": "page:1:59",
+      "bar": "必修二 · 第 59 页",
+      "barButton": "page:1:59",
+      "stepSource": "B2-P59",
+      "sqlSource": "B2-P59",
+      "original": "B2-P59",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 66,
+      "imageSha256": "54d34b1b92a23133f01ec3231a6256d19e84eafcc1c4bd0f53307b256c235adc"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "负极失电子"
+       ]
+      ],
+      "title": "银电极为何增重 · 负极失电子",
+      "exercise": "原题 59 页 · 第 8 题　教学图解",
+      "sourceButton": "page:1:59",
+      "bar": "必修二 · 第 59 页",
+      "barButton": "page:1:59",
+      "stepSource": "B2-P59",
+      "sqlSource": "B2-P59",
+      "original": "B2-P59",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 66,
+      "imageSha256": "54d34b1b92a23133f01ec3231a6256d19e84eafcc1c4bd0f53307b256c235adc"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "正极析铜"
+       ]
+      ],
+      "title": "银电极为何增重 · 正极析铜",
+      "exercise": "原题 59 页 · 第 8 题　教学图解",
+      "sourceButton": "page:1:59",
+      "bar": "必修二 · 第 59 页",
+      "barButton": "page:1:59",
+      "stepSource": "B2-P59",
+      "sqlSource": "B2-P59",
+      "original": "B2-P59",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 66,
+      "imageSha256": "54d34b1b92a23133f01ec3231a6256d19e84eafcc1c4bd0f53307b256c235adc"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "核对总式"
+       ]
+      ],
+      "title": "银电极为何增重 · 核对总式",
+      "exercise": "原题 59 页 · 第 8 题　教学图解",
+      "sourceButton": "page:1:59",
+      "bar": "必修二 · 第 59 页",
+      "barButton": "page:1:59",
+      "stepSource": "B2-P59",
+      "sqlSource": "B2-P59",
+      "original": "B2-P59",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 66,
+      "imageSha256": "54d34b1b92a23133f01ec3231a6256d19e84eafcc1c4bd0f53307b256c235adc"
+     }
+    ],
+    "restore": true,
+    "clickBeforeReset": {
+     "sequence": 1,
+     "exercise": {
+      "label": "原题 59 页 · 第 8 题　教学图解",
+      "href": "books/27-Chemistry-02.pdf#page=66",
+      "pixelHash": "54d34b1b92a23133f01ec3231a6256d19e84eafcc1c4bd0f53307b256c235adc",
+      "shot": "review-sources/x2-walk222-problem.png"
+     },
+     "bar": {
+      "label": "必修二 · 第 59 页",
+      "href": "books/27-Chemistry-02.pdf#page=66",
+      "pixelHash": "54d34b1b92a23133f01ec3231a6256d19e84eafcc1c4bd0f53307b256c235adc",
+      "shot": "review-sources/x2-walk222-top.png"
+     }
+    },
+    "reset": {
+     "label": "page:1:59",
+     "bar": "page:1:59"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources/x2-walk222-1.png",
+   "steps": "打开 #explore/x2-walk222，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk231",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B2-P92",
+    "stepFile": "45c59ef85641bb056f.steps.json",
+    "fileSha256": "fee8c99f1757d32886d0c8723f20dd59e97764f7924b9e530aab28bb177e1abd",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "看元素"
+       ]
+      ],
+      "title": "读出图中的单键和双键 · 看元素",
+      "exercise": "原题 92 页 · 第 3 题　教学图解",
+      "sourceButton": "page:1:92",
+      "bar": "必修二 · 第 92 页",
+      "barButton": "page:1:92",
+      "stepSource": "B2-P92",
+      "sqlSource": "B2-P92",
+      "original": "B2-P92",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 99,
+      "imageSha256": "f664d475438236bf1ff1078def08865da1e264f6fc3ef10fd8f46c34fe1c847a"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "找碳硫键"
+       ]
+      ],
+      "title": "读出图中的单键和双键 · 找碳硫键",
+      "exercise": "原题 92 页 · 第 3 题　教学图解",
+      "sourceButton": "page:1:92",
+      "bar": "必修二 · 第 92 页",
+      "barButton": "page:1:92",
+      "stepSource": "B2-P92",
+      "sqlSource": "B2-P92",
+      "original": "B2-P92",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 99,
+      "imageSha256": "f664d475438236bf1ff1078def08865da1e264f6fc3ef10fd8f46c34fe1c847a"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "展开碳氢键"
+       ]
+      ],
+      "title": "读出图中的单键和双键 · 展开碳氢键",
+      "exercise": "原题 92 页 · 第 3 题　教学图解",
+      "sourceButton": "page:1:92",
+      "bar": "必修二 · 第 92 页",
+      "barButton": "page:1:92",
+      "stepSource": "B2-P92",
+      "sqlSource": "B2-P92",
+      "original": "B2-P92",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 99,
+      "imageSha256": "f664d475438236bf1ff1078def08865da1e264f6fc3ef10fd8f46c34fe1c847a"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "数双键"
+       ]
+      ],
+      "title": "读出图中的单键和双键 · 数双键",
+      "exercise": "原题 92 页 · 第 3 题　教学图解",
+      "sourceButton": "page:1:92",
+      "bar": "必修二 · 第 92 页",
+      "barButton": "page:1:92",
+      "stepSource": "B2-P92",
+      "sqlSource": "B2-P92",
+      "original": "B2-P92",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 99,
+      "imageSha256": "f664d475438236bf1ff1078def08865da1e264f6fc3ef10fd8f46c34fe1c847a"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:1:92",
+     "bar": "page:1:92"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x2-walk231，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk232",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B2-P106",
+    "stepFile": "c3789a87963d2124f8.steps.json",
+    "fileSha256": "a34ae148242e1e144da47404a1557615217eb2766b13df6f336afe08b93cc98c",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "题中聚合物",
+        "聚乙烯"
+       ]
+      ],
+      "title": "从链节反推单体 · 聚乙烯",
+      "exercise": "原题 106 页 · 第 8 题　教学图解",
+      "sourceButton": "page:1:106",
+      "bar": "必修二 · 第 106 页",
+      "barButton": "page:1:106",
+      "stepSource": "B2-P106",
+      "sqlSource": "B2-P106",
+      "original": "B2-P106",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 113,
+      "imageSha256": "a8c813c3ebdb3c78d466213897d6f92369dedd639c43d54b34aa35f135552718"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "题中聚合物",
+        "聚氯乙烯"
+       ]
+      ],
+      "title": "从链节反推单体 · 聚氯乙烯",
+      "exercise": "原题 106 页 · 第 8 题　教学图解",
+      "sourceButton": "page:1:106",
+      "bar": "必修二 · 第 106 页",
+      "barButton": "page:1:106",
+      "stepSource": "B2-P106",
+      "sqlSource": "B2-P106",
+      "original": "B2-P106",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 113,
+      "imageSha256": "a8c813c3ebdb3c78d466213897d6f92369dedd639c43d54b34aa35f135552718"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "题中聚合物",
+        "聚丙烯"
+       ]
+      ],
+      "title": "从链节反推单体 · 聚丙烯",
+      "exercise": "原题 106 页 · 第 8 题　教学图解",
+      "sourceButton": "page:1:106",
+      "bar": "必修二 · 第 106 页",
+      "barButton": "page:1:106",
+      "stepSource": "B2-P106",
+      "sqlSource": "B2-P106",
+      "original": "B2-P106",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 113,
+      "imageSha256": "a8c813c3ebdb3c78d466213897d6f92369dedd639c43d54b34aa35f135552718"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "题中聚合物",
+        "聚四氟乙烯"
+       ]
+      ],
+      "title": "从链节反推单体 · 聚四氟乙烯",
+      "exercise": "原题 106 页 · 第 8 题　教学图解",
+      "sourceButton": "page:1:106",
+      "bar": "必修二 · 第 106 页",
+      "barButton": "page:1:106",
+      "stepSource": "B2-P106",
+      "sqlSource": "B2-P106",
+      "original": "B2-P106",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 113,
+      "imageSha256": "a8c813c3ebdb3c78d466213897d6f92369dedd639c43d54b34aa35f135552718"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:1:106",
+     "bar": "page:1:106"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x2-walk232，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk233",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B2-P120",
+    "stepFile": "7a32f6f9e4513c38a6.steps.json",
+    "fileSha256": "d4f75508036fd069b04f9299900becb57a327b45f80bccc83413190fce75c2a5",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "看双键"
+       ]
+      ],
+      "title": "官能团怎样连续转化 · 看双键",
+      "exercise": "原题 120 页 · 第 5 题（1）　教学图解",
+      "sourceButton": "page:1:120",
+      "bar": "必修二 · 第 120 页",
+      "barButton": "page:1:120",
+      "stepSource": "B2-P120",
+      "sqlSource": "B2-P120",
+      "original": "B2-P120",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 127,
+      "imageSha256": "1b84811eeec8a85b4cf08147402eb4759dd844b283f579c35e68763e3d2debba"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "生成羟基"
+       ]
+      ],
+      "title": "官能团怎样连续转化 · 生成羟基",
+      "exercise": "原题 120 页 · 第 5 题（1）　教学图解",
+      "sourceButton": "page:1:120",
+      "bar": "必修二 · 第 120 页",
+      "barButton": "page:1:120",
+      "stepSource": "B2-P120",
+      "sqlSource": "B2-P120",
+      "original": "B2-P120",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 127,
+      "imageSha256": "1b84811eeec8a85b4cf08147402eb4759dd844b283f579c35e68763e3d2debba"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "羟基与羧基"
+       ]
+      ],
+      "title": "官能团怎样连续转化 · 羟基与羧基",
+      "exercise": "原题 120 页 · 第 5 题（2）　教学图解",
+      "sourceButton": "page:1:120",
+      "bar": "必修二 · 第 120 页",
+      "barButton": "page:1:120",
+      "stepSource": "B2-P120",
+      "sqlSource": "B2-P120",
+      "original": "B2-P120",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 127,
+      "imageSha256": "1b84811eeec8a85b4cf08147402eb4759dd844b283f579c35e68763e3d2debba"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "形成酯基"
+       ]
+      ],
+      "title": "官能团怎样连续转化 · 形成酯基",
+      "exercise": "原题 120 页 · 第 5 题（2）　教学图解",
+      "sourceButton": "page:1:120",
+      "bar": "必修二 · 第 120 页",
+      "barButton": "page:1:120",
+      "stepSource": "B2-P120",
+      "sqlSource": "B2-P120",
+      "original": "B2-P120",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 127,
+      "imageSha256": "1b84811eeec8a85b4cf08147402eb4759dd844b283f579c35e68763e3d2debba"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:1:120",
+     "bar": "page:1:120"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x2-walk233，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk311",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P12",
+    "stepFile": "7219968067a0664b03.steps.json",
+    "fileSha256": "6e0dbf1c30cbe2b17d37e5cc8f254906bb717b78dc22b468b34937b89ada2ec9",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "目标反应"
+       ]
+      ],
+      "title": "由燃烧焓求乙炔生成焓 · 目标反应",
+      "exercise": "原题 12 页 · 第 7 题　教学图解",
+      "sourceButton": "page:2:12",
+      "bar": "选择性必修 1 · 第 12 页",
+      "barButton": "page:2:12",
+      "stepSource": "B3-P12",
+      "sqlSource": "B3-P12",
+      "original": "B3-P12",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 18,
+      "imageSha256": "db5e1186289e69213bbe48efcefe58556a0ff5df8055d81bc9c21170fcdfa96f"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "调整系数"
+       ]
+      ],
+      "title": "由燃烧焓求乙炔生成焓 · 调整系数",
+      "exercise": "原题 12 页 · 第 7 题　教学图解",
+      "sourceButton": "page:2:12",
+      "bar": "选择性必修 1 · 第 12 页",
+      "barButton": "page:2:12",
+      "stepSource": "B3-P12",
+      "sqlSource": "B3-P12",
+      "original": "B3-P12",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 18,
+      "imageSha256": "db5e1186289e69213bbe48efcefe58556a0ff5df8055d81bc9c21170fcdfa96f"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "消去中间项"
+       ]
+      ],
+      "title": "由燃烧焓求乙炔生成焓 · 消去中间项",
+      "exercise": "原题 12 页 · 第 7 题　教学图解",
+      "sourceButton": "page:2:12",
+      "bar": "选择性必修 1 · 第 12 页",
+      "barButton": "page:2:12",
+      "stepSource": "B3-P12",
+      "sqlSource": "B3-P12",
+      "original": "B3-P12",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 18,
+      "imageSha256": "db5e1186289e69213bbe48efcefe58556a0ff5df8055d81bc9c21170fcdfa96f"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "合计焓变"
+       ]
+      ],
+      "title": "由燃烧焓求乙炔生成焓 · 合计焓变",
+      "exercise": "原题 12 页 · 第 7 题　教学图解",
+      "sourceButton": "page:2:12",
+      "bar": "选择性必修 1 · 第 12 页",
+      "barButton": "page:2:12",
+      "stepSource": "B3-P12",
+      "sqlSource": "B3-P12",
+      "original": "B3-P12",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 18,
+      "imageSha256": "db5e1186289e69213bbe48efcefe58556a0ff5df8055d81bc9c21170fcdfa96f"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:12",
+     "bar": "page:2:12"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk311，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk312",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P21",
+    "stepFile": "ee15945529dc176dcd.steps.json",
+    "fileSha256": "bf7dcecbaead66ed53fe5bd9c2cda0faec4ddf9a2ecf14b6d88c957aebfa9b39",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "负极氧化"
+       ]
+      ],
+      "title": "纽扣电池中的氢氧根 · 负极氧化",
+      "exercise": "原题 21 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:21",
+      "bar": "选择性必修 1 · 第 21 页",
+      "barButton": "page:2:21",
+      "stepSource": "B3-P21",
+      "sqlSource": "B3-P21",
+      "original": "B3-P21",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 27,
+      "imageSha256": "0845b7166d44ac4b9603a0911ecfa4d94264c27698ca291fd8a24248ea130864"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "正极还原"
+       ]
+      ],
+      "title": "纽扣电池中的氢氧根 · 正极还原",
+      "exercise": "原题 21 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:21",
+      "bar": "选择性必修 1 · 第 21 页",
+      "barButton": "page:2:21",
+      "stepSource": "B3-P21",
+      "sqlSource": "B3-P21",
+      "original": "B3-P21",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 27,
+      "imageSha256": "0845b7166d44ac4b9603a0911ecfa4d94264c27698ca291fd8a24248ea130864"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "离子迁移"
+       ]
+      ],
+      "title": "纽扣电池中的氢氧根 · 离子迁移",
+      "exercise": "原题 21 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:21",
+      "bar": "选择性必修 1 · 第 21 页",
+      "barButton": "page:2:21",
+      "stepSource": "B3-P21",
+      "sqlSource": "B3-P21",
+      "original": "B3-P21",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 27,
+      "imageSha256": "0845b7166d44ac4b9603a0911ecfa4d94264c27698ca291fd8a24248ea130864"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "合并两极"
+       ]
+      ],
+      "title": "纽扣电池中的氢氧根 · 合并两极",
+      "exercise": "原题 21 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:21",
+      "bar": "选择性必修 1 · 第 21 页",
+      "barButton": "page:2:21",
+      "stepSource": "B3-P21",
+      "sqlSource": "B3-P21",
+      "original": "B3-P21",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 27,
+      "imageSha256": "0845b7166d44ac4b9603a0911ecfa4d94264c27698ca291fd8a24248ea130864"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:21",
+     "bar": "page:2:21"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk312，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk313",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P33",
+    "stepFile": "0eb3009c3127683bad.steps.json",
+    "fileSha256": "43dc59c666ba7228e6b2b630d74ddd97ebce63155da0b5318da23580d1742934",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "阳极再生"
+       ]
+      ],
+      "title": "煤浆脱硫时氢离子的去向 · 阳极再生",
+      "exercise": "原题 33 页 · 第 5 题　教学图解",
+      "sourceButton": "page:2:33",
+      "bar": "选择性必修 1 · 第 33 页",
+      "barButton": "page:2:33",
+      "stepSource": "B3-P33",
+      "sqlSource": "B3-P33",
+      "original": "B3-P33",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 39,
+      "imageSha256": "ee69a2228cb7eb88041f8828714c5500bdb9a47ab5b6d1ddcf544ac4f43865a9"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "配平电子"
+       ]
+      ],
+      "title": "煤浆脱硫时氢离子的去向 · 配平电子",
+      "exercise": "原题 33 页 · 第 5 题　教学图解",
+      "sourceButton": "page:2:33",
+      "bar": "选择性必修 1 · 第 33 页",
+      "barButton": "page:2:33",
+      "stepSource": "B3-P33",
+      "sqlSource": "B3-P33",
+      "original": "B3-P33",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 39,
+      "imageSha256": "ee69a2228cb7eb88041f8828714c5500bdb9a47ab5b6d1ddcf544ac4f43865a9"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "阴极析氢"
+       ]
+      ],
+      "title": "煤浆脱硫时氢离子的去向 · 阴极析氢",
+      "exercise": "原题 33 页 · 第 5 题　教学图解",
+      "sourceButton": "page:2:33",
+      "bar": "选择性必修 1 · 第 33 页",
+      "barButton": "page:2:33",
+      "stepSource": "B3-P33",
+      "sqlSource": "B3-P33",
+      "original": "B3-P33",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 39,
+      "imageSha256": "ee69a2228cb7eb88041f8828714c5500bdb9a47ab5b6d1ddcf544ac4f43865a9"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "比较净量"
+       ]
+      ],
+      "title": "煤浆脱硫时氢离子的去向 · 比较净量",
+      "exercise": "原题 33 页 · 第 5 题　教学图解",
+      "sourceButton": "page:2:33",
+      "bar": "选择性必修 1 · 第 33 页",
+      "barButton": "page:2:33",
+      "stepSource": "B3-P33",
+      "sqlSource": "B3-P33",
+      "original": "B3-P33",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 39,
+      "imageSha256": "ee69a2228cb7eb88041f8828714c5500bdb9a47ab5b6d1ddcf544ac4f43865a9"
+     }
+    ],
+    "restore": true,
+    "clickBeforeReset": {
+     "sequence": 1,
+     "exercise": {
+      "label": "原题 33 页 · 第 5 题　教学图解",
+      "href": "books/28-Chemistry-03.pdf#page=39",
+      "pixelHash": "ee69a2228cb7eb88041f8828714c5500bdb9a47ab5b6d1ddcf544ac4f43865a9",
+      "shot": "review-sources/x3-walk313-problem.png"
+     },
+     "bar": {
+      "label": "选择性必修 1 · 第 33 页",
+      "href": "books/28-Chemistry-03.pdf#page=39",
+      "pixelHash": "ee69a2228cb7eb88041f8828714c5500bdb9a47ab5b6d1ddcf544ac4f43865a9",
+      "shot": "review-sources/x3-walk313-top.png"
+     }
+    },
+    "reset": {
+     "label": "page:2:33",
+     "bar": "page:2:33"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources/x3-walk313-1.png",
+   "steps": "打开 #explore/x3-walk313，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk314",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P40",
+    "stepFile": "939bbec77d754e118e.steps.json",
+    "fileSha256": "be01e2cff9859d3877f9efd716ea6feaece37964582ce8d6069aaf5f5e278b18",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "锌片的连接方式",
+        "单独锌片"
+       ]
+      ],
+      "title": "四块锌片的腐蚀差别 · 单独锌片",
+      "exercise": "原题 40 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:40",
+      "bar": "选择性必修 1 · 第 40 页",
+      "barButton": "page:2:40",
+      "stepSource": "B3-P40",
+      "sqlSource": "B3-P40",
+      "original": "B3-P40",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 46,
+      "imageSha256": "1b6400161a15e6bbf77d3b3af945327c5f2e66958eabc8ae73f363670c12f5f8"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "锌片的连接方式",
+        "镁和锌"
+       ]
+      ],
+      "title": "四块锌片的腐蚀差别 · 镁和锌",
+      "exercise": "原题 40 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:40",
+      "bar": "选择性必修 1 · 第 40 页",
+      "barButton": "page:2:40",
+      "stepSource": "B3-P40",
+      "sqlSource": "B3-P40",
+      "original": "B3-P40",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 46,
+      "imageSha256": "1b6400161a15e6bbf77d3b3af945327c5f2e66958eabc8ae73f363670c12f5f8"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "锌片的连接方式",
+        "锡和锌"
+       ]
+      ],
+      "title": "四块锌片的腐蚀差别 · 锡和锌",
+      "exercise": "原题 40 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:40",
+      "bar": "选择性必修 1 · 第 40 页",
+      "barButton": "page:2:40",
+      "stepSource": "B3-P40",
+      "sqlSource": "B3-P40",
+      "original": "B3-P40",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 46,
+      "imageSha256": "1b6400161a15e6bbf77d3b3af945327c5f2e66958eabc8ae73f363670c12f5f8"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "锌片的连接方式",
+        "外接电源"
+       ]
+      ],
+      "title": "四块锌片的腐蚀差别 · 外接电源",
+      "exercise": "原题 40 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:40",
+      "bar": "选择性必修 1 · 第 40 页",
+      "barButton": "page:2:40",
+      "stepSource": "B3-P40",
+      "sqlSource": "B3-P40",
+      "original": "B3-P40",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 46,
+      "imageSha256": "1b6400161a15e6bbf77d3b3af945327c5f2e66958eabc8ae73f363670c12f5f8"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:40",
+     "bar": "page:2:40"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk314，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk321",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P57",
+    "stepFile": "373f3781c99686977e.steps.json",
+    "fileSha256": "c0bc240d810daa413567bd502f02164b0e30869964774c06c5ede5b24e4fe644",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "核对反应"
+       ]
+      ],
+      "title": "过氧化氢分解的方向 · 核对反应",
+      "exercise": "原题 57 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:57",
+      "bar": "选择性必修 1 · 第 57 页",
+      "barButton": "page:2:57",
+      "stepSource": "B3-P57",
+      "sqlSource": "B3-P57",
+      "original": "B3-P57",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 63,
+      "imageSha256": "b3bd6292f505003a34684fa77a673bad9a55711c82ea4b1c723374152b75e8a6"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "换算单位"
+       ]
+      ],
+      "title": "过氧化氢分解的方向 · 换算单位",
+      "exercise": "原题 57 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:57",
+      "bar": "选择性必修 1 · 第 57 页",
+      "barButton": "page:2:57",
+      "stepSource": "B3-P57",
+      "sqlSource": "B3-P57",
+      "original": "B3-P57",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 63,
+      "imageSha256": "b3bd6292f505003a34684fa77a673bad9a55711c82ea4b1c723374152b75e8a6"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "合并两项"
+       ]
+      ],
+      "title": "过氧化氢分解的方向 · 合并两项",
+      "exercise": "原题 57 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:57",
+      "bar": "选择性必修 1 · 第 57 页",
+      "barButton": "page:2:57",
+      "stepSource": "B3-P57",
+      "sqlSource": "B3-P57",
+      "original": "B3-P57",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 63,
+      "imageSha256": "b3bd6292f505003a34684fa77a673bad9a55711c82ea4b1c723374152b75e8a6"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "判断方向"
+       ]
+      ],
+      "title": "过氧化氢分解的方向 · 判断方向",
+      "exercise": "原题 57 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:57",
+      "bar": "选择性必修 1 · 第 57 页",
+      "barButton": "page:2:57",
+      "stepSource": "B3-P57",
+      "sqlSource": "B3-P57",
+      "original": "B3-P57",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 63,
+      "imageSha256": "b3bd6292f505003a34684fa77a673bad9a55711c82ea4b1c723374152b75e8a6"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:57",
+     "bar": "page:2:57"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk321，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk322",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P69",
+    "stepFile": "49272bde935e1ddd62.steps.json",
+    "fileSha256": "b66526f8543d29ced21f5be5ca58bdd74abaa23a3183b137abf9b97d9f38ef43",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "确认物态"
+       ]
+      ],
+      "title": "压缩瞬间的浓度商 · 确认物态",
+      "exercise": "原题 69 页 · 第 2 题　教学图解",
+      "sourceButton": "page:2:69",
+      "bar": "选择性必修 1 · 第 69 页",
+      "barButton": "page:2:69",
+      "stepSource": "B3-P69",
+      "sqlSource": "B3-P69",
+      "original": "B3-P69",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 75,
+      "imageSha256": "e512848c748da8dae7be8ab736318fb6d54ffe890c443971256dfe319f917550"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "压缩瞬间"
+       ]
+      ],
+      "title": "压缩瞬间的浓度商 · 压缩瞬间",
+      "exercise": "原题 69 页 · 第 2 题　教学图解",
+      "sourceButton": "page:2:69",
+      "bar": "选择性必修 1 · 第 69 页",
+      "barButton": "page:2:69",
+      "stepSource": "B3-P69",
+      "sqlSource": "B3-P69",
+      "original": "B3-P69",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 75,
+      "imageSha256": "e512848c748da8dae7be8ab736318fb6d54ffe890c443971256dfe319f917550"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "比较倍数"
+       ]
+      ],
+      "title": "压缩瞬间的浓度商 · 比较倍数",
+      "exercise": "原题 69 页 · 第 2 题　教学图解",
+      "sourceButton": "page:2:69",
+      "bar": "选择性必修 1 · 第 69 页",
+      "barButton": "page:2:69",
+      "stepSource": "B3-P69",
+      "sqlSource": "B3-P69",
+      "original": "B3-P69",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 75,
+      "imageSha256": "e512848c748da8dae7be8ab736318fb6d54ffe890c443971256dfe319f917550"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "判断移动"
+       ]
+      ],
+      "title": "压缩瞬间的浓度商 · 判断移动",
+      "exercise": "原题 69 页 · 第 2 题　教学图解",
+      "sourceButton": "page:2:69",
+      "bar": "选择性必修 1 · 第 69 页",
+      "barButton": "page:2:69",
+      "stepSource": "B3-P69",
+      "sqlSource": "B3-P69",
+      "original": "B3-P69",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 75,
+      "imageSha256": "e512848c748da8dae7be8ab736318fb6d54ffe890c443971256dfe319f917550"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:69",
+     "bar": "page:2:69"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk322，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk323",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P82",
+    "stepFile": "cdd9177636df0106c7.steps.json",
+    "fileSha256": "c6e979f032fec9f926ee2e4c5d8a9b512ccaf46a0bfaf4d54f3a7cee2aea3357",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "读数据"
+       ]
+      ],
+      "title": "显色时间与反应速率 · 读数据",
+      "exercise": "原题 82 页 · 第 4 题（1）　教学图解",
+      "sourceButton": "page:2:82",
+      "bar": "选择性必修 1 · 第 82 页",
+      "barButton": "page:2:82",
+      "stepSource": "B3-P82",
+      "sqlSource": "B3-P82",
+      "original": "B3-P82",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 88,
+      "imageSha256": "ec71cf1f11577f6e6497b7fd2be534f5af79a346282b7e38828cb1cb3c2917a3"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "只变 HI"
+       ]
+      ],
+      "title": "显色时间与反应速率 · 只变 HI",
+      "exercise": "原题 82 页 · 第 4 题（1）　教学图解",
+      "sourceButton": "page:2:82",
+      "bar": "选择性必修 1 · 第 82 页",
+      "barButton": "page:2:82",
+      "stepSource": "B3-P82",
+      "sqlSource": "B3-P82",
+      "original": "B3-P82",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 88,
+      "imageSha256": "ec71cf1f11577f6e6497b7fd2be534f5af79a346282b7e38828cb1cb3c2917a3"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "只变 H₂O₂"
+       ]
+      ],
+      "title": "显色时间与反应速率 · 只变 H₂O₂",
+      "exercise": "原题 82 页 · 第 4 题（1）　教学图解",
+      "sourceButton": "page:2:82",
+      "bar": "选择性必修 1 · 第 82 页",
+      "barButton": "page:2:82",
+      "stepSource": "B3-P82",
+      "sqlSource": "B3-P82",
+      "original": "B3-P82",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 88,
+      "imageSha256": "ec71cf1f11577f6e6497b7fd2be534f5af79a346282b7e38828cb1cb3c2917a3"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "求 HI 速率"
+       ]
+      ],
+      "title": "显色时间与反应速率 · 求 HI 速率",
+      "exercise": "原题 82 页 · 第 4 题（2）　教学图解",
+      "sourceButton": "page:2:82",
+      "bar": "选择性必修 1 · 第 82 页",
+      "barButton": "page:2:82",
+      "stepSource": "B3-P82",
+      "sqlSource": "B3-P82",
+      "original": "B3-P82",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 88,
+      "imageSha256": "ec71cf1f11577f6e6497b7fd2be534f5af79a346282b7e38828cb1cb3c2917a3"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:82",
+     "bar": "page:2:82"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk323，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk324",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P89",
+    "stepFile": "67cb0819c5255273a0.steps.json",
+    "fileSha256": "7b16918efd1e011dc07875994a670db3b8a55c649b05bd7dd9d575166d5606b9",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "考察因素",
+        "温度"
+       ]
+      ],
+      "title": "二氧化硫氧化的条件 · 温度",
+      "exercise": "原题 89 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:89",
+      "bar": "选择性必修 1 · 第 89 页",
+      "barButton": "page:2:89",
+      "stepSource": "B3-P89",
+      "sqlSource": "B3-P89",
+      "original": "B3-P89",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 95,
+      "imageSha256": "6d0c275790aa88a6246e4b9c133425c46d0a2a739fa878de03cbcf8a90a1ff55"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "考察因素",
+        "压强"
+       ]
+      ],
+      "title": "二氧化硫氧化的条件 · 压强",
+      "exercise": "原题 89 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:89",
+      "bar": "选择性必修 1 · 第 89 页",
+      "barButton": "page:2:89",
+      "stepSource": "B3-P89",
+      "sqlSource": "B3-P89",
+      "original": "B3-P89",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 95,
+      "imageSha256": "6d0c275790aa88a6246e4b9c133425c46d0a2a739fa878de03cbcf8a90a1ff55"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "考察因素",
+        "氧气配比"
+       ]
+      ],
+      "title": "二氧化硫氧化的条件 · 氧气配比",
+      "exercise": "原题 89 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:89",
+      "bar": "选择性必修 1 · 第 89 页",
+      "barButton": "page:2:89",
+      "stepSource": "B3-P89",
+      "sqlSource": "B3-P89",
+      "original": "B3-P89",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 95,
+      "imageSha256": "6d0c275790aa88a6246e4b9c133425c46d0a2a739fa878de03cbcf8a90a1ff55"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "考察因素",
+        "催化剂"
+       ]
+      ],
+      "title": "二氧化硫氧化的条件 · 催化剂",
+      "exercise": "原题 89 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:89",
+      "bar": "选择性必修 1 · 第 89 页",
+      "barButton": "page:2:89",
+      "stepSource": "B3-P89",
+      "sqlSource": "B3-P89",
+      "original": "B3-P89",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 95,
+      "imageSha256": "6d0c275790aa88a6246e4b9c133425c46d0a2a739fa878de03cbcf8a90a1ff55"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:89",
+     "bar": "page:2:89"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk324，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk331",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P106",
+    "stepFile": "d781925e73baa05707.steps.json",
+    "fileSha256": "dc6d530588609a11d30f828aea3c4e311334028a0c28ed283c39648ca3c61622",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "原题四种电解质",
+        "氢氧化钠"
+       ]
+      ],
+      "title": "电离式的符号与系数 · 氢氧化钠",
+      "exercise": "原题 106 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:106",
+      "bar": "选择性必修 1 · 第 106 页",
+      "barButton": "page:2:106",
+      "stepSource": "B3-P106",
+      "sqlSource": "B3-P106",
+      "original": "B3-P106",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 112,
+      "imageSha256": "18e737ccc6997b5ccc738f906c993a00ac41a09669286477bf9e084b05fdebf9"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "原题四种电解质",
+        "醋酸"
+       ]
+      ],
+      "title": "电离式的符号与系数 · 醋酸",
+      "exercise": "原题 106 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:106",
+      "bar": "选择性必修 1 · 第 106 页",
+      "barButton": "page:2:106",
+      "stepSource": "B3-P106",
+      "sqlSource": "B3-P106",
+      "original": "B3-P106",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 112,
+      "imageSha256": "18e737ccc6997b5ccc738f906c993a00ac41a09669286477bf9e084b05fdebf9"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "原题四种电解质",
+        "一水合氨"
+       ]
+      ],
+      "title": "电离式的符号与系数 · 一水合氨",
+      "exercise": "原题 106 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:106",
+      "bar": "选择性必修 1 · 第 106 页",
+      "barButton": "page:2:106",
+      "stepSource": "B3-P106",
+      "sqlSource": "B3-P106",
+      "original": "B3-P106",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 112,
+      "imageSha256": "18e737ccc6997b5ccc738f906c993a00ac41a09669286477bf9e084b05fdebf9"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "原题四种电解质",
+        "硫酸铝"
+       ]
+      ],
+      "title": "电离式的符号与系数 · 硫酸铝",
+      "exercise": "原题 106 页 · 第 3 题　教学图解",
+      "sourceButton": "page:2:106",
+      "bar": "选择性必修 1 · 第 106 页",
+      "barButton": "page:2:106",
+      "stepSource": "B3-P106",
+      "sqlSource": "B3-P106",
+      "original": "B3-P106",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 112,
+      "imageSha256": "18e737ccc6997b5ccc738f906c993a00ac41a09669286477bf9e084b05fdebf9"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:106",
+     "bar": "page:2:106"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk331，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk332",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P118",
+    "stepFile": "1e285869bd2ebf5747.steps.json",
+    "fileSha256": "5e5b54e1e71f81b42bc9235c4fa5e33385b5657faa2a833a2a14d90436031117",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "定中性点"
+       ]
+      ],
+      "title": "五种溶液的 pH 排序 · 定中性点",
+      "exercise": "原题 118 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:118",
+      "bar": "选择性必修 1 · 第 118 页",
+      "barButton": "page:2:118",
+      "stepSource": "B3-P118",
+      "sqlSource": "B3-P118",
+      "original": "B3-P118",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 124,
+      "imageSha256": "7620e98038acb08ba3ab4ab058b4bd44d867fcedb0ae055f2f38a37ae1910f45"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "比较碱性"
+       ]
+      ],
+      "title": "五种溶液的 pH 排序 · 比较碱性",
+      "exercise": "原题 118 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:118",
+      "bar": "选择性必修 1 · 第 118 页",
+      "barButton": "page:2:118",
+      "stepSource": "B3-P118",
+      "sqlSource": "B3-P118",
+      "original": "B3-P118",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 124,
+      "imageSha256": "7620e98038acb08ba3ab4ab058b4bd44d867fcedb0ae055f2f38a37ae1910f45"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "比较酸性"
+       ]
+      ],
+      "title": "五种溶液的 pH 排序 · 比较酸性",
+      "exercise": "原题 118 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:118",
+      "bar": "选择性必修 1 · 第 118 页",
+      "barButton": "page:2:118",
+      "stepSource": "B3-P118",
+      "sqlSource": "B3-P118",
+      "original": "B3-P118",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 124,
+      "imageSha256": "7620e98038acb08ba3ab4ab058b4bd44d867fcedb0ae055f2f38a37ae1910f45"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "合并次序"
+       ]
+      ],
+      "title": "五种溶液的 pH 排序 · 合并次序",
+      "exercise": "原题 118 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:118",
+      "bar": "选择性必修 1 · 第 118 页",
+      "barButton": "page:2:118",
+      "stepSource": "B3-P118",
+      "sqlSource": "B3-P118",
+      "original": "B3-P118",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 124,
+      "imageSha256": "7620e98038acb08ba3ab4ab058b4bd44d867fcedb0ae055f2f38a37ae1910f45"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:118",
+     "bar": "page:2:118"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk332，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk333",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P126",
+    "stepFile": "dfddcc4ed39829b83b.steps.json",
+    "fileSha256": "e846920643701b68df76f83566a6b5a779ccbfc0ac2f44982b9c03c52cabd474",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "看固体组成"
+       ]
+      ],
+      "title": "酸为什么使牙釉质脱矿 · 看固体组成",
+      "exercise": "原题 126 页 · 第 5 题　教学图解",
+      "sourceButton": "page:2:126",
+      "bar": "选择性必修 1 · 第 126 页",
+      "barButton": "page:2:126",
+      "stepSource": "B3-P126",
+      "sqlSource": "B3-P126",
+      "original": "B3-P126",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 132,
+      "imageSha256": "694f6278a5adac2fa8378fb18560b0f170d12bf587090abbe0acc4d9598186b3"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "追踪氢离子"
+       ]
+      ],
+      "title": "酸为什么使牙釉质脱矿 · 追踪氢离子",
+      "exercise": "原题 126 页 · 第 5 题　教学图解",
+      "sourceButton": "page:2:126",
+      "bar": "选择性必修 1 · 第 126 页",
+      "barButton": "page:2:126",
+      "stepSource": "B3-P126",
+      "sqlSource": "B3-P126",
+      "original": "B3-P126",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 132,
+      "imageSha256": "694f6278a5adac2fa8378fb18560b0f170d12bf587090abbe0acc4d9598186b3"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "比较离子积"
+       ]
+      ],
+      "title": "酸为什么使牙釉质脱矿 · 比较离子积",
+      "exercise": "原题 126 页 · 第 5 题　教学图解",
+      "sourceButton": "page:2:126",
+      "bar": "选择性必修 1 · 第 126 页",
+      "barButton": "page:2:126",
+      "stepSource": "B3-P126",
+      "sqlSource": "B3-P126",
+      "original": "B3-P126",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 132,
+      "imageSha256": "694f6278a5adac2fa8378fb18560b0f170d12bf587090abbe0acc4d9598186b3"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "解释脱矿"
+       ]
+      ],
+      "title": "酸为什么使牙釉质脱矿 · 解释脱矿",
+      "exercise": "原题 126 页 · 第 5 题　教学图解",
+      "sourceButton": "page:2:126",
+      "bar": "选择性必修 1 · 第 126 页",
+      "barButton": "page:2:126",
+      "stepSource": "B3-P126",
+      "sqlSource": "B3-P126",
+      "original": "B3-P126",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 132,
+      "imageSha256": "694f6278a5adac2fa8378fb18560b0f170d12bf587090abbe0acc4d9598186b3"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:126",
+     "bar": "page:2:126"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk333，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk334",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B3-P139",
+    "stepFile": "26ac138ec192ea078e.steps.json",
+    "fileSha256": "7b8da06c51322bfcfe5e27d5298ac9fcee266c71e3492098ddbb242c389c6303",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "认清取样"
+       ]
+      ],
+      "title": "滴定一份，反推全样 · 认清取样",
+      "exercise": "原题 139 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:139",
+      "bar": "选择性必修 1 · 第 139 页",
+      "barButton": "page:2:139",
+      "stepSource": "B3-P139",
+      "sqlSource": "B3-P139",
+      "original": "B3-P139",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 145,
+      "imageSha256": "0d94dd13e4f3c7360ddc54105eb7c32316e2ebdac525486166989873c11a515d"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "按酸算碱"
+       ]
+      ],
+      "title": "滴定一份，反推全样 · 按酸算碱",
+      "exercise": "原题 139 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:139",
+      "bar": "选择性必修 1 · 第 139 页",
+      "barButton": "page:2:139",
+      "stepSource": "B3-P139",
+      "sqlSource": "B3-P139",
+      "original": "B3-P139",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 145,
+      "imageSha256": "0d94dd13e4f3c7360ddc54105eb7c32316e2ebdac525486166989873c11a515d"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "还原全样"
+       ]
+      ],
+      "title": "滴定一份，反推全样 · 还原全样",
+      "exercise": "原题 139 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:139",
+      "bar": "选择性必修 1 · 第 139 页",
+      "barButton": "page:2:139",
+      "stepSource": "B3-P139",
+      "sqlSource": "B3-P139",
+      "original": "B3-P139",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 145,
+      "imageSha256": "0d94dd13e4f3c7360ddc54105eb7c32316e2ebdac525486166989873c11a515d"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "辨别润洗"
+       ]
+      ],
+      "title": "滴定一份，反推全样 · 辨别润洗",
+      "exercise": "原题 139 页 · 第 4 题　教学图解",
+      "sourceButton": "page:2:139",
+      "bar": "选择性必修 1 · 第 139 页",
+      "barButton": "page:2:139",
+      "stepSource": "B3-P139",
+      "sqlSource": "B3-P139",
+      "original": "B3-P139",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 145,
+      "imageSha256": "0d94dd13e4f3c7360ddc54105eb7c32316e2ebdac525486166989873c11a515d"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:2:139",
+     "bar": "page:2:139"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x3-walk334，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk411",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B4-P9",
+    "stepFile": "90e6b8f84856df84df.steps.json",
+    "fileSha256": "107689caa2c63e780a53055aa464986671b773b2ccbd04c83ab19cf1b7099c72",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "电子层",
+        "第二层"
+       ],
+       [
+        "逐层核算",
+        "能级符号"
+       ]
+      ],
+      "title": "先看电子层允许哪些能级",
+      "exercise": "原题 9 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:9",
+      "bar": "选择性必修 2 · 第 9 页",
+      "barButton": "page:3:9",
+      "stepSource": "B4-P9",
+      "sqlSource": "B4-P9",
+      "original": "B4-P9",
+      "basis": "参看 6 页",
+      "basisButton": "page:3:6",
+      "pdf": 15,
+      "imageSha256": "a80e00159e6a0a476d156076346e95394848d794867c096db510211bf108858f"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "电子层",
+        "第二层"
+       ],
+       [
+        "逐层核算",
+        "轨道数"
+       ]
+      ],
+      "title": "一格代表一个原子轨道",
+      "exercise": "原题 10 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:10",
+      "bar": "选择性必修 2 · 第 10 页",
+      "barButton": "page:3:10",
+      "stepSource": "B4-P10",
+      "sqlSource": "B4-P10",
+      "original": "B4-P10",
+      "basis": "参看 6 页",
+      "basisButton": "page:3:6",
+      "pdf": 16,
+      "imageSha256": "3147d1ac36268332031a17e3095c8f1619ad97980adc177fc2089dc4e8f04ab9"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "电子层",
+        "第二层"
+       ],
+       [
+        "逐层核算",
+        "电子上限"
+       ]
+      ],
+      "title": "每个轨道最多容纳两个电子",
+      "exercise": "原题 10 页 · 第 5 题　教学图解",
+      "sourceButton": "page:3:10",
+      "bar": "选择性必修 2 · 第 10 页",
+      "barButton": "page:3:10",
+      "stepSource": "B4-P10",
+      "sqlSource": "B4-P10",
+      "original": "B4-P10",
+      "basis": "参看 6 页",
+      "basisButton": "page:3:6",
+      "pdf": 16,
+      "imageSha256": "3147d1ac36268332031a17e3095c8f1619ad97980adc177fc2089dc4e8f04ab9"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "电子层",
+        "第三层"
+       ],
+       [
+        "逐层核算",
+        "能级符号"
+       ]
+      ],
+      "title": "先看电子层允许哪些能级",
+      "exercise": "原题 9 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:9",
+      "bar": "选择性必修 2 · 第 9 页",
+      "barButton": "page:3:9",
+      "stepSource": "B4-P9",
+      "sqlSource": "B4-P9",
+      "original": "B4-P9",
+      "basis": "参看 6 页",
+      "basisButton": "page:3:6",
+      "pdf": 15,
+      "imageSha256": "a80e00159e6a0a476d156076346e95394848d794867c096db510211bf108858f"
+     },
+     {
+      "no": 5,
+      "parameters": [
+       [
+        "电子层",
+        "第三层"
+       ],
+       [
+        "逐层核算",
+        "轨道数"
+       ]
+      ],
+      "title": "一格代表一个原子轨道",
+      "exercise": "原题 10 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:10",
+      "bar": "选择性必修 2 · 第 10 页",
+      "barButton": "page:3:10",
+      "stepSource": "B4-P10",
+      "sqlSource": "B4-P10",
+      "original": "B4-P10",
+      "basis": "参看 6 页",
+      "basisButton": "page:3:6",
+      "pdf": 16,
+      "imageSha256": "3147d1ac36268332031a17e3095c8f1619ad97980adc177fc2089dc4e8f04ab9"
+     },
+     {
+      "no": 6,
+      "parameters": [
+       [
+        "电子层",
+        "第三层"
+       ],
+       [
+        "逐层核算",
+        "电子上限"
+       ]
+      ],
+      "title": "每个轨道最多容纳两个电子",
+      "exercise": "原题 10 页 · 第 5 题　教学图解",
+      "sourceButton": "page:3:10",
+      "bar": "选择性必修 2 · 第 10 页",
+      "barButton": "page:3:10",
+      "stepSource": "B4-P10",
+      "sqlSource": "B4-P10",
+      "original": "B4-P10",
+      "basis": "参看 6 页",
+      "basisButton": "page:3:6",
+      "pdf": 16,
+      "imageSha256": "3147d1ac36268332031a17e3095c8f1619ad97980adc177fc2089dc4e8f04ab9"
+     },
+     {
+      "no": 7,
+      "parameters": [
+       [
+        "电子层",
+        "第四层"
+       ],
+       [
+        "逐层核算",
+        "能级符号"
+       ]
+      ],
+      "title": "先看电子层允许哪些能级",
+      "exercise": "原题 9 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:9",
+      "bar": "选择性必修 2 · 第 9 页",
+      "barButton": "page:3:9",
+      "stepSource": "B4-P9",
+      "sqlSource": "B4-P9",
+      "original": "B4-P9",
+      "basis": "参看 6 页",
+      "basisButton": "page:3:6",
+      "pdf": 15,
+      "imageSha256": "a80e00159e6a0a476d156076346e95394848d794867c096db510211bf108858f"
+     },
+     {
+      "no": 8,
+      "parameters": [
+       [
+        "电子层",
+        "第四层"
+       ],
+       [
+        "逐层核算",
+        "轨道数"
+       ]
+      ],
+      "title": "一格代表一个原子轨道",
+      "exercise": "原题 10 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:10",
+      "bar": "选择性必修 2 · 第 10 页",
+      "barButton": "page:3:10",
+      "stepSource": "B4-P10",
+      "sqlSource": "B4-P10",
+      "original": "B4-P10",
+      "basis": "参看 6 页",
+      "basisButton": "page:3:6",
+      "pdf": 16,
+      "imageSha256": "3147d1ac36268332031a17e3095c8f1619ad97980adc177fc2089dc4e8f04ab9"
+     },
+     {
+      "no": 9,
+      "parameters": [
+       [
+        "电子层",
+        "第四层"
+       ],
+       [
+        "逐层核算",
+        "电子上限"
+       ]
+      ],
+      "title": "每个轨道最多容纳两个电子",
+      "exercise": "原题 10 页 · 第 5 题　教学图解",
+      "sourceButton": "page:3:10",
+      "bar": "选择性必修 2 · 第 10 页",
+      "barButton": "page:3:10",
+      "stepSource": "B4-P10",
+      "sqlSource": "B4-P10",
+      "original": "B4-P10",
+      "basis": "参看 6 页",
+      "basisButton": "page:3:6",
+      "pdf": 16,
+      "imageSha256": "3147d1ac36268332031a17e3095c8f1619ad97980adc177fc2089dc4e8f04ab9"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:3:9",
+     "bar": "page:3:9"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x4-walk411，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk412",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B4-P19",
+    "stepFile": "4b58458a5f59b91672.steps.json",
+    "fileSha256": "6970f8107f45b942590925966f8a28233ea863add021eab63408d931ff5cc77f",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（1）2p"
+       ],
+       [
+        "讲评步骤",
+        "读原图"
+       ]
+      ],
+      "title": "按题图核对轨道和电子",
+      "exercise": "原题 19 页 · 第 2 题（1）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 12 页",
+      "basisButton": "page:3:12",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（1）2p"
+       ],
+       [
+        "讲评步骤",
+        "查冲突"
+       ]
+      ],
+      "title": "找出排布冲突",
+      "exercise": "原题 19 页 · 第 2 题（1）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 12 页",
+      "basisButton": "page:3:12",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（1）2p"
+       ],
+       [
+        "讲评步骤",
+        "改画法"
+       ]
+      ],
+      "title": "保留电子数，改画轨道图",
+      "exercise": "原题 19 页 · 第 2 题（1）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 12 页",
+      "basisButton": "page:3:12",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（2）2p"
+       ],
+       [
+        "讲评步骤",
+        "读原图"
+       ]
+      ],
+      "title": "按题图核对轨道和电子",
+      "exercise": "原题 19 页 · 第 2 题（2）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 13 页",
+      "basisButton": "page:3:13",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 5,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（2）2p"
+       ],
+       [
+        "讲评步骤",
+        "查冲突"
+       ]
+      ],
+      "title": "找出排布冲突",
+      "exercise": "原题 19 页 · 第 2 题（2）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 13 页",
+      "basisButton": "page:3:13",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 6,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（2）2p"
+       ],
+       [
+        "讲评步骤",
+        "改画法"
+       ]
+      ],
+      "title": "保留电子数，改画轨道图",
+      "exercise": "原题 19 页 · 第 2 题（2）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 13 页",
+      "basisButton": "page:3:13",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 7,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（3）3d"
+       ],
+       [
+        "讲评步骤",
+        "读原图"
+       ]
+      ],
+      "title": "按题图核对轨道和电子",
+      "exercise": "原题 19 页 · 第 2 题（3）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 13 页",
+      "basisButton": "page:3:13",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 8,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（3）3d"
+       ],
+       [
+        "讲评步骤",
+        "查冲突"
+       ]
+      ],
+      "title": "找出排布冲突",
+      "exercise": "原题 19 页 · 第 2 题（3）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 13 页",
+      "basisButton": "page:3:13",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 9,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（3）3d"
+       ],
+       [
+        "讲评步骤",
+        "改画法"
+       ]
+      ],
+      "title": "保留电子数，改画轨道图",
+      "exercise": "原题 19 页 · 第 2 题（3）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 13 页",
+      "basisButton": "page:3:13",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 10,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（4）3d"
+       ],
+       [
+        "讲评步骤",
+        "读原图"
+       ]
+      ],
+      "title": "按题图核对轨道和电子",
+      "exercise": "原题 19 页 · 第 2 题（4）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 12 页",
+      "basisButton": "page:3:12",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 11,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（4）3d"
+       ],
+       [
+        "讲评步骤",
+        "查冲突"
+       ]
+      ],
+      "title": "找出排布冲突",
+      "exercise": "原题 19 页 · 第 2 题（4）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 12 页",
+      "basisButton": "page:3:12",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     },
+     {
+      "no": 12,
+      "parameters": [
+       [
+        "第 2 题的四幅图",
+        "（4）3d"
+       ],
+       [
+        "讲评步骤",
+        "改画法"
+       ]
+      ],
+      "title": "保留电子数，改画轨道图",
+      "exercise": "原题 19 页 · 第 2 题（4）　教学图解",
+      "sourceButton": "page:3:19",
+      "bar": "选择性必修 2 · 第 19 页",
+      "barButton": "page:3:19",
+      "stepSource": "B4-P19",
+      "sqlSource": "B4-P19",
+      "original": "B4-P19",
+      "basis": "参看 12 页",
+      "basisButton": "page:3:12",
+      "pdf": 25,
+      "imageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:3:19",
+     "bar": "page:3:19"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x4-walk412，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk421",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B4-P46",
+    "stepFile": "de089b5b86a290b8a2.steps.json",
+    "fileSha256": "347933032e1aba18d0d0e0106df5c2b01b6c54d25321455e021df6db8fd9d1d4",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "分子",
+        "C₂H₄"
+       ],
+       [
+        "计数步骤",
+        "读结构式"
+       ]
+      ],
+      "title": "C₂H₄ 中的 σ 键和 π 键",
+      "exercise": "原题 46 页 · 第 1 题　教学图解",
+      "sourceButton": "page:3:46",
+      "bar": "选择性必修 2 · 第 46 页",
+      "barButton": "page:3:46",
+      "stepSource": "B4-P46",
+      "sqlSource": "B4-P46",
+      "original": "B4-P46",
+      "basis": "参看 41 页",
+      "basisButton": "page:3:41",
+      "pdf": 52,
+      "imageSha256": "e996cccdeefcafbc723402aabe06530608a0bed8f81032d2d14582dc07ed4acf"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "分子",
+        "C₂H₄"
+       ],
+       [
+        "计数步骤",
+        "数 σ 键"
+       ]
+      ],
+      "title": "C₂H₄ 中的 σ 键和 π 键",
+      "exercise": "原题 46 页 · 第 1 题　教学图解",
+      "sourceButton": "page:3:46",
+      "bar": "选择性必修 2 · 第 46 页",
+      "barButton": "page:3:46",
+      "stepSource": "B4-P46",
+      "sqlSource": "B4-P46",
+      "original": "B4-P46",
+      "basis": "参看 41 页",
+      "basisButton": "page:3:41",
+      "pdf": 52,
+      "imageSha256": "e996cccdeefcafbc723402aabe06530608a0bed8f81032d2d14582dc07ed4acf"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "分子",
+        "C₂H₄"
+       ],
+       [
+        "计数步骤",
+        "补 π 键"
+       ]
+      ],
+      "title": "C₂H₄ 中的 σ 键和 π 键",
+      "exercise": "原题 47 页 · 第 1 题　教学图解",
+      "sourceButton": "page:3:47",
+      "bar": "选择性必修 2 · 第 47 页",
+      "barButton": "page:3:47",
+      "stepSource": "B4-P47",
+      "sqlSource": "B4-P47",
+      "original": "B4-P47",
+      "basis": "参看 41 页",
+      "basisButton": "page:3:41",
+      "pdf": 53,
+      "imageSha256": "464312b53577ee8548407eaecd28404b912a4c7b791b13f5dcfbd8a788b50000"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "分子",
+        "H₂"
+       ],
+       [
+        "计数步骤",
+        "读结构式"
+       ]
+      ],
+      "title": "H₂ 中的 σ 键和 π 键",
+      "exercise": "原题 47 页 · 第 1 题　教学图解",
+      "sourceButton": "page:3:47",
+      "bar": "选择性必修 2 · 第 47 页",
+      "barButton": "page:3:47",
+      "stepSource": "B4-P47",
+      "sqlSource": "B4-P47",
+      "original": "B4-P47",
+      "basis": "参看 41 页",
+      "basisButton": "page:3:41",
+      "pdf": 53,
+      "imageSha256": "464312b53577ee8548407eaecd28404b912a4c7b791b13f5dcfbd8a788b50000"
+     },
+     {
+      "no": 5,
+      "parameters": [
+       [
+        "分子",
+        "H₂"
+       ],
+       [
+        "计数步骤",
+        "数 σ 键"
+       ]
+      ],
+      "title": "H₂ 中的 σ 键和 π 键",
+      "exercise": "原题 47 页 · 第 1 题　教学图解",
+      "sourceButton": "page:3:47",
+      "bar": "选择性必修 2 · 第 47 页",
+      "barButton": "page:3:47",
+      "stepSource": "B4-P47",
+      "sqlSource": "B4-P47",
+      "original": "B4-P47",
+      "basis": "参看 41 页",
+      "basisButton": "page:3:41",
+      "pdf": 53,
+      "imageSha256": "464312b53577ee8548407eaecd28404b912a4c7b791b13f5dcfbd8a788b50000"
+     },
+     {
+      "no": 6,
+      "parameters": [
+       [
+        "分子",
+        "H₂"
+       ],
+       [
+        "计数步骤",
+        "补 π 键"
+       ]
+      ],
+      "title": "H₂ 中的 σ 键和 π 键",
+      "exercise": "原题 47 页 · 第 1 题　教学图解",
+      "sourceButton": "page:3:47",
+      "bar": "选择性必修 2 · 第 47 页",
+      "barButton": "page:3:47",
+      "stepSource": "B4-P47",
+      "sqlSource": "B4-P47",
+      "original": "B4-P47",
+      "basis": "参看 41 页",
+      "basisButton": "page:3:41",
+      "pdf": 53,
+      "imageSha256": "464312b53577ee8548407eaecd28404b912a4c7b791b13f5dcfbd8a788b50000"
+     },
+     {
+      "no": 7,
+      "parameters": [
+       [
+        "分子",
+        "N₂"
+       ],
+       [
+        "计数步骤",
+        "读结构式"
+       ]
+      ],
+      "title": "N₂ 中的 σ 键和 π 键",
+      "exercise": "原题 47 页 · 第 1 题　教学图解",
+      "sourceButton": "page:3:47",
+      "bar": "选择性必修 2 · 第 47 页",
+      "barButton": "page:3:47",
+      "stepSource": "B4-P47",
+      "sqlSource": "B4-P47",
+      "original": "B4-P47",
+      "basis": "参看 41 页",
+      "basisButton": "page:3:41",
+      "pdf": 53,
+      "imageSha256": "464312b53577ee8548407eaecd28404b912a4c7b791b13f5dcfbd8a788b50000"
+     },
+     {
+      "no": 8,
+      "parameters": [
+       [
+        "分子",
+        "N₂"
+       ],
+       [
+        "计数步骤",
+        "数 σ 键"
+       ]
+      ],
+      "title": "N₂ 中的 σ 键和 π 键",
+      "exercise": "原题 47 页 · 第 1 题　教学图解",
+      "sourceButton": "page:3:47",
+      "bar": "选择性必修 2 · 第 47 页",
+      "barButton": "page:3:47",
+      "stepSource": "B4-P47",
+      "sqlSource": "B4-P47",
+      "original": "B4-P47",
+      "basis": "参看 41 页",
+      "basisButton": "page:3:41",
+      "pdf": 53,
+      "imageSha256": "464312b53577ee8548407eaecd28404b912a4c7b791b13f5dcfbd8a788b50000"
+     },
+     {
+      "no": 9,
+      "parameters": [
+       [
+        "分子",
+        "N₂"
+       ],
+       [
+        "计数步骤",
+        "补 π 键"
+       ]
+      ],
+      "title": "N₂ 中的 σ 键和 π 键",
+      "exercise": "原题 47 页 · 第 1 题　教学图解",
+      "sourceButton": "page:3:47",
+      "bar": "选择性必修 2 · 第 47 页",
+      "barButton": "page:3:47",
+      "stepSource": "B4-P47",
+      "sqlSource": "B4-P47",
+      "original": "B4-P47",
+      "basis": "参看 41 页",
+      "basisButton": "page:3:41",
+      "pdf": 53,
+      "imageSha256": "464312b53577ee8548407eaecd28404b912a4c7b791b13f5dcfbd8a788b50000"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:3:46",
+     "bar": "page:3:46"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x4-walk421，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk422",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B4-P59",
+    "stepFile": "9c2330bb58c0333b3d.steps.json",
+    "fileSha256": "c242c01aa3675937bbcdeb2248ea923715619cee667b59531ee7c37deed6630f",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "原题中的分子",
+        "NH₃"
+       ],
+       [
+        "观察方向",
+        "初始投影"
+       ]
+      ],
+      "title": "NH₃ 的投影与实际构型",
+      "exercise": "原题 59 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:59",
+      "bar": "选择性必修 2 · 第 59 页",
+      "barButton": "page:3:59",
+      "stepSource": "B4-P59",
+      "sqlSource": "B4-P59",
+      "original": "B4-P59",
+      "basis": "参看 58 页",
+      "basisButton": "page:3:58",
+      "pdf": 65,
+      "imageSha256": "3b60d8343e63f15cc51c21f50bdfcf2e1f86ea47987853236fe0d84f3106ccd1"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "原题中的分子",
+        "NH₃"
+       ],
+       [
+        "观察方向",
+        "换向核对"
+       ]
+      ],
+      "title": "NH₃ 的投影与实际构型",
+      "exercise": "原题 59 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:59",
+      "bar": "选择性必修 2 · 第 59 页",
+      "barButton": "page:3:59",
+      "stepSource": "B4-P59",
+      "sqlSource": "B4-P59",
+      "original": "B4-P59",
+      "basis": "参看 58 页",
+      "basisButton": "page:3:58",
+      "pdf": 65,
+      "imageSha256": "3b60d8343e63f15cc51c21f50bdfcf2e1f86ea47987853236fe0d84f3106ccd1"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "原题中的分子",
+        "CCl₄"
+       ],
+       [
+        "观察方向",
+        "初始投影"
+       ]
+      ],
+      "title": "CCl₄ 的投影与实际构型",
+      "exercise": "原题 59 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:59",
+      "bar": "选择性必修 2 · 第 59 页",
+      "barButton": "page:3:59",
+      "stepSource": "B4-P59",
+      "sqlSource": "B4-P59",
+      "original": "B4-P59",
+      "basis": "参看 58 页",
+      "basisButton": "page:3:58",
+      "pdf": 65,
+      "imageSha256": "3b60d8343e63f15cc51c21f50bdfcf2e1f86ea47987853236fe0d84f3106ccd1"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "原题中的分子",
+        "CCl₄"
+       ],
+       [
+        "观察方向",
+        "换向核对"
+       ]
+      ],
+      "title": "CCl₄ 的投影与实际构型",
+      "exercise": "原题 59 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:59",
+      "bar": "选择性必修 2 · 第 59 页",
+      "barButton": "page:3:59",
+      "stepSource": "B4-P59",
+      "sqlSource": "B4-P59",
+      "original": "B4-P59",
+      "basis": "参看 58 页",
+      "basisButton": "page:3:58",
+      "pdf": 65,
+      "imageSha256": "3b60d8343e63f15cc51c21f50bdfcf2e1f86ea47987853236fe0d84f3106ccd1"
+     },
+     {
+      "no": 5,
+      "parameters": [
+       [
+        "原题中的分子",
+        "H₂O"
+       ],
+       [
+        "观察方向",
+        "初始投影"
+       ]
+      ],
+      "title": "H₂O 的投影与实际构型",
+      "exercise": "原题 59 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:59",
+      "bar": "选择性必修 2 · 第 59 页",
+      "barButton": "page:3:59",
+      "stepSource": "B4-P59",
+      "sqlSource": "B4-P59",
+      "original": "B4-P59",
+      "basis": "参看 58 页",
+      "basisButton": "page:3:58",
+      "pdf": 65,
+      "imageSha256": "3b60d8343e63f15cc51c21f50bdfcf2e1f86ea47987853236fe0d84f3106ccd1"
+     },
+     {
+      "no": 6,
+      "parameters": [
+       [
+        "原题中的分子",
+        "H₂O"
+       ],
+       [
+        "观察方向",
+        "换向核对"
+       ]
+      ],
+      "title": "H₂O 的投影与实际构型",
+      "exercise": "原题 59 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:59",
+      "bar": "选择性必修 2 · 第 59 页",
+      "barButton": "page:3:59",
+      "stepSource": "B4-P59",
+      "sqlSource": "B4-P59",
+      "original": "B4-P59",
+      "basis": "参看 58 页",
+      "basisButton": "page:3:58",
+      "pdf": 65,
+      "imageSha256": "3b60d8343e63f15cc51c21f50bdfcf2e1f86ea47987853236fe0d84f3106ccd1"
+     },
+     {
+      "no": 7,
+      "parameters": [
+       [
+        "原题中的分子",
+        "CO₂"
+       ],
+       [
+        "观察方向",
+        "初始投影"
+       ]
+      ],
+      "title": "CO₂ 的投影与实际构型",
+      "exercise": "原题 59 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:59",
+      "bar": "选择性必修 2 · 第 59 页",
+      "barButton": "page:3:59",
+      "stepSource": "B4-P59",
+      "sqlSource": "B4-P59",
+      "original": "B4-P59",
+      "basis": "参看 58 页",
+      "basisButton": "page:3:58",
+      "pdf": 65,
+      "imageSha256": "3b60d8343e63f15cc51c21f50bdfcf2e1f86ea47987853236fe0d84f3106ccd1"
+     },
+     {
+      "no": 8,
+      "parameters": [
+       [
+        "原题中的分子",
+        "CO₂"
+       ],
+       [
+        "观察方向",
+        "换向核对"
+       ]
+      ],
+      "title": "CO₂ 的投影与实际构型",
+      "exercise": "原题 59 页 · 第 2 题　教学图解",
+      "sourceButton": "page:3:59",
+      "bar": "选择性必修 2 · 第 59 页",
+      "barButton": "page:3:59",
+      "stepSource": "B4-P59",
+      "sqlSource": "B4-P59",
+      "original": "B4-P59",
+      "basis": "参看 58 页",
+      "basisButton": "page:3:58",
+      "pdf": 65,
+      "imageSha256": "3b60d8343e63f15cc51c21f50bdfcf2e1f86ea47987853236fe0d84f3106ccd1"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:3:59",
+     "bar": "page:3:59"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x4-walk422，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk423",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B4-P70",
+    "stepFile": "8db0b23517702f774c.steps.json",
+    "fileSha256": "b9b4a24d05497f451fbe554dbb1545f0fe7b19f8dd4336dc4d92458827440bf7",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "供体、受体与配位产物",
+        "中性配体"
+       ]
+      ],
+      "title": "找出中性分子的孤电子对",
+      "exercise": "原题 70 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:70",
+      "bar": "选择性必修 2 · 第 70 页",
+      "barButton": "page:3:70",
+      "stepSource": "B4-P70",
+      "sqlSource": "B4-P70",
+      "original": "B4-P70",
+      "basis": "参看 64 页",
+      "basisButton": "page:3:64",
+      "pdf": 76,
+      "imageSha256": "8bb391da6fe5005444413296f7e9153d827214107a821a6d283b3d1bd3fdf127"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "供体、受体与配位产物",
+        "阴离子配体"
+       ]
+      ],
+      "title": "查看阴离子中的孤电子对",
+      "exercise": "原题 70 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:70",
+      "bar": "选择性必修 2 · 第 70 页",
+      "barButton": "page:3:70",
+      "stepSource": "B4-P70",
+      "sqlSource": "B4-P70",
+      "original": "B4-P70",
+      "basis": "参看 64 页",
+      "basisButton": "page:3:64",
+      "pdf": 76,
+      "imageSha256": "8bb391da6fe5005444413296f7e9153d827214107a821a6d283b3d1bd3fdf127"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "供体、受体与配位产物",
+        "金属离子"
+       ]
+      ],
+      "title": "按配位角色归类",
+      "exercise": "原题 70 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:70",
+      "bar": "选择性必修 2 · 第 70 页",
+      "barButton": "page:3:70",
+      "stepSource": "B4-P70",
+      "sqlSource": "B4-P70",
+      "original": "B4-P70",
+      "basis": "参看 64 页",
+      "basisButton": "page:3:64",
+      "pdf": 76,
+      "imageSha256": "8bb391da6fe5005444413296f7e9153d827214107a821a6d283b3d1bd3fdf127"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "供体、受体与配位产物",
+        "氨和 BF₃"
+       ]
+      ],
+      "title": "氨中的氮提供孤电子对",
+      "exercise": "原题 71 页 · 第 7 题（1）　教学图解",
+      "sourceButton": "page:3:71",
+      "bar": "选择性必修 2 · 第 71 页",
+      "barButton": "page:3:71",
+      "stepSource": "B4-P71",
+      "sqlSource": "B4-P71",
+      "original": "B4-P71",
+      "basis": "参看 64 页",
+      "basisButton": "page:3:64",
+      "pdf": 77,
+      "imageSha256": "6b34bb35274cff8f3d92b44036abc3ac52c3d546f60d0b1302862937bdd3f967"
+     },
+     {
+      "no": 5,
+      "parameters": [
+       [
+        "供体、受体与配位产物",
+        "硼酸和碱"
+       ]
+      ],
+      "title": "硼酸为什么是一元酸",
+      "exercise": "原题 71 页 · 第 7 题（2）　教学图解",
+      "sourceButton": "page:3:71",
+      "bar": "选择性必修 2 · 第 71 页",
+      "barButton": "page:3:71",
+      "stepSource": "B4-P71",
+      "sqlSource": "B4-P71",
+      "original": "B4-P71",
+      "basis": "参看 64 页",
+      "basisButton": "page:3:64",
+      "pdf": 77,
+      "imageSha256": "6b34bb35274cff8f3d92b44036abc3ac52c3d546f60d0b1302862937bdd3f967"
+     },
+     {
+      "no": 6,
+      "parameters": [
+       [
+        "供体、受体与配位产物",
+        "对照产物"
+       ]
+      ],
+      "title": "两个产物中的硼各连几个原子",
+      "exercise": "原题 71 页 · 第 7 题　教学图解",
+      "sourceButton": "page:3:71",
+      "bar": "选择性必修 2 · 第 71 页",
+      "barButton": "page:3:71",
+      "stepSource": "B4-P71",
+      "sqlSource": "B4-P71",
+      "original": "B4-P71",
+      "basis": "参看 64 页",
+      "basisButton": "page:3:64",
+      "pdf": 77,
+      "imageSha256": "6b34bb35274cff8f3d92b44036abc3ac52c3d546f60d0b1302862937bdd3f967"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:3:70",
+     "bar": "page:3:70"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x4-walk423，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk424",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B4-P77",
+    "stepFile": "5ec58db35fc64c5776.steps.json",
+    "fileSha256": "eb6e07989423651a2ed0d5cde2a4e87f5f13e16878ee6663167c2277970f9d11",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "按过程选择证据",
+        "作用位置"
+       ]
+      ],
+      "title": "同一张图里的两类作用",
+      "exercise": "原题 77 页 · 第 1 题（1）　教学图解",
+      "sourceButton": "page:3:77",
+      "bar": "选择性必修 2 · 第 77 页",
+      "barButton": "page:3:77",
+      "stepSource": "B4-P77",
+      "sqlSource": "B4-P77",
+      "original": "B4-P77",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 83,
+      "imageSha256": "c51b5b5d33cafc5caccb5dc25bdcef77d580ff3fd4ef4e30f7a0082f97db1bda"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "按过程选择证据",
+        "断键能量"
+       ]
+      ],
+      "title": "热稳定性与 H—X 键能",
+      "exercise": "原题 77 页 · 第 1 题（3）　教学图解",
+      "sourceButton": "page:3:77",
+      "bar": "选择性必修 2 · 第 77 页",
+      "barButton": "page:3:77",
+      "stepSource": "B4-P77",
+      "sqlSource": "B4-P77",
+      "original": "B4-P77",
+      "basis": "参看 132 页",
+      "basisButton": "page:3:132",
+      "pdf": 83,
+      "imageSha256": "c51b5b5d33cafc5caccb5dc25bdcef77d580ff3fd4ef4e30f7a0082f97db1bda"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "按过程选择证据",
+        "沸点次序"
+       ]
+      ],
+      "title": "比较键能和沸点的次序",
+      "exercise": "原题 78 页 · 第 7 题　教学图解",
+      "sourceButton": "page:3:78",
+      "bar": "选择性必修 2 · 第 78 页",
+      "barButton": "page:3:78",
+      "stepSource": "B4-P78",
+      "sqlSource": "B4-P78",
+      "original": "B4-P78",
+      "basis": "参看 132 页",
+      "basisButton": "page:3:132",
+      "pdf": 84,
+      "imageSha256": "5082382cd24ed18e2320ff3effc9009afbf175ac3be596b98c1db7b9b8ef012b"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "按过程选择证据",
+        "冰的升华"
+       ]
+      ],
+      "title": "冰升华时怎样分配能量",
+      "exercise": "原题 79 页 · 第 9 题（2）　教学图解",
+      "sourceButton": "page:3:79",
+      "bar": "选择性必修 2 · 第 79 页",
+      "barButton": "page:3:79",
+      "stepSource": "B4-P79",
+      "sqlSource": "B4-P79",
+      "original": "B4-P79",
+      "basis": "参看 77 页",
+      "basisButton": "page:3:77",
+      "pdf": 85,
+      "imageSha256": "4a26d107cabf8556d89172ff22fc54240e8165deac95efc4a83a8201addbd64d"
+     },
+     {
+      "no": 5,
+      "parameters": [
+       [
+        "按过程选择证据",
+        "分摊能量"
+       ]
+      ],
+      "title": "由每摩尔冰换到每摩尔氢键",
+      "exercise": "原题 79 页 · 第 9 题　教学图解",
+      "sourceButton": "page:3:79",
+      "bar": "选择性必修 2 · 第 79 页",
+      "barButton": "page:3:79",
+      "stepSource": "B4-P79",
+      "sqlSource": "B4-P79",
+      "original": "B4-P79",
+      "basis": "参看 77 页",
+      "basisButton": "page:3:77",
+      "pdf": 85,
+      "imageSha256": "4a26d107cabf8556d89172ff22fc54240e8165deac95efc4a83a8201addbd64d"
+     },
+     {
+      "no": 6,
+      "parameters": [
+       [
+        "按过程选择证据",
+        "对照正文"
+       ]
+      ],
+      "title": "辨别题设估算与正文数据",
+      "exercise": "原题 79 页 · 第 9 题（2）　教学图解",
+      "sourceButton": "page:3:79",
+      "bar": "选择性必修 2 · 第 79 页",
+      "barButton": "page:3:79",
+      "stepSource": "B4-P79",
+      "sqlSource": "B4-P79",
+      "original": "B4-P79",
+      "basis": "参看 77 页",
+      "basisButton": "page:3:77",
+      "pdf": 85,
+      "imageSha256": "4a26d107cabf8556d89172ff22fc54240e8165deac95efc4a83a8201addbd64d"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:3:77",
+     "bar": "page:3:77"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x4-walk424，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk431",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B4-P97",
+    "stepFile": "93b0bf1c91e642912b.steps.json",
+    "fileSha256": "b96b159deb2716cd45f771e029e391c4af7ee8aa1e51954b61b7520f51e77c8b",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "由位置到长度",
+        "顶点均摊"
+       ]
+      ],
+      "title": "八个顶点怎样分摊",
+      "exercise": "原题 97 页 · 第 5 题（1）　教学图解",
+      "sourceButton": "page:3:97",
+      "bar": "选择性必修 2 · 第 97 页",
+      "barButton": "page:3:97",
+      "stepSource": "B4-P97",
+      "sqlSource": "B4-P97",
+      "original": "B4-P97",
+      "basis": "参看 96 页",
+      "basisButton": "page:3:96",
+      "pdf": 103,
+      "imageSha256": "b576c192581fca62a3043f27b0f1d8927530a0f5fd930d7eecef3eb66a41f578"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "由位置到长度",
+        "面心均摊"
+       ]
+      ],
+      "title": "补上六个面心",
+      "exercise": "原题 97 页 · 第 5 题（1）　教学图解",
+      "sourceButton": "page:3:97",
+      "bar": "选择性必修 2 · 第 97 页",
+      "barButton": "page:3:97",
+      "stepSource": "B4-P97",
+      "sqlSource": "B4-P97",
+      "original": "B4-P97",
+      "basis": "参看 96 页",
+      "basisButton": "page:3:96",
+      "pdf": 103,
+      "imageSha256": "b576c192581fca62a3043f27b0f1d8927530a0f5fd930d7eecef3eb66a41f578"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "由位置到长度",
+        "取一个面"
+       ]
+      ],
+      "title": "正对图（b）中的一个面",
+      "exercise": "原题 97 页 · 第 5 题（2）　教学图解",
+      "sourceButton": "page:3:97",
+      "bar": "选择性必修 2 · 第 97 页",
+      "barButton": "page:3:97",
+      "stepSource": "B4-P97",
+      "sqlSource": "B4-P97",
+      "original": "B4-P97",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 103,
+      "imageSha256": "b576c192581fca62a3043f27b0f1d8927530a0f5fd930d7eecef3eb66a41f578"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "由位置到长度",
+        "沿 AC 数半径"
+       ]
+      ],
+      "title": "标出 AC 上相切的三个球",
+      "exercise": "原题 97 页 · 第 5 题（2）　教学图解",
+      "sourceButton": "page:3:97",
+      "bar": "选择性必修 2 · 第 97 页",
+      "barButton": "page:3:97",
+      "stepSource": "B4-P97",
+      "sqlSource": "B4-P97",
+      "original": "B4-P97",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 103,
+      "imageSha256": "b576c192581fca62a3043f27b0f1d8927530a0f5fd930d7eecef3eb66a41f578"
+     },
+     {
+      "no": 5,
+      "parameters": [
+       [
+        "由位置到长度",
+        "求 AB"
+       ]
+      ],
+      "title": "用直角三角形求棱长",
+      "exercise": "原题 97 页 · 第 5 题（2）　教学图解",
+      "sourceButton": "page:3:97",
+      "bar": "选择性必修 2 · 第 97 页",
+      "barButton": "page:3:97",
+      "stepSource": "B4-P97",
+      "sqlSource": "B4-P97",
+      "original": "B4-P97",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 103,
+      "imageSha256": "b576c192581fca62a3043f27b0f1d8927530a0f5fd930d7eecef3eb66a41f578"
+     },
+     {
+      "no": 6,
+      "parameters": [
+       [
+        "由位置到长度",
+        "核验单位"
+       ]
+      ],
+      "title": "用数量级和单位核验",
+      "exercise": "原题 97 页 · 第 5 题（2）　教学图解",
+      "sourceButton": "page:3:97",
+      "bar": "选择性必修 2 · 第 97 页",
+      "barButton": "page:3:97",
+      "stepSource": "B4-P97",
+      "sqlSource": "B4-P97",
+      "original": "B4-P97",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 103,
+      "imageSha256": "b576c192581fca62a3043f27b0f1d8927530a0f5fd930d7eecef3eb66a41f578"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:3:97",
+     "bar": "page:3:97"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x4-walk431，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk432",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B4-P110",
+    "stepFile": "733e233389ac95bc86.steps.json",
+    "fileSha256": "4a62f0cdaecc106fcecaac1c6fd451431cd9f67e173c33f0e9d9e1e938a5a579",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "比较材料与状态",
+        "固态 NaCl"
+       ],
+       [
+        "外电场方向",
+        "向右"
+       ]
+      ],
+      "title": "离子存在，但位置受束缚",
+      "exercise": "原题 110 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:110",
+      "bar": "选择性必修 2 · 第 110 页",
+      "barButton": "page:3:110",
+      "stepSource": "B4-P110",
+      "sqlSource": "B4-P110",
+      "original": "B4-P110",
+      "basis": "参看 71 页",
+      "basisButton": "page:3:71",
+      "pdf": 116,
+      "imageSha256": "612ef0c5dcc1fe474ee6b06fdb53026d4bc79cdb8cec86e6093eb3b2ccae8f32"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "比较材料与状态",
+        "固态 NaCl"
+       ],
+       [
+        "外电场方向",
+        "向左"
+       ]
+      ],
+      "title": "离子存在，但位置受束缚",
+      "exercise": "原题 110 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:110",
+      "bar": "选择性必修 2 · 第 110 页",
+      "barButton": "page:3:110",
+      "stepSource": "B4-P110",
+      "sqlSource": "B4-P110",
+      "original": "B4-P110",
+      "basis": "参看 71 页",
+      "basisButton": "page:3:71",
+      "pdf": 116,
+      "imageSha256": "612ef0c5dcc1fe474ee6b06fdb53026d4bc79cdb8cec86e6093eb3b2ccae8f32"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "比较材料与状态",
+        "熔融 NaCl"
+       ],
+       [
+        "外电场方向",
+        "向右"
+       ]
+      ],
+      "title": "熔化后两种离子均可迁移",
+      "exercise": "原题 110 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:110",
+      "bar": "选择性必修 2 · 第 110 页",
+      "barButton": "page:3:110",
+      "stepSource": "B4-P110",
+      "sqlSource": "B4-P110",
+      "original": "B4-P110",
+      "basis": "参看 71 页",
+      "basisButton": "page:3:71",
+      "pdf": 116,
+      "imageSha256": "612ef0c5dcc1fe474ee6b06fdb53026d4bc79cdb8cec86e6093eb3b2ccae8f32"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "比较材料与状态",
+        "熔融 NaCl"
+       ],
+       [
+        "外电场方向",
+        "向左"
+       ]
+      ],
+      "title": "熔化后两种离子均可迁移",
+      "exercise": "原题 110 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:110",
+      "bar": "选择性必修 2 · 第 110 页",
+      "barButton": "page:3:110",
+      "stepSource": "B4-P110",
+      "sqlSource": "B4-P110",
+      "original": "B4-P110",
+      "basis": "参看 71 页",
+      "basisButton": "page:3:71",
+      "pdf": 116,
+      "imageSha256": "612ef0c5dcc1fe474ee6b06fdb53026d4bc79cdb8cec86e6093eb3b2ccae8f32"
+     },
+     {
+      "no": 5,
+      "parameters": [
+       [
+        "比较材料与状态",
+        "NaCl 溶液"
+       ],
+       [
+        "外电场方向",
+        "向右"
+       ]
+      ],
+      "title": "水合离子在溶液中迁移",
+      "exercise": "原题 110 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:110",
+      "bar": "选择性必修 2 · 第 110 页",
+      "barButton": "page:3:110",
+      "stepSource": "B4-P110",
+      "sqlSource": "B4-P110",
+      "original": "B4-P110",
+      "basis": "参看 71 页",
+      "basisButton": "page:3:71",
+      "pdf": 116,
+      "imageSha256": "612ef0c5dcc1fe474ee6b06fdb53026d4bc79cdb8cec86e6093eb3b2ccae8f32"
+     },
+     {
+      "no": 6,
+      "parameters": [
+       [
+        "比较材料与状态",
+        "NaCl 溶液"
+       ],
+       [
+        "外电场方向",
+        "向左"
+       ]
+      ],
+      "title": "水合离子在溶液中迁移",
+      "exercise": "原题 110 页 · 第 4 题　教学图解",
+      "sourceButton": "page:3:110",
+      "bar": "选择性必修 2 · 第 110 页",
+      "barButton": "page:3:110",
+      "stepSource": "B4-P110",
+      "sqlSource": "B4-P110",
+      "original": "B4-P110",
+      "basis": "参看 71 页",
+      "basisButton": "page:3:71",
+      "pdf": 116,
+      "imageSha256": "612ef0c5dcc1fe474ee6b06fdb53026d4bc79cdb8cec86e6093eb3b2ccae8f32"
+     },
+     {
+      "no": 7,
+      "parameters": [
+       [
+        "比较材料与状态",
+        "铜导线"
+       ],
+       [
+        "外电场方向",
+        "向右"
+       ]
+      ],
+      "title": "对照铜中的电子漂移",
+      "exercise": "原题 71 页 · 第 6 题　教学图解",
+      "sourceButton": "page:3:71",
+      "bar": "选择性必修 2 · 第 71 页",
+      "barButton": "page:3:71",
+      "stepSource": "B4-P71",
+      "sqlSource": "B4-P71",
+      "original": "B4-P71",
+      "basis": "参看 110 页",
+      "basisButton": "page:3:110",
+      "pdf": 77,
+      "imageSha256": "6b34bb35274cff8f3d92b44036abc3ac52c3d546f60d0b1302862937bdd3f967"
+     },
+     {
+      "no": 8,
+      "parameters": [
+       [
+        "比较材料与状态",
+        "铜导线"
+       ],
+       [
+        "外电场方向",
+        "向左"
+       ]
+      ],
+      "title": "对照铜中的电子漂移",
+      "exercise": "原题 71 页 · 第 6 题　教学图解",
+      "sourceButton": "page:3:71",
+      "bar": "选择性必修 2 · 第 71 页",
+      "barButton": "page:3:71",
+      "stepSource": "B4-P71",
+      "sqlSource": "B4-P71",
+      "original": "B4-P71",
+      "basis": "参看 110 页",
+      "basisButton": "page:3:110",
+      "pdf": 77,
+      "imageSha256": "6b34bb35274cff8f3d92b44036abc3ac52c3d546f60d0b1302862937bdd3f967"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:3:110",
+     "bar": "page:3:110"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x4-walk432，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk433",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B4-P120",
+    "stepFile": "43ed09be83d0de14da.steps.json",
+    "fileSha256": "b0c49e01b5105bdd95efa25f8c0b201d5d2f3249a7d5d64d5d173aea10818ee0",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "原表的三行",
+        "液晶"
+       ],
+       [
+        "讲评顺序",
+        "微观特征"
+       ]
+      ],
+      "title": "液晶的微观特征",
+      "exercise": "原题 120 页 · 第 3 题　教学图解",
+      "sourceButton": "page:3:120",
+      "bar": "选择性必修 2 · 第 120 页",
+      "barButton": "page:3:120",
+      "stepSource": "B4-P120",
+      "sqlSource": "B4-P120",
+      "original": "B4-P120",
+      "basis": "参看 114 页",
+      "basisButton": "page:3:114",
+      "pdf": 126,
+      "imageSha256": "24da071c3ebb986a073eb75417093cbbb5694830fe36fbb154ef507a3067d958"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "原表的三行",
+        "液晶"
+       ],
+       [
+        "讲评顺序",
+        "联系用途"
+       ]
+      ],
+      "title": "液晶的应用实例",
+      "exercise": "原题 120 页 · 第 3 题　教学图解",
+      "sourceButton": "page:3:120",
+      "bar": "选择性必修 2 · 第 120 页",
+      "barButton": "page:3:120",
+      "stepSource": "B4-P120",
+      "sqlSource": "B4-P120",
+      "original": "B4-P120",
+      "basis": "参看 114 页",
+      "basisButton": "page:3:114",
+      "pdf": 126,
+      "imageSha256": "24da071c3ebb986a073eb75417093cbbb5694830fe36fbb154ef507a3067d958"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "原表的三行",
+        "纳米材料"
+       ],
+       [
+        "讲评顺序",
+        "微观特征"
+       ]
+      ],
+      "title": "纳米材料的微观特征",
+      "exercise": "原题 120 页 · 第 3 题　教学图解",
+      "sourceButton": "page:3:120",
+      "bar": "选择性必修 2 · 第 120 页",
+      "barButton": "page:3:120",
+      "stepSource": "B4-P120",
+      "sqlSource": "B4-P120",
+      "original": "B4-P120",
+      "basis": "参看 115 页",
+      "basisButton": "page:3:115",
+      "pdf": 126,
+      "imageSha256": "24da071c3ebb986a073eb75417093cbbb5694830fe36fbb154ef507a3067d958"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "原表的三行",
+        "纳米材料"
+       ],
+       [
+        "讲评顺序",
+        "联系用途"
+       ]
+      ],
+      "title": "纳米材料的应用实例",
+      "exercise": "原题 120 页 · 第 3 题　教学图解",
+      "sourceButton": "page:3:120",
+      "bar": "选择性必修 2 · 第 120 页",
+      "barButton": "page:3:120",
+      "stepSource": "B4-P120",
+      "sqlSource": "B4-P120",
+      "original": "B4-P120",
+      "basis": "参看 116 页",
+      "basisButton": "page:3:116",
+      "pdf": 126,
+      "imageSha256": "24da071c3ebb986a073eb75417093cbbb5694830fe36fbb154ef507a3067d958"
+     },
+     {
+      "no": 5,
+      "parameters": [
+       [
+        "原表的三行",
+        "超分子"
+       ],
+       [
+        "讲评顺序",
+        "微观特征"
+       ]
+      ],
+      "title": "超分子的微观特征",
+      "exercise": "原题 120 页 · 第 3 题　教学图解",
+      "sourceButton": "page:3:120",
+      "bar": "选择性必修 2 · 第 120 页",
+      "barButton": "page:3:120",
+      "stepSource": "B4-P120",
+      "sqlSource": "B4-P120",
+      "original": "B4-P120",
+      "basis": "参看 118 页",
+      "basisButton": "page:3:118",
+      "pdf": 126,
+      "imageSha256": "24da071c3ebb986a073eb75417093cbbb5694830fe36fbb154ef507a3067d958"
+     },
+     {
+      "no": 6,
+      "parameters": [
+       [
+        "原表的三行",
+        "超分子"
+       ],
+       [
+        "讲评顺序",
+        "联系用途"
+       ]
+      ],
+      "title": "超分子的应用实例",
+      "exercise": "原题 120 页 · 第 3 题　教学图解",
+      "sourceButton": "page:3:120",
+      "bar": "选择性必修 2 · 第 120 页",
+      "barButton": "page:3:120",
+      "stepSource": "B4-P120",
+      "sqlSource": "B4-P120",
+      "original": "B4-P120",
+      "basis": "参看 118 页",
+      "basisButton": "page:3:118",
+      "pdf": 126,
+      "imageSha256": "24da071c3ebb986a073eb75417093cbbb5694830fe36fbb154ef507a3067d958"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:3:120",
+     "bar": "page:3:120"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x4-walk433，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk511",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B5-P12",
+    "stepFile": "73c5b11ec823afc5d5.steps.json",
+    "fileSha256": "215be33237a4a268c4c90d406aa676bc4c1db6942ff42cd91af6662f865660de",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "比较结构",
+        "水杨酸"
+       ]
+      ],
+      "title": "五种酸的官能团 · 水杨酸",
+      "exercise": "原题 12 页 · 第 5 题　教学图解",
+      "sourceButton": "page:4:12",
+      "bar": "选择性必修 3 · 第 12 页",
+      "barButton": "page:4:12",
+      "stepSource": "B5-P12",
+      "sqlSource": "B5-P12",
+      "original": "B5-P12",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 19,
+      "imageSha256": "4ec2e74ac7e56889c2e0488c75b66404bf4f185264ef4006b38cd31291415290"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "比较结构",
+        "阿司匹林"
+       ]
+      ],
+      "title": "五种酸的官能团 · 阿司匹林",
+      "exercise": "原题 12 页 · 第 5 题　教学图解",
+      "sourceButton": "page:4:12",
+      "bar": "选择性必修 3 · 第 12 页",
+      "barButton": "page:4:12",
+      "stepSource": "B5-P12",
+      "sqlSource": "B5-P12",
+      "original": "B5-P12",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 19,
+      "imageSha256": "4ec2e74ac7e56889c2e0488c75b66404bf4f185264ef4006b38cd31291415290"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "比较结构",
+        "酒石酸"
+       ]
+      ],
+      "title": "五种酸的官能团 · 酒石酸",
+      "exercise": "原题 12 页 · 第 5 题　教学图解",
+      "sourceButton": "page:4:12",
+      "bar": "选择性必修 3 · 第 12 页",
+      "barButton": "page:4:12",
+      "stepSource": "B5-P12",
+      "sqlSource": "B5-P12",
+      "original": "B5-P12",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 19,
+      "imageSha256": "4ec2e74ac7e56889c2e0488c75b66404bf4f185264ef4006b38cd31291415290"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "比较结构",
+        "苹果酸"
+       ]
+      ],
+      "title": "五种酸的官能团 · 苹果酸",
+      "exercise": "原题 12 页 · 第 5 题　教学图解",
+      "sourceButton": "page:4:12",
+      "bar": "选择性必修 3 · 第 12 页",
+      "barButton": "page:4:12",
+      "stepSource": "B5-P12",
+      "sqlSource": "B5-P12",
+      "original": "B5-P12",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 19,
+      "imageSha256": "4ec2e74ac7e56889c2e0488c75b66404bf4f185264ef4006b38cd31291415290"
+     },
+     {
+      "no": 5,
+      "parameters": [
+       [
+        "比较结构",
+        "五倍子酸"
+       ]
+      ],
+      "title": "五种酸的官能团 · 五倍子酸",
+      "exercise": "原题 12 页 · 第 5 题　教学图解",
+      "sourceButton": "page:4:12",
+      "bar": "选择性必修 3 · 第 12 页",
+      "barButton": "page:4:12",
+      "stepSource": "B5-P12",
+      "sqlSource": "B5-P12",
+      "original": "B5-P12",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 19,
+      "imageSha256": "4ec2e74ac7e56889c2e0488c75b66404bf4f185264ef4006b38cd31291415290"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:4:12",
+     "bar": "page:4:12"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x5-walk511，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk512",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B5-P23",
+    "stepFile": "6c306e6b7f4cca9acd.steps.json",
+    "fileSha256": "21bd3dbec2114a3b321e0d1c9428854ccdbaa035cbab67a67539cebfb717c442",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "原题结构编号",
+        "① 与 ④"
+       ]
+      ],
+      "title": "八个结构怎样配对 · ① 与 ④",
+      "exercise": "原题 23 页 · 第 3 题　教学图解",
+      "sourceButton": "page:4:23",
+      "bar": "选择性必修 3 · 第 23 页",
+      "barButton": "page:4:23",
+      "stepSource": "B5-P23",
+      "sqlSource": "B5-P23",
+      "original": "B5-P23",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 30,
+      "imageSha256": "e304b813ac490acc2f628c2c219a2fc8c13841ced20c33b9fb4cfa34bcfb9e56"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "原题结构编号",
+        "② 与 ⑥"
+       ]
+      ],
+      "title": "八个结构怎样配对 · ② 与 ⑥",
+      "exercise": "原题 23 页 · 第 3 题　教学图解",
+      "sourceButton": "page:4:23",
+      "bar": "选择性必修 3 · 第 23 页",
+      "barButton": "page:4:23",
+      "stepSource": "B5-P23",
+      "sqlSource": "B5-P23",
+      "original": "B5-P23",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 30,
+      "imageSha256": "e304b813ac490acc2f628c2c219a2fc8c13841ced20c33b9fb4cfa34bcfb9e56"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "原题结构编号",
+        "③ 与 ⑦"
+       ]
+      ],
+      "title": "八个结构怎样配对 · ③ 与 ⑦",
+      "exercise": "原题 23 页 · 第 3 题　教学图解",
+      "sourceButton": "page:4:23",
+      "bar": "选择性必修 3 · 第 23 页",
+      "barButton": "page:4:23",
+      "stepSource": "B5-P23",
+      "sqlSource": "B5-P23",
+      "original": "B5-P23",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 30,
+      "imageSha256": "e304b813ac490acc2f628c2c219a2fc8c13841ced20c33b9fb4cfa34bcfb9e56"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "原题结构编号",
+        "⑤ 与 ⑧"
+       ]
+      ],
+      "title": "八个结构怎样配对 · ⑤ 与 ⑧",
+      "exercise": "原题 23 页 · 第 3 题　教学图解",
+      "sourceButton": "page:4:23",
+      "bar": "选择性必修 3 · 第 23 页",
+      "barButton": "page:4:23",
+      "stepSource": "B5-P23",
+      "sqlSource": "B5-P23",
+      "original": "B5-P23",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 30,
+      "imageSha256": "e304b813ac490acc2f628c2c219a2fc8c13841ced20c33b9fb4cfa34bcfb9e56"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:4:23",
+     "bar": "page:4:23"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x5-walk512，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk513",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B5-P38",
+    "stepFile": "48ca856171286842d7.steps.json",
+    "fileSha256": "90df9c88bc260a34ec8dbae0fbec618de92ebe5dd01a7429e25d3a18e51508b2",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "核对氢数"
+       ]
+      ],
+      "title": "从三个片段接回双键 · 核对氢数",
+      "exercise": "原题 38 页 · 第 8 题　教学图解",
+      "sourceButton": "page:4:38",
+      "bar": "选择性必修 3 · 第 38 页",
+      "barButton": "page:4:38",
+      "stepSource": "B5-P38",
+      "sqlSource": "B5-P38",
+      "original": "B5-P38",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 45,
+      "imageSha256": "a86be57cc9423d765b1b1e15eb6bbf3199864b4560ecb37d5a5bad07240cbda4"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "分配碳"
+       ]
+      ],
+      "title": "从三个片段接回双键 · 分配碳",
+      "exercise": "原题 38 页 · 第 8 题　教学图解",
+      "sourceButton": "page:4:38",
+      "bar": "选择性必修 3 · 第 38 页",
+      "barButton": "page:4:38",
+      "stepSource": "B5-P38",
+      "sqlSource": "B5-P38",
+      "original": "B5-P38",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 45,
+      "imageSha256": "a86be57cc9423d765b1b1e15eb6bbf3199864b4560ecb37d5a5bad07240cbda4"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "找回氢"
+       ]
+      ],
+      "title": "从三个片段接回双键 · 找回氢",
+      "exercise": "原题 38 页 · 第 8 题　教学图解",
+      "sourceButton": "page:4:38",
+      "bar": "选择性必修 3 · 第 38 页",
+      "barButton": "page:4:38",
+      "stepSource": "B5-P38",
+      "sqlSource": "B5-P38",
+      "original": "B5-P38",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 45,
+      "imageSha256": "a86be57cc9423d765b1b1e15eb6bbf3199864b4560ecb37d5a5bad07240cbda4"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "重新连接"
+       ]
+      ],
+      "title": "从三个片段接回双键 · 重新连接",
+      "exercise": "原题 38 页 · 第 8 题　教学图解",
+      "sourceButton": "page:4:38",
+      "bar": "选择性必修 3 · 第 38 页",
+      "barButton": "page:4:38",
+      "stepSource": "B5-P38",
+      "sqlSource": "B5-P38",
+      "original": "B5-P38",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 45,
+      "imageSha256": "a86be57cc9423d765b1b1e15eb6bbf3199864b4560ecb37d5a5bad07240cbda4"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:4:38",
+     "bar": "page:4:38"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x5-walk513，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk521",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B5-P57",
+    "stepFile": "2188340634af6e527c.steps.json",
+    "fileSha256": "33c5c13262b08486c148be2a6f270270eb02f83f61d66e0a2985e6bc3aaa4daf",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "从乙烯出发"
+       ]
+      ],
+      "title": "乙烯的两条氧化路径 · 从乙烯出发",
+      "exercise": "原题 57 页 · 第 2 题　教学图解",
+      "sourceButton": "page:4:57",
+      "bar": "选择性必修 3 · 第 57 页",
+      "barButton": "page:4:57",
+      "stepSource": "B5-P57",
+      "sqlSource": "B5-P57",
+      "original": "B5-P57",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 64,
+      "imageSha256": "679da43b6e3b499fb5708330d02f40ade4ee9b5e5e456239f27761bf18722d4b"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "① 断裂"
+       ]
+      ],
+      "title": "乙烯的两条氧化路径 · ① 断裂",
+      "exercise": "原题 57 页 · 第 2 题　教学图解",
+      "sourceButton": "page:4:57",
+      "bar": "选择性必修 3 · 第 57 页",
+      "barButton": "page:4:57",
+      "stepSource": "B5-P57",
+      "sqlSource": "B5-P57",
+      "original": "B5-P57",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 64,
+      "imageSha256": "679da43b6e3b499fb5708330d02f40ade4ee9b5e5e456239f27761bf18722d4b"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "② 成环"
+       ]
+      ],
+      "title": "乙烯的两条氧化路径 · ② 成环",
+      "exercise": "原题 57 页 · 第 2 题　教学图解",
+      "sourceButton": "page:4:57",
+      "bar": "选择性必修 3 · 第 57 页",
+      "barButton": "page:4:57",
+      "stepSource": "B5-P57",
+      "sqlSource": "B5-P57",
+      "original": "B5-P57",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 64,
+      "imageSha256": "679da43b6e3b499fb5708330d02f40ade4ee9b5e5e456239f27761bf18722d4b"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "比较升幅"
+       ]
+      ],
+      "title": "乙烯的两条氧化路径 · 比较升幅",
+      "exercise": "原题 57 页 · 第 2 题　教学图解",
+      "sourceButton": "page:4:57",
+      "bar": "选择性必修 3 · 第 57 页",
+      "barButton": "page:4:57",
+      "stepSource": "B5-P57",
+      "sqlSource": "B5-P57",
+      "original": "B5-P57",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 64,
+      "imageSha256": "679da43b6e3b499fb5708330d02f40ade4ee9b5e5e456239f27761bf18722d4b"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:4:57",
+     "bar": "page:4:57"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x5-walk521，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk522",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B5-P71",
+    "stepFile": "9fff9bb01a4a1cac84.steps.json",
+    "fileSha256": "1d27903dde50736e16db8674d442570d2d5c2aa3b6cf380ded898d36e6ec556d",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "识别酚"
+       ]
+      ],
+      "title": "双酚 A 的溴代位置 · 识别酚",
+      "exercise": "原题 71 页 · 第 6 题　教学图解",
+      "sourceButton": "page:4:71",
+      "bar": "选择性必修 3 · 第 71 页",
+      "barButton": "page:4:71",
+      "stepSource": "B5-P71",
+      "sqlSource": "B5-P71",
+      "original": "B5-P71",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 78,
+      "imageSha256": "e7817e2b199401829aafb780621d081530ce10793cd51fb7b279f32b75ccf6e8"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "排除对位"
+       ]
+      ],
+      "title": "双酚 A 的溴代位置 · 排除对位",
+      "exercise": "原题 71 页 · 第 6 题　教学图解",
+      "sourceButton": "page:4:71",
+      "bar": "选择性必修 3 · 第 71 页",
+      "barButton": "page:4:71",
+      "stepSource": "B5-P71",
+      "sqlSource": "B5-P71",
+      "original": "B5-P71",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 78,
+      "imageSha256": "e7817e2b199401829aafb780621d081530ce10793cd51fb7b279f32b75ccf6e8"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "数出邻位"
+       ]
+      ],
+      "title": "双酚 A 的溴代位置 · 数出邻位",
+      "exercise": "原题 71 页 · 第 6 题　教学图解",
+      "sourceButton": "page:4:71",
+      "bar": "选择性必修 3 · 第 71 页",
+      "barButton": "page:4:71",
+      "stepSource": "B5-P71",
+      "sqlSource": "B5-P71",
+      "original": "B5-P71",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 78,
+      "imageSha256": "e7817e2b199401829aafb780621d081530ce10793cd51fb7b279f32b75ccf6e8"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "换成溴"
+       ]
+      ],
+      "title": "双酚 A 的溴代位置 · 换成溴",
+      "exercise": "原题 71 页 · 第 6 题　教学图解",
+      "sourceButton": "page:4:71",
+      "bar": "选择性必修 3 · 第 71 页",
+      "barButton": "page:4:71",
+      "stepSource": "B5-P71",
+      "sqlSource": "B5-P71",
+      "original": "B5-P71",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 78,
+      "imageSha256": "e7817e2b199401829aafb780621d081530ce10793cd51fb7b279f32b75ccf6e8"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:4:71",
+     "bar": "page:4:71"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x5-walk522，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk523",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B5-P86",
+    "stepFile": "986fd14f1efc2198dd.steps.json",
+    "fileSha256": "bccd7ddfc48cb3f9af72ce5f91eb0becab52090cbf37da612de67271c3e267d9",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "按块数氢"
+       ]
+      ],
+      "title": "茉莉醛能析出多少银 · 按块数氢",
+      "exercise": "原题 86 页 · 第 7 题　教学图解",
+      "sourceButton": "page:4:86",
+      "bar": "选择性必修 3 · 第 86 页",
+      "barButton": "page:4:86",
+      "stepSource": "B5-P86",
+      "sqlSource": "B5-P86",
+      "original": "B5-P86",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 93,
+      "imageSha256": "d33d461900d704801b6f4db0127703f04d3e7f1f220a37cfe5ed8bca729030d8"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "质量换算"
+       ]
+      ],
+      "title": "茉莉醛能析出多少银 · 质量换算",
+      "exercise": "原题 86 页 · 第 7 题　教学图解",
+      "sourceButton": "page:4:86",
+      "bar": "选择性必修 3 · 第 86 页",
+      "barButton": "page:4:86",
+      "stepSource": "B5-P86",
+      "sqlSource": "B5-P86",
+      "original": "B5-P86",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 93,
+      "imageSha256": "d33d461900d704801b6f4db0127703f04d3e7f1f220a37cfe5ed8bca729030d8"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "析银计量"
+       ]
+      ],
+      "title": "茉莉醛能析出多少银 · 析银计量",
+      "exercise": "原题 86 页 · 第 7 题　教学图解",
+      "sourceButton": "page:4:86",
+      "bar": "选择性必修 3 · 第 86 页",
+      "barButton": "page:4:86",
+      "stepSource": "B5-P86",
+      "sqlSource": "B5-P86",
+      "original": "B5-P86",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 93,
+      "imageSha256": "d33d461900d704801b6f4db0127703f04d3e7f1f220a37cfe5ed8bca729030d8"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "比较加氢"
+       ]
+      ],
+      "title": "茉莉醛能析出多少银 · 比较加氢",
+      "exercise": "原题 86 页 · 第 7 题　教学图解",
+      "sourceButton": "page:4:86",
+      "bar": "选择性必修 3 · 第 86 页",
+      "barButton": "page:4:86",
+      "stepSource": "B5-P86",
+      "sqlSource": "B5-P86",
+      "original": "B5-P86",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 93,
+      "imageSha256": "d33d461900d704801b6f4db0127703f04d3e7f1f220a37cfe5ed8bca729030d8"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:4:86",
+     "bar": "page:4:86"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x5-walk523，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk524",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B5-P102",
+    "stepFile": "3a1a6d91b6461380c5.steps.json",
+    "fileSha256": "c19736f56ea7e5a42eb970c9962b73100f8d11b91603ac4187ba97142dadaa3e",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "读取侧链"
+       ]
+      ],
+      "title": "五肽水解看侧链 · 读取侧链",
+      "exercise": "原题 102 页 · 第 4 题　教学图解",
+      "sourceButton": "page:4:102",
+      "bar": "选择性必修 3 · 第 102 页",
+      "barButton": "page:4:102",
+      "stepSource": "B5-P102",
+      "sqlSource": "B5-P102",
+      "original": "B5-P102",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 109,
+      "imageSha256": "4fb16627ba84e294360c286e4022c2b0456793f0d4112ec22dae741e70b3710e"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "标出肽键"
+       ]
+      ],
+      "title": "五肽水解看侧链 · 标出肽键",
+      "exercise": "原题 102 页 · 第 4 题　教学图解",
+      "sourceButton": "page:4:102",
+      "bar": "选择性必修 3 · 第 102 页",
+      "barButton": "page:4:102",
+      "stepSource": "B5-P102",
+      "sqlSource": "B5-P102",
+      "original": "B5-P102",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 109,
+      "imageSha256": "4fb16627ba84e294360c286e4022c2b0456793f0d4112ec22dae741e70b3710e"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "复原端基"
+       ]
+      ],
+      "title": "五肽水解看侧链 · 复原端基",
+      "exercise": "原题 102 页 · 第 4 题　教学图解",
+      "sourceButton": "page:4:102",
+      "bar": "选择性必修 3 · 第 102 页",
+      "barButton": "page:4:102",
+      "stepSource": "B5-P102",
+      "sqlSource": "B5-P102",
+      "original": "B5-P102",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 109,
+      "imageSha256": "4fb16627ba84e294360c286e4022c2b0456793f0d4112ec22dae741e70b3710e"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "比较位置"
+       ]
+      ],
+      "title": "五肽水解看侧链 · 比较位置",
+      "exercise": "原题 102 页 · 第 4 题　教学图解",
+      "sourceButton": "page:4:102",
+      "bar": "选择性必修 3 · 第 102 页",
+      "barButton": "page:4:102",
+      "stepSource": "B5-P102",
+      "sqlSource": "B5-P102",
+      "original": "B5-P102",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 109,
+      "imageSha256": "4fb16627ba84e294360c286e4022c2b0456793f0d4112ec22dae741e70b3710e"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:4:102",
+     "bar": "page:4:102"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x5-walk524，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk531",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B5-P124",
+    "stepFile": "576face301a46403f9.steps.json",
+    "fileSha256": "5b0397d5f553bdd335281899d7b0ba8b7460ff87f52a821e988f5007125f0b45",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "讲评步骤",
+        "合并两步"
+       ]
+      ],
+      "title": "两条路线制环氧乙烷 · 合并两步",
+      "exercise": "原题 124 页 · 第 6 题　教学图解",
+      "sourceButton": "page:4:124",
+      "bar": "选择性必修 3 · 第 124 页",
+      "barButton": "page:4:124",
+      "stepSource": "B5-P124",
+      "sqlSource": "B5-P124",
+      "original": "B5-P124",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 131,
+      "imageSha256": "64bb1ac514b590928aaa113210d10c452dccbcd09e58f238a552d8cb9bd855c9"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "讲评步骤",
+        "经典法"
+       ]
+      ],
+      "title": "两条路线制环氧乙烷 · 经典法",
+      "exercise": "原题 124 页 · 第 6 题　教学图解",
+      "sourceButton": "page:4:124",
+      "bar": "选择性必修 3 · 第 124 页",
+      "barButton": "page:4:124",
+      "stepSource": "B5-P124",
+      "sqlSource": "B5-P124",
+      "original": "B5-P124",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 131,
+      "imageSha256": "64bb1ac514b590928aaa113210d10c452dccbcd09e58f238a552d8cb9bd855c9"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "讲评步骤",
+        "直接氧化"
+       ]
+      ],
+      "title": "两条路线制环氧乙烷 · 直接氧化",
+      "exercise": "原题 124 页 · 第 6 题　教学图解",
+      "sourceButton": "page:4:124",
+      "bar": "选择性必修 3 · 第 124 页",
+      "barButton": "page:4:124",
+      "stepSource": "B5-P124",
+      "sqlSource": "B5-P124",
+      "original": "B5-P124",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 131,
+      "imageSha256": "64bb1ac514b590928aaa113210d10c452dccbcd09e58f238a552d8cb9bd855c9"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "讲评步骤",
+        "同尺比较"
+       ]
+      ],
+      "title": "两条路线制环氧乙烷 · 同尺比较",
+      "exercise": "原题 124 页 · 第 6 题　教学图解",
+      "sourceButton": "page:4:124",
+      "bar": "选择性必修 3 · 第 124 页",
+      "barButton": "page:4:124",
+      "stepSource": "B5-P124",
+      "sqlSource": "B5-P124",
+      "original": "B5-P124",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 131,
+      "imageSha256": "64bb1ac514b590928aaa113210d10c452dccbcd09e58f238a552d8cb9bd855c9"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:4:124",
+     "bar": "page:4:124"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x5-walk531，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk532",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B5-P137",
+    "stepFile": "9ba23df06b8ea74c03.steps.json",
+    "fileSha256": "34dd073dede132d2195d747f2510c77571edc7bae0a420311b7dcfd81bba5f01",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "对照原题结构",
+        "A 丙烷"
+       ]
+      ],
+      "title": "等效氢与信号组数 · A 丙烷",
+      "exercise": "原题 137 页 · 第 2 题　教学图解",
+      "sourceButton": "page:4:137",
+      "bar": "选择性必修 3 · 第 137 页",
+      "barButton": "page:4:137",
+      "stepSource": "B5-P137",
+      "sqlSource": "B5-P137",
+      "original": "B5-P137",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 144,
+      "imageSha256": "860f1381e7fa472035af6e51e952d41c0a02e9be585c6f9e45ac8d66c28460b4"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "对照原题结构",
+        "B 丁酮"
+       ]
+      ],
+      "title": "等效氢与信号组数 · B 丁酮",
+      "exercise": "原题 137 页 · 第 2 题　教学图解",
+      "sourceButton": "page:4:137",
+      "bar": "选择性必修 3 · 第 137 页",
+      "barButton": "page:4:137",
+      "stepSource": "B5-P137",
+      "sqlSource": "B5-P137",
+      "original": "B5-P137",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 144,
+      "imageSha256": "860f1381e7fa472035af6e51e952d41c0a02e9be585c6f9e45ac8d66c28460b4"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "对照原题结构",
+        "C 甲醚"
+       ]
+      ],
+      "title": "等效氢与信号组数 · C 甲醚",
+      "exercise": "原题 137 页 · 第 2 题　教学图解",
+      "sourceButton": "page:4:137",
+      "bar": "选择性必修 3 · 第 137 页",
+      "barButton": "page:4:137",
+      "stepSource": "B5-P137",
+      "sqlSource": "B5-P137",
+      "original": "B5-P137",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 144,
+      "imageSha256": "860f1381e7fa472035af6e51e952d41c0a02e9be585c6f9e45ac8d66c28460b4"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "对照原题结构",
+        "D 乙酸甲酯"
+       ]
+      ],
+      "title": "等效氢与信号组数 · D 乙酸甲酯",
+      "exercise": "原题 137 页 · 第 2 题　教学图解",
+      "sourceButton": "page:4:137",
+      "bar": "选择性必修 3 · 第 137 页",
+      "barButton": "page:4:137",
+      "stepSource": "B5-P137",
+      "sqlSource": "B5-P137",
+      "original": "B5-P137",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 144,
+      "imageSha256": "860f1381e7fa472035af6e51e952d41c0a02e9be585c6f9e45ac8d66c28460b4"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:4:137",
+     "bar": "page:4:137"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x5-walk532，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk533",
+   "severity": "P0",
+   "expected": "每步按印刷原题定位。图内和标题栏入口、步骤出处、SQL 与问题一致，复位可返回原题首步。",
+   "actual": {
+    "primary": "B5-P148",
+    "stepFile": "638199177fe0923071.steps.json",
+    "fileSha256": "cbbcd9ef2f61ab02e47a0f1cc3b2d074be506e4868e5a187e2cdb26f9450a34f",
+    "states": [
+     {
+      "no": 1,
+      "parameters": [
+       [
+        "比较题给反应",
+        "丙烯酸"
+       ]
+      ],
+      "title": "聚合时留下了什么 · 丙烯酸",
+      "exercise": "原题 148 页 · 第 2 题（1）　教学图解",
+      "sourceButton": "page:4:148",
+      "bar": "选择性必修 3 · 第 148 页",
+      "barButton": "page:4:148",
+      "stepSource": "B5-P148",
+      "sqlSource": "B5-P148",
+      "original": "B5-P148",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 155,
+      "imageSha256": "b1c2e61b25ca2e5e58f1af6ff7f7d70afae583c331bad4c1ea12aafdab1c2fab"
+     },
+     {
+      "no": 2,
+      "parameters": [
+       [
+        "比较题给反应",
+        "二酸二胺"
+       ]
+      ],
+      "title": "聚合时留下了什么 · 二酸二胺",
+      "exercise": "原题 148 页 · 第 2 题（2）　教学图解",
+      "sourceButton": "page:4:148",
+      "bar": "选择性必修 3 · 第 148 页",
+      "barButton": "page:4:148",
+      "stepSource": "B5-P148",
+      "sqlSource": "B5-P148",
+      "original": "B5-P148",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 155,
+      "imageSha256": "b1c2e61b25ca2e5e58f1af6ff7f7d70afae583c331bad4c1ea12aafdab1c2fab"
+     },
+     {
+      "no": 3,
+      "parameters": [
+       [
+        "比较题给反应",
+        "乳酸"
+       ]
+      ],
+      "title": "聚合时留下了什么 · 乳酸",
+      "exercise": "原题 148 页 · 第 2 题（3）　教学图解",
+      "sourceButton": "page:4:148",
+      "bar": "选择性必修 3 · 第 148 页",
+      "barButton": "page:4:148",
+      "stepSource": "B5-P148",
+      "sqlSource": "B5-P148",
+      "original": "B5-P148",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 155,
+      "imageSha256": "b1c2e61b25ca2e5e58f1af6ff7f7d70afae583c331bad4c1ea12aafdab1c2fab"
+     },
+     {
+      "no": 4,
+      "parameters": [
+       [
+        "比较题给反应",
+        "三种单体"
+       ]
+      ],
+      "title": "聚合时留下了什么 · 三种单体",
+      "exercise": "原题 149 页 · 第 2 题（4）　教学图解",
+      "sourceButton": "page:4:149",
+      "bar": "选择性必修 3 · 第 149 页",
+      "barButton": "page:4:149",
+      "stepSource": "B5-P149",
+      "sqlSource": "B5-P149",
+      "original": "B5-P149",
+      "basis": "",
+      "basisButton": "",
+      "pdf": 156,
+      "imageSha256": "54fe61de13a6d24131b16754f4de4779a906486e09ce98c9d605050523eb7aab"
+     }
+    ],
+    "restore": true,
+    "reset": {
+     "label": "page:4:148",
+     "bar": "page:4:148"
+    },
+    "misaligned": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "打开 #explore/x5-walk533，按记录中参数逐步选择。比较原题按钮、标题栏、分步 JSON 和 SQL 的 states.source。另查教材页与参看页的区别。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "review-sources/count",
+   "severity": "P0",
+   "expected": "所有讲评主题和步骤已覆盖，无脚本或读取错误。",
+   "actual": {
+    "reviews": 46,
+    "summary": {
+     "steps": 219,
+     "other": 24
+    },
+    "errors": [],
+    "failed": [],
+    "external": []
+   },
+   "evidence": "review-sources.json",
+   "steps": "python -B acceptance/review_sources.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "panels.py": "863726e428f0f318834ebe2c6a8afadf18f1eb4a91d45fb5d9c15d46dc907841",
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "review_sources.py": "fedeed7a4c8349c5410d40c374399b9f429bc5a45f7e65cc935afdcfbbba64ba",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "讲评全量逐步选择，核对原题页、标题栏、步骤清单、SQL、问题与可选参看页。每项另测复位。开页专项另行计。",
+ "browser": "156.0.8078.79",
+ "requestedEngine": "Canvas",
+ "expectedEngine": "Canvas",
+ "preference": "auto",
+ "flags": [
+  "--no-sandbox",
+  "--disable-dev-shm-usage",
+  "--disable-background-networking",
+  "--disable-webgl"
+ ],
+ "viewport": [
+  1366,
+  768
+ ],
+ "dpr": 1,
+ "description": "Linux Chromium 触摸模拟。浏览器离线，按文件原样提供回环响应。冷启动为新建无痕进程，文件可能仍在系统缓存。无希沃硬件或物理触控。",
+ "network": {
+  "localFiles": {
+   "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+   "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+   "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+   "pages/1/114.js": "97a11d4ae4cdb7a3d6bc64067a2d899f58ee6a3c3d6e310f66614d90743c2ef0",
+   "pages/2/66.js": "49516bcf11c45b698a792c630fb74578119e24624aad21f22eaac7917a3beb81",
+   "pages/3/39.js": "dcd304e40863db6aab8a94d4f5d227b13e209707193d04b5e111ac961661002f"
+  },
+  "external": [],
+  "failed": [],
+  "pageErrors": []
+ },
+ "inventory": {
+  "reviews": 46,
+  "steps": 219,
+  "other": 24
+ },
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 47
+ },
+ "finished": "2026-12-27T12:00:45.607354+00:00"
+}

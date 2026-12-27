@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' file:; style-src 'unsafe-inline'; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>化学视界 · 本版独立验收</title>
+<style>
+:root{--ink:#152d3b;--jade:#00665e;--line:#d9e2e3;--muted:#4a6574;--bg:#f4f7f6;--sand:#fff2dc;--warn:#834913;--bad:#942737;--ctrl:44px;font-family:"Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;color:var(--ink);line-height:1.6}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+body{background:var(--bg)}
+a{color:var(--jade);text-underline-offset:.2em}
+button,input,select{font:inherit;min-height:var(--ctrl);color:var(--ink);background:white;border:1px solid #c8d6d8;border-radius:8px;padding:.45em .8em;min-width:0}
+button,select,summary{cursor:pointer}
+button:disabled{opacity:.42;cursor:default}
+:focus-visible{outline:3px solid #067fa0;outline-offset:2px}
+section,header .wrap,main{max-width:1640px;margin:auto;padding:0 clamp(1rem,2.7vw,2.75rem)}
+header{background:#103843;color:#fff}
+header .wrap,.title,.line,.pager,.nav,.tagbar,.counters{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+header .wrap{justify-content:space-between;padding-block:1.25rem}
+header p{color:#c7e7e4}
+h1{font-size:clamp(1.35rem,2vw,1.85rem);line-height:1.4;font-weight:650;letter-spacing:.025em}
+h2{font-size:1.12rem}
+h3{font-size:.85rem;color:var(--muted);font-weight:640;margin:1.1rem 0 .2rem}
+header a{color:white;font-size:.95rem;padding:.7rem .3rem}
+header .nav{gap:.9rem}
+#version{font-size:.8rem;color:#c1dedb}
+section{padding-block:1rem .8rem}
+.banner{display:flex;align-items:flex-start;background:var(--sand);border-left:4px solid #c18236;padding:.8rem 1rem;color:var(--warn);gap:.7rem;border-radius:0 8px 8px 0}
+.banner span{font-size:.94rem}
+.banner b{white-space:nowrap}
+.counters{padding:.9rem 0 .2rem;align-items:stretch;gap:.7rem}
+.counters button{flex:1;text-align:left;padding:.8rem 1rem;line-height:1.4;min-width:170px;border-color:var(--line)}
+.counters button:hover,.row:hover,.pager button:not(:disabled):hover{background:#f0f9f7}
+.counters button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--jade);background:#f2fcfa}
+.counters span{display:block;font-size:.85rem;font-weight:575;color:var(--muted)}
+.counters strong{font-size:1.36rem;display:block;margin:.22rem 0;font-weight:680}
+.counters small{display:block;color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(420px,1fr) minmax(360px,1fr);align-items:start;gap:1rem;padding-bottom:1.25rem}
+.panel{background:white;border:1px solid var(--line);border-radius:12px;min-width:0;overflow:hidden}
+.head{padding:1rem;border-bottom:1px solid var(--line)}
+.line,.pager,.tagbar{justify-content:space-between;gap:.5rem}
+.tagbar{justify-content:flex-start}
+.filters{display:grid;grid-template-columns:1.2fr 1fr .68fr;gap:.5rem;margin-top:.8rem}
+input[type=search]{grid-column:1/-1;width:100%}
+#count,.fine,.eyebrow{font-size:.87rem;color:var(--muted)}
+#results{height:clamp(20rem,52vh,50rem);overflow:auto}
+.row{border:0;border-bottom:1px solid #e9eeef;width:100%;border-radius:0;text-align:left;padding:.8rem 1rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem;align-items:center}
+.row[aria-current=true]{box-shadow:inset 4px 0 0 var(--jade);background:#eef8f6}
+.row:focus-visible{outline-offset:-3px}
+.row span{display:block}
+.row .key{font-weight:650;line-height:1.4;margin-bottom:.22rem;overflow-wrap:anywhere}
+.row .fine{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{border-radius:5px;color:var(--muted);font-size:.8rem;font-weight:620;padding:.13rem .5rem;background:#eaf0f2;display:inline-block}
+.tag.pass{color:#006653;background:#e1f5ee}
+.tag.fail{color:var(--bad);background:#ffe7eb}
+.tag.pending{color:var(--warn);background:var(--sand)}
+.pager{border-top:1px solid var(--line);padding:.65rem 1rem}
+#detail{padding:1.2rem;max-height:calc(52vh + 15.5rem);overflow:auto;scrollbar-gutter:stable}
+#detail h2{overflow-wrap:anywhere;margin-top:.48rem;font-size:1.35rem}
+#detail p{white-space:pre-line;overflow-wrap:anywhere;font-size:.95rem}
+pre,code{font-family:Consolas,"Microsoft YaHei","Noto Sans Mono CJK SC",monospace;font-size:.86rem;word-break:break-word;white-space:pre-wrap}
+pre{padding:.82rem .95rem;background:#f2f6f7;line-height:1.58;overflow:auto;max-height:32rem;margin:.4rem 0;border-radius:6px}
+pre.command{color:var(--jade);border-left:3px solid #5bb1a3}
+summary{padding:.7rem 0;min-height:var(--ctrl);font-weight:600}
+details{border-top:1px solid var(--line);margin-top:1rem}
+figure{margin:.9rem 0 0}
+img{max-width:100%;border:1px solid var(--line);border-radius:6px;display:block}
+figcaption{font-size:.85rem;color:var(--muted);margin:.2rem 0}
+.note{padding:.85rem;border:1px solid #e9d6b7;color:#754400;border-radius:6px;background:#fffbf4;margin-top:1rem;overflow-wrap:anywhere}
+footer{padding:.5rem 1rem 1.1rem;text-align:center;color:var(--muted);font-size:.85rem}
+#load{padding:1rem}
+.gases{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+.gases button{padding:.3rem .7rem;font-size:.94rem;font-weight:600;color:var(--jade);background:#f1f8f7;min-width:48px}
+.gases button:hover{background:#e4f3f1}
+.readings{background:#eef8f6;color:#11584d;border-radius:6px;padding:.8rem 1rem;white-space:pre-line;font-size:.92rem;margin-top:.7rem}
+@media(max-width:1140px){.counters strong{font-size:1.1rem}.counters button{padding:.8rem .7rem}}
+
+@media(max-width:940px){main{grid-template-columns:1fr}#results{height:20rem}#detail{max-height:none}header .wrap{gap:.35rem}.banner{flex-direction:column;gap:.2rem}.counters{display:grid;grid-template-columns:1fr 1fr}.counters button{min-width:0}.filters{grid-template-columns:1fr 1fr}.filters #type{grid-column:1/-1}.title svg{display:none}}
+@media print{body{background:white}header .wrap,header p,#version{color:#152d3b}header .nav,.counters,main>div,.filters,footer,#load{display:none}main{display:block}#detail,pre{max-height:none;overflow:visible}.panel{border:none}figcaption,h3{break-after:avoid}img{break-inside:avoid}}
+</style>
+<header>
+ <div class="wrap">
+  <div class="title">
+   <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><g stroke="#79d6c6" stroke-width="2.5" fill="none" stroke-linejoin="round"><path d="M24 5 41 14V33L24 43 7 33V14Z M7 14 24 24 41 14 M24 24V43"/></g><g fill="white"><circle cx="24" cy="24" r="4"/><circle cx="7" cy="14" r="3"/><circle cx="41" cy="14" r="3"/><circle cx="24" cy="43" r="3"/></g></svg>
+   <div><h1>化学视界 · 本版独立验收</h1><p id="version">正在读取本地数据</p></div>
+  </div>
+  <nav class="nav"><a href="README.md">复验结论</a><a href="coverage.csv" download>逐项对照</a><a href="assets.csv" download>课件与来源</a><a href="measured.csv" download>点测复算</a><a href="depth.html">三维证据</a><a href="steps.csv" download>分步出处</a><a href="pages.html">页码裁切 P2</a><a href="../science48/index.html">科学检查</a><a href="SEEWOCHECK.md">教师操作单</a><a href="raw.zip" download>原始记录</a><a href="SHA256SUMS.txt">文件校验值</a></nav>
+ </div>
+</header>
+<div id="load">正在读取同目录的 records.js。若页面仍停留在此，请解压完整证据包，用本地浏览器打开 index.html。</div>
+<section id="overview" hidden>
+ <div class="banner"><b id="gate">待实机验证</b><span id="message"></span></div>
+ <div class="counters" id="tabs"></div>
+</section>
+<main id="content" style="display:none">
+ <div class="panel">
+  <div class="head">
+   <div class="line"><h2 id="tabtitle">核查记录</h2><span id="count" aria-live="polite"></span></div>
+   <div id="gases" class="gases"></div>
+   <div class="filters">
+    <input type="search" id="search" placeholder="搜索资源编号、关键词、教材页或结论" aria-label="搜索记录">
+    <select id="type" aria-label="检查组别"></select>
+    <select id="verdict" aria-label="结论"><option value="">全部结论</option><option>通过</option><option>失败</option><option>待实机验证</option></select>
+    <select id="priority" aria-label="严重级别"><option value="">各级别</option><option>P0</option><option>P1</option><option>P2</option></select>
+   </div>
+  </div>
+  <div id="results"></div>
+  <div class="pager"><button id="prev">上一页</button><span class="fine" id="page"></span><button id="next">下一页</button></div>
+ </div>
+ <article id="detail" class="panel" aria-label="所选记录"></article>
+</main>
+<footer>报告仅反映列出的版本、条件和核查范围。各检查组可覆盖同一资源，记录数不等于独立资源数。</footer>
+<script src="records.js"></script>
+<script>
+'use strict'
+if(window.recordsArchive){
+ const {summary:s,titles,records,metadata}=window.recordsArchive
+ const $=id=>document.getElementById(id)
+ const make=(tag,content='',className='')=>{const e=document.createElement(tag);if(content)e.textContent=content;if(className)e.className=className;return e}
+ const isRegression=r=>!!r.history
+ const rowsFor={
+  '项目核查':records.filter(r=>r.type==='项目'),
+  '检测器基准':records.filter(r=>r.type==='基准'||r.type==='附加反例'),
+  '修复复验':records.filter(isRegression),
+  '性能观察':records.filter(r=>r.type==='模拟性能'),
+  '现场演练':records.filter(r=>r.type==='现场')
+ }
+ const first='项目核查'
+ const counts=(list,key)=>list.filter(r=>r.conclusion===key).length
+ const summaries={
+  '项目核查':(s.inventory.assets||'尚无')+' 个课件与素材条目',
+  '检测器基准':'按给定条件重建',
+  '修复复验':'原缺陷复查，已含在对应组中',
+  '性能观察':'Linux 模拟，屏幕反馈待验',
+  '现场演练':'希沃触控设备与实际播放器'
+ }
+ const perPage=36
+ let current=first,filtered=[],page=0,chosen=null
+ function badges(r){
+  let e=make('span',r.conclusion,'tag '+(r.conclusion==='通过'?'pass':r.conclusion==='失败'?'fail':'pending'))
+  return e
+ }
+ function counter(name,rows){
+  const b=make('button')
+  const extra=name==='检测器基准'?rows.filter(r=>r.type==='附加反例'):[]
+  const counted=extra.length?rows.filter(r=>r.type!=='附加反例'):rows
+  if(extra.length)summaries[name]='另验条件、批注与表单 '+counts(extra,'通过')+' / '+extra.length
+  let total=counted.length,ok=counts(counted,'通过'),no=counts(rows,'失败')
+  const headline=!total?(name==='性能观察'?'待单独计时':'尚无记录'):name==='现场演练'?total+' 项待验':ok.toLocaleString()+' / '+total.toLocaleString()+' 通过'
+  b.append(make('span',name),make('strong',headline),make('small',(no?no+' 项失败 · ':'')+summaries[name]))
+  b.onclick=()=>select(name)
+  $('tabs').append(b)
+ }
+ function select(name){
+  current=name
+  $('gases').style.display=name===first?'':'none' 
+  const list=rowsFor[name],groups=[...new Set(list.map(r=>r.group))]
+  $('tabtitle').textContent=name
+  $('search').value=$('verdict').value=$('priority').value=''
+  $('type').replaceChildren(new Option('全部组别',''))
+  for(const k of groups)$('type').append(new Option(titles[k]||k,k))
+  for(const [i,b]of [...$('tabs').children].entries())b.setAttribute('aria-pressed',String(Object.keys(rowsFor)[i]===name))
+  filter()
+ }
+ function filter(){
+  const raw=$('search').value.normalize('NFKC').trim().toLowerCase()
+  filtered=rowsFor[current].filter(r=>(!$('type').value||r.group===$('type').value)&&(!$('priority').value||r.severity===$('priority').value)
+   &&(!$('verdict').value||r.conclusion===$('verdict').value)&&(!raw||((r.id+' '+titles[r.group]+' '+r.expected+' '+r.conclusion+' '+r.steps+' '+(r.resource||'')).toLowerCase().includes(raw)||JSON.stringify(r.actual).toLowerCase().includes(raw)||JSON.stringify(r.history||{}).toLowerCase().includes(raw))))
+  const rank={'失败':0,'待实机验证':1,'通过':2}
+  filtered.sort((a,b)=>rank[a.conclusion]-rank[b.conclusion]||(a.severity===b.severity?0:a.severity<b.severity?-1:1))
+  page=0;render()
+ }
+ function label(r){
+  return r.type==='现场'?r.title+' · '+r.id:r.group==='baseline'?r.id+' · '+r.expected.split('，预期')[0]:r.id
+ }
+ function render(){
+  const result=$('results'),start=page*perPage
+  $('count').textContent=filtered.length+' 条'
+  result.replaceChildren()
+  $('page').textContent=filtered.length?(page+1)+' / '+Math.ceil(filtered.length/perPage):'0 / 0'
+  $('prev').disabled=!page;$('next').disabled=start+perPage>=filtered.length
+  result.scrollTop=0
+  if(!filtered.length){
+   const no=make('p',rowsFor[current].length?'没有符合条件的记录。':'这批资料尚未纳入当前报告。','head')
+   result.append(no);$('detail').replaceChildren(make('p','请调整筛选条件，或查看其他组别。'));return
+  }
+  for(const r of filtered.slice(start,start+perPage)){
+    const button=make('button','','row'),body=make('div')
+    body.append(make('span',label(r),'key'),make('span',r.severity+' · '+titles[r.group]+' · '+(current==='修复复验'?r.history.title:r.expected),'fine'))
+    button.append(body,badges(r))
+    button.onclick=()=>{show(r,button);if(innerWidth<=940)$('detail').scrollIntoView({block:'start'})}
+    result.append(button)
+  }
+  show(filtered[start],result.firstElementChild)
+ }
+ function image(path,title){
+   const f=make('figure'),a=make('a'),img=make('img')
+   img.alt=title;img.src=path;a.href=path;a.target='_blank';a.rel='noopener';a.append(img)
+   f.append(a,make('figcaption',title+' · 点击查看原图'));return f
+ }
+ function expand(title,value){
+   const d=make('details')
+   d.append(make('summary',title),make('pre',typeof value==='string'?value:JSON.stringify(value,null,2)))
+   return d
+ }
+ function show(r,button){
+   const out=$('detail'),meta=metadata[r.group]
+   for(const b of $('results').children)b.setAttribute('aria-current',String(b===button))
+   const sub=make('div','','tagbar')
+   sub.append(badges(r),make('span',r.severity,'tag'),make('span',titles[r.group]+' · 第 '+r.seq+' 条','eyebrow'))
+   out.replaceChildren(sub,make('h2',label(r)))
+   if(r.actual?.measuredWorld){
+     const m=r.actual.measuredWorld
+     const range=values=>{
+       const mm=[Math.min(...values),Math.max(...values)].map(v=>v.toFixed(4))
+       return mm[0]===mm[1]?mm[0]:mm.join('–')
+     }
+     const notes=['导出 GLB 的世界坐标，气相参考','键角 '+range(m.angles_deg)+'°　参考 '+m.referenceAngle+'°']
+     for(const group of ['O-H','N-H','C-C','C-H','C-O'])if(m[group]){
+       const label=m.formula==='CO2'?'C=O':group.replace('-','–')
+       notes.push(label+' '+range(m[group].values)+' Å　参考 '+m[group].reference_A+' Å')
+     }
+     if(m.CH_over_CC)notes.push('C–H/C–C '+range(m.CH_over_CC)+'，六氢离面偏差 '+(100*m.maxHydrogenPlaneRatio).toFixed(4)+'%')
+     out.append(make('div',notes.join('\n'),'readings'))
+   }
+   if(r.type==='现场')out.append(make('p',r.minute+' · '+r.resource,'fine'))
+   if(r.history){
+     const old=r.history,block=make('div','','note')
+     block.append(make('b','历史缺陷 · '+old.title),make('p',old.defect))
+     if(old.image)block.append(image(old.image,'原始观测'))
+     block.append(expand('原始观测及版本信息',old));out.append(block)
+   }
+   out.append(make('h3','预期结果'),make('p',r.expected),make('h3','复现步骤'),make('p',r.steps))
+   if(meta.command&&r.steps!==meta.command)out.append(make('pre',meta.command,'command'))
+   if(r.image)out.append(image(r.image,r.history?'同一检查的复验画面':'本次屏幕记录'))
+   out.append(make('h3','实际记录'))
+   if(typeof r.actual==='string')out.append(make('p',r.actual))
+   else out.append(make('pre',JSON.stringify(r.actual,null,2)))
+   if(meta.scope)out.append(make('h3','核查范围'),make('p',meta.scope))
+   let proof=r.type==='现场'?r.evidence:(r.source.startsWith('../')?'同级科学检查目录中的 ':'原始记录包中的 ')+r.source+' · 第 '+r.seq+' 条'
+   if(r.imageSha256)proof+='\n归档图片 '+r.image+'\n原截图 '+r.evidence+'\nSHA-256 '+r.imageSha256+(r.image?'':'\n此截图仅在核验工作区留存。明细数值已附在记录内。')
+   out.append(make('h3','证据位置'),make('p',proof),expand('测试环境、输入指纹及命令',meta));out.scrollTop=0
+ }
+ $('version').textContent='版本 '+(s.version.version||'未取到')+'　构建 '+(s.version.build||'待记录')+'　场景 '+(s.version.sceneVersion||'待记录')
+ $('gate').textContent=s.interim?'中间版 · 待实机验证':'待实机验证'
+ $('message').textContent=s.status+(s.missing.length?' 尚缺 '+s.missing.map(k=>titles[k]||k).join('、')+'。':'')
+ for(const {label,file} of s.supplements||[]){
+   const a=make('a',label)
+   a.href=file
+   if(file.endsWith('.csv')||file.endsWith('.zip'))a.download=file
+   document.querySelector('.nav').prepend(a)
+ }
+ for(const [name,rows]of Object.entries(rowsFor))counter(name,rows)
+ if(metadata.models){
+   $('gases').append(make('span','气相基准','fine'))
+   for(const [id,label] of Object.entries({H2O:'H₂O',NH3:'NH₃',CH4:'CH₄',CO2:'CO₂',C6H6:'C₆H₆'})){
+     const b=make('button',label)
+     b.onclick=()=>{
+       $('type').value='models';$('search').value='lab/mol/'+id
+       $('priority').value=$('verdict').value=''
+       filter()
+       const i=filtered.findIndex(r=>r.id==='lab/mol/'+id)
+       if(i>=0){page=Math.floor(i/perPage);render();$('results').children[i%perPage].click()}
+     }
+     $('gases').append(b)
+   }
+ }
+ let delay
+ $('search').oninput=()=>{clearTimeout(delay);delay=setTimeout(filter,160)}
+ for(const key of ['priority','type','verdict'])$(key).onchange=filter
+ $('prev').onclick=()=>{page--;render()}
+ $('next').onclick=()=>{page++;render()}
+ $('load').hidden=true;$('overview').hidden=false;$('content').style.display=''
+ select(first)
+}
+</script>
+</html>

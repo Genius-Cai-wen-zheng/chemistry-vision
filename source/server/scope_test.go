@@ -156,15 +156,22 @@ func TestRecall(t *testing.T) {
 }
 
 func TestScopeTeacherTasks(t *testing.T) {
+	for _, name := range []string{"scope", "crossover"} {
+		t.Run(name, func(t *testing.T) { checkRequests(t, name) })
+	}
+}
+
+func checkRequests(t *testing.T, name string) {
+	t.Helper()
 	var rows []struct {
 		Question string `json:"question"`
 		Expected bool   `json:"expected"`
 	}
-	b, err := os.ReadFile("testdata/scope.json")
+	b, err := os.ReadFile("testdata/" + name + ".json")
 	if err != nil {
 		t.Fatal(err)
 	}
-	if err := json.Unmarshal(b, &rows); err != nil || len(rows) < 86 {
+	if err := json.Unmarshal(b, &rows); err != nil || len(rows) < map[string]int{"scope": 340, "crossover": 45}[name] {
 		t.Fatal("scope fixture", err)
 	}
 	lex, err := scopeFile("../dist")
@@ -189,6 +196,10 @@ func TestScopeRespectsSourceBeforeLexicon(t *testing.T) {
 		{"只看这张图，分析水的电解。", false},
 		{"仅限附件，回答高中化学分子极性问题。", false},
 		{"只看网上资料，讲解分子极性。", false},
+		{"只阅读附件，回答高中化学中的遗传信息如何传递。", false},
+		{"高中化学课讲结构数据库，仅限本次附件。", false},
+		{"只阅读这次的课件，解释碱基互补配对。", false},
+		{"不要只阅读这次的讲义，也用高中化学课本查遗传信息。", true},
 		{"讲解分子极性。请勿调用化学视界。", false},
 		{"不要查“化学视界”，解释分子极性。", false},
 		{"高中化学分子极性，no local textbooks", false},
@@ -226,6 +237,7 @@ func TestScopeSourceInstructions(t *testing.T) {
 		{"请不要查教材别看个人资料，解释分子极性。", true, true, false, false},
 		{"不要只查教材，也看网络资料，解释分子极性。", false, false, false, false},
 		{"只用教材，讲分子极性。", false, true, true, true},
+		{"高中化学仅查原书，不用个人资料，简述高锰酸钾在反应中的角色。", false, true, true, true},
 		{"请查教材比较水和氨的键角。", false, false, false, false},
 	}
 	for _, v := range cases {

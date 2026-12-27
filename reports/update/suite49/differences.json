@@ -1,0 +1,111 @@
+{
+ "start": "2026-12-27T11:21:12.973130+00:00",
+ "script": "78a2491f0a189140d875454873ee9a59d433981ccae81dca6309d99da2de2ee7",
+ "versions": [
+  {
+   "version": "1.0.0",
+   "build": "228b2e9e54286732",
+   "sceneVersion": "75ca6398b267311f"
+  },
+  {
+   "version": "1.0.0",
+   "build": "5771071e03461383",
+   "sceneVersion": "75ca6398b267311f"
+  }
+ ],
+ "app.js": {
+  "changes": [
+   {
+    "old": "228b2e9e54286732",
+    "new": "5771071e03461383",
+    "instances": 1
+   },
+   {
+    "old": "<input id=\"pgNum\" type=\"number\"",
+    "new": "<input id=\"pgNum\" type=\"number\" inputmode=\"numeric\"",
+    "instances": 1
+   }
+  ],
+  "otherwiseIdenticalBytes": true
+ },
+ "app.css": {
+  "changes": [
+   {
+    "old": ".rRail input{width:5.8em;text-align:center;flex:1}",
+    "new": ".rRail input{appearance:textfield;text-align:center;padding-inline:.35em;min-width:max(var(--tap),4em);flex:1 1 4.5em;font-variant-numeric:tabular-nums}.rRail input::-webkit-outer-spin-button,.rRail input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}",
+    "instances": 1
+   },
+   {
+    "old": ".rRail input{width:4em}",
+    "new": ".rRail input{width:4em;flex:none}",
+    "instances": 1
+   }
+  ],
+  "otherwiseIdenticalBytes": true
+ },
+ "data/scope.json": {
+  "old": 883,
+  "new": 886,
+  "added": [
+   "晶体的衍射",
+   "晶体衍射",
+   "高锰酸钾"
+  ],
+  "deleted": [],
+  "formulaCount": 310,
+  "orderedRetained": true
+ },
+ "src": {
+  "before": 112,
+  "after": 112,
+  "differences": {
+   "src/reader.css": {
+    "before": "94980033de9c84f4de3bb8eabd850df71bd4c6bdcc505743bb8da539a16edc88",
+    "after": "10750c22db82743c92fd78b8ec1a9a89d62ed40e3e716b9de7d60d94e527e838"
+   },
+   "src/reader.js": {
+    "before": "ff391a954cfa074b35895e252472bab4dc31c4ed134a8fb86f994d6ed7e2de10",
+    "after": "364920bfded9ca5e204c994aced1b527ed6e91352d543a2405352e95bd56b717"
+   }
+  }
+ },
+ "server": {
+  "before": 69,
+  "after": 74,
+  "differences": {
+   "server/library.go": {
+    "before": "b84ab5252e4c7fe4148637bf5329e729984276212af64fbd335b38e45d66535b",
+    "after": "b06306a18e0debcc6317fccaba684e20910c3f6d92e1b4ab9632a98133c4cd3c"
+   },
+   "server/passage.go": {
+    "before": null,
+    "after": "12bb7e70485a0377fadf5d29aa1d20680516037e798f2672f9e99dbb56c4dac4"
+   },
+   "server/passage_test.go": {
+    "before": null,
+    "after": "29b064ccfbf02610466463969677833eb15a57303a04d9d99dc0aa3801cffbcd"
+   },
+   "server/scope.go": {
+    "before": "def68ca9d55500f1b525f562f0e538a44da05270b823ef958324bce7146202f4",
+    "after": "53211c1db5a5e7e4d660124fe93a19081f0e053d6f143232570e327324c5025e"
+   },
+   "server/scope_test.go": {
+    "before": "0f7026c110e0f0e25c0fad7832df0c422d14cfeaddb43fa8165a8ad83f61fbe3",
+    "after": "b0c4f5f4132405f1000d3c7e6f851bae913895b92cba667d22ad0302af2c3db2"
+   },
+   "server/testdata/crossover.json": {
+    "before": null,
+    "after": "baa520bc1afc908ef84bcf49afc032e05e0068b4383ed07cfd5af23bd097a08f"
+   },
+   "server/title.go": {
+    "before": null,
+    "after": "3ee6497fabd0b5f160134970c3df604ea12e04caaf2d7f2d1a10ac6720bab4cf"
+   },
+   "server/title_test.go": {
+    "before": null,
+    "after": "c3399fd6966a84f305e523d3a89e18ec9fac1f8a09db7ce8635258a86b89991a"
+   }
+  }
+ },
+ "finish": "2026-12-27T11:21:14.156335+00:00"
+}

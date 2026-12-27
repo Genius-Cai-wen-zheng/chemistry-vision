@@ -1,0 +1,100 @@
+$CLEAN_DIR
+== 11:59:56 node -v
+v24.22.3
+-- 11:59:56 complete
+== 11:59:56 go version
+go version go1.26.12 linux/amd64
+-- 11:59:56 complete
+== 11:59:56 python -V
+Python 3.12.14
+-- 11:59:56 complete
+== 11:59:56 sha256sum ../repo/distribution.json
+2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344  ../repo/distribution.json
+-- 11:59:56 complete
+== 11:59:56 python -B tools/restore.py --from ../repo
+17215 resources verified 2288ce7ae9
+-- 12:00:15 complete
+== 12:00:15 npm ci --no-audit --no-fund
+
+added 5 packages in 4s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.25.10 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+-- 12:00:18 complete
+== 12:00:18 bash build.sh
+册次 5 页 778 图表定位 4874 活动 1369 章节链接 138
+SQLite 30 MiB
+-- 12:00:25 complete
+== 12:00:25 python -B tools/restore.py --from ../repo --verify
+17215 resources verified 2288ce7ae9
+-- 12:00:30 complete
+== 12:00:30 npm test
+
+> chemistry-vision@1.0.0 test
+> node tools/model_classes.cjs && node tools/boardcheck.cjs && node tools/glbcheck.cjs
+
+414 models, 379 source entries, 4 invalid variants rejected
+{ correct: 12, unbalanced: 8, rejected: 10, solvedAndRechecked: 17 }
+{ count: 438, pairs: 78393, bad: 0 }
+-- 12:00:33 complete
+== 12:00:33 python -B tools/model_pack.py
+{ mol: 414, solid: 24, cloud: 7 } 8716303 6069de028003f5ce3be99ca73b0037da0f4311ec68f4cf14a0d0650ea4845c86
+ZIP ChemistryVision-3D.zip 446 10868686 549eeef522c98e0575eb0f85500d5d064415e5a0174a7e4577124b0e7ef873f2
+-- 12:00:36 complete
+== 12:00:36 python -B ../ver49/shelf_compare.py ../repo/reports/models output
+{
+ "original": "6e028626329bf4bb123765817971a892104dfa2030c614753da0b753d90da451",
+ "updated": "549eeef522c98e0575eb0f85500d5d064415e5a0174a7e4577124b0e7ef873f2",
+ "oldHTML": "0b41f6b0cbe01867581647f89ade4c001472ccaeeef785342ac7873be7bea67d",
+ "newHTML": "6069de028003f5ce3be99ca73b0037da0f4311ec68f4cf14a0d0650ea4845c86",
+ "unchanged": 442,
+ "changed": {
+  "ChemistryVision-3D.html": "build ×1",
+  "catalog.json": "build + viewer sha256",
+  "使用前请读.txt": "build ×1"
+ },
+ "checksumLists": "both validated"
+}
+-- 12:00:37 complete
+== 12:00:37 bash tools/server.sh
+-- 12:00:45 complete
+== 12:00:45 sha256sum work/chemview dist/chemview.exe
+b6e703831e449b1d5ae6ba0ee4757d125edca99c639641469fed19b42d2a4ce2  work/chemview
+8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733  dist/chemview.exe
+-- 12:00:45 complete
+== 12:00:45 cmp dist/chemview.exe ../repo/runtime/windows-amd64/chemview.exe
+-- 12:00:45 complete
+== 12:00:45 npm run test:server
+
+> chemistry-vision@1.0.0 test:server
+> cd server && go test -count=1 ./...
+
+ok  	chemview	28.946s
+?   	chemview/cmd/workbridge	[no test files]
+-- 12:01:23 complete
+== 12:01:23 work/chemview --root $CLEAN_DIR/clean49/dist verify
+5 册 · 778 页 · 65 课 · 195 引文 · 4874 图表索引 · 1369 演示入口 · 28 条主题串讲
+-- 12:01:25 complete
+== 12:01:25 python -B tools/restore.py --from ../repo --verify
+17215 resources verified 2288ce7ae9
+-- 12:01:28 complete
+== 12:01:28 python -B ../ver49/hostcheck.py
+windows-amd64
+8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733 and plugin identical
+linux-amd64
+6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f and plugin identical
+windows-arm64
+170037682bf777ba4cd1139dae04b61f6eaa2d4a6f57263dce9220e2f8c16e51 and plugin identical
+linux-arm64
+c34bbd507c814027b98c1bcdafc76b3b48450e4361c509b2c17ade96ce923a36 and plugin identical
+darwin-amd64
+b3fbe42a0f2c549f5f42805f1f00813906e300f115f300cf66a7fbda842887b9 and plugin identical
+darwin-arm64
+2aa096174fa983a83eb32d4b1ec4bd871d24e4f112cb60955e9c802156136970 and plugin identical
+6/6 main programs, 6/6 plugin bridges, 2/2 descriptors reproduced from exported source
+-- 12:01:42 complete
+== 12:01:42 python -B tools/restore.py --from ../repo --verify
+17215 resources verified 2288ce7ae9
+-- 12:01:46 complete
+Finished

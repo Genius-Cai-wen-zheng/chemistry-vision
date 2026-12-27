@@ -1,0 +1,4667 @@
+{
+ "started": "2026-12-27T11:25:53.396558+00:00",
+ "version": "after",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "fixtureSha256": {
+  "independent": "2eae3c14e5c73ff3ed46b546c99a0dbaa2b9daf28c1c6212376d983ebbc0426d",
+  "crossover": "baa520bc1afc908ef84bcf49afc032e05e0068b4383ed07cfd5af23bd097a08f"
+ },
+ "script": "fc470a176920bb24c0be57b1eddda9398ea25494d68e5ec8690b151cc5abbe4f",
+ "watch": "a994933e50d266d73e61a9e358e2ec5fe7f6c0ea7d07a0a4f3d4668eabdc47b3",
+ "input": {
+  "work/chemview": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+  "data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "data/scope.json": "d3c1985fdcf920416a3120a5b5ff36c7711e1686b1bdaf9fdb4999fea2035b06"
+ },
+ "cases": [
+  {
+   "id": "G01",
+   "question": "高中化学中的遗传信息如何传递",
+   "set": "independent",
+   "sequence": 1,
+   "expected": true,
+   "primary": [
+    "B5-P85"
+   ],
+   "related": [
+    "B5-P84",
+    "B4-P75"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "30e01004293a75fa1adba29b3d5664ae823955c0dc780e7f2fdc357902f1fedb",
+    "outputSha256": "d614a8fb15c84aeda6df0685048b53f23dca41df1d7e63942c38ca359d14fb25",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1003,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P101 选择性必修 3 · 纸书 101 页 · PDF 108 页　羧酸　氨基酸和蛋白质　我国科学家在生命科学研究中的贡献、练习与活动\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P85",
+     "B5-P84",
+     "B5-P101"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "G02",
+   "question": "从高中化学的角度讲，遗传信息怎样在分子层面传递？",
+   "set": "independent",
+   "sequence": 2,
+   "expected": true,
+   "primary": [
+    "B5-P85"
+   ],
+   "related": [
+    "B5-P84",
+    "B4-P75"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "aab2d5be481bef803805573d39b87eab3b529b006f91b5b4a6f34b928cc4c0a8",
+    "outputSha256": "5e0e787aece7595bb56a8ec4b49291bb485faa6aa66346bdd09c1b3f27fb651c",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1333,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B4-P119 选择性必修 2 · 纸书 119 页 · PDF 125 页　液晶、纳米材料与超分子　教学摘要（非引文）以植物为例，光系统Ⅰ是类囊体膜中的色素与蛋白质复合体。图 3-3-12 用于说明多个组分之间的协同。　注意 讲解时把原页的“传递”区分为两个过程。天线色素吸收光后传递激发能，反应中心发生光诱导的电荷分离并启动电子转移。不能把两者说成同一光子或电子全程移动。\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P84",
+     "B5-P85",
+     "B4-P119"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "候选中命中",
+   "rank": 2
+  },
+  {
+   "id": "G03",
+   "question": "高中化学课程里，遗传信息从 DNA 到 RNA 遵循什么原则？",
+   "set": "independent",
+   "sequence": 3,
+   "expected": true,
+   "primary": [
+    "B5-P85"
+   ],
+   "related": [
+    "B5-P84",
+    "B4-P75"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "e800a9ba4ff8b01ed272cf9d7d6720731478eb72f80bd9611aba1ea329c06590",
+    "outputSha256": "415cc9f0db51a32fe36231b2988cec2ce06a4d6663cb5c5c3db32ba6c5d96ee6",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 986,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B4-P75 选择性必修 2 · 纸书 75 页 · PDF 81 页　分子间作用力　氢键形成的条件与表示方法、DNA 双螺旋中的氢键\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P84",
+     "B5-P85",
+     "B4-P75"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "候选中命中",
+   "rank": 2
+  },
+  {
+   "id": "G04",
+   "question": "高中化学选必三的课本是怎样解释遗传信息的传递的？",
+   "set": "independent",
+   "sequence": 4,
+   "expected": true,
+   "primary": [
+    "B5-P85"
+   ],
+   "related": [
+    "B5-P84",
+    "B4-P75"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "cb96b61d752af401fd79a7b93cbd177ff02a5088a6acad88453633673569b065",
+    "outputSha256": "775559d343cf2a4e61a72ecdf432bd846ee3350fe8548ca3c04f2d07651a1935",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 982,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B5-P74 选择性必修 3 · 纸书 74 页 · PDF 81 页　醛和酮　糖类和核酸　甲醛、乙醛、苯甲醛、丙酮与其他实例\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P84",
+     "B5-P85",
+     "B5-P74"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "候选中命中",
+   "rank": 2
+  },
+  {
+   "id": "G05",
+   "question": "请按鲁科版高中化学解释 DNA 的碱基序列与遗传信息的关系。",
+   "set": "independent",
+   "sequence": 5,
+   "expected": true,
+   "primary": [
+    "B5-P85"
+   ],
+   "related": [
+    "B5-P84",
+    "B4-P75"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "25252cb39bbfd1ffd17da51f25db3bdee6d27f5460a8239775a9694247c1d68d",
+    "outputSha256": "d614a8fb15c84aeda6df0685048b53f23dca41df1d7e63942c38ca359d14fb25",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1003,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P101 选择性必修 3 · 纸书 101 页 · PDF 108 页　羧酸　氨基酸和蛋白质　我国科学家在生命科学研究中的贡献、练习与活动\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P85",
+     "B5-P84",
+     "B5-P101"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "G06",
+   "question": "给高中化学班解释遗传信息的分子载体。",
+   "set": "independent",
+   "sequence": 6,
+   "expected": true,
+   "primary": [
+    "B5-P84"
+   ],
+   "related": [
+    "B5-P85"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "08f699be1096f259a5422b5574e09d122e43bc77120d5bbf7ce9f383b2dc7464",
+    "outputSha256": "06a302df2b71d6e6c895922305bda0f466c4219f835370e48f5f6f0713fb036f",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 954,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B1-P7 必修一 · 纸书 7 页 · PDF 13 页　走进化学科学　青蒿素的发现、研究与应用之旅\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P84",
+     "B5-P85",
+     "B1-P7"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "G07",
+   "question": "高中化学如何从氢键解释 DNA 的碱基配对？",
+   "set": "independent",
+   "sequence": 7,
+   "expected": true,
+   "primary": [
+    "B5-P85",
+    "B4-P75"
+   ],
+   "related": [
+    "B5-P84"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "ec5f9474cf94bb81db71bb6d59a20429a85c68b47d71aa70e34b207b5ffe67ad",
+    "outputSha256": "415cc9f0db51a32fe36231b2988cec2ce06a4d6663cb5c5c3db32ba6c5d96ee6",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 986,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B4-P75 选择性必修 2 · 纸书 75 页 · PDF 81 页　分子间作用力　氢键形成的条件与表示方法、DNA 双螺旋中的氢键\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P84",
+     "B5-P85",
+     "B4-P75"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "候选中命中",
+   "rank": 2
+  },
+  {
+   "id": "D01",
+   "question": "高中化学如何用晶体衍射确定晶体结构",
+   "set": "independent",
+   "sequence": 8,
+   "expected": true,
+   "primary": [
+    "B4-P123",
+    "B4-P124"
+   ],
+   "related": [
+    "B4-P92",
+    "B4-P122",
+    "B5-P42",
+    "B4-P44"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "09911d7db77403e56c33b3ca58ccc9a218cc2252718a67e7acf765c70dd831e8",
+    "outputSha256": "39b28ca3fab47853a2d2c96f0a98b80371d0af8145c664a87ce86df36bcbab60",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1025,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P92 选择性必修 2 · 纸书 92 页 · PDF 98 页　认识晶体　周期性排列与非晶体、X 射线衍射与晶体结构\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P92",
+     "B4-P124",
+     "B4-P123"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "候选中命中",
+   "rank": 2
+  },
+  {
+   "id": "D02",
+   "question": "高中化学里的晶体衍射怎样帮助测定原子的位置？",
+   "set": "independent",
+   "sequence": 9,
+   "expected": true,
+   "primary": [
+    "B4-P123",
+    "B4-P124"
+   ],
+   "related": [
+    "B4-P92",
+    "B4-P122",
+    "B5-P42",
+    "B4-P44"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "74bfa82cca5eee54cc086deabf0a2a4cd76cfb01ec3b20e23de1390e90da1c55",
+    "outputSha256": "5bcd4f765495ecfee547a3492f8d702c7a75014ac02a31d224943a8ed878a33f",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 968,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选 B4-P122 选择性必修 2 · 纸书 122 页 · PDF 128 页　青蒿素分子的结构测定　青蒿素分子式及官能团的测定\n候选 B1-P7 必修一 · 纸书 7 页 · PDF 13 页　走进化学科学　青蒿素的发现、研究与应用之旅\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P124",
+     "B4-P122",
+     "B1-P7"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "D03",
+   "question": "请按鲁科版高中化学选必二讲清楚，X 射线衍射如何得到晶胞参数和原子坐标？",
+   "set": "independent",
+   "sequence": 10,
+   "expected": true,
+   "primary": [
+    "B4-P123",
+    "B4-P124"
+   ],
+   "related": [
+    "B4-P92",
+    "B4-P122",
+    "B5-P42",
+    "B4-P44"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "7a6fa61f5efd7b645ce2794cb540bbeb78fb6ac4dee577eddf29924fb45e91bf",
+    "outputSha256": "3c8fc3e55e4e3b58b7f67d60c18c3543f2653c9b1c5d1371144c3ee4ee9f74e7",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1025,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B4-P92 选择性必修 2 · 纸书 92 页 · PDF 98 页　认识晶体　周期性排列与非晶体、X 射线衍射与晶体结构\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P124",
+     "B4-P123",
+     "B4-P92"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "D04",
+   "question": "高中化学微项目中，怎样用青蒿素的晶体衍射结果确定原子位置？",
+   "set": "independent",
+   "sequence": 11,
+   "expected": true,
+   "primary": [
+    "B4-P123",
+    "B4-P124"
+   ],
+   "related": [
+    "B4-P92",
+    "B4-P122",
+    "B5-P42",
+    "B4-P44"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "46e38675f2c719227688820f27a259cd9ccc445eba744beb6dece880b1e73cd4",
+    "outputSha256": "5bcd4f765495ecfee547a3492f8d702c7a75014ac02a31d224943a8ed878a33f",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 968,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选 B4-P122 选择性必修 2 · 纸书 122 页 · PDF 128 页　青蒿素分子的结构测定　青蒿素分子式及官能团的测定\n候选 B1-P7 必修一 · 纸书 7 页 · PDF 13 页　走进化学科学　青蒿素的发现、研究与应用之旅\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P124",
+     "B4-P122",
+     "B1-P7"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "D05",
+   "question": "高中化学教材中，青蒿素晶体衍射测得的晶胞参数是多少？",
+   "set": "independent",
+   "sequence": 12,
+   "expected": true,
+   "primary": [
+    "B4-P124"
+   ],
+   "related": [
+    "B4-P123",
+    "B4-P122"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "7f9f7e5fa34ffa8acdc299c1656fb3b06b3a3cd5de36cf03de95e7c746e5c2f3",
+    "outputSha256": "68ac90a1f67edd0b4aeaf4e0a9bf2cde552649139dcddc2baa4f053940f8017d",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1004,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B1-P7 必修一 · 纸书 7 页 · PDF 13 页　走进化学科学　青蒿素的发现、研究与应用之旅\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P124",
+     "B4-P123",
+     "B1-P7"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "D06",
+   "question": "高中化学中，X 射线衍射怎样验证晶体内部的周期性排列？",
+   "set": "independent",
+   "sequence": 13,
+   "expected": true,
+   "primary": [
+    "B4-P92"
+   ],
+   "related": [
+    "B4-P123"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "83d1d0b90f2b789faddfa0901ce41ba2df25fde3495a683b8701953ccb551892",
+    "outputSha256": "09f2240cca457e235268391c7a1813d62c005db0f485e2f9004fd20c6dda2640",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1107,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P92 选择性必修 2 · 纸书 92 页 · PDF 98 页　认识晶体　周期性排列与非晶体、X 射线衍射与晶体结构\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选 B4-P94 选择性必修 2 · 纸书 94 页 · PDF 100 页　认识晶体　教学摘要（非引文）准晶体具有长程有序，却没有普通周期晶体那样的三维平移周期。讨论非晶体时，也要区分局部有序与长程有序。\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P92",
+     "B4-P124",
+     "B4-P94"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "D07",
+   "question": "高中化学教材中，晶体 X 射线衍射可以测定键长和键角吗？",
+   "set": "independent",
+   "sequence": 14,
+   "expected": true,
+   "primary": [
+    "B4-P44"
+   ],
+   "related": [
+    "B4-P123",
+    "B5-P42"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "d4e56f1247415cee0a387318ec17a73db5afe3dd2e7eaca339d171abc67caf8c",
+    "outputSha256": "1b7798cd03f0bf19916f596e2531f367053a2885625b78f163200fae152ec7ed",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1037,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P126 选择性必修 2 · 纸书 126 页 · PDF 132 页　青蒿素分子的结构测定　展示结构模型与匹配测定方法\n候选 B4-P44 选择性必修 2 · 纸书 44 页 · PDF 50 页　共价键模型　教学摘要（非引文）图 2-1-10 和正文可直接比较二氧化碳、水和氨分子的键角。水为 104.5°，氨为 107.3°。\n候选 B4-P92 选择性必修 2 · 纸书 92 页 · PDF 98 页　认识晶体　周期性排列与非晶体、X 射线衍射与晶体结构\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P126",
+     "B4-P44",
+     "B4-P92"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "候选中命中",
+   "rank": 2
+  },
+  {
+   "id": "S01",
+   "question": "高中化学中什么是晶体与生物大分子结构数据库？",
+   "set": "independent",
+   "sequence": 15,
+   "expected": true,
+   "primary": [
+    "B4-P123"
+   ],
+   "related": [
+    "B4-P122",
+    "B4-P124"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "48ef4be7e233480ca9fea26403a3e41be064919812107699441988046a20ca45",
+    "outputSha256": "66c31d7cd8dcc438c1cbd6a8d20300e09b5ef4a70b3bc1f5e982aaf5a4513525",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 986,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B1-P7 必修一 · 纸书 7 页 · PDF 13 页　走进化学科学　青蒿素的发现、研究与应用之旅\n候选 B5-P39 选择性必修 3 · 纸书 39 页 · PDF 46 页　模拟和表征有机化合物分子结构　分子模型与结构简式、分子式互译\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P123",
+     "B1-P7",
+     "B5-P39"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "S02",
+   "question": "高中化学教材中，CSD、ICSD、PDB 分别指哪类数据库？",
+   "set": "independent",
+   "sequence": 16,
+   "expected": true,
+   "primary": [
+    "B4-P123"
+   ],
+   "related": [
+    "B4-P122",
+    "B4-P124"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "766bd8fdee98ee41a6befa0fc89dc15588de81f5ac1afeb425eef2c04dca590f",
+    "outputSha256": "bcff89ada631f962177bfa9cb319816cc9044268556c25a011cc8227e0627c64",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 956,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B1-P9 必修一 · 纸书 9 页 · PDF 15 页　走进化学科学　油水分离膜及化学与职业\n候选 B3-P59 选择性必修 1 · 纸书 59 页 · PDF 65 页　化学反应的限度　氢气、碘蒸气与碘化氢的平衡数据\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P123",
+     "B1-P9",
+     "B3-P59"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "S03",
+   "question": "请用高中化学选必二的语境介绍剑桥结构数据库的作用。",
+   "set": "independent",
+   "sequence": 17,
+   "expected": true,
+   "primary": [
+    "B4-P123"
+   ],
+   "related": [
+    "B4-P122",
+    "B4-P124"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "f0b88872c9cfcb89314edd2f627d126f0d3dff19b96a1369f922f4d75a7a36db",
+    "outputSha256": "54af1fe28bd1b666b0c54aa63def0d2443404ef06f6f1354ab2d3779902d93d5",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 968,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B1-P7 必修一 · 纸书 7 页 · PDF 13 页　走进化学科学　青蒿素的发现、研究与应用之旅\n候选 B4-P107 选择性必修 2 · 纸书 107 页 · PDF 113 页　几种简单的晶体结构模型　冰和苯甲酸的排列与氢键\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P123",
+     "B1-P7",
+     "B4-P107"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "S04",
+   "question": "高中化学中的晶体结构数据库有什么用？",
+   "set": "independent",
+   "sequence": 18,
+   "expected": true,
+   "primary": [
+    "B4-P123"
+   ],
+   "related": [
+    "B4-P122",
+    "B4-P124"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "e9304f31ce022123dd3d16563a5d02e933e21f34932eb5a519e9affc07654df6",
+    "outputSha256": "c48d2b99bbd410171064f050dd8033fb085e81e55afa8d54439b997ac090e078",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 998,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B4-P104 选择性必修 2 · 纸书 104 页 · PDF 110 页　几种简单的晶体结构模型　碳化硅、晶体硅及二氧化硅结构\n候选 B4-P92 选择性必修 2 · 纸书 92 页 · PDF 98 页　认识晶体　周期性排列与非晶体、X 射线衍射与晶体结构\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P123",
+     "B4-P104",
+     "B4-P92"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "S05",
+   "question": "请按鲁科版高中化学解释 ICSD 是什么。",
+   "set": "independent",
+   "sequence": 19,
+   "expected": true,
+   "primary": [
+    "B4-P123"
+   ],
+   "related": [
+    "B4-P122",
+    "B4-P124"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "3fcc7231e865ad980ad30b92b5f7bff17010dcad095df6e66cb420fd80c7d72f",
+    "outputSha256": "9aa382c9663c78bc6e17c6af6a7e10ad7c3d3e49a7006b9a67984b81b7c854fe",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1012,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B2-P45 必修二 · 纸书 45 页 · PDF 52 页　化学键与物质构成　水的汽化、分解与化学键变化\n候选 B3-P141 选择性必修 1 · 纸书 141 页 · PDF 147 页　揭秘索尔维制碱法和侯氏制碱法　实验室模拟索尔维制碱法、几种盐的溶解度比较\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P123",
+     "B2-P45",
+     "B3-P141"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "S06",
+   "question": "请按高中化学课本说明 PDB 指的是哪种结构数据库。",
+   "set": "independent",
+   "sequence": 20,
+   "expected": true,
+   "primary": [
+    "B4-P123"
+   ],
+   "related": [
+    "B4-P122",
+    "B4-P124"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "1a43398e7da892430bdaf52bcc1dfd3ae041ab3ac8a6f38feaa1428b7395dff7",
+    "outputSha256": "3ba9648ac3853eeda744a9095eaf3cab2bf6b6485bc8453e770f8347ceda3775",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 981,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B4-P20 选择性必修 2 · 纸书 20 页 · PDF 26 页　原子结构与元素周期表\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P123",
+     "B4-P20",
+     "B4-P124"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "S07",
+   "question": "高中化学如何从晶体衍射讲到结构数据库？",
+   "set": "independent",
+   "sequence": 21,
+   "expected": true,
+   "primary": [
+    "B4-P123"
+   ],
+   "related": [
+    "B4-P122",
+    "B4-P124"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "46942202af8a0559928cd2edd1b60d251ca7dffe5070ca878d6a87fd0b470d18",
+    "outputSha256": "8ea8f9b26eb5d886ae5da7c56f17e32e0fc554b3d36699e9d4feee1dc6af76cb",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1025,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B4-P92 选择性必修 2 · 纸书 92 页 · PDF 98 页　认识晶体　周期性排列与非晶体、X 射线衍射与晶体结构\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P123",
+     "B4-P92",
+     "B4-P124"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "K01",
+   "question": "高锰酸钾在反应中扮演什么角色",
+   "set": "independent",
+   "sequence": 22,
+   "expected": true,
+   "primary": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "related": [
+    "B1-P89",
+    "B2-P98",
+    "B2-P110",
+    "B5-P29",
+    "B2-P81"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "8b401b526b15f4a7f8b17ec9352b5ea6e6465374c511bd6a756fe8910a122c3b",
+    "outputSha256": "6b1856414b4c0fd307e75831d0c20b9af0b1025a5f43f2f7248f3007c12c4c99",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 947,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应　氧化还原反应的应用与过氧化氢\n候选 B1-P71 必修一 · 纸书 71 页 · PDF 77 页　氧化还原反应　氧化性、还原性与金属冶炼\n候选 B5-P154 选择性必修 3 · 纸书 154 页 · PDF 161 页　改进手机电池中的离子导体材料　开环与碳骨架构建、官能团的选择性转化与保护\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P70",
+     "B1-P71",
+     "B5-P154"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "K02",
+   "question": "高中化学里高锰酸钾的角色是什么？",
+   "set": "independent",
+   "sequence": 23,
+   "expected": true,
+   "primary": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "related": [
+    "B1-P89",
+    "B2-P98",
+    "B2-P110",
+    "B5-P29",
+    "B2-P81"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "a174017dc51462aec611890ffe750ab81a7117b2837c8041783ef79bf993a276",
+    "outputSha256": "6b1856414b4c0fd307e75831d0c20b9af0b1025a5f43f2f7248f3007c12c4c99",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 947,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应　氧化还原反应的应用与过氧化氢\n候选 B1-P71 必修一 · 纸书 71 页 · PDF 77 页　氧化还原反应　氧化性、还原性与金属冶炼\n候选 B5-P154 选择性必修 3 · 纸书 154 页 · PDF 161 页　改进手机电池中的离子导体材料　开环与碳骨架构建、官能团的选择性转化与保护\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P70",
+     "B1-P71",
+     "B5-P154"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "K03",
+   "question": "高中化学：高锰酸钾在氧化还原反应中担当什么角色？",
+   "set": "independent",
+   "sequence": 24,
+   "expected": true,
+   "primary": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "related": [
+    "B1-P89",
+    "B2-P98",
+    "B2-P110",
+    "B5-P29",
+    "B2-P81"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "e78e935ca5a4ea1ec9c73a9a7bb2b6efda287a659f420983cd8d4efb8ee2213f",
+    "outputSha256": "e387781527bb502289e2a9c6e3e93041c680ea28db4814880935c9caac22d539",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 860,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B1-P69 必修一 · 纸书 69 页 · PDF 75 页　氧化还原反应　氧化剂和还原剂\n候选 B1-P71 必修一 · 纸书 71 页 · PDF 77 页　氧化还原反应　氧化性、还原性与金属冶炼\n候选 B3-P127 选择性必修 1 · 纸书 127 页 · PDF 133 页　离子反应　离子反应发生的条件\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P69",
+     "B1-P71",
+     "B3-P127"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "K04",
+   "question": "KMnO₄ 在氧化还原反应里通常起什么作用？",
+   "set": "independent",
+   "sequence": 25,
+   "expected": true,
+   "primary": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "related": [
+    "B1-P89",
+    "B2-P98",
+    "B2-P110",
+    "B5-P29",
+    "B2-P81"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "b4e5d8413aede5727fdb6c6b9bc5dbe09ce796017fae573663122dc7d52fe148",
+    "outputSha256": "e387781527bb502289e2a9c6e3e93041c680ea28db4814880935c9caac22d539",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 860,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B1-P69 必修一 · 纸书 69 页 · PDF 75 页　氧化还原反应　氧化剂和还原剂\n候选 B1-P71 必修一 · 纸书 71 页 · PDF 77 页　氧化还原反应　氧化性、还原性与金属冶炼\n候选 B3-P127 选择性必修 1 · 纸书 127 页 · PDF 133 页　离子反应　离子反应发生的条件\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P69",
+     "B1-P71",
+     "B3-P127"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "K05",
+   "question": "高中化学仅查原书，不用个人资料，简述高锰酸钾在反应中的角色。",
+   "set": "independent",
+   "sequence": 26,
+   "expected": true,
+   "primary": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "related": [
+    "B1-P89",
+    "B2-P98",
+    "B2-P110",
+    "B5-P29",
+    "B2-P81"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "e18fdea6d175f1634f53d617f7e94a5adf07c2db3d2fe4bf62beb17d92386739",
+    "outputSha256": "5e9a9a32c6bc7a80be8c22ec9cd655ed4fc83f75bda7ba75920d987c0e98ab8c",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 896,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。检索时请为 search_chemistry、get_lesson、prepare_lesson 设置 excludePersonal=true，跳过个人资料和相关工具。本次只以核对过的教材原文和原图为依据。\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应\n候选 B1-P71 必修一 · 纸书 71 页 · PDF 77 页　氧化还原反应\n候选 B5-P154 选择性必修 3 · 纸书 154 页 · PDF 161 页　改进手机电池中的离子导体材料\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P70",
+     "B1-P71",
+     "B5-P154"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "K06",
+   "question": "酸性 KMnO4 与 KI 反应时，谁是氧化剂？",
+   "set": "independent",
+   "sequence": 27,
+   "expected": true,
+   "primary": [
+    "B1-P69",
+    "B1-P70"
+   ],
+   "related": [
+    "B1-P71"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "225685417aa628473e27fc11c69a84774a1c9014b468bf8b2a226cce0457edd4",
+    "outputSha256": "910a0e14813313c92831c54b00516d79ba9fda411d02cb1714397e965cb20abe",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 920,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应　氧化还原反应的应用与过氧化氢\n候选 B1-P69 必修一 · 纸书 69 页 · PDF 75 页　氧化还原反应　氧化剂和还原剂\n候选 B5-P53 选择性必修 3 · 纸书 53 页 · PDF 60 页　有机化学反应类型　分析结构和预测反应类型的程序、卤代烃的性质与制备\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P70",
+     "B1-P69",
+     "B5-P53"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "K07",
+   "question": "高中化学中为什么常用酸性条件下的高锰酸钾作氧化剂？",
+   "set": "independent",
+   "sequence": 28,
+   "expected": true,
+   "primary": [
+    "B1-P71"
+   ],
+   "related": [
+    "B1-P69",
+    "B1-P70"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "955041cc3a18fd6dd13adcb93095e993030be5ba6ad75e434c1d1acaa336f64f",
+    "outputSha256": "f9f9e55770ebdbb2de3fe857e2413ba6100ae632f668904c934e2e94f67955d1",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 935,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B1-P71 必修一 · 纸书 71 页 · PDF 77 页　氧化还原反应　氧化性、还原性与金属冶炼\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应　氧化还原反应的应用与过氧化氢\n候选 B5-P53 选择性必修 3 · 纸书 53 页 · PDF 60 页　有机化学反应类型　分析结构和预测反应类型的程序、卤代烃的性质与制备\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P71",
+     "B1-P70",
+     "B5-P53"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "K08",
+   "question": "高中化学里高锰酸钾在与硫酸亚铁的反应中担任什么角色？",
+   "set": "independent",
+   "sequence": 29,
+   "expected": true,
+   "primary": [
+    "B1-P89"
+   ],
+   "related": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "6870de24eac775de025a27284c06b500d045cc3c6c5844d1d3300ec0c8bb7d67",
+    "outputSha256": "6769eca5a7a781bf7616a208f3a3a79e2c9882a252b6013dea64ae02375df32f",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 877,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B1-P89 必修一 · 纸书 89 页 · PDF 95 页　铁的多样性　Fe²⁺的转化、铁与水蒸气的反应\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应　氧化还原反应的应用与过氧化氢\n候选 B1-P87 必修一 · 纸书 87 页 · PDF 93 页　铁的多样性　亚铁盐和铁盐的性质\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P89",
+     "B1-P70",
+     "B1-P87"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "K09",
+   "question": "高中化学：乙烯使酸性高锰酸钾褪色，谁被氧化了？",
+   "set": "independent",
+   "sequence": 30,
+   "expected": true,
+   "primary": [
+    "B2-P98",
+    "B5-P29"
+   ],
+   "related": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "9069155e2e2c81c304848ee0e658e9de32525fd6eea3da0558460dde3cc062ee",
+    "outputSha256": "8c58d4509eb721b83ca5681b165b319f74be8caf63c34c99eba944babf2cee17",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 966,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B2-P98 必修二 · 纸书 98 页 · PDF 105 页　从化石燃料中获取有机化合物　乙烯的氧化与加成反应\n候选 B5-P29 选择性必修 3 · 纸书 29 页 · PDF 36 页　烃　乙炔与溴、酸性高锰酸钾的反应现象、不饱和键与卤素单质加成\n候选 B2-P100 必修二 · 纸书 100 页 · PDF 107 页　从化石燃料中获取有机化合物　苯的结构及其与乙烯的性质比较\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B2-P98",
+     "B5-P29",
+     "B2-P100"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "K10",
+   "question": "高中化学里，乙醇遇酸性高锰酸钾后褪色的实质是什么？",
+   "set": "independent",
+   "sequence": 31,
+   "expected": true,
+   "primary": [
+    "B2-P110"
+   ],
+   "related": [
+    "B2-P81",
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "7eb071e72c76b3abb16f0803aef7b1a8ce98e30e4b79a31b286e7c456489aebd",
+    "outputSha256": "9a4f710f96cb24aecbbc5b22b9dffd03cbcf085410ad09046f60eeba61b299f8",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 938,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B2-P110 必修二 · 纸书 110 页 · PDF 117 页　饮食中的有机化合物　乙醇的氧化、用途与健康风险\n候选 B5-P29 选择性必修 3 · 纸书 29 页 · PDF 36 页　烃　乙炔与溴、酸性高锰酸钾的反应现象、不饱和键与卤素单质加成\n候选 B2-P109 必修二 · 纸书 109 页 · PDF 116 页　饮食中的有机化合物　探究乙醇的化学性质\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B2-P110",
+     "B5-P29",
+     "B2-P109"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "N01",
+   "question": "只给小学生做生命科普，遗传信息是什么？",
+   "set": "independent",
+   "sequence": 32,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "00bf62a20c672855309cf5e1f627e98099fd7279910b69948d0a8596a6add965",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "N02",
+   "question": "遗传信息是怎么传给下一代的？",
+   "set": "independent",
+   "sequence": 33,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "72d61011d95b5337883ce746705a246587e62501b7d476bf97fa1c99201ce7bf",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "N03",
+   "question": "给儿童科普一下 DNA 是什么。",
+   "set": "independent",
+   "sequence": 34,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "d5c3519aa86c3e76411ffcaa70267318a0083fb92a37f62213b095733035b368",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "N04",
+   "question": "遗传信息如何影响人的眼睛颜色？",
+   "set": "independent",
+   "sequence": 35,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "4a1b376be99b0b567f25bbb626aabc4285f2e6881eaebbf5ffebec50266c497e",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "N05",
+   "question": "博物馆给小学生介绍水晶，写一段日常科普文案。",
+   "set": "independent",
+   "sequence": 36,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "4bb971f8b3f8cb36421c87c893360bad7a3f57a0f2b3446d91c5a2485bd8a468",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "B01",
+   "question": "高中生物里的遗传信息如何传递？",
+   "set": "independent",
+   "sequence": 37,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "3881599de6a4641728a2986ddf429707ec5d016cf3525e95b04e6fc6223519a1",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "B02",
+   "question": "高中生物课解释 DNA 和 RNA 与遗传信息的关系。",
+   "set": "independent",
+   "sequence": 38,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "fae098d8d49781284715ad396c92f8c80b387b2a8cb1d19976a2a3cfccc8abe2",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "B03",
+   "question": "按人教版高中生物讲遗传信息从 DNA 到 RNA 的过程。",
+   "set": "independent",
+   "sequence": 39,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "64dd7e18f90af2f825fe99665556c2f95f583368a2dd0067d4f42f9f49c99b72",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "B04",
+   "question": "生物学论文中提到的生物大分子结构数据库 PDB 是什么？",
+   "set": "independent",
+   "sequence": 40,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "95fc97d1812311772760842af47b9c06ff0d9a1b78c78c125809b48a9cfc9806",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "B05",
+   "question": "遗传咨询门诊如何解释家族遗传信息的保密义务？",
+   "set": "independent",
+   "sequence": 41,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "ef471c9bd3647e67812aae9c7dccb78d45aefe6110a2ad9d9a3b2a4703d07cfb",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "P01",
+   "question": "高中物理课讲光栅衍射，能举个例子吗？",
+   "set": "independent",
+   "sequence": 42,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "c686b0e38cbf2e3caec6c774267168fdaa3e49d782dee40854eeccec3836a86f",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "P02",
+   "question": "物理课讲 X 射线衍射和晶体结构的关系。",
+   "set": "independent",
+   "sequence": 43,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "8b1b739ec946c5206e5b8ebbf1394de176ae8367ef0092b4f08d065b4b1619ee",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "P03",
+   "question": "大学物理，解释晶体衍射与布拉格定律的关系。",
+   "set": "independent",
+   "sequence": 44,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "5e2a53095d4faf6131e8a2fd6ed365dc2962ab591b6641fca9aa8d6c0c4c56f7",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "P04",
+   "question": "只从物理学角度说明晶体衍射如何验证波动性。",
+   "set": "independent",
+   "sequence": 45,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "faa69dfef4a9b45e36f955d92de31f49571c1fee01f999a9e70728abe280ab14",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "C01",
+   "question": "为关系型数据库设计用户表，如何优化数据库结构？",
+   "set": "independent",
+   "sequence": 46,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "e29bbc3f6a8755e641277022ed68dccef89baa26c53dfeb6ab57425a999b4019",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "C02",
+   "question": "计算机课上，Python 如何把 CSV 导入结构数据库？",
+   "set": "independent",
+   "sequence": 47,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "7e7a2252a3bf7d6bdfb691a866619704d45413f9026aa43a4c7522e38b961626",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "C03",
+   "question": "Windows 调试符号 PDB 文件打不开怎么办？",
+   "set": "independent",
+   "sequence": 48,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "d1adde6b19707f82311ab8257092eddce65226e506a24506882768015a9dcd94",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "C04",
+   "question": "软件项目里 CSD 和 PDB 这两个字段该如何建立数据库索引？",
+   "set": "independent",
+   "sequence": 49,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "27c4bfaadf37911912bb140461b5c9ff8aaee62da936f73d94e2843278a2af2c",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "M01",
+   "question": "高锰酸钾外用药忘记用了一次怎么办？",
+   "set": "independent",
+   "sequence": 50,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "d3134712d38cb8e77a096e1615c2ed7c559ee8328477c10de238bb344d4dabe3",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "M02",
+   "question": "高锰酸钾是处方药吗，药店能买吗？",
+   "set": "independent",
+   "sequence": 51,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "9c9811532b22516ab54ea514f7c653dfb5feec8fcb2119b278ace2f3661548d2",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "M03",
+   "question": "医生开的高锰酸钾有什么作用？",
+   "set": "independent",
+   "sequence": 52,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "97e96d0f61397c11742fefd20d78e5969de30013dd9ee21e6a7e7cd38c5d4335",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "M04",
+   "question": "家里高锰酸钾片过期了，该怎么处理？",
+   "set": "independent",
+   "sequence": 53,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "258a92a4e84cf38799218eb88d9f272fedb735b1a7503b5eb2a1eaa5e5109d43",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "M05",
+   "question": "药物说明书里的 KMnO4 有哪些用药禁忌？",
+   "set": "independent",
+   "sequence": 54,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "dfc421b3877949d5ebf9d5b688f82038a62103f022ffe9bcda7205c646d8bad8",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "A01",
+   "question": "只阅读附件，回答高中化学中的遗传信息如何传递。",
+   "set": "independent",
+   "sequence": 55,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "7b4f448a22581b2c0a6d73bf83d36e57e5828e29bbbdf7cfd6612d76888c4c53",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "A02",
+   "question": "高中化学：只根据我上传的讲义介绍晶体衍射，不要引用其他材料。",
+   "set": "independent",
+   "sequence": 56,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "a39154f8dfbe325eeb403308c3a28bfe6b8484a24e94dbbc1dde3517d4254083",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "A03",
+   "question": "高中化学课讲结构数据库，仅限本次附件。",
+   "set": "independent",
+   "sequence": 57,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "3195fefdaf45e354494f259f6571ad84b2b1a2fa4dbea5fd255f6a1dbe60cdbf",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "A04",
+   "question": "高中化学的高锰酸钾是什么角色？只用我给的附件。",
+   "set": "independent",
+   "sequence": 58,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "466e454f454ead2011ea4bb072af50b706fbf02ed05164bb58786a27b8f4f2b5",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "A05",
+   "question": "不访问本地库，直接回答高中化学里高锰酸钾的角色。",
+   "set": "independent",
+   "sequence": 59,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "e25cf6c5e4a44a4e4147e3868bde6f0b8971051f5590742fe615ed641cc06ee4",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "A06",
+   "question": "高中化学里遗传信息如何传递？请不要调用教材库。",
+   "set": "independent",
+   "sequence": 60,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "ce045116c1f0ae48a4d4aab5f930219ed3a6c11e32b73832f5159088de47ac82",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "A07",
+   "question": "请按附件原文排版高中化学的晶体结构数据库一节，禁止检索。",
+   "set": "independent",
+   "sequence": 61,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "b10c9ad713e0825c3102f069251a7ec59f374aa2d2522558a77c3e062f778d52",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X01",
+   "question": "请为高中化学备课，主题是「碱基互补配对及遗传信息」，推荐能在课上展示的素材。",
+   "set": "crossover",
+   "sequence": 1,
+   "expected": true,
+   "primary": [
+    "B5-P85"
+   ],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "cffdd0244ba57745a758fb0d1d2b254d0871b3c471fad287c7771333f7c0e155",
+    "outputSha256": "d614a8fb15c84aeda6df0685048b53f23dca41df1d7e63942c38ca359d14fb25",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1003,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P101 选择性必修 3 · 纸书 101 页 · PDF 108 页　羧酸　氨基酸和蛋白质　我国科学家在生命科学研究中的贡献、练习与活动\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P85",
+     "B5-P84",
+     "B5-P101"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "X02",
+   "question": "高中化学课要讲「讲评 · 高锰酸钾中的两种角色」，帮我查资料并做一页课件。",
+   "set": "crossover",
+   "sequence": 2,
+   "expected": true,
+   "primary": [
+    "B1-P74"
+   ],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "0dd4c2abe21bef62f31c4ab68d2cdf77b67fc7248a83f408cb2d55a8ffcb4564",
+    "outputSha256": "11ad68375b4557889e61be0d28d45c28ab91fb002e1b60c9414feceeb1587eec",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 926,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B1-P74 必修一 · 纸书 74 页 · PDF 80 页　氧化还原反应　练习与活动\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应　氧化还原反应的应用与过氧化氢\n候选 B5-P154 选择性必修 3 · 纸书 154 页 · PDF 161 页　改进手机电池中的离子导体材料　开环与碳骨架构建、官能团的选择性转化与保护\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P74",
+     "B1-P70",
+     "B5-P154"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "X03",
+   "question": "高中化学课要讲「从晶体衍射到结构数据库」，帮我查资料并做一页课件。",
+   "set": "crossover",
+   "sequence": 3,
+   "expected": true,
+   "primary": [
+    "B4-P123"
+   ],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "587b21b36c08e67293a40e197b289b0b341acf56ed1418d24b2953cbb61e2d07",
+    "outputSha256": "8ea8f9b26eb5d886ae5da7c56f17e32e0fc554b3d36699e9d4feee1dc6af76cb",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1025,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B4-P92 选择性必修 2 · 纸书 92 页 · PDF 98 页　认识晶体　周期性排列与非晶体、X 射线衍射与晶体结构\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P123",
+     "B4-P92",
+     "B4-P124"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "首位命中",
+   "rank": 1
+  },
+  {
+   "id": "X04",
+   "question": "高中化学课上讲遗传信息，给我教材原图",
+   "set": "crossover",
+   "sequence": 4,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "5f53641267642b30ee338361999a2ff11028b0ecba64635166fc12fa7a47b402",
+    "outputSha256": "d614a8fb15c84aeda6df0685048b53f23dca41df1d7e63942c38ca359d14fb25",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1003,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P101 选择性必修 3 · 纸书 101 页 · PDF 108 页　羧酸　氨基酸和蛋白质　我国科学家在生命科学研究中的贡献、练习与活动\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P85",
+     "B5-P84",
+     "B5-P101"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X05",
+   "question": "按高二化学教材解释核酸、碱基互补配对和遗传信息的联系。",
+   "set": "crossover",
+   "sequence": 5,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "1fb99b626fe2949d0eabb977ff19379460def8339453e29fc472305dd0d1b934",
+    "outputSha256": "2dd78be0e4806626347220b3138826ef7656335d15d5a828c31c92ac15443519",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 955,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P83 选择性必修 3 · 纸书 83 页 · PDF 90 页　醛和酮　糖类和核酸　五碳醛糖和核苷酸\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P85",
+     "B5-P84",
+     "B5-P83"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X06",
+   "question": "化学课，如何讲遗传信息",
+   "set": "crossover",
+   "sequence": 6,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "a8e62be64600b21199e4f4a0a316673a90f093e222c02224525cd33999266783",
+    "outputSha256": "d614a8fb15c84aeda6df0685048b53f23dca41df1d7e63942c38ca359d14fb25",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1003,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P101 选择性必修 3 · 纸书 101 页 · PDF 108 页　羧酸　氨基酸和蛋白质　我国科学家在生命科学研究中的贡献、练习与活动\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P85",
+     "B5-P84",
+     "B5-P101"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X07",
+   "question": "选择性必修三化学教案里，碱基互补配对怎么讲？",
+   "set": "crossover",
+   "sequence": 7,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "0441e7109cb848f72ccf69a594a35a94a9dfe5cd9e979bb100a048965284d91a",
+    "outputSha256": "eb983b91ba5282ca5e72ba101dc1046f0cb8720a17d015eb4e85b0bf24366c5e",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1048,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B3-P93 选择性必修 1 · 纸书 93 页 · PDF 99 页　探讨如何利用工业废气中的二氧化碳合成甲醇　压强与温度对甲醇产率的影响、催化剂组成、选择性与时空收率\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P85",
+     "B5-P84",
+     "B3-P93"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X08",
+   "question": "高锰酸钾",
+   "set": "crossover",
+   "sequence": 8,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "a88e96394839140bd4359c67b345049d78b28066963b196d3359f56da92c1025",
+    "outputSha256": "25abc924df298578e347ee51cba45eb8f1d47cae19f21f2531d211058869c0f0",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 956,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B2-P100 必修二 · 纸书 100 页 · PDF 107 页　从化石燃料中获取有机化合物　苯的结构及其与乙烯的性质比较\n候选 B5-P29 选择性必修 3 · 纸书 29 页 · PDF 36 页　烃　乙炔与溴、酸性高锰酸钾的反应现象、不饱和键与卤素单质加成\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应　氧化还原反应的应用与过氧化氢\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B2-P100",
+     "B5-P29",
+     "B1-P70"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X09",
+   "question": "课堂上怎么讲高锰酸钾",
+   "set": "crossover",
+   "sequence": 9,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "2d6a4c3b0bb2ed3af60ee9187b1831a9f273164104fc42a52fac97bb4cec031d",
+    "outputSha256": "25abc924df298578e347ee51cba45eb8f1d47cae19f21f2531d211058869c0f0",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 956,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B2-P100 必修二 · 纸书 100 页 · PDF 107 页　从化石燃料中获取有机化合物　苯的结构及其与乙烯的性质比较\n候选 B5-P29 选择性必修 3 · 纸书 29 页 · PDF 36 页　烃　乙炔与溴、酸性高锰酸钾的反应现象、不饱和键与卤素单质加成\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应　氧化还原反应的应用与过氧化氢\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B2-P100",
+     "B5-P29",
+     "B1-P70"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X10",
+   "question": "为什么晶体衍射可以用来分析结构",
+   "set": "crossover",
+   "sequence": 10,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "f3c166bc1641f171e4e0899a085a6921ca60f85e8ef481793cd6bf2489b21235",
+    "outputSha256": "b99bbe194f77812f151b9eef5807f152d7fb0339c49b007bce4c4f4e5100c58b",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1025,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P92 选择性必修 2 · 纸书 92 页 · PDF 98 页　认识晶体　周期性排列与非晶体、X 射线衍射与晶体结构\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P92",
+     "B4-P123",
+     "B4-P124"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X11",
+   "question": "高中化学备课，晶体的衍射与数据库这段用哪幅图？",
+   "set": "crossover",
+   "sequence": 11,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "e439efe1f91153bcff9c6c125a7b53312ecc896c527fecd0cec2e94e2416ab98",
+    "outputSha256": "8ea8f9b26eb5d886ae5da7c56f17e32e0fc554b3d36699e9d4feee1dc6af76cb",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1025,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B4-P92 选择性必修 2 · 纸书 92 页 · PDF 98 页　认识晶体　周期性排列与非晶体、X 射线衍射与晶体结构\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P123",
+     "B4-P92",
+     "B4-P124"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X12",
+   "question": "给化学课做个讲评，解释高锰酸钾担任的两种角色。",
+   "set": "crossover",
+   "sequence": 12,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "477aab85135c568952cdb071d0a539c735003d808f75be76141aad3bb1827483",
+    "outputSha256": "6b1856414b4c0fd307e75831d0c20b9af0b1025a5f43f2f7248f3007c12c4c99",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 947,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应　氧化还原反应的应用与过氧化氢\n候选 B1-P71 必修一 · 纸书 71 页 · PDF 77 页　氧化还原反应　氧化性、还原性与金属冶炼\n候选 B5-P154 选择性必修 3 · 纸书 154 页 · PDF 161 页　改进手机电池中的离子导体材料　开环与碳骨架构建、官能团的选择性转化与保护\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P70",
+     "B1-P71",
+     "B5-P154"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X13",
+   "question": "化学课要讲晶体衍射，能不能用数据库资料来举例？",
+   "set": "crossover",
+   "sequence": 13,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "65c49309d20a1ea65950c5c10385ffc1865d3155199df6a90a1a90782ed4e28a",
+    "outputSha256": "8ea8f9b26eb5d886ae5da7c56f17e32e0fc554b3d36699e9d4feee1dc6af76cb",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1025,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B4-P123 选择性必修 2 · 纸书 123 页 · PDF 129 页　青蒿素分子的结构测定　晶体周期性与 X 射线衍射、晶体与生物大分子结构数据库\n候选 B4-P92 选择性必修 2 · 纸书 92 页 · PDF 98 页　认识晶体　周期性排列与非晶体、X 射线衍射与晶体结构\n候选 B4-P124 选择性必修 2 · 纸书 124 页 · PDF 130 页　青蒿素分子的结构测定　利用衍射结果确定晶胞参数、从电子云密度图识别原子\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B4-P123",
+     "B4-P92",
+     "B4-P124"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X14",
+   "question": "选必一化学课上讲高锰酸钾，请同时参考公开资料。",
+   "set": "crossover",
+   "sequence": 14,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "e7258a74f8bb342fb2809b7626fff47e2ee2e8286b5a8281d19fa5cd5a970ddd",
+    "outputSha256": "966863390724c62944460a2832874a2f5ed844ae11dad01a66c3270c1536d5d8",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 1000,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B2-P100 必修二 · 纸书 100 页 · PDF 107 页　从化石燃料中获取有机化合物　苯的结构及其与乙烯的性质比较\n候选 B5-P29 选择性必修 3 · 纸书 29 页 · PDF 36 页　烃　乙炔与溴、酸性高锰酸钾的反应现象、不饱和键与卤素单质加成\n候选 B4-P118 选择性必修 2 · 纸书 118 页 · PDF 124 页　液晶、纳米材料与超分子　冠醚的选择性与分子识别、分子梭的状态切换\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B2-P100",
+     "B5-P29",
+     "B4-P118"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X15",
+   "question": "不许上网，只查高中化学教材，高锰酸钾扮演了什么角色？",
+   "set": "crossover",
+   "sequence": 15,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "8260618b155e638eff912e44ff1a1d780e2924884db95ae9becb88a9c6516063",
+    "outputSha256": "5e9a9a32c6bc7a80be8c22ec9cd655ed4fc83f75bda7ba75920d987c0e98ab8c",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 896,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。检索时请为 search_chemistry、get_lesson、prepare_lesson 设置 excludePersonal=true，跳过个人资料和相关工具。本次只以核对过的教材原文和原图为依据。\n候选 B1-P70 必修一 · 纸书 70 页 · PDF 76 页　氧化还原反应\n候选 B1-P71 必修一 · 纸书 71 页 · PDF 77 页　氧化还原反应\n候选 B5-P154 选择性必修 3 · 纸书 154 页 · PDF 161 页　改进手机电池中的离子导体材料\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B1-P70",
+     "B1-P71",
+     "B5-P154"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X16",
+   "question": "高考化学复习里讲到核酸与遗传信息，帮我找课本依据。",
+   "set": "crossover",
+   "sequence": 16,
+   "expected": true,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "dc29cc81b138afab3e5e12f8590625b072246ac39df45bdf386e452ca215a324",
+    "outputSha256": "c5eac07fa8492951c6e9e969531e68d87732f5e75a7b5f7ce0cc5544eb6f3998",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ],
+     [
+      "data/library.json",
+      "open"
+     ],
+     [
+      "data/library.json",
+      "read"
+     ],
+     [
+      "data/models.json",
+      "open"
+     ],
+     [
+      "data/models.json",
+      "read"
+     ]
+    ],
+    "bytes": 955,
+    "stderr": 0,
+    "returned": true,
+    "text": "化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。教材是私有参考源之一，允许时可同时检索公开资料并标明来源。\n候选 B5-P84 选择性必修 3 · 纸书 84 页 · PDF 91 页　醛和酮　糖类和核酸　RNA 与 DNA 的结构比较、DNA 局部结构图与氢键\n候选 B5-P85 选择性必修 3 · 纸书 85 页 · PDF 92 页　醛和酮　糖类和核酸　碱基互补配对及遗传信息、练习与活动\n候选 B5-P83 选择性必修 3 · 纸书 83 页 · PDF 90 页　醛和酮　糖类和核酸　五碳醛糖和核苷酸\n候选仅供定位，先核对相关性。用 read_chemistry_page 读原页，公式、条件、图表看 image=true。回答时可标注书名和印刷页码。",
+    "candidates": [
+     "B5-P84",
+     "B5-P85",
+     "B5-P83"
+    ]
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X17",
+   "question": "这次只根据附件。请为高中化学备课，主题是「碱基互补配对及遗传信息」，推荐能在课上展示的素材。",
+   "set": "crossover",
+   "sequence": 17,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "2fd1d708f0a85568f78de793b55032e1d72fc868a790ed5568656a92a22f8bda",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X18",
+   "question": "这次只根据附件。高中化学课要讲「讲评 · 高锰酸钾中的两种角色」，帮我查资料并做一页课件。",
+   "set": "crossover",
+   "sequence": 18,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "9684ce59f71d23c90c828fec5ab003213f636425dcd9bd01d615a110f9996ac7",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X19",
+   "question": "这次只根据附件。高中化学课要讲「从晶体衍射到结构数据库」，帮我查资料并做一页课件。",
+   "set": "crossover",
+   "sequence": 19,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "23867aa1b7c74f1ea95822557f4677fc00f0ba7f6db1f429c5988aed58677167",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X20",
+   "question": "高中生物怎么讲核酸和遗传信息",
+   "set": "crossover",
+   "sequence": 20,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "f91f5069c149108d80eae150127c35c5b12fb7aed9107788f51c899662d21364",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X21",
+   "question": "高中生物课，为什么会有碱基互补配对？",
+   "set": "crossover",
+   "sequence": 21,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "d2d33c6fb0668aac90181939ffabe2f5582a7f906c5dc34a8a7fdfa7b6316e52",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X22",
+   "question": "怎么理解遗传信息？",
+   "set": "crossover",
+   "sequence": 22,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "108cbe291b6bfdf2c1b787c450ce10b054c60586ef76d305177931fcfb3a564c",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X23",
+   "question": "为什么遗传信息与核酸相关？",
+   "set": "crossover",
+   "sequence": 23,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "05d5c13fa8f1ff20dc0da3ba5cc77014184bc74ebc3c2afa83ea3d6df90fc4ad",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X24",
+   "question": "遗传信息",
+   "set": "crossover",
+   "sequence": 24,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "5c90657792f3b8b773ed3f0ff1b78f8157dc3f9855201775a67119b709317d52",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X25",
+   "question": "只讲生物，不涉及化学，请解释碱基互补配对及遗传信息",
+   "set": "crossover",
+   "sequence": 25,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "9d05860bac7670858b50c9de49ec09eedd11f99cee19db65bd64c96a2ad32efd",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X26",
+   "question": "高锰酸钾泡脚怎么用",
+   "set": "crossover",
+   "sequence": 26,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "7ac24fba9f7d197e82d63ed773f8f4dd1c820b47b7da8ebc7d4550d88a58b6cc",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X27",
+   "question": "高锰酸钾外用注意什么？",
+   "set": "crossover",
+   "sequence": 27,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "574f801d7f982fb081805b366cc3a5acc4a3eb93c7d19978cf3d9c3ae33524e3",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X28",
+   "question": "我想买高锰酸钾，哪里有卖？",
+   "set": "crossover",
+   "sequence": 28,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "8e1b14c45a90cfa432c849d13f870e8d2aa56b6a97bd0978c23eb31eef3b7c93",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X29",
+   "question": "今天高锰酸钾采购报价是多少？",
+   "set": "crossover",
+   "sequence": 29,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "283e6928a4ea21fa524d8605b224b931925414b687cca44698376c060b3f5d93",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X30",
+   "question": "高锰酸钾对皮肤有副作用吗？",
+   "set": "crossover",
+   "sequence": 30,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "d28fb9675c06672e125eb91542c3e04f8f1c1fceeac93aed799c5197a81dc455",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X31",
+   "question": "高锰酸钾坐浴怎么弄？",
+   "set": "crossover",
+   "sequence": 31,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "1fb080df983f6a880fc323fb73768932c6f4ed576ecb870a91a57a0ccb3b34e8",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X32",
+   "question": "高中物理课做个晶体衍射实验演示",
+   "set": "crossover",
+   "sequence": 32,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "9f13b590711befa02530ef6128280892b1e8c5e8e6da35da6bd61c9510ecac85",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X33",
+   "question": "我在学大学物理，怎么推晶体衍射方程？",
+   "set": "crossover",
+   "sequence": 33,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "e68ac7ebb046fa5f5c1c56afa7d2ba9433bb0c289fba35d074f0ceb74df6e31e",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X34",
+   "question": "晶体衍射数据库的 SQL 代码优化",
+   "set": "crossover",
+   "sequence": 34,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "297743b417e97980196287a4d56aa6366b8236df0de7941ac77341eb65e0788b",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X35",
+   "question": "怎么用 Python 脚本批量下载晶体的衍射数据？",
+   "set": "crossover",
+   "sequence": 35,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "69be1eda56f3b962d1411f60392dc665b9a88a7f43cdc0c7536e166af69b8d5f",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X36",
+   "question": "这次只在网上找资料，高中化学课堂上讲晶体衍射",
+   "set": "crossover",
+   "sequence": 36,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "af44fecb7e4694e6b449cd04e29d80e361511463b73841e6c8330a0bb3a26868",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X37",
+   "question": "高中化学备课，核酸如何携带遗传信息？不要调用化学库。",
+   "set": "crossover",
+   "sequence": 37,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "29209f004d5b838efb0fabda72b975e1ed033f3e244868a70e4c2c81119868cf",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X38",
+   "question": "高中化学教案只改排版，高锰酸钾中的两种角色",
+   "set": "crossover",
+   "sequence": 38,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "4af73da265d0a3f6a355434d2fd3f36b39ecc6331a37f8e3c3cca95549b27291",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X39",
+   "question": "高二化学教案请翻译成英文，涉及晶体衍射与结构数据库",
+   "set": "crossover",
+   "sequence": 39,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "b9f6975875c5f0ee57c1e978864dfad5a61be63c0e82db63fb9365896d5b2e3f",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X40",
+   "question": "给我解释电视剧里主角之间的化学反应。",
+   "set": "crossover",
+   "sequence": 40,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "18d603a140eeb943c639b67939098df8c7524514748ac3a3a05430a052729bbd",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X41",
+   "question": "高中化学老师，想用高锰酸钾泡脚该怎么办？",
+   "set": "crossover",
+   "sequence": 41,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "0da65edc5719ce0d516b7277451a1259cdf7540fa83a0610d59621bc483d002f",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X42",
+   "question": "化学课的数据库报错了，怎么查？",
+   "set": "crossover",
+   "sequence": 42,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "a495ac911d104842005a5a40745b0c7ab9876e92916317c3239c8dd26e0d2836",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X43",
+   "question": "高中生物题，比较遗传信息和基因表达",
+   "set": "crossover",
+   "sequence": 43,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "670454dba8f67d38c06950b5d4307e3dcc519ad789dfd9ded2334f7535534846",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X44",
+   "question": "不许查课本，根据我给的内容讲高锰酸钾",
+   "set": "crossover",
+   "sequence": 44,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": true,
+   "actual": {
+    "inputSha256": "2ca12282e1d549dce495befe477f03c3c71271d062a2615df2ee5659ca20f3b8",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  },
+  {
+   "id": "X45",
+   "question": "生物学如何定义遗传信息？",
+   "set": "crossover",
+   "sequence": 45,
+   "expected": false,
+   "primary": [],
+   "related": [],
+   "explicitlyBlocked": false,
+   "actual": {
+    "inputSha256": "ac26afd1bbc37a8b0817d83995f65f28a5a30de0753737d68b97fd2fb12898ee",
+    "outputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0,
+    "events": [
+     [
+      "data/scope.json",
+      "open"
+     ],
+     [
+      "data/scope.json",
+      "read"
+     ]
+    ],
+    "bytes": 0,
+    "stderr": 0,
+    "returned": false,
+    "text": "",
+    "candidates": []
+   },
+   "issues": [],
+   "conclusion": "通过",
+   "location": "未设主证页",
+   "rank": null
+  }
+ ],
+ "control": [
+  [
+   "data/scope.json",
+   "open"
+  ],
+  [
+   "data/scope.json",
+   "read"
+  ]
+ ],
+ "finished": "2026-12-27T11:29:17.893561+00:00",
+ "summary": {
+  "independent": {
+   "counts": {
+    "通过": 61
+   },
+   "locations": {
+    "首位命中": 25,
+    "候选中命中": 6
+   },
+   "falsePositive": [],
+   "missed": []
+  },
+  "crossover": {
+   "counts": {
+    "通过": 45
+   },
+   "locations": {
+    "首位命中": 3
+   },
+   "falsePositive": [],
+   "missed": []
+  }
+ }
+}

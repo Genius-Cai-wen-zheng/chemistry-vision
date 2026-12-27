@@ -1,0 +1,618 @@
+{
+  "manifest": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+  "routes": [
+    {
+      "kind": "Code",
+      "build": "1.0.0-2288ce7ae9",
+      "application": "1.0.0-2288ce7ae9",
+      "checks": [
+        {
+          "base": "demos/ions",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "氯化银沉淀"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "氯化银沉淀"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "122"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "双液铜锌原电池"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "双液铜锌原电池"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "312"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 3,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "电解熔融氯化钠"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "电解熔融氯化钠"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "313"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "工业合成氨"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "工业合成氨"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "324"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "元素周期表"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "元素周期表"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "412"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "强酸强碱滴定"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "强酸强碱滴定"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "334"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        }
+      ]
+    },
+    {
+      "kind": "Work",
+      "build": "1.0.0-2288ce7ae9",
+      "application": "1.0.0-2288ce7ae9",
+      "checks": [
+        {
+          "base": "demos/ions",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "氯化银沉淀"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "氯化银沉淀"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "122"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "双液铜锌原电池"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "双液铜锌原电池"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "312"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 3,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "电解熔融氯化钠"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "电解熔融氯化钠"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "313"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "工业合成氨"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "工业合成氨"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "324"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "元素周期表"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "元素周期表"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "412"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "强酸强碱滴定"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "强酸强碱滴定"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "334"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        }
+      ]
+    },
+    {
+      "kind": "Work",
+      "build": "1.0.0-cc62538037",
+      "application": "1.0.0-2288ce7ae9",
+      "checks": [
+        {
+          "base": "demos/ions",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "氯化银沉淀"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "氯化银沉淀"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "122"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "双液铜锌原电池"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "双液铜锌原电池"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "312"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 3,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "电解熔融氯化钠"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "电解熔融氯化钠"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "313"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "工业合成氨"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "工业合成氨"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "324"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "元素周期表"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "元素周期表"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "412"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "强酸强碱滴定"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "强酸强碱滴定"
+            ]
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "334"
+          },
+          "visibleByDefault": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        }
+      ]
+    }
+  ],
+  "defaultChecks": 54,
+  "excludedChecks": 54,
+  "selectedExport": {
+    "base": "table",
+    "formats": [
+      "html",
+      "json",
+      "png",
+      "svg"
+    ],
+    "copiedSource": "B4-P16",
+    "reviewFieldsAbsent": true,
+    "privateMarkersAbsent": 3,
+    "publicJsonAndHtmlMatch": true
+  },
+  "bytes": 1707593728
+}

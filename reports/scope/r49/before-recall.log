@@ -1,0 +1,44 @@
+verified test runtime linux-amd64 f00447116dbb198306bdc84c9c01eb51d46bdc6ad18e07ebdc913e131a6628e6
+lesson/523/19 ['B5-P85', 'B5-P84', 'B4-P75'] ['explore/x5-pairing', 'lab/mol/ribose', 'lab/mol/deoxyribose', 'lab/mol/adenine', 'lab/mol/guanine']
+explore/x1-walk123 ['B2-P100', 'B5-P29', 'B2-P98'] ['explore/x1-walk123', 'explore/x1-walk121', 'explore/x5-walk521', 'explore/x5-walk513', 'demos/organic/197']
+explore/x4-structuredb ['B4-P123', 'B4-P92', 'B4-P124'] ['explore/x4-structuredb', 'explore/x4-celldiffraction', 'explore/x4-bragg', 'explore/x1-artemisinin', 'explore/x4-density']
+{'total': 3, 'source1': 2, 'visual1': 3, 'source3': 2, 'visual5': 3, 'joint': 2}
+{'total': 100, 'source1': 65, 'visual1': 91, 'source3': 73, 'visual5': 98, 'joint': 71}
+{'total': 200, 'source1': 121, 'visual1': 178, 'source3': 150, 'visual5': 195, 'joint': 145}
+{'total': 300, 'source1': 185, 'visual1': 267, 'source3': 235, 'visual5': 293, 'joint': 228}
+{'total': 400, 'source1': 253, 'visual1': 359, 'source3': 321, 'visual5': 390, 'joint': 311}
+{'total': 500, 'source1': 314, 'visual1': 444, 'source3': 396, 'visual5': 485, 'joint': 381}
+{'total': 600, 'source1': 379, 'visual1': 532, 'source3': 474, 'visual5': 582, 'joint': 457}
+{'total': 700, 'source1': 444, 'visual1': 618, 'source3': 554, 'visual5': 677, 'joint': 532}
+{'total': 800, 'source1': 505, 'visual1': 704, 'source3': 636, 'visual5': 773, 'joint': 610}
+{'total': 900, 'source1': 577, 'visual1': 792, 'source3': 716, 'visual5': 866, 'joint': 683}
+{'total': 1000, 'source1': 644, 'visual1': 878, 'source3': 797, 'visual5': 957, 'joint': 755}
+{'total': 1100, 'source1': 710, 'visual1': 968, 'source3': 876, 'visual5': 1054, 'joint': 832}
+{'total': 1200, 'source1': 772, 'visual1': 1056, 'source3': 956, 'visual5': 1152, 'joint': 910}
+{'total': 1300, 'source1': 848, 'visual1': 1149, 'source3': 1043, 'visual5': 1249, 'joint': 994}
+{'total': 1400, 'source1': 915, 'visual1': 1236, 'source3': 1121, 'visual5': 1344, 'joint': 1067}
+{'total': 1500, 'source1': 968, 'visual1': 1322, 'source3': 1190, 'visual5': 1440, 'joint': 1132}
+{'total': 1600, 'source1': 1025, 'visual1': 1403, 'source3': 1262, 'visual5': 1536, 'joint': 1200}
+{'total': 1700, 'source1': 1085, 'visual1': 1497, 'source3': 1336, 'visual5': 1634, 'joint': 1272}
+{'total': 1800, 'source1': 1144, 'visual1': 1588, 'source3': 1408, 'visual5': 1732, 'joint': 1342}
+{'total': 1900, 'source1': 1218, 'visual1': 1672, 'source3': 1492, 'visual5': 1828, 'joint': 1422}
+{'total': 2000, 'source1': 1286, 'visual1': 1760, 'source3': 1572, 'visual5': 1922, 'joint': 1496}
+{'total': 2100, 'source1': 1347, 'visual1': 1854, 'source3': 1649, 'visual5': 2021, 'joint': 1572}
+{'total': 2122, 'source1': 1363, 'visual1': 1872, 'source3': 1668, 'visual5': 2041, 'joint': 1590}
+Traceback (most recent call last):
+  File "$BUILD_ROOT/tools/title_recall.py", line 105, in <module>
+    if __name__=='__main__':asyncio.run(main())
+                            ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "$BUILD_ROOT/tools/title_recall.py", line 104, in main
+    assert doc['counts']['total']['joint']==len(cases),'missing declared page or related visual in lookup window'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: missing declared page or related visual in lookup window

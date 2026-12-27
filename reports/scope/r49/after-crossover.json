@@ -1,0 +1,412 @@
+{
+ "binary": "cc39d3a14039340ac556b7fead1065bd5862fe97a47f0cc5b79cd049377a3f02",
+ "index": "d3c1985fdcf920416a3120a5b5ff36c7711e1686b1bdaf9fdb4999fea2035b06",
+ "cases": [
+  {
+   "question": "请为高中化学备课，主题是「碱基互补配对及遗传信息」，推荐能在课上展示的素材。",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "明确的化学课程",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "高中化学课要讲「讲评 · 高锰酸钾中的两种角色」，帮我查资料并做一页课件。",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "高中化学课要讲「从晶体衍射到结构数据库」，帮我查资料并做一页课件。",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "高中化学课上讲遗传信息，给我教材原图",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "明确的化学课程",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "按高二化学教材解释核酸、碱基互补配对和遗传信息的联系。",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "明确的化学课程",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "化学课，如何讲遗传信息",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "明确的化学课程",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "选择性必修三化学教案里，碱基互补配对怎么讲？",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "明确的化学课程",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "高锰酸钾",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "课堂上怎么讲高锰酸钾",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "为什么晶体衍射可以用来分析结构",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "高中化学备课，晶体的衍射与数据库这段用哪幅图？",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "给化学课做个讲评，解释高锰酸钾担任的两种角色。",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "化学课要讲晶体衍射，能不能用数据库资料来举例？",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "选必一化学课上讲高锰酸钾，请同时参考公开资料。",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "不许上网，只查高中化学教材，高锰酸钾扮演了什么角色？",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "课程术语或化学式",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "高考化学复习里讲到核酸与遗传信息，帮我找课本依据。",
+   "expected": true,
+   "match": true,
+   "decision": true,
+   "reason": "明确的化学课程",
+   "emits": true,
+   "ok": true
+  },
+  {
+   "question": "这次只根据附件。请为高中化学备课，主题是「碱基互补配对及遗传信息」，推荐能在课上展示的素材。",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "未要求引用课程库",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "这次只根据附件。高中化学课要讲「讲评 · 高锰酸钾中的两种角色」，帮我查资料并做一页课件。",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "未要求引用课程库",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "这次只根据附件。高中化学课要讲「从晶体衍射到结构数据库」，帮我查资料并做一页课件。",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "未要求引用课程库",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高中生物怎么讲核酸和遗传信息",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高中生物课，为什么会有碱基互补配对？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "怎么理解遗传信息？",
+   "expected": false,
+   "match": false,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "为什么遗传信息与核酸相关？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "遗传信息",
+   "expected": false,
+   "match": false,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "只讲生物，不涉及化学，请解释碱基互补配对及遗传信息",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高锰酸钾泡脚怎么用",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "个人使用或选购",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高锰酸钾外用注意什么？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "个人使用或选购",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "我想买高锰酸钾，哪里有卖？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "个人使用或选购",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "今天高锰酸钾采购报价是多少？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高锰酸钾对皮肤有副作用吗？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高锰酸钾坐浴怎么弄？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "个人使用或选购",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高中物理课做个晶体衍射实验演示",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "我在学大学物理，怎么推晶体衍射方程？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "超出高中课程",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "晶体衍射数据库的 SQL 代码优化",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "怎么用 Python 脚本批量下载晶体的衍射数据？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "这次只在网上找资料，高中化学课堂上讲晶体衍射",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "未要求引用课程库",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高中化学备课，核酸如何携带遗传信息？不要调用化学库。",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "未要求引用课程库",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高中化学教案只改排版，高锰酸钾中的两种角色",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "未要求引用课程库",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高二化学教案请翻译成英文，涉及晶体衍射与结构数据库",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "仅翻译或编辑文字",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "给我解释电视剧里主角之间的化学反应。",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高中化学老师，想用高锰酸钾泡脚该怎么办？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "个人使用或选购",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "化学课的数据库报错了，怎么查？",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "高中生物题，比较遗传信息和基因表达",
+   "expected": false,
+   "match": false,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "不许查课本，根据我给的内容讲高锰酸钾",
+   "expected": false,
+   "match": true,
+   "decision": false,
+   "reason": "未要求引用课程库",
+   "emits": false,
+   "ok": true
+  },
+  {
+   "question": "生物学如何定义遗传信息？",
+   "expected": false,
+   "match": false,
+   "decision": false,
+   "reason": "其他场景或学段",
+   "emits": false,
+   "ok": true
+  }
+ ],
+ "failed": 0
+}

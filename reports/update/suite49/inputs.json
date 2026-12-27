@@ -1,0 +1,243 @@
+{
+ "start": "2026-12-27T12:18:34.555828+00:00",
+ "manifest": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+ "probe": "a92d6f70de8e829488918ee2d254326e76f0404cf23414c7914dffbe4c45650b",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "application": {
+  "dist/chemview.exe": "8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733",
+  "work/chemview": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+  "work/build/scene-version.json": "9a713f68ac8a180d10ab7e027b051f11b80cf6375d55b3fab2e11cd8e49bcc30",
+  "dist/01-打开化学视界.cmd": "dff5ad37cfe75a7ed6194359c0957f09c942e398624294ad5207137e1e8393a2",
+  "dist/10-希沃课堂演练.cmd": "ea224dc171c294648a2dfd3edbba39f492edf9daeff9c70c8f7863af29592c96",
+  "dist/11-分子的空间结构与极性.cmd": "275b132b645f0d23ad3cd07a675f557c0aa5cea47a9c5bff681862edaa905357"
+ },
+ "entries": 17215,
+ "totalBytes": 1604044754,
+ "pairs": "627425c6a09aaee538558e28af99174933a0ce266a595dbe4f7da617fa727cd7",
+ "sourcePages": "f533a7f5fbff39fd351250b2a24ac466e5a31ee6554b91ec5cad7a81dd31641e",
+ "localImages": 778,
+ "distFiles": 17997,
+ "inputs": {
+  "src/inline3d.js": "b30bf0b0f2cbdb28a0360818f4c896aaaee54fbc46d8cb79496e9cf85fd9d7a1",
+  "src/render3d.js": "84a0ff2a900e018f1d88aba597430dcfaa41bf3b869a17e57ea1dc0e5af198ad",
+  "src/stage.js": "255fd66d2653d8f49569d5320ea84404e3313f2d2a6a970fe8d7c3791cf36c3d"
+ },
+ "probeSha256": {
+  "presentation.py": "c25317f36ac34e7c9f0282dfbb61c787672f09eea46362a722cf02f0ad92f869",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab",
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "portable.py": "023b6e8ef7a98887cce1fb591ff5265e06a09e25e8cf7dec41a7dea67405b8ac",
+  "touch.py": "d8f7c46689ae9e0d5c8936ce6656788d381aba671dd8638238a91e4cfd682712",
+  "inline_export.py": "10ee641da562d7cccbd198b1e6f66300a92a6567117b9d5c0f1d403134b5ee52",
+  "inline_gestures.py": "71c595385fdebda5643529b45e5a5c6b0a17d2ac3a36d01a1d4408d460e6354f",
+  "app_pen.py": "812e70a04770ba0e8f93638448444c3450050d90eaf9a2297ae50bad699639b4",
+  "lesson_touch.py": "6dd01d618cccea505329e52a19c4e5e2f8b767538a00088dee82df7f7aa807c4",
+  "app_fast.py": "5bd8b8bbaa7fd4b837aae452b559e3b56327be0c361766852229fd451f20d5ed",
+  "renderer.py": "dc4b1fd99d91f3b82f32f72b982203beeb165949c62a836d409533d0a3c0775d",
+  "browser_modes.py": "6a0cb44db873b4712ab667a47c6c672acc49225371d6cd01ccf887b575286335",
+  "board.py": "df77ac67166231293e16316677f0990ae72cc93a50e5a73ca94d5d61ceb6cbf8",
+  "baseline.py": "6fc8fb4e4588fcb37634627cb90deb1101df793cae2b011662d9aea65a6cacf5",
+  "reactions.py": "a3762f6b9e7beee8e5df313c4af236156d9f235584345726a8b458bdf32f621f",
+  "field.py": "4cc09633bbd5237e89b9dda8de5d0263115e5f5b17cb8233f0e8cf5a75abf8d3",
+  "field_export.py": "3e4bbbd24fd6edbeae231b923ed0325c67f97af24dac8f8794541299bfaa47de",
+  "step_references.py": "a3f85f4f67899d09b1675f470037cdea6c4411a3aaa32147523bb9f94f3d26bf",
+  "printed_pages.py": "12abd67ad18d6f6c5aaad95a0b51cee84be14c9fd420c1bffcbe5abe69fc8b7b",
+  "launchers.py": "8c489e68a333854c8685b83c09f1425025a603764ea58ed3622d212f37bf3ece",
+  "movie_stream.py": "f5e6bdfb434fa20c8e78681027539b68b3164c0869da2995467907df2c534400",
+  "lesson_files.py": "aafc630c831a4411f06271ac36aff75c136ed4e2f46662c5263a1b7404f3338b",
+  "scope_boundary.py": "a994933e50d266d73e61a9e358e2ec5fe7f6c0ea7d07a0a4f3d4668eabdc47b3",
+  "panels.py": "863726e428f0f318834ebe2c6a8afadf18f1eb4a91d45fb5d9c15d46dc907841",
+  "review_sources.py": "fedeed7a4c8349c5410d40c374399b9f429bc5a45f7e65cc935afdcfbbba64ba",
+  "step_pages.py": "66af3eb8eccd62eb6ad752791c607c85b420a4f1258af3a120cbc4904adcf07c"
+ },
+ "exports": {
+  "inline-export/V01.html": {
+   "sha256": "9c7c164b9a1dd8dec4e00d1539f13744b772dc243ab41bb24d7497e4964f1fa9",
+   "bytes": 4401417
+  },
+  "inline-export/V02.html": {
+   "sha256": "3a245a02d21d692a94a0c68903976e5529f5b5475e0d3eb2a079fe8f89d5d33c",
+   "bytes": 3824679
+  },
+  "inline-export/V03.html": {
+   "sha256": "1dadd722f7b00a6f2c192015c336d50572c029fc90459e574404f115eea986e2",
+   "bytes": 3892759
+  },
+  "inline-export/V04.html": {
+   "sha256": "5f1d168ec5fa014a2b6ed258f22bf1143963680ffa308e2ab7aadf135a58961e",
+   "bytes": 4719144
+  },
+  "inline-export/V05.html": {
+   "sha256": "042f0c08b0787709c07361dcb6db4ca508fe7bb58df64898836afbaf30be8106",
+   "bytes": 3822680
+  },
+  "inline-export/V06.html": {
+   "sha256": "6fcfbf910b45b7eb96a0242c0950b792f7653d8a58870e1b8da5abf1f00b3a2d",
+   "bytes": 4140455
+  },
+  "inline-export/V07.html": {
+   "sha256": "b87ce7613078ed2188942f3d2354c406ce70bb0033a12de0b543e85b2722799d",
+   "bytes": 3783165
+  },
+  "inline-export/V08.html": {
+   "sha256": "e977ecbde3d8604c2fba46ba8910974752ebee45c644f2d45afebb227dd5bd62",
+   "bytes": 4928819
+  },
+  "inline-export/V09.html": {
+   "sha256": "3151ffb84623e13234d0bfc11c001c34d3dce449cd9ed5adbdf5c9bfcf9309a4",
+   "bytes": 3862405
+  },
+  "inline-export/V10.html": {
+   "sha256": "63cdf4164f03b4d0f237259d818f930c3461688370237167da7fa7ce4522fc07",
+   "bytes": 3804298
+  },
+  "inline-export/V11.html": {
+   "sha256": "6d5a53dc64236491f34a0c2d2fa8961e572aaa741a4ed8a1df7deaf9aaddb844",
+   "bytes": 3805330
+  },
+  "inline-export/V12.html": {
+   "sha256": "cc1de3341b04ac3cf9272cb6ace98072b526176721ed84f7ce74366e70ccda7a",
+   "bytes": 3820030
+  },
+  "inline-export/materials.json": {
+   "sha256": "8c17f2a417b9f96fdea78394965d3f2bdf0c1a11df95d2bd3a71bf9e035b2fa9",
+   "bytes": 22466
+  },
+  "presentation/V01.glb": {
+   "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+   "bytes": 59052
+  },
+  "presentation/V01.html": {
+   "sha256": "9c7c164b9a1dd8dec4e00d1539f13744b772dc243ab41bb24d7497e4964f1fa9",
+   "bytes": 4401417
+  },
+  "presentation/V01.json": {
+   "sha256": "b0fc5774b17bc1ff1625cc5293c36caa797994144845d173ffe8d638b799a809",
+   "bytes": 1302
+  },
+  "presentation/V01.mp4": {
+   "sha256": "185d95939210d9e7e76136eb9c0b70b226327f22f421fb24486e9e26bae13da6",
+   "bytes": 232460
+  },
+  "presentation/V01.png": {
+   "sha256": "22e5a8777fa6bcfa789c9488b2bb48404bfc4bb936fc2230917cda42ec7c3e88",
+   "bytes": 441814
+  },
+  "presentation/V02.glb": {
+   "sha256": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e",
+   "bytes": 72920
+  },
+  "presentation/V02.html": {
+   "sha256": "1dadd722f7b00a6f2c192015c336d50572c029fc90459e574404f115eea986e2",
+   "bytes": 3892759
+  },
+  "presentation/V02.json": {
+   "sha256": "673b3b03271fa4325294cf0c63e9dae409675f6514042ff0477fce44cf3bc916",
+   "bytes": 3420
+  },
+  "presentation/V02.mp4": {
+   "sha256": "0d2ad6b6643bcbc1f0999c569862d76a6c7ee589042d712af008f6fdca0b7141",
+   "bytes": 636210
+  },
+  "presentation/V02.png": {
+   "sha256": "6632afb6a06e8f7cc60c8653e1df1e467a4161b8e48ea30ca5ea43265588988a",
+   "bytes": 671900
+  },
+  "presentation/V03.html": {
+   "sha256": "b6b16fbc7df6329d12c95703fdfa2f078f427b1c94fad8bcdd288e15e26638fe",
+   "bytes": 4056960
+  },
+  "presentation/V03.mp4": {
+   "sha256": "888ef1a3a73eec1f3a417f0cbceecdd9f2a4d7255abc4e898fddbc106300ed5c",
+   "bytes": 977220
+  },
+  "presentation/V03.png": {
+   "sha256": "fe182be388c9603fe6fcf4d92c50b5f6220d94cca467ce946c7a26de6dd656be",
+   "bytes": 495277
+  },
+  "presentation/V04.html": {
+   "sha256": "8a316868e9e213128b333aa797b867e869655cb1b69df908c313492a43df26c0",
+   "bytes": 4226566
+  },
+  "presentation/V04.mp4": {
+   "sha256": "5c33eb6dbb3ad1e0c95a9c04fb9fc8503104a2dcbe39960a488928e717a31f0c",
+   "bytes": 438282
+  },
+  "presentation/V04.png": {
+   "sha256": "44d27c0e031964c0e43f5d08bcb0c5e9d22e4c03df677b09578fb6c020566c9b",
+   "bytes": 759999
+  },
+  "presentation/V05.html": {
+   "sha256": "e977ecbde3d8604c2fba46ba8910974752ebee45c644f2d45afebb227dd5bd62",
+   "bytes": 4928819
+  },
+  "presentation/V05.png": {
+   "sha256": "a0ce9913d2af1b2c840943e7ad97883d0a9cba846bd3cf5de116c9b0f54ce7ea",
+   "bytes": 513049
+  },
+  "presentation/V06.html": {
+   "sha256": "a740b6f2d15a4444981aa759ee81fe5917ceb5630c3f628a2b391c4dcb7a02d5",
+   "bytes": 3758587
+  },
+  "presentation/V06.png": {
+   "sha256": "9786c367f7d0eca604a5e03cdd75b6b76dc57fe60c92fcf5c3330e4d6f45e753",
+   "bytes": 551964
+  },
+  "presentation/iframe-test.html": {
+   "sha256": "4dd2ce67b019f31b09ca92ddc04da0517d2a7022341e5c1e02c83ccece0566f7",
+   "bytes": 997
+  },
+  "presentation/inserted.json": {
+   "sha256": "d3e1de69ebf74f7ec49b1654a809bc2b38b8f41dcd4f76c56018d7871652ee56",
+   "bytes": 941
+  },
+  "presentation/materials.json": {
+   "sha256": "7736785006986548de0ea74dafe54697fc7bc5e9faff509adbec42be2ace5b5c",
+   "bytes": 14183
+  },
+  "presentation/placements.json": {
+   "sha256": "5f9cfdc7b3a34afaf20b96980b8c0ef278cd8f11aa0c44b3d3f5007c5cba48aa",
+   "bytes": 872
+  },
+  "presentation/slide1.png": {
+   "sha256": "f245b2e5174806c775ac4154f74eea7f3ab7c168e85da56067708016d747bf0c",
+   "bytes": 246610
+  },
+  "presentation/slide2.png": {
+   "sha256": "19e1f4b1b5b208742b1f5cdf3313f609a7733081d7ede5f00bb96f81c7935d86",
+   "bytes": 158179
+  },
+  "presentation/slide3.png": {
+   "sha256": "bec91a153f49d995906ccf128f52aa8c5eaacc9f0e9ae164bdf5c1eb19217d75",
+   "bytes": 171525
+  },
+  "presentation/独立演示测试.pptx": {
+   "sha256": "a87ccd2878e216b7b1e9a93c440d3bc8e65b2e1a68485851860d0f7decd291a5",
+   "bytes": 30861
+  },
+  "presentation/集成验证.pdf": {
+   "sha256": "1832fb5f51ca0bed24634c5cf857137b323b12b7767a2a1025d0b660140a49a3",
+   "bytes": 652142
+  },
+  "presentation/集成验证.pptx": {
+   "sha256": "ca07354a7505155028e2a5282f9f207209fe7cc1b0ef4d0ca86607c6c5a77c19",
+   "bytes": 4457302
+  }
+ },
+ "selection": {
+  "独立演示测试.pptx": "a87ccd2878e216b7b1e9a93c440d3bc8e65b2e1a68485851860d0f7decd291a5",
+  "集成验证.pptx": "ca07354a7505155028e2a5282f9f207209fe7cc1b0ef4d0ca86607c6c5a77c19",
+  "V01.html": "9c7c164b9a1dd8dec4e00d1539f13744b772dc243ab41bb24d7497e4964f1fa9",
+  "V02.html": "1dadd722f7b00a6f2c192015c336d50572c029fc90459e574404f115eea986e2",
+  "V03.html": "b6b16fbc7df6329d12c95703fdfa2f078f427b1c94fad8bcdd288e15e26638fe",
+  "V05.html": "e977ecbde3d8604c2fba46ba8910974752ebee45c644f2d45afebb227dd5bd62",
+  "iframe-test.html": "4dd2ce67b019f31b09ca92ddc04da0517d2a7022341e5c1e02c83ccece0566f7"
+ },
+ "end": "2026-12-27T12:18:44.236498+00:00",
+ "zipSha256": "58eace6559b90e349fff2f0eb789f0e75531c191fd6806c8f4d47977329450dc"
+}

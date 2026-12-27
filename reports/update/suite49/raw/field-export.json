@@ -1,0 +1,503 @@
+{
+ "started": "2026-12-27T12:14:40.853718+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/field_export.py --out work/seewo-audit/current",
+ "input": {
+  "dist/app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "dist/app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "work/build/scene-version.json": "9a713f68ac8a180d10ab7e027b051f11b80cf6375d55b3fab2e11cd8e49bcc30"
+ },
+ "cases": [
+  {
+   "id": "rehearsal/default",
+   "severity": "P0",
+   "expected": "未确认现场硬件时，即使点按通过也导出八项待实机验证。",
+   "actual": {
+    "scope": "检查导出记录和附件索引。代码不能证明现场设备、视频真实性、手感与后排可读性，需由独立验收人对照原件。",
+    "samplingSeconds": 0.81,
+    "observed": {
+     "reconstructedTrips": 0,
+     "scenes": [
+      "lab/mol/H2O"
+     ],
+     "eventCounts": {
+      "pointerdown": 1,
+      "pointerup": 1,
+      "lostpointercapture": 1
+     }
+    },
+    "metrics": {
+     "offlineColdStartMs": null,
+     "screenResponseMs": null,
+     "touchToFrameMs": 31.4,
+     "frameP95Ms": null,
+     "memoryBefore": null,
+     "memoryAfter": null,
+     "sampleCount": 0,
+     "touchCount": 1,
+     "switchCount": 0
+    },
+    "cases": [
+     {
+      "id": "OFFLINE",
+      "severity": "P0",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab/mol/H2O → demos/motion",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过",
+       "offlineColdStartMs 未取得有效读数"
+      ]
+     },
+     {
+      "id": "TOUCH",
+      "severity": "P1",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab/mol/H2O",
+      "evidence": "",
+      "pending": [
+       "evidence 缺失或占位",
+       "教师未标通过",
+       "pointermove 缺少事件，需另验系统级触摸",
+       "pointercancel 缺少事件，需另验系统级触摸"
+      ]
+     },
+     {
+      "id": "BUTTONS",
+      "severity": "P1",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab/mol/H2O/NH3",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过"
+      ]
+     },
+     {
+      "id": "FULLSCREEN",
+      "severity": "P1",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab/mol/C6H6 → demos/ions",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过",
+       "全屏进入、退出、重进记录不足"
+      ]
+     },
+     {
+      "id": "LASTROW",
+      "severity": "P1",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab/mol/H2O/NH3 → demos/ions",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过"
+      ]
+     },
+     {
+      "id": "STABILITY",
+      "severity": "P0",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab → demos → lab × 20",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过",
+       "memoryBefore 未取得有效读数",
+       "memoryAfter 未取得有效读数",
+       "不足二十轮完整往返"
+      ]
+     },
+     {
+      "id": "METRICS",
+      "severity": "P2",
+      "teacherConclusion": "待实机验证",
+      "resource": "运行环境与实拍视频",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过",
+       "screenResponseMs 未取得有效读数",
+       "frameP95Ms 未取得有效读数",
+       "offlineColdStartMs 未取得有效读数",
+       "sampleCount 未取得有效读数"
+      ]
+     },
+     {
+      "id": "TEACH",
+      "severity": "P0",
+      "teacherConclusion": "待实机验证",
+      "resource": "demos/ions",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过"
+      ]
+     }
+    ],
+    "attachmentSha256": {},
+    "invalid": [],
+    "pending": [
+     "model 缺失或占位",
+     "os 缺失或占位",
+     "browser 缺失或占位",
+     "resolution 缺失或占位",
+     "osScale 缺失或占位",
+     "未声明已在实际教室的希沃设备上操作",
+     "无头浏览器记录不能代替教师真机操作",
+     "需复核实际页面或人工记录 demos/ions, demos/motion, lab/mol/C6H6, lab/mol/H2O/NH3",
+     "OFFLINE 记录不完整",
+     "TOUCH 记录不完整",
+     "BUTTONS 记录不完整",
+     "FULLSCREEN 记录不完整",
+     "LASTROW 记录不完整",
+     "STABILITY 记录不完整",
+     "METRICS 记录不完整",
+     "TEACH 记录不完整"
+    ],
+    "warnings": [],
+    "reportedFailures": [],
+    "conclusion": "待实机验证"
+   },
+   "evidence": "field-export/pending.png",
+   "steps": "打开 #rehearsal，开始演练，返回第二项点「通过」后导出。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "rehearsal/explicit-failure",
+   "severity": "P0",
+   "expected": "模拟选定的失败应在导出时保留。",
+   "actual": {
+    "scope": "检查导出记录和附件索引。代码不能证明现场设备、视频真实性、手感与后排可读性，需由独立验收人对照原件。",
+    "samplingSeconds": 1.07,
+    "observed": {
+     "reconstructedTrips": 0,
+     "scenes": [
+      "lab/mol/H2O"
+     ],
+     "eventCounts": {
+      "pointerdown": 1,
+      "pointerup": 1,
+      "lostpointercapture": 1
+     }
+    },
+    "metrics": {
+     "offlineColdStartMs": null,
+     "screenResponseMs": null,
+     "touchToFrameMs": 31.4,
+     "frameP95Ms": null,
+     "memoryBefore": null,
+     "memoryAfter": null,
+     "sampleCount": 0,
+     "touchCount": 1,
+     "switchCount": 0
+    },
+    "cases": [
+     {
+      "id": "OFFLINE",
+      "severity": "P0",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab/mol/H2O → demos/motion",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过",
+       "offlineColdStartMs 未取得有效读数"
+      ]
+     },
+     {
+      "id": "TOUCH",
+      "severity": "P1",
+      "teacherConclusion": "失败",
+      "resource": "lab/mol/H2O",
+      "evidence": "",
+      "pending": [
+       "evidence 缺失或占位",
+       "pointermove 缺少事件，需另验系统级触摸",
+       "pointercancel 缺少事件，需另验系统级触摸"
+      ]
+     },
+     {
+      "id": "BUTTONS",
+      "severity": "P1",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab/mol/H2O/NH3",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过"
+      ]
+     },
+     {
+      "id": "FULLSCREEN",
+      "severity": "P1",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab/mol/C6H6 → demos/ions",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过",
+       "全屏进入、退出、重进记录不足"
+      ]
+     },
+     {
+      "id": "LASTROW",
+      "severity": "P1",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab/mol/H2O/NH3 → demos/ions",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过"
+      ]
+     },
+     {
+      "id": "STABILITY",
+      "severity": "P0",
+      "teacherConclusion": "待实机验证",
+      "resource": "lab → demos → lab × 20",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过",
+       "memoryBefore 未取得有效读数",
+       "memoryAfter 未取得有效读数",
+       "不足二十轮完整往返"
+      ]
+     },
+     {
+      "id": "METRICS",
+      "severity": "P2",
+      "teacherConclusion": "待实机验证",
+      "resource": "运行环境与实拍视频",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过",
+       "screenResponseMs 未取得有效读数",
+       "frameP95Ms 未取得有效读数",
+       "offlineColdStartMs 未取得有效读数",
+       "sampleCount 未取得有效读数"
+      ]
+     },
+     {
+      "id": "TEACH",
+      "severity": "P0",
+      "teacherConclusion": "待实机验证",
+      "resource": "demos/ions",
+      "evidence": "",
+      "pending": [
+       "actual 缺失或占位",
+       "evidence 缺失或占位",
+       "教师未标通过"
+      ]
+     }
+    ],
+    "attachmentSha256": {},
+    "invalid": [],
+    "pending": [
+     "model 缺失或占位",
+     "os 缺失或占位",
+     "browser 缺失或占位",
+     "resolution 缺失或占位",
+     "osScale 缺失或占位",
+     "未声明已在实际教室的希沃设备上操作",
+     "无头浏览器记录不能代替教师真机操作",
+     "需复核实际页面或人工记录 demos/ions, demos/motion, lab/mol/C6H6, lab/mol/H2O/NH3",
+     "OFFLINE 记录不完整",
+     "TOUCH 记录不完整",
+     "BUTTONS 记录不完整",
+     "FULLSCREEN 记录不完整",
+     "LASTROW 记录不完整",
+     "STABILITY 记录不完整",
+     "METRICS 记录不完整",
+     "TEACH 记录不完整"
+    ],
+    "warnings": [],
+    "reportedFailures": [
+     "TOUCH"
+    ],
+    "conclusion": "失败"
+   },
+   "evidence": "field-export/marked-failure.png",
+   "steps": "同一桌面测试，选择第二项失败后导出。这是故意注入的标记。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "field-check/重复项目",
+   "severity": "P0",
+   "expected": "检查器不授予真机通过，并识别 重复项目",
+   "actual": [
+    "现场记录的检查项有漏项、重复或未知编号"
+   ],
+   "evidence": "field-export.json",
+   "steps": "python -B acceptance/field_export.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "field-check/版本不匹配",
+   "severity": "P0",
+   "expected": "检查器不授予真机通过，并识别 版本不匹配",
+   "actual": [
+    "model 缺失或占位",
+    "os 缺失或占位",
+    "browser 缺失或占位",
+    "resolution 缺失或占位",
+    "osScale 缺失或占位",
+    "build 与本次复验版本不同，需保留现场原版本另验",
+    "未声明已在实际教室的希沃设备上操作",
+    "无头浏览器记录不能代替教师真机操作",
+    "需复核实际页面或人工记录 demos/ions, demos/motion, lab/mol/C6H6, lab/mol/H2O/NH3",
+    "OFFLINE 记录不完整",
+    "TOUCH 记录不完整",
+    "BUTTONS 记录不完整",
+    "FULLSCREEN 记录不完整",
+    "LASTROW 记录不完整",
+    "STABILITY 记录不完整",
+    "METRICS 记录不完整",
+    "TEACH 记录不完整"
+   ],
+   "evidence": "field-export.json",
+   "steps": "python -B acceptance/field_export.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "field-check/往返次数与页面不符",
+   "severity": "P0",
+   "expected": "检查器不授予真机通过，并识别 往返次数与页面不符",
+   "actual": [
+    "model 缺失或占位",
+    "os 缺失或占位",
+    "browser 缺失或占位",
+    "resolution 缺失或占位",
+    "osScale 缺失或占位",
+    "未声明已在实际教室的希沃设备上操作",
+    "无头浏览器记录不能代替教师真机操作",
+    "需复核实际页面或人工记录 demos/ions, demos/motion, lab/mol/C6H6, lab/mol/H2O/NH3",
+    "导出场景中可重建的完整往返次数不足，需对照全程录像",
+    "OFFLINE 记录不完整",
+    "TOUCH 记录不完整",
+    "BUTTONS 记录不完整",
+    "FULLSCREEN 记录不完整",
+    "LASTROW 记录不完整",
+    "STABILITY 记录不完整",
+    "METRICS 记录不完整",
+    "TEACH 记录不完整"
+   ],
+   "evidence": "field-export.json",
+   "steps": "python -B acceptance/field_export.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "field-check/额外触摸",
+   "severity": "P0",
+   "expected": "检查器不授予真机通过，并识别 额外触摸",
+   "actual": [
+    "采样触摸次数超过 pointerdown 次数"
+   ],
+   "evidence": "field-export.json",
+   "steps": "python -B acceptance/field_export.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "field-check/空实际测量",
+   "severity": "P0",
+   "expected": "检查器不授予真机通过，并识别 空实际测量",
+   "actual": [
+    "model 缺失或占位",
+    "os 缺失或占位",
+    "browser 缺失或占位",
+    "resolution 缺失或占位",
+    "osScale 缺失或占位",
+    "未声明已在实际教室的希沃设备上操作",
+    "无头浏览器记录不能代替教师真机操作",
+    "需复核实际页面或人工记录 demos/ions, demos/motion, lab/mol/C6H6, lab/mol/H2O/NH3",
+    "OFFLINE 记录不完整",
+    "TOUCH 记录不完整",
+    "BUTTONS 记录不完整",
+    "FULLSCREEN 记录不完整",
+    "LASTROW 记录不完整",
+    "STABILITY 记录不完整",
+    "METRICS 记录不完整",
+    "TEACH 记录不完整"
+   ],
+   "evidence": "field-export.json",
+   "steps": "python -B acceptance/field_export.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "field.py": "4cc09633bbd5237e89b9dda8de5d0263115e5f5b17cb8233f0e8cf5a75abf8d3",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab",
+  "field_export.py": "3e4bbbd24fd6edbeae231b923ed0325c67f97af24dac8f8794541299bfaa47de"
+ },
+ "browser": "156.0.8078.79",
+ "requestedEngine": "Canvas",
+ "expectedEngine": "Canvas",
+ "preference": "auto",
+ "flags": [
+  "--no-sandbox",
+  "--disable-dev-shm-usage",
+  "--disable-background-networking",
+  "--disable-webgl"
+ ],
+ "viewport": [
+  1366,
+  768
+ ],
+ "dpr": 1,
+ "description": "Linux Chromium 触摸模拟。浏览器离线，按文件原样提供回环响应。冷启动为新建无痕进程，文件可能仍在系统缓存。无希沃硬件或物理触控。",
+ "network": {
+  "localFiles": {
+   "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+   "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+   "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21"
+  },
+  "external": [],
+  "failed": [],
+  "pageErrors": []
+ },
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 7
+ },
+ "finished": "2026-12-27T12:14:47.950465+00:00"
+}

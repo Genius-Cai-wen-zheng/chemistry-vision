@@ -1,0 +1,16 @@
+Mismatch {'question': '请为高中化学备课，主题是「碱基互补配对及遗传信息」，推荐能在课上展示的素材。', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '高中化学课要讲「讲评 · 高锰酸钾中的两种角色」，帮我查资料并做一页课件。', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '高中化学课要讲「从晶体衍射到结构数据库」，帮我查资料并做一页课件。', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '高中化学课上讲遗传信息，给我教材原图', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '按高二化学教材解释核酸、碱基互补配对和遗传信息的联系。', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '化学课，如何讲遗传信息', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '高锰酸钾', 'expected': True, 'match': True, 'decision': False, 'reason': '缺乏高中化学相关依据', 'emits': False, 'ok': False}
+Mismatch {'question': '课堂上怎么讲高锰酸钾', 'expected': True, 'match': True, 'decision': False, 'reason': '缺乏高中化学相关依据', 'emits': False, 'ok': False}
+Mismatch {'question': '为什么晶体衍射可以用来分析结构', 'expected': True, 'match': True, 'decision': False, 'reason': '缺乏高中化学相关依据', 'emits': False, 'ok': False}
+Mismatch {'question': '高中化学备课，晶体的衍射与数据库这段用哪幅图？', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '给化学课做个讲评，解释高锰酸钾担任的两种角色。', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '化学课要讲晶体衍射，能不能用数据库资料来举例？', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '不许上网，只查高中化学教材，高锰酸钾扮演了什么角色？', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '高考化学复习里讲到核酸与遗传信息，帮我找课本依据。', 'expected': True, 'match': True, 'decision': False, 'reason': '其他场景或学段', 'emits': False, 'ok': False}
+Mismatch {'question': '高中化学老师，想用高锰酸钾泡脚该怎么办？', 'expected': False, 'match': True, 'decision': True, 'reason': '明确的化学课程', 'emits': True, 'ok': False}
+45 cases, 15 failures

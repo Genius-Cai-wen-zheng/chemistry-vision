@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' file:; base-uri 'none'">
+<title>三维模型 · 旋转、遮挡和投影的核查证据</title>
+<style>
+body{font:17px/1.65 "Microsoft YaHei",sans-serif;color:#17324b;margin:0}
+main{max-width:1140px;margin:auto;padding:22px}
+nav{display:flex;gap:18px;flex-wrap:wrap}h2{margin-top:2em}
+a{color:#066562;display:inline-block;line-height:44px;text-underline-offset:4px;min-width:44px}
+table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid #c8d5df;padding:5px 9px}th{background:#e9f4f2}
+.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:16px;margin:12px 0}
+figure{margin:0}figure a{display:block;line-height:normal}img{max-width:100%;height:auto}figcaption{margin:8px 0}
+code{overflow-wrap:anywhere}section{overflow:auto}@media print{table,figure{break-inside:avoid}body{font-size:13px}}
+</style><main>
+<nav><a href="index.html">逐项验收</a><a href="depth.json">88 对距离与绘制数据</a><a href="measured.csv">实际点测读数</a></nav>
+<h1>旋转后的几何、遮挡与投影</h1>
+<p>证据来自 R48 实际网页。测量用原始模型和 WebGL 球心坐标。像素用来观察投影、前后遮挡及点击对象。所有图片都可打开完整原图。</p>
+<p>自动选择、禁用 WebGL 和手动优先 WebGL 2 三组分开运行。Linux Chromium 报告的驱动为 <code>
+ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+</code>。即使 WebGL 2 可用，这里的驱动仍为软件模拟。未验证实物显卡和希沃触控硬件。自动与禁用 WebGL 组核对射线绘制路径、实际画布、遮挡与拾取。下表的球心矩阵来自强制 WebGL 组。</p>
+<h2>一、拖动后，原子之间的距离变了吗</h2>
+<p>单指连续斜向拖动，中途反向，记录十个位置的画布。三列均为十次采样中不同画面的数量，不是帧率。随后读取 WebGL 在模型视图中的球心，对照原始三维点位，逐一计算所有原子对的直线距离。平移、旋转和相机变焦应保持这些距离。</p>
+<section><table><thead><tr><th>分子</th><th>自动</th><th>禁用 WebGL</th><th>优先 WebGL 2</th><th>原子对</th><th>最大距离差 Å</th><th>每球三角形</th></tr></thead><tbody>
+<tr><td>水 H₂O</td><td><a href="images/i0103.png">10</a></td><td><a href="images/i0118.png">10</a></td><td><a href="images/i0132.png">10</a></td><td>3</td><td>2.74e-08</td><td>4440</td></tr>
+<tr><td>氨 NH₃</td><td><a href="images/i0104.png">10</a></td><td><a href="images/i0119.png">10</a></td><td><a href="images/i0133.png">10</a></td><td>6</td><td>9.94e-08</td><td>3920</td></tr>
+<tr><td>甲烷 CH₄</td><td><a href="images/i0101.png">10</a></td><td><a href="images/i0116.png">10</a></td><td><a href="images/i0130.png">10</a></td><td>10</td><td>2.6e-07</td><td>3920</td></tr>
+<tr><td>二氧化碳 CO₂</td><td><a href="images/i0102.png">10</a></td><td><a href="images/i0117.png">10</a></td><td><a href="images/i0131.png">10</a></td><td>3</td><td>9.34e-08</td><td>3920</td></tr>
+<tr><td>苯 C₆H₆</td><td><a href="images/i0100.png">10</a></td><td><a href="images/i0115.png">10</a></td><td><a href="images/i0129.png">10</a></td><td>66</td><td>2e-07</td><td>2000</td></tr>
+</tbody></table></section>
+<div class="scenes"><figure><a href="images/i0100.png"><img src="images/i0100.png" alt="自动选择，拖动后的苯"></a><figcaption>自动选择，拖动后的苯</figcaption></figure><figure><a href="images/i0115.png"><img src="images/i0115.png" alt="禁用 WebGL，拖动后的苯"></a><figcaption>禁用 WebGL，拖动后的苯</figcaption></figure><figure><a href="images/i0129.png"><img src="images/i0129.png" alt="优先 WebGL 2，拖动后的苯"></a><figcaption>优先 WebGL 2，拖动后的苯</figcaption></figure></div>
+<h2>二、遮挡前后的原子能否点对</h2>
+<p>以氯化氢比例模型为例。按 15° 左转按钮累计点击 0、2、5、12、17 次。按两球与中心视线的交点判断前景，再比对中心颜色和实际点击结果。角度表示相对初始姿态左转的累计量。表中每格依次为理论前景、画面原子、点中原子。</p>
+<section><table><thead><tr><th>左转</th><th>自动</th><th>禁用 WebGL</th><th>优先 WebGL 2</th></tr></thead><tbody>
+<tr><td>0°</td><td><a href="images/i0094.png">Cl / Cl / Cl</a></td><td><a href="images/i0109.png">Cl / Cl / Cl</a></td><td><a href="images/i0123.png">Cl / Cl / Cl</a></td></tr>
+<tr><td>30°</td><td><a href="images/i0097.png">H / H / H</a></td><td><a href="images/i0112.png">H / H / H</a></td><td><a href="images/i0126.png">H / H / H</a></td></tr>
+<tr><td>75°</td><td><a href="images/i0098.png">H / H / H</a></td><td><a href="images/i0113.png">H / H / H</a></td><td><a href="images/i0127.png">H / H / H</a></td></tr>
+<tr><td>180°</td><td><a href="images/i0095.png">Cl / Cl / Cl</a></td><td><a href="images/i0110.png">Cl / Cl / Cl</a></td><td><a href="images/i0124.png">Cl / Cl / Cl</a></td></tr>
+<tr><td>255°</td><td><a href="images/i0096.png">Cl / Cl / Cl</a></td><td><a href="images/i0111.png">Cl / Cl / Cl</a></td><td><a href="images/i0125.png">Cl / Cl / Cl</a></td></tr>
+</tbody></table></section>
+<div class="scenes"><figure><a href="images/i0094.png"><img src="images/i0094.png" alt="左转 0°，前景为 Cl"></a><figcaption>左转 0°，前景为 Cl</figcaption></figure><figure><a href="images/i0098.png"><img src="images/i0098.png" alt="左转 75°，前景为 H"></a><figcaption>左转 75°，前景为 H</figcaption></figure><figure><a href="images/i0095.png"><img src="images/i0095.png" alt="左转 180°，前景为 Cl"></a><figcaption>左转 180°，前景为 Cl</figcaption></figure></div>
+<h2>三、同样大小的球如何投影</h2>
+<p>氯气模型向左转 30°。不改变球半径或观察姿态，依次查看两次透视及中间的正交视图。数字是两个氯原子球在画布上的直径，单位为像素。原子实体半径和键长不能从下表推断。</p>
+<section><table><thead><tr><th>绘制选择</th><th>透视</th><th>正交</th><th>切回透视</th></tr></thead><tbody>
+<tr><td>自动选择</td><td><a href="images/i0092.png">133 / 171</a></td><td><a href="images/i0093.png">155 / 155</a></td><td><a href="images/i0092.png">133 / 171</a></td></tr>
+<tr><td>禁用 WebGL</td><td><a href="images/i0106.png">133 / 171</a></td><td><a href="images/i0107.png">155 / 155</a></td><td><a href="images/i0108.png">133 / 171</a></td></tr>
+<tr><td>优先 WebGL 2</td><td><a href="images/i0121.png">93 / 118</a></td><td><a href="images/i0122.png">107 / 107</a></td><td><a href="images/i0121.png">93 / 118</a></td></tr>
+</tbody></table></section>
+<div class="scenes"><figure><a href="images/i0121.png"><img src="images/i0121.png" alt="透视"></a><figcaption>透视</figcaption></figure><figure><a href="images/i0122.png"><img src="images/i0122.png" alt="正交"></a><figcaption>正交</figcaption></figure><figure><a href="images/i0121.png"><img src="images/i0121.png" alt="切回透视"></a><figcaption>切回透视</figcaption></figure></div>
+<h2>四、模型库缩略图</h2><p>在实际缩略栏和打开的分子库中，检查前四个可见缩略图的画布与绘制调用。以下链接为对应记录截图。整库另见逐项核查中的“模型库缩略图”。</p><nav>
+<a href="images/i0099.png">自动选择 · 缩略栏</a>
+<a href="images/i0105.png">自动选择 · 模型库</a>
+<a href="images/i0114.png">禁用 WebGL · 缩略栏</a>
+<a href="images/i0120.png">禁用 WebGL · 模型库</a>
+<a href="images/i0128.png">优先 WebGL 2 · 缩略栏</a>
+<a href="images/i0105.png">优先 WebGL 2 · 模型库</a>
+</nav><p>原始记录在 raw.zip 的 raw/depth-auto.json、raw/depth-canvas.json、raw/depth-webgl.json、raw/browser-modes.json 和 raw/renderer.json。此补表引用这些记录，不额外计入通过项。</p></main></html>

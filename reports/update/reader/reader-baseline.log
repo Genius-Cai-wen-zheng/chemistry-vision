@@ -1,0 +1,10 @@
+chromium-1366-d1 measured 9 failed [114, 108, 100, 152, 118, 147]
+firefox-1366-d1 measured 9 failed [114, 108, 100, 152, 118, 147]
+Traceback (most recent call last):
+  File "tools/reader_digits.py", line 140, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "tools/reader_digits.py", line 139, in main
+    assert all(not e['rejected'] and e.get('returned')for e in doc['runs'].values()),'visible ink differs from wide control'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: visible ink differs from wide control

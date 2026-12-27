@@ -1,0 +1,157 @@
+{
+ "scope": "检查导出记录和附件索引。代码不能证明现场设备、视频真实性、手感与后排可读性，需由独立验收人对照原件。",
+ "samplingSeconds": 0.81,
+ "observed": {
+  "reconstructedTrips": 0,
+  "scenes": [
+   "lab/mol/H2O"
+  ],
+  "eventCounts": {
+   "pointerdown": 1,
+   "pointerup": 1,
+   "lostpointercapture": 1
+  }
+ },
+ "metrics": {
+  "offlineColdStartMs": null,
+  "screenResponseMs": null,
+  "touchToFrameMs": 31.4,
+  "frameP95Ms": null,
+  "memoryBefore": null,
+  "memoryAfter": null,
+  "sampleCount": 0,
+  "touchCount": 1,
+  "switchCount": 0
+ },
+ "cases": [
+  {
+   "id": "OFFLINE",
+   "severity": "P0",
+   "teacherConclusion": "待实机验证",
+   "resource": "lab/mol/H2O → demos/motion",
+   "evidence": "",
+   "pending": [
+    "actual 缺失或占位",
+    "evidence 缺失或占位",
+    "教师未标通过",
+    "offlineColdStartMs 未取得有效读数"
+   ]
+  },
+  {
+   "id": "TOUCH",
+   "severity": "P1",
+   "teacherConclusion": "待实机验证",
+   "resource": "lab/mol/H2O",
+   "evidence": "",
+   "pending": [
+    "evidence 缺失或占位",
+    "教师未标通过",
+    "pointermove 缺少事件，需另验系统级触摸",
+    "pointercancel 缺少事件，需另验系统级触摸"
+   ]
+  },
+  {
+   "id": "BUTTONS",
+   "severity": "P1",
+   "teacherConclusion": "待实机验证",
+   "resource": "lab/mol/H2O/NH3",
+   "evidence": "",
+   "pending": [
+    "actual 缺失或占位",
+    "evidence 缺失或占位",
+    "教师未标通过"
+   ]
+  },
+  {
+   "id": "FULLSCREEN",
+   "severity": "P1",
+   "teacherConclusion": "待实机验证",
+   "resource": "lab/mol/C6H6 → demos/ions",
+   "evidence": "",
+   "pending": [
+    "actual 缺失或占位",
+    "evidence 缺失或占位",
+    "教师未标通过",
+    "全屏进入、退出、重进记录不足"
+   ]
+  },
+  {
+   "id": "LASTROW",
+   "severity": "P1",
+   "teacherConclusion": "待实机验证",
+   "resource": "lab/mol/H2O/NH3 → demos/ions",
+   "evidence": "",
+   "pending": [
+    "actual 缺失或占位",
+    "evidence 缺失或占位",
+    "教师未标通过"
+   ]
+  },
+  {
+   "id": "STABILITY",
+   "severity": "P0",
+   "teacherConclusion": "待实机验证",
+   "resource": "lab → demos → lab × 20",
+   "evidence": "",
+   "pending": [
+    "actual 缺失或占位",
+    "evidence 缺失或占位",
+    "教师未标通过",
+    "memoryBefore 未取得有效读数",
+    "memoryAfter 未取得有效读数",
+    "不足二十轮完整往返"
+   ]
+  },
+  {
+   "id": "METRICS",
+   "severity": "P2",
+   "teacherConclusion": "待实机验证",
+   "resource": "运行环境与实拍视频",
+   "evidence": "",
+   "pending": [
+    "actual 缺失或占位",
+    "evidence 缺失或占位",
+    "教师未标通过",
+    "screenResponseMs 未取得有效读数",
+    "frameP95Ms 未取得有效读数",
+    "offlineColdStartMs 未取得有效读数",
+    "sampleCount 未取得有效读数"
+   ]
+  },
+  {
+   "id": "TEACH",
+   "severity": "P0",
+   "teacherConclusion": "待实机验证",
+   "resource": "demos/ions",
+   "evidence": "",
+   "pending": [
+    "actual 缺失或占位",
+    "evidence 缺失或占位",
+    "教师未标通过"
+   ]
+  }
+ ],
+ "attachmentSha256": {},
+ "invalid": [],
+ "pending": [
+  "model 缺失或占位",
+  "os 缺失或占位",
+  "browser 缺失或占位",
+  "resolution 缺失或占位",
+  "osScale 缺失或占位",
+  "未声明已在实际教室的希沃设备上操作",
+  "无头浏览器记录不能代替教师真机操作",
+  "需复核实际页面或人工记录 demos/ions, demos/motion, lab/mol/C6H6, lab/mol/H2O/NH3",
+  "OFFLINE 记录不完整",
+  "TOUCH 记录不完整",
+  "BUTTONS 记录不完整",
+  "FULLSCREEN 记录不完整",
+  "LASTROW 记录不完整",
+  "STABILITY 记录不完整",
+  "METRICS 记录不完整",
+  "TEACH 记录不完整"
+ ],
+ "warnings": [],
+ "reportedFailures": [],
+ "conclusion": "待实机验证"
+}

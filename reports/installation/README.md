@@ -1,6 +1,8 @@
 # 安装与 Kimi 连接核验
 
-## 从 GitHub 重新取得安装包
+[R49 版升级、Windows 兼容检查和三处 MCP 入口](r49/README.md) · [教材检索与个人稿](../scope/r49/README.md)
+
+## 从 GitHub 重新取得首版安装包
 
 从 [70f828b](https://github.com/Genius-Cai-wen-zheng/chemistry-vision/commit/70f828b44ff8f98f55ef3d22a7c172c453b725c6) 的私有仓库默认分支浅克隆，核对远端、干净工作树、`git fsck --full`、`SHA256SUMS`、独立证据清单和分卷。该次检出 1,926 个受版本控制的文件，逐个还原核对 17,215 份安装资源。[版本及检查记录](clone-check.log)。后续增补证据请以发行清单和前端摘要辨别程序版本。
 

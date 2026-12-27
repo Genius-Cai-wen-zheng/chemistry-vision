@@ -1,0 +1,1833 @@
+{
+ "start": "2026-12-27T12:10:59.058630+00:00",
+ "version": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "script": "6528b97c30edb9ac6fe6e53d64e17704b4e2ca238b5477fd6f279bcf8b3222fc",
+ "probe": "0dcb8c51264f693a836cbb0682f66543c0d7ad8e57fa83dbbd5196cc979eadd0",
+ "sessions": [
+  {
+   "start": "2026-12-27T12:11:02.237640+00:00",
+   "engine": "chromium",
+   "version": "156.0.8078.79",
+   "flags": [
+    "--no-sandbox",
+    "--disable-dev-shm-usage",
+    "--disable-background-networking",
+    "--disable-gpu"
+   ],
+   "online": false,
+   "external": [],
+   "failed": [],
+   "errors": [],
+   "items": [
+    {
+     "text": "初入",
+     "expected": 114,
+     "observed": {
+      "value": "114",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 15.9423828125,
+      "inkWidth": 16.380859375,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    },
+    {
+     "text": "1",
+     "expected": 1,
+     "typed": "1",
+     "observed": {
+      "value": "1",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 5.5615234375,
+      "inkWidth": 6,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 1　封面",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=1",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       true,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "96005bafe2d37c20115e981a42b4d3b9084c69c6b3d1b9936c317443efa51914"
+     }
+    },
+    {
+     "text": "0",
+     "expected": 1,
+     "typed": "0",
+     "observed": {
+      "value": "1",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 5.5615234375,
+      "inkWidth": 6,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 1　封面",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=1",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       true,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "96005bafe2d37c20115e981a42b4d3b9084c69c6b3d1b9936c317443efa51914"
+     }
+    },
+    {
+     "text": "-1",
+     "expected": 1,
+     "typed": "-1",
+     "observed": {
+      "value": "1",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 5.5615234375,
+      "inkWidth": 6,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 1　封面",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=1",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       true,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "96005bafe2d37c20115e981a42b4d3b9084c69c6b3d1b9936c317443efa51914"
+     }
+    },
+    {
+     "text": "",
+     "expected": 1,
+     "typed": "",
+     "observed": {
+      "value": "1",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 5.5615234375,
+      "inkWidth": 6,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 1　封面",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=1",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       true,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "96005bafe2d37c20115e981a42b4d3b9084c69c6b3d1b9936c317443efa51914"
+     }
+    },
+    {
+     "text": "1.5",
+     "expected": 1,
+     "typed": "1.5",
+     "observed": {
+      "value": "1",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 5.5615234375,
+      "inkWidth": 6,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 1　封面",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=1",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       true,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "96005bafe2d37c20115e981a42b4d3b9084c69c6b3d1b9936c317443efa51914"
+     }
+    },
+    {
+     "text": "152",
+     "expected": 152,
+     "typed": "152",
+     "observed": {
+      "value": "152",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 16.6845703125,
+      "inkWidth": 17.123046875,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 152　封底",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=152",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       true
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "bc587da1154be2d0c04028420e8bc03c7cc410dde5e1cdfa30d7136e4730f013"
+     }
+    },
+    {
+     "text": "153",
+     "expected": 152,
+     "typed": "153",
+     "observed": {
+      "value": "152",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 16.6845703125,
+      "inkWidth": 17.123046875,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 152　封底",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=152",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       true
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "bc587da1154be2d0c04028420e8bc03c7cc410dde5e1cdfa30d7136e4730f013"
+     }
+    },
+    {
+     "text": "999",
+     "expected": 152,
+     "typed": "999",
+     "observed": {
+      "value": "152",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 16.6845703125,
+      "inkWidth": 17.123046875,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 152　封底",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=152",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       true
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "bc587da1154be2d0c04028420e8bc03c7cc410dde5e1cdfa30d7136e4730f013"
+     }
+    },
+    {
+     "text": "114",
+     "expected": 114,
+     "typed": "114",
+     "observed": {
+      "value": "114",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 15.9423828125,
+      "inkWidth": 16.380859375,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    }
+   ],
+   "shots": {
+    "first": {
+     "file": "chromium-first.png",
+     "sha256": "a97968aa804f70a0d2c21d7dab4b8e6751fea1d782e005c839413ca30348a4dc"
+    },
+    "last": {
+     "file": "chromium-last.png",
+     "sha256": "bce5bef057cb0f9bfe7ef922adc048bbce96125e7add3dc5fa47efbea67f2479"
+    },
+    "failure": {
+     "file": "chromium-failure.png",
+     "sha256": "4db5de456fdd6cdc8bb289c28208ab84303744d977c9f0dbcde6b0396f54e053"
+    }
+   },
+   "actions": [
+    {
+     "action": "rzoom:1",
+     "observed": {
+      "value": "114",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 15.9423828125,
+      "inkWidth": 16.380859375,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       497,
+       702
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    },
+    {
+     "action": "rzoom:-1",
+     "observed": {
+      "value": "114",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 15.9423828125,
+      "inkWidth": 16.380859375,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    },
+    {
+     "action": "rotPage",
+     "observed": {
+      "value": "114",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 15.9423828125,
+      "inkWidth": 16.380859375,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       515,
+       728
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(90deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    },
+    {
+     "action": "resetPage",
+     "observed": {
+      "value": "114",
+      "width": 89.140625,
+      "height": 44.75,
+      "client": 87,
+      "scroll": 87,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 15.9423828125,
+      "inkWidth": 16.380859375,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.921875,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.140625,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.9375,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       515,
+       728
+      ],
+      "transform": "translate(-50%, -50%) translate(0px, 0px) rotate(90deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    }
+   ],
+   "route": "#explore/x1-walk132",
+   "env": {
+    "size": [
+     1024,
+     600
+    ],
+    "dpr": 1,
+    "online": false,
+    "protocol": "http:"
+   },
+   "header": "必修一 · 第 108 页",
+   "result": "失败",
+   "exception": "AssertionError",
+   "issue": "",
+   "end": "2026-12-27T12:11:10.970354+00:00"
+  },
+  {
+   "start": "2026-12-27T12:11:11.512515+00:00",
+   "engine": "firefox",
+   "version": "153.0",
+   "flags": [],
+   "online": false,
+   "external": [],
+   "failed": [],
+   "errors": [],
+   "items": [
+    {
+     "text": "初入",
+     "expected": 114,
+     "observed": {
+      "value": "114",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 12.883333206176758,
+      "inkWidth": 12.766666666666666,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    },
+    {
+     "text": "1",
+     "expected": 1,
+     "typed": "1",
+     "observed": {
+      "value": "1",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 3.383333444595337,
+      "inkWidth": 3,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 1　封面",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=1",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       true,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "96005bafe2d37c20115e981a42b4d3b9084c69c6b3d1b9936c317443efa51914"
+     }
+    },
+    {
+     "text": "0",
+     "expected": 1,
+     "typed": "0",
+     "observed": {
+      "value": "1",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 3.383333444595337,
+      "inkWidth": 3,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 1　封面",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=1",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       true,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "96005bafe2d37c20115e981a42b4d3b9084c69c6b3d1b9936c317443efa51914"
+     }
+    },
+    {
+     "text": "-1",
+     "expected": 1,
+     "typed": "-1",
+     "observed": {
+      "value": "1",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 3.383333444595337,
+      "inkWidth": 3,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 1　封面",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=1",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       true,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "96005bafe2d37c20115e981a42b4d3b9084c69c6b3d1b9936c317443efa51914"
+     }
+    },
+    {
+     "text": "",
+     "expected": 1,
+     "typed": "",
+     "observed": {
+      "value": "1",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 3.383333444595337,
+      "inkWidth": 3,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 1　封面",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=1",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       true,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "96005bafe2d37c20115e981a42b4d3b9084c69c6b3d1b9936c317443efa51914"
+     }
+    },
+    {
+     "text": "1.5",
+     "expected": 1,
+     "typed": "1.5",
+     "observed": {
+      "value": "1",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 3.383333444595337,
+      "inkWidth": 3,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 1　封面",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=1",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       true,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "96005bafe2d37c20115e981a42b4d3b9084c69c6b3d1b9936c317443efa51914"
+     }
+    },
+    {
+     "text": "152",
+     "expected": 152,
+     "typed": "152",
+     "observed": {
+      "value": "152",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 14.766666412353516,
+      "inkWidth": 15.15,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 152　封底",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=152",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       true
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "bc587da1154be2d0c04028420e8bc03c7cc410dde5e1cdfa30d7136e4730f013"
+     }
+    },
+    {
+     "text": "153",
+     "expected": 152,
+     "typed": "153",
+     "observed": {
+      "value": "152",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 14.766666412353516,
+      "inkWidth": 15.15,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 152　封底",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=152",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       true
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "bc587da1154be2d0c04028420e8bc03c7cc410dde5e1cdfa30d7136e4730f013"
+     }
+    },
+    {
+     "text": "999",
+     "expected": 152,
+     "typed": "999",
+     "observed": {
+      "value": "152",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 14.766666412353516,
+      "inkWidth": 15.15,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · PDF 152　封底",
+      "status": "PDF 页号 / 152　",
+      "href": "books/26-Chemistry-01.pdf#page=152",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       true
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "bc587da1154be2d0c04028420e8bc03c7cc410dde5e1cdfa30d7136e4730f013"
+     }
+    },
+    {
+     "text": "114",
+     "expected": 114,
+     "typed": "114",
+     "observed": {
+      "value": "114",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 12.883333206176758,
+      "inkWidth": 12.766666666666666,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    }
+   ],
+   "shots": {
+    "first": {
+     "file": "firefox-first.png",
+     "sha256": "2d7113143844cc64bd68d052560d23b52a9fd0e7dd7ab260d915edcaa4725ffa"
+    },
+    "last": {
+     "file": "firefox-last.png",
+     "sha256": "60a4b4e07328c43a7102db1f9e5f0c4f75f77b1486e14e1678c5a7bc57174a07"
+    },
+    "failure": {
+     "file": "firefox-failure.png",
+     "sha256": "a1bc38cf4cf8a75e336a7722356bb36a0531fd4eca929738e1fab72ecc7ce59a"
+    }
+   },
+   "actions": [
+    {
+     "action": "rzoom:1",
+     "observed": {
+      "value": "114",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 12.883333206176758,
+      "inkWidth": 12.766666666666666,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       497,
+       702
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    },
+    {
+     "action": "rzoom:-1",
+     "observed": {
+      "value": "114",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 12.883333206176758,
+      "inkWidth": 12.766666666666666,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       365,
+       516
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(0deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    },
+    {
+     "action": "rotPage",
+     "observed": {
+      "value": "114",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 12.883333206176758,
+      "inkWidth": 12.766666666666666,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       515,
+       728
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(90deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    },
+    {
+     "action": "resetPage",
+     "observed": {
+      "value": "114",
+      "width": 89.13333129882812,
+      "height": 44.75,
+      "client": 77,
+      "scroll": 77,
+      "scrollLeft": 0,
+      "font": "10px sans-serif",
+      "textWidth": 12.883333206176758,
+      "inkWidth": 12.766666666666666,
+      "paddingLeft": "5.25px",
+      "paddingRight": "5.25px",
+      "type": "number",
+      "appearance": "textfield",
+      "active": false,
+      "readableSig": "PDF 页号",
+      "header": "必修一 · 第 108 页　硫的转化",
+      "status": "PDF 页号 / 152　纸书 108",
+      "href": "books/26-Chemistry-01.pdf#page=114",
+      "image": 1449,
+      "targets": [
+       [
+        "pv:-1",
+        59.93333435058594,
+        44,
+        true
+       ],
+       [
+        "pgNum",
+        89.13333129882812,
+        44.75,
+        true
+       ],
+       [
+        "pv:1",
+        59.93333435058594,
+        44,
+        true
+       ]
+      ],
+      "mode": "numeric",
+      "limits": [
+       "1",
+       "152"
+      ],
+      "disabled": [
+       false,
+       false
+      ],
+      "size": [
+       515,
+       728
+      ],
+      "transform": "translate(-50%, -50%) translate(0px) rotate(90deg)",
+      "mask": false,
+      "hash": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2"
+     }
+    }
+   ],
+   "route": "#explore/x1-walk132",
+   "env": {
+    "size": [
+     1024,
+     600
+    ],
+    "dpr": 1,
+    "online": false,
+    "protocol": "file:"
+   },
+   "header": "必修一 · 第 108 页",
+   "result": "失败",
+   "exception": "AssertionError",
+   "issue": "",
+   "end": "2026-12-27T12:11:22.053257+00:00"
+  }
+ ],
+ "severity": "P1",
+ "expected": "页号输入越界、空值与非整数时恢复原页，触控翻页、缩放、旋转、遮挡、图文切换与返回有效。",
+ "source": {
+  "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+  "books/26-Chemistry-01.pdf": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2",
+  "pages/1/1.js": "81a10d048377db9234eab0c50afc80b8042957d9acaca38e46666a6879e7fe44",
+  "pages/1/114.js": "97a11d4ae4cdb7a3d6bc64067a2d899f58ee6a3c3d6e310f66614d90743c2ef0",
+  "pages/1/152.js": "db5a1fc680d39cc6eff4bf04015b1558bdae3367540dd352278638e632c065c5"
+ },
+ "end": "2026-12-27T12:11:22.079834+00:00"
+}

@@ -1,6 +1,6 @@
 # 网页课件与批注复验
 
-[更新后的课件入口与原页复查](../update/README.md) · [个人版本和板书](app-r48/README.md) · [从 PPTX 实际取出模型](../models/inspection/README.md)
+[更新后的课件入口与原页复查](../update/README.md) · [R49 个人版本与板书](app-r49/README.md) · [R48 基线](app-r48/README.md) · [从 PPTX 实际取出模型](../models/inspection/README.md)
 
 以下为早期前端构建 `fb37c21bd6369d8c`，场景 `75ca6398b267311f`。使用 Playwright 的浏览器触摸输入，全部为桌面模拟。报告中的次数描述测试操作，不能推算教师实机成功率。
 

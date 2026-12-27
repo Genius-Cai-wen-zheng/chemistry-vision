@@ -21,8 +21,8 @@ const hookPrefilter = `化学|化學|[氢氦锂铍硼碳氮氧氟氖钠镁铝硅
 const decline = `(?:不允许|不可以|不应该|不准|不应|不得|不能|不可|不要|不需要|不必|无需|无须|禁止|禁用|停用|不用|跳过|请勿|不许|不想|不希望|切勿|(?:^|[^区鉴识分])别|不)`
 const localSource = `(?:教材|课本|原书|课内库|化学库|资料库|知识库|课程库|私有库|素材库|(?:本地|本机|校本|个人|学校|私有)的?(?:化学)?(?:库|题库|数据库|插件|索引|资料|资源|课程资源|检索|文件|工具|服务|知识库|资料库)|高中化学|chemview|化学视界|high-school-chemistry|skill|mcp|B[1-5]-[PD][0-9]+)`
 const consultLocal = `(?:调|用|读|翻|进|动|碰|查|搜|看|找|启动|开启|启用|接入|连接|使用|动用|采用|调用|查询|查找|查看|查阅|检索|搜索|打开|加载|读取|访问|浏览|结合|引用|参考|利用|基于|按|根据|调取|翻阅|触发)`
-const onlySource = `(?:^|[^不非勿别])(?:(?:只|仅仅?)(?:需要|需|要|允许|准|可|能|希望|想)?(?:仅限于?|限于?|用|从|以|凭|在|搜|使用|读|看|查|查阅|搜索|查找|检索|依据|依照|基于|根据|参考|参照|按照|按|靠|依靠)|限于|限用)`
-const supplied = `(?:我(?:给(?:出|你|您)?|提供|上传|发(?:给你)?|写|附上)的?|老师给的|我?给(?:你|您)的|我的|提供的|给定的|上传的|附上的|所给|所附|下列|以下|上面|下面|当前|这份|这张|这些|这段|这个|该|[一二两三四五六七八九十0-9]+(?:份|张|个)){0,3}`
+const onlySource = `(?:^|[^不非勿别])(?:(?:只|仅仅?)(?:需要|需|要|允许|准|可|能|希望|想)?(?:仅限于?|限于?|用|从|以|凭|在|搜|使用|阅读|读|看|查|查阅|搜索|查找|检索|依据|依照|基于|根据|参考|参照|按照|按|靠|依靠)|限于|限用)`
+const supplied = `(?:我(?:给(?:出|你|您)?|提供|上传|发(?:给你)?|写|附上)的?|老师给的|我?给(?:你|您)的|我的|提供的|给定的|上传的|附上的|所给|所附|下列|以下|上面|下面|当前|本次的?|这次的?|这份|这张|这些|这段|这个|该|[一二两三四五六七八九十0-9]+(?:份|张|个)){0,3}`
 const attachment = `(?:个人资料|个人库|个人素材|个人笔记|私人资料|内容|材料|资料|数据|笔记|课堂笔记|讲义|教案|课件|文本|文件|附件|附图|文档|题干|题面|这张图|这幅图|这几张图|该图|我提供的图|图片|图中|原文|PPTX?|PDF|DOCX?|幻灯片|(?:你|您)的?(?:自己的?)?(?:知识|常识)|已有知识|常识)`
 const publicWeb = `(?:网页|互联网|网络|外网|网上|线上|公开(?:资料|来源|数据|文献|信息|内容|论文|网站)|外部(?:来源|资料|数据|信息|内容|检索))`
 
@@ -50,11 +50,22 @@ var explicitCourse = regexp.MustCompile(`(?i)(高中|高[一二三123]|高考|�
 // a middle-school, university or specialist request into the curriculum.
 var highSchool = regexp.MustCompile(`(?i)(高中|高[一二三123]|高考|学业水平考试|选择性必修|选必[1-3一二三]|high.school|grade[ ]?(10|11|12))`)
 var advanced = regexp.MustCompile(`(?i)(大学|高校|本科|研究生|专业课|考研|硕士|博士|有机化学竞赛|化学奥赛|论文|综述|文献|博士后|密度泛函|分子动力学模拟|分子对接|第一性原理|多体微扰|哈特里|薛定谔方程|配体场理论|量子化学|量子力学|蒙特卡洛|热力学第[一二三]|群论|配分函数|原位表征|轨道角动量|反应动力学拟合|量化计算|过渡态搜索|催化循环|晶体场分裂|催化剂设计|合成路线优化|活性位点|质谱仪维修|DFT|TD-DFT|ab initio|Gaussian|B3LYP|HOMO|LUMO|DLPNO|orca输入|RDKit|pymol|SN[12]|E2机理|HPLC|LC-MS|催化偶联|suzuki|vasp|university|graduate.level)`)
-var notStudy = regexp.MustCompile(`(?i)(初中|初三|九年级|小学|中考|政治课|语文课|物理课|数学课|生物课|地理课|物理题|数学题|高中数学|语文题|生物题|高中生物|高中物理|高中地理|价格|多少钱|市场行情|报价|股市|股票|投资|财报|基金|政策|采购|供应商|专利|产业链|工业设备|污水处理方案|收购|运输|推广文案|新闻稿|作文|散文|写首诗|写一首|做饭|食谱|皮肤|护肤|美容|日常|清洁|清洗|除垢|厨房|卫生间|减肥|服用|病人|患者|中毒怎么办|中毒急救|致癌|孕妇|婴儿|宝宝|吃了|误食|医院|治疗|剂量|药品说明|空气净化|甲醛检测|去甲醛|日程|排课|课表|教学反思格式|请假|报名|简历|简笔画|logo|壁纸|头像|旅行|修图|纯排版|会议通知|充电速度|汽车续航|电池续航|水质检测|环境监测报告|排放权|碳排放量|化学反应般|恋爱|感情|角色|情侣|明星|演员|两人之间|团队|代码报错|工程实现|前端|性能优化|动画脚本代码|API接口|编程|反向代理|数据结构|数据库|内存泄漏|服务器|Kubernetes|Linux|SQL|Docker|node\.js|Python脚本|生物学|光合作用|代谢途径|基因表达|细胞呼吸|遗传|摩尔定律|摩尔庄园|(?:足球|篮球|球赛|球队|昨晚|比赛|预测).{0,10}比分|比分(?:预测|直播)|磁共振检查|光电效应|传热学|试管婴儿|投篮|均衡策略|催化剂项目|不涉及化学|碳核算|企业排放|试剂报价|补水液|说明书用法|保质期|健康指导|能带上|带上高铁|携带规定|原子化CSS|原子操作|线程安全|单体架构|网页标题|[Hh][1-6]标题|标题格式|名字叫|起名字|生日祝福|家长会|班级通知|求职|工资|老师招聘|紧急处理|急救|电池.{0,8}(?:保养|健康|鼓包|老化|寿命|快充|换新|更换|耗电|掉电)|充不进电|掉电|汽车电瓶|设备维修|空气炸锅|怎么除锈|去除铁锈|铁锈怎么除|铁锈怎么去|地板|家用清理|怎么吃|如何吃|怎么补充|(?:每天|一天|每日)吃|摄入|营养|蛋白质含量|能吃吗|药物过敏|头痛|头疼|失眠|血型|副作用|做面包|发面|烘焙|语文修辞|电影|电视剧|人际关系|(?:老师|学生|朋友|同学|人|选手|同事|球员)之间.{0,5}化学反应|分子(?:、|,|与|和|及|或|/)?分母|分母(?:、|,|与|和|及|或|/)?分子|数组元素|网页元素|页面元素|有机蔬菜|有机食品|C\+\+|编译错误|语法错误)`)
+var notStudy = regexp.MustCompile(`(?i)(初中|初三|九年级|小学|中考|政治课|语文课|物理课|数学课|生物课|地理课|物理(?:学)?角度|物理题|数学题|高中数学|语文题|生物题|高中生物|高中物理|高中地理|价格|多少钱|市场行情|报价|股市|股票|投资|财报|基金|政策|采购|供应商|专利|产业链|工业设备|污水处理方案|收购|运输|推广文案|新闻稿|作文|散文|写首诗|写一首|做饭|食谱|皮肤|护肤|美容|日常|清洁|清洗|除垢|厨房|卫生间|减肥|服用|病人|患者|中毒怎么办|中毒急救|致癌|孕妇|婴儿|宝宝|吃了|误食|医院|治疗|剂量|药品说明|空气净化|甲醛检测|去甲醛|日程|排课|课表|教学反思格式|请假|报名|简历|简笔画|logo|壁纸|头像|旅行|修图|纯排版|会议通知|充电速度|汽车续航|电池续航|水质检测|环境监测报告|排放权|碳排放量|化学反应般|恋爱|感情|角色|情侣|明星|演员|两人之间|团队|代码报错|工程实现|前端|性能优化|动画脚本代码|API接口|编程|反向代理|数据结构|数据库|内存泄漏|服务器|Kubernetes|Linux|SQL|Docker|node\.js|Python脚本|生物学|光合作用|代谢途径|基因表达|细胞呼吸|遗传|摩尔定律|摩尔庄园|(?:足球|篮球|球赛|球队|昨晚|比赛|预测).{0,10}比分|比分(?:预测|直播)|磁共振检查|光电效应|传热学|试管婴儿|投篮|均衡策略|催化剂项目|不涉及化学|碳核算|企业排放|试剂报价|补水液|说明书用法|保质期|健康指导|能带上|带上高铁|携带规定|原子化CSS|原子操作|线程安全|单体架构|网页标题|[Hh][1-6]标题|标题格式|名字叫|起名字|生日祝福|家长会|班级通知|求职|工资|老师招聘|紧急处理|急救|电池.{0,8}(?:保养|健康|鼓包|老化|寿命|快充|换新|更换|耗电|掉电)|充不进电|掉电|汽车电瓶|设备维修|空气炸锅|怎么除锈|去除铁锈|铁锈怎么除|铁锈怎么去|地板|家用清理|怎么吃|如何吃|怎么补充|(?:每天|一天|每日)吃|摄入|营养|蛋白质含量|能吃吗|药物过敏|头痛|头疼|失眠|血型|副作用|做面包|发面|烘焙|语文修辞|电影|电视剧|人际关系|(?:老师|学生|朋友|同学|人|选手|同事|球员)之间.{0,5}化学反应|分子(?:、|,|与|和|及|或|/)?分母|分母(?:、|,|与|和|及|或|/)?分子|数组元素|网页元素|页面元素|有机蔬菜|有机食品|C\+\+|编译错误|语法错误)`)
 
 // These words may name real molecules or classroom materials, but the
 // requested action often concerns health, housekeeping, or device support.
 var everydayUse = regexp.MustCompile(`行政会议|年终考核|门禁卡|开门|忘带钥匙|钥匙(?:忘带|丢了|丢失)|放假通知|通知.{0,10}放假|通知.{0,10}调休|(?:送|买).{0,8}礼物|洗面奶|汽车产品|电池.{0,6}循环次数|睡眠|一起吃|吃几片|饭后|感冒药|医生|用药|补充多少|能放多久|洗杯子|去油污|早餐|去铁锈|除水垢|家里.{0,8}甲醛|充不满|电池.{0,6}(?:延寿|耐用|托运|购买|哪里买|选品牌|哪个牌子|怎么选购|如何选购)|维修|鉴定费用|生日送|送礼`)
+
+// Some B1 compounds occur in questions about self-care or shopping. A
+// teacher's job title is not itself a request for course material.
+var personalUse = regexp.MustCompile(`泡脚|坐浴|外用|泡手|洗脚|脚气|药店|处方药|过期|用药禁忌|想买|哪里(?:有卖|能买)|在哪儿买|去哪买`)
+
+// B5 p.85 and B4 p.123 have terminology shared with biology and software.
+// Do not use these words as unconditional reasons to open chemistry books.
+var crossoverLesson = regexp.MustCompile(`遗传信息|碱基互补配对|结构数据库|\b(?:CSD|ICSD|PDB)\b`)
+var chemicalRole = regexp.MustCompile(`(?:反应|氧化剂|还原剂|催化剂|电极|高锰酸钾|KMnO4).{0,14}角色`)
+var youngAudience = regexp.MustCompile(`给(?:学龄前|幼儿园|小学生|儿童|小朋友)|儿童科普|幼儿园课`)
+
 var nonChemistry = regexp.MustCompile(`(?i)(?:\b(?:DOM|CSS|JS|JavaScript)\b|面试|原子性|元素的?宽度|网页.{0,6}图标|视频.{0,4}H[1-6]|学术会议|开场白|(?:主角|我们俩|你们俩|他俩|她俩|运动员).{0,12}化学反应)`)
 var skipExternalDB = regexp.MustCompile(decline + `(?:查询|访问|使用|查|调用|用|接入)?(?:任何)?(?:外部|公共|公开|外网|互联网)数据库`)
 var htmlFormat = regexp.MustCompile(`(?i)\bHTML5?\b`)
@@ -190,13 +201,24 @@ func classify(input string, readLex func() (scopeLex, error)) trigger {
 	}
 	// Excluding external databases does not make a lesson a software question.
 	contextQ := skipExternalDB.ReplaceAllString(q, "")
+	// When a reaction participant has a "role", remove only this ambiguity.
+	// Film, interpersonal, other-level and personal-use exclusions remain.
+	if (chemword || concept) && chemicalRole.MatchString(q) {
+		contextQ = strings.ReplaceAll(contextQ, "角色", "作用")
+	}
+	if youngAudience.MatchString(q) && !(highSchool.MatchString(q) && subject.MatchString(q)) {
+		return trigger{false, "其他场景或学段"}
+	}
 	outside := notStudy.MatchString(contextQ) || contextQ == q && notStudy.MatchString(text)
+	if personalUse.MatchString(q) && !(classroom.MatchString(q) || strings.Contains(q, "化学课") || science.MatchString(q)) {
+		return trigger{false, "个人使用或选购"}
+	}
 	if htmlFormat.MatchString(text) && !courseware.MatchString(q) || outside || everydayUse.MatchString(q) || nonChemistry.MatchString(text) {
 		// Keep real classroom applications and comparisons across subjects.
 		// A generic school label or a chemistry noun alone is insufficient.
 		high := highSchool.MatchString(text)
 		lesson := high || strings.Contains(q, "化学课")
-		chemistry := science.MatchString(q) || strings.Contains(q, "化学") && (chemword || concept)
+		chemistry := science.MatchString(q) || strings.Contains(q, "化学") && (chemword || concept || crossoverLesson.MatchString(q))
 		offCourse := otherLevel.MatchString(q) && !(high && strings.Contains(q, "化学"))
 		if !lesson || !chemistry || offCourse || !question.MatchString(text) || strings.Contains(q, "不涉及化学") || strings.Contains(q, "课表") {
 			return trigger{false, "其他场景或学段"}

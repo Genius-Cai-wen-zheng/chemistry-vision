@@ -1,0 +1,7 @@
+auto 1920 1 model-static {'count': 73, 'p50': 16.7, 'p95': 16.7, 'maximum': 16.8, 'elapsed': 1216.5, 'meanFPS': 60.01, 'above33ms': 0, 'atLeast50ms': 0} 
+auto 1920 1 model-spin {'count': 81, 'p50': 16.7, 'p95': 49.9, 'maximum': 383.3, 'elapsed': 2216.5, 'meanFPS': 36.54, 'above33ms': 5, 'atLeast50ms': 4} 
+auto 1920 1 collision-static {'count': 72, 'p50': 16.7, 'p95': 16.7, 'maximum': 16.7, 'elapsed': 1200.0, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} [0, 0]
+auto 1920 1 collision-active {'count': 133, 'p50': 16.7, 'p95': 16.8, 'maximum': 16.8, 'elapsed': 2216.6, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} [1, 116]
+auto 1920 1 collision-paused {'count': 73, 'p50': 16.7, 'p95': 16.8, 'maximum': 16.8, 'elapsed': 1216.5, 'meanFPS': 60.01, 'above33ms': 0, 'atLeast50ms': 0} [120, 120]
+auto 1920 1 collision-resumed {'count': 122, 'p50': 16.7, 'p95': 16.8, 'maximum': 100.1, 'elapsed': 2233.3, 'meanFPS': 54.63, 'above33ms': 3, 'atLeast50ms': 2} [120, 235]
+auto 1920 1 empty {'count': 69, 'p50': 16.7, 'p95': 16.8, 'maximum': 83.3, 'elapsed': 1216.6, 'meanFPS': 56.72, 'above33ms': 1, 'atLeast50ms': 1} 

@@ -1,0 +1,107 @@
+{
+ "index": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+ "script": "492816241ec86921b02dc468707bd411f2bf9f394af3a8291c2bc31eac6eb4b2",
+ "repeatedLessonEntries": 50,
+ "baseline": {
+  "file": "before-recall.json",
+  "digest": "8f8cdf38313b2e537c58522219b336c52b3016de7967f71fc232fd624a54bffb",
+  "distribution": "cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189",
+  "exe": "f00447116dbb198306bdc84c9c01eb51d46bdc6ad18e07ebdc913e131a6628e6",
+  "viaExecutable": false,
+  "plain": false,
+  "counts": {
+   "topic": {
+    "total": 753,
+    "source1": 691,
+    "visual1": 510,
+    "source3": 742,
+    "visual5": 674,
+    "joint": 664
+   },
+   "asset": {
+    "total": 1369,
+    "source1": 672,
+    "visual1": 1362,
+    "source3": 926,
+    "visual5": 1367,
+    "joint": 926
+   },
+   "total": {
+    "total": 2122,
+    "source1": 1363,
+    "visual1": 1872,
+    "source3": 1668,
+    "visual5": 2041,
+    "joint": 1590
+   }
+  }
+ },
+ "quoted": {
+  "file": "candidate-recall.json",
+  "digest": "d80d0927e89c72b233a5322084296e3db9962b1b82bc97e02845689aa7803dd5",
+  "distribution": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+  "exe": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+  "viaExecutable": true,
+  "plain": false,
+  "counts": {
+   "topic": {
+    "total": 753,
+    "source1": 753,
+    "visual1": 753,
+    "source3": 753,
+    "visual5": 753,
+    "joint": 753
+   },
+   "asset": {
+    "total": 1369,
+    "source1": 1369,
+    "visual1": 1369,
+    "source3": 1369,
+    "visual5": 1369,
+    "joint": 1369
+   },
+   "total": {
+    "total": 2122,
+    "source1": 2122,
+    "visual1": 2122,
+    "source3": 2122,
+    "visual5": 2122,
+    "joint": 2122
+   }
+  }
+ },
+ "plain": {
+  "file": "plain.json",
+  "digest": "32b1bbdc7146c312aae739eb50e2c17f1d21363a4f37af807211017a55cf3f44",
+  "distribution": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+  "exe": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+  "viaExecutable": false,
+  "plain": true,
+  "counts": {
+   "topic": {
+    "total": 753,
+    "source1": 753,
+    "visual1": 753,
+    "source3": 753,
+    "visual5": 753,
+    "joint": 753
+   },
+   "asset": {
+    "total": 1369,
+    "source1": 1369,
+    "visual1": 1369,
+    "source3": 1369,
+    "visual5": 1369,
+    "joint": 1369
+   },
+   "total": {
+    "total": 2122,
+    "source1": 2122,
+    "visual1": 2122,
+    "source3": 2122,
+    "visual5": 2122,
+    "joint": 2122
+   }
+  }
+ }
+}

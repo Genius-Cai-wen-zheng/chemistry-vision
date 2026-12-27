@@ -1,0 +1,108 @@
+{
+ "script": "3a17bc80e65d631bb9d93683851a63ec1a98cce3e569c375002a5afd69acf583",
+ "manifest": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+ "host": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+ "questions": "2eae3c14e5c73ff3ed46b546c99a0dbaa2b9daf28c1c6212376d983ebbc0426d",
+ "installer": "98d02e5ee7537c8baf2c5cd23cfa88b38030e8e76fa367a6a3c03e1c0adcc016",
+ "replay": "e2dfda3c8d86ec14423ff91b23f938b7060b3fdfdb47211be3df6369fb88ca8b",
+ "alsoDirect": "188846adefdfa2f15a982c222b566e86afbc6202e0a3dc00fd7b8e4ac3734b69",
+ "identicalPageOrders": 61,
+ "positive": 31,
+ "primary": {
+  "1": [
+   "G01",
+   "G05",
+   "G06",
+   "D02",
+   "D03",
+   "D04",
+   "D05",
+   "D06",
+   "S01",
+   "S02",
+   "S03",
+   "S04",
+   "S05",
+   "S06",
+   "S07",
+   "K01",
+   "K02",
+   "K03",
+   "K04",
+   "K05",
+   "K06",
+   "K07",
+   "K08",
+   "K09",
+   "K10"
+  ],
+  "2": [
+   "G02",
+   "G03",
+   "G04",
+   "G07",
+   "D01",
+   "D07"
+  ],
+  "3": [],
+  "0": []
+ },
+ "direct": {
+  "1": [
+   "G01",
+   "G05",
+   "G06",
+   "D02",
+   "D03",
+   "D04",
+   "D05",
+   "D06",
+   "D07",
+   "S01",
+   "S02",
+   "S03",
+   "S04",
+   "S05",
+   "S06",
+   "S07",
+   "K01",
+   "K02",
+   "K03",
+   "K04",
+   "K05",
+   "K06",
+   "K07",
+   "K08",
+   "K09",
+   "K10"
+  ],
+  "2": [
+   "G02",
+   "G03",
+   "G04",
+   "G07",
+   "D01"
+  ],
+  "3": [],
+  "0": []
+ },
+ "changed": [
+  "D07"
+ ],
+ "references": [
+  {
+   "id": "B4-P44",
+   "file": "B4-P44.webp",
+   "source": "pages/4/50.js",
+   "sha256": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+   "sourceSha256": "e36f81498386ee166ef7f1b12720c0ad1123a13bacd68757b8ebe1112a43aabf"
+  },
+  {
+   "id": "B4-P126",
+   "file": "B4-P126.webp",
+   "source": "pages/4/132.js",
+   "sha256": "79d662d8355a4f514e2857339c07b64162e230000d3d73cba4b7f3ec8f24b5a0",
+   "sourceSha256": "c38b2848527929d6b06ddf55ddfec0075ed2a87d8d1d0cf85544a79d30561919"
+  }
+ ]
+}

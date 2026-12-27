@@ -1,0 +1,508 @@
+{
+ "id": "explore/x1-walk132/#pgNum",
+ "severity": "P2",
+ "expected": "114 及相邻三位数在页码框中完整可辨，翻页、输入和关闭正确。",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "input": {
+  "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+  "pages/1/114.js": "97a11d4ae4cdb7a3d6bc64067a2d899f58ee6a3c3d6e310f66614d90743c2ef0"
+ },
+ "source": "fd9454e26b200c5f722acd7a04a3ded6f499d73d5913252d28f16b451c3820b6",
+ "files": {
+  "chromium-800-rail.png": "560e853446f80357be53d3a1ae68c1f39e4826da37ad4795e62123c30cf8b394",
+  "chromium-800-114.png": "ed05baae935f399011755779749aacbd18640e11a38474d5d03404f5453cd54a",
+  "chromium-800-113.png": "442dc517be069753403b66abca687e0c1265f3c2a77a42fa45dc052517cd1fcd",
+  "chromium-800-114b.png": "ed05baae935f399011755779749aacbd18640e11a38474d5d03404f5453cd54a",
+  "chromium-800-14.png": "e1138951ff38371491fc06f09face3e5a684929191006599d2e5ff7ce4bd79ec",
+  "chromium-800-99.png": "cb00df88f2cdfc4bd849cec82946de979881a4569844dc6a1d9e3f24dba41157",
+  "chromium-800-100.png": "035d98b11b249a25b2a6908143ec5b7a7588b1c99d7517835cec844cf991b8be",
+  "chromium-800-152.png": "34279c8b707b324cd1b0ef4ac7a67e65788df8ed529f9b35bf56a4644f6d35ec",
+  "chromium-801-rail.png": "65b6f62a1276ef773434cf05dba0325fd0f7430e13bfa89d42036adcf8844db0",
+  "chromium-801-114.png": "6149f62432ad02d88d6fb668efb112554cc62826a2bf5f3a7af6d96b3ea64660",
+  "chromium-801-113.png": "8198327d94534c1bbeb5a250c98916883aaee04bdeaedd1c049d128c9d2858f1",
+  "chromium-801-114b.png": "6149f62432ad02d88d6fb668efb112554cc62826a2bf5f3a7af6d96b3ea64660",
+  "chromium-801-14.png": "51f0778b0ad2131fd26fd0dab8bd15814c1096c530da7f29912a5777669cf0fd",
+  "chromium-801-99.png": "fe680ef590cefe0d95682d9663521f2e8128839bfb6e11afbcc55376f6d4e6be",
+  "chromium-801-100.png": "8a47ff26bbc8a853f27069fc9390965ab1202b449273e0f92262fd4959f31de7",
+  "chromium-801-152.png": "ee0a478ab5ffa160aaa8d313cc4713a3fd0cbd9d1866a3adbea2597085170c71",
+  "firefox-800-rail.png": "1054de4bf21fb24d405c5d0a4fcb439977da601ba8747d4f0c26fba8d0cd8488",
+  "firefox-800-114.png": "cecab1c220a6c2f0b8e6edcf208d2a6d1e317caee485a29357109b05a7f5a9c2",
+  "firefox-800-113.png": "e52cd6d8f055c223428477a5b815b5e154b377fcec50859d8bccfcb1b4b5ea6e",
+  "firefox-800-114b.png": "cecab1c220a6c2f0b8e6edcf208d2a6d1e317caee485a29357109b05a7f5a9c2",
+  "firefox-800-14.png": "be69d75f941a5decbe2e6eb16f4f239eab568745323ed701b43d839b0d9616dc",
+  "firefox-800-99.png": "f70924cef2ea76102ffdf7f6e768f9efc741d7fe9a7bb0bcdc20fa3a204aef91",
+  "firefox-800-100.png": "70cbecdfe3eaf7bde7498b864ec7a41e4fabc4b302f693ad4ec79ae9f05623e1",
+  "firefox-800-152.png": "e8d178b787bcb7d2a839b262dc1803dacf756d32e7494ab7ba008196699bfc01",
+  "firefox-801-rail.png": "8dc46a80e33b75d2d41674da01611ef0e152e499d98b86d504d0c4dc6c8a22b2",
+  "firefox-801-114.png": "b230a80fd905a27bc0f6f29da29c8d691afea8454378478b21682de9f37cb120",
+  "firefox-801-113.png": "2e18c5c6dbc85a700d53ab7459d44d64d664236b5799777ff924f9038c92e90e",
+  "firefox-801-114b.png": "b230a80fd905a27bc0f6f29da29c8d691afea8454378478b21682de9f37cb120",
+  "firefox-801-14.png": "1e3dde1e04d4d066768a8a6254b17bc243a2613380bcc6497210f9ff2397e9f3",
+  "firefox-801-99.png": "ad08d5efc57b5864a563f1f4839f2e0c7338b59daf40fa0ea291598e13e68567",
+  "firefox-801-100.png": "7aab73b5c0522d2d77c9d6acbe112bb1389786d761ff38f9bfebfd918084d6ab",
+  "firefox-801-152.png": "b8a9667463aee4c2c2e244f4acab55d411a554e5914ab6100dc8f423523ca938"
+ },
+ "cases": [
+  {
+   "id": "chromium-800",
+   "engine": "chromium",
+   "version": "156.0.8078.79",
+   "size": [
+    800,
+    600
+   ],
+   "cssWidth": 60,
+   "client": 58,
+   "scroll": 58,
+   "overflow": [],
+   "invariantMarks": [],
+   "inkRatios114vs14": [
+    1.143,
+    1.0,
+    0.966
+   ],
+   "numbers": {
+    "114": {
+     "overflow": 0,
+     "glyph": {
+      "left": 35,
+      "right": 42,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 28,
+      "width": 8,
+      "height": 11
+     },
+     "file": "chromium-800-114.png"
+    },
+    "113": {
+     "overflow": 0,
+     "glyph": {
+      "left": 35,
+      "right": 41,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 29,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-800-113.png"
+    },
+    "114b": {
+     "overflow": 0,
+     "glyph": {
+      "left": 35,
+      "right": 42,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 28,
+      "width": 8,
+      "height": 11
+     },
+     "file": "chromium-800-114b.png"
+    },
+    "14": {
+     "overflow": 0,
+     "glyph": {
+      "left": 31,
+      "right": 37,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 29,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-800-14.png"
+    },
+    "99": {
+     "overflow": 0,
+     "glyph": {
+      "left": 31,
+      "right": 37,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 37,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-800-99.png"
+    },
+    "100": {
+     "overflow": 0,
+     "glyph": {
+      "left": 35,
+      "right": 41,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 33,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-800-100.png"
+    },
+    "152": {
+     "overflow": 0,
+     "glyph": {
+      "left": 35,
+      "right": 41,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 28,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-800-152.png"
+    }
+   },
+   "conclusion": "通过"
+  },
+  {
+   "id": "chromium-801",
+   "engine": "chromium",
+   "version": "156.0.8078.79",
+   "size": [
+    801,
+    600
+   ],
+   "cssWidth": 89.140625,
+   "client": 87,
+   "scroll": 87,
+   "overflow": [],
+   "invariantMarks": [],
+   "inkRatios114vs14": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "numbers": {
+    "114": {
+     "overflow": 0,
+     "glyph": {
+      "left": 49,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 27,
+      "width": 8,
+      "height": 11
+     },
+     "file": "chromium-801-114.png"
+    },
+    "113": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 55,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 28,
+      "width": 6,
+      "height": 11
+     },
+     "file": "chromium-801-113.png"
+    },
+    "114b": {
+     "overflow": 0,
+     "glyph": {
+      "left": 49,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 27,
+      "width": 8,
+      "height": 11
+     },
+     "file": "chromium-801-114b.png"
+    },
+    "14": {
+     "overflow": 0,
+     "glyph": {
+      "left": 45,
+      "right": 52,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 27,
+      "width": 8,
+      "height": 11
+     },
+     "file": "chromium-801-14.png"
+    },
+    "99": {
+     "overflow": 0,
+     "glyph": {
+      "left": 46,
+      "right": 52,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 31,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-801-99.png"
+    },
+    "100": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 33,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-801-100.png"
+    },
+    "152": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 30,
+      "width": 7,
+      "height": 11
+     },
+     "file": "chromium-801-152.png"
+    }
+   },
+   "conclusion": "通过"
+  },
+  {
+   "id": "firefox-800",
+   "engine": "firefox",
+   "version": "153.0",
+   "size": [
+    800,
+    600
+   ],
+   "cssWidth": 60,
+   "client": 48,
+   "scroll": 48,
+   "overflow": [],
+   "invariantMarks": [],
+   "inkRatios114vs14": [
+    1.143,
+    1.0,
+    0.9
+   ],
+   "numbers": {
+    "114": {
+     "overflow": 0,
+     "glyph": {
+      "left": 35,
+      "right": 42,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 27,
+      "width": 8,
+      "height": 11
+     },
+     "file": "firefox-800-114.png"
+    },
+    "113": {
+     "overflow": 0,
+     "glyph": {
+      "left": 35,
+      "right": 41,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 29,
+      "width": 7,
+      "height": 11
+     },
+     "file": "firefox-800-113.png"
+    },
+    "114b": {
+     "overflow": 0,
+     "glyph": {
+      "left": 35,
+      "right": 42,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 27,
+      "width": 8,
+      "height": 11
+     },
+     "file": "firefox-800-114b.png"
+    },
+    "14": {
+     "overflow": 0,
+     "glyph": {
+      "left": 31,
+      "right": 37,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 30,
+      "width": 7,
+      "height": 11
+     },
+     "file": "firefox-800-14.png"
+    },
+    "99": {
+     "overflow": 0,
+     "glyph": {
+      "left": 31,
+      "right": 37,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 35,
+      "width": 7,
+      "height": 11
+     },
+     "file": "firefox-800-99.png"
+    },
+    "100": {
+     "overflow": 0,
+     "glyph": {
+      "left": 35,
+      "right": 41,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 31,
+      "width": 7,
+      "height": 11
+     },
+     "file": "firefox-800-100.png"
+    },
+    "152": {
+     "overflow": 0,
+     "glyph": {
+      "left": 35,
+      "right": 41,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 28,
+      "width": 7,
+      "height": 11
+     },
+     "file": "firefox-800-152.png"
+    }
+   },
+   "conclusion": "通过"
+  },
+  {
+   "id": "firefox-801",
+   "engine": "firefox",
+   "version": "153.0",
+   "size": [
+    801,
+    600
+   ],
+   "cssWidth": 89.13334655761719,
+   "client": 77,
+   "scroll": 77,
+   "overflow": [],
+   "invariantMarks": [],
+   "inkRatios114vs14": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "numbers": {
+    "114": {
+     "overflow": 0,
+     "glyph": {
+      "left": 49,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 27,
+      "width": 8,
+      "height": 11
+     },
+     "file": "firefox-801-114.png"
+    },
+    "113": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 55,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 26,
+      "width": 6,
+      "height": 11
+     },
+     "file": "firefox-801-113.png"
+    },
+    "114b": {
+     "overflow": 0,
+     "glyph": {
+      "left": 49,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 27,
+      "width": 8,
+      "height": 11
+     },
+     "file": "firefox-801-114b.png"
+    },
+    "14": {
+     "overflow": 0,
+     "glyph": {
+      "left": 45,
+      "right": 52,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 27,
+      "width": 8,
+      "height": 11
+     },
+     "file": "firefox-801-14.png"
+    },
+    "99": {
+     "overflow": 0,
+     "glyph": {
+      "left": 46,
+      "right": 52,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 31,
+      "width": 7,
+      "height": 11
+     },
+     "file": "firefox-801-99.png"
+    },
+    "100": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 31,
+      "width": 7,
+      "height": 11
+     },
+     "file": "firefox-801-100.png"
+    },
+    "152": {
+     "overflow": 0,
+     "glyph": {
+      "left": 50,
+      "right": 56,
+      "top": 18,
+      "bottom": 28,
+      "pixels": 29,
+      "width": 7,
+      "height": 11
+     },
+     "file": "firefox-801-152.png"
+    }
+   },
+   "conclusion": "通过"
+  }
+ ],
+ "counts": {
+  "通过": 4
+ }
+}

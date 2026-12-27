@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "$BUILD_ROOT/tools/scope_delta.py", line 64, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "$BUILD_ROOT/tools/scope_delta.py", line 54, in main
+    assert file in kept and file not in linked
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

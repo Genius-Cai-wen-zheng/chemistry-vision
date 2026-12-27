@@ -1,0 +1,398 @@
+{
+ "started": "2026-12-27T12:12:14.508834+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/portable.py --out work/seewo-audit/current",
+ "input": {
+  "work/seewo-audit/suite49/raw/presentation/V01.html": "9c7c164b9a1dd8dec4e00d1539f13744b772dc243ab41bb24d7497e4964f1fa9",
+  "work/seewo-audit/suite49/raw/presentation/V02.html": "1dadd722f7b00a6f2c192015c336d50572c029fc90459e574404f115eea986e2",
+  "work/seewo-audit/suite49/raw/presentation/V03.html": "b6b16fbc7df6329d12c95703fdfa2f078f427b1c94fad8bcdd288e15e26638fe",
+  "work/seewo-audit/suite49/raw/presentation/V04.html": "8a316868e9e213128b333aa797b867e869655cb1b69df908c313492a43df26c0",
+  "work/seewo-audit/suite49/raw/presentation/V05.html": "e977ecbde3d8604c2fba46ba8910974752ebee45c644f2d45afebb227dd5bd62",
+  "work/seewo-audit/suite49/raw/presentation/V06.html": "a740b6f2d15a4444981aa759ee81fe5917ceb5630c3f628a2b391c4dcb7a02d5",
+  "dist/app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "dist/app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "dist/index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8"
+ },
+ "cases": [
+  {
+   "id": "file/lab/mol/H2O",
+   "severity": "P0",
+   "expected": "本地可用，模型或反应正确，导出 HTML 可复位或查关联原页。",
+   "actual": {
+    "file": "index.html",
+    "online": false,
+    "protocol": "file:",
+    "fonts": "loaded",
+    "initial": {
+     "pixels": 4997,
+     "x0": 105,
+     "x1": 214,
+     "y0": 44,
+     "y1": 145,
+     "hash": 2978996788,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "coldToModelMs": 5271.78,
+    "zoom": {
+     "pixels": 6967,
+     "x0": 95,
+     "x1": 224,
+     "y0": 33,
+     "y1": 153,
+     "hash": 3472784660,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    }
+   },
+   "evidence": "portable/item-0.png",
+   "steps": "断网以 Firefox 打开 index.html #lab/mol/H2O，测试画面、操作和复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HTML/lab/mol/H2O",
+   "severity": "P0",
+   "expected": "本地可用，模型或反应正确，导出 HTML 可复位或查关联原页。",
+   "actual": {
+    "file": "V01.html",
+    "online": false,
+    "protocol": "file:",
+    "fonts": "loaded",
+    "initial": {
+     "pixels": 5191,
+     "x0": 103,
+     "x1": 216,
+     "y0": 44,
+     "y1": 145,
+     "hash": 1920765411,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "zoom": {
+     "pixels": 7203,
+     "x0": 93,
+     "x1": 226,
+     "y0": 34,
+     "y1": 153,
+     "hash": 2597300588,
+     "meanRGB": 151,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "imageRefCount": 4,
+    "originalSize": [
+     1449,
+     2048
+    ]
+   },
+   "evidence": "portable/item-1.png",
+   "steps": "断网以 Firefox 打开 V01.html，测试画面、操作和复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HTML/lab/mol/C6H6",
+   "severity": "P0",
+   "expected": "本地可用，模型或反应正确，导出 HTML 可复位或查关联原页。",
+   "actual": {
+    "file": "V02.html",
+    "online": false,
+    "protocol": "file:",
+    "fonts": "loaded",
+    "initial": {
+     "pixels": 4675,
+     "x0": 105,
+     "x1": 216,
+     "y0": 16,
+     "y1": 161,
+     "hash": 831345556,
+     "meanRGB": 109,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "zoom": {
+     "pixels": 6487,
+     "x0": 95,
+     "x1": 226,
+     "y0": 2,
+     "y1": 173,
+     "hash": 2206607193,
+     "meanRGB": 109,
+     "engine": "Canvas",
+     "pipeline": "raycast-zbuffer",
+     "preference": "auto",
+     "projection": "perspective",
+     "touchAction": "none"
+    },
+    "imageRefCount": 1,
+    "originalSize": [
+     1449,
+     2048
+    ]
+   },
+   "evidence": "portable/item-2.png",
+   "steps": "断网以 Firefox 打开 V02.html，测试画面、操作和复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HTML/demos/motion",
+   "severity": "P0",
+   "expected": "本地可用，模型或反应正确，导出 HTML 可复位或查关联原页。",
+   "actual": {
+    "file": "V03.html",
+    "online": false,
+    "protocol": "file:",
+    "fonts": "loaded",
+    "pause": "5",
+    "imageRefCount": 2,
+    "originalSize": [
+     1449,
+     2048
+    ]
+   },
+   "evidence": "portable/item-3.png",
+   "steps": "断网以 Firefox 打开 V03.html，测试画面、操作和复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HTML/demos/ions",
+   "severity": "P0",
+   "expected": "本地可用，模型或反应正确，导出 HTML 可复位或查关联原页。",
+   "actual": {
+    "file": "V04.html",
+    "online": false,
+    "protocol": "file:",
+    "fonts": "loaded",
+    "pause": "2",
+    "imageRefCount": 3,
+    "originalSize": [
+     1449,
+     2048
+    ]
+   },
+   "evidence": "portable/item-4.png",
+   "steps": "断网以 Firefox 打开 V04.html，测试画面、操作和复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HTML/demos/organic/56",
+   "severity": "P0",
+   "expected": "本地可用，模型或反应正确，导出 HTML 可复位或查关联原页。",
+   "actual": {
+    "file": "V05.html",
+    "online": false,
+    "protocol": "file:",
+    "fonts": "loaded",
+    "equation": "CH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O",
+    "imageRefCount": 6,
+    "originalSize": [
+     1449,
+     2048
+    ],
+    "pdfEvidence": "portable/original.png"
+   },
+   "evidence": "portable/item-5.png",
+   "steps": "断网以 Firefox 打开 V05.html，测试画面、操作和复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HTML/board/6",
+   "severity": "P0",
+   "expected": "本地可用，模型或反应正确，导出 HTML 可复位或查关联原页。",
+   "actual": {
+    "file": "V06.html",
+    "online": false,
+    "protocol": "file:",
+    "fonts": "loaded",
+    "equation": "Ag⁺+Cl⁻→AgCl↓",
+    "imageRefCount": 1,
+    "originalSize": [
+     1449,
+     2048
+    ]
+   },
+   "evidence": "portable/item-6.png",
+   "steps": "断网以 Firefox 打开 V06.html，测试画面、操作和复位。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "HTML/iframe",
+   "severity": "P0",
+   "expected": "嵌入水，按钮放大，外层复位，切换碰撞页播放暂停并返回，往返三次后开教学参考。",
+   "actual": {
+    "controls": {
+     "mv:plus": {
+      "label": "",
+      "xy": [
+       957.4166870117188,
+       341.76666259765625
+      ]
+     },
+     "trajPlay": {
+      "label": "播放",
+      "xy": [
+       83.9083366394043,
+       710.6250305175781
+      ]
+     }
+    },
+    "regions": {
+     "0": {
+      "x": 35,
+      "y": 185,
+      "width": 952,
+      "height": 358
+     },
+     "2": {
+      "x": 39,
+      "y": 270,
+      "width": 929,
+      "height": 195
+     }
+    },
+    "navigations": [
+     {
+      "id": "lab/mol/H2O",
+      "file": "V01.html",
+      "loadEvent": 1,
+      "loadMs": 299.7,
+      "diffPixels": 0
+     },
+     {
+      "id": "demos/motion",
+      "file": "V03.html",
+      "loadEvent": 2,
+      "loadMs": 415.6,
+      "diffPixels": 0
+     },
+     {
+      "id": "lab/mol/H2O",
+      "file": "V01.html",
+      "loadEvent": 3,
+      "loadMs": 553.6,
+      "diffPixels": 0
+     },
+     {
+      "id": "demos/motion",
+      "file": "V03.html",
+      "loadEvent": 4,
+      "loadMs": 440.4,
+      "diffPixels": 0
+     },
+     {
+      "id": "lab/mol/H2O",
+      "file": "V01.html",
+      "loadEvent": 5,
+      "loadMs": 1678.0,
+      "diffPixels": 0
+     },
+     {
+      "id": "demos/motion",
+      "file": "V03.html",
+      "loadEvent": 6,
+      "loadMs": 488.0,
+      "diffPixels": 0
+     },
+     {
+      "id": "lab/mol/H2O",
+      "file": "V01.html",
+      "loadEvent": 7,
+      "loadMs": 1604.3,
+      "diffPixels": 0
+     }
+    ],
+    "zoomChange": 22594,
+    "resetDiff": 0,
+    "trips": [
+     {
+      "movedPixels": 1580,
+      "pausedFromStart": 2385,
+      "pausedChange350ms": 0,
+      "returnedDiff": 0
+     },
+     {
+      "movedPixels": 1580,
+      "pausedFromStart": 2618,
+      "pausedChange350ms": 0,
+      "returnedDiff": 0
+     },
+     {
+      "movedPixels": 1580,
+      "pausedFromStart": 2385,
+      "pausedChange350ms": 0,
+      "returnedDiff": 0
+     }
+    ],
+    "proof": "portable/iframe-motion.png",
+    "guideDiff": 0
+   },
+   "evidence": "portable/iframe-back.png",
+   "steps": "断网打开 iframe-test.html，按上述顺序操作。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "offline/file",
+   "severity": "P0",
+   "expected": "无外部网络、脚本异常或本地加载错误。",
+   "actual": {
+    "external": [],
+    "errors": [],
+    "failed": []
+   },
+   "evidence": "portable.json",
+   "steps": "python -B acceptance/portable.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "portable.py": "023b6e8ef7a98887cce1fb591ff5265e06a09e25e8cf7dec41a7dea67405b8ac",
+  "touch.py": "d8f7c46689ae9e0d5c8936ce6656788d381aba671dd8638238a91e4cfd682712",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "Firefox 新建离线环境，通过 file:// 读取本地页面。应用之外的网络请求无权限、无替换。只测试桌面浏览器和本地 HTML，不代表实际课桌距离或希沃联动。",
+ "browser": "Firefox 153.0",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 9
+ },
+ "finished": "2026-12-27T12:13:00.570285+00:00"
+}

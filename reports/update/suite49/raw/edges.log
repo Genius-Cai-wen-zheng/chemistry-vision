@@ -1,0 +1,10 @@
+chromium 失败 10 4 
+firefox 失败 10 4 
+Traceback (most recent call last):
+  File "edges.py", line 115, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "edges.py", line 114, in main
+    assert all(s['result']=='通过'for s in data['sessions'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

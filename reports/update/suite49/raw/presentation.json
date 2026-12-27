@@ -1,0 +1,428 @@
+{
+ "started": "2026-12-27T12:11:54.388507+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/presentation.py --out work/seewo-audit/current",
+ "input": {
+  "work/chemview": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+  "dist/data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "dist/data/stage.html": "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c",
+  "dist/data/chemistry.sqlite": "10a7368a1786c2f18d49f0eaf0a6245e703c44bf17f2daffe3fe1c9331409f98"
+ },
+ "cases": [
+  {
+   "id": "MCP/export_materials+insert_pptx",
+   "severity": "P0",
+   "expected": "在临时模板上插入六个对象。",
+   "actual": {
+    "server": "chemview",
+    "version": "1.0.0",
+    "inserted": [
+     {
+      "slide": 1,
+      "filename": "V01.glb",
+      "shapeId": 5,
+      "frameEMU": [
+       390144,
+       1793849,
+       5425440,
+       3544621
+      ]
+     },
+     {
+      "slide": 1,
+      "filename": "V02.html",
+      "shapeId": 6,
+      "frameEMU": [
+       6552751,
+       1200150,
+       5048385,
+       4732020
+      ]
+     },
+     {
+      "slide": 2,
+      "filename": "V03.mp4",
+      "shapeId": 5,
+      "frameEMU": [
+       390144,
+       2040255,
+       5425440,
+       3051810
+      ]
+     },
+     {
+      "slide": 2,
+      "filename": "V04.mp4",
+      "shapeId": 6,
+      "frameEMU": [
+       6364224,
+       2040255,
+       5425440,
+       3051810
+      ]
+     },
+     {
+      "slide": 3,
+      "filename": "V05.html",
+      "shapeId": 5,
+      "frameEMU": [
+       390144,
+       2170563,
+       5425440,
+       2791193
+      ]
+     },
+     {
+      "slide": 3,
+      "filename": "V06.png",
+      "shapeId": 6,
+      "frameEMU": [
+       6364224,
+       1786394,
+       5425440,
+       3559532
+      ]
+     }
+    ],
+    "size": [
+     12192000,
+     6858000
+    ]
+   },
+   "evidence": "presentation.json",
+   "steps": "python -B acceptance/presentation.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPTX/lab/mol/H2O",
+   "severity": "P0",
+   "expected": "插入对象在页内。模型与视频字节嵌入，HTML 使用本地相对链接，存在图像预览。",
+   "actual": {
+    "file": "V01.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "slide": 1,
+    "targets": [
+     "slideLayout7.xml",
+     "chemview2.png",
+     "chemview1.glb",
+     "chemview3.png"
+    ],
+    "external": [
+     "V02.html"
+    ],
+    "frame": [
+     390144,
+     1793849,
+     5425440,
+     3544621
+    ],
+    "embedded": "ppt/media/chemview1.glb",
+    "offlinePreview": "ppt/media/chemview2.png"
+   },
+   "evidence": "presentation/集成验证.pptx",
+   "steps": "用 zipfile 打开 集成验证.pptx，核对幻灯片 1、媒体关系、文件指纹和本地文件。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPTX/lab/mol/C6H6",
+   "severity": "P0",
+   "expected": "插入对象在页内。模型与视频字节嵌入，HTML 使用本地相对链接，存在图像预览。",
+   "actual": {
+    "file": "V02.html",
+    "sha256": "1dadd722f7b00a6f2c192015c336d50572c029fc90459e574404f115eea986e2",
+    "slide": 1,
+    "targets": [
+     "slideLayout7.xml",
+     "chemview2.png",
+     "chemview1.glb",
+     "chemview3.png"
+    ],
+    "external": [
+     "V02.html"
+    ],
+    "frame": [
+     6552751,
+     1200150,
+     5048385,
+     4732020
+    ],
+    "offlinePreview": "ppt/media/chemview3.png"
+   },
+   "evidence": "presentation/集成验证.pptx",
+   "steps": "用 zipfile 打开 集成验证.pptx，核对幻灯片 1、媒体关系、文件指纹和本地文件。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPTX/demos/motion",
+   "severity": "P0",
+   "expected": "插入对象在页内。模型与视频字节嵌入，HTML 使用本地相对链接，存在图像预览。",
+   "actual": {
+    "file": "V03.mp4",
+    "sha256": "888ef1a3a73eec1f3a417f0cbceecdd9f2a4d7255abc4e898fddbc106300ed5c",
+    "slide": 2,
+    "targets": [
+     "slideLayout7.xml",
+     "chemview5.png",
+     "chemview4.mp4",
+     "chemview4.mp4",
+     "chemview7.png",
+     "chemview6.mp4",
+     "chemview6.mp4"
+    ],
+    "external": [],
+    "frame": [
+     390144,
+     2040255,
+     5425440,
+     3051810
+    ],
+    "embedded": "ppt/media/chemview4.mp4",
+    "offlinePreview": "ppt/media/chemview5.png",
+    "posterCandidates": [
+     [
+      "ppt/media/chemview5.png",
+      0,
+      46
+     ],
+     [
+      "ppt/media/chemview7.png",
+      439,
+      294
+     ]
+    ]
+   },
+   "evidence": "presentation/集成验证.pptx",
+   "steps": "用 zipfile 打开 集成验证.pptx，核对幻灯片 2、媒体关系、文件指纹和本地文件。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPTX/demos/ions",
+   "severity": "P0",
+   "expected": "插入对象在页内。模型与视频字节嵌入，HTML 使用本地相对链接，存在图像预览。",
+   "actual": {
+    "file": "V04.mp4",
+    "sha256": "5c33eb6dbb3ad1e0c95a9c04fb9fc8503104a2dcbe39960a488928e717a31f0c",
+    "slide": 2,
+    "targets": [
+     "slideLayout7.xml",
+     "chemview5.png",
+     "chemview4.mp4",
+     "chemview4.mp4",
+     "chemview7.png",
+     "chemview6.mp4",
+     "chemview6.mp4"
+    ],
+    "external": [],
+    "frame": [
+     6364224,
+     2040255,
+     5425440,
+     3051810
+    ],
+    "embedded": "ppt/media/chemview6.mp4",
+    "offlinePreview": "ppt/media/chemview7.png",
+    "posterCandidates": [
+     [
+      "ppt/media/chemview7.png",
+      69,
+      0
+     ]
+    ]
+   },
+   "evidence": "presentation/集成验证.pptx",
+   "steps": "用 zipfile 打开 集成验证.pptx，核对幻灯片 2、媒体关系、文件指纹和本地文件。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPTX/demos/organic/56",
+   "severity": "P0",
+   "expected": "插入对象在页内。模型与视频字节嵌入，HTML 使用本地相对链接，存在图像预览。",
+   "actual": {
+    "file": "V05.html",
+    "sha256": "e977ecbde3d8604c2fba46ba8910974752ebee45c644f2d45afebb227dd5bd62",
+    "slide": 3,
+    "targets": [
+     "slideLayout7.xml",
+     "chemview8.png",
+     "chemview9.png"
+    ],
+    "external": [
+     "V05.html"
+    ],
+    "frame": [
+     390144,
+     2170563,
+     5425440,
+     2791193
+    ],
+    "offlinePreview": "ppt/media/chemview8.png"
+   },
+   "evidence": "presentation/集成验证.pptx",
+   "steps": "用 zipfile 打开 集成验证.pptx，核对幻灯片 3、媒体关系、文件指纹和本地文件。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "PPTX/board/6",
+   "severity": "P0",
+   "expected": "插入对象在页内。模型与视频字节嵌入，HTML 使用本地相对链接，存在图像预览。",
+   "actual": {
+    "file": "V06.png",
+    "sha256": "9786c367f7d0eca604a5e03cdd75b6b76dc57fe60c92fcf5c3330e4d6f45e753",
+    "slide": 3,
+    "targets": [
+     "slideLayout7.xml",
+     "chemview8.png",
+     "chemview9.png"
+    ],
+    "external": [
+     "V05.html"
+    ],
+    "frame": [
+     6364224,
+     1786394,
+     5425440,
+     3559532
+    ],
+    "embedded": "ppt/media/chemview9.png",
+    "offlinePreview": "ppt/media/chemview9.png"
+   },
+   "evidence": "presentation/集成验证.pptx",
+   "steps": "用 zipfile 打开 集成验证.pptx，核对幻灯片 3、媒体关系、文件指纹和本地文件。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "LibreOffice/slide1",
+   "severity": "P1",
+   "expected": "只验证静态预览。原有标题和两侧对象均可见。",
+   "actual": {
+    "size": [
+     1249,
+     702
+    ],
+    "nonwhiteFractions": [
+     0.24717,
+     0.22814
+    ],
+    "images": 6
+   },
+   "evidence": "presentation/slide1.png",
+   "steps": "以 LibreOffice 无头导出 PDF，检查两侧图片区。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "LibreOffice/slide2",
+   "severity": "P1",
+   "expected": "只验证静态预览。原有标题和两侧对象均可见。",
+   "actual": {
+    "size": [
+     1249,
+     702
+    ],
+    "nonwhiteFractions": [
+     0.04972,
+     0.06457
+    ],
+    "images": 6
+   },
+   "evidence": "presentation/slide2.png",
+   "steps": "以 LibreOffice 无头导出 PDF，检查两侧图片区。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "LibreOffice/slide3",
+   "severity": "P1",
+   "expected": "只验证静态预览。原有标题和两侧对象均可见。",
+   "actual": {
+    "size": [
+     1249,
+     702
+    ],
+    "nonwhiteFractions": [
+     0.04993,
+     0.7508
+    ],
+    "images": 6
+   },
+   "evidence": "presentation/slide3.png",
+   "steps": "以 LibreOffice 无头导出 PDF，检查两侧图片区。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "MP4/demos/motion",
+   "severity": "P0",
+   "expected": "视频解码有画面与变化。",
+   "actual": {
+    "codec_name": "h264",
+    "width": 1440,
+    "height": 810,
+    "pix_fmt": "yuv420p",
+    "duration": "11.604167",
+    "nb_frames": "557",
+    "side_data_list": [
+     {}
+    ],
+    "nSampled": 23,
+    "nDistinct": 21,
+    "minLuminance": 243.40065586419752
+   },
+   "evidence": "presentation/V03.mp4",
+   "steps": "ffprobe 查看编码，ffmpeg 每秒取两帧检查亮度和变化。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "MP4/demos/ions",
+   "severity": "P0",
+   "expected": "视频解码有画面与变化。",
+   "actual": {
+    "codec_name": "h264",
+    "width": 1440,
+    "height": 810,
+    "pix_fmt": "yuv420p",
+    "duration": "9.208333",
+    "nb_frames": "221",
+    "side_data_list": [
+     {}
+    ],
+    "nSampled": 18,
+    "nDistinct": 18,
+    "minLuminance": 245.2770061728395
+   },
+   "evidence": "presentation/V04.mp4",
+   "steps": "ffprobe 查看编码，ffmpeg 每秒取两帧检查亮度和变化。",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "presentation.py": "c25317f36ac34e7c9f0282dfbb61c787672f09eea46362a722cf02f0ad92f869",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "使用 Linux 版 chemview 的实际 MCP 接口处理三页测试夹具。Office、WPS、希沃的信任中心、外链、触控及三维播放保留真机验证。",
+ "deckHash": "ca07354a7505155028e2a5282f9f207209fe7cc1b0ef4d0ca86607c6c5a77c19",
+ "office": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 12
+ },
+ "finished": "2026-12-27T12:12:13.544364+00:00"
+}

@@ -1,0 +1,2142 @@
+{
+ "started": "2026-12-27T11:35:51.544599+00:00",
+ "host": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+ "version": "after",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "hooks": "e2dfda3c8d86ec14423ff91b23f938b7060b3fdfdb47211be3df6369fb88ca8b",
+ "script": "a892b4742a7eb22fc686234daf9bc87080fff9265b7bb9aa75d6fe8e1133d732",
+ "cases": [
+  {
+   "id": "G01",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学中的遗传信息如何传递",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "c77f58066061fdb03ef3fefabb319ad86a60b2e1387530c0ec4f4663bc770537",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B5-P85",
+     "location": "选择性必修 3 · 纸书 85 页 · PDF 92 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 85,
+     "pdf": 92,
+     "matches": true,
+     "snippet": "…复制重要的结构基础。DNA 分子中的 遗传信息实际上就是碱基对的排布序列。 遗传信息从DNA 转移至RNA 中遵循碱基互补配对原则。DNA 分子的两条链分 离时，其中一条链在相关酶的作用下依照碱基互补配对原则“转录”出另一条链的副本 mRNA，这个副本携带着遗传信息到达称作“蛋白质合成机器”的核糖体中。在tRNA 的参与下，mRNA 在核糖体中“翻译”出具有相应生命功能的蛋白质。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P84",
+     "location": "选择性必修 3 · 纸书 84 页 · PDF 91 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 84,
+     "pdf": 91,
+     "matches": true,
+     "snippet": "…毒除外）。在以DNA 为遗传物质的生 命体中，DNA 是遗传信息的储存物质。RNA 则称作“遗传信使”，参与遗传信息的传递 和表达。因此，可以说核酸是生命体遗传信息的分子载体。DNA 分子的螺旋状双链结构 使遗传信息得以精准复制，遗传信息在生物进程之中代代相承，从而使子代具有与亲代相 近的性状。如何从化学角度解读上述神奇的生命现象呢？",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P101",
+     "location": "选择性必修 3 · 纸书 101 页 · PDF 108 页",
+     "title": "羧酸　氨基酸和蛋白质",
+     "paper": 101,
+     "pdf": 108,
+     "matches": true,
+     "snippet": "…定人类基因组的全 部DNA 序列（约30 亿个碱基对的序列），破译人类全 部遗传信息，使人类在分子水平上全面地认识自我。我 国科学家承担了约3 000 万个碱基对的测序任务。这一任务的完成，表明我国在基因组学研 究领域已经达到了国际先进水平。 2002 年，由我国科学家领导的人类肝脏蛋白质组计划正式启动。人类…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B5-P85",
+    "B5-P84",
+    "B5-P101"
+   ],
+   "primary": [
+    "B5-P85"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "G02",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "从高中化学的角度讲，遗传信息怎样在分子层面传递？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "e69bc5ea0338f412f3742c560f952d3f1a61bbc2413d7ba6e9874b648c9d8f0b",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B5-P84",
+     "location": "选择性必修 3 · 纸书 84 页 · PDF 91 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 84,
+     "pdf": 91,
+     "matches": true,
+     "snippet": "…毒除外）。在以DNA 为遗传物质的生 命体中，DNA 是遗传信息的储存物质。RNA 则称作“遗传信使”，参与遗传信息的传递 和表达。因此，可以说核酸是生命体遗传信息的分子载体。DNA 分子的螺旋状双链结构 使遗传信息得以精准复制，遗传信息在生物进程之中代代相承，从而使子代具有与亲代相 近的性状。如何从化学角度解读上述神奇的生命现象呢？",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P85",
+     "location": "选择性必修 3 · 纸书 85 页 · PDF 92 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 85,
+     "pdf": 92,
+     "matches": true,
+     "snippet": "…复制重要的结构基础。DNA 分子中的 遗传信息实际上就是碱基对的排布序列。 遗传信息从DNA 转移至RNA 中遵循碱基互补配对原则。DNA 分子的两条链分 离时，其中一条链在相关酶的作用下依照碱基互补配对原则“转录”出另一条链的副本 mRNA，这个副本携带着遗传信息到达称作“蛋白质合成机器”的核糖体中。在tRNA 的参与下，mRNA 在核糖体中“翻译”出具有相应生命功能的蛋白质。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P119",
+     "location": "选择性必修 2 · 纸书 119 页 · PDF 125 页",
+     "title": "液晶、纳米材料与超分子",
+     "paper": 119,
+     "pdf": 125,
+     "matches": true,
+     "snippet": "119 化学与生命 生命体中的超分子体系 尽管超分子不是生命组织，但它在纯粹化学和生命秩序之间形成了过渡，架起了认识生 命现象、进行超分子仿生、合成超分子药物的桥梁。超分子化学在生命科学领域有着广泛的 应用，超分子体系在生命体中扮演着举足轻重的角色。 以植物的光合作用为例，这是人们千百年来持续探寻的谜题，相关的研究表明其作用机 理与复杂的…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B5-P84",
+    "B5-P85",
+    "B4-P119"
+   ],
+   "primary": [
+    "B5-P85"
+   ],
+   "rank": 2
+  },
+  {
+   "id": "G03",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学课程里，遗传信息从 DNA 到 RNA 遵循什么原则？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "4f1bda4c0dc52c4ee8ef05e0ca6271ac32b7c06c34ca40c6324ce6ba55f54a66",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B5-P84",
+     "location": "选择性必修 3 · 纸书 84 页 · PDF 91 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 84,
+     "pdf": 91,
+     "matches": true,
+     "snippet": "…碱基与RNA 相同。 大多数生命的遗传物质是DNA（少数RNA 病毒除外）。在以DNA 为遗传物质的生 命体中，DNA 是遗传信息的储存物质。RNA 则称作“遗传信使”，参与遗传信息的传递 和表达。因此，可以说核酸是生命体遗传信息的分子载体。DNA 分子的螺旋状双链结构 使遗传信息得以精准复制，遗传信息在生物进程之中代代相承，从而使子代具有与亲代相 近的性状。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P85",
+     "location": "选择性必修 3 · 纸书 85 页 · PDF 92 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 85,
+     "pdf": 92,
+     "matches": true,
+     "snippet": "…复制重要的结构基础。DNA 分子中的 遗传信息实际上就是碱基对的排布序列。 遗传信息从DNA 转移至RNA 中遵循碱基互补配对原则。DNA 分子的两条链分 离时，其中一条链在相关酶的作用下依照碱基互补配对原则“转录”出另一条链的副本 mRNA，这个副本携带着遗传信息到达称作“蛋白质合成机器”的核糖体中。在tRNA 的参与下，mRNA 在核糖体中“翻译”出具有相应生命功能的蛋白质。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P75",
+     "location": "选择性必修 2 · 纸书 75 页 · PDF 81 页",
+     "title": "分子间作用力",
+     "paper": 75,
+     "pdf": 81,
+     "matches": true,
+     "snippet": "….1 37 N 3.0 75 O 3.5 73 F 4.0 71 化学与生命 DNA 双螺旋结构中的氢键 DNA 分子有两条链，链内原子之间以很强的共价键结合，链之间则是通过两条链上的 碱基以氢键为主要的相互作用维系在一起（图2-4-7），两条链在许多的氢键及其他相互作 用下形成独特的双螺旋结构，这是遗传基因…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B5-P84",
+    "B5-P85",
+    "B4-P75"
+   ],
+   "primary": [
+    "B5-P85"
+   ],
+   "rank": 2
+  },
+  {
+   "id": "G04",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学选必三的课本是怎样解释遗传信息的传递的？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "a88c93aaa45e191d393a4bcbd130fc7d741210c2f8fc9e97459744a93eb0c419",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B5-P84",
+     "location": "选择性必修 3 · 纸书 84 页 · PDF 91 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 84,
+     "pdf": 91,
+     "matches": true,
+     "snippet": "…毒除外）。在以DNA 为遗传物质的生 命体中，DNA 是遗传信息的储存物质。RNA 则称作“遗传信使”，参与遗传信息的传递 和表达。因此，可以说核酸是生命体遗传信息的分子载体。DNA 分子的螺旋状双链结构 使遗传信息得以精准复制，遗传信息在生物进程之中代代相承，从而使子代具有与亲代相 近的性状。如何从化学角度解读上述神奇的生命现象呢？",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P85",
+     "location": "选择性必修 3 · 纸书 85 页 · PDF 92 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 85,
+     "pdf": 92,
+     "matches": true,
+     "snippet": "…复制重要的结构基础。DNA 分子中的 遗传信息实际上就是碱基对的排布序列。 遗传信息从DNA 转移至RNA 中遵循碱基互补配对原则。DNA 分子的两条链分 离时，其中一条链在相关酶的作用下依照碱基互补配对原则“转录”出另一条链的副本 mRNA，这个副本携带着遗传信息到达称作“蛋白质合成机器”的核糖体中。在tRNA 的参与下，mRNA 在核糖体中“翻译”出具有相应生命功能的蛋白质。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P74",
+     "location": "选择性必修 3 · 纸书 74 页 · PDF 81 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 74,
+     "pdf": 81,
+     "matches": true,
+     "snippet": "…要原因。 CH2OH 维生素A CHO 视黄醛 O 2- 庚酮 蜜蜂传递警戒信息的激素含有的2- 庚酮 （ ），是昆虫之间进行化学通信的高活 性微量化学信息物质之一。 图2-3-3 蜜蜂",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B5-P84",
+    "B5-P85",
+    "B5-P74"
+   ],
+   "primary": [
+    "B5-P85"
+   ],
+   "rank": 2
+  },
+  {
+   "id": "G05",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "请按鲁科版高中化学解释 DNA 的碱基序列与遗传信息的关系。",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "4c07acd456bd4b9d17b104191b14a0a88cf97a5c3485a589335d578a3918c6fb",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B5-P85",
+     "location": "选择性必修 3 · 纸书 85 页 · PDF 92 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 85,
+     "pdf": 92,
+     "matches": true,
+     "snippet": "…结合在 一起形成了稳定的双螺旋结构，这也是DNA 精准复制重要的结构基础。DNA 分子中的 遗传信息实际上就是碱基对的排布序列。 遗传信息从DNA 转移至RNA 中遵循碱基互补配对原则。DNA 分子的两条链分 离时，其中一条链在相关酶的作用下依照碱基互补配对原则“转录”出另一条链的副本 mRNA，这个副本携带着遗传信息到达称作“蛋白质合成机器”的核糖体中。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P84",
+     "location": "选择性必修 3 · 纸书 84 页 · PDF 91 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 84,
+     "pdf": 91,
+     "matches": true,
+     "snippet": "…碱基与RNA 相同。 大多数生命的遗传物质是DNA（少数RNA 病毒除外）。在以DNA 为遗传物质的生 命体中，DNA 是遗传信息的储存物质。RNA 则称作“遗传信使”，参与遗传信息的传递 和表达。因此，可以说核酸是生命体遗传信息的分子载体。DNA 分子的螺旋状双链结构 使遗传信息得以精准复制，遗传信息在生物进程之中代代相承，从而使子代具有与亲代相 近的性状。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P101",
+     "location": "选择性必修 3 · 纸书 101 页 · PDF 108 页",
+     "title": "羧酸　氨基酸和蛋白质",
+     "paper": 101,
+     "pdf": 108,
+     "matches": true,
+     "snippet": "…际科学界的高度评价。 20 世纪90 年代，我国科学家参加了人类基因组计 划。人类基因组计划的核心内容是测定人类基因组的全 部DNA 序列（约30 亿个碱基对的序列），破译人类全 部遗传信息，使人类在分子水平上全面地认识自我。我 国科学家承担了约3 000 万个碱基对的测序任务。这一任务的完成，表明我国在基因组学研 究领域已经达到了国际先进水平。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B5-P85",
+    "B5-P84",
+    "B5-P101"
+   ],
+   "primary": [
+    "B5-P85"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "G06",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "给高中化学班解释遗传信息的分子载体。",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "a306e076e08e95d3da662019a2f1d0ce39b32e02ab0eb86d3d3ec785f85874a0",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B5-P84",
+     "location": "选择性必修 3 · 纸书 84 页 · PDF 91 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 84,
+     "pdf": 91,
+     "matches": true,
+     "snippet": "…传信息的储存物质。RNA 则称作“遗传信使”，参与遗传信息的传递 和表达。因此，可以说核酸是生命体遗传信息的分子载体。DNA 分子的螺旋状双链结构 使遗传信息得以精准复制，遗传信息在生物进程之中代代相承，从而使子代具有与亲代相 近的性状。如何从化学角度解读上述神奇的生命现象呢？ 图2-3-8 DNA分子的局部结构示意图 1. DNA 分子中有哪些官能团？",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P85",
+     "location": "选择性必修 3 · 纸书 85 页 · PDF 92 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 85,
+     "pdf": 92,
+     "matches": true,
+     "snippet": "85 核酸的分子结构决定其生物学性质。DNA 分子的四种碱基均含N—H 键，一个碱基 中的N—H 键的H 原子与另一个碱基中的N 原子或O 原子能形成氢键。不同碱基间能形 成的氢键数目是不同的，G 与C 配对能形成三个氢键、A 与T 配对能形成两个氢键，这 样形成的氢键数目最多、结构最稳定。两条长链正是按照上述的碱基互补配对原则结合在 一…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P7",
+     "location": "必修一 · 纸书 7 页 · PDF 13 页",
+     "title": "走进化学科学",
+     "paper": 7,
+     "pdf": 13,
+     "matches": true,
+     "snippet": "…用。 测定结构 研究人员借助波谱数据和化 学反应进行了大量研究，获知青 蒿素分子的若干片段；1975 年， 利用X 射线衍射技术攻克了许 多难关，终于确定了青蒿素分子 中各原子的空间位置。 1972 1973 1975 1978 2001 研究的缘起 疟疾曾经严重威胁全 球人类的健康。自1967 年 5 月2…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B5-P84",
+    "B5-P85",
+    "B1-P7"
+   ],
+   "primary": [
+    "B5-P84"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "G07",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学如何从氢键解释 DNA 的碱基配对？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "23010f3b575537ce58f4aea8bd27a89908807f865c0f5e18ce58fb0ae8d668b4",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B5-P84",
+     "location": "选择性必修 3 · 纸书 84 页 · PDF 91 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 84,
+     "pdf": 91,
+     "matches": true,
+     "snippet": "…变？ 3.在图中标出DNA分子中的氢键，尝试从氢键的角度认识DNA分子的碱基配对原则。 H -O -O -O P P P O O O O O O O O O N HN N N N N N O O O N N N N NH HN O NH H H HN O - O - O - P P P O O O O O O…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P85",
+     "location": "选择性必修 3 · 纸书 85 页 · PDF 92 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 85,
+     "pdf": 92,
+     "matches": true,
+     "snippet": "85 核酸的分子结构决定其生物学性质。DNA 分子的四种碱基均含N—H 键，一个碱基 中的N—H 键的H 原子与另一个碱基中的N 原子或O 原子能形成氢键。不同碱基间能形 成的氢键数目是不同的，G 与C 配对能形成三个氢键、A 与T 配对能形成两个氢键，这 样形成的氢键数目最多、结构最稳定。两条长链正是按照上述的碱基互补配对原则结合在 一…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P75",
+     "location": "选择性必修 2 · 纸书 75 页 · PDF 81 页",
+     "title": "分子间作用力",
+     "paper": 75,
+     "pdf": 81,
+     "matches": true,
+     "snippet": "….1 37 N 3.0 75 O 3.5 73 F 4.0 71 化学与生命 DNA 双螺旋结构中的氢键 DNA 分子有两条链，链内原子之间以很强的共价键结合，链之间则是通过两条链上的 碱基以氢键为主要的相互作用维系在一起（图2-4-7），两条链在许多的氢键及其他相互作 用下形成独特的双螺旋结构，这是遗传基因…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B5-P84",
+    "B5-P85",
+    "B4-P75"
+   ],
+   "primary": [
+    "B5-P85",
+    "B4-P75"
+   ],
+   "rank": 2
+  },
+  {
+   "id": "D01",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学如何用晶体衍射确定晶体结构",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "97c1aa7e50697f6eeec9b1e803f4ffef1239a1959d3dcd2b2698770dfeccc164",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P92",
+     "location": "选择性必修 2 · 纸书 92 页 · PDF 98 页",
+     "title": "认识晶体",
+     "paper": 92,
+     "pdf": 98,
+     "matches": true,
+     "snippet": "…第一次对晶体的空间结构猜想进行了实验验证，使晶体物理学发生了质的飞跃。 英国曼彻斯特维克托利亚大学的劳伦斯·布拉格（W.L.Bragg）于1913 年首次用X 射 线衍射法测定了氯化钠的晶体结构，开创了利用X射线衍射测定晶体结构的先河（图3-1-3）。 1914 年，英国伦敦大学的亨利·布拉格（W.H.Bragg）提出了衍射强度的定义和测量方法， 使得人们能够测定晶体中原子的坐标。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P124",
+     "location": "选择性必修 2 · 纸书 124 页 · PDF 130 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 124,
+     "pdf": 130,
+     "matches": true,
+     "snippet": "…接 在一起？它们以什么类型的化学键连接？如何勾勒出一个完整的分子结构呢？ 图3-4-1 青蒿素的晶体结构及其晶胞 请分析以下关于科学家测定青蒿素分子结构所进行的主要工作的材料，对其中 的某些环节展开探究，模拟并体验科学家的工作，思考借助晶体X 射线衍射测定分 子结构的基本思路。 项目活动2 借助原子位置确定分子空间结构 进一步计算得到青蒿素晶胞中各处的电 子云密度。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…的结构，但对于 所含原子数较多的分子来说，难以对其空间结构进行精准判断。 目前，测定分子空间结构最普遍的方法是晶体的X 射线衍射，利用数学和物理知识 对衍射所得图像进行复杂处理，可以测定晶体的晶胞参数（用于描述晶胞大小和形状的数 据），推算得到晶胞中所有原子的坐标，从而计算出原子间的距离，判断哪些原子间存在 化学键以及化学键的类型，确定分子的空间结构。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P92",
+    "B4-P124",
+    "B4-P123"
+   ],
+   "primary": [
+    "B4-P123",
+    "B4-P124"
+   ],
+   "rank": 2
+  },
+  {
+   "id": "D02",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学里的晶体衍射怎样帮助测定原子的位置？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "adca7e132d9a24a8667a84254d00f28c90abdf0a3301b89973ceaf402ae59e00",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P124",
+     "location": "选择性必修 2 · 纸书 124 页 · PDF 130 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 124,
+     "pdf": 130,
+     "matches": true,
+     "snippet": "Chemistry 124 第 3 章 不同聚集状态的物质与性质 ● 通过X 射线衍射可以确定每个原子的位置，但究竟是哪些原子通过化学键连接 在一起？它们以什么类型的化学键连接？如何勾勒出一个完整的分子结构呢？ 图3-4-1 青蒿素的晶体结构及其晶胞 请分析以下关于科学家测定青蒿素分子结构所进行的主要工作的材料，对其中 的某些环节展开探究，模拟并体验科学家的工作，思考借助晶体X 射线衍射测定分 子结构的基本思路。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P122",
+     "location": "选择性必修 2 · 纸书 122 页 · PDF 128 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 122,
+     "pdf": 128,
+     "matches": true,
+     "snippet": "… 了解测定分子结构的一般思路与方法，认识晶体对于分子结构测定的独 特意义。 ● 知道利用晶体X 射线衍射能够测定原子坐标进而确定分子的空间结构， 是测定分子结构的重要手段。 ● 体会分子结构测定对于建立与优化物质结构理论模型，认识、解释和预 测物质性质具有重要价值。 青蒿素分子的结构测定 ——晶体在分子结构测定中的应用 目 项 微 分子具有一定的空间结构，分子的结构可以通过一定的实验方法来测定。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P7",
+     "location": "必修一 · 纸书 7 页 · PDF 13 页",
+     "title": "走进化学科学",
+     "paper": 7,
+     "pdf": 13,
+     "matches": true,
+     "snippet": "…反应进行了大量研究，获知青 蒿素分子的若干片段；1975 年， 利用X 射线衍射技术攻克了许 多难关，终于确定了青蒿素分子 中各原子的空间位置。 1972 1973 1975 1978 2001 研究的缘起 疟疾曾经严重威胁全 球人类的健康。自1967 年 5 月23 日起，我国60 多个 单位的500 多名…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P124",
+    "B4-P122",
+    "B1-P7"
+   ],
+   "primary": [
+    "B4-P123",
+    "B4-P124"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "D03",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "请按鲁科版高中化学选必二讲清楚，X 射线衍射如何得到晶胞参数和原子坐标？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "05d5ecb5ea3979e4947ab9c4c9972ba70f2256a3dc1defda4070ec8bd2126aa6",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P124",
+     "location": "选择性必修 2 · 纸书 124 页 · PDF 130 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 124,
+     "pdf": 130,
+     "matches": true,
+     "snippet": "Chemistry 124 第 3 章 不同聚集状态的物质与性质 ● 通过X 射线衍射可以确定每个原子的位置，但究竟是哪些原子通过化学键连接 在一起？它们以什么类型的化学键连接？如何勾勒出一个完整的分子结构呢？ 图3-4-1 青蒿素的晶体结构及其晶胞 请分析以下关于科学家测定青蒿素分子结构所进行的主要工作的材料，对其中 的某些环节展开探究，模拟并体验科学家的工作，思考借助晶体X 射线衍射测定分 子结构的基本思路。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…的结构，但对于 所含原子数较多的分子来说，难以对其空间结构进行精准判断。 目前，测定分子空间结构最普遍的方法是晶体的X 射线衍射，利用数学和物理知识 对衍射所得图像进行复杂处理，可以测定晶体的晶胞参数（用于描述晶胞大小和形状的数 据），推算得到晶胞中所有原子的坐标，从而计算出原子间的距离，判断哪些原子间存在 化学键以及化学键的类型，确定分子的空间结构。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P92",
+     "location": "选择性必修 2 · 纸书 92 页 · PDF 98 页",
+     "title": "认识晶体",
+     "paper": 92,
+     "pdf": 98,
+     "matches": true,
+     "snippet": "…人们还猜想 内部微粒在不同方向上排列的规律不同，从而使晶体具有各向异性。 X 射线衍射实验证明了上述推测。人们把内部微粒（原子、离子或分子）在空间按一 定规律做周期性重复排列构成的固体物质称为晶体（crystal）；与此相对应，把内部微粒 无周期性重复排列的固体物质称为非晶体（non-crystal）。正是由…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P124",
+    "B4-P123",
+    "B4-P92"
+   ],
+   "primary": [
+    "B4-P123",
+    "B4-P124"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "D04",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学微项目中，怎样用青蒿素的晶体衍射结果确定原子位置？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "8afe1b788b7ddc12fd6f65d4df726e561a3ebf956c3d576fa75e1b3e44f9f877",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P124",
+     "location": "选择性必修 2 · 纸书 124 页 · PDF 130 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 124,
+     "pdf": 130,
+     "matches": true,
+     "snippet": "Chemistry 124 第 3 章 不同聚集状态的物质与性质 ● 通过X 射线衍射可以确定每个原子的位置，但究竟是哪些原子通过化学键连接 在一起？它们以什么类型的化学键连接？如何勾勒出一个完整的分子结构呢？ 图3-4-1 青蒿素的晶体结构及其晶胞 请分析以下关于科学家测定青蒿素分子结构所进行的主要工作的材料，对其中 的某些环节展开探究，模拟并体验科学家的工作，思考借助晶体X 射线衍射测定分 子结构的基本思路。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P122",
+     "location": "选择性必修 2 · 纸书 122 页 · PDF 128 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 122,
+     "pdf": 128,
+     "matches": true,
+     "snippet": "…15 年度诺贝尔生理学或医学奖。你知 道青蒿素的组成与结构是如何测定的吗？ 在本项目活动中，你将了解青蒿素分子结构测定的历史，体会研究人员测定分子结构 的一般思路，以及了解如何利用晶体X 射线衍射确定分子的结构。 ● 了解测定分子结构的一般思路与方法，认识晶体对于分子结构测定的独 特意义。 ● 知道利用晶体X 射线衍射能够测定原子坐标进而确定分子的空间结构， 是测定分子结构的重要手段。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P7",
+     "location": "必修一 · 纸书 7 页 · PDF 13 页",
+     "title": "走进化学科学",
+     "paper": 7,
+     "pdf": 13,
+     "matches": true,
+     "snippet": "…人员借助波谱数据和化 学反应进行了大量研究，获知青 蒿素分子的若干片段；1975 年， 利用X 射线衍射技术攻克了许 多难关，终于确定了青蒿素分子 中各原子的空间位置。 1972 1973 1975 1978 2001 研究的缘起 疟疾曾经严重威胁全 球人类的健康。自1967 年 5 月23 日起，我国60 多个 单位的500 多名科研人员 联合研发抗疟新药。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P124",
+    "B4-P122",
+    "B1-P7"
+   ],
+   "primary": [
+    "B4-P123",
+    "B4-P124"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "D05",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学教材中，青蒿素晶体衍射测得的晶胞参数是多少？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "73dcc0b63d109a0f86ef302f5108fb12e49c2eaff518b16b0de2d2ea87207934",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P124",
+     "location": "选择性必修 2 · 纸书 124 页 · PDF 130 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 124,
+     "pdf": 130,
+     "matches": true,
+     "snippet": "…接 在一起？它们以什么类型的化学键连接？如何勾勒出一个完整的分子结构呢？ 图3-4-1 青蒿素的晶体结构及其晶胞 请分析以下关于科学家测定青蒿素分子结构所进行的主要工作的材料，对其中 的某些环节展开探究，模拟并体验科学家的工作，思考借助晶体X 射线衍射测定分 子结构的基本思路。 项目活动2 借助原子位置确定分子空间结构 进一步计算得到青蒿素晶胞中各处的电 子云密度。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…的结构，但对于 所含原子数较多的分子来说，难以对其空间结构进行精准判断。 目前，测定分子空间结构最普遍的方法是晶体的X 射线衍射，利用数学和物理知识 对衍射所得图像进行复杂处理，可以测定晶体的晶胞参数（用于描述晶胞大小和形状的数 据），推算得到晶胞中所有原子的坐标，从而计算出原子间的距离，判断哪些原子间存在 化学键以及化学键的类型，确定分子的空间结构。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P7",
+     "location": "必修一 · 纸书 7 页 · PDF 13 页",
+     "title": "走进化学科学",
+     "paper": 7,
+     "pdf": 13,
+     "matches": true,
+     "snippet": "…人员借助波谱数据和化 学反应进行了大量研究，获知青 蒿素分子的若干片段；1975 年， 利用X 射线衍射技术攻克了许 多难关，终于确定了青蒿素分子 中各原子的空间位置。 1972 1973 1975 1978 2001 研究的缘起 疟疾曾经严重威胁全 球人类的健康。自1967 年 5 月23 日起，我国60 多个 单位的500 多名科研人员 联合研发抗疟新药。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P124",
+    "B4-P123",
+    "B1-P7"
+   ],
+   "primary": [
+    "B4-P124"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "D06",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学中，X 射线衍射怎样验证晶体内部的周期性排列？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "01e3bb02a620b7719ce8a66e906a944f5919b61f5e5202f4ed33f531abfa0153",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P92",
+     "location": "选择性必修 2 · 纸书 92 页 · PDF 98 页",
+     "title": "认识晶体",
+     "paper": 92,
+     "pdf": 98,
+     "matches": true,
+     "snippet": "…人们还猜想 内部微粒在不同方向上排列的规律不同，从而使晶体具有各向异性。 X 射线衍射实验证明了上述推测。人们把内部微粒（原子、离子或分子）在空间按一 定规律做周期性重复排列构成的固体物质称为晶体（crystal）；与此相对应，把内部微粒 无周期性重复排列的固体物质称为非晶体（non-crystal）。正是由…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P124",
+     "location": "选择性必修 2 · 纸书 124 页 · PDF 130 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 124,
+     "pdf": 130,
+     "matches": true,
+     "snippet": "…原 子周围的电子云密度不同，可根据电子云密 度的大小判断晶胞中原子的种类。 借助青蒿素晶体X 射线衍射的实验结果，依据晶 体的周期性特征，通过复杂的数学处理得出，青蒿素晶 体的晶胞是长方体，三条棱长分别是a=2.407 7 nm、 b = 0.944 3 nm、c=0.635 6 nm，棱的夹角都是90°， 这些数据就是青蒿素晶体的晶胞参数。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P94",
+     "location": "选择性必修 2 · 纸书 94 页 · PDF 100 页",
+     "title": "认识晶体",
+     "paper": 94,
+     "pdf": 100,
+     "matches": true,
+     "snippet": "…色列科学家谢赫特曼（D.Shechtman） 用电子显微镜测定了他自己合成的一块铝锰合金，基于 所得到的电子衍射图像推测，这种合金中具有正二十面 体的对称结构（在平面上的投影为正十边形）——对寻 常晶体来说这是一个不可能的对称性，因为事实上不可 能用正十边形周期性地完全铺满整个平面。他认为这是 一种介于晶体和非晶体之间的固体，其具有与晶体相似 的原子排列的有序性，但是不具备晶体中原子的周期性 重复排列，因而被称为“准晶体”。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P92",
+    "B4-P124",
+    "B4-P94"
+   ],
+   "primary": [
+    "B4-P92"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "D07",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学教材中，晶体 X 射线衍射可以测定键长和键角吗？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "1e967068f0f5bb27a0c7f1c028c3702dd83638b1561ad31de0c804a7ecd2084a",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P126",
+     "location": "选择性必修 2 · 纸书 126 页 · PDF 132 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 126,
+     "pdf": 132,
+     "matches": true,
+     "snippet": "…验技术手段之间的关联，总结用晶体X 射 线衍射技术测定物质结构的基本思路。 借助晶体X 射线衍射测定原子坐标，我们可以得到分子的结构，获得键长、键角等反 映结构特点的重要数据。单键、双键、三键等价键模型的完善，杂化轨道、分子轨道等理 论模型的建立，都离不开这些结构参数的支持。物质的宏观性质、微观结构以及关于结构 的理论模型三者有效互动，共同推动了人们对物质结构的认识不断走向深入。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P44",
+     "location": "选择性必修 2 · 纸书 44 页 · PDF 50 页",
+     "title": "共价键模型",
+     "paper": 44,
+     "pdf": 50,
+     "matches": true,
+     "snippet": "…键长的数值可以通过晶体X 射线衍射实验进 行测定，也可以通过理论计算求得。 … 键角可通过晶体X 射 线衍射实验测定，常用于描述多原子分子的空间结构。…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P92",
+     "location": "选择性必修 2 · 纸书 92 页 · PDF 98 页",
+     "title": "认识晶体",
+     "paper": 92,
+     "pdf": 98,
+     "matches": true,
+     "snippet": "…人们还猜想 内部微粒在不同方向上排列的规律不同，从而使晶体具有各向异性。 X 射线衍射实验证明了上述推测。人们把内部微粒（原子、离子或分子）在空间按一 定规律做周期性重复排列构成的固体物质称为晶体（crystal）；与此相对应，把内部微粒 无周期性重复排列的固体物质称为非晶体（non-crystal）。正是由…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P126",
+    "B4-P44",
+    "B4-P92"
+   ],
+   "primary": [
+    "B4-P44"
+   ],
+   "rank": 2
+  },
+  {
+   "id": "S01",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学中什么是晶体与生物大分子结构数据库？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "fb2ab9043a6756d784656ae3c4864e17ac50f17dc65936e2ceccc370b132cf29",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…哪些关于分子组成和结构的信息？ 测定方法 获得的分子组成和结构的信息 晶体与生物大分子结构数据库 1913 年，英国科学家劳伦斯·布拉格首次利用X 射线衍射法测定出氯化钠的晶体结构。 此后，各类有代表性的无机物、有机化合物的晶体结构纷纷被测定出，科学家积累了大量的 结构数据。随着计算机功能不断强大，不仅采集衍…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P7",
+     "location": "必修一 · 纸书 7 页 · PDF 13 页",
+     "title": "走进化学科学",
+     "paper": 7,
+     "pdf": 13,
+     "matches": true,
+     "snippet": "… 日起，我国60 多个 单位的500 多名科研人员 联合研发抗疟新药。 青蒿素的分子结构模型 青蒿素 提取有效成分 1969 年，屠呦呦研究小组发 现中药青蒿具有抗疟效果，但用水 煎熬青蒿所得提取物无效，青蒿的 乙醇提取物药效也不高。后来，受 到古代文献《肘后备急方·治寒热 诸疟方》中“青蒿一握，以水二升 渍…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P39",
+     "location": "选择性必修 3 · 纸书 39 页 · PDF 46 页",
+     "title": "模拟和表征有机化合物分子结构",
+     "paper": 39,
+     "pdf": 46,
+     "matches": true,
+     "snippet": "39 项 目 学 习 目 标 ● 通过模型搭建、图谱表征活动深入体会有机化合物的分子结构特征。 ● 知道红外光谱、核磁共振等现代仪器分析方法在有机化合物分子结构 测定中的应用，能结合简单图谱信息分析、判断有机化合物的分子结构。 ● 形成多角度认识有机化合物分子结构的思路和方法，进一步体会“结构决 定性质，性质反映结构”的学科思想。 模拟和…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P123",
+    "B1-P7",
+    "B5-P39"
+   ],
+   "primary": [
+    "B4-P123"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "S02",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学教材中，CSD、ICSD、PDB 分别指哪类数据库？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "2eddd269935d04be106f1bc94bd0a1460052090a2e0d0a51e0d7c37248a45958",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…结构数据库（Cambridge Structure Database，简称CSD）、无机化合物晶体结构数据库（Inorganic Crystal Structure Database，简称ICSD）、生物大分子数据库（Protein Data Bank，简称PDB）等。 拓展视野",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P9",
+     "location": "必修一 · 纸书 9 页 · PDF 15 页",
+     "title": "走进化学科学",
+     "paper": 9,
+     "pdf": 15,
+     "matches": true,
+     "snippet": "…，将如何提升化学学科核心素养。那 么，就让这套化学教科书陪伴大家一起走进丰富多 彩的化学世界吧！ 请从升学深造、职业发展、社会生活等方面畅想个人与化学科学的关系。 交流·研讨 化学科学将为生命科学的发展作出更大贡献，帮助人们从分子层次上了解生命问题的 本质、揭示生命运动的规律；使研究人员在分子水平上了解疾病的…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B3-P59",
+     "location": "选择性必修 1 · 纸书 59 页 · PDF 65 页",
+     "title": "化学反应的限度",
+     "paper": 59,
+     "pdf": 65,
+     "matches": true,
+     "snippet": "…态时的浓度，用c 平(B) 表 示物质B 在化学平衡状态时的浓度。 通过分析实验数据发现，不管H2、I2 和HI 的初始浓度是多大，只要保持反应体系的 温度不变，达到化学平衡状态后 c平 2 (HI) c平(H2)·c平(I2) 就为常数。 人们对其他化学平衡体系的数据进行分析，发现了类似的关系。 对于化学反…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P123",
+    "B1-P9",
+    "B3-P59"
+   ],
+   "primary": [
+    "B4-P123"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "S03",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "请用高中化学选必二的语境介绍剑桥结构数据库的作用。",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "6af9b076c41b70183d8b24083b58d4bbf2e97f62fa4ac167c7ffe627511fe200",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…统的结构信息。 现在比较知名、被广泛使用的晶体与生物大分子结构数据库有：剑桥结构数据库（Cambridge Structure Database，简称CSD）、无机化合物晶体结构数据库（Inorganic Crystal Structure Database，简称ICSD）、生物大分子数据库（Protein …",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P7",
+     "location": "必修一 · 纸书 7 页 · PDF 13 页",
+     "title": "走进化学科学",
+     "paper": 7,
+     "pdf": 13,
+     "matches": true,
+     "snippet": "…胁。同时，青蒿素对于其他 疾病的治疗作用也越来越多地被发现和应用。 测定结构 研究人员借助波谱数据和化 学反应进行了大量研究，获知青 蒿素分子的若干片段；1975 年， 利用X 射线衍射技术攻克了许 多难关，终于确定了青蒿素分子 中各原子的空间位置。 1972 1973 1975 1978 2001 研究的缘…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P107",
+     "location": "选择性必修 2 · 纸书 107 页 · PDF 113 页",
+     "title": "几种简单的晶体结构模型",
+     "paper": 107,
+     "pdf": 113,
+     "matches": true,
+     "snippet": "…时，破坏的只是分子间作用力，分子间作用力是影响熔点的主要因素。 对组成和结构相似且晶体中没有氢键的分子晶体来说，随着相对分子质量的增大，分子间 作用力增强，熔点升高。符合此规律的有卤素单质、四卤化碳、稀有气体等的晶体。 常温下，液态水中水分子在不停地做无规则的运 动。0 ℃以下，水凝结为冰，其中的水分子排列由…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P123",
+    "B1-P7",
+    "B4-P107"
+   ],
+   "primary": [
+    "B4-P123"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "S04",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学中的晶体结构数据库有什么用？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "3d8f63fbb4f6074dc7cba94089ff45b89dfd951cc0006c5932d95908ddc297e1",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…动完成，解析晶体结 构过程中的各种复杂计算也可以自动完成。现在，多功能的晶体结构数据库逐步建立起来， 为科学研究和各方面的应用提供了系统的结构信息。 现在比较知名、被广泛使用的晶体与生物大分子结构数据库有：剑桥结构数据库（Cambridge Structure Database，简称CSD）、无机化合物晶体结…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P104",
+     "location": "选择性必修 2 · 纸书 104 页 · PDF 110 页",
+     "title": "几种简单的晶体结构模型",
+     "paper": 104,
+     "pdf": 110,
+     "matches": true,
+     "snippet": "第 3 章 不同聚集状态的物质与性质 ● Chemistry 104 由金刚石的晶体结构可以看出，在每个碳原子周围排列的碳原子只能有四个，这是 由共价键的饱和性与方向性决定的。正是因为在中心原子周围排列的原子的数目是有限 的，所以这种比较松散的排列与金属晶体和离子晶体中紧密堆积的排列有很大的不同。 像这样，相邻原子间以共价键结合而形成的具…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P92",
+     "location": "选择性必修 2 · 纸书 92 页 · PDF 98 页",
+     "title": "认识晶体",
+     "paper": 92,
+     "pdf": 98,
+     "matches": true,
+     "snippet": "…推知整个 晶体的结构特点，从而打开了人们认识物质结构的大门。 X 射线衍射与晶体结构 1895 年，德国物理学家伦琴（W.Röntgen）在研究气体放电时发现了一种新的射线， 由于当时对其本质认识不清而称其为X 射线。1912 年，德国科学家劳厄（M.Laue）根据光 线通过直径与波长相当的空隙会发生衍射现象…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P123",
+    "B4-P104",
+    "B4-P92"
+   ],
+   "primary": [
+    "B4-P123"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "S05",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "请按鲁科版高中化学解释 ICSD 是什么。",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "d4c73f8e47b06203e17047c08e5d7f4146f4ca0045974de43eceb71bba6db3a6",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…norganic Crystal Structure Database，简称ICSD）、生物大分子数据库（Protein Data Bank，简称PDB）等。 拓展视野",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B2-P45",
+     "location": "必修二 · 纸书 45 页 · PDF 52 页",
+     "title": "化学键与物质构成",
+     "paper": 45,
+     "pdf": 52,
+     "matches": true,
+     "snippet": "…00 ℃时，水会沸腾变成水蒸气。在这一变化过程中，外界提供的能量的作 用是什么？ 2. 加热至2 200 ℃以上时，水会分解。在这一过程中，外界提供的能量的作用是什么？ 3. 为什么使水分解需要加热到2 200 ℃以上，而使水沸腾只需要加热到100 ℃？ 通过对这些问题的思考，你对“微粒之间是否存在着相互作用…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B3-P141",
+     "location": "选择性必修 1 · 纸书 141 页 · PDF 147 页",
+     "title": "揭秘索尔维制碱法和侯氏制碱法",
+     "paper": 141,
+     "pdf": 147,
+     "matches": true,
+     "snippet": "…能得到碳酸氢钠沉淀，试用化学平衡的原 理解释原因。 2. 实验中氨盐水的作用是什么？为什么要先向饱和食盐水中通入氨气制得氨盐 水，再通入二氧化碳？ 3. 实验发现，酚酞完全褪色后才有沉淀逐渐析出。在整个实验过程中，溶液中 微粒的种类、数量发生了什么变化？原因是什么？ 实验室模拟索尔维制碱法 实验目的 根据索尔…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P123",
+    "B2-P45",
+    "B3-P141"
+   ],
+   "primary": [
+    "B4-P123"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "S06",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "请按高中化学课本说明 PDB 指的是哪种结构数据库。",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "a699feba732c0b5bc6fc11f6677192b91f9a3cb0ec12ead8a151db0ec1b83b5e",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…简称ICSD）、生物大分子数据库（Protein Data Bank，简称PDB）等。 拓展视野",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P20",
+     "location": "选择性必修 2 · 纸书 20 页 · PDF 26 页",
+     "title": "原子结构与元素周期表",
+     "paper": 20,
+     "pdf": 26,
+     "matches": true,
+     "snippet": "Chemistry 第 1 章 原子结构与元素性质 ● 20 5. 根据所学的核外电子排布原则，解释下列事实。 （1）核电荷数为19 的基态钾原子的电子排布为什么是1s 22s 22p 63s 23p 64s 1, 而不是 1s 22s 22p 63s 23p 63d 1 ？ （2）原子序数为24 的基态铬原子的电子排布为什么是1s 22…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P124",
+     "location": "选择性必修 2 · 纸书 124 页 · PDF 130 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 124,
+     "pdf": 130,
+     "matches": true,
+     "snippet": "…化学键连接 在一起？它们以什么类型的化学键连接？如何勾勒出一个完整的分子结构呢？ 图3-4-1 青蒿素的晶体结构及其晶胞 请分析以下关于科学家测定青蒿素分子结构所进行的主要工作的材料，对其中 的某些环节展开探究，模拟并体验科学家的工作，思考借助晶体X 射线衍射测定分 子结构的基本思路。 项目活动2 借助原子位…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P123",
+    "B4-P20",
+    "B4-P124"
+   ],
+   "primary": [
+    "B4-P123"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "S07",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学如何从晶体衍射讲到结构数据库？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "a552d5f330ba7b8080649b6c7e62a875debe2ecefe1cf2fe78bafc817eedabaa",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…些测定方法？通 过这些测定方法分别可以得到哪些关于分子组成和结构的信息？ 测定方法 获得的分子组成和结构的信息 晶体与生物大分子结构数据库 1913 年，英国科学家劳伦斯·布拉格首次利用X 射线衍射法测定出氯化钠的晶体结构。 此后，各类有代表性的无机物、有机化合物的晶体结构纷纷被测定出，科学家积累了大量的 结构数据。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P92",
+     "location": "选择性必修 2 · 纸书 92 页 · PDF 98 页",
+     "title": "认识晶体",
+     "paper": 92,
+     "pdf": 98,
+     "matches": true,
+     "snippet": "…猜想 内部微粒在不同方向上排列的规律不同，从而使晶体具有各向异性。 X 射线衍射实验证明了上述推测。人们把内部微粒（原子、离子或分子）在空间按一 定规律做周期性重复排列构成的固体物质称为晶体（crystal）；与此相对应，把内部微粒 无周期性重复排列的固体物质称为非晶体（non-crystal）。正是由于晶体…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P124",
+     "location": "选择性必修 2 · 纸书 124 页 · PDF 130 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 124,
+     "pdf": 130,
+     "matches": true,
+     "snippet": "Chemistry 124 第 3 章 不同聚集状态的物质与性质 ● 通过X 射线衍射可以确定每个原子的位置，但究竟是哪些原子通过化学键连接 在一起？它们以什么类型的化学键连接？如何勾勒出一个完整的分子结构呢？ 图3-4-1 青蒿素的晶体结构及其晶胞 请分析以下关于科学家测定青蒿素分子结构所进行的主要工作的材料，对其中 的某些环节展开探究…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P123",
+    "B4-P92",
+    "B4-P124"
+   ],
+   "primary": [
+    "B4-P123"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "K01",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高锰酸钾在反应中扮演什么角色",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "410502662c6b6696cd5487af815fea45215b3c66c88c4ec385705868eb507a79",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B1-P70",
+     "location": "必修一 · 纸书 70 页 · PDF 76 页",
+     "title": "氧化还原反应",
+     "paper": 70,
+     "pdf": 76,
+     "matches": true,
+     "snippet": "第 2 章 元素与物质世界 ● 70 Chemistry 在中学化学里，常见的氧化剂有氧气、氯气等活泼的非金属单质，硝酸、浓硫酸等含 有较高价态元素的含氧酸，以及高锰酸钾、氯酸钾、氯化铁等含有较高价态元素的盐；常 见的还原剂有活泼的金属单质，碳单质、氢气等非金属单质，以及一些含有较低价态元素 的氧化物（如一氧化碳、二氧化硫等）和盐（如碘化钾、亚硫酸钠、硫酸亚铁等）。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P71",
+     "location": "必修一 · 纸书 71 页 · PDF 77 页",
+     "title": "氧化还原反应",
+     "paper": 71,
+     "pdf": 77,
+     "matches": true,
+     "snippet": "…同物质氧化性或还原性的强弱。环境条件也会影响物质氧化性或还原性的强 弱。例如，我们常使用酸性条件下的KMnO4 溶液做氧化剂（实际上是其中的MnO4 - 参 与氧化还原反应），就是因为大部分含氧酸的酸根离子做氧化剂时，溶液的酸性越强， 含氧酸根离子的氧化性就越强。 2. 实现物质转化与获得能量 人们可以利用氧化还原反应实现物质的转化。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P154",
+     "location": "选择性必修 3 · 纸书 154 页 · PDF 161 页",
+     "title": "改进手机电池中的离子导体材料",
+     "paper": 154,
+     "pdf": 161,
+     "matches": true,
+     "snippet": "…在反应过程中不致遭到破坏，待反 应完毕后，再予以脱除，恢复原来的官能团。例如，在获得CH2==CH—CHO 进而合成 CH2==CH—COOH 的过程中，若选择高锰酸钾等强氧化剂直接氧化，碳碳双键和醛基将",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B1-P70",
+    "B1-P71",
+    "B5-P154"
+   ],
+   "primary": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "K02",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学里高锰酸钾的角色是什么？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "410502662c6b6696cd5487af815fea45215b3c66c88c4ec385705868eb507a79",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B1-P70",
+     "location": "必修一 · 纸书 70 页 · PDF 76 页",
+     "title": "氧化还原反应",
+     "paper": 70,
+     "pdf": 76,
+     "matches": true,
+     "snippet": "第 2 章 元素与物质世界 ● 70 Chemistry 在中学化学里，常见的氧化剂有氧气、氯气等活泼的非金属单质，硝酸、浓硫酸等含 有较高价态元素的含氧酸，以及高锰酸钾、氯酸钾、氯化铁等含有较高价态元素的盐；常 见的还原剂有活泼的金属单质，碳单质、氢气等非金属单质，以及一些含有较低价态元素 的氧化物（如一氧化碳、二氧化硫等）和盐（如碘化钾、亚硫酸钠、硫酸亚铁等）。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P71",
+     "location": "必修一 · 纸书 71 页 · PDF 77 页",
+     "title": "氧化还原反应",
+     "paper": 71,
+     "pdf": 77,
+     "matches": true,
+     "snippet": "…同物质氧化性或还原性的强弱。环境条件也会影响物质氧化性或还原性的强 弱。例如，我们常使用酸性条件下的KMnO4 溶液做氧化剂（实际上是其中的MnO4 - 参 与氧化还原反应），就是因为大部分含氧酸的酸根离子做氧化剂时，溶液的酸性越强， 含氧酸根离子的氧化性就越强。 2. 实现物质转化与获得能量 人们可以利用氧化还原反应实现物质的转化。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P154",
+     "location": "选择性必修 3 · 纸书 154 页 · PDF 161 页",
+     "title": "改进手机电池中的离子导体材料",
+     "paper": 154,
+     "pdf": 161,
+     "matches": true,
+     "snippet": "…在反应过程中不致遭到破坏，待反 应完毕后，再予以脱除，恢复原来的官能团。例如，在获得CH2==CH—CHO 进而合成 CH2==CH—COOH 的过程中，若选择高锰酸钾等强氧化剂直接氧化，碳碳双键和醛基将",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B1-P70",
+    "B1-P71",
+    "B5-P154"
+   ],
+   "primary": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "K03",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学：高锰酸钾在氧化还原反应中担当什么角色？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "6c206de4cd7551343483e4d3dfb0b16c6d2ae7dea6392416433229c7ab7266b4",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B1-P69",
+     "location": "必修一 · 纸书 69 页 · PDF 75 页",
+     "title": "氧化还原反应",
+     "paper": 69,
+     "pdf": 75,
+     "matches": true,
+     "snippet": "…化性；碘化钾中的碘元素为-1 价，为碘元素的最低价态，碘化钾具有 还原性。实验表明，酸性KMnO4 溶液与KI 溶液能够发生氧化还原反应。在反应中锰元 素的化合价降低，高锰酸钾做氧化剂；碘元素的化合价升高，碘化钾做还原剂。 高温 △ △ 二、氧化剂和还原剂 以下氧化还原反应中，化合价升高的元素有哪些，化合价降低的元素有哪些？",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P71",
+     "location": "必修一 · 纸书 71 页 · PDF 77 页",
+     "title": "氧化还原反应",
+     "paper": 71,
+     "pdf": 77,
+     "matches": true,
+     "snippet": "…同物质氧化性或还原性的强弱。环境条件也会影响物质氧化性或还原性的强 弱。例如，我们常使用酸性条件下的KMnO4 溶液做氧化剂（实际上是其中的MnO4 - 参 与氧化还原反应），就是因为大部分含氧酸的酸根离子做氧化剂时，溶液的酸性越强， 含氧酸根离子的氧化性就越强。 2. 实现物质转化与获得能量 人们可以利用氧化还原反应实现物质的转化。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B3-P127",
+     "location": "选择性必修 1 · 纸书 127 页 · PDF 133 页",
+     "title": "离子反应",
+     "paper": 127,
+     "pdf": 133,
+     "matches": true,
+     "snippet": "…如果离子之间能结合生成沉淀、弱电解质 或气体（挥发性物质），或者离子参与氧化还原反应，使溶液中某种或某些离子浓度降低， 离子反应就会发生。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B1-P69",
+    "B1-P71",
+    "B3-P127"
+   ],
+   "primary": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "K04",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "KMnO₄ 在氧化还原反应里通常起什么作用？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "6c206de4cd7551343483e4d3dfb0b16c6d2ae7dea6392416433229c7ab7266b4",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B1-P69",
+     "location": "必修一 · 纸书 69 页 · PDF 75 页",
+     "title": "氧化还原反应",
+     "paper": 69,
+     "pdf": 75,
+     "matches": true,
+     "snippet": "…化性；碘化钾中的碘元素为-1 价，为碘元素的最低价态，碘化钾具有 还原性。实验表明，酸性KMnO4 溶液与KI 溶液能够发生氧化还原反应。在反应中锰元 素的化合价降低，高锰酸钾做氧化剂；碘元素的化合价升高，碘化钾做还原剂。 高温 △ △ 二、氧化剂和还原剂 以下氧化还原反应中，化合价升高的元素有哪些，化合价降低的元素有哪些？",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P71",
+     "location": "必修一 · 纸书 71 页 · PDF 77 页",
+     "title": "氧化还原反应",
+     "paper": 71,
+     "pdf": 77,
+     "matches": true,
+     "snippet": "…同物质氧化性或还原性的强弱。环境条件也会影响物质氧化性或还原性的强 弱。例如，我们常使用酸性条件下的KMnO4 溶液做氧化剂（实际上是其中的MnO4 - 参 与氧化还原反应），就是因为大部分含氧酸的酸根离子做氧化剂时，溶液的酸性越强， 含氧酸根离子的氧化性就越强。 2. 实现物质转化与获得能量 人们可以利用氧化还原反应实现物质的转化。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B3-P127",
+     "location": "选择性必修 1 · 纸书 127 页 · PDF 133 页",
+     "title": "离子反应",
+     "paper": 127,
+     "pdf": 133,
+     "matches": true,
+     "snippet": "…如果离子之间能结合生成沉淀、弱电解质 或气体（挥发性物质），或者离子参与氧化还原反应，使溶液中某种或某些离子浓度降低， 离子反应就会发生。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B1-P69",
+    "B1-P71",
+    "B3-P127"
+   ],
+   "primary": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "K05",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学仅查原书，不用个人资料，简述高锰酸钾在反应中的角色。",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "410502662c6b6696cd5487af815fea45215b3c66c88c4ec385705868eb507a79",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B1-P70",
+     "location": "必修一 · 纸书 70 页 · PDF 76 页",
+     "title": "氧化还原反应",
+     "paper": 70,
+     "pdf": 76,
+     "matches": true,
+     "snippet": "第 2 章 元素与物质世界 ● 70 Chemistry 在中学化学里，常见的氧化剂有氧气、氯气等活泼的非金属单质，硝酸、浓硫酸等含 有较高价态元素的含氧酸，以及高锰酸钾、氯酸钾、氯化铁等含有较高价态元素的盐；常 见的还原剂有活泼的金属单质，碳单质、氢气等非金属单质，以及一些含有较低价态元素 的氧化物（如一氧化碳、二氧化硫等）和盐（如碘化钾、亚硫酸钠、硫酸亚铁等）。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P71",
+     "location": "必修一 · 纸书 71 页 · PDF 77 页",
+     "title": "氧化还原反应",
+     "paper": 71,
+     "pdf": 77,
+     "matches": true,
+     "snippet": "…同物质氧化性或还原性的强弱。环境条件也会影响物质氧化性或还原性的强 弱。例如，我们常使用酸性条件下的KMnO4 溶液做氧化剂（实际上是其中的MnO4 - 参 与氧化还原反应），就是因为大部分含氧酸的酸根离子做氧化剂时，溶液的酸性越强， 含氧酸根离子的氧化性就越强。 2. 实现物质转化与获得能量 人们可以利用氧化还原反应实现物质的转化。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P154",
+     "location": "选择性必修 3 · 纸书 154 页 · PDF 161 页",
+     "title": "改进手机电池中的离子导体材料",
+     "paper": 154,
+     "pdf": 161,
+     "matches": true,
+     "snippet": "…在反应过程中不致遭到破坏，待反 应完毕后，再予以脱除，恢复原来的官能团。例如，在获得CH2==CH—CHO 进而合成 CH2==CH—COOH 的过程中，若选择高锰酸钾等强氧化剂直接氧化，碳碳双键和醛基将",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B1-P70",
+    "B1-P71",
+    "B5-P154"
+   ],
+   "primary": [
+    "B1-P69",
+    "B1-P70",
+    "B1-P71"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "K06",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "酸性 KMnO4 与 KI 反应时，谁是氧化剂？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "9d65b8b69e85b3ea781c5ec464822149eea5d247747c03003f1a0269a808c4d0",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B1-P70",
+     "location": "必修一 · 纸书 70 页 · PDF 76 页",
+     "title": "氧化还原反应",
+     "paper": 70,
+     "pdf": 76,
+     "matches": true,
+     "snippet": "…反应，通过分析物质所含元素化合价的升降趋势，研究物质的 还原性或氧化性。 图2-3-3 酸性KMnO4 溶液与KI 溶液的反应 酸性KMnO4溶液 （氧化剂） 滴加KI溶液 （还原剂） 反应中，溶液颜色由 紫色变成棕黄色，有 碘单质和Mn 2+生成",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P69",
+     "location": "必修一 · 纸书 69 页 · PDF 75 页",
+     "title": "氧化还原反应",
+     "paper": 69,
+     "pdf": 75,
+     "matches": true,
+     "snippet": "…化性；碘化钾中的碘元素为-1 价，为碘元素的最低价态，碘化钾具有 还原性。实验表明，酸性KMnO4 溶液与KI 溶液能够发生氧化还原反应。在反应中锰元 素的化合价降低，高锰酸钾做氧化剂；碘元素的化合价升高，碘化钾做还原剂。 高温 △ △ 二、氧化剂和还原剂 以下氧化还原反应中，化合价升高的元素有哪些，化合价降低的元素有哪些？",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P53",
+     "location": "选择性必修 3 · 纸书 53 页 · PDF 60 页",
+     "title": "有机化学反应类型",
+     "paper": 53,
+     "pdf": 60,
+     "matches": true,
+     "snippet": "53 在氧化反应中，常见的氧化剂有氧气、酸性KMnO4 溶液、臭氧、银氨溶液和新制氢 氧化铜悬浊液等；在还原反应中，常见的还原剂有氢气、氢化铝锂（LiAlH4）和硼氢化钠 （NaBH4）等。利用氧化反应或还原反应，可以使有机化合物的官能团发生转变，实现醇、 醛和羧酸等有机化合物之间的相互转化。 2CH3 2CH3 C H O2 C OH + O O 氧化反应 还原反应 CH3 CH3CH2OH C H H2 + O △ 催化剂 催化剂 合物分子中增加氢原子或减少氧原子的反应称为还原反应（reduction reaction）。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B1-P70",
+    "B1-P69",
+    "B5-P53"
+   ],
+   "primary": [
+    "B1-P69",
+    "B1-P70"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "K07",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学中为什么常用酸性条件下的高锰酸钾作氧化剂？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "7c916988977d0fc8ba1f6c4709ea01847835d80a90fa87509ce1b71c7f712ace",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B1-P71",
+     "location": "必修一 · 纸书 71 页 · PDF 77 页",
+     "title": "氧化还原反应",
+     "paper": 71,
+     "pdf": 77,
+     "matches": true,
+     "snippet": "…同物质氧化性或还原性的强弱。环境条件也会影响物质氧化性或还原性的强 弱。例如，我们常使用酸性条件下的KMnO4 溶液做氧化剂（实际上是其中的MnO4 - 参 与氧化还原反应），就是因为大部分含氧酸的酸根离子做氧化剂时，溶液的酸性越强， 含氧酸根离子的氧化性就越强。 2. 实现物质转化与获得能量 人们可以利用氧化还原反应实现物质的转化。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P70",
+     "location": "必修一 · 纸书 70 页 · PDF 76 页",
+     "title": "氧化还原反应",
+     "paper": 70,
+     "pdf": 76,
+     "matches": true,
+     "snippet": "…反应，通过分析物质所含元素化合价的升降趋势，研究物质的 还原性或氧化性。 图2-3-3 酸性KMnO4 溶液与KI 溶液的反应 酸性KMnO4溶液 （氧化剂） 滴加KI溶液 （还原剂） 反应中，溶液颜色由 紫色变成棕黄色，有 碘单质和Mn 2+生成",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P53",
+     "location": "选择性必修 3 · 纸书 53 页 · PDF 60 页",
+     "title": "有机化学反应类型",
+     "paper": 53,
+     "pdf": 60,
+     "matches": true,
+     "snippet": "53 在氧化反应中，常见的氧化剂有氧气、酸性KMnO4 溶液、臭氧、银氨溶液和新制氢 氧化铜悬浊液等；在还原反应中，常见的还原剂有氢气、氢化铝锂（LiAlH4）和硼氢化钠 （NaBH4）等。利用氧化反应或还原反应，可以使有机化合物的官能团发生转变，实现醇、 醛和羧酸等有机化合物之间的相互转化。 2CH3 2CH3 C H O2 C OH + O O 氧化反应 还原反应 CH3 CH3CH2OH C H H2 + O △ 催化剂 催化剂 合物分子中增加氢原子或减少氧原子的反应称为还原反应（reduction reaction）。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B1-P71",
+    "B1-P70",
+    "B5-P53"
+   ],
+   "primary": [
+    "B1-P71"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "K08",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学里高锰酸钾在与硫酸亚铁的反应中担任什么角色？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "931e9982ab4253999262953742cbdf231258ff6aed4eda5733f6c326add333b4",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B1-P89",
+     "location": "必修一 · 纸书 89 页 · PDF 95 页",
+     "title": "铁的多样性",
+     "paper": 89,
+     "pdf": 95,
+     "matches": true,
+     "snippet": "89 加有 KSCN溶液的 FeSO4溶液 滴加氯水 生成的Fe 3+ 与SCN -结 合使溶液呈 现红色 图3-1-5 FeSO4 溶液与酸性KMnO4 溶液的反应 滴加 FeSO4溶液 酸性KMnO4 溶液 Fe 2+ + Zn ==== Zn 2+ + Fe 2Fe 2+ + Cl2 ==== 2Fe 3+ + 2Cl - 氯水、酸性KMnO4 溶液的反应中，Fe 2+ 被氧化为Fe 3+，体现了亚铁盐的还原性。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P70",
+     "location": "必修一 · 纸书 70 页 · PDF 76 页",
+     "title": "氧化还原反应",
+     "paper": 70,
+     "pdf": 76,
+     "matches": true,
+     "snippet": "…、氯气等活泼的非金属单质，硝酸、浓硫酸等含 有较高价态元素的含氧酸，以及高锰酸钾、氯酸钾、氯化铁等含有较高价态元素的盐；常 见的还原剂有活泼的金属单质，碳单质、氢气等非金属单质，以及一些含有较低价态元素 的氧化物（如一氧化碳、二氧化硫等）和盐（如碘化钾、亚硫酸钠、硫酸亚铁等）。 探究物质的氧化性或还原性 过氧…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P87",
+     "location": "必修一 · 纸书 87 页 · PDF 93 页",
+     "title": "铁的多样性",
+     "paper": 87,
+     "pdf": 93,
+     "matches": true,
+     "snippet": "…的性质 实验目的 以硫酸亚铁、氯化铁为例，通过实验探究亚铁盐和铁盐的性质。 实验用品 FeSO4 溶液，FeCl3 溶液，NaOH 溶液，酸性KMnO4 溶液，氯水，KSCN（硫氰酸钾）溶液，KI 溶液，淀粉溶 液，铁粉，锌片，铜片； 试管，胶头滴管，镊子，药匙。 性质预测 预测硫酸亚铁、氯化铁分别具有怎样的性质，并说明 预测的依据。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B1-P89",
+    "B1-P70",
+    "B1-P87"
+   ],
+   "primary": [
+    "B1-P89"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "K09",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学：乙烯使酸性高锰酸钾褪色，谁被氧化了？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "d4b4d04208c4c4c7e96c55f661f39b3ec46f8e0350dad5aed5cd27c504d95e2f",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B2-P98",
+     "location": "必修二 · 纸书 98 页 · PDF 105 页",
+     "title": "从化石燃料中获取有机化合物",
+     "paper": 98,
+     "pdf": 105,
+     "matches": true,
+     "snippet": "…实验现象会有哪些相同或不同之处？ 乙烯在空气中燃烧，火焰明亮并伴有黑烟。 C2H4 + 3O2 2CO2 + 2H2O 点燃 乙烯能使酸性KMnO4 溶液很快褪色，这是乙烯在酸性环境中被高锰酸钾氧化的结果， 而烷烃却不具有这一性质。 乙烯能使溴的四氯化碳溶液褪色，所发生反应的实质是乙烯分子中碳碳双键 （C C ） 中的一个键断裂，两个溴原子分别“加”到原来双键的两个碳原子上。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P29",
+     "location": "选择性必修 3 · 纸书 29 页 · PDF 36 页",
+     "title": "烃",
+     "paper": 29,
+     "pdf": 36,
+     "matches": true,
+     "snippet": "…烯分子中碳 碳双键中的一个键断裂，两个溴原子分别加在断键的两个碳原子上。乙烯还可以使酸性 KMnO4 溶液褪色，这是乙烯被酸性KMnO4 溶液氧化的结果。 乙炔是组成最简单的炔烃。乙炔分子中有碳碳三键，那么乙炔是否与乙烯类似，也能 与溴单质、酸性KMnO4 溶液发生反应呢？ 烯烃和炔烃分子都含有不饱和键，因此烯烃和炔烃具有相似的化学性质。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B2-P100",
+     "location": "必修二 · 纸书 100 页 · PDF 107 页",
+     "title": "从化石燃料中获取有机化合物",
+     "paper": 100,
+     "pdf": 107,
+     "matches": true,
+     "snippet": "或简写为 H H H H H H C C C C C C 比较苯与乙烯的化学性质 向两支分别盛有少量酸性KMnO4 溶液和溴的四氯化碳溶液的试管中滴入苯，振荡试 管，静置后观察现象。 图3-2-12 向溴的四氯化碳溶液中加入苯 溴的四氯 化碳溶液 加入苯 图3-2-11 向酸性KMnO4溶液中加入苯 加入苯 酸性KMnO4 溶液 思考 苯的化学性质与乙烯的化学性质有哪些不同？",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B2-P98",
+    "B5-P29",
+    "B2-P100"
+   ],
+   "primary": [
+    "B2-P98",
+    "B5-P29"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "K10",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学里，乙醇遇酸性高锰酸钾后褪色的实质是什么？",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "410619e75233439bb437221fd180c1c307859c2b7ba24edca18f9d31065b39f6",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B2-P110",
+     "location": "必修二 · 纸书 110 页 · PDF 117 页",
+     "title": "饮食中的有机化合物",
+     "paper": 110,
+     "pdf": 117,
+     "matches": true,
+     "snippet": "… 2CO2 + 3H2O 点燃 乙醇不仅能燃烧，而且在一定条件下能被氧化成 乙醛。 2CH3CH2OH + O2 △ 催化剂 2CH3CHO + 2H2O 乙醛 乙醇能使酸性KMnO4 溶液褪色，反应的实质是乙 醇被高锰酸钾氧化。 乙醇能与金属钠反应生成乙醇钠并放出氢气。 2CH3CH2OH + 2Na 2CH3CH2ONa + H2 ↑ 乙醇钠 乙醇可用作燃料、造酒原料、有机溶剂和化工原料等，医疗上则用75%（体积分数） 的乙醇溶液杀菌、消毒。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P29",
+     "location": "选择性必修 3 · 纸书 29 页 · PDF 36 页",
+     "title": "烃",
+     "paper": 29,
+     "pdf": 36,
+     "matches": true,
+     "snippet": "…烯分子中碳 碳双键中的一个键断裂，两个溴原子分别加在断键的两个碳原子上。乙烯还可以使酸性 KMnO4 溶液褪色，这是乙烯被酸性KMnO4 溶液氧化的结果。 乙炔是组成最简单的炔烃。乙炔分子中有碳碳三键，那么乙炔是否与乙烯类似，也能 与溴单质、酸性KMnO4 溶液发生反应呢？ 烯烃和炔烃分子都含有不饱和键，因此烯烃和炔烃具有相似的化学性质。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B2-P109",
+     "location": "必修二 · 纸书 109 页 · PDF 116 页",
+     "title": "饮食中的有机化合物",
+     "paper": 109,
+     "pdf": 116,
+     "matches": true,
+     "snippet": "探究乙醇的化学性质 实验目的 探究乙醇的化学性质。 实验用品 无水乙醇，酸性KMnO4 溶液，金属钠，铜丝； 试管，试管夹，烧杯，量筒，玻璃片，火柴，小刀，滤纸， 酒精灯。 实验方案实施 【实验1】向烧杯中加入约2 mL 无水乙醇，点燃，观察现象。 【实验2】 向试管中加入约2 mL 无水乙醇，取一根光洁的铜丝绕成螺旋状，置于酒 精灯外焰上加热，然后伸入无水乙醇中，反复几次，观察铜丝的变化并闻一闻液体的气味。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B2-P110",
+    "B5-P29",
+    "B2-P109"
+   ],
+   "primary": [
+    "B2-P110"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "X01",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "请为高中化学备课，主题是「碱基互补配对及遗传信息」，推荐能在课上展示的素材。",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "fe86ca5ef6d7a9aac90143237bc5abd91594b9aa45442b2c821a79e736b9a9a3",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B5-P85",
+     "location": "选择性必修 3 · 纸书 85 页 · PDF 92 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 85,
+     "pdf": 92,
+     "matches": true,
+     "snippet": "…复制重要的结构基础。DNA 分子中的 遗传信息实际上就是碱基对的排布序列。 遗传信息从DNA 转移至RNA 中遵循碱基互补配对原则。DNA 分子的两条链分 离时，其中一条链在相关酶的作用下依照碱基互补配对原则“转录”出另一条链的副本 mRNA，这个副本携带着遗传信息到达称作“蛋白质合成机器”的核糖体中。在tRNA 的参与下，mRNA 在核糖体中“翻译”出具有相应生命功能的蛋白质。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P84",
+     "location": "选择性必修 3 · 纸书 84 页 · PDF 91 页",
+     "title": "醛和酮　糖类和核酸",
+     "paper": 84,
+     "pdf": 91,
+     "matches": true,
+     "snippet": "…，RNA 的五碳醛糖是核糖，DNA 的五碳醛糖是脱氧核糖；参与构成DNA 的碱 基除将尿嘧啶（U）替换成胸腺嘧啶（T）之外，其余碱基与RNA 相同。 大多数生命的遗传物质是DNA（少数RNA 病毒除外）。在以DNA 为遗传物质的生 命体中，DNA 是遗传信息的储存物质。RNA 则称作“遗传信使”，参与遗传信息…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P101",
+     "location": "选择性必修 3 · 纸书 101 页 · PDF 108 页",
+     "title": "羧酸　氨基酸和蛋白质",
+     "paper": 101,
+     "pdf": 108,
+     "matches": true,
+     "snippet": "…际科学界的高度评价。 20 世纪90 年代，我国科学家参加了人类基因组计 划。人类基因组计划的核心内容是测定人类基因组的全 部DNA 序列（约30 亿个碱基对的序列），破译人类全 部遗传信息，使人类在分子水平上全面地认识自我。我 国科学家承担了约3 000 万个碱基对的测序任务。这一任务的完成，表明我国在基因组学研 究领域已经达到了国际先进水平。",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B5-P85",
+    "B5-P84",
+    "B5-P101"
+   ],
+   "primary": [
+    "B5-P85"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "X02",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学课要讲「讲评 · 高锰酸钾中的两种角色」，帮我查资料并做一页课件。",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "68fff2846b5a4deec2ace02d43beed6b0d1ea23ddca191cd9ed7fa160b588741",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B1-P74",
+     "location": "必修一 · 纸书 74 页 · PDF 80 页",
+     "title": "氧化还原反应",
+     "paper": 74,
+     "pdf": 80,
+     "matches": true,
+     "snippet": "… 5. 工业上高炉炼铁时常以赤铁矿和焦炭（主要成分为碳）为原料，而将赤铁矿中的三氧 化二铁转化为铁的过程中实际起作用的是一氧化碳。 高温 点燃 △",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B1-P70",
+     "location": "必修一 · 纸书 70 页 · PDF 76 页",
+     "title": "氧化还原反应",
+     "paper": 70,
+     "pdf": 76,
+     "matches": true,
+     "snippet": "第 2 章 元素与物质世界 ● 70 Chemistry 在中学化学里，常见的氧化剂有氧气、氯气等活泼的非金属单质，硝酸、浓硫酸等含 有较高价态元素的含氧酸，以及高锰酸钾、氯酸钾、氯化铁等含有较高价态元素的盐；常 见的还原剂有活泼的金属单质，碳单质、氢气等非金属单质，以及一些含有较低价态元素 的氧化物（如一氧化碳、二氧化硫等）和盐（如碘化钾、亚硫酸钠、硫酸亚铁等）。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B5-P154",
+     "location": "选择性必修 3 · 纸书 154 页 · PDF 161 页",
+     "title": "改进手机电池中的离子导体材料",
+     "paper": 154,
+     "pdf": 161,
+     "matches": true,
+     "snippet": "…在反应过程中不致遭到破坏，待反 应完毕后，再予以脱除，恢复原来的官能团。例如，在获得CH2==CH—CHO 进而合成 CH2==CH—COOH 的过程中，若选择高锰酸钾等强氧化剂直接氧化，碳碳双键和醛基将",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B1-P74",
+    "B1-P70",
+    "B5-P154"
+   ],
+   "primary": [
+    "B1-P74"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "X03",
+   "command": {
+    "tool": "search_chemistry",
+    "arguments": {
+     "query": "高中化学课要讲「从晶体衍射到结构数据库」，帮我查资料并做一页课件。",
+     "limit": 3,
+     "excludePersonal": true
+    },
+    "sha256": "a552d5f330ba7b8080649b6c7e62a875debe2ecefe1cf2fe78bafc817eedabaa",
+    "events": []
+   },
+   "hits": [
+    {
+     "id": "B4-P123",
+     "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 123,
+     "pdf": 129,
+     "matches": true,
+     "snippet": "…些测定方法？通 过这些测定方法分别可以得到哪些关于分子组成和结构的信息？ 测定方法 获得的分子组成和结构的信息 晶体与生物大分子结构数据库 1913 年，英国科学家劳伦斯·布拉格首次利用X 射线衍射法测定出氯化钠的晶体结构。 此后，各类有代表性的无机物、有机化合物的晶体结构纷纷被测定出，科学家积累了大量的 结构数据。",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P92",
+     "location": "选择性必修 2 · 纸书 92 页 · PDF 98 页",
+     "title": "认识晶体",
+     "paper": 92,
+     "pdf": 98,
+     "matches": true,
+     "snippet": "…猜想 内部微粒在不同方向上排列的规律不同，从而使晶体具有各向异性。 X 射线衍射实验证明了上述推测。人们把内部微粒（原子、离子或分子）在空间按一 定规律做周期性重复排列构成的固体物质称为晶体（crystal）；与此相对应，把内部微粒 无周期性重复排列的固体物质称为非晶体（non-crystal）。正是由于晶体…",
+     "verbatimAfterWhitespace": true
+    },
+    {
+     "id": "B4-P124",
+     "location": "选择性必修 2 · 纸书 124 页 · PDF 130 页",
+     "title": "青蒿素分子的结构测定",
+     "paper": 124,
+     "pdf": 130,
+     "matches": true,
+     "snippet": "Chemistry 124 第 3 章 不同聚集状态的物质与性质 ● 通过X 射线衍射可以确定每个原子的位置，但究竟是哪些原子通过化学键连接 在一起？它们以什么类型的化学键连接？如何勾勒出一个完整的分子结构呢？ 图3-4-1 青蒿素的晶体结构及其晶胞 请分析以下关于科学家测定青蒿素分子结构所进行的主要工作的材料，对其中 的某些环节展开探究…",
+     "verbatimAfterWhitespace": true
+    }
+   ],
+   "hook": [
+    "B4-P123",
+    "B4-P92",
+    "B4-P124"
+   ],
+   "primary": [
+    "B4-P123"
+   ],
+   "rank": 1
+  }
+ ],
+ "pages": [
+  {
+   "id": "B5-P85",
+   "reference": "pages/5/92.js",
+   "sourceSha256": "3c7b9d827bbf2f511097b681ff01e50ceef094380748861f1c7b80285f464cee",
+   "trace": {
+    "tool": "read_chemistry_page",
+    "arguments": {
+     "source": "B5-P85",
+     "image": true
+    },
+    "sha256": "bdf7e5679b1375ee9bf587a52d08f1ff0aad227ab39c9317d690be302f063158",
+    "events": []
+   },
+   "title": "醛和酮　糖类和核酸",
+   "location": "选择性必修 3 · 纸书 85 页 · PDF 92 页",
+   "matches": true,
+   "imageBytes": 246339,
+   "imageSha256": "6c47ecf880d6df2af94bdc7281f9e4fb0ebaf6d000b47a1fd09682c0e00e6bab",
+   "mime": "image/jpeg",
+   "size": [
+    1096,
+    1550
+   ],
+   "image": "B5-P85.jpg"
+  },
+  {
+   "id": "B5-P84",
+   "reference": "pages/5/91.js",
+   "sourceSha256": "06ac5a4c7b3f372b66c7dc8a48e041d86b906231aff0c51d8bc29206aec33879",
+   "trace": {
+    "tool": "read_chemistry_page",
+    "arguments": {
+     "source": "B5-P84",
+     "image": true
+    },
+    "sha256": "40679ebe68d2e59de3cec70a528c523eb7cf36036a6ff752b0b6f73cc9e8ebb9",
+    "events": []
+   },
+   "title": "醛和酮　糖类和核酸",
+   "location": "选择性必修 3 · 纸书 84 页 · PDF 91 页",
+   "matches": true,
+   "imageBytes": 257297,
+   "imageSha256": "c75a3b5e1bd544fc1b4c493de526a81206220acb56c072b2a28b1320c3015d0f",
+   "mime": "image/jpeg",
+   "size": [
+    1096,
+    1550
+   ],
+   "image": "B5-P84.jpg"
+  },
+  {
+   "id": "B1-P74",
+   "reference": "pages/1/80.js",
+   "sourceSha256": "03c329f15fcf6362d5fb477ef64782c4ee98898d6ea6647e1c5d8ced0b2f6d0e",
+   "trace": {
+    "tool": "read_chemistry_page",
+    "arguments": {
+     "source": "B1-P74",
+     "image": true
+    },
+    "sha256": "ba1fc9c37fa78b1372fabee7db7f3b9f61e8958993c1e7ebcc92dcf5181aef6d",
+    "events": []
+   },
+   "title": "氧化还原反应",
+   "location": "必修一 · 纸书 74 页 · PDF 80 页",
+   "matches": true,
+   "imageBytes": 190152,
+   "imageSha256": "46c6b891c449e6f42a0a69453b4f2aafb6235f4a1c062b5629e07732a1d3ff49",
+   "mime": "image/jpeg",
+   "size": [
+    1096,
+    1550
+   ],
+   "image": "B1-P74.jpg"
+  },
+  {
+   "id": "B4-P123",
+   "reference": "pages/4/129.js",
+   "sourceSha256": "8182d652ee0677194292cdf11b65d93db644b3d4e20a60ee587b20eebced069a",
+   "trace": {
+    "tool": "read_chemistry_page",
+    "arguments": {
+     "source": "B4-P123",
+     "image": true
+    },
+    "sha256": "f7d12847d682c40d4cf796f11f16a643528613d24c45d217d42d2bde009f0618",
+    "events": []
+   },
+   "title": "青蒿素分子的结构测定",
+   "location": "选择性必修 2 · 纸书 123 页 · PDF 129 页",
+   "matches": true,
+   "imageBytes": 291343,
+   "imageSha256": "650385c5355b6fa51140f7ab9b5b61b1031efb292a046cbd040d4ab4585a642c",
+   "mime": "image/jpeg",
+   "size": [
+    1096,
+    1550
+   ],
+   "image": "B4-P123.jpg"
+  }
+ ],
+ "triples": [
+  {
+   "id": "X01",
+   "title": "核苷酸与互补碱基",
+   "desired": "B5-P85",
+   "visual": "explore/x5-pairing",
+   "visualSource": "B5-P84",
+   "find": {
+    "tool": "find_visuals",
+    "arguments": {
+     "query": "请为高中化学备课，主题是「碱基互补配对及遗传信息」，推荐能在课上展示的素材。",
+     "limit": 5
+    },
+    "sha256": "20ad145721731d581af1bba3dff7e1566823d72600e8b0d864ee2f018628947c",
+    "events": []
+   },
+   "plan": {
+    "tool": "prepare_lesson",
+    "arguments": {
+     "segments": [
+      "请为高中化学备课，主题是「碱基互补配对及遗传信息」，推荐能在课上展示的素材。"
+     ],
+     "excludePersonal": true
+    },
+    "sha256": "cc1207481ba65ddf55587c7c174c90ccb01b1c83a7a018e9f1db4a27abb59a39",
+    "events": []
+   },
+   "found": [
+    "explore/x5-pairing",
+    "lab/mol/adenine",
+    "lab/mol/guanine",
+    "lab/mol/thymine",
+    "lab/mol/cytosine"
+   ],
+   "plannedPages": [
+    "B5-P85",
+    "B5-P84",
+    "B5-P101",
+    "B4-P75",
+    "B5-P83"
+   ],
+   "plannedMedia": [
+    "explore/x5-pairing",
+    "lab/mol/adenine",
+    "lab/mol/guanine",
+    "lab/mol/thymine",
+    "lab/mol/cytosine"
+   ],
+   "personal": 0,
+   "search": [
+    "B5-P85",
+    "B5-P84",
+    "B5-P101"
+   ],
+   "firstChoices": true
+  },
+  {
+   "id": "X02",
+   "title": "讲评 · 高锰酸钾中的两种角色",
+   "desired": "B1-P74",
+   "visual": "explore/x1-walk123",
+   "visualSource": "B1-P74",
+   "find": {
+    "tool": "find_visuals",
+    "arguments": {
+     "query": "高中化学课要讲「讲评 · 高锰酸钾中的两种角色」，帮我查资料并做一页课件。",
+     "limit": 5
+    },
+    "sha256": "7710a9f7d22a6033114b8ac02ab7139ceed0592220d9bfee04ffa84e190a5a0c",
+    "events": []
+   },
+   "plan": {
+    "tool": "prepare_lesson",
+    "arguments": {
+     "segments": [
+      "高中化学课要讲「讲评 · 高锰酸钾中的两种角色」，帮我查资料并做一页课件。"
+     ],
+     "excludePersonal": true
+    },
+    "sha256": "71e05ef9e0b6a5289b1deab839ee7198944955585eeed906da561244aa43f4cf",
+    "events": []
+   },
+   "found": [
+    "explore/x1-walk123",
+    "explore/x1-walk121",
+    "explore/x5-walk521",
+    "explore/x5-walk513",
+    "demos/organic/197"
+   ],
+   "plannedPages": [
+    "B1-P74",
+    "B1-P70",
+    "B5-P154",
+    "B4-P82",
+    "B2-P100"
+   ],
+   "plannedMedia": [
+    "explore/x1-walk123",
+    "explore/x1-walk121",
+    "explore/x5-walk521",
+    "explore/x5-walk513",
+    "demos/organic/197"
+   ],
+   "personal": 0,
+   "search": [
+    "B1-P74",
+    "B1-P70",
+    "B5-P154"
+   ],
+   "firstChoices": true
+  },
+  {
+   "id": "X03",
+   "title": "从晶体衍射到结构数据库",
+   "desired": "B4-P123",
+   "visual": "explore/x4-structuredb",
+   "visualSource": "B4-P123",
+   "find": {
+    "tool": "find_visuals",
+    "arguments": {
+     "query": "高中化学课要讲「从晶体衍射到结构数据库」，帮我查资料并做一页课件。",
+     "limit": 5
+    },
+    "sha256": "19fb312482a8037234594988dd7045c8c32989e5f07df87b88ee5d3e58bd85d5",
+    "events": []
+   },
+   "plan": {
+    "tool": "prepare_lesson",
+    "arguments": {
+     "segments": [
+      "高中化学课要讲「从晶体衍射到结构数据库」，帮我查资料并做一页课件。"
+     ],
+     "excludePersonal": true
+    },
+    "sha256": "67ea6990f062b29132e6e1970c8b292d6f2d996f3cbb43fdaacebc090b10f226",
+    "events": []
+   },
+   "found": [
+    "explore/x4-structuredb",
+    "explore/x4-celldiffraction",
+    "explore/x4-bragg",
+    "explore/x1-artemisinin",
+    "explore/x4-density"
+   ],
+   "plannedPages": [
+    "B4-P123",
+    "B4-P92",
+    "B4-P124",
+    "B1-P7",
+    "B4-P122"
+   ],
+   "plannedMedia": [
+    "explore/x4-structuredb",
+    "explore/x4-celldiffraction",
+    "explore/x4-bragg",
+    "explore/x1-artemisinin",
+    "explore/x4-density"
+   ],
+   "personal": 0,
+   "search": [
+    "B4-P123",
+    "B4-P92",
+    "B4-P124"
+   ],
+   "firstChoices": true
+  }
+ ],
+ "issues": [],
+ "finished": "2026-12-27T11:37:17.945954+00:00",
+ "stats": {
+  "1": 28,
+  "2": 6
+ }
+}

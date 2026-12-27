@@ -1,0 +1,57 @@
+{
+ "system": "Linux",
+ "platform": "x86_64",
+ "nativeWindows": false,
+ "windowsPowerShellValidated": false,
+ "manifest": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+ "launcher": "ada821bb2b8b174f2c32b045e7fd0ecb564d2857ce0d9936536cb3219e9203c7",
+ "checks": [
+  {
+   "test": "install.cmd --v2",
+   "code": 0,
+   "ms": 171956
+  },
+  {
+   "test": "installed doctor --v2",
+   "code": 0,
+   "ms": 39107
+  },
+  {
+   "test": "installed doctor --work-only",
+   "code": 0,
+   "ms": 31780
+  },
+  {
+   "test": "installed Work bridge verify",
+   "code": 0,
+   "ms": 11361
+  },
+  {
+   "test": "install.cmd --v2 repeat",
+   "code": 0,
+   "ms": 23084
+  },
+  {
+   "test": "disconnect --v2",
+   "code": 0,
+   "ms": 9745
+  }
+ ],
+ "complete": true,
+ "wine": "wine-10.0 (Debian 10.0~repack-6)",
+ "verifiedFiles": 17215,
+ "shortcuts": [
+  "01-打开化学视界.cmd",
+  "02-用 Kimi Code 备课.cmd",
+  "03-打开本机素材导出.cmd",
+  "04-检查安装.cmd",
+  "05-仅用 Skill 自动识别.cmd",
+  "06-开启课程检索提示.cmd",
+  "07-断开 Kimi Code.cmd",
+  "08-浏览个人资料.cmd",
+  "09-静态浏览.cmd",
+  "10-希沃课堂演练.cmd",
+  "11-分子的空间结构与极性.cmd"
+ ],
+ "preserved": true
+}

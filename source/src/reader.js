@@ -59,7 +59,7 @@ export function viewPage(b,p){
   modal(label(b,num)+'　'+ci,`
    <div class="readerMain"><div class="readFrame"><div class="readerMedia"></div><div class="curtain" hidden><button id="curtainGrip" aria-label="拖动遮挡条">拖动揭示</button></div></div>
     <aside class="rRail col gap scroll">
-    <div class="row gapSmall">${btn('pv:-1','ChevronLeft','','','上一页')}<input id="pgNum" type="number" min="1" max="${book.pages}" value="${num}" aria-label="PDF 页号">${btn('pv:1','ChevronRight','','','下一页')}</div>
+    <div class="row gapSmall">${btn('pv:-1','ChevronLeft','','','上一页')}<input id="pgNum" type="number" inputmode="numeric" min="1" max="${book.pages}" value="${num}" aria-label="PDF 页号">${btn('pv:1','ChevronRight','','','下一页')}</div>
     <small>PDF 页号 / ${book.pages}　${paper(b,num)>0&&paper(b,num)<=book.last?'纸书 '+paper(b,num):''}</small>
     <div class="row gapSmall wrap">${btn('rzoom:-1','ZoomOut','','','缩小')}${btn('rzoom:1','ZoomIn','','','放大')}${btn('rotPage','RotateCw','','','顺时针旋转')}${btn('resetPage','Focus','','','适应页面')}</div>
     ${btn('maskPage','EyeOff','遮挡下方')}${btn('togglePage','FileText',layer==='image'?'检索文字':'返回图像')}

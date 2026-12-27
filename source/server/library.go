@@ -106,26 +106,27 @@ type Lesson struct {
 	Relation []map[string]string `json:"relation"`
 }
 type Asset struct {
-	LinkedModels []string    `json:"linkedModels,omitempty"`
-	ModelNote    string      `json:"modelNote,omitempty"`
-	Reaction     *Conversion `json:"reaction,omitempty"`
-	Key          string      `json:"key"`
-	StepCount    int         `json:"stepCount,omitempty"`
-	Kind         string      `json:"kind"`
-	Question     string      `json:"question,omitempty"`
-	Guide        string      `json:"guide,omitempty"`
-	Parts        []string    `json:"parts,omitempty"`
-	Formats      []string    `json:"formats,omitempty"`
-	Additional   []string    `json:"additional,omitempty"`
-	ID           string      `json:"id"`
-	Name         string      `json:"name"`
-	Category     string      `json:"category"`
-	Source       string      `json:"source"`
-	Keywords     []string    `json:"keywords"`
-	Tip          string      `json:"tip"`
-	Lessons      []string    `json:"lessons"`
-	Origin       string      `json:"origin,omitempty"`
-	head, terms  string
+	LinkedModels    []string    `json:"linkedModels,omitempty"`
+	ModelNote       string      `json:"modelNote,omitempty"`
+	Reaction        *Conversion `json:"reaction,omitempty"`
+	Key             string      `json:"key"`
+	StepCount       int         `json:"stepCount,omitempty"`
+	Kind            string      `json:"kind"`
+	Question        string      `json:"question,omitempty"`
+	Guide           string      `json:"guide,omitempty"`
+	Parts           []string    `json:"parts,omitempty"`
+	Formats         []string    `json:"formats,omitempty"`
+	Additional      []string    `json:"additional,omitempty"`
+	ID              string      `json:"id"`
+	Name            string      `json:"name"`
+	Category        string      `json:"category"`
+	Source          string      `json:"source"`
+	Keywords        []string    `json:"keywords"`
+	Tip             string      `json:"tip"`
+	Lessons         []string    `json:"lessons"`
+	Origin          string      `json:"origin,omitempty"`
+	head, terms     string
+	tipKey, nameKey string
 }
 type Library struct {
 	Tables     map[string]*TableData
@@ -146,6 +147,7 @@ type Library struct {
 	page       map[string]*Page
 	lesson     map[string]*Lesson
 	words      []string
+	titles     map[string][]titleEntry
 }
 
 var chargePattern = regexp.MustCompile(`\^([0-9]{0,2}[+-])`)
@@ -203,6 +205,7 @@ func load(root string) (*Library, error) {
 			return nil, errors.New("演示编号异常 " + a.ID)
 		}
 		a.head = join(a.Name, a.ID) + formulaIndex(a.Name)
+		a.tipKey, a.nameKey = clean(a.Tip), clean(a.Name)
 		a.terms = join(a.Keywords...) + formulaIndex(strings.Join(a.Keywords, "|"))
 		l.asset[a.ID] = a
 		for _, w := range a.Keywords {
@@ -257,6 +260,7 @@ func load(root string) (*Library, error) {
 			p.fig += "|" + f.index
 		}
 	}
+	l.indexTitles()
 	if err := l.linkTables(); err != nil {
 		return nil, err
 	}
@@ -368,16 +372,33 @@ type PageHit struct {
 	score    float64
 }
 
-func snippet(text, match string) string {
+// When the matching line is a label or part of an equation, the conclusion
+// can immediately follow it. Keep the adjacent sentence, with a hard bound
+// on what an MCP search returns. Page coordinates remain the source of truth.
+func clipSnippet(t string, limit int, focused bool) string {
+	if focused {
+		r := []rune(t)
+		end := min(len(r), limit+100)
+		for i := limit - 1; i < end; i++ {
+			if strings.ContainsRune("。？！", r[i]) {
+				return string(r[:i+1])
+			}
+		}
+		limit += 100
+	}
+	return excerpt(t, limit)
+}
+
+func snippet(text, match string, focused bool) string {
 	// Preserve original chemical notation for matching quotes as far as the PDF text layer allows.
 	t := strings.Join(strings.Fields(text), " ")
 	if match == "" {
-		return excerpt(t, 170)
+		return clipSnippet(t, 170, focused)
 	}
 	n := clean(t)
 	cut := strings.Index(n, strings.ToLower(strings.Trim(match, "\x01\x02")))
 	if cut < 0 {
-		return excerpt(t, 170)
+		return clipSnippet(t, 170, focused)
 	}
 	at := utf8.RuneCountInString(n[:cut])
 	r := []rune(t)
@@ -392,12 +413,15 @@ func snippet(text, match string) string {
 		}
 	}
 	if left > 0 {
-		return "…" + excerpt(string(r[left:]), 155)
+		return "…" + clipSnippet(string(r[left:]), 155, focused)
 	}
-	return excerpt(t, 170)
+	return clipSnippet(t, 170, focused)
 }
 func (l *Library) search(q string, b int, lesson string, figures bool, limit int) []PageHit {
 	toks := l.tokens(q)
+	named := l.named(q, lesson)
+	cues := questionCues(q)
+	cq, formula, keyword := clean(q), l.exactCompound(q), keyFor(strings.TrimSpace(q))
 	anchors := map[string]float64{}
 	pair := transferQuery(q)
 	for _, a := range l.Assets {
@@ -413,13 +437,13 @@ func (l *Library) search(q string, b int, lesson string, figures bool, limit int
 		if a.Name == "" {
 			continue
 		}
-		if clean(a.Name) == clean(q) {
+		if a.nameKey == cq {
 			anchors[a.Source] = 36
 		}
 		if a.Category == "分子" && len(a.Keywords) > 1 {
-			if keyFor(strings.TrimSpace(q)) == keyFor(a.Keywords[0]) {
+			if keyword == keyFor(a.Keywords[0]) {
 				anchors[a.Source] = math.Max(anchors[a.Source], 36)
-			} else if k := l.exactCompound(q); k != "" && k == a.Keywords[1] {
+			} else if formula != "" && formula == a.Keywords[1] {
 				anchors[a.Source] = math.Max(anchors[a.Source], 64)
 			}
 		}
@@ -475,7 +499,12 @@ func (l *Library) search(q string, b int, lesson string, figures bool, limit int
 				score *= .7
 			}
 		}
-		if score == 0 && clean(q) != "" {
+		extra, focus := passageBoost(cues, p, score)
+		score += extra
+		if focus != "" {
+			matched = focus
+		}
+		if score == 0 && cq != "" && named.pages[p.ID] == 0 {
 			continue
 		}
 		if p.Paper == 0 && score < 1e4 {
@@ -488,9 +517,15 @@ func (l *Library) search(q string, b int, lesson string, figures bool, limit int
 		for _, f := range p.Figures {
 			figs = append(figs, f.Code+" "+f.Name+" "+f.Caption)
 		}
-		all = append(all, PageHit{p.Support, p.ID, p.Location, p.Lesson, p.Title, p.Topics, figs, snippet(p.Text, matched), score})
+		all = append(all, PageHit{p.Support, p.ID, p.Location, p.Lesson, p.Title, p.Topics, figs, searchExcerpt(p, matched, cues, focus != ""), score})
 	}
-	sort.SliceStable(all, func(i, j int) bool { return all[i].score > all[j].score })
+	sort.SliceStable(all, func(i, j int) bool {
+		a, b := named.pages[all[i].ID], named.pages[all[j].ID]
+		if a != b {
+			return a > b
+		}
+		return all[i].score > all[j].score
+	})
 	if b > 0 || lesson != "" || len(all) <= limit {
 		return all[:min(len(all), limit)]
 	}
@@ -524,6 +559,7 @@ func (l *Library) search(q string, b int, lesson string, figures bool, limit int
 }
 func (l *Library) media(query, lesson string, limit int) []*Asset {
 	tokens := l.tokens(query)
+	named := l.named(query, lesson)
 	pair := transferQuery(query)
 	q := clean(query)
 	strict := l.exactCompound(query)
@@ -581,29 +617,36 @@ func (l *Library) media(query, lesson string, limit int) []*Asset {
 			score += 150
 		}
 		hits := 0
+		keywords := "|" + a.terms + "|"
 		for _, t := range tokens {
 			switch {
 			case strings.Contains(a.head, t.term):
 				score += t.weight * 2.5
 				hits++
-			case strings.Contains("|"+a.terms+"|", "|"+t.term+"|"):
+			case strings.Contains(keywords, "|"+t.term+"|"):
 				score += t.weight * 1.6
 				hits++
 			case strings.Contains(a.terms, t.term):
 				score += t.weight
 				hits++
-			case strings.Contains(clean(a.Tip), t.term):
+			case strings.Contains(a.tipKey, t.term):
 				score += t.weight * .5
 			}
 		}
 		if hits > 1 {
 			score *= 1 + float64(min(hits-1, 4))*.18
 		}
-		if score > 0 && (q == "" || hits > 0 || score > 15) || q == "" && lesson == "" {
+		if named.visuals[a.ID] > 0 || score > 0 && (q == "" || hits > 0 || score > 15) || q == "" && lesson == "" {
 			scores[a.ID] = score
 			assets = append(assets, a)
 		}
 	}
-	sort.SliceStable(assets, func(i, j int) bool { return scores[assets[i].ID] > scores[assets[j].ID] })
+	sort.SliceStable(assets, func(i, j int) bool {
+		a, b := named.visuals[assets[i].ID], named.visuals[assets[j].ID]
+		if a != b {
+			return a > b
+		}
+		return scores[assets[i].ID] > scores[assets[j].ID]
+	})
 	return assets[:min(limit, len(assets))]
 }

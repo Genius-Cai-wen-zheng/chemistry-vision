@@ -12,8 +12,11 @@ dialog.reader{width:min(1360px,96vw);height:96vh;max-height:96vh}
 .curtain button{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);touch-action:none;cursor:ns-resize;box-shadow:var(--shade)}
 .rRail{padding:1.1rem;max-width:17rem;border-left:1px solid var(--edge)}
 .rRail>*{flex:none}
-.rRail input{width:5.8em;text-align:center;flex:1}
+/* The page arrows are the steppers. Keep all three digits visible, even
+   when a browser would otherwise reserve space for a second stepper. */
+.rRail input{appearance:textfield;text-align:center;padding-inline:.35em;min-width:max(var(--tap),4em);flex:1 1 4.5em;font-variant-numeric:tabular-nums}
+.rRail input::-webkit-outer-spin-button,.rRail input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .rRail .row button{flex:auto}
-@media(max-width:800px){.readerMain{flex-direction:column}.rRail{flex-direction:row;max-width:none;align-items:center;padding:.6rem}.rRail p,.rRail small{display:none}.rRail input{width:4em}}
+@media(max-width:800px){.readerMain{flex-direction:column}.rRail{flex-direction:row;max-width:none;align-items:center;padding:.6rem}.rRail p,.rRail small{display:none}.rRail input{width:4em;flex:none}}
 .rHint{font-size:.93rem;padding:.85em;border-radius:.8em;background:#f0f6f8;color:#334c62}.rHint .rWarn{font-size:.97em;color:#824417}
 

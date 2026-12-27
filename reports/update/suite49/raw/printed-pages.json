@@ -1,0 +1,2528 @@
+{
+ "started": "2026-12-27T12:15:29.646841+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/printed_pages.py --out work/seewo-audit/current",
+ "input": {
+  "dist/data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "review-sources.json": "c1a268bfd738f59aacb2de6c8c9a4598fe0607845ec737b295b688862b29b56f",
+  "dist/books/26-Chemistry-01.pdf": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2",
+  "dist/books/27-Chemistry-02.pdf": "9197cb89b46503836798a2e736664a9e922cadea45966af7b79cc4c6d494017b",
+  "dist/books/28-Chemistry-03.pdf": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020",
+  "dist/books/29-Chemistry-04.pdf": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5",
+  "dist/books/30-Chemistry-05.pdf": "ee437af18796525aacc98ebb261d02eaa90370236cda26cb120be4d515e64cf1"
+ },
+ "cases": [
+  {
+   "id": "explore/x1-walk112/p21/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B1-P21",
+    "file": "26-Chemistry-01.pdf",
+    "pdf": 27,
+    "paper": 21,
+    "textSha256": "319158a96d08bcc63abc9962c61e7de0801d625741062b76150d92e1569fea7c",
+    "bookImageSha256": "318ae632b958d532a850c833565a628ede5b8043b8e4da51f5bf6f59d10c61c3",
+    "problem": 4,
+    "terms": [
+     "蓝色沉淀",
+     "CuSO4"
+    ],
+    "shown": [
+     "原题 21 页 · 第 4 题（1）　教学图解",
+     "原题 21 页 · 第 4 题（1）　教学图解",
+     "原题 21 页 · 第 4 题（1）　教学图解",
+     "原题 21 页 · 第 4 题（1）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x1-walk112 的指定步骤，比对纸书 21 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk113/p31/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B1-P31",
+    "file": "26-Chemistry-01.pdf",
+    "pdf": 37,
+    "paper": 31,
+    "textSha256": "012c1ff15fd8846c4da3eb28a331c07319cd71525a0216b245a4b11f7d7ee2d8",
+    "bookImageSha256": "494aeb9ba0d50a647055b09789749704b145f5765bd036bed369a96c07ac74e8",
+    "problem": 4,
+    "terms": [
+     "SO2和SO3",
+     "硫原子"
+    ],
+    "shown": [
+     "原题 31 页 · 第 4 题　教学图解",
+     "原题 31 页 · 第 4 题　教学图解",
+     "原题 31 页 · 第 4 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x1-walk113 的指定步骤，比对纸书 31 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk113/p32/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B1-P32",
+    "file": "26-Chemistry-01.pdf",
+    "pdf": 38,
+    "paper": 32,
+    "textSha256": "5b5de424f2b56ed82cc903c2ba4bd6545f479b0732370782c915da0aefd842bd",
+    "bookImageSha256": "1f75bb5037890f7cd9a65fcab7904cd631814f4bbbade878a3268f809ae5cb28",
+    "problem": 4,
+    "terms": [
+     "解法3",
+     "SO2和SO3"
+    ],
+    "shown": [
+     "原题 32 页 · 第 4 题　教学图解"
+    ],
+    "stepNumbers": [
+     4
+    ],
+    "continuedFrom": 31,
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x1-walk113 的指定步骤，比对纸书 32 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk121/p51/q1",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B1-P51",
+    "file": "26-Chemistry-01.pdf",
+    "pdf": 57,
+    "paper": 51,
+    "textSha256": "af05f988c7830a3d9d4092d8e2d239cb0691e126153c0ad14c92bad643aa1661",
+    "bookImageSha256": "bae3bc6a15b6f28c8bc682df18400b49ab1330c9f6544cd099362fa1fcd85746",
+    "problem": 1,
+    "terms": [
+     "所属类别",
+     "HClO"
+    ],
+    "shown": [
+     "原题 51 页 · 第 1 题　教学图解",
+     "原题 51 页 · 第 1 题　教学图解",
+     "原题 51 页 · 第 1 题　教学图解",
+     "原题 51 页 · 第 1 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x1-walk121 的指定步骤，比对纸书 51 页第 1 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk122/p64/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B1-P64",
+    "file": "26-Chemistry-01.pdf",
+    "pdf": 70,
+    "paper": 64,
+    "textSha256": "b569347e7acca1dd39a8de35a5aec0a60291e95a3e9cda5c2325a07011fcacba",
+    "bookImageSha256": "b118faa2e393f9345527521e2e98e3f292213632a648a44b1d01ef556665c2de",
+    "problem": 4,
+    "terms": [
+     "离子方程式",
+     "相遇"
+    ],
+    "shown": [
+     "原题 64 页 · 第 4 题（1）　教学图解",
+     "原题 64 页 · 第 4 题（2）　教学图解",
+     "原题 64 页 · 第 4 题（3）　教学图解",
+     "原题 64 页 · 第 4 题（4）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x1-walk122 的指定步骤，比对纸书 64 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk123/p74/q1",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B1-P74",
+    "file": "26-Chemistry-01.pdf",
+    "pdf": 80,
+    "paper": 74,
+    "textSha256": "e189d3b2a389d1b900ce5d639328586e8553e1ac6939984a0bf7c910d3f39cce",
+    "bookImageSha256": "fa0bc72ae28188e60cb06531c4b796c9a7215ecf2fbf72035fc48466b477a992",
+    "problem": 1,
+    "terms": [
+     "氧化还原反应"
+    ],
+    "shown": [
+     "原题 74 页 · 第 1 题（4）　教学图解",
+     "原题 74 页 · 第 1 题（4）　教学图解",
+     "原题 74 页 · 第 1 题（4）　教学图解",
+     "原题 74 页 · 第 1 题（4）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x1-walk123 的指定步骤，比对纸书 74 页第 1 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk131/p94/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B1-P94",
+    "file": "26-Chemistry-01.pdf",
+    "pdf": 100,
+    "paper": 94,
+    "textSha256": "8c409f7f67959e041e0c66a29eafb2c105a92e6f7dde81d66cfe1ade4144f0c6",
+    "bookImageSha256": "40ae20b1f75e583289c22eaf5a11d16de06d3b02f834af3d9b0bfda30784ffc1",
+    "problem": 4,
+    "terms": [
+     "Fe3+表现出氧化性",
+     "铁粉"
+    ],
+    "shown": [
+     "原题 94 页 · 第 4 题　教学图解",
+     "原题 94 页 · 第 4 题　教学图解",
+     "原题 94 页 · 第 4 题　教学图解",
+     "原题 94 页 · 第 4 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x1-walk131 的指定步骤，比对纸书 94 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x1-walk132/p108/q9",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B1-P108",
+    "file": "26-Chemistry-01.pdf",
+    "pdf": 114,
+    "paper": 108,
+    "textSha256": "6f029d0149ee9114da83c2d691aa35d51bbb238a45e769c0bdb07d2a27bd4965",
+    "bookImageSha256": "ba01f1de30c4e570d82b9d3d3bceba0697ebee9ad6eed734695e8033bc2716c2",
+    "problem": 9,
+    "terms": [
+     "Na2SO3",
+     "部分被氧化"
+    ],
+    "shown": [
+     "原题 108 页 · 第 9 题　教学图解",
+     "原题 108 页 · 第 9 题　教学图解",
+     "原题 108 页 · 第 9 题　教学图解",
+     "原题 108 页 · 第 9 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x1-walk132 的指定步骤，比对纸书 108 页第 9 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk211/p9/q1",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B2-P9",
+    "file": "27-Chemistry-02.pdf",
+    "pdf": 16,
+    "paper": 9,
+    "textSha256": "45b78f5ee897ea6c6fe27ec9230a3d589828bbc1a98cf49243311448452bc0ba",
+    "bookImageSha256": "8fcfd8717e8d582c4da44e623d945649b1cf633204d57516a8047f94f504ad68",
+    "problem": 1,
+    "terms": [
+     "原子的表示",
+     "质子数中子数质量数"
+    ],
+    "shown": [
+     "原题 9 页 · 第 1 题　教学图解",
+     "原题 9 页 · 第 1 题　教学图解",
+     "原题 9 页 · 第 1 题　教学图解",
+     "原题 9 页 · 第 1 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 2,
+    "anchors": [
+     2
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x2-walk211 的指定步骤，比对纸书 9 页第 1 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk212/p19/q1",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B2-P19",
+    "file": "27-Chemistry-02.pdf",
+    "pdf": 26,
+    "paper": 19,
+    "textSha256": "406c31ebe15e8caa2ad85bbcf12ea241fcdccc739432bc67fe0d92dbf0fe83dd",
+    "bookImageSha256": "173df177a895b4d78d685b6f46fbf88c874357d1cf94dc069cca51e1d61541c1",
+    "problem": 1,
+    "terms": [
+     "元素周期表的一部分",
+     "每个字母"
+    ],
+    "shown": [
+     "原题 19 页 · 第 1 题（1）　教学图解",
+     "原题 19 页 · 第 1 题（1）　教学图解",
+     "原题 19 页 · 第 1 题（3）　教学图解",
+     "原题 19 页 · 第 1 题（4）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x2-walk212 的指定步骤，比对纸书 19 页第 1 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk213/p31/q1",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B2-P31",
+    "file": "27-Chemistry-02.pdf",
+    "pdf": 38,
+    "paper": 31,
+    "textSha256": "e28df48ffa506be7d0a696289e9691bb295cf1e7c12c5a40eea4662b56e08f98",
+    "bookImageSha256": "a674473d9f2ee1d0f0db77958d0e1748fc821d4c499d6c467b86d875fcdde9b0",
+    "problem": 1,
+    "terms": [
+     "ⅦA族",
+     "得电子"
+    ],
+    "shown": [
+     "原题 31 页 · 第 1 题　教学图解",
+     "原题 31 页 · 第 1 题　教学图解",
+     "原题 31 页 · 第 1 题　教学图解",
+     "原题 31 页 · 第 1 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x2-walk213 的指定步骤，比对纸书 31 页第 1 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk221/p49/q5",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B2-P49",
+    "file": "27-Chemistry-02.pdf",
+    "pdf": 56,
+    "paper": 49,
+    "textSha256": "8c40619e7b62634aebb4b72aacb8ebe360e15ab2e26bac3ecb0e736b3343448b",
+    "bookImageSha256": "b000f305fffe3c54e6f8b149264716425f91921215852573a9ed0dd7834cb74b",
+    "problem": 5,
+    "terms": [
+     "HClCO2H2OH2NaOH"
+    ],
+    "shown": [
+     "原题 49 页 · 第 5 题（1）（2）　教学图解",
+     "原题 49 页 · 第 5 题（1）（2）　教学图解",
+     "原题 49 页 · 第 5 题（1）（2）　教学图解",
+     "原题 49 页 · 第 5 题（1）（2）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x2-walk221 的指定步骤，比对纸书 49 页第 5 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk222/p59/q8",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B2-P59",
+    "file": "27-Chemistry-02.pdf",
+    "pdf": 66,
+    "paper": 59,
+    "textSha256": "e1db33f3aa04ae7fe04829f0f6efbf9cc3aaae7938e40f7eb67d6ad3357b0c1d",
+    "bookImageSha256": "54d34b1b92a23133f01ec3231a6256d19e84eafcc1c4bd0f53307b256c235adc",
+    "problem": 8,
+    "terms": [
+     "右侧电极质量会增加"
+    ],
+    "shown": [
+     "原题 59 页 · 第 8 题　教学图解",
+     "原题 59 页 · 第 8 题　教学图解",
+     "原题 59 页 · 第 8 题　教学图解",
+     "原题 59 页 · 第 8 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x2-walk222 的指定步骤，比对纸书 59 页第 8 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk231/p92/q3",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B2-P92",
+    "file": "27-Chemistry-02.pdf",
+    "pdf": 99,
+    "paper": 92,
+    "textSha256": "c542c202fa4d40da70b38184e69a591c8536a6c6afd3954a550ae5f0e804f08f",
+    "bookImageSha256": "f664d475438236bf1ff1078def08865da1e264f6fc3ef10fd8f46c34fe1c847a",
+    "problem": 3,
+    "terms": [
+     "隐形飞机",
+     "吸收微波"
+    ],
+    "shown": [
+     "原题 92 页 · 第 3 题　教学图解",
+     "原题 92 页 · 第 3 题　教学图解",
+     "原题 92 页 · 第 3 题　教学图解",
+     "原题 92 页 · 第 3 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x2-walk231 的指定步骤，比对纸书 92 页第 3 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk232/p106/q8",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B2-P106",
+    "file": "27-Chemistry-02.pdf",
+    "pdf": 113,
+    "paper": 106,
+    "textSha256": "4eec94f22757183555ce2a2ce7309a26c7ffffaeff2283ac2ba48c0e8518e13a",
+    "bookImageSha256": "a8c813c3ebdb3c78d466213897d6f92369dedd639c43d54b34aa35f135552718",
+    "problem": 8,
+    "terms": [
+     "对应的小分子"
+    ],
+    "shown": [
+     "原题 106 页 · 第 8 题　教学图解",
+     "原题 106 页 · 第 8 题　教学图解",
+     "原题 106 页 · 第 8 题　教学图解",
+     "原题 106 页 · 第 8 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x2-walk232 的指定步骤，比对纸书 106 页第 8 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x2-walk233/p120/q5",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B2-P120",
+    "file": "27-Chemistry-02.pdf",
+    "pdf": 127,
+    "paper": 120,
+    "textSha256": "0cd986833cc9ec7202f31e410d37392e97a3c8e963ad7e72597d74afcd7422ab",
+    "bookImageSha256": "1b84811eeec8a85b4cf08147402eb4759dd844b283f579c35e68763e3d2debba",
+    "problem": 5,
+    "terms": [
+     "官能团转化"
+    ],
+    "shown": [
+     "原题 120 页 · 第 5 题（1）　教学图解",
+     "原题 120 页 · 第 5 题（1）　教学图解",
+     "原题 120 页 · 第 5 题（2）　教学图解",
+     "原题 120 页 · 第 5 题（2）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x2-walk233 的指定步骤，比对纸书 120 页第 5 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk311/p12/q7",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P12",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 18,
+    "paper": 12,
+    "textSha256": "b335bfbc79e36823a1e9649f3feeb556af48a6f780cc607f7f757e0cb05b8729",
+    "bookImageSha256": "db5e1186289e69213bbe48efcefe58556a0ff5df8055d81bc9c21170fcdfa96f",
+    "problem": 7,
+    "terms": [
+     "298K",
+     "100kPa",
+     "石墨"
+    ],
+    "shown": [
+     "原题 12 页 · 第 7 题　教学图解",
+     "原题 12 页 · 第 7 题　教学图解",
+     "原题 12 页 · 第 7 题　教学图解",
+     "原题 12 页 · 第 7 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk311 的指定步骤，比对纸书 12 页第 7 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk312/p21/q3",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P21",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 27,
+    "paper": 21,
+    "textSha256": "0bd7def22c966d83fa690393e7f8cbea7d6008ad5ffc91fed8f1a91fd061d8ed",
+    "bookImageSha256": "0845b7166d44ac4b9603a0911ecfa4d94264c27698ca291fd8a24248ea130864",
+    "problem": 3,
+    "terms": [
+     "纽扣电池",
+     "氧化银"
+    ],
+    "shown": [
+     "原题 21 页 · 第 3 题　教学图解",
+     "原题 21 页 · 第 3 题　教学图解",
+     "原题 21 页 · 第 3 题　教学图解",
+     "原题 21 页 · 第 3 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk312 的指定步骤，比对纸书 21 页第 3 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk313/p33/q5",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P33",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 39,
+    "paper": 33,
+    "textSha256": "2e211e068098fdc5840fe0dbf1b9e63cf1a4033aeaae3a9b64c48d7b464b7549",
+    "bookImageSha256": "ee69a2228cb7eb88041f8828714c5500bdb9a47ab5b6d1ddcf544ac4f43865a9",
+    "problem": 5,
+    "terms": [
+     "煤",
+     "电解法",
+     "脱硫"
+    ],
+    "shown": [
+     "原题 33 页 · 第 5 题　教学图解",
+     "原题 33 页 · 第 5 题　教学图解",
+     "原题 33 页 · 第 5 题　教学图解",
+     "原题 33 页 · 第 5 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk313 的指定步骤，比对纸书 33 页第 5 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk314/p40/q3",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P40",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 46,
+    "paper": 40,
+    "textSha256": "fcb24cec54ed115723ab5fa6dfb55e67d72708d5cf8fc6e8bc5ba139a2e2d037",
+    "bookImageSha256": "1b6400161a15e6bbf77d3b3af945327c5f2e66958eabc8ae73f363670c12f5f8",
+    "problem": 3,
+    "terms": [
+     "四块相同的锌片"
+    ],
+    "shown": [
+     "原题 40 页 · 第 3 题　教学图解",
+     "原题 40 页 · 第 3 题　教学图解",
+     "原题 40 页 · 第 3 题　教学图解",
+     "原题 40 页 · 第 3 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk314 的指定步骤，比对纸书 40 页第 3 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk321/p57/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P57",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 63,
+    "paper": 57,
+    "textSha256": "be6aed8a02aa538fa6ebb4094ecd308127559ec179f057d4baf91b4e9f59f4b4",
+    "bookImageSha256": "b3bd6292f505003a34684fa77a673bad9a55711c82ea4b1c723374152b75e8a6",
+    "problem": 4,
+    "terms": [
+     "过氧化氢",
+     "正向自发"
+    ],
+    "shown": [
+     "原题 57 页 · 第 4 题　教学图解",
+     "原题 57 页 · 第 4 题　教学图解",
+     "原题 57 页 · 第 4 题　教学图解",
+     "原题 57 页 · 第 4 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk321 的指定步骤，比对纸书 57 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk322/p69/q2",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P69",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 75,
+    "paper": 69,
+    "textSha256": "31ec9309343ba0fc2fe08ae2dd3f5213f3de6f938173da787e67a80dde3c9f73",
+    "bookImageSha256": "e512848c748da8dae7be8ab736318fb6d54ffe890c443971256dfe319f917550",
+    "problem": 2,
+    "terms": [
+     "CO(g)+3H2(g)",
+     "可逆反应"
+    ],
+    "shown": [
+     "原题 69 页 · 第 2 题　教学图解",
+     "原题 69 页 · 第 2 题　教学图解",
+     "原题 69 页 · 第 2 题　教学图解",
+     "原题 69 页 · 第 2 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk322 的指定步骤，比对纸书 69 页第 2 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk323/p82/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P82",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 88,
+    "paper": 82,
+    "textSha256": "139a962cbc4fe589cb1cc87d7ebe95ed3a3d3c01a82f0bde0a8bab50c7230809",
+    "bookImageSha256": "ec71cf1f11577f6e6497b7fd2be534f5af79a346282b7e38828cb1cb3c2917a3",
+    "problem": 4,
+    "terms": [
+     "过氧化氢溶液",
+     "氢碘酸"
+    ],
+    "shown": [
+     "原题 82 页 · 第 4 题（1）　教学图解",
+     "原题 82 页 · 第 4 题（1）　教学图解",
+     "原题 82 页 · 第 4 题（1）　教学图解",
+     "原题 82 页 · 第 4 题（2）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk323 的指定步骤，比对纸书 82 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk324/p89/q3",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P89",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 95,
+    "paper": 89,
+    "textSha256": "bb48be3f7043618675cfd2645f7681aafd230738500d3f440db6e63e5b787de7",
+    "bookImageSha256": "6d0c275790aa88a6246e4b9c133425c46d0a2a739fa878de03cbcf8a90a1ff55",
+    "problem": 3,
+    "terms": [
+     "硫酸工业制法",
+     "SO2"
+    ],
+    "shown": [
+     "原题 89 页 · 第 3 题　教学图解",
+     "原题 89 页 · 第 3 题　教学图解",
+     "原题 89 页 · 第 3 题　教学图解",
+     "原题 89 页 · 第 3 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk324 的指定步骤，比对纸书 89 页第 3 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk331/p106/q3",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P106",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 112,
+    "paper": 106,
+    "textSha256": "1784dee35cd93040fc8f7622c98c4947ba7585a42723448cc3858cef1a807e97",
+    "bookImageSha256": "18e737ccc6997b5ccc738f906c993a00ac41a09669286477bf9e084b05fdebf9",
+    "problem": 3,
+    "terms": [
+     "NaOH",
+     "CH3COOH"
+    ],
+    "shown": [
+     "原题 106 页 · 第 3 题　教学图解",
+     "原题 106 页 · 第 3 题　教学图解",
+     "原题 106 页 · 第 3 题　教学图解",
+     "原题 106 页 · 第 3 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk331 的指定步骤，比对纸书 106 页第 3 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk332/p118/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P118",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 124,
+    "paper": 118,
+    "textSha256": "d9dc86390b6d2afb165b820c0b0638dace19befb7696214dc7dbd9eeec01414a",
+    "bookImageSha256": "7620e98038acb08ba3ab4ab058b4bd44d867fcedb0ae055f2f38a37ae1910f45",
+    "problem": 4,
+    "terms": [
+     "五种溶液",
+     "pH由大到小"
+    ],
+    "shown": [
+     "原题 118 页 · 第 4 题　教学图解",
+     "原题 118 页 · 第 4 题　教学图解",
+     "原题 118 页 · 第 4 题　教学图解",
+     "原题 118 页 · 第 4 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk332 的指定步骤，比对纸书 118 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk333/p126/q5",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P126",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 132,
+    "paper": 126,
+    "textSha256": "4bbf27c48dcc70b1c60c914c83c9c30ce751ab801cdc8f8f93e1ee9ba72cdc89",
+    "bookImageSha256": "694f6278a5adac2fa8378fb18560b0f170d12bf587090abbe0acc4d9598186b3",
+    "problem": 5,
+    "terms": [
+     "牙釉质",
+     "保护牙齿"
+    ],
+    "shown": [
+     "原题 126 页 · 第 5 题　教学图解",
+     "原题 126 页 · 第 5 题　教学图解",
+     "原题 126 页 · 第 5 题　教学图解",
+     "原题 126 页 · 第 5 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk333 的指定步骤，比对纸书 126 页第 5 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x3-walk334/p139/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B3-P139",
+    "file": "28-Chemistry-03.pdf",
+    "pdf": 145,
+    "paper": 139,
+    "textSha256": "de090ae105e97146dac4f936a1cf27363d64def1ae38f93ee5a6afdaedb9ee5f",
+    "bookImageSha256": "0d94dd13e4f3c7360ddc54105eb7c32316e2ebdac525486166989873c11a515d",
+    "problem": 4,
+    "terms": [
+     "0.86g",
+     "不纯的苛性钠"
+    ],
+    "shown": [
+     "原题 139 页 · 第 4 题　教学图解",
+     "原题 139 页 · 第 4 题　教学图解",
+     "原题 139 页 · 第 4 题　教学图解",
+     "原题 139 页 · 第 4 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x3-walk334 的指定步骤，比对纸书 139 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk411/p9/q2",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P9",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 15,
+    "paper": 9,
+    "textSha256": "ee2fe71c6f6e9a985db809608ed5de8d3598c6ba980521edfeee2219dc1d375a",
+    "bookImageSha256": "a80e00159e6a0a476d156076346e95394848d794867c096db510211bf108858f",
+    "problem": 2,
+    "terms": [
+     "能级符号",
+     "2d"
+    ],
+    "shown": [
+     "原题 9 页 · 第 2 题　教学图解",
+     "原题 9 页 · 第 2 题　教学图解",
+     "原题 9 页 · 第 2 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     4,
+     7
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk411 的指定步骤，比对纸书 9 页第 2 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk411/p10/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P10",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 16,
+    "paper": 10,
+    "textSha256": "4f12e6523ef418c2a0808f12e465e2d2435bdb63845e4468e9cbc8c42373fa1b",
+    "bookImageSha256": "3147d1ac36268332031a17e3095c8f1619ad97980adc177fc2089dc4e8f04ab9",
+    "problem": 4,
+    "terms": [
+     "轨道数为5"
+    ],
+    "shown": [
+     "原题 10 页 · 第 4 题　教学图解",
+     "原题 10 页 · 第 4 题　教学图解",
+     "原题 10 页 · 第 4 题　教学图解"
+    ],
+    "stepNumbers": [
+     2,
+     5,
+     8
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk411 的指定步骤，比对纸书 10 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk411/p10/q5",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P10",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 16,
+    "paper": 10,
+    "textSha256": "4f12e6523ef418c2a0808f12e465e2d2435bdb63845e4468e9cbc8c42373fa1b",
+    "bookImageSha256": "3147d1ac36268332031a17e3095c8f1619ad97980adc177fc2089dc4e8f04ab9",
+    "problem": 5,
+    "terms": [
+     "原子轨道数"
+    ],
+    "shown": [
+     "原题 10 页 · 第 5 题　教学图解",
+     "原题 10 页 · 第 5 题　教学图解",
+     "原题 10 页 · 第 5 题　教学图解"
+    ],
+    "stepNumbers": [
+     3,
+     6,
+     9
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk411 的指定步骤，比对纸书 10 页第 5 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk412/p19/q2",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P19",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 25,
+    "paper": 19,
+    "textSha256": "81c46aa4858a2cb186d01aac5a78118b082f85d8f0a9cf6594fdae2959e1a147",
+    "bookImageSha256": "23e7bf582cde689e4012c71d938deda9c25152d09d11a021aebf9e01c9d9f174",
+    "problem": 2,
+    "terms": [
+     "基态原子",
+     "2p",
+     "3d"
+    ],
+    "shown": [
+     "原题 19 页 · 第 2 题（1）　教学图解",
+     "原题 19 页 · 第 2 题（1）　教学图解",
+     "原题 19 页 · 第 2 题（1）　教学图解",
+     "原题 19 页 · 第 2 题（2）　教学图解",
+     "原题 19 页 · 第 2 题（2）　教学图解",
+     "原题 19 页 · 第 2 题（2）　教学图解",
+     "原题 19 页 · 第 2 题（3）　教学图解",
+     "原题 19 页 · 第 2 题（3）　教学图解",
+     "原题 19 页 · 第 2 题（3）　教学图解",
+     "原题 19 页 · 第 2 题（4）　教学图解",
+     "原题 19 页 · 第 2 题（4）　教学图解",
+     "原题 19 页 · 第 2 题（4）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk412 的指定步骤，比对纸书 19 页第 2 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk421/p46/q1",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P46",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 52,
+    "paper": 46,
+    "textSha256": "aa5a0701e3cf4fd3f86c5a7e98e52b0d9abde9d9a3c005efcd78ceb42994e1f9",
+    "bookImageSha256": "e996cccdeefcafbc723402aabe06530608a0bed8f81032d2d14582dc07ed4acf",
+    "problem": 1,
+    "terms": [
+     "σ键和π键"
+    ],
+    "shown": [
+     "原题 46 页 · 第 1 题　教学图解",
+     "原题 46 页 · 第 1 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk421 的指定步骤，比对纸书 46 页第 1 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk421/p47/q1",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P47",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 53,
+    "paper": 47,
+    "textSha256": "e150d76a779d41688e53d12ca2838099aac598208424b3bd11f9b22f84489843",
+    "bookImageSha256": "464312b53577ee8548407eaecd28404b912a4c7b791b13f5dcfbd8a788b50000",
+    "problem": 1,
+    "terms": [
+     "乙烯分子中含有5个σ键和1个π键"
+    ],
+    "shown": [
+     "原题 47 页 · 第 1 题　教学图解",
+     "原题 47 页 · 第 1 题　教学图解",
+     "原题 47 页 · 第 1 题　教学图解",
+     "原题 47 页 · 第 1 题　教学图解",
+     "原题 47 页 · 第 1 题　教学图解",
+     "原题 47 页 · 第 1 题　教学图解",
+     "原题 47 页 · 第 1 题　教学图解"
+    ],
+    "stepNumbers": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "continuedFrom": 46,
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk421 的指定步骤，比对纸书 47 页第 1 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk422/p59/q2",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P59",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 65,
+    "paper": 59,
+    "textSha256": "1bd536037cb1b7c4ae46579553b2d396ccbb3a62c0d842588387b76a2411690d",
+    "bookImageSha256": "3b60d8343e63f15cc51c21f50bdfcf2e1f86ea47987853236fe0d84f3106ccd1",
+    "problem": 2,
+    "terms": [
+     "NH3是极性分子"
+    ],
+    "shown": [
+     "原题 59 页 · 第 2 题　教学图解",
+     "原题 59 页 · 第 2 题　教学图解",
+     "原题 59 页 · 第 2 题　教学图解",
+     "原题 59 页 · 第 2 题　教学图解",
+     "原题 59 页 · 第 2 题　教学图解",
+     "原题 59 页 · 第 2 题　教学图解",
+     "原题 59 页 · 第 2 题　教学图解",
+     "原题 59 页 · 第 2 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk422 的指定步骤，比对纸书 59 页第 2 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk423/p70/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P70",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 76,
+    "paper": 70,
+    "textSha256": "74afb04d6245671ad5b4684ad1d417489debb470890b17514f73febb443a61ba",
+    "bookImageSha256": "8bb391da6fe5005444413296f7e9153d827214107a821a6d283b3d1bd3fdf127",
+    "problem": 4,
+    "terms": [
+     "Fe2+",
+     "Cu2+",
+     "Zn2+"
+    ],
+    "shown": [
+     "原题 70 页 · 第 4 题　教学图解",
+     "原题 70 页 · 第 4 题　教学图解",
+     "原题 70 页 · 第 4 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk423 的指定步骤，比对纸书 70 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk423/p71/q7",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P71",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 77,
+    "paper": 71,
+    "textSha256": "834ae422ec1723da0354fce0f6035f14eb08ef076015205eaeef3db418fedaf0",
+    "bookImageSha256": "6b34bb35274cff8f3d92b44036abc3ac52c3d546f60d0b1302862937bdd3f967",
+    "problem": 7,
+    "terms": [
+     "配位键",
+     "NH3",
+     "BF3"
+    ],
+    "shown": [
+     "原题 71 页 · 第 7 题（1）　教学图解",
+     "原题 71 页 · 第 7 题（2）　教学图解",
+     "原题 71 页 · 第 7 题　教学图解"
+    ],
+    "stepNumbers": [
+     4,
+     5,
+     6
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk423 的指定步骤，比对纸书 71 页第 7 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk424/p77/q1",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P77",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 83,
+    "paper": 77,
+    "textSha256": "42affb44dd37297b8795b81950ecac5f465b933c685deb7c66d2623ef4468d69",
+    "bookImageSha256": "c51b5b5d33cafc5caccb5dc25bdcef77d580ff3fd4ef4e30f7a0082f97db1bda",
+    "problem": 1,
+    "terms": [
+     "分子间作用力",
+     "范德华力"
+    ],
+    "shown": [
+     "原题 77 页 · 第 1 题（1）　教学图解",
+     "原题 77 页 · 第 1 题（3）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk424 的指定步骤，比对纸书 77 页第 1 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk424/p78/q7",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P78",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 84,
+    "paper": 78,
+    "textSha256": "0fbcb37a57990da4a56157ef2979fca1953355f3a89a39ca21bc2eee18423130",
+    "bookImageSha256": "5082382cd24ed18e2320ff3effc9009afbf175ac3be596b98c1db7b9b8ef012b",
+    "problem": 7,
+    "terms": [
+     "气态氢化物",
+     "沸点变化"
+    ],
+    "shown": [
+     "原题 78 页 · 第 7 题　教学图解"
+    ],
+    "stepNumbers": [
+     3
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk424 的指定步骤，比对纸书 78 页第 7 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk424/p79/q9",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P79",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 85,
+    "paper": 79,
+    "textSha256": "a983016c99d31e8d69e407e97d16ad980f56357747f3ce65b32b06657e79ee92",
+    "bookImageSha256": "4a26d107cabf8556d89172ff22fc54240e8165deac95efc4a83a8201addbd64d",
+    "problem": 9,
+    "terms": [
+     "水分子之间存在氢键",
+     "冰"
+    ],
+    "shown": [
+     "原题 79 页 · 第 9 题（2）　教学图解",
+     "原题 79 页 · 第 9 题　教学图解",
+     "原题 79 页 · 第 9 题（2）　教学图解"
+    ],
+    "stepNumbers": [
+     4,
+     5,
+     6
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk424 的指定步骤，比对纸书 79 页第 9 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk431/p97/q5",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P97",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 103,
+    "paper": 97,
+    "textSha256": "391af8372a7d23d55fb3b49e52a90bb4dc77d5f95d39d7906cf5609bbaa8ee97",
+    "bookImageSha256": "b576c192581fca62a3043f27b0f1d8927530a0f5fd930d7eecef3eb66a41f578",
+    "problem": 5,
+    "terms": [
+     "铜原子",
+     "晶胞"
+    ],
+    "shown": [
+     "原题 97 页 · 第 5 题（1）　教学图解",
+     "原题 97 页 · 第 5 题（1）　教学图解",
+     "原题 97 页 · 第 5 题（2）　教学图解",
+     "原题 97 页 · 第 5 题（2）　教学图解",
+     "原题 97 页 · 第 5 题（2）　教学图解",
+     "原题 97 页 · 第 5 题（2）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk431 的指定步骤，比对纸书 97 页第 5 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk432/p110/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P110",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 116,
+    "paper": 110,
+    "textSha256": "6d1ab0adb0b2d6d853b46a75d78bea14cf8cdd9ec4fbcf44d50e71bfe6573ee0",
+    "bookImageSha256": "612ef0c5dcc1fe474ee6b06fdb53026d4bc79cdb8cec86e6093eb3b2ccae8f32",
+    "problem": 4,
+    "terms": [
+     "碱金属和卤素"
+    ],
+    "shown": [
+     "原题 110 页 · 第 4 题　教学图解",
+     "原题 110 页 · 第 4 题　教学图解",
+     "原题 110 页 · 第 4 题　教学图解",
+     "原题 110 页 · 第 4 题　教学图解",
+     "原题 110 页 · 第 4 题　教学图解",
+     "原题 110 页 · 第 4 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk432 的指定步骤，比对纸书 110 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk432/p71/q6",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P71",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 77,
+    "paper": 71,
+    "textSha256": "834ae422ec1723da0354fce0f6035f14eb08ef076015205eaeef3db418fedaf0",
+    "bookImageSha256": "6b34bb35274cff8f3d92b44036abc3ac52c3d546f60d0b1302862937bdd3f967",
+    "problem": 6,
+    "terms": [
+     "金属导电",
+     "电解质溶液导电"
+    ],
+    "shown": [
+     "原题 71 页 · 第 6 题　教学图解",
+     "原题 71 页 · 第 6 题　教学图解"
+    ],
+    "stepNumbers": [
+     7,
+     8
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk432 的指定步骤，比对纸书 71 页第 6 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-walk433/p120/q3",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B4-P120",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 126,
+    "paper": 120,
+    "textSha256": "e0334e8b631809386b9f2a0456186dd8f8742c58fd5521a42b31c9decdf4ee2a",
+    "bookImageSha256": "24da071c3ebb986a073eb75417093cbbb5694830fe36fbb154ef507a3067d958",
+    "problem": 3,
+    "terms": [
+     "液晶",
+     "纳米材料",
+     "超分子"
+    ],
+    "shown": [
+     "原题 120 页 · 第 3 题　教学图解",
+     "原题 120 页 · 第 3 题　教学图解",
+     "原题 120 页 · 第 3 题　教学图解",
+     "原题 120 页 · 第 3 题　教学图解",
+     "原题 120 页 · 第 3 题　教学图解",
+     "原题 120 页 · 第 3 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x4-walk433 的指定步骤，比对纸书 120 页第 3 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk511/p12/q5",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P12",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 19,
+    "paper": 12,
+    "textSha256": "8f0022902c16945574c9ec541ec0cfaab7d5a76f48bebe5956721a7490538b9a",
+    "bookImageSha256": "4ec2e74ac7e56889c2e0488c75b66404bf4f185264ef4006b38cd31291415290",
+    "problem": 5,
+    "terms": [
+     "阿司匹林",
+     "酒石酸",
+     "五倍子酸"
+    ],
+    "shown": [
+     "原题 12 页 · 第 5 题　教学图解",
+     "原题 12 页 · 第 5 题　教学图解",
+     "原题 12 页 · 第 5 题　教学图解",
+     "原题 12 页 · 第 5 题　教学图解",
+     "原题 12 页 · 第 5 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk511 的指定步骤，比对纸书 12 页第 5 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk512/p23/q3",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P23",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 30,
+    "paper": 23,
+    "textSha256": "2a9c329faf06a779d8a209f0b3bc0f076f53f2bf0770c27f293ba9c681fd3a42",
+    "bookImageSha256": "e304b813ac490acc2f628c2c219a2fc8c13841ced20c33b9fb4cfa34bcfb9e56",
+    "problem": 3,
+    "terms": [
+     "同分异构体"
+    ],
+    "shown": [
+     "原题 23 页 · 第 3 题　教学图解",
+     "原题 23 页 · 第 3 题　教学图解",
+     "原题 23 页 · 第 3 题　教学图解",
+     "原题 23 页 · 第 3 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk512 的指定步骤，比对纸书 23 页第 3 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk513/p38/q8",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P38",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 45,
+    "paper": 38,
+    "textSha256": "151a22a71f23385643283338ae038e9e23d871bd41b7b5755fed02a48d515c1c",
+    "bookImageSha256": "a86be57cc9423d765b1b1e15eb6bbf3199864b4560ecb37d5a5bad07240cbda4",
+    "problem": 8,
+    "terms": [
+     "C11H20",
+     "催化剂"
+    ],
+    "shown": [
+     "原题 38 页 · 第 8 题　教学图解",
+     "原题 38 页 · 第 8 题　教学图解",
+     "原题 38 页 · 第 8 题　教学图解",
+     "原题 38 页 · 第 8 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk513 的指定步骤，比对纸书 38 页第 8 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk521/p57/q2",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P57",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 64,
+    "paper": 57,
+    "textSha256": "af02784c2a318a5470cce3d01a59aa2c0f42b7ac98588bb05abb0c340fe1bd15",
+    "bookImageSha256": "679da43b6e3b499fb5708330d02f40ade4ee9b5e5e456239f27761bf18722d4b",
+    "problem": 2,
+    "terms": [
+     "乙烯",
+     "碳碳双键"
+    ],
+    "shown": [
+     "原题 57 页 · 第 2 题　教学图解",
+     "原题 57 页 · 第 2 题　教学图解",
+     "原题 57 页 · 第 2 题　教学图解",
+     "原题 57 页 · 第 2 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk521 的指定步骤，比对纸书 57 页第 2 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk522/p71/q6",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P71",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 78,
+    "paper": 71,
+    "textSha256": "59f21829576beaef9a0e2103ab12149de6651442a4399811c6c11f486cc0fe69",
+    "bookImageSha256": "e7817e2b199401829aafb780621d081530ce10793cd51fb7b279f32b75ccf6e8",
+    "problem": 6,
+    "terms": [
+     "双酚A",
+     "聚碳酸酯"
+    ],
+    "shown": [
+     "原题 71 页 · 第 6 题　教学图解",
+     "原题 71 页 · 第 6 题　教学图解",
+     "原题 71 页 · 第 6 题　教学图解",
+     "原题 71 页 · 第 6 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk522 的指定步骤，比对纸书 71 页第 6 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk523/p86/q7",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P86",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 93,
+    "paper": 86,
+    "textSha256": "40594118af7b315965d7d159bd598855bb4383b5c3928acdb2c9e3a397525616",
+    "bookImageSha256": "d33d461900d704801b6f4db0127703f04d3e7f1f220a37cfe5ed8bca729030d8",
+    "problem": 7,
+    "terms": [
+     "茉莉醛"
+    ],
+    "shown": [
+     "原题 86 页 · 第 7 题　教学图解",
+     "原题 86 页 · 第 7 题　教学图解",
+     "原题 86 页 · 第 7 题　教学图解",
+     "原题 86 页 · 第 7 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk523 的指定步骤，比对纸书 86 页第 7 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk524/p102/q4",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P102",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 109,
+    "paper": 102,
+    "textSha256": "3b9665b91b9e835324a9f06588c624e1f9c9221c75bc5336f6ea94e8223885cf",
+    "bookImageSha256": "4fb16627ba84e294360c286e4022c2b0456793f0d4112ec22dae741e70b3710e",
+    "problem": 4,
+    "terms": [
+     "五肽",
+     "氨基酸"
+    ],
+    "shown": [
+     "原题 102 页 · 第 4 题　教学图解",
+     "原题 102 页 · 第 4 题　教学图解",
+     "原题 102 页 · 第 4 题　教学图解",
+     "原题 102 页 · 第 4 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk524 的指定步骤，比对纸书 102 页第 4 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk531/p124/q6",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P124",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 131,
+    "paper": 124,
+    "textSha256": "925ed305f28df22cd3783ca8fd812a5abb2b1fc0e207a7c6f7d7f788e46ad7c1",
+    "bookImageSha256": "64bb1ac514b590928aaa113210d10c452dccbcd09e58f238a552d8cb9bd855c9",
+    "problem": 6,
+    "terms": [
+     "环氧乙烷",
+     "氯代乙醇法"
+    ],
+    "shown": [
+     "原题 124 页 · 第 6 题　教学图解",
+     "原题 124 页 · 第 6 题　教学图解",
+     "原题 124 页 · 第 6 题　教学图解",
+     "原题 124 页 · 第 6 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk531 的指定步骤，比对纸书 124 页第 6 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk532/p137/q2",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P137",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 144,
+    "paper": 137,
+    "textSha256": "820dd1d25637cac0d86a405c0304b9f4526015fe2d19a2f93b871744e03401dc",
+    "bookImageSha256": "860f1381e7fa472035af6e51e952d41c0a02e9be585c6f9e45ac8d66c28460b4",
+    "problem": 2,
+    "terms": [
+     "核磁共振氢谱",
+     "三组信号峰"
+    ],
+    "shown": [
+     "原题 137 页 · 第 2 题　教学图解",
+     "原题 137 页 · 第 2 题　教学图解",
+     "原题 137 页 · 第 2 题　教学图解",
+     "原题 137 页 · 第 2 题　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk532 的指定步骤，比对纸书 137 页第 2 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk533/p148/q2",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P148",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 155,
+    "paper": 148,
+    "textSha256": "fc09124bc1fe7d452a4df690ae4b15f49fe2b11df7f2f64d95bbae46df039d22",
+    "bookImageSha256": "b1c2e61b25ca2e5e58f1af6ff7f7d70afae583c331bad4c1ea12aafdab1c2fab",
+    "problem": 2,
+    "terms": [
+     "聚合反应",
+     "缩聚"
+    ],
+    "shown": [
+     "原题 148 页 · 第 2 题（1）　教学图解",
+     "原题 148 页 · 第 2 题（2）　教学图解",
+     "原题 148 页 · 第 2 题（3）　教学图解"
+    ],
+    "stepNumbers": [
+     1,
+     2,
+     3
+    ],
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk533 的指定步骤，比对纸书 148 页第 2 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-walk533/p149/q2",
+   "severity": "P0",
+   "expected": "题号或续题和课程所示原页一致。页图、PDF 页及独立题干关键词均吻合。",
+   "actual": {
+    "source": "B5-P149",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 156,
+    "paper": 149,
+    "textSha256": "d4efae693c82e29b73d96d01964976cb446b9f22b47b02db1fe3a64f3df97f4f",
+    "bookImageSha256": "54fe61de13a6d24131b16754f4de4779a906486e09ce98c9d605050523eb7aab",
+    "problem": 2,
+    "terms": [
+     "（4）",
+     "氯丁橡胶"
+    ],
+    "shown": [
+     "原题 149 页 · 第 2 题（4）　教学图解"
+    ],
+    "stepNumbers": [
+     4
+    ],
+    "continuedFrom": 148,
+    "candidateCount": 1,
+    "anchors": [
+     1
+    ],
+    "missingTerms": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 explore/x5-walk533 的指定步骤，比对纸书 149 页第 2 题。续题从上一页同题号起核。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "printed/exercises",
+   "severity": "P0",
+   "expected": "实测讲评步骤与独立题册逐题相合。",
+   "actual": {
+    "groups": 46,
+    "references": 55,
+    "states": 219,
+    "missing": [],
+    "extra": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "python -B acceptance/printed_pages.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-quantumlabel/source/B4-P4",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B4-P4",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 10,
+    "paper": 4,
+    "textSha256": "a8d2fa5e717266718a19b6b48fedf728c8ed624b8b1898fda1d64d9e09f2820c",
+    "bookImageSha256": "df29a45396944f456561454294c7ece891aa6fb2a840a2cd4008742f248d9b99",
+    "terms": [
+     "量子力学",
+     "钠原子"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 29-Chemistry-04.pdf 第 10 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-quantumlabel/source/B4-P5",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B4-P5",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 11,
+    "paper": 5,
+    "textSha256": "4aadc6dde13ea26b322ba98b7df3670b470a084e166d5f98c953d1fccb040097",
+    "bookImageSha256": "ceb320d68c0671e74a23cbbc9be8e7089c96bc497dadceff5b1af7526ba5ec30",
+    "terms": [
+     "原子轨道",
+     "4个原子轨道"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 29-Chemistry-04.pdf 第 11 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "examples/polarity.html/source/B4-P44",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B4-P44",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 50,
+    "paper": 44,
+    "textSha256": "28cda004d9f9024a4634ef06ca770be21d5f22096b41d3c54840d53ee6dab082",
+    "bookImageSha256": "a78578f1467e9f8c206a12a965442027d9aa1a7b7ab67a1c210e55e47fa029ef",
+    "terms": [
+     "水分子",
+     "104.5°",
+     "107.3°"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 29-Chemistry-04.pdf 第 50 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "examples/polarity.html/source/B4-P49",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B4-P49",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 55,
+    "paper": 49,
+    "textSha256": "ae454fd558cb544f95170b721983b9a5800f3c4f55c56caf23604899d4ac9a4c",
+    "bookImageSha256": "7bb09164e6b1cd69657fd89d90f9b03e60fce8867e38265445573141a01ed82b",
+    "terms": [
+     "甲烷",
+     "正四面体",
+     "109°28′"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 29-Chemistry-04.pdf 第 55 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "examples/polarity.html/source/B4-P51",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B4-P51",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 57,
+    "paper": 51,
+    "textSha256": "9a8a7b4585af24bcbe559656bad99652ad92116f432e283cf0cb62617f5e508b",
+    "bookImageSha256": "176ea703c63495d161fb23f90471ab22c692ca82af4ac6df7e9dd0a869c35257",
+    "terms": [
+     "氨",
+     "三角锥",
+     "孤电子"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 29-Chemistry-04.pdf 第 57 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "examples/polarity.html/source/B4-P52",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B4-P52",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 58,
+    "paper": 52,
+    "textSha256": "335ff8537e04eed1b83006e383e505820cb2d0507c358698107f0ce227bf16fc",
+    "bookImageSha256": "99f271cf603e7c99c845384e2780da265606d6f96fd895d7469badfca2600f7d",
+    "terms": [
+     "甲烷",
+     "孤电子"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 29-Chemistry-04.pdf 第 58 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "examples/polarity.html/source/B4-P53",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B4-P53",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 59,
+    "paper": 53,
+    "textSha256": "b77add8ab39ab2f32233e88c9f132ea33374b8052b121aa32c9ecf22c5c0688e",
+    "bookImageSha256": "faa29ec3cf8d7c6034117a29e828d09d5f503e102507e37e0420150fc379aeb9",
+    "terms": [
+     "四氯化碳",
+     "角形"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 29-Chemistry-04.pdf 第 59 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "examples/polarity.html/source/B4-P54",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B4-P54",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 60,
+    "paper": 54,
+    "textSha256": "604d27fa1ba25582eddd8e319407b11baaf9a08bf013357e3ac95e123e4ed490",
+    "bookImageSha256": "f73532b37b011a225b29bd2592b19e0e62581bf6b87b49bf97a27ba43b60b58e",
+    "terms": [
+     "氨",
+     "三角锥",
+     "104.5°"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 29-Chemistry-04.pdf 第 60 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "examples/polarity.html/source/B4-P57",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B4-P57",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 63,
+    "paper": 57,
+    "textSha256": "8644622bf779781949cf8359395e881a934e366d157eb8d53917be033ec3cb77",
+    "bookImageSha256": "4a2a6c287191c3d856c6e95bfe1ef3112b70e7897cd46a17dfcb3c43f9b90da9",
+    "terms": [
+     "水分子",
+     "四氯化碳"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 29-Chemistry-04.pdf 第 63 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "examples/polarity.html/source/B4-P58",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B4-P58",
+    "file": "29-Chemistry-04.pdf",
+    "pdf": 64,
+    "paper": 58,
+    "textSha256": "4a6e427aaf58bbd5db2653d9adcb70e9a5fefba48632eef78c38bb6202a3c7ab",
+    "bookImageSha256": "dd78afb1aba756b3db9cfac95304ad558e76953e29d2d25c1ce270aab702fa6b",
+    "terms": [
+     "重心",
+     "极性"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 29-Chemistry-04.pdf 第 64 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-numbering/source/B5-P28",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B5-P28",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 35,
+    "paper": 28,
+    "textSha256": "1f27d13c1d3328a65e68d5a953560eca0015e9061bd6dd9434ded6ed28dd573d",
+    "bookImageSha256": "c86b2a6d23da1960719107f76dab604cc6a0315d70012656dcbaf8bbc2053d7d",
+    "terms": [
+     "烯烃",
+     "编号"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 30-Chemistry-05.pdf 第 35 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-makepropyl/source/B5-P53",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B5-P53",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 60,
+    "paper": 53,
+    "textSha256": "c09db86448eaa1c34b64472920bb867acb2b5a83536ac318b0004a77734066fe",
+    "bookImageSha256": "001dbada7eda0b12d54ef07a6914270baa7afbeaad81fe7e49d6366363a1749c",
+    "terms": [
+     "预测反应类型",
+     "分析结构"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 30-Chemistry-05.pdf 第 60 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-makepropyl/source/B5-P54",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B5-P54",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 61,
+    "paper": 54,
+    "textSha256": "5d8aef9d59e3e4a183589f37650404581d0d484c7888165ff63ed147375aa507",
+    "bookImageSha256": "36dea2cc4649c5863babbe842f5eca69ae80d81b68ab148853676f2345d49f84",
+    "terms": [
+     "1-溴丙烷",
+     "71℃"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 30-Chemistry-05.pdf 第 61 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-makepropyl/source/B5-P56",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B5-P56",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 63,
+    "paper": 56,
+    "textSha256": "54c0766c7ed724c4b70d17c1a079defb508e0a99ac51101c3744924d16f79b41",
+    "bookImageSha256": "8e7a45bb81c6b88973712326b8c1f089225ecf33887b584f45d30b32b4109477",
+    "terms": [
+     "1-溴丙烷",
+     "卤代烃"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 30-Chemistry-05.pdf 第 63 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-makepropyl/source/B5-P57",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B5-P57",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 64,
+    "paper": 57,
+    "textSha256": "af02784c2a318a5470cce3d01a59aa2c0f42b7ac98588bb05abb0c340fe1bd15",
+    "bookImageSha256": "679da43b6e3b499fb5708330d02f40ade4ee9b5e5e456239f27761bf18722d4b",
+    "terms": [
+     "1-溴丙烷",
+     "氢溴酸"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 30-Chemistry-05.pdf 第 64 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-numbering/source/B5-P60",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B5-P60",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 67,
+    "paper": 60,
+    "textSha256": "eee039bbfc3c63541532ec3430f60e8595a9a45728fd9a1b5a0b3f15b8956f59",
+    "bookImageSha256": "c144534c3dcd309c9798c4255e02220993823c0a8d49d6c77cd188913a4ad1ce",
+    "terms": [
+     "编号",
+     "醇"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 30-Chemistry-05.pdf 第 67 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-mass/source/B5-P134",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B5-P134",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 141,
+    "paper": 134,
+    "textSha256": "59430e5a53dc5beb3e0917fde4af700e3ca3a32471521b7b93fbbfc66b5abae6",
+    "bookImageSha256": "1838f53f27b019d6109b4a7f298352ee8696cee2407cf29e58ebb2b43059b9af",
+    "terms": [
+     "戊烷",
+     "质谱图"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 30-Chemistry-05.pdf 第 141 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-mass/source/B5-P158",
+   "severity": "P0",
+   "expected": "易混页及专题背景的教材内容和实际页码吻合。",
+   "actual": {
+    "source": "B5-P158",
+    "file": "30-Chemistry-05.pdf",
+    "pdf": 165,
+    "paper": 158,
+    "textSha256": "cdfd8df238854909833cf977f57f4a10167eb9f5ad2a3baba4a053edc59812b4",
+    "bookImageSha256": "2ace74d442908dc9feb965f6e843cfe9bbf1ca9f9a641f63a82011608060247b",
+    "terms": [
+     "丙烯酸酯",
+     "质谱图"
+    ],
+    "unmatched": []
+   },
+   "evidence": "printed-pages.json",
+   "steps": "打开 30-Chemistry-05.pdf 第 165 页，查阅表列要点与关键词。",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "printed_pages.py": "12abd67ad18d6f6c5aaad95a0b51cee84be14c9fd420c1bffcbe5abe69fc8b7b",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "对照原题题号、纸书页与 PDF 正文字词，续题另核相邻前页。检查 46 组讲评和易混页。仅验证锚点、语境及实测页面引用，不据此推断整篇推演。",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 74
+ },
+ "finished": "2026-12-27T12:15:32.184185+00:00"
+}

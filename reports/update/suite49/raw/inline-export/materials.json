@@ -1,0 +1,785 @@
+{
+  "selection": {
+    "title": "精简三维独立复核",
+    "visuals": [
+      "lab/mol/H2O",
+      "lab/mol/CH4",
+      "lab/mol/C6H6",
+      "lab/mol/H2O/NH3",
+      "lab/solid/graphite",
+      "lab/solid/ice-Ih",
+      "lab/cloud/2p_z",
+      "demos/organic/56",
+      "lab/solid/quartz",
+      "lab/solid/SO3-ion",
+      "lab/mol/hexene3Z/hexene3E",
+      "lab/mol/artemether"
+    ],
+    "resolution": 2000,
+    "visualFormats": [
+      "html"
+    ]
+  },
+  "materials": [
+    {
+      "id": "lab/mol/H2O",
+      "type": "分子",
+      "name": "水 · H2O",
+      "source": "B4-P57",
+      "location": "选择性必修 2 · 纸书 57 页 · PDF 63 页",
+      "lesson": "422",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 57 页",
+      "related": [
+        "B4-P44",
+        "B4-P53",
+        "B4-P54"
+      ],
+      "origin": "NIST CCCBDB",
+      "files": {
+        "html": "V01.html"
+      }
+    },
+    {
+      "id": "lab/mol/CH4",
+      "type": "分子",
+      "name": "甲烷 · CH4",
+      "source": "B4-P49",
+      "location": "选择性必修 2 · 纸书 49 页 · PDF 55 页",
+      "lesson": "422",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 49 页",
+      "origin": "NIST CCCBDB",
+      "files": {
+        "html": "V02.html"
+      }
+    },
+    {
+      "id": "lab/mol/C6H6",
+      "type": "分子",
+      "name": "苯 · C6H6",
+      "source": "B4-P51",
+      "location": "选择性必修 2 · 纸书 51 页 · PDF 57 页",
+      "lesson": "422",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 51 页",
+      "origin": "NIST CCCBDB",
+      "files": {
+        "html": "V03.html"
+      }
+    },
+    {
+      "id": "lab/mol/H2O/NH3",
+      "type": "对照",
+      "name": "水和氨",
+      "source": "B4-P44",
+      "location": "选择性必修 2 · 纸书 44 页 · PDF 50 页",
+      "lesson": "421",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 44 页",
+      "related": [
+        "B4-P57",
+        "B4-P51",
+        "B4-P53",
+        "B4-P54"
+      ],
+      "origin": "NIST CCCBDB",
+      "files": {
+        "html": "V04.html"
+      }
+    },
+    {
+      "id": "lab/solid/graphite",
+      "type": "晶体",
+      "name": "石墨",
+      "source": "B4-P108",
+      "location": "选择性必修 2 · 纸书 108 页 · PDF 114 页",
+      "lesson": "432",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 108 页",
+      "origin": "COD 9011577 · 天然六方石墨，中子衍射，COD 条目未列温压",
+      "files": {
+        "html": "V05.html"
+      }
+    },
+    {
+      "id": "lab/solid/ice-Ih",
+      "type": "晶体",
+      "name": "六方冰 Ih",
+      "source": "B4-P77",
+      "location": "选择性必修 2 · 纸书 77 页 · PDF 83 页",
+      "lesson": "424",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 77 页",
+      "related": [
+        "B4-P76",
+        "B4-P79"
+      ],
+      "origin": "COD 9015208 · 100 K · 氢位示例",
+      "files": {
+        "html": "V06.html"
+      }
+    },
+    {
+      "id": "lab/cloud/2p_z",
+      "type": "轨道",
+      "name": "2pz 原子轨道",
+      "source": "B4-P7",
+      "location": "选择性必修 2 · 纸书 7 页 · PDF 13 页",
+      "lesson": "411",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 7 页",
+      "origin": "氢原子波函数概率采样",
+      "files": {
+        "html": "V07.html"
+      }
+    },
+    {
+      "id": "demos/organic/56",
+      "type": "动态演示",
+      "name": "溴乙烷的消去",
+      "source": "B5-P117",
+      "location": "选择性必修 3 · 纸书 117 页 · PDF 124 页",
+      "lesson": "531",
+      "citation": "山东科学技术出版社《化学选择性必修3有机化学基础》第 117 页",
+      "related": [
+        "B5-P52",
+        "B5-P56",
+        "B5-P54",
+        "B4-P50",
+        "B4-P57"
+      ],
+      "origin": "微观示意 · 分步表征，不代表实际机理或时间尺度。",
+      "files": {
+        "html": "V08.html"
+      }
+    },
+    {
+      "id": "lab/solid/quartz",
+      "type": "晶体",
+      "name": "α-石英",
+      "source": "B4-P104",
+      "location": "选择性必修 2 · 纸书 104 页 · PDF 110 页",
+      "lesson": "432",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 104 页",
+      "origin": "COD 9011493 · SiO₂ · 环境条件，COD 记室压，未列具体温度",
+      "files": {
+        "html": "V09.html"
+      }
+    },
+    {
+      "id": "lab/solid/SO3-ion",
+      "type": "晶体",
+      "name": "亚硫酸根",
+      "source": "B4-P54",
+      "location": "选择性必修 2 · 纸书 54 页 · PDF 60 页",
+      "lesson": "422",
+      "citation": "山东科学技术出版社《化学选择性必修2物质结构与性质》第 54 页",
+      "origin": "COD 2022090 · Na₂SO₃·7H₂O · 100(2) K",
+      "files": {
+        "html": "V10.html"
+      }
+    },
+    {
+      "id": "lab/mol/hexene3Z/hexene3E",
+      "type": "对照",
+      "name": "3-己烯的顺反异构",
+      "source": "B5-P138",
+      "location": "选择性必修 3 · 纸书 138 页 · PDF 145 页",
+      "lesson": "532",
+      "citation": "山东科学技术出版社《化学选择性必修3有机化学基础》第 138 页",
+      "origin": "PubChem 3D · CID 643783 / PubChem 3D · CID 638066",
+      "files": {
+        "html": "V11.html"
+      }
+    },
+    {
+      "id": "lab/mol/artemether",
+      "type": "分子",
+      "name": "蒿甲醚 · C16H26O5",
+      "source": "B5-P114",
+      "location": "选择性必修 3 · 纸书 114 页 · PDF 121 页",
+      "lesson": "531",
+      "citation": "山东科学技术出版社《化学选择性必修3有机化学基础》第 114 页",
+      "origin": "PubChem 3D · CID 68911",
+      "files": {
+        "html": "V12.html"
+      }
+    }
+  ],
+  "bibliography": [
+    {
+      "asset": "26-Chemistry-01.pdf",
+      "sha256": "07f4311dcf6b2821e7d554f89a3706a76098a37cccc249bd458bcc86d57cfbe2",
+      "page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document\u0026contentId=88874a47-cd9b-4dbc-bd48-bb2ea5d63115\u0026catalogType=tchMaterial\u0026subCatalog=tchMaterial",
+      "periodic": 149,
+      "title": "化学必修第一册",
+      "short": "必修一",
+      "pages": 152,
+      "offset": 6,
+      "last": 142
+    },
+    {
+      "asset": "27-Chemistry-02.pdf",
+      "sha256": "9197cb89b46503836798a2e736664a9e922cadea45966af7b79cc4c6d494017b",
+      "page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document\u0026contentId=9c979989-5bdc-43ef-87f9-3b0007924996\u0026catalogType=tchMaterial\u0026subCatalog=tchMaterial",
+      "periodic": 143,
+      "title": "化学必修第二册",
+      "short": "必修二",
+      "pages": 146,
+      "offset": 7,
+      "last": 135
+    },
+    {
+      "asset": "28-Chemistry-03.pdf",
+      "sha256": "0516457e686065f0e36d9493ce60101155b81826d07aa9fa6b9109f5cb522020",
+      "page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document\u0026contentId=97ac34e8-e154-44b3-9188-301d40a70501\u0026catalogType=tchMaterial\u0026subCatalog=tchMaterial",
+      "periodic": 159,
+      "title": "化学选择性必修1化学反应原理",
+      "short": "选择性必修 1",
+      "pages": 161,
+      "offset": 6,
+      "last": 153
+    },
+    {
+      "asset": "29-Chemistry-04.pdf",
+      "sha256": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5",
+      "page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document\u0026contentId=ec8efb84-29a5-441c-bcd6-8603c7bfe004\u0026catalogType=tchMaterial\u0026subCatalog=tchMaterial",
+      "periodic": 141,
+      "title": "化学选择性必修2物质结构与性质",
+      "short": "选择性必修 2",
+      "pages": 145,
+      "offset": 6,
+      "last": 135
+    },
+    {
+      "asset": "30-Chemistry-05.pdf",
+      "sha256": "ee437af18796525aacc98ebb261d02eaa90370236cda26cb120be4d515e64cf1",
+      "page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document\u0026contentId=6049934b-48f5-480c-909e-4f7b36eb3436\u0026catalogType=tchMaterial\u0026subCatalog=tchMaterial",
+      "periodic": 171,
+      "title": "化学选择性必修3有机化学基础",
+      "short": "选择性必修 3",
+      "pages": 174,
+      "offset": 7,
+      "last": 164
+    }
+  ],
+  "context": {
+    "demos/organic/56": {
+      "reaction": {
+        "group": "卤代烃",
+        "type": "消去",
+        "conditions": "氢氧化钾的乙醇溶液，加热",
+        "equation": "CH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O",
+        "reactants": [
+          {
+            "name": "溴乙烷",
+            "label": "CH₃CH₂Br",
+            "coefficient": "1",
+            "formula": "C2H5Br",
+            "model": "lab/mol/C2H5Br"
+          },
+          {
+            "name": "氢氧化钾",
+            "label": "KOH",
+            "coefficient": "1",
+            "formula": "KOH"
+          }
+        ],
+        "products": [
+          {
+            "symbol": "↑",
+            "name": "乙烯",
+            "label": "CH₂=CH₂",
+            "coefficient": "1",
+            "formula": "C2H4",
+            "model": "lab/mol/C2H4"
+          },
+          {
+            "name": "溴化钾",
+            "label": "KBr",
+            "coefficient": "1",
+            "formula": "KBr"
+          },
+          {
+            "name": "水",
+            "label": "H₂O",
+            "coefficient": "1",
+            "formula": "H2O",
+            "model": "lab/mol/H2O"
+          }
+        ],
+        "sources": [
+          "B5-P117",
+          "B5-P52",
+          "B5-P56"
+        ]
+      },
+      "key": "48a8299f9b2cb5cec1",
+      "stepCount": 3,
+      "kind": "demo",
+      "question": "能否从溴乙烷重新得到乙烯？",
+      "guide": "形式上相当于脱去 HBr。总式还要写出强碱与这部分氢和溴形成的水、溴化钾。",
+      "formats": [
+        "html",
+        "png",
+        "steps"
+      ],
+      "additional": [
+        "B5-P52",
+        "B5-P56",
+        "B5-P54",
+        "B4-P50",
+        "B4-P57"
+      ],
+      "id": "demos/organic/56",
+      "name": "溴乙烷的消去",
+      "category": "动态演示",
+      "source": "B5-P117",
+      "keywords": [
+        "溴乙烷的消去",
+        "消去",
+        "有机转化",
+        "卤代烃",
+        "溴乙烷制乙烯",
+        "卤代烃消去",
+        "溴乙烷",
+        "C2H5Br",
+        "CH₃CH₂Br",
+        "碳卤键",
+        "氢氧化钾",
+        "KOH",
+        "乙烯",
+        "C2H4",
+        "CH₂=CH₂",
+        "碳碳双键",
+        "溴化钾",
+        "KBr",
+        "水",
+        "H2O",
+        "H₂O"
+      ],
+      "tip": "CH₃CH₂Br + KOH → CH₂=CH₂↑ + KBr + H₂O　氢氧化钾的乙醇溶液，加热。取图 3-1-4 中的 X 为 Br。溴和相邻碳上的氢被消去，形成乙烯的双键。",
+      "lessons": [
+        "531",
+        "521"
+      ],
+      "origin": "微观示意 · 分步表征，不代表实际机理或时间尺度。"
+    },
+    "lab/cloud/2p_z": {
+      "key": "6f7b8f382d4c8595ae",
+      "kind": "cloud",
+      "formats": [
+        "html",
+        "png",
+        "json",
+        "mp4"
+      ],
+      "id": "lab/cloud/2p_z",
+      "name": "2pz 原子轨道",
+      "category": "轨道",
+      "source": "B4-P7",
+      "keywords": [
+        "2pz",
+        "2p_z",
+        "H",
+        "哑铃形",
+        "电子云",
+        "原子轨道",
+        "形状",
+        "概率密度",
+        "核外电子",
+        "空间取向"
+      ],
+      "tip": "沿 z 轴分布，xy 平面是节点。颜色表示波函数的正负号。",
+      "lessons": [
+        "411",
+        "211"
+      ],
+      "origin": "氢原子波函数概率采样"
+    },
+    "lab/mol/C6H6": {
+      "key": "bc0558825d3f9f2c31",
+      "kind": "mol",
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "id": "lab/mol/C6H6",
+      "name": "苯 · C6H6",
+      "category": "分子",
+      "source": "B4-P51",
+      "keywords": [
+        "苯",
+        "C6H6",
+        "平面六元环",
+        "非极性",
+        "苯环",
+        "空间结构",
+        "分子模型"
+      ],
+      "tip": "六个碳和六个氢共面。环内圆表示离域π体系，六条碳碳键等长。两种凯库勒式只是表示方法，单双键不会实际轮番切换。",
+      "lessons": [
+        "422",
+        "232",
+        "511",
+        "512",
+        "513",
+        "522",
+        "532",
+        "51P"
+      ],
+      "origin": "NIST CCCBDB"
+    },
+    "lab/mol/CH4": {
+      "key": "52bfd5074e79df033c",
+      "kind": "mol",
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "id": "lab/mol/CH4",
+      "name": "甲烷 · CH4",
+      "category": "分子",
+      "source": "B4-P49",
+      "keywords": [
+        "甲烷",
+        "CH4",
+        "正四面体形",
+        "非极性",
+        "碳原子",
+        "空间结构",
+        "分子模型",
+        "sp³",
+        "sp3杂化",
+        "正四面体",
+        "甲烷分子"
+      ],
+      "tip": "四个氢位于正四面体的顶点，碳位于中心。比较任意两个碳氢键之间的夹角。",
+      "lessons": [
+        "422",
+        "231",
+        "221",
+        "232",
+        "421",
+        "432",
+        "511",
+        "512",
+        "513",
+        "51P"
+      ],
+      "origin": "NIST CCCBDB"
+    },
+    "lab/mol/H2O": {
+      "key": "8b29e13e4e0de2a503",
+      "kind": "mol",
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "additional": [
+        "B4-P44",
+        "B4-P53",
+        "B4-P54"
+      ],
+      "id": "lab/mol/H2O",
+      "name": "水 · H2O",
+      "category": "分子",
+      "source": "B4-P57",
+      "keywords": [
+        "水",
+        "H2O",
+        "V形",
+        "极性",
+        "空间结构",
+        "分子模型",
+        "水分子",
+        "孤电子对",
+        "键角",
+        "角形"
+      ],
+      "tip": "氧有两对孤电子对。两条 O—H 键的极性作用不能相互抵消。键角约 104.5°，见教材第 44 页图 2-1-10。",
+      "lessons": [
+        "422",
+        "113",
+        "221",
+        "424",
+        "432"
+      ],
+      "origin": "NIST CCCBDB"
+    },
+    "lab/mol/H2O/NH3": {
+      "key": "26e7d903c3e6ce1bca",
+      "kind": "compare",
+      "parts": [
+        "lab/mol/H2O",
+        "lab/mol/NH3"
+      ],
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "additional": [
+        "B4-P57",
+        "B4-P51",
+        "B4-P53",
+        "B4-P54"
+      ],
+      "id": "lab/mol/H2O/NH3",
+      "name": "水和氨",
+      "category": "对照",
+      "source": "B4-P44",
+      "keywords": [
+        "H2O",
+        "NH3",
+        "孤电子对",
+        "键角",
+        "VSEPR",
+        "价层电子对互斥理论",
+        "水",
+        "氨",
+        "氨分子",
+        "水分子",
+        "价电子对互斥理论",
+        "氨的键角",
+        "水的键角"
+      ],
+      "tip": "绕轴旋转模型，比较中心原子周围的成键方向、键角以及孤电子对数。",
+      "lessons": [
+        "421",
+        "422",
+        "221"
+      ],
+      "origin": "NIST CCCBDB"
+    },
+    "lab/mol/artemether": {
+      "key": "795c7a31d2db3408c1",
+      "kind": "mol",
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "id": "lab/mol/artemether",
+      "name": "蒿甲醚 · C16H26O5",
+      "category": "分子",
+      "source": "B5-P114",
+      "keywords": [
+        "蒿甲醚",
+        "artemether",
+        "C16H26O5",
+        "有机过氧化物",
+        "醚",
+        "青蒿素",
+        "结构修饰",
+        "图3-1-1",
+        "醚键",
+        "过氧桥",
+        "手性碳",
+        "过氧键",
+        "碳原子",
+        "氧原子",
+        "空间结构",
+        "分子模型"
+      ],
+      "tip": "图3-1-1所示构型。与青蒿素比较，过氧桥仍在，可在原内酯羰基碳处找到连有甲氧基的饱和碳。三维模型用于辨认结构。",
+      "lessons": [
+        "531"
+      ],
+      "origin": "PubChem 3D · CID 68911"
+    },
+    "lab/mol/hexene3Z/hexene3E": {
+      "key": "9858c2e3b849a36d36",
+      "kind": "compare",
+      "parts": [
+        "lab/mol/hexene3Z",
+        "lab/mol/hexene3E"
+      ],
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "id": "lab/mol/hexene3Z/hexene3E",
+      "name": "3-己烯的顺反异构",
+      "category": "对照",
+      "source": "B5-P138",
+      "keywords": [
+        "hexene3Z",
+        "hexene3E",
+        "丙酸",
+        "己烯",
+        "氧化断裂",
+        "顺-3-己烯",
+        "反-3-己烯",
+        "双键位置",
+        "立体异构",
+        "3-己烯的顺反异构",
+        "C6H12"
+      ],
+      "tip": "辨认双键两侧的乙基。两者按题意氧化断裂后都只得到丙酸，断裂产物不能确定顺反构型。",
+      "lessons": [
+        "532"
+      ],
+      "origin": "PubChem 3D · CID 643783 / PubChem 3D · CID 638066"
+    },
+    "lab/solid/SO3-ion": {
+      "key": "495fea34327c56fc49",
+      "kind": "solid",
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "id": "lab/solid/SO3-ion",
+      "name": "亚硫酸根",
+      "category": "晶体",
+      "source": "B4-P54",
+      "keywords": [
+        "亚硫酸根",
+        "SO3-ion",
+        "SO3²⁻",
+        "三角锥形",
+        "亚硫酸根离子",
+        "SO3^2-",
+        "SO32-",
+        "多原子离子",
+        "含氧酸根",
+        "等电子原理",
+        "价电子总数",
+        "价电子对互斥",
+        "AX3",
+        "晶体局部",
+        "Na₂SO₃·7H₂O",
+        "晶胞"
+      ],
+      "tip": "示出 Na₂SO₃·7H₂O 晶体中的一个亚硫酸根离子。中心原子偏离三个氧所在的平面。连杆只示连接关系，不标键级。",
+      "lessons": [
+        "422"
+      ],
+      "origin": "COD 2022090 · Na₂SO₃·7H₂O · 100(2) K"
+    },
+    "lab/solid/graphite": {
+      "key": "96acc48c8d10f31ed3",
+      "kind": "solid",
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "id": "lab/solid/graphite",
+      "name": "石墨",
+      "category": "晶体",
+      "source": "B4-P108",
+      "keywords": [
+        "石墨",
+        "graphite",
+        "C",
+        "层状结构",
+        "晶胞"
+      ],
+      "tip": "这是 AB 堆叠的局部片段。教材给出层内 C—C 间距 142 pm，层间距 335 pm。界面显示层内连接，未画出离域电子。",
+      "lessons": [
+        "432",
+        "433"
+      ],
+      "origin": "COD 9011577 · 天然六方石墨，中子衍射，COD 条目未列温压"
+    },
+    "lab/solid/ice-Ih": {
+      "key": "3db9c50160c91039d0",
+      "kind": "solid",
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "additional": [
+        "B4-P76",
+        "B4-P79"
+      ],
+      "id": "lab/solid/ice-Ih",
+      "name": "六方冰 Ih",
+      "category": "晶体",
+      "source": "B4-P77",
+      "keywords": [
+        "六方冰 Ih",
+        "ice-Ih",
+        "H2O",
+        "分子晶体 · 局部",
+        "冰",
+        "普通冰",
+        "水分子",
+        "氢键",
+        "冰晶体",
+        "六元环",
+        "孔穴",
+        "密度",
+        "分子晶体",
+        "晶胞"
+      ],
+      "tip": "沿孔穴看六元环，侧转观察起伏。实线是 O—H 共价键，青色虚线是氢键。加近邻后，环中每个分子参与 4 条氢键。这里只画局部，边缘连接未画全。",
+      "lessons": [
+        "424",
+        "432"
+      ],
+      "origin": "COD 9015208 · 100 K · 氢位示例"
+    },
+    "lab/solid/quartz": {
+      "key": "dad4c23255ecdccbb3",
+      "kind": "solid",
+      "formats": [
+        "html",
+        "png",
+        "glb",
+        "json",
+        "mp4"
+      ],
+      "id": "lab/solid/quartz",
+      "name": "α-石英",
+      "category": "晶体",
+      "source": "B4-P104",
+      "keywords": [
+        "α-石英",
+        "quartz",
+        "SiO2",
+        "共价晶体局部",
+        "石英",
+        "石英晶体",
+        "二氧化硅",
+        "硅氧四面体",
+        "共顶角",
+        "共价晶体",
+        "SiO₂",
+        "晶胞"
+      ],
+      "tip": "从一个硅氧四面体出发，沿桥氧找到相邻的硅原子。四面体共用顶角，向空间延伸。晶体的组成比须在完整网络中计算。",
+      "lessons": [
+        "432"
+      ],
+      "origin": "COD 9011493 · SiO₂ · 环境条件，COD 记室压，未列具体温度"
+    }
+  },
+  "warnings": [
+    "B4-P57　四氯化碳有毒，只看教材图。水有永久偶极，但液流偏转不能只用分子取向解释。控制电场和屏蔽条件的实验显示，液滴感应带电也会引起偏转。有关解释见后续对照研究。判断分子极性需结合空间结构。",
+    "B4-P53　坐标测出的键角随数据来源和条件而异。教材氨的键角取 107.3°，模型测量请标注为该组坐标的计算结果。",
+    "B4-P77　原页用 5.0 kJ/mol 与 18.8 kJ/mol 作简化估算，得到约 13%。按 IAPWS 冰和水状态方程，0.101325 MPa、0 ℃ 附近的摩尔熔化焓约 6.01 kJ/mol。不要把书中 5.0 当作标准物性值，也不能用熔化焓直接测得断裂氢键的比例。",
+    "B4-P76　图 2-4-8 比较两种羟基苯甲醛的结构及其熔点、沸点。第 87 页有硝基苯酚的自评题，引用时请看清取代基。",
+    "B5-P117　图中 X 为卤素原子。取 X 为 Br 是把通式具体化。另见第 55、56 页以 1-溴丙烷为例的对比，不要把乙醇溶剂误作反应产物。"
+  ],
+  "notes": "教材来源与模型来源分开列示。文本层可能漏字或损失角标，请按图核实。crop 为原始 PDF 的千分比 [左,上,宽,高]。"
+}

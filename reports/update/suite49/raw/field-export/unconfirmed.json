@@ -1,0 +1,162 @@
+{
+  "format": "chemistry-vision.rehearsal/v1",
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f",
+  "started": "2026-12-27T12:14:46.583Z",
+  "exported": "2026-12-27T12:14:47.388Z",
+  "hardwareConfirmed": false,
+  "model": "",
+  "os": "",
+  "browser": "",
+  "resolution": "",
+  "osScale": "",
+  "offlineColdStartMs": null,
+  "screenResponseMs": null,
+  "memoryBefore": null,
+  "memoryAfter": null,
+  "viewport": "1366×768",
+  "dpr": 1,
+  "screenCss": "1366×768",
+  "touchPoints": 5,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+  "onlineHint": false,
+  "fullscreen": false,
+  "frameP95Ms": null,
+  "touchToFrameMs": 31.4,
+  "switchCount": 0,
+  "sampleCount": 0,
+  "touchCount": 1,
+  "profileAtStart": {
+    "viewport": "1366×768",
+    "dpr": 1,
+    "screenCss": "1366×768",
+    "touchPoints": 5,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "onlineHint": false,
+    "fullscreen": false
+  },
+  "counts": {
+    "pointerdown": 1,
+    "pointerup": 1,
+    "lostpointercapture": 1
+  },
+  "observedScenes": [
+    {
+      "id": "lab/mol/H2O",
+      "ms": 154,
+      "engine": "Canvas",
+      "viewport": "1366×768",
+      "dpr": 1
+    }
+  ],
+  "environmentChanges": [],
+  "renderWarnings": [],
+  "browserMemorySamples": [
+    {
+      "ms": 1,
+      "jsHeapMiB": 25.6
+    }
+  ],
+  "firstLabVisibleMs": 154,
+  "notes": "仅教师主动开启后在本地采样。firstLabVisibleMs 从进入演练至首次出现三维画布。frameP95Ms 为活动期间浏览器 rAF 时间间隔。touchToFrameMs 为触摸事件到下次 rAF 回调的等待。二者均不等于屏幕实测延迟。JS 堆为浏览器估值，与进程内存不同。实拍延迟、冷启动、型号、系统与现场证据由教师填写。",
+  "cases": [
+    {
+      "id": "OFFLINE",
+      "severity": "P0",
+      "title": "断网启动",
+      "minute": "0–2 分钟",
+      "steps": "断网，彻底退出程序和浏览器。开始计时，打开化学视界，进入水分子。拖动成功时停止计时。进入分子碰撞页，播放、暂停、返回。",
+      "expected": "字体、脚本、模型和画面完整。全程无白屏，不用登录或调用模型服务。",
+      "resource": "lab/mol/H2O → demos/motion",
+      "actual": "",
+      "evidence": "",
+      "conclusion": "待实机验证"
+    },
+    {
+      "id": "TOUCH",
+      "severity": "P1",
+      "title": "手指操作",
+      "minute": "2–4 分钟",
+      "steps": "单指拖旋，双指缩放，抬起一指继续拖动。手指滑出画布，触发系统取消后重新触屏。再在画布外滚动资料栏。",
+      "expected": "姿态无突跳，松手即止。可再次缩放和拖动，画布外可正常操作。",
+      "resource": "lab/mol/H2O",
+      "actual": "仅桌面模拟，未在希沃真机操作",
+      "evidence": "",
+      "conclusion": "待实机验证"
+    },
+    {
+      "id": "BUTTONS",
+      "severity": "P1",
+      "title": "只用按钮",
+      "minute": "4–5 分钟",
+      "steps": "打开水与氨对比。只用「微调」的箭头旋转，按加、减号缩放，再按「复位」。",
+      "expected": "无需键盘、鼠标或双指即可完成。两处分子和两组控件都清晰可见。",
+      "resource": "lab/mol/H2O/NH3",
+      "actual": "",
+      "evidence": "",
+      "conclusion": "待实机验证"
+    },
+    {
+      "id": "FULLSCREEN",
+      "severity": "P1",
+      "title": "全屏与缩放",
+      "minute": "5–6 分钟",
+      "steps": "全屏、退出、再次全屏。改变系统缩放和分辨率，做完恢复原设置。查看苯环和反应页。",
+      "expected": "文字与模型互不遮挡，控制按钮无裁切。触控目标建议不小于 44 CSS 像素。",
+      "resource": "lab/mol/C6H6 → demos/ions",
+      "actual": "",
+      "evidence": "",
+      "conclusion": "待实机验证"
+    },
+    {
+      "id": "LASTROW",
+      "severity": "P1",
+      "title": "最后一排可读性",
+      "minute": "6–7 分钟",
+      "steps": "走到教室最后一排，读出 H₂O、NH₃、Ag⁺、Cl⁻ 和播放、暂停、复位等标签。写下读到的内容。",
+      "expected": "可分辨数字下标、电荷上标、正负号及操作标签。",
+      "resource": "lab/mol/H2O/NH3 → demos/ions",
+      "actual": "",
+      "evidence": "",
+      "conclusion": "待实机验证"
+    },
+    {
+      "id": "STABILITY",
+      "severity": "P0",
+      "title": "二十轮往返",
+      "minute": "7–12 分钟",
+      "steps": "从水分子开始，交替打开分子与反应，播放、暂停、继续，再复原并返回分子。界面左上角计数。做满 20 轮，切换前后用同一方式记录进程内存。",
+      "expected": "不留旧动画，无黑屏、卡死或误操作。复位回到初态，内存无持续上升趋势。",
+      "resource": "lab → demos → lab × 20",
+      "actual": "",
+      "evidence": "",
+      "conclusion": "待实机验证"
+    },
+    {
+      "id": "METRICS",
+      "severity": "P2",
+      "title": "性能记录",
+      "minute": "12–13 分钟",
+      "steps": "核对计时、帧间隔和内存。用机外慢动作拍摄估算从指尖接触到屏幕首次响应的延迟，记录拍摄帧率、帧号与证据号。",
+      "expected": "建议冷启动到可交互 ≤5 秒，活动帧间隔 p95 ≤33.3 ms，实拍响应 ≤100 ms。按设备与资产判断。",
+      "resource": "运行环境与实拍视频",
+      "actual": "",
+      "evidence": "",
+      "conclusion": "待实机验证"
+    },
+    {
+      "id": "TEACH",
+      "severity": "P0",
+      "title": "独立讲一遍",
+      "minute": "13–15 分钟",
+      "steps": "独立演示氯化银沉淀。改变溶液比例，说明微观示意的含义，暂停、继续、复原。尝试打开一个无效的资料编号，检查提示和恢复，再离开并重新打开原演示页。",
+      "expected": "教师可独立完成，错误提示清楚，可回到正确画面。",
+      "resource": "demos/ions",
+      "actual": "",
+      "evidence": "",
+      "conclusion": "待实机验证"
+    }
+  ],
+  "conclusion": "待实机验证"
+}

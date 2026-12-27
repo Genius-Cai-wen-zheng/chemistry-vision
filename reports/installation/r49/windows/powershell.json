@@ -1,0 +1,37 @@
+{
+ "system": "Linux",
+ "platform": "x86_64",
+ "nativeWindows": false,
+ "windowsPowerShellValidated": false,
+ "manifest": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+ "launcher": "ada821bb2b8b174f2c32b045e7fd0ecb564d2857ce0d9936536cb3219e9203c7",
+ "checks": [
+  {
+   "test": "PowerShell Core",
+   "platform": "windows-amd64",
+   "case": "match",
+   "code": 0
+  },
+  {
+   "test": "PowerShell Core",
+   "platform": "windows-amd64",
+   "case": "mismatch",
+   "code": 1
+  },
+  {
+   "test": "PowerShell Core",
+   "platform": "windows-arm64",
+   "case": "match",
+   "code": 0
+  },
+  {
+   "test": "PowerShell Core",
+   "platform": "windows-arm64",
+   "case": "mismatch",
+   "code": 1
+  }
+ ],
+ "complete": true,
+ "pwsh": "PowerShell 7.4.22",
+ "expressionSHA": "fb58bcf3f0a05c5f8a6ba4d3ddd0976a0fa673db6a2b85ec9f52a71da707abff"
+}

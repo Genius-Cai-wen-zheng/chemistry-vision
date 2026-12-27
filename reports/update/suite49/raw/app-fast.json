@@ -1,0 +1,1745 @@
+{
+ "started": "2026-12-27T12:13:53.568416+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/app_fast.py --out work/seewo-audit/current",
+ "input": {
+  "dist/app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "dist/app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "dist/data/stage.html": "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c",
+  "V02.html": "3a245a02d21d692a94a0c68903976e5529f5b5475e0d3eb2a079fe8f89d5d33c"
+ },
+ "cases": [
+  {
+   "id": "app/rapid/lab/mol/CH4/1",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 4423.39999999851,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 4425.69999999553,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 4425.69999999553,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 4429.69999999553,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 5081.29999999702,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 5881.5999999940395,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 5882,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 5914.5999999940395,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 5973.19999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 5973.19999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 5977,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 33.0,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast/app-returned.png",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/rapid/lab/mol/CH4/2",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 6240.39999999851,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 6241.0999999940395,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 6241.0999999940395,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 6243.39999999851,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 6401.79999999702,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 7362.69999999553,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 7362.79999999702,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 7376.89999999851,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 7461.19999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 7461.19999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 7473,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 14.2,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast.json",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/rapid/lab/mol/CH4/3",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 7607,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 7607.29999999702,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 7607.29999999702,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 7608.5999999940395,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 7692,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 7932.5,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 7932.69999999553,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 7941.69999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 8006.69999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 8006.69999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 8010.0999999940395,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 9.2,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast.json",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/rapid/lab/mol/CH4/4",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 8124.19999999553,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 8124.5999999940395,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 8124.5999999940395,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 8129.5999999940395,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 8206.29999999702,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 8412.19999999553,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 8412.39999999851,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 8428.69999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 8507.19999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 8507.19999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 8510,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 16.5,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast.json",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/rapid/lab/mol/CH4/5",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 8641.09999999404,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 8641.69999999553,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 8641.69999999553,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 8642.89999999851,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 8723.29999999702,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 8927.69999999553,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 8927.69999999553,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 8940.69999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 9006.69999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 9006.69999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 9009.59999999404,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 13.0,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast.json",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/rapid/lab/mol/CH4/6",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 9156.89999999851,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 9157.89999999851,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 9157.89999999851,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 9158.79999999702,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 9267.19999999553,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 9477.19999999553,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 9477.29999999702,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 9493.29999999702,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 9576.09999999404,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 9576.09999999404,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 9580.59999999404,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 16.1,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast.json",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/rapid/lab/mol/CH4/1",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 2034.7999999970198,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 2038.8999999985099,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 2038.8999999985099,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 2047.6000000014901,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 3509.7999999970198,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 3777.2999999970198,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 3777.60000000149,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 3795.1999999955297,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 3858.10000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 3858.1999999955297,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 3861.10000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 17.9,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast/html-returned.png",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/rapid/lab/mol/CH4/2",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 4125.60000000149,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 4125.79999999702,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 4125.89999999851,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 4128.60000000149,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 4246.5,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 4845.89999999851,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 4846,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 4872.79999999702,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 4941.39999999851,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 4941.39999999851,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 4944.5,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 26.9,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast.json",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/rapid/lab/mol/CH4/3",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 5075.5,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 5076.39999999851,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 5076.39999999851,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 5077.60000000149,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 5141.29999999702,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 6510.10000000149,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 6511.39999999851,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 6537.79999999702,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 6607.89999999851,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 6607.89999999851,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 6611.5,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 27.7,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast.json",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/rapid/lab/mol/CH4/4",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 6726.5,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 6727.69999999553,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 6727.69999999553,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 6728.60000000149,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 6807.69999999553,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 6992.19999999553,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 6992.39999999851,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 7015.10000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 7074.29999999702,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 7074.29999999702,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 7076.69999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 22.9,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast.json",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/rapid/lab/mol/CH4/5",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 7192,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 7192.89999999851,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 7192.89999999851,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 7194.19999999553,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 7274.5,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 7483.60000000149,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 7483.69999999553,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 7491.79999999702,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 7558.10000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 7558.10000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 7560.29999999702,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 8.2,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast.json",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/rapid/lab/mol/CH4/6",
+   "severity": "P1",
+   "expected": "单次快触结束书写，三维重新可操作。",
+   "actual": {
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 7675.5,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 7675.60000000149,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 7675.69999999553,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 7677.39999999851,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 7758.39999999851,
+      "kind": "touch",
+      "x": 308,
+      "y": 205,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 7943.5,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 7943.60000000149,
+      "kind": "touch",
+      "x": 433,
+      "y": 250,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 7959.69999999553,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 8024.5,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 8024.5,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 8027.29999999702,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 16.2,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-fast.json",
+   "steps": "1024×600 的甲烷，批注后在屏幕中部画线，抬起即触按完成。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app-fast/network",
+   "severity": "P0",
+   "expected": "无外部资源或脚本加载失败。",
+   "actual": {
+    "errors": [],
+    "failed": [],
+    "external": []
+   },
+   "evidence": "app-fast.json",
+   "steps": "python -B acceptance/app_fast.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "app_pen.py": "812e70a04770ba0e8f93638448444c3450050d90eaf9a2297ae50bad699639b4",
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "app_fast.py": "5bd8b8bbaa7fd4b837aae452b559e3b56327be0c361766852229fd451f20d5ed",
+  "lesson_touch.py": "6dd01d618cccea505329e52a19c4e5e2f8b767538a00088dee82df7f7aa807c4",
+  "touch.py": "d8f7c46689ae9e0d5c8936ce6656788d381aba671dd8638238a91e4cfd682712",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "从最后一个笔画抬手到触按“完成”之间，不主动等待重绘或拍照。仅发送真实浏览器触控协议，不直接触发 click 或修改课件。",
+ "browser": "156.0.8078.79",
+ "requestedEngine": "Auto",
+ "expectedEngine": "Canvas",
+ "preference": "auto",
+ "flags": [
+  "--no-sandbox",
+  "--disable-dev-shm-usage",
+  "--disable-background-networking",
+  "--enable-webgl",
+  "--enable-unsafe-swiftshader",
+  "--use-angle=swiftshader"
+ ],
+ "viewport": [
+  1024,
+  600
+ ],
+ "dpr": 1,
+ "description": "Linux Chromium 触摸模拟。浏览器离线，按文件原样提供回环响应。冷启动为新建无痕进程，文件可能仍在系统缓存。无希沃硬件或物理触控。",
+ "network": {
+  "localFiles": {
+   "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+   "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+   "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21"
+  },
+  "external": [],
+  "failed": [],
+  "pageErrors": []
+ },
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 13
+ },
+ "finished": "2026-12-27T12:14:13.935864+00:00"
+}

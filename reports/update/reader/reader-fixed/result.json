@@ -1,0 +1,7433 @@
+{
+ "files": {
+  "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "pages/1/114.js": "97a11d4ae4cdb7a3d6bc64067a2d899f58ee6a3c3d6e310f66614d90743c2ef0"
+ },
+ "runs": {
+  "chromium-1024-d1": {
+   "browser": "chromium",
+   "version": "156.0.8078.79",
+   "view": [
+    1024,
+    600,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       766.015625,
+       88.875,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       831.9375,
+       88.5,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       927.078125,
+       88.875,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "c973538e4b8c411c9929f787c40670b877fd8f9d63c83990dea6793bcd29a0fc",
+      "width": 23,
+      "weight": 37.83,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "c368afec0437ae98d44ba02fad8e6d62defa20effd6a7f9f6a82a5f7517c7266",
+      "width": 23,
+      "weight": 37.83,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       766.015625,
+       88.875,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       831.9375,
+       88.5,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       927.078125,
+       88.875,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "e8f0dfbee59ca7a16530c296b6b3e089cd6f136a90dbd3361721c51aec31e5f4",
+      "width": 23,
+      "weight": 36.044,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "47eed0fe904fc31274f1d43edfb2dfea0b1e287ecc2c5f447f0ab09415fff3d0",
+      "width": 23,
+      "weight": 36.044,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       766.015625,
+       88.875,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       831.9375,
+       88.5,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       927.078125,
+       88.875,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "223f2ed84e7d3777d4a19eabc8b44ad683148590c6ad48ae9572e71568b6bb23",
+      "width": 15,
+      "weight": 23.333,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "7de728ce267dc2be088e1e1160a7d6e6a568723b198321b0fe4a76ac8b1f29f1",
+      "width": 15,
+      "weight": 23.333,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       766.015625,
+       88.875,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       831.9375,
+       88.5,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       927.078125,
+       88.875,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "bd90c86eed7c05e7a6f3fbe7108434a8e51aa08aa533c75416271df785cb2421",
+      "width": 23,
+      "weight": 35.993,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "e64bd583c5afa8f11ad83039459e2df9b2943e513bc4abe69c6a1d2fb7b98961",
+      "width": 23,
+      "weight": 35.993,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       766.015625,
+       88.875,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       831.9375,
+       88.5,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       927.078125,
+       88.875,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "fcefc18e0eceb0baa6d11298e2a09c27e1910a6dc0d59f5dee07e0b7539be8c0",
+      "width": 23,
+      "weight": 35.474,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "bd80fb6d9e0bc1d32fbf7cc51f8db823ec2593b16dc8cd80dc08b746e70b035a",
+      "width": 23,
+      "weight": 35.474,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       766.015625,
+       88.875,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       831.9375,
+       88.5,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       927.078125,
+       88.875,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "14d0eef52a4c2bb2624ec2d025125bab1e2eb9f38bfeb96817ad052a01e52dc4",
+      "width": 5,
+      "weight": 10.83,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "0ce0a62e1f0a7150b71d79857f62f49ac9ba006d08f8c411c83c91b93b8dd58d",
+      "width": 5,
+      "weight": 10.83,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       766.015625,
+       88.875,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       831.9375,
+       88.5,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       927.078125,
+       88.875,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "e92828da593a0c3ce0016775baafd6df0aa96491db51aee3a91d9c0ed5080dad",
+      "width": 15,
+      "weight": 25.704,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "6df11c66b56e27c172c187c0de9a831ec0dd04ba3c828426a4fe7e84876e307d",
+      "width": 15,
+      "weight": 25.704,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       766.015625,
+       88.875,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       831.9375,
+       88.5,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       927.078125,
+       88.875,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "5065d7b5d56b8103968a9437493b57f179da4564668c2680a5f38738a287d616",
+      "width": 23,
+      "weight": 35.681,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "37459a6f91fdff9aa679038466566948002cde89bc7e9bfe567a0ac34672d2be",
+      "width": 23,
+      "weight": 35.681,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       766.015625,
+       88.875,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       831.9375,
+       88.5,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       927.078125,
+       88.875,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "3e975c3a6096b2e5e919089adfffa46d7be2d3ae2d2d2be93588a3f53ad4d57f",
+      "width": 23,
+      "weight": 32.015,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "78fd4ebd9c54e567478b97172b98009f156912de2c923aac5f93c5f94957cf4a",
+      "width": 23,
+      "weight": 32.015,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "chromium-1280-d1": {
+   "browser": "chromium",
+   "version": "156.0.8078.79",
+   "view": [
+    1280,
+    720,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1016.890625,
+       91.28125,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       1082.8125,
+       90.90625,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       1177.953125,
+       91.28125,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "7ab9f239b252e5e6f8757f893aacedb653a0b9a44d7ed93b1ce5a7678ac0219c",
+      "width": 23,
+      "weight": 36.007,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "4cfd5ed39d30553995e674252437c7eb336db6da09efa9f36f2f59b7ae74c4c2",
+      "width": 23,
+      "weight": 36.007,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1016.890625,
+       91.28125,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       1082.8125,
+       90.90625,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       1177.953125,
+       91.28125,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "6e1195442fca8fe430706f12fce07dd66362a957fa6ae6137fda3c44e1e905c7",
+      "width": 23,
+      "weight": 35.311,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "be7357bcd6883ed12d80e12044a30808e16e299b73111739f82dff3717a70d53",
+      "width": 23,
+      "weight": 35.311,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1016.890625,
+       91.28125,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       1082.8125,
+       90.90625,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       1177.953125,
+       91.28125,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "7f4864d490038114309a252438996b8b683b56ec5009f912fbbb631ad5dbaf11",
+      "width": 15,
+      "weight": 24.741,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "fc1e4e80abab09e539b699425ca3382e99cba594ed1258ca2476e44f446d67d6",
+      "width": 15,
+      "weight": 24.741,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1016.890625,
+       91.28125,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       1082.8125,
+       90.90625,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       1177.953125,
+       91.28125,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "e6dca302dcd79c4e28e29549f183c034e92caed1d157973280e0042829449fb5",
+      "width": 23,
+      "weight": 34.341,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "f1675baf44ceb2170a5e8f035c17a9382c6b4f7402cf8dfc83bbc60fc37a9aac",
+      "width": 23,
+      "weight": 34.341,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1016.890625,
+       91.28125,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       1082.8125,
+       90.90625,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       1177.953125,
+       91.28125,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "951e72d92b32378a6c9a1f855e2a2464da8070c6b769e3bf0e0c79b7ff3e6207",
+      "width": 23,
+      "weight": 36.133,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "9ff47d99df300b00b4ff23e86b10ecb3b0f0c2a2f3c7bff2bf09246ca9116953",
+      "width": 23,
+      "weight": 36.133,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1016.890625,
+       91.28125,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       1082.8125,
+       90.90625,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       1177.953125,
+       91.28125,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "829e77c22f017b7e38340f064bc238edbada486422d1ecdfa4d851798cd48030",
+      "width": 5,
+      "weight": 10.83,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "4564330eed12ce02fcd2572631ad24c92829c57a688bb5307df82279abfe3bf5",
+      "width": 5,
+      "weight": 10.83,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1016.890625,
+       91.28125,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       1082.8125,
+       90.90625,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       1177.953125,
+       91.28125,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "9f61cfba20ff2e115f80ac8c98ba8fccf68df86a9c1074272f2938d0525bda0e",
+      "width": 15,
+      "weight": 26.415,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "c1ffea999c26f27607ec3aad7808e9d99d86d0e7c8e0e7d037d223d7b0c28aed",
+      "width": 15,
+      "weight": 26.415,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1016.890625,
+       91.28125,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       1082.8125,
+       90.90625,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       1177.953125,
+       91.28125,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "5bb4163afc145ada22a1b5628efb077dd71fce13885d55461d5b902f296d2d28",
+      "width": 23,
+      "weight": 34.948,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "c2b83583be64bdaecaa21ff2f0b78abed9aa3544a0f13b2174f02670d0785b71",
+      "width": 23,
+      "weight": 34.948,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1016.890625,
+       91.28125,
+       59.921875,
+       44,
+       true
+      ],
+      [
+       1082.8125,
+       90.90625,
+       89.140625,
+       44.75,
+       true
+      ],
+      [
+       1177.953125,
+       91.28125,
+       59.9375,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "6a906e756272c9ef1ddae8c40917ad78edbd4a771c5d87e1201d9f527b722aed",
+      "width": 23,
+      "weight": 32.585,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "2d3bc57b0461af055defd19619b33ccf393d8bd488a4505b5eda2e9454205c4d",
+      "width": 23,
+      "weight": 32.585,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "chromium-1366-d1": {
+   "browser": "chromium",
+   "version": "156.0.8078.79",
+   "view": [
+    1366,
+    768,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1094.234375,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ],
+      [
+       1162.078125,
+       93.125,
+       91.78125,
+       45.984375,
+       true
+      ],
+      [
+       1260.03125,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "c47ff6a0bf4c1589f791e107945be501f7ed5415bd58c383509bf9bc140a6c47",
+      "width": 23,
+      "weight": 36.585,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "e30a9a55779231124bf8525777651c8f8ecdd9e687d639ba99345071a9b25711",
+      "width": 23,
+      "weight": 36.585,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1094.234375,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ],
+      [
+       1162.078125,
+       93.125,
+       91.78125,
+       45.984375,
+       true
+      ],
+      [
+       1260.03125,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "894dd9d821898b57e022fee03014e4f0b91fe5eed65ee41305b1e01ce4554902",
+      "width": 23,
+      "weight": 37.919,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "e9303ae76fa4bd3b60f4026f3dbeb26a49761e86276830109c874a0d43fd454d",
+      "width": 23,
+      "weight": 37.919,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1094.234375,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ],
+      [
+       1162.078125,
+       93.125,
+       91.78125,
+       45.984375,
+       true
+      ],
+      [
+       1260.03125,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "dfad8dc94642c796bc680082f009a7a6c013590809c7badb41e85a9d5f1600a6",
+      "width": 16,
+      "weight": 26.43,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "cb5b01d997481d40dceccce376b558c290176f69c7a468942ed424b6b9d538ee",
+      "width": 16,
+      "weight": 26.43,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1094.234375,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ],
+      [
+       1162.078125,
+       93.125,
+       91.78125,
+       45.984375,
+       true
+      ],
+      [
+       1260.03125,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "84d8b4a3b338fba06ee3b7788061eb5ec41f2a308d5ff03f00f68475a21834d7",
+      "width": 23,
+      "weight": 38.556,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "225a0395b13305670967546896ac1d7a195795fba17f2309201c21a5e31c9355",
+      "width": 23,
+      "weight": 38.556,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1094.234375,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ],
+      [
+       1162.078125,
+       93.125,
+       91.78125,
+       45.984375,
+       true
+      ],
+      [
+       1260.03125,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "7cab76901fc6bc63125aaf1340ef4c6841d25fa0cafcd4fe577dbd563cab047c",
+      "width": 23,
+      "weight": 37.274,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "74c126c2abcfce67dd7c3789cd989355811bf4768573004fd46fbb66b4bab912",
+      "width": 23,
+      "weight": 37.274,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1094.234375,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ],
+      [
+       1162.078125,
+       93.125,
+       91.78125,
+       45.984375,
+       true
+      ],
+      [
+       1260.03125,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "3fedb802ca98f7f83f8087468969c82e9c5116eae7db480c6bba10857af3e7a3",
+      "width": 6,
+      "weight": 12.859,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "c34648d97615ec69a7a32cb9f2cbdaa4327f73dbec0b19b0e9af70ee46a1136a",
+      "width": 6,
+      "weight": 12.859,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1094.234375,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ],
+      [
+       1162.078125,
+       93.125,
+       91.78125,
+       45.984375,
+       true
+      ],
+      [
+       1260.03125,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "1fd97cb225310c8572fad693dedb42559792ec28a2ff7b681860a32705529fe5",
+      "width": 16,
+      "weight": 27.948,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "7eda1451e5e5c0377b5cb49cc6773f42250dc3757b329772c6313a69179ae049",
+      "width": 16,
+      "weight": 27.948,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1094.234375,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ],
+      [
+       1162.078125,
+       93.125,
+       91.78125,
+       45.984375,
+       true
+      ],
+      [
+       1260.03125,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "fb4acce3ee8dcdf891e0069e3dd6167ded4d0e6030cba025a9fabfdd4b27c3b5",
+      "width": 23,
+      "weight": 36.274,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "6329f177cdb262c8df9c7ab4e4dfeb2fc886f16908f2b29236cbdd4bc42ed4e1",
+      "width": 23,
+      "weight": 36.274,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1094.234375,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ],
+      [
+       1162.078125,
+       93.125,
+       91.78125,
+       45.984375,
+       true
+      ],
+      [
+       1260.03125,
+       93.921875,
+       61.671875,
+       44.390625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "e6a589f302c5f40ffa38a860080ab452512aebd5fc9ef72edb1dd0a5882272b6",
+      "width": 23,
+      "weight": 36.881,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "5805333acb59d41b05b4c296fd5e1d41b7758d1cb8f1e2adcdcdfefd46ecf7dc",
+      "width": 23,
+      "weight": 36.881,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "chromium-1536-d1.25": {
+   "browser": "chromium",
+   "version": "156.0.8078.79",
+   "view": [
+    1536,
+    864,
+    1.25
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1173.015625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ],
+      [
+       1249.25,
+       104.609375,
+       103.4375,
+       51.46875,
+       true
+      ],
+      [
+       1359.625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "4d20565c064d60cc80b6a1b904252adc63ecba7864974f4bccbe74e5ca1527b8",
+      "width": 33,
+      "weight": 76.622,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "276fefba7c04d399a9e96a77d9f01d0f1d331177870d2dc8316e458117768cbd",
+      "width": 33,
+      "weight": 76.622,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1173.015625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ],
+      [
+       1249.25,
+       104.609375,
+       103.4375,
+       51.46875,
+       true
+      ],
+      [
+       1359.625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "085410886da3a8a33118e993ae06c19ba8ae0c6c8dff5bcf91415283081ea1ae",
+      "width": 33,
+      "weight": 90.193,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "69e02267ff0769c8a61f2fec4d0c07def485a8085f8d8333c666516458294409",
+      "width": 33,
+      "weight": 90.193,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1173.015625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ],
+      [
+       1249.25,
+       104.609375,
+       103.4375,
+       51.46875,
+       true
+      ],
+      [
+       1359.625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "d497a726776f24e0bfd33ff91654bb9db901cb7f895185e9ca2fc0d0be4c3d32",
+      "width": 22,
+      "weight": 64.637,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "a9f11fc25e5009b7974e252878f4c8b6630e728f5f7fe63d4c6f4e736a0502b6",
+      "width": 22,
+      "weight": 64.637,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1173.015625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ],
+      [
+       1249.25,
+       104.609375,
+       103.4375,
+       51.46875,
+       true
+      ],
+      [
+       1359.625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "a86ea32ac42df8e6465c33e99f6d3dec9993f26ff659b110f85bbaff9cfd6bd2",
+      "width": 33,
+      "weight": 89.059,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "7d7b119845c0fb29a3b7b20887183865809f16d1565298e6c91f1ad6dfc37caa",
+      "width": 33,
+      "weight": 89.059,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1173.015625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ],
+      [
+       1249.25,
+       104.609375,
+       103.4375,
+       51.46875,
+       true
+      ],
+      [
+       1359.625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "ce367c07c5384dbd413436cc15a31dcfe29c464fcd9e748827191c2aae264d82",
+      "width": 33,
+      "weight": 82.704,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "fedbe04ce99e0fa3f25b08743c8735d07dde1f3ce69572a71cdcc01c6347fad8",
+      "width": 33,
+      "weight": 82.704,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1173.015625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ],
+      [
+       1249.25,
+       104.609375,
+       103.4375,
+       51.46875,
+       true
+      ],
+      [
+       1359.625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "e66310d2d10a08ff1ea17c457c631bf5245db3edac3d766bd970e2cb4cfea6c6",
+      "width": 9,
+      "weight": 23.519,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "55d565ced24f1ac2b9d4ec7690fbf2f645a834b6f7133eff6c8d3ec3b029b9d0",
+      "width": 9,
+      "weight": 23.519,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1173.015625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ],
+      [
+       1249.25,
+       104.609375,
+       103.4375,
+       51.46875,
+       true
+      ],
+      [
+       1359.625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "28c1adfad40a1ed7751d4e211dbb12b0321df3fdfe1fb7a6caf65f78c7ee95a5",
+      "width": 22,
+      "weight": 67.807,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "67ed87ccc1a5eba290d41718bfed600f568d12eafdc9c583931d167d6b42f257",
+      "width": 22,
+      "weight": 67.807,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1173.015625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ],
+      [
+       1249.25,
+       104.609375,
+       103.4375,
+       51.46875,
+       true
+      ],
+      [
+       1359.625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "0a77aa73260c0ee1814b06f35ed44c2d5a0c316fdc16cde1afe573f0d2d770be",
+      "width": 33,
+      "weight": 80.941,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "58137de902a58498c9c2abcabe9bc2d4eaf97e107b84cc4a3b5585220682f923",
+      "width": 33,
+      "weight": 80.941,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1173.015625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ],
+      [
+       1249.25,
+       104.609375,
+       103.4375,
+       51.46875,
+       true
+      ],
+      [
+       1359.625,
+       105.390625,
+       69.296875,
+       49.90625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "42bcdf5ccbed9ce63576e2b9d1fb99a7a8db50160121fe7218e1a86ae85902ef",
+      "width": 33,
+      "weight": 75.563,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "f0d29fa1f1c5b59e2967d3a34ec65750758738087a5e76b3f7f5fbbd01c011e2",
+      "width": 33,
+      "weight": 75.563,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "chromium-1920-d1": {
+   "browser": "chromium",
+   "version": "156.0.8078.79",
+   "view": [
+    1920,
+    1080,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "6fea59704b771a99556e51b4f89a978cc43a6805ed4f859691f6e47167ca756c",
+      "width": 33,
+      "weight": 68.222,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "7abc91da2d795ba3297585efd64e2b18dfeff6655a5ec76df6271c3f17f00ed1",
+      "width": 33,
+      "weight": 68.222,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "4c625eaf31cdc739ef955e36d10ba997505c86d7ab78f4b5cb46dbede0f500c9",
+      "width": 32,
+      "weight": 82.341,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "6de030847a6a1f098e0e4c42b9556f394b02e850d72d528686bcd3ed02b8a78b",
+      "width": 32,
+      "weight": 82.341,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "fb2fec018e240537aada1915604eb094e057b3dbc4ef547ea47806b64f2230a4",
+      "width": 21,
+      "weight": 57.793,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "05de89e9a6e1770d51213fb2b7291382a8450b4e2a1015f2a90bf68bb93997ef",
+      "width": 21,
+      "weight": 57.793,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "9ed13c9a8fd4816a0239cb07b102dcddecce9bbbace36aa4723e777f0328d95b",
+      "width": 32,
+      "weight": 80.689,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "e1dbcabeccfb65991081ca0ef8e234a47d0ef8c6b40873db239af3ec80b70166",
+      "width": 32,
+      "weight": 80.689,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "d079d5296992a13b4d120bc92c85db5adca3ec67772d3951cc602d0b904f2a9b",
+      "width": 32,
+      "weight": 73.933,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "7bffd2fc3284eb5f44c016a7d1ffe6a580867e3843c808ffa86b3faa220850a2",
+      "width": 32,
+      "weight": 73.933,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "38c907898265927f1179d1384857576a2dd02c7f0df784198d52cd5f7a96c7c1",
+      "width": 8,
+      "weight": 18.948,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "1d4f07dcfa7bc9091e04c3255e6a10e66a9c5a7a0acd9df5d634c060adafd29c",
+      "width": 8,
+      "weight": 18.948,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "5ae8dbe352ea2bfbb06f5caa78f4336664754083b5389100001b4d6813a72060",
+      "width": 21,
+      "weight": 62.659,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "ac17c02813af26868eab4cef2a4e84b256bd528d7e283125842ca0ccf9214703",
+      "width": 21,
+      "weight": 62.659,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "e04aef6de4b92f5fc8d9d4b789f05cd2b3b38ea32ac9b5020bd46bf40da15c98",
+      "width": 32,
+      "weight": 71.0,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "f4c62583c73879e48541a42a1777efdaba464b7689d0dad70458dc5c17cfe623",
+      "width": 32,
+      "weight": 71.0,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "987b2803490fd81aa235a6e6798d34c0adc8917f96b1cc14f833d43735d3de15",
+      "width": 32,
+      "weight": 71.096,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "919f597bf347376c0edc0aa884828a72a87b50c265663d9782d7d3d428519a49",
+      "width": 32,
+      "weight": 71.096,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "chromium-1920-d2": {
+   "browser": "chromium",
+   "version": "156.0.8078.79",
+   "view": [
+    1920,
+    1080,
+    2
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "ee87b581dac9dca0e978690ef47a1acb6a920e72a549ce13e0a98b4ef7bbcc27",
+      "width": 65,
+      "weight": 336.281,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "9da1c1f6999854fcff22f8c1502a93e00fe4e760435b7cb9e6854deb9e7eee57",
+      "width": 65,
+      "weight": 336.281,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "a54ed0eba24f2c7bc35a33053bbaccfcd4aab0cd1a3b6a9c5ce2211cbe28631e",
+      "width": 64,
+      "weight": 400.163,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "9f2212c141763007a825e80235428d5b2009a57a15938374ba2d74b12230cc37",
+      "width": 64,
+      "weight": 400.163,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "a71a527f01b0e782385b92c017fef3b82da17bd2bb8c1c846e371275849afcf9",
+      "width": 42,
+      "weight": 292.415,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "909ca0d1be5a66d8bb80396c8b01223a5878a5efd6778f7bcc70ba5c6e62db2c",
+      "width": 42,
+      "weight": 292.415,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "04bfbae770b7aba6d546c273bb4f13d8060acecf56b962b3970da4a9a9e97bcd",
+      "width": 64,
+      "weight": 394.393,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "3cf573215950f973eb7bdc58ced11c1da8d8a794e9a77058c23929da960ac668",
+      "width": 64,
+      "weight": 394.393,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "a0fafeb3872abbe1e04dd71634770617376d80818d0cb91cdbe9caee17e8b41b",
+      "width": 64,
+      "weight": 359.874,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "ef43a73d238cb53ddafdce41a24d2453dbc73185995f500358d3403e3f50557e",
+      "width": 64,
+      "weight": 359.874,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "3a40c2ac0f452ec852524a92ce95fb05566f85dfdd9489df6bac58803cfa567d",
+      "width": 17,
+      "weight": 105.57,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "fbfc8e1b9355ef67f8e994e5f025d39f6f03c682b2dceb99fbe43a2d54029d1d",
+      "width": 17,
+      "weight": 105.57,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "62f107d8d3cc6fab4dc5b9a85e034d968e14456f17a607ae14a01c1a280f6cd1",
+      "width": 42,
+      "weight": 306.4,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "c58865e7d79ea2d9165c379549d3fac13720b8ce8c467957013aec2be671486c",
+      "width": 42,
+      "weight": 306.4,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "11e3d25da29ebf47d87efc83ad99b2029d17c21b857a300361f57991ae4ab379",
+      "width": 64,
+      "weight": 360.156,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "ecdffe7bdc44481d1cbd618e383bf1cbccd06aaf62f72f6e5d2af564263d17bb",
+      "width": 64,
+      "weight": 360.156,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1307.09375,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ],
+      [
+       1399.265625,
+       124.6875,
+       125.46875,
+       61.828125,
+       true
+      ],
+      [
+       1533.125,
+       126.59375,
+       83.78125,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "44ad52598a5876119607158c885eef5ae548f10ba03cf4bdde82e528d6f1a7e1",
+      "width": 64,
+      "weight": 325.104,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "83181c88ccf10a3fc48afd58917a8b3eef0a7235391497985a357ac7caf2dc7c",
+      "width": 64,
+      "weight": 325.104,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "chromium-2560-d1": {
+   "browser": "chromium",
+   "version": "156.0.8078.79",
+   "view": [
+    2560,
+    1440,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1725.078125,
+       162.78125,
+       106.625,
+       75.4375,
+       true
+      ],
+      [
+       1842.390625,
+       161.40625,
+       160.296875,
+       78.203125,
+       true
+      ],
+      [
+       2013.375,
+       162.78125,
+       106.640625,
+       75.4375,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "59c00516e377cd0928c2181f7fe53cfb49e94f3d237c9ac5109022d4447c70c1",
+      "width": 41,
+      "weight": 140.8,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "4410bf4bd2b5ec5e1a8459924bbb3d0e3d8aa27b9d66e8097fde03519ae362a5",
+      "width": 41,
+      "weight": 140.8,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1725.078125,
+       162.78125,
+       106.625,
+       75.4375,
+       true
+      ],
+      [
+       1842.390625,
+       161.40625,
+       160.296875,
+       78.203125,
+       true
+      ],
+      [
+       2013.375,
+       162.78125,
+       106.640625,
+       75.4375,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "42fe77f6aaf04f8907d48f636df357b6b2a03c7524fc687c78cc8c4fc4c2169c",
+      "width": 40,
+      "weight": 151.356,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "13a1f8a72002da0b3a83b7184d106048f7862bcd6e3470d94cae205672e3e03e",
+      "width": 40,
+      "weight": 151.356,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1725.078125,
+       162.78125,
+       106.625,
+       75.4375,
+       true
+      ],
+      [
+       1842.390625,
+       161.40625,
+       160.296875,
+       78.203125,
+       true
+      ],
+      [
+       2013.375,
+       162.78125,
+       106.640625,
+       75.4375,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "5c540f72789eddfdd18f461ee1ecb850364d63087f8502abcaaace0616126960",
+      "width": 27,
+      "weight": 106.815,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "efae575c9197a4a2b9938573dac2a982f1cb04f927b61f44c21e88534f85f48a",
+      "width": 27,
+      "weight": 106.815,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1725.078125,
+       162.78125,
+       106.625,
+       75.4375,
+       true
+      ],
+      [
+       1842.390625,
+       161.40625,
+       160.296875,
+       78.203125,
+       true
+      ],
+      [
+       2013.375,
+       162.78125,
+       106.640625,
+       75.4375,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "5feefea51296c48a8115189b800870e6e93b5107d6bf2df184fb961291c4a02c",
+      "width": 40,
+      "weight": 152.504,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "1e4e80cfb6fffb3628ef472cb8be183d6274a39c9311071635452d9af917c703",
+      "width": 40,
+      "weight": 152.504,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1725.078125,
+       162.78125,
+       106.625,
+       75.4375,
+       true
+      ],
+      [
+       1842.390625,
+       161.40625,
+       160.296875,
+       78.203125,
+       true
+      ],
+      [
+       2013.375,
+       162.78125,
+       106.640625,
+       75.4375,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "677e45474dc5656d1c3cb1fcf8df2303596e9daa7691cafb674a6b8281db16b4",
+      "width": 40,
+      "weight": 140.956,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "1c8603707320b0118c9bcb7ca59385d0d2ae8ba321e0994dc03a70fdb886df6f",
+      "width": 40,
+      "weight": 140.956,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1725.078125,
+       162.78125,
+       106.625,
+       75.4375,
+       true
+      ],
+      [
+       1842.390625,
+       161.40625,
+       160.296875,
+       78.203125,
+       true
+      ],
+      [
+       2013.375,
+       162.78125,
+       106.640625,
+       75.4375,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "bfe9f447e8104cf57817bf504a4c1ec739545fc4ac3a6e1d2a399bd6babe124d",
+      "width": 11,
+      "weight": 44.185,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "0769054599881cdaaac5a3fb17d03fd0a1aefadc9928a3ceda5a61891ce52264",
+      "width": 11,
+      "weight": 44.185,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1725.078125,
+       162.78125,
+       106.625,
+       75.4375,
+       true
+      ],
+      [
+       1842.390625,
+       161.40625,
+       160.296875,
+       78.203125,
+       true
+      ],
+      [
+       2013.375,
+       162.78125,
+       106.640625,
+       75.4375,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "24f8ebda6fe060ea11fcf09e0917a435ca4fb88ecbabae13fe1e14ce655d223e",
+      "width": 27,
+      "weight": 113.007,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "74517b591b875fccc9d938fe05631351b141b3e983b41d1f72211fc7645cfb89",
+      "width": 27,
+      "weight": 113.007,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1725.078125,
+       162.78125,
+       106.625,
+       75.4375,
+       true
+      ],
+      [
+       1842.390625,
+       161.40625,
+       160.296875,
+       78.203125,
+       true
+      ],
+      [
+       2013.375,
+       162.78125,
+       106.640625,
+       75.4375,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "d97c934790f59ae2e7748bf747b8e30e2838bfb274528802e68fbff965442012",
+      "width": 40,
+      "weight": 140.926,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "a671bbb4a4c08fc952852913fc30a38f440944c153fb9e66cfee381b08990720",
+      "width": 40,
+      "weight": 140.926,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1725.078125,
+       162.78125,
+       106.625,
+       75.4375,
+       true
+      ],
+      [
+       1842.390625,
+       161.40625,
+       160.296875,
+       78.203125,
+       true
+      ],
+      [
+       2013.375,
+       162.78125,
+       106.640625,
+       75.4375,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "c6bb9acda9bdbfb2ea32e2ebc2a14542c047d9f9e8f16749d043ab55d02a08b5",
+      "width": 40,
+      "weight": 135.311,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "00ea84e66b065cea31c83622ee48936bccb54a6187829b82e3c926e0e5c35349",
+      "width": 40,
+      "weight": 135.311,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "chromium-3840-d1": {
+   "browser": "chromium",
+   "version": "156.0.8078.79",
+   "view": [
+    3840,
+    2160,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       2587.125,
+       243.21875,
+       159.765625,
+       113.15625,
+       true
+      ],
+      [
+       2762.9375,
+       241.625,
+       241.25,
+       116.34375,
+       true
+      ],
+      [
+       3020.234375,
+       243.21875,
+       159.78125,
+       113.15625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "d92ff44dbfd057595b59497e6109a49147cfc9561925c0741f617ff44e4a0bd6",
+      "width": 62,
+      "weight": 323.504,
+      "size": [
+       243,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "b275909d8e85d1923aead9ca010ec6a4bd1b60fb13da062b404172a53b56d85a",
+      "width": 62,
+      "weight": 323.504,
+      "size": [
+       339,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       2587.125,
+       243.21875,
+       159.765625,
+       113.15625,
+       true
+      ],
+      [
+       2762.9375,
+       241.625,
+       241.25,
+       116.34375,
+       true
+      ],
+      [
+       3020.234375,
+       243.21875,
+       159.78125,
+       113.15625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "bfa71efaa92989e8f049957b64ff35fb48e3b1830877c37d64ad21a1f7b67aaf",
+      "width": 61,
+      "weight": 385.548,
+      "size": [
+       243,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "67f70c17303386ba6e39699c9dcd1094ee5a68ae4c01af6b6ad0988473267abd",
+      "width": 61,
+      "weight": 385.548,
+      "size": [
+       339,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       2587.125,
+       243.21875,
+       159.765625,
+       113.15625,
+       true
+      ],
+      [
+       2762.9375,
+       241.625,
+       241.25,
+       116.34375,
+       true
+      ],
+      [
+       3020.234375,
+       243.21875,
+       159.78125,
+       113.15625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "69f6f092d2674ab3759cfde6a521b04c80189fb6fd3e135fa15aac2f589684df",
+      "width": 40,
+      "weight": 267.215,
+      "size": [
+       243,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "cee74f2cd78b8ed6b10a65c53a4996ebf370e70a9823202aa6663c898d3d7e49",
+      "width": 40,
+      "weight": 267.215,
+      "size": [
+       339,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       2587.125,
+       243.21875,
+       159.765625,
+       113.15625,
+       true
+      ],
+      [
+       2762.9375,
+       241.625,
+       241.25,
+       116.34375,
+       true
+      ],
+      [
+       3020.234375,
+       243.21875,
+       159.78125,
+       113.15625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "de140f4271f6f2ea3fa5e81d854bce662f5e15044d6f31a12a62178977482ca4",
+      "width": 61,
+      "weight": 375.689,
+      "size": [
+       243,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "51b5752c31d4041e60adfbd1b7661181a04c831f34461f04383a113de684e2a1",
+      "width": 61,
+      "weight": 375.689,
+      "size": [
+       339,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       2587.125,
+       243.21875,
+       159.765625,
+       113.15625,
+       true
+      ],
+      [
+       2762.9375,
+       241.625,
+       241.25,
+       116.34375,
+       true
+      ],
+      [
+       3020.234375,
+       243.21875,
+       159.78125,
+       113.15625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "bad1489533c2c67d9514e285570f13ad8cf95419fb83f60a839897327751291d",
+      "width": 61,
+      "weight": 344.556,
+      "size": [
+       243,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "ad5790e15fa27ee13c37fbc1789929e8080bd90476c2982748092c78a5ce316e",
+      "width": 61,
+      "weight": 344.556,
+      "size": [
+       339,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       2587.125,
+       243.21875,
+       159.765625,
+       113.15625,
+       true
+      ],
+      [
+       2762.9375,
+       241.625,
+       241.25,
+       116.34375,
+       true
+      ],
+      [
+       3020.234375,
+       243.21875,
+       159.78125,
+       113.15625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "46e16c731cd028182ad40b28e711ee2356a5cec9f6d2bc47066bd5b0bf1f4cd0",
+      "width": 16,
+      "weight": 97.496,
+      "size": [
+       243,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "a428d8a2e22a1aa9bf0e435ed4276288e4ced82c9eaeec0686fdbd1f99e7cecc",
+      "width": 16,
+      "weight": 97.496,
+      "size": [
+       339,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       2587.125,
+       243.21875,
+       159.765625,
+       113.15625,
+       true
+      ],
+      [
+       2762.9375,
+       241.625,
+       241.25,
+       116.34375,
+       true
+      ],
+      [
+       3020.234375,
+       243.21875,
+       159.78125,
+       113.15625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "0d1be4cf0b39b6717cacae59ed7eaf54d994345163e761458b045c8ac45cb641",
+      "width": 41,
+      "weight": 287.741,
+      "size": [
+       243,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "40d3407bb852dabbc52f6a122f3bd2c08b57d45d0b149635d105a141e2a4f790",
+      "width": 41,
+      "weight": 287.741,
+      "size": [
+       339,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       2587.125,
+       243.21875,
+       159.765625,
+       113.15625,
+       true
+      ],
+      [
+       2762.9375,
+       241.625,
+       241.25,
+       116.34375,
+       true
+      ],
+      [
+       3020.234375,
+       243.21875,
+       159.78125,
+       113.15625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "1a34dc7641fc1ea9d9c21d2742ebe46e5bb07d38a6a90be608c8b1ea2a4f17fa",
+      "width": 61,
+      "weight": 345.296,
+      "size": [
+       243,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "45a6ce24119d61d21497536da69694dd3acf5041f62490e168bc3351c7574730",
+      "width": 61,
+      "weight": 345.296,
+      "size": [
+       339,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       2587.125,
+       243.21875,
+       159.765625,
+       113.15625,
+       true
+      ],
+      [
+       2762.9375,
+       241.625,
+       241.25,
+       116.34375,
+       true
+      ],
+      [
+       3020.234375,
+       243.21875,
+       159.78125,
+       113.15625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "42c892062022d1a97e3c97cd8f4438aaa91b517f39f30f528aeda29e46d77d68",
+      "width": 61,
+      "weight": 315.333,
+      "size": [
+       243,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "40040dc8facf00bb4681f18970bc31eb1e37e93cb9e00689966346aef5b32b77",
+      "width": 61,
+      "weight": 315.333,
+      "size": [
+       339,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "firefox-1024-d1": {
+   "browser": "firefox",
+   "version": "153.0",
+   "view": [
+    1024,
+    600,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       766.0166625976562,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       831.9500122070312,
+       88.5,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       927.0833129882812,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "79f9ce45a7465226559f6f491be8b4c3f071186d06d40756d2ab1936610c7c95",
+      "width": 23,
+      "weight": 37.563,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "57fd343695ee4a9c706e6c1b13140092a565a445d2e2899a5d462d477dcd9f85",
+      "width": 23,
+      "weight": 37.563,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       766.0166625976562,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       831.9500122070312,
+       88.5,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       927.0833129882812,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "febdd13b18df823a69685c7459778a5f4e016e81c2e0f257bad4bd43b351abd0",
+      "width": 23,
+      "weight": 36.378,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "3000ffb3fef3dfea9a5eed9ac85dc9880ef6cca8f77bb01228e3fea0850ebe67",
+      "width": 23,
+      "weight": 36.378,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       766.0166625976562,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       831.9500122070312,
+       88.5,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       927.0833129882812,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "3366e395c81ee2cedc95dc3e041011933c0c75118782e77a5591f46af1e1d862",
+      "width": 15,
+      "weight": 22.733,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "8e865f9b10eda4d0c13631066dd39997171e1c7dcd4933702d17c255896679e1",
+      "width": 15,
+      "weight": 22.733,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       766.0166625976562,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       831.9500122070312,
+       88.5,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       927.0833129882812,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "e1430d22befb4fdc158a7fd219137616e27f78dc133210f0156aca664dd0e638",
+      "width": 23,
+      "weight": 35.881,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "6a8e8a4726c61e3250f28930f1a87c05e1555834b3dabcf7829d0f0fc86a2833",
+      "width": 23,
+      "weight": 35.881,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       766.0166625976562,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       831.9500122070312,
+       88.5,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       927.0833129882812,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "21d7196fa25bdeb21733f50ac40effe06f9b0ede94d5f55cdbd635a60858ee7e",
+      "width": 23,
+      "weight": 35.6,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "4c60a92f230a40968f88a5e651af472ddca101453cc62511a5a2201998f71966",
+      "width": 23,
+      "weight": 35.6,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       766.0166625976562,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       831.9500122070312,
+       88.5,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       927.0833129882812,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "d840e7b3b1a23a1a3fcd5f16fd63c7626ede67926507a00f8db2e12d0ba55de7",
+      "width": 5,
+      "weight": 10.778,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "c50f03de30523e4540c25a0f0aa3375c660f921b56629bb77f229f3f56f3ae7c",
+      "width": 5,
+      "weight": 10.778,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       766.0166625976562,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       831.9500122070312,
+       88.5,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       927.0833129882812,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "c36a386748ef909fc557ed9c961d24c505db8ac454e6e164b19fa9069ca78899",
+      "width": 15,
+      "weight": 26.311,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "dc387da6304e09372d84bb7f77ca0c7d9931f7bb2de09f47e0e110874da8e64d",
+      "width": 15,
+      "weight": 26.311,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       766.0166625976562,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       831.9500122070312,
+       88.5,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       927.0833129882812,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "beae925ed4c5ada6d8b7f2dae3be4697fb8d9f7d29b4898bc754cebdb66ee343",
+      "width": 23,
+      "weight": 35.859,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "032c4da6b3e3459d7b6db38a5ac936233e58638ef1165c347670516a2cf6728a",
+      "width": 23,
+      "weight": 35.859,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       766.0166625976562,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       831.9500122070312,
+       88.5,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       927.0833129882812,
+       88.86666870117188,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "24115ae2042fa3de0d296e990e43eeab3e963652bae1752be557de232e8538f1",
+      "width": 23,
+      "weight": 32.748,
+      "size": [
+       91,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "765be934c205ed8d033548b3e8adc1a35432cfc509563d45223636539fff88fc",
+      "width": 23,
+      "weight": 32.748,
+      "size": [
+       187,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "firefox-1280-d1": {
+   "browser": "firefox",
+   "version": "153.0",
+   "view": [
+    1280,
+    720,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1016.9000244140625,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       1082.8333740234375,
+       90.89999389648438,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       1177.9666748046875,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "45106293e7f36372bd210b384c0db88dd7f41d4bcc5d02635b43efadba4543b6",
+      "width": 23,
+      "weight": 36.067,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "9795cd5618c436b1dc963dd45669e62e519c63942fd0a5767c4a76edabe43fac",
+      "width": 23,
+      "weight": 36.067,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1016.9000244140625,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       1082.8333740234375,
+       90.89999389648438,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       1177.9666748046875,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "c8049907d1e5608c08bdbe90a99414752642334f3ae8194526b775f80bc8a2e3",
+      "width": 23,
+      "weight": 35.77,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "6eab13df9e356156b82d14dea17fd3a4e326e274b28b34bbf9d019ae44d76df5",
+      "width": 23,
+      "weight": 35.77,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1016.9000244140625,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       1082.8333740234375,
+       90.89999389648438,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       1177.9666748046875,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "617cad17df2bb89f969f18bff5bed144271fbb15317c7806adf4bad206f5694d",
+      "width": 15,
+      "weight": 24.4,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "e8f95d23e29b70b3c598b9016a46e831b1fa27b5ae7f6ef86e689bc28a515ca1",
+      "width": 15,
+      "weight": 24.4,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1016.9000244140625,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       1082.8333740234375,
+       90.89999389648438,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       1177.9666748046875,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "32edfddda2cbe341fb7de56eafc7e02a60e3b3d51645aced42e5cafe2bc76cf7",
+      "width": 23,
+      "weight": 34.533,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "9c6c00a5eebf6523787e0e8b674e5f6bfdacbc0dc33e0dc63cc64de06fc34e83",
+      "width": 23,
+      "weight": 34.533,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1016.9000244140625,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       1082.8333740234375,
+       90.89999389648438,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       1177.9666748046875,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "c0385777ceb69b1dc6231ea3fe643723688dd6150cea6396fba10a6f58e2a775",
+      "width": 23,
+      "weight": 36.333,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "2a1ddb8a70596a1c686fa014e33141f0d1a28fc537b436f54606faeecb26a5fa",
+      "width": 23,
+      "weight": 36.333,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1016.9000244140625,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       1082.8333740234375,
+       90.89999389648438,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       1177.9666748046875,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "13672a2ffb42285de7cab7ec2c90eb47f5c3f27bc9ea9a8e46fd250cb809bc26",
+      "width": 5,
+      "weight": 10.778,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "822ee20e2ef51ec240149ce714f9fc20adc05310eb4fa4e56698210831842dcb",
+      "width": 5,
+      "weight": 10.778,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1016.9000244140625,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       1082.8333740234375,
+       90.89999389648438,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       1177.9666748046875,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "cb4f1886da28da0a1a7981a9ebb2e6be13b8abb356673cb3874e835cc39f43f4",
+      "width": 15,
+      "weight": 26.311,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "e46e5fb8724fe63e3d3770543d727466803e073946067584b215c1ca4a7e921c",
+      "width": 15,
+      "weight": 26.311,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1016.9000244140625,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       1082.8333740234375,
+       90.89999389648438,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       1177.9666748046875,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "91c460c5688c289940aa0a8bf93d8c15e53b724d6f6fe66bbaf090a3dac4523b",
+      "width": 23,
+      "weight": 35.252,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "737256bed1f7bd0878c318a7f373ffe5326ab9027c882b3ded87c5d0be4d1c6f",
+      "width": 23,
+      "weight": 35.252,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1016.9000244140625,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ],
+      [
+       1082.8333740234375,
+       90.89999389648438,
+       89.13333129882812,
+       44.75,
+       true
+      ],
+      [
+       1177.9666748046875,
+       91.26666259765625,
+       59.93333435058594,
+       44,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "38771f70aa2d9f52eb3b9c341da4cf38a6042f932d96ce5d185922616625ae38",
+      "width": 23,
+      "weight": 33.319,
+      "size": [
+       90,
+       46
+      ]
+     },
+     "reference": {
+      "sha256": "b648abca9698aee9b9b18f7ecb511ad09ab1fa4a1426fcb0a8f2809bbc170a1f",
+      "width": 23,
+      "weight": 33.319,
+      "size": [
+       186,
+       46
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "firefox-1366-d1": {
+   "browser": "firefox",
+   "version": "153.0",
+   "view": [
+    1366,
+    768,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1094.2833251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ],
+      [
+       1162.0999755859375,
+       93.16667175292969,
+       91.76666259765625,
+       45.98332214355469,
+       true
+      ],
+      [
+       1260.0333251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "66f986278177f6b32817c4f2c924e5373170615433526858519f4f4024be037b",
+      "width": 23,
+      "weight": 37.237,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "1440fb7edc76e3915f2b9479aa209c9027fa38582f0d87effa22675538408cab",
+      "width": 23,
+      "weight": 37.237,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1094.2833251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ],
+      [
+       1162.0999755859375,
+       93.16667175292969,
+       91.76666259765625,
+       45.98332214355469,
+       true
+      ],
+      [
+       1260.0333251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "81598ef6309e4d2f131c06db7c02dc4a226e97079af4c670b902bf23db4953d2",
+      "width": 23,
+      "weight": 38.844,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "b33aeb393a0fe008031364fd80fb2ec136e2d9acadc1c6f950fa253faf7910c7",
+      "width": 23,
+      "weight": 38.844,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1094.2833251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ],
+      [
+       1162.0999755859375,
+       93.16667175292969,
+       91.76666259765625,
+       45.98332214355469,
+       true
+      ],
+      [
+       1260.0333251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "59c51677475bf565a1b920bde50ae984edc46f6e50c73350786a030dc33386b9",
+      "width": 16,
+      "weight": 27.578,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "18c471fc46e476887b3398976b34ec883dc5fe12c599f9d7092ff8adfb9951df",
+      "width": 16,
+      "weight": 27.578,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1094.2833251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ],
+      [
+       1162.0999755859375,
+       93.16667175292969,
+       91.76666259765625,
+       45.98332214355469,
+       true
+      ],
+      [
+       1260.0333251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "10797f691652dbb6ce40a4268b4107f68da359003e4839081b5342427da9ed0e",
+      "width": 23,
+      "weight": 37.704,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "5b13fe3ca036daf2871afd2a371c3717c5444e2e4c1d47de715437cd96749128",
+      "width": 23,
+      "weight": 37.704,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1094.2833251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ],
+      [
+       1162.0999755859375,
+       93.16667175292969,
+       91.76666259765625,
+       45.98332214355469,
+       true
+      ],
+      [
+       1260.0333251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "659b1265f0da23fcde98a1fcb363418f5aa90fa4ad05846a47197b3b3225aba8",
+      "width": 23,
+      "weight": 37.074,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "f3f6004a8816a88fc7bfc220a9c846160c3a4a22890fd5a0d1baf537aae0a162",
+      "width": 23,
+      "weight": 37.074,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1094.2833251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ],
+      [
+       1162.0999755859375,
+       93.16667175292969,
+       91.76666259765625,
+       45.98332214355469,
+       true
+      ],
+      [
+       1260.0333251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "f64a792229a6e26539baac35bfd8eb982171405b103a2eb4f1c49909f91a8d03",
+      "width": 6,
+      "weight": 12.837,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "28a5ccab0695600eaf3cf3a8529c4531a1fe5b2096e3d01c038d1f46e4a5a378",
+      "width": 6,
+      "weight": 12.837,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1094.2833251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ],
+      [
+       1162.0999755859375,
+       93.16667175292969,
+       91.76666259765625,
+       45.98332214355469,
+       true
+      ],
+      [
+       1260.0333251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "ada2e46b8e564dfec089053b06b1bc7e31a5fe2d356f379d1db0d9340777bd69",
+      "width": 16,
+      "weight": 29.911,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "a33845af9ea00322c5a7c6cd46832aa292f17e26b279fb82f3280aae2bde9d44",
+      "width": 16,
+      "weight": 29.911,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1094.2833251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ],
+      [
+       1162.0999755859375,
+       93.16667175292969,
+       91.76666259765625,
+       45.98332214355469,
+       true
+      ],
+      [
+       1260.0333251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "270988af0f2b6406d8f01f9a4282b30e5859cb65183ee0f6ec340e36f7c5c161",
+      "width": 23,
+      "weight": 37.615,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "31aa2477376678b0cf173641d956f8240f48525f232b0ef7fbb2cd8fb355710d",
+      "width": 23,
+      "weight": 37.615,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1094.2833251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ],
+      [
+       1162.0999755859375,
+       93.16667175292969,
+       91.76666259765625,
+       45.98332214355469,
+       true
+      ],
+      [
+       1260.0333251953125,
+       93.96665954589844,
+       61.649993896484375,
+       44.38334655761719,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "85a6a53e1d94cd78f665cfec22f7eba773b14cd9f36c195ee180543f26078edf",
+      "width": 23,
+      "weight": 37.911,
+      "size": [
+       92,
+       47
+      ]
+     },
+     "reference": {
+      "sha256": "dd3dd872a9bdb92784f7d34f8407f22d244d13ca3df9afcd9c1ff473a8560042",
+      "width": 23,
+      "weight": 37.911,
+      "size": [
+       188,
+       47
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "firefox-1536-d1.25": {
+   "browser": "firefox",
+   "version": "153.0",
+   "view": [
+    1536,
+    864,
+    1.25
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1173.13330078125,
+       105.41667175292969,
+       69.26666259765625,
+       49.916656494140625,
+       true
+      ],
+      [
+       1249.3333740234375,
+       104.64999389648438,
+       103.36666870117188,
+       51.4666748046875,
+       true
+      ],
+      [
+       1359.63330078125,
+       105.41667175292969,
+       69.28334045410156,
+       49.916656494140625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "6adf00f630a694ce8ed86fce23a715955e96b05411764d34a477e105afe294ee",
+      "width": 33,
+      "weight": 70.652,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "614fd5d66c6809231368ef9e4f8c2f284fded6dae61c3e4c733b9e0fe03c5175",
+      "width": 33,
+      "weight": 70.652,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1173.13330078125,
+       105.41667175292969,
+       69.26666259765625,
+       49.916656494140625,
+       true
+      ],
+      [
+       1249.3333740234375,
+       104.64999389648438,
+       103.36666870117188,
+       51.4666748046875,
+       true
+      ],
+      [
+       1359.63330078125,
+       105.41667175292969,
+       69.28334045410156,
+       49.916656494140625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "5d6ecc5593a738cf02c7e8773c8667618e471c4f7a33f66c2210ada5e3e287a0",
+      "width": 33,
+      "weight": 88.207,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "adcf5700ccb0f60e8886d2322af4e7ca87e229e02fe2dd0d6b857d72eb802042",
+      "width": 33,
+      "weight": 88.207,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1173.13330078125,
+       105.41667175292969,
+       69.26666259765625,
+       49.916656494140625,
+       true
+      ],
+      [
+       1249.3333740234375,
+       104.64999389648438,
+       103.36666870117188,
+       51.4666748046875,
+       true
+      ],
+      [
+       1359.63330078125,
+       105.41667175292969,
+       69.28334045410156,
+       49.916656494140625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "42dff48e4211b8b9acf2bda639f8ae3a285cd188084d35dabfade01ee163d3a3",
+      "width": 22,
+      "weight": 62.074,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "3fcdc54e6ac608302507b3dba708bfbc6182627436c64ced1c68c6620ab90605",
+      "width": 22,
+      "weight": 62.074,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1173.13330078125,
+       105.41667175292969,
+       69.26666259765625,
+       49.916656494140625,
+       true
+      ],
+      [
+       1249.3333740234375,
+       104.64999389648438,
+       103.36666870117188,
+       51.4666748046875,
+       true
+      ],
+      [
+       1359.63330078125,
+       105.41667175292969,
+       69.28334045410156,
+       49.916656494140625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "caee7123c1399cd84918aafe4261817228b39f1be0b1b816dba3693a951f28dd",
+      "width": 33,
+      "weight": 88.696,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "2331022780c603e361c9c5064fc71e5aaa564ada450f00d433e586e62c4cd9d5",
+      "width": 33,
+      "weight": 88.696,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1173.13330078125,
+       105.41667175292969,
+       69.26666259765625,
+       49.916656494140625,
+       true
+      ],
+      [
+       1249.3333740234375,
+       104.64999389648438,
+       103.36666870117188,
+       51.4666748046875,
+       true
+      ],
+      [
+       1359.63330078125,
+       105.41667175292969,
+       69.28334045410156,
+       49.916656494140625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "de17626ec6e65865e51d52f217e1a2443a10b6f6d52d7ddc4c9ede85d8fb4a59",
+      "width": 33,
+      "weight": 80.519,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "b7b9e228e76000088fdfb18e86ffb9223d6ad406ee3f407eb39443e9d9e75e18",
+      "width": 33,
+      "weight": 80.519,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1173.13330078125,
+       105.41667175292969,
+       69.26666259765625,
+       49.916656494140625,
+       true
+      ],
+      [
+       1249.3333740234375,
+       104.64999389648438,
+       103.36666870117188,
+       51.4666748046875,
+       true
+      ],
+      [
+       1359.63330078125,
+       105.41667175292969,
+       69.28334045410156,
+       49.916656494140625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "4f3daaad70bbb5532d3d51a903eb029e9a81386a46615e5b2cc7c718c811e9c4",
+      "width": 8,
+      "weight": 20.548,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "669ecd8f8206a0f244295ae72b51493478dbe17c28a9f69f94fe73cd716e291c",
+      "width": 8,
+      "weight": 20.548,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1173.13330078125,
+       105.41667175292969,
+       69.26666259765625,
+       49.916656494140625,
+       true
+      ],
+      [
+       1249.3333740234375,
+       104.64999389648438,
+       103.36666870117188,
+       51.4666748046875,
+       true
+      ],
+      [
+       1359.63330078125,
+       105.41667175292969,
+       69.28334045410156,
+       49.916656494140625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "c197c4694380959cda1ea13b0570ee1c84897f2fb94e582cc9e90c5be8597e8f",
+      "width": 22,
+      "weight": 67.17,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "55ffc4400944c5c2b0a7ec149314ebe367948db25b399ddbe60cdfcd9468664f",
+      "width": 22,
+      "weight": 67.17,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1173.13330078125,
+       105.41667175292969,
+       69.26666259765625,
+       49.916656494140625,
+       true
+      ],
+      [
+       1249.3333740234375,
+       104.64999389648438,
+       103.36666870117188,
+       51.4666748046875,
+       true
+      ],
+      [
+       1359.63330078125,
+       105.41667175292969,
+       69.28334045410156,
+       49.916656494140625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "c8aa6b79182bbfef2d3659a7423acabcbcdb771f7800ca3add1769bd305b9663",
+      "width": 33,
+      "weight": 74.681,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "0d7098a986c86d2b46d11821ecbbf8b4b43d46b732d87a66139251ad1e26cca5",
+      "width": 33,
+      "weight": 74.681,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1173.13330078125,
+       105.41667175292969,
+       69.26666259765625,
+       49.916656494140625,
+       true
+      ],
+      [
+       1249.3333740234375,
+       104.64999389648438,
+       103.36666870117188,
+       51.4666748046875,
+       true
+      ],
+      [
+       1359.63330078125,
+       105.41667175292969,
+       69.28334045410156,
+       49.916656494140625,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "22ffe6b3581d539776e293bfe08fb8246ba3cc0c97db688174c4eee3a5623468",
+      "width": 33,
+      "weight": 72.4,
+      "size": [
+       130,
+       66
+      ]
+     },
+     "reference": {
+      "sha256": "8ef1623448a08d377daad89bc77bb066e4e5d0d18de4d5da714d6fd28deb8afe",
+      "width": 33,
+      "weight": 72.4,
+      "size": [
+       250,
+       66
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "firefox-1920-d1": {
+   "browser": "firefox",
+   "version": "153.0",
+   "view": [
+    1920,
+    1080,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "38926bf4caa3af74cafe4509b494473632cd1896e7b98583bbd12cccf0f7d108",
+      "width": 33,
+      "weight": 70.659,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "113d0cc0911af4ab1329b29ff2bfed199a6b5ce3de9f6acb51358a0d0ba8d3e5",
+      "width": 33,
+      "weight": 70.659,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "d5646b5ac1acacd1c4b9f83ce4200b1bedc736ec44798fa6c59d97aa9637bb01",
+      "width": 32,
+      "weight": 83.511,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "058be71a6400f7a073ad37be9b068a1eb719ebf74334468614adff3e5f2bc2aa",
+      "width": 32,
+      "weight": 83.511,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "d3b0956c6ddb8d02aa3cd7aff9e0b1387b5cb6014809a3c0372104e24c0f9644",
+      "width": 21,
+      "weight": 57.111,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "4ce10ff2918383816abfec322cae1fb0baf779820f28680de6d5a89675d32a7b",
+      "width": 21,
+      "weight": 57.111,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "51c80fec3d5788459500ddcfd70e5f851faffddcb2041b857f4b769a77a686fe",
+      "width": 32,
+      "weight": 83.496,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "3546f44177f016893c8002e43fe038e9e6ddb7ebf484cbc7ebebb721ba450dda",
+      "width": 32,
+      "weight": 83.496,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "0f6f15111eb42cd2343e0c118a69e27ee3c8b8550832863371c6466d42743b41",
+      "width": 32,
+      "weight": 76.244,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "3c868f270a0aefb59effcdd273a20b5fa9d942dbbac8d56be766a4af9ba586bf",
+      "width": 32,
+      "weight": 76.244,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "feb36a4834e28596062d5a42f765f378f1ba553cd2cebd3b1d88b455052b8bf5",
+      "width": 8,
+      "weight": 19.615,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "614a12a1769110afac0cd1b85928744eb733ad6e9dea78432a21e153acc4ffaf",
+      "width": 8,
+      "weight": 19.615,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "4bddfdf7399217cc48e542740be07735d72b89f4bdbeb3f95cd0adae501ab078",
+      "width": 21,
+      "weight": 63.311,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "10b81761b86db2f3a83cb14d863c6f51de1582b66422e3727a823ef31136664f",
+      "width": 21,
+      "weight": 63.311,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "da6035fea91ebfeb78d84d00edb3eeedd95fb556e8fcd9c55e362203f389b2eb",
+      "width": 32,
+      "weight": 72.681,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "97fbf85c7adf9121c80485d85d2c7a5271526a0d292e98f9a8263c382e59d772",
+      "width": 32,
+      "weight": 72.681,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "853912151862834bb0b6c3d1a6656c06625d31cfad3c9422f3ae09b6de5f983e",
+      "width": 32,
+      "weight": 72.296,
+      "size": [
+       126,
+       63
+      ]
+     },
+     "reference": {
+      "sha256": "922d597eb630c5029f3e5eb5ad532501d5df87aea8a484682578aa071d566b1b",
+      "width": 32,
+      "weight": 72.296,
+      "size": [
+       222,
+       63
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "firefox-1920-d2": {
+   "browser": "firefox",
+   "version": "153.0",
+   "view": [
+    1920,
+    1080,
+    2
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "0e1b3375bf77cac5faf34b75bb0845c749629d86158d624fbc62345b97c8aea9",
+      "width": 65,
+      "weight": 353.037,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "de0acd81740bb7871dc5814938ee0c2a584dcc600dd15a39be75a3b39afb946a",
+      "width": 65,
+      "weight": 353.037,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "87d8d62cde0b38925ec39a3312139df2628e3bdfa998046e213eed5b829f0a15",
+      "width": 64,
+      "weight": 422.674,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "cc9fda22209387b23f7cf38aad1213f245f4a574c526068ebc3be3c0ba7970e2",
+      "width": 64,
+      "weight": 422.674,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "20fba6507fd21bce634d4cb52df4d03432769842149419fe83dfb36b6b614a87",
+      "width": 42,
+      "weight": 306.259,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "44042626a3eff95221100f6f8ae43f03615072431fea59ba33171f9c83e78374",
+      "width": 42,
+      "weight": 306.259,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "5068b26f910f285a838cd79716120d92c391645fa5c3f1dce90243fc94fa7f43",
+      "width": 64,
+      "weight": 412.393,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "ef16c78476d2872fc30aa069a6c642a758185efd1c5639c24cdaa1835bb2c433",
+      "width": 64,
+      "weight": 412.393,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "c0ccecc8eb1d9f9dae63f0c53324f9bf550869484e0282cb34858c03f86f27a4",
+      "width": 64,
+      "weight": 374.548,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "1025d23eed5ca50756ad1dbad0fed5349603a4794733d4e0f0b288050471f758",
+      "width": 64,
+      "weight": 374.548,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "63deb7e4b968943cdf7c3e46e77cf7af1c44e9cb2adc2d644d949c2cd193b183",
+      "width": 17,
+      "weight": 107.837,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "78a1d5a8959b467388c092a2e36e6e56c648f78aa973818deb5d36790f1b0b3d",
+      "width": 17,
+      "weight": 107.837,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "14fe3308ec832bb51681af802789acf979189a81843b7e721aab6fbd5f728fe0",
+      "width": 42,
+      "weight": 332.881,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "f60c74639749f6783750570ef064aea617e95a991c0de20f93e7600161357fbd",
+      "width": 42,
+      "weight": 332.881,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "b11dd7d958d98393d0de49f2a129447fd07ed5126f05f2ce5fbc8c2182c3092a",
+      "width": 64,
+      "weight": 377.607,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "db6409b48f6cbd1e9e0e5a19359b4329ebe92e99d79cba029ab304b15fb839a3",
+      "width": 64,
+      "weight": 377.607,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1307.0999755859375,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ],
+      [
+       1399.2666015625,
+       124.69999694824219,
+       125.4666748046875,
+       61.850006103515625,
+       true
+      ],
+      [
+       1533.13330078125,
+       126.61666870117188,
+       83.76666259765625,
+       58,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "97fbde856f020dddd73899339930b0e112edd0ff0b175b4d3010678ade051f4c",
+      "width": 64,
+      "weight": 346.444,
+      "size": [
+       252,
+       126
+      ]
+     },
+     "reference": {
+      "sha256": "5bcb5c9700e94fac3add29227724324b22128984d80578476a78781dd5a832ee",
+      "width": 64,
+      "weight": 346.444,
+      "size": [
+       444,
+       126
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "firefox-2560-d1": {
+   "browser": "firefox",
+   "version": "153.0",
+   "view": [
+    2560,
+    1440,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       1725.050048828125,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ],
+      [
+       1842.36669921875,
+       161.43333435058594,
+       160.25,
+       78.23333740234375,
+       true
+      ],
+      [
+       2013.316650390625,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "fcf436701fd91b62b3c867f7be89660202000b9c6f90512f6447bf1c10b7a752",
+      "width": 41,
+      "weight": 140.533,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "a1f69df4bcf23140753df00e0a4613b0dd1e1a4ef2c7543d33668028c24f022d",
+      "width": 41,
+      "weight": 140.533,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       1725.050048828125,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ],
+      [
+       1842.36669921875,
+       161.43333435058594,
+       160.25,
+       78.23333740234375,
+       true
+      ],
+      [
+       2013.316650390625,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "d4e5884acb6416afae0ae63e6269f3aa101f23708a3ebbc2ec4ef5d713f2dcc7",
+      "width": 40,
+      "weight": 152.496,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "ea9c58663d0161824aa171aed1c5216e154f27c54e20a99cbddd84539bf0e009",
+      "width": 40,
+      "weight": 152.496,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       1725.050048828125,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ],
+      [
+       1842.36669921875,
+       161.43333435058594,
+       160.25,
+       78.23333740234375,
+       true
+      ],
+      [
+       2013.316650390625,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "f2c08671d0ff4dbf87dbf2e9d4de3bacce01dff89b7aeb4539fc299763adc278",
+      "width": 27,
+      "weight": 107.081,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "b352bfbf8cc1adc5e90b0f91f75d9ea671e36bae5a4aac6819d9638ca5d7cec2",
+      "width": 27,
+      "weight": 107.081,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       1725.050048828125,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ],
+      [
+       1842.36669921875,
+       161.43333435058594,
+       160.25,
+       78.23333740234375,
+       true
+      ],
+      [
+       2013.316650390625,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "6b9c04d08d67ef1620712a6ded9d3bb507efc725e7ac087285414ab3a7f8ce94",
+      "width": 40,
+      "weight": 152.185,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "1eefbc0c345e01fdc6b47be8410590b36c58bb38002f44a9140d77895deade9e",
+      "width": 40,
+      "weight": 152.185,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       1725.050048828125,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ],
+      [
+       1842.36669921875,
+       161.43333435058594,
+       160.25,
+       78.23333740234375,
+       true
+      ],
+      [
+       2013.316650390625,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "6dcc0425cf057f19b18a3710141c2dceeeb888ca5f6a8cc225b718d33c9c3ed6",
+      "width": 40,
+      "weight": 142.222,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "f85923d50631e65b5409eb9a498ab62a58715bef850684b9fc661fa85c9218f7",
+      "width": 40,
+      "weight": 142.222,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       1725.050048828125,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ],
+      [
+       1842.36669921875,
+       161.43333435058594,
+       160.25,
+       78.23333740234375,
+       true
+      ],
+      [
+       2013.316650390625,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "9487ce0ad100ef6acdd2211d0979c5218018b661b61b05d0017ee4caf85e55ff",
+      "width": 11,
+      "weight": 44.007,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "79e5caecd95c78d61bb74fcef889d200ea94a236015bbb9212a55758c4aba0d7",
+      "width": 11,
+      "weight": 44.007,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       1725.050048828125,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ],
+      [
+       1842.36669921875,
+       161.43333435058594,
+       160.25,
+       78.23333740234375,
+       true
+      ],
+      [
+       2013.316650390625,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "4ffb0488a32e33536b6ca9bf773975b2e0d4700ac957a796d46cc5c6050eb912",
+      "width": 27,
+      "weight": 114.467,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "09b14cf3731b4984c5d75d273643e3d727778c0e8d11c512a26f02f44786a56d",
+      "width": 27,
+      "weight": 114.467,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       1725.050048828125,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ],
+      [
+       1842.36669921875,
+       161.43333435058594,
+       160.25,
+       78.23333740234375,
+       true
+      ],
+      [
+       2013.316650390625,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "ec7393ae65446140e168b6a129d35e7e5837d73095135a4976b095ac4b508978",
+      "width": 40,
+      "weight": 141.963,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "e03a9532e9bf89739cb9fa751863b04c49c21be9341170c0177638fbebf4b664",
+      "width": 40,
+      "weight": 141.963,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       1725.050048828125,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ],
+      [
+       1842.36669921875,
+       161.43333435058594,
+       160.25,
+       78.23333740234375,
+       true
+      ],
+      [
+       2013.316650390625,
+       162.8333282470703,
+       106.61666870117188,
+       75.43333435058594,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "7164a62f8261c32fd1f86f23989307a203d1e4634ac5821055174d663d0720cd",
+      "width": 40,
+      "weight": 134.963,
+      "size": [
+       161,
+       79
+      ]
+     },
+     "reference": {
+      "sha256": "46a6d0b78242314f5ee046a7fae702113189bfe1aaa200d291a0b95412a8b880",
+      "width": 40,
+      "weight": 134.963,
+      "size": [
+       257,
+       79
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  },
+  "firefox-3840-d1": {
+   "browser": "firefox",
+   "version": "153.0",
+   "view": [
+    3840,
+    2160,
+    1
+   ],
+   "external": [],
+   "errors": [],
+   "snapshots": [
+    {
+     "pdf": 114,
+     "boxes": [
+      [
+       2586.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ],
+      [
+       2762.699951171875,
+       241.60000610351562,
+       241.18333435058594,
+       116.34999084472656,
+       true
+      ],
+      [
+       3019.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "daaa1f86491948743b3c47113b49300118e821e0301d448bf3893e0261505393",
+      "width": 61,
+      "weight": 325.378,
+      "size": [
+       242,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "00acc5662a01099a7cf8d72859e570a64e40ce43f8ec1c52ac68f2b8a6144de8",
+      "width": 61,
+      "weight": 325.378,
+      "size": [
+       338,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 108,
+     "boxes": [
+      [
+       2586.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ],
+      [
+       2762.699951171875,
+       241.60000610351562,
+       241.18333435058594,
+       116.34999084472656,
+       true
+      ],
+      [
+       3019.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "13ad7aa14625b7d5d3bda6f06fa4d41701c7932fa5c5782f563dac7cdad187a7",
+      "width": 61,
+      "weight": 384.8,
+      "size": [
+       242,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "1a069e6234a4740de68d764affc006902fba3589e86595ae57ab03c9e5ed3850",
+      "width": 61,
+      "weight": 384.8,
+      "size": [
+       338,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 99,
+     "boxes": [
+      [
+       2586.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ],
+      [
+       2762.699951171875,
+       241.60000610351562,
+       241.18333435058594,
+       116.34999084472656,
+       true
+      ],
+      [
+       3019.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "fbff6ae5935ac8506574c888b3e7c2440df22322263a1f43a0e45631a7accbcf",
+      "width": 40,
+      "weight": 276.022,
+      "size": [
+       242,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "9a839f8cb2f9f15de91ad4f7172dadaea18ecdaa836b915ac9aa8e86bfbc2c7d",
+      "width": 40,
+      "weight": 276.022,
+      "size": [
+       338,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 100,
+     "boxes": [
+      [
+       2586.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ],
+      [
+       2762.699951171875,
+       241.60000610351562,
+       241.18333435058594,
+       116.34999084472656,
+       true
+      ],
+      [
+       3019.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "d5ab22d311e2dc4a5ce55d58cd1ba627acb9a5890b502492b3993bbbe2ef8ca3",
+      "width": 61,
+      "weight": 376.556,
+      "size": [
+       242,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "6d4981dd260694dd73c4e51b04d56fca3ddd6f6a3e71982ac5254bc678abd459",
+      "width": 61,
+      "weight": 376.556,
+      "size": [
+       338,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 152,
+     "boxes": [
+      [
+       2586.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ],
+      [
+       2762.699951171875,
+       241.60000610351562,
+       241.18333435058594,
+       116.34999084472656,
+       true
+      ],
+      [
+       3019.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "1aa759c536ec1d39f1ae76b9b93a4db5f028963f04b129fee4f8fbb23f3e1110",
+      "width": 61,
+      "weight": 345.215,
+      "size": [
+       242,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "11c369d96af3823caad6624bdb3ab17c71d31d657e92b7ab3797977d3fcdbbfc",
+      "width": 61,
+      "weight": 345.215,
+      "size": [
+       338,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 1,
+     "boxes": [
+      [
+       2586.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ],
+      [
+       2762.699951171875,
+       241.60000610351562,
+       241.18333435058594,
+       116.34999084472656,
+       true
+      ],
+      [
+       3019.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "4f9f268f53a93e531c904327a9fcc6a6b2407424c822e41822e54c081a18a436",
+      "width": 16,
+      "weight": 102.074,
+      "size": [
+       242,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "f73abe080900453ba6820d6d2fff24e81be360c9b0d58513fe04d05c5ae0a009",
+      "width": 16,
+      "weight": 102.074,
+      "size": [
+       338,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 88,
+     "boxes": [
+      [
+       2586.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ],
+      [
+       2762.699951171875,
+       241.60000610351562,
+       241.18333435058594,
+       116.34999084472656,
+       true
+      ],
+      [
+       3019.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "314c9c91b6471edbf35bf90f43126351c0ee14f80dad5935bd5f5ceefd850ceb",
+      "width": 40,
+      "weight": 295.356,
+      "size": [
+       242,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "f6fdac4f4bced2a458ebafe97abb8b9213b05465cb965321fd9142e8a7462739",
+      "width": 40,
+      "weight": 295.356,
+      "size": [
+       338,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 118,
+     "boxes": [
+      [
+       2586.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ],
+      [
+       2762.699951171875,
+       241.60000610351562,
+       241.18333435058594,
+       116.34999084472656,
+       true
+      ],
+      [
+       3019.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "88423813acead573a17bba3fb13cc5b87ebddfc91325e15377cf9c3b352ac264",
+      "width": 61,
+      "weight": 348.533,
+      "size": [
+       242,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "34c91a78ec491f2c1f18064eb60397153603257ef0956e7b2806801dd5819b66",
+      "width": 61,
+      "weight": 348.533,
+      "size": [
+       338,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    },
+    {
+     "pdf": 147,
+     "boxes": [
+      [
+       2586.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ],
+      [
+       2762.699951171875,
+       241.60000610351562,
+       241.18333435058594,
+       116.34999084472656,
+       true
+      ],
+      [
+       3019.933349609375,
+       243.1999969482422,
+       159.71665954589844,
+       113.13333129882812,
+       true
+      ]
+     ],
+     "actual": {
+      "sha256": "b4fc05f5111b739e704631c2ee540159cf4885fc50edcc9a0058ea63be566ce0",
+      "width": 61,
+      "weight": 319.385,
+      "size": [
+       242,
+       117
+      ]
+     },
+     "reference": {
+      "sha256": "6b6a75a897d5bdc15aee06048b056cf88e48948c7e045ff5ab6cdbc6746d9376",
+      "width": 61,
+      "weight": 319.385,
+      "size": [
+       338,
+       117
+      ]
+     },
+     "weightRatio": 1.0,
+     "widthDelta": 0,
+     "passed": true
+    }
+   ],
+   "rejected": [],
+   "moves": [
+    [
+     0,
+     147
+    ],
+    [
+     153,
+     147
+    ],
+    [
+     2.5,
+     147
+    ],
+    [
+     "",
+     147
+    ],
+    [
+     "pv:-1",
+     146
+    ],
+    [
+     "pv:1",
+     147
+    ]
+   ],
+   "returned": true
+  }
+ }
+}

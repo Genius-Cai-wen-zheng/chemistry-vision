@@ -1,0 +1,425 @@
+{
+ "version": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "before": {
+  "version": "1.0.0",
+  "build": "fb37c21bd6369d8c",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "status": {
+  "基准": {
+   "通过": 38
+  },
+  "项目": {
+   "通过": 11224
+  },
+  "附加反例": {
+   "通过": 11
+  },
+  "模拟性能": {
+   "通过": 16,
+   "失败": 8
+  },
+  "现场": {
+   "待实机验证": 8
+  }
+ },
+ "batches": {
+  "science48": {
+   "基准": {
+    "通过": 38
+   },
+   "项目": {
+    "通过": 4113
+   }
+  },
+  "classroom": {
+   "项目": {
+    "通过": 1481
+   },
+   "附加反例": {
+    "通过": 9
+   }
+  },
+  "模拟性能": {
+   "模拟性能": {
+    "通过": 9,
+    "失败": 3
+   }
+  },
+  "layouts": {
+   "项目": {
+    "通过": 644
+   }
+  },
+  "playback": {
+   "项目": {
+    "通过": 2273
+   }
+  },
+  "source": {
+   "项目": {
+    "通过": 347
+   }
+  },
+  "local": {
+   "项目": {
+    "通过": 648
+   }
+  },
+  "slides": {
+   "项目": {
+    "通过": 186
+   },
+   "附加反例": {
+    "通过": 2
+   }
+  },
+  "stability": {
+   "项目": {
+    "通过": 48
+   },
+   "模拟性能": {
+    "失败": 5,
+    "通过": 7
+   }
+  },
+  "export": {
+   "项目": {
+    "通过": 115
+   }
+  },
+  "media": {
+   "项目": {
+    "通过": 1369
+   }
+  },
+  "真机": {
+   "现场": {
+    "待实机验证": 8
+   }
+  }
+ },
+ "inputs": {
+  "课本、源数据或临时演示夹具": 77,
+  "发行清单": 338,
+  "与发行页图逐字节一致": 3,
+  "只保留输入哈希": 6,
+  "隔离复验的构建标记": 1,
+  "Linux x64": 1,
+  "Windows x64": 1,
+  "入口命令": 3
+ },
+ "supplements": [],
+ "changedCriteria": [],
+ "issues": [],
+ "files": {
+  "baseline": "bf2ad633e29b574cc10b4b6ced01e27c92be8d9929d25c13ef54bf6faeda7f36",
+  "models": "f0cec117ced741384b520e143a6ad0ff2b962d6e9dc142db6bccb002271a0432",
+  "crystals": "236b72bac7ef1dafb6be4e921d96c833794852594eeeb3898a26d5a577b4696a",
+  "secondary": "c98c8bb73df2106adee08597427a56dc45333a3860e5c5ccc128207077ce759c",
+  "crystal-pairs": "84d4c8d85b7b4bac9092a184a2e91aa0f0bdf9f967317a33ffc956ff2039c5e1",
+  "material-values": "d0fa842ac863fbb79d2ec0561b3c0080e56ac0c7c5b337050c9de10ad0bdeb6b",
+  "textbook-examples": "a94dff4aa7f2958f661f9f97473ad6680a537b15d14b7e5ab404eb5245cdbb66",
+  "reactions": "70b4d613d5960480eece706fb377a6643feefb5e78e1d25695ea1a97d485d4b5",
+  "books": "755d0ff1e6487b4e718501f3f5086f828b3f832bf33fbd794de4d065ef6e093d",
+  "explore": "d7bbda533238e2620bc69defe09e54569720fe4384828f6467ea84d68846a8cd",
+  "board": "183c07c3b6d3a33be8b394884b8aa13421b14cac08a55c37f0859d872f442a9b",
+  "conditions": "859e96219e316b5d39d47ab74fde92b48df4d9e0cd89f05ecd131152362b7b1b",
+  "categories": "279f43cf453adbeabc58ebbf847d220b6c796706add5173b69686e9f3098eda8",
+  "monomer": "46bfabc3688f103682790b8f89d8e055c5d895243eee483bca95bd9065a2b4c9",
+  "diagram-labels": "0fc5cac59b25feb6999d3b7ec9e758df0ca717aa1149a8cc567e5dbc8b6ebfa2",
+  "dynamics": "de200df481c0765b4953154cfdef1563e1e0b92a081afc29b18f6291a76ac3a6",
+  "crystal-touch": "e01a82790a3119181b865bbc947356e5835fa1239d67dfe5647788d2f4d30f3f",
+  "ice-ih": "5bc7792d879345d40af82735cfcdd24ccf9fe7dfaac0cd6388321cc6ad8807ee",
+  "lattice": "343c89c4c3825040d36094af308b119a20b44839b7f461493bd4ded6ee7b59b8",
+  "units": "2843168b276cd0029d4aa546f486d513e2d9557af9f41abdb0a459484416a48d",
+  "fragment-touch-webgl": "e1c02a02e312374266510063126861e22fcf31e2d098d7a801dfac7693d487a3",
+  "fragment-touch-auto": "0683dd6fa4322023c050dbaa5e0f63026dfed438887b52c570167286f0542b9b",
+  "readouts-webgl": "73c71edb1117ef6c4279ac27950a4cfaa1cd3c27c743df5c17d85ee0a586d108",
+  "readouts-auto": "f777765145a69c0d59a3bc4624d302ce9e2c413b74c4af53dd389ea54e23c8c8",
+  "solid-readings-webgl": "e5218f13cd57ec9a13ea9b1b29d9abd63189b512e5b3fced7a977feb3b24bd07",
+  "solid-readings-auto": "caa403d154781c9587e9d09b193c3bbbb684dcc17407dc503edddcd43865a74f",
+  "field-export": "51df7a5b082fd7c90315b686d927d2fb6977807709311b91ea2a4ebc001ae979",
+  "simulation": "cfbcbd41144e8ce48eae601e65d529ed37ec69b18e3dce55e9de43c5336069c0",
+  "browser-modes": "f34be0d10bc2f5c0b29b2b0320c0b50c8294aec5a54e82c7d951641bb42920e6",
+  "renderer": "2cd05f70f234e75d908e4a5d3f0fccee673486778d964f81e22a6f88fbaee56c",
+  "depth-auto": "f65bbfb35872c174b740af24676a48f9a719efd40c4862bdc54be9d5c90130e8",
+  "depth-canvas": "a29054f3e4173fdbfe563b637207bc3ea0fdc622c8091d02644f75a1d442147b",
+  "depth-webgl": "23a22d9e961f305c81edb1cdaa9c6477ebe38613a4dc4a6dd529a0dbeed7e1a2",
+  "mesh": "d476a51aceb1ee9670d606684aed4f53116b59dcd043ce0e75f664fc6ef49f39",
+  "library": "da2c527c90cd4e310edd572fdee06981e99a7c33fa47a6946f06bb6bc970d887",
+  "layout": "f23729d6acd97da4facc5b3746a656f2cec8f239b900b15d9f4aea6df93265af",
+  "overlays": "799fe1a8b19707686f0105263b526aa5323107e444379ae8c25bbe8d163bb193",
+  "sweep": "b897a36504326b62be24b2014915294ff78e466b72ec4f030e3e5614245631cf",
+  "semantics": "0e59c2427c429dc098b6c82f7e08832deba727f93a4f410b6b8f8d98dd62db93",
+  "panels": "8a31425216696206338845cad04a4c6d9be65b6b4e201f08cfa062465d28823d",
+  "review-sources": "f11c8e29fcac227b6a7ad348dbfd4755708325a9c52833fe46f676e8d2c43575",
+  "step-pages": "26a79362c541714b4483ebf3a5e30471f5a46f3db8c4b48e5cabd3c4b86ac501",
+  "step-html": "39932c6d4b040f9f4a71e916d8bbddfa8e4f75bf401630dd499847c18609f9e1",
+  "printed-pages": "ab08c8305010c43da79fdfd82eefe4914880f891865eec02d8ef3e4a0d7b34cb",
+  "launchers": "057faf9637be7808dd1441830d37938e3ed30419157d1c49007ce3ffb31376d6",
+  "lesson-files": "3fdba6a048f5cabe05296a2645e390496a34fc623a6c57f1de23ce7426135dd7",
+  "lesson-layout": "5604a38185ca22ba93a2858fb63dea12a8321931cb7ee69058f6e432deb21bec",
+  "lesson-offline": "0bb4af49d55f6de3ce45c32e9317dde99a24e250766a8d65a3bbcd402fdf84cd",
+  "lesson-touch": "b5fb80ff38e76e3584457a5afa758b16c7cb71404057d05aa85267117b3e7ce8",
+  "pen-repeat": "c71833db6e36666fa61ab49477ae378b469101cab8bf59bd7317cc983e495638",
+  "pen-guards": "fe59f3d61ff762ab78b49df0dfbcf7c5dfcdeec94a98346662d4fb4acc144553",
+  "pen-actions": "f93f231119aaeb09c4fe1871525e683d59616ab14c7ca9774cc0c862412ef335",
+  "pen-noclick": "25b4908d829dc0522d0ca90671bd1c4e15d1cad9284d6c7f98c7fccaf84ec49a",
+  "touch-auto": "d460c2335af1881cb36a02a98b363f3625e4495c13b767f9559d8dbfe998964e",
+  "touch-canvas": "cb07d404179edd57803b2f07d7af2965db9990c32a7fa70f8faed0f8da12cae1",
+  "touch-webgl": "d946066fecf000fef4f0d5ffb5962955f398bfef53bb6b6ec7b6752c56e7a0eb",
+  "presentation": "063ee32cd54e42237087f7700e7d8d045f0cbd883002e4a2f67f3a29fad36869",
+  "portable": "dbfd4771329707bef045b8449d427b331ddcde1046b57cb8cc7de751c6ad56df",
+  "step-references": "495bb9e4715b874d35a639ac72035a0b5bedeb70711fb0e716756cb721e1773c",
+  "inline-export": "69979e6ec639ede829b3b0721ea8699870643f895e62c835fe281432f57cda2b",
+  "inline-view": "a5b665e36a9afa89fe7858a5c390446ed16fab5e4e58d67bec5ca7d2bf860a3c",
+  "inline-gestures-auto": "28d98f222f88bf14911ebb80b9c895d99fa1f2fac8d3e3914ac7848c5522d37c",
+  "inline-gestures-canvas": "07db3670fa40f1d92114dac694937264e01a2488cbc126ea47d23c3ce11cdb69",
+  "inline-gestures-webgl": "d66af8edb0b603c38fffcaeacb976e901b484f415d99a7b8eaa3fec6368a4cd7",
+  "app-pen": "d8fae58c5a9c8f12dedb65da97d99b3148a73dd7d14bbd62c8217a337cc2f24c",
+  "app-fast": "7374e6b0bb2863a8b20080e88a8b79c625dc5fd22554e20a2694a48ded5bcf82",
+  "media": "5fcbe45db079a9c0d023604f335a5194a13c0f836b80b7055cef16f2b4706558",
+  "cold-recheck": "93f19a73aa87de54067953512edf2f1760f387fd3d24f34f113a612d01b03591",
+  "overlay-replay": "433d139363761375fb14acb3d20bc214a633ad7ba02c6fc877e2e0fd1379f7a9",
+  "scope-boundary": "4d09cfefa98c141144153b090de650cace969bae3df4cd9d20adecb84c3bdd18",
+  "organic-entry": "3da7cd072be58819ba9f79334e5e7ba6af7a2f04ce6060f1c777267d013229d7",
+  "service-speed": "6d90fced4ded98821e01394f57d60c477a29cc3bd81a07d0fe34b92ff3edb02b",
+  "on-site": "5cb625a1816b4b4092dd340fe1b2f7c3dbe3e364ad0d0f4384386d1dafa6392b"
+ },
+ "scriptIds": {
+  "crystal_pairs.py": "db59ab9b1f73553704490b63a80abcda9b4f6a61aee5920c407f55952fe37ee5",
+  "fragments.py": "316ca6b40e0a4f0d4088c8dd6103863121f60e06157454f16744e14944881510",
+  "nist.py": "fcfee2bfb17b00d6741e84cf8aba9a856fa0ea76fc0fbead857dfc62599d830b",
+  "crystal_data.py": "e4b778a508e2a5e813bc71afd53794888dd8127e51ed58511592295883450661",
+  "pair_basis.py": "0b809626fe29bec89d4d69cd10d8ab29f9414404b368759eda2d3beb9030c00b",
+  "public_data.py": "a27229acbc41bcd4833f7628d7676c57aed13d4600cfbf58a46f29a892225bc1",
+  "crystals.py": "c8c15c4e7e95b4d54b976f0687f05b525eb27ba47a394d4a3407084cf30245ad",
+  "models.py": "1c53cc57328bfa43d8ea9f0847924686f01779c4b4bf5acc21cc3c47ee62d991",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab",
+  "secondary.py": "df3c14d425616cebcba7137d69820974b82088786d811a0e58e4a72ceef0807e",
+  "material_values.py": "bb8fc3aec5446d55b775c141747e21d322fe5e5706cf593cf6776f69559a388c",
+  "textbook_examples.py": "ff873cd651fa76058d4125712b25aec2e6bf65bdedf71c5f4f5fb78fe186dedc",
+  "reactions.py": "a3762f6b9e7beee8e5df313c4af236156d9f235584345726a8b458bdf32f621f",
+  "books.py": "0d6b97a4d62908b777f7fe698e0557d6ddd2a6e4b3d31b4bfec019b51268969a",
+  "explore.py": "99b40e1921a0ce392bbbb52e10204aefc186e4e8edeedf5685862f6116d8cb12",
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "board.py": "df77ac67166231293e16316677f0990ae72cc93a50e5a73ca94d5d61ceb6cbf8",
+  "baseline.py": "6fc8fb4e4588fcb37634627cb90deb1101df793cae2b011662d9aea65a6cacf5",
+  "touch.py": "d8f7c46689ae9e0d5c8936ce6656788d381aba671dd8638238a91e4cfd682712",
+  "conditions.py": "30b277f8cefc5aa10ef60e39581cee2cf5acd191d3f884a39a2e038b8854c952",
+  "categories.py": "7b38d1be1fd5b704748a0a90da9efef88c60de9270be87346bf10bd21a349621",
+  "panels.py": "863726e428f0f318834ebe2c6a8afadf18f1eb4a91d45fb5d9c15d46dc907841",
+  "monomer.py": "4810be4c89e136ecbf431f301eb12e5abbe3eea08b769beca3b483a170f509ad",
+  "step_pages.py": "66af3eb8eccd62eb6ad752791c607c85b420a4f1258af3a120cbc4904adcf07c",
+  "diagram_labels.py": "1d57d943148402b76c41a47b15518f41985aceea7a6b7378115e9d256b057122",
+  "review_sources.py": "fedeed7a4c8349c5410d40c374399b9f429bc5a45f7e65cc935afdcfbbba64ba",
+  "dynamics.py": "c6dcdeeb5494def653293109a83fe6592b45327a3c96d770250bf817665ea98f",
+  "crystal_touch.py": "dba7381ca3e9d73272f8f452b334c1e0f54fa0b6f8c0600b9136b0103ebe9b6b",
+  "ice_ih.py": "98c3100706f9aa59c380bc4a70700f8c59d1fff36e7ee5f3387d92a617c1b70d",
+  "lattice.py": "eda3d135db2eb718d0adaf88a68d4794452fb0853b31f829a37149821741b8d1",
+  "units.py": "018c9ef2a45596702e687b6505699e6136dad54719029e74add8c89c4e6803f1",
+  "crystal_measure.py": "ef07cb161485607399fbf7fdec037cdfd69717033d630ff73da161db7dce035b",
+  "depth.py": "2d351d3d5dcb9a58db46b58d47514fdc60f16606b074e5b912ce101d3d62013f",
+  "readouts.py": "77b01231bc442e570b584a19f50c586ae525e0f7f88550df9940682e9007bafc",
+  "solid_readings.py": "1e76de48eb25deee4ab31f89b9ee15ed43eb4c018d1aaa6664b898a1f4b4e06f",
+  "field.py": "4cc09633bbd5237e89b9dda8de5d0263115e5f5b17cb8233f0e8cf5a75abf8d3",
+  "field_export.py": "3e4bbbd24fd6edbeae231b923ed0325c67f97af24dac8f8794541299bfaa47de",
+  "publish.py": "8bdc484244eb8c20856b66dea31d9e6902269a2a424f310f121cd3372db232c1",
+  "renderer.py": "dc4b1fd99d91f3b82f32f72b982203beeb165949c62a836d409533d0a3c0775d",
+  "browser_modes.py": "6a0cb44db873b4712ab667a47c6c672acc49225371d6cd01ccf887b575286335",
+  "mesh.py": "385f5fb267d92d5e327b35f8deb8f1477e5f545546fe78b639ee2de2b567f4ac",
+  "library.py": "1287025d3b2dfe608a7e13050381603e3478cabf9e701274d9fa579dc873c4bb",
+  "layout.py": "60c64b4f06cd25a616a44f8455ea5c0620bb75c3d42ce2284614ac763fb1983f",
+  "overlays.py": "1a13d088f187794da64e6d675dfd8990ca61c25f195f0123cc655bcd32e0801f",
+  "sweep.py": "af7fb9283afd435c48b13f32e784b1aab7a0f90ea67d01d6b39c270428702d07",
+  "semantics.py": "1bfb0ff9e71880f3bed17656882fb3dc65a88893ce8d663ca56ab6a871ad7c4b",
+  "step_html.py": "1bb6488654dbf66e63cad72b5953c07dd6c03950322cfc48f5c861d371584856",
+  "printed_pages.py": "12abd67ad18d6f6c5aaad95a0b51cee84be14c9fd420c1bffcbe5abe69fc8b7b",
+  "launchers.py": "8c489e68a333854c8685b83c09f1425025a603764ea58ed3622d212f37bf3ece",
+  "movie_stream.py": "f5e6bdfb434fa20c8e78681027539b68b3164c0869da2995467907df2c534400",
+  "lesson_files.py": "aafc630c831a4411f06271ac36aff75c136ed4e2f46662c5263a1b7404f3338b",
+  "lesson_touch.py": "6dd01d618cccea505329e52a19c4e5e2f8b767538a00088dee82df7f7aa807c4",
+  "lesson_layout.py": "c315fa4d1380876716ab099c320cd2f4b6faf6aa52de4be13f2862f7b10862dc",
+  "lesson_offline.py": "fc1088cefb7b92bb13106a73b1479139d2236485ce8ea640117c6133e116b7bd",
+  "pen_repeat.py": "810179584d7bf5f92b2cfb727577358bac48f5702de3e1496d3b83d7ac3e78d2",
+  "pen_guards.py": "eac74815daac153e9ccc3b2e6d396a53430b509ad767ee090a6db4cae9eca5ff",
+  "pen_actions.py": "069f61cddaa3a6d33368ac303765f969abeb77924ea5dffd6bb4c4083e939f82",
+  "pen_noclick.py": "9f3d5addc272e5fbc109118cc3d28821271e8894e5cefdca0a158a0184d108d8",
+  "presentation.py": "c25317f36ac34e7c9f0282dfbb61c787672f09eea46362a722cf02f0ad92f869",
+  "portable.py": "023b6e8ef7a98887cce1fb591ff5265e06a09e25e8cf7dec41a7dea67405b8ac",
+  "step_references.py": "a3f85f4f67899d09b1675f470037cdea6c4411a3aaa32147523bb9f94f3d26bf",
+  "inline_export.py": "10ee641da562d7cccbd198b1e6f66300a92a6567117b9d5c0f1d403134b5ee52",
+  "inline_view.py": "33613eda4259912a85c7a3af709e021c21458f5063f5cd511be8a9a2a60fbc98",
+  "inline_gestures.py": "71c595385fdebda5643529b45e5a5c6b0a17d2ac3a36d01a1d4408d460e6354f",
+  "app_pen.py": "812e70a04770ba0e8f93638448444c3450050d90eaf9a2297ae50bad699639b4",
+  "app_fast.py": "5bd8b8bbaa7fd4b837aae452b559e3b56327be0c361766852229fd451f20d5ed",
+  "media.py": "70a48e54f75aca625f14581159a7b1a12fa36a5c527823d3a581079c47ae2f97",
+  "cold_recheck.py": "6398804944bdd890dc9dbd61ae492c29d89fcdcbd4e8ab127e1e2c6e63ab2233",
+  "overlay_replay.py": "8725e5d117f351e08bcbd8b34d09df6b7209fb7093f107e92de8e8a8a0a4635b",
+  "scope_boundary.py": "a994933e50d266d73e61a9e358e2ec5fe7f6c0ea7d07a0a4f3d4668eabdc47b3",
+  "organic_entry.py": "6a512d063c5ff8d1471601843aa9a5f18cea5bb89577760b03ce4d20c09b3cde",
+  "service_speed.py": "021168be866610fd40abc074a1ce94710ca835342d975889703b959a1bf2157e"
+ },
+ "joinedPageSets": true,
+ "historyResults": {
+  "通过": 181
+ },
+ "stepDetails": {
+  "cross": 180,
+  "home": 254,
+  "workedSteps": 219,
+  "courses": 107,
+  "crossCourses": 68,
+  "workedCourses": 46,
+  "steps": 434,
+  "bothButtons": 868,
+  "sha256": "1c9d653782d96655f87346512fd8460cdcbde057df686b59c23c66226cde34d1"
+ },
+ "extraPageControls": {
+  "page-control": {
+   "cases": {
+    "chromium-1024": {
+     "verdict": "失败",
+     "reason": "三位数末位裁切，14 和 99 可辨。"
+    },
+    "chromium-1366": {
+     "verdict": "失败",
+     "reason": "三位数末位裁切，14 和 99 可辨。"
+    },
+    "chromium-1920": {
+     "verdict": "通过",
+     "reason": "数字完整可辨。"
+    },
+    "chromium-3840": {
+     "verdict": "未完成",
+     "reason": "已打开纸书 108，整屏图显示 114 完整。首次保存单控件截图时等待稳定超时，余下动作未测。此次不计通过。"
+    },
+    "firefox-1024": {
+     "verdict": "失败",
+     "reason": "三位数末位裁切，14 和 99 可辨。"
+    },
+    "firefox-1366": {
+     "verdict": "失败",
+     "reason": "三位数末位裁切，14 和 99 可辨。"
+    },
+    "firefox-1920": {
+     "verdict": "失败",
+     "reason": "人工核图可辨 114，100 末位 0 和 152 末位 2 右缘有轻微裁切。"
+    },
+    "firefox-3840": {
+     "verdict": "通过",
+     "reason": "数字完整可辨。"
+    }
+   },
+   "checks": 49,
+   "index": "pages-summary.json",
+   "shots": 57,
+   "source": "97bdcf5e346a3558538dcbf831457ea8d88e8931a6e95e9696f2657a182a1843"
+  },
+  "page-gpuoff": {
+   "cases": {
+    "chromium-1024": {
+     "verdict": "失败",
+     "reason": "三位数末位裁切，14 和 99 可辨。"
+    },
+    "chromium-3840": {
+     "verdict": "通过",
+     "reason": "数字完整可辨。"
+    }
+   },
+   "checks": 14,
+   "index": "pages-gpuoff.json",
+   "shots": 16,
+   "source": "b74b2c9407ca8ab1d141f013f47b4e28171fb41ad42240f909f751964e0dbd6a"
+  }
+ },
+ "assets": {
+  "assets": 1369,
+  "kinds": {
+   "mol": 414,
+   "solid": 24,
+   "cloud": 7,
+   "compare": 208,
+   "demo": 210,
+   "board": 17,
+   "table": 1,
+   "extra": 488
+  },
+  "groups": {
+   "sweep": "逐页打开",
+   "media": "媒体检查",
+   "models": "模型坐标或组合",
+   "semantics": "分子语义",
+   "units": "GLB 单位及出处",
+   "solid-readings-auto": "自动绘制点测",
+   "solid-readings-webgl": "WebGL 点测",
+   "explore": "探究图解",
+   "step-references": "探究分步出处",
+   "panels": "探究回放"
+  },
+  "assetCount": {
+   "sweep": 1369,
+   "media": 1369,
+   "models": 646,
+   "semantics": 414,
+   "units": 438,
+   "solid-readings-auto": 24,
+   "solid-readings-webgl": 24,
+   "explore": 488,
+   "step-references": 488,
+   "panels": 488
+  },
+  "recordsCount": {
+   "sweep": 1369,
+   "media": 1369,
+   "models": 646,
+   "semantics": 414,
+   "units": 438,
+   "solid-readings-auto": 96,
+   "solid-readings-webgl": 96,
+   "explore": 488,
+   "step-references": 488,
+   "panels": 488
+  },
+  "sha256": "c665c7829303c377b0693964be18ec0e043298137341f79a3222a6b7be148b69",
+  "scienceSha256": "5af8b6c317fa397b457fbada8a6d4117e71cfd8fedecc920f5bc9e9031ec3e46",
+  "librarySha256": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b"
+ },
+ "measurements": {
+  "measurements": 128,
+  "groups": {
+   "fragment-touch-auto": 28,
+   "fragment-touch-webgl": 28,
+   "readouts-auto": 12,
+   "readouts-webgl": 12,
+   "solid-readings-auto": 24,
+   "solid-readings-webgl": 24
+  },
+  "paired": 64,
+  "sha256": "6d2d8eab1d19065c862874cd3f9dd35e320fa612724e1cdd0b224d5f71cb385a",
+  "modelSha256": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e"
+ },
+ "screenshots": {
+  "indexed": 623,
+  "unique": 565,
+  "bytes": 127870450
+ },
+ "rawSha256": "8d6de1b9d6ce489fc46f7eb3e5d37e17384be47bc271b58825b6307ff7c15236",
+ "depth": {
+  "pairs": 88,
+  "modelsSha": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "geometrySha": "d6c587fcf189225407f810ce7907abb985a2078ae965b4ee4343c769f8b1c38d",
+  "pageSha": "748a6b27850dea997f8e5778ab33224f7889d24583025d52f8b69b45794e3d20"
+ },
+ "excludedGeneratedTeachingFiles": 54,
+ "assessedProject": 11224,
+ "remainingProject": 0,
+ "statusText": "本版已取得 11,224 条项目实测。Linux 桌面模拟无法确认教室希沃上的可用性。新增 P2 页码框裁切见“页码裁切 P2”，单独记录。",
+ "manifest": "cc62538037120c8681e8c8e237794395d85ba5dc77d09264c1f54ca90417f189"
+}

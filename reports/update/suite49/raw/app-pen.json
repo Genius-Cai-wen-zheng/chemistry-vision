@@ -1,0 +1,3130 @@
+{
+ "started": "2026-12-27T12:13:19.865338+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/app_pen.py --out work/seewo-audit/current",
+ "input": {
+  "dist/app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+  "dist/app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+  "dist/data/stage.html": "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c",
+  "V02.html": "3a245a02d21d692a94a0c68903976e5529f5b5475e0d3eb2a079fe8f89d5d33c"
+ },
+ "cases": [
+  {
+   "id": "app/ink/lab/mol/CH4/1",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "before": "app-pen/app-before.png",
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 6444.5,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 6446.70000000298,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 6446.70000000298,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 6451.39999999851,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 6822.70000000298,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 7364.10000000149,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 7364.5,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 7693.89999999851,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 7694.70000000298,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 7694.70000000298,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 7698,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 329.8,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen/app-returned.png",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/ink/lab/mol/CH4/2",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 7962.70000000298,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 7962.89999999851,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 7962.89999999851,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 7968.39999999851,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 8137.5,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 8695.39999999851,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 8695.5,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 8843.89999999851,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 8844.70000000298,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 8844.70000000298,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 8847.80000000447,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 148.5,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/ink/lab/mol/CH4/3",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 8978.30000000447,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 8980,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 8980.10000000149,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 8983.70000000298,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 9076.70000000298,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 9320.39999999851,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 9320.60000000149,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 9565.70000000298,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 9566,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 9566,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 9572.89999999851,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 245.3,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/ink/lab/mol/CH4/4",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 11364.5,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 11365,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 11365,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 11375,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 11610.5,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 12079.89999999851,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 12080.20000000298,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 12210.60000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 12211.70000000298,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 12211.70000000298,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 12215.60000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 130.7,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/ink/lab/mol/CH4/5",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 12361,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 12361.30000000447,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 12361.30000000447,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 12362.5,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 12443.60000000149,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 12665,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 12665.30000000447,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 12793.60000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 12793.89999999851,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 12793.89999999851,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 12798.30000000447,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 128.6,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/ink/lab/mol/CH4/6",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 12943.60000000149,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 12944.39999999851,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 12944.39999999851,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 12945.30000000447,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 13043.60000000149,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 14334.80000000447,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 14334.89999999851,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 14509.89999999851,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 14510.30000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 14510.30000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 14516.20000000298,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 175.1,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/ink/lab/mol/CH4/7",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 14677.39999999851,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 14677.70000000298,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 14677.70000000298,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 14680.30000000447,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 14817.39999999851,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 15448.5,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 15448.60000000149,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 15643.39999999851,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 15643.60000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 15643.60000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 15651.30000000447,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 194.9,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/ink/lab/mol/CH4/8",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 15843.5,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 15843.60000000149,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 15843.70000000298,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 15846,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 16035.10000000149,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 16844.80000000447,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 16844.80000000447,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 16993.39999999851,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 16993.60000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 16993.60000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 16996.60000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 148.6,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/ink/lab/mol/CH4/9",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 17127.20000000298,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 17127.30000000447,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 17127.30000000447,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 17128.80000000447,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 17209.80000000447,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 17469.5,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 17469.60000000149,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 17627.20000000298,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 17627.30000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 17627.30000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 17630.5,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 157.7,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app/ink/lab/mol/CH4/10",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 17776.80000000447,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 17777.10000000149,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 17777.10000000149,
+      "kind": "touch",
+      "x": 898.1400146484375,
+      "y": 26.5,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 17778.20000000298,
+      "kind": "touch",
+      "x": 898,
+      "y": 27,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 17859.89999999851,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 18084,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 18084.20000000298,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 18227.89999999851,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 18228.30000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 18228.30000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 18230.80000000447,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 143.9,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/ink/lab/mol/CH4/1",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "before": "app-pen/html-before.png",
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 1630,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 1635.1000000014901,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 1635.2000000029802,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 1657.2000000029802,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 2028.1000000014901,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 3144.7000000029802,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 3145.10000000149,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 3393.9000000059605,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 3394.10000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 3394.10000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 3396.7000000029802,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 249.2,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen/html-returned.png",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/ink/lab/mol/CH4/2",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 3628.5,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 3628.7000000029802,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 3628.7000000029802,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 3632.5,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 3767.3000000044703,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 4447.70000000298,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 4447.9000000059605,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 4610.60000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 4610.80000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 4610.80000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 4615.9000000059605,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 162.9,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/ink/lab/mol/CH4/3",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 4743.70000000298,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 4743.9000000059605,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 4744,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 4746.20000000298,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 4826.30000000447,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 5381,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 5381.20000000298,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 5529.30000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 5544,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 5544,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 5549.60000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 148.3,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/ink/lab/mol/CH4/4",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 5729.4000000059605,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 5729.60000000149,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 5729.60000000149,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 5733.9000000059605,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 5958,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 6545.20000000298,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 6545.30000000447,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 6694.4000000059605,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 6694.70000000298,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 6694.9000000059605,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 6697.70000000298,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 149.2,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/ink/lab/mol/CH4/5",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 6843.9000000059605,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 6845.4000000059605,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 6845.5,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 6846.5,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 6943.70000000298,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 7853,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 7863.60000000149,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 8029.30000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 8029.5,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 8029.5,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 8032.10000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 176.3,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/ink/lab/mol/CH4/6",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 8160.5,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 8160.80000000447,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 8160.80000000447,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 8161.60000000149,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 8226.10000000149,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 8451,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 8451.10000000149,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 8593.60000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 8593.80000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 8593.80000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 8597.90000000596,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 142.6,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/ink/lab/mol/CH4/7",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 8778.10000000149,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 8779.40000000596,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 8779.40000000596,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 8782.90000000596,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 9030.90000000596,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 9529,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 9529.10000000149,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 10428.90000000596,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 10429.40000000596,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 10429.40000000596,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 10435.60000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 899.9,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/ink/lab/mol/CH4/8",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 10577.10000000149,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 10578,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 10578,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 10579,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 10656.10000000149,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 10885.5,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 10885.5,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 11045.40000000596,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 11046.60000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 11046.60000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 11049.70000000298,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 159.9,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/ink/lab/mol/CH4/9",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 11210.10000000149,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 11210.40000000596,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 11210.40000000596,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 11213.70000000298,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 11332.80000000447,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 11913.90000000596,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 11914,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 12050.30000000447,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 12050.5,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 12050.5,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 12053.10000000149,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 136.4,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "html/ink/lab/mol/CH4/10",
+   "severity": "P1",
+   "expected": "单次触摸进入、单次触摸结束。画笔画布关闭，三维视图不再被锁定。",
+   "actual": {
+    "drawn": {
+     "open": true,
+     "pixels": 972,
+     "locked": true,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "button": {
+     "x": 714.15625,
+     "y": 533.40625,
+     "width": 87.0625,
+     "height": 44
+    },
+    "threeFramesAfter": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "after": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "events": [
+     {
+      "name": "pointerdown",
+      "target": "ink",
+      "at": 12193.70000000298,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "ink",
+      "at": 12193.90000000596,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "ink",
+      "at": 12193.90000000596,
+      "kind": "touch",
+      "x": 914.5999755859375,
+      "y": 28.75,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "ink",
+      "at": 12195.70000000298,
+      "kind": "touch",
+      "x": 915,
+      "y": 29,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "canvas",
+      "at": 13062.70000000298,
+      "kind": "touch",
+      "x": 380,
+      "y": 192,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "canvas",
+      "at": 13312.5,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "canvas",
+      "at": 13312.60000000149,
+      "kind": "touch",
+      "x": 584,
+      "y": 264,
+      "trusted": true
+     },
+     {
+      "name": "pointerdown",
+      "target": "inkTool:end",
+      "at": 13477.10000000149,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "pointerup",
+      "target": "inkTool:end",
+      "at": 13477.40000000596,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "lostpointercapture",
+      "target": "inkTool:end",
+      "at": 13477.40000000596,
+      "kind": "touch",
+      "x": 757.6799926757812,
+      "y": 555.4000244140625,
+      "trusted": true
+     },
+     {
+      "name": "click",
+      "target": "inkTool:end",
+      "at": 13480.80000000447,
+      "kind": "touch",
+      "x": 758,
+      "y": 555,
+      "trusted": true
+     }
+    ],
+    "final": {
+     "open": false,
+     "pixels": 0,
+     "locked": false,
+     "online": false,
+     "id": "lab/mol/CH4"
+    },
+    "strokeToButtonMs": 164.6,
+    "recap": [
+     "pointerdown",
+     "pointerup",
+     "lostpointercapture",
+     "click"
+    ]
+   },
+   "evidence": "app-pen.json",
+   "steps": "主界面甲烷或实际导出 V02.html。触按批注，在分子画面划线后尽快触按“完成”。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "app-pen/network",
+   "severity": "P0",
+   "expected": "无外部资源或脚本加载失败。",
+   "actual": {
+    "errors": [],
+    "failed": [],
+    "external": []
+   },
+   "evidence": "app-pen.json",
+   "steps": "python -B acceptance/app_pen.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "app_pen.py": "812e70a04770ba0e8f93638448444c3450050d90eaf9a2297ae50bad699639b4",
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "lesson_touch.py": "6dd01d618cccea505329e52a19c4e5e2f8b767538a00088dee82df7f7aa807c4",
+  "touch.py": "d8f7c46689ae9e0d5c8936ce6656788d381aba671dd8638238a91e4cfd682712",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "与 12 页课件的外层画笔分开。检查主应用和独立 HTML 实验室内的批注，保留笔迹像素与真实浏览器触控事件。",
+ "browser": "156.0.8078.79",
+ "requestedEngine": "Auto",
+ "expectedEngine": "Canvas",
+ "preference": "auto",
+ "flags": [
+  "--no-sandbox",
+  "--disable-dev-shm-usage",
+  "--disable-background-networking",
+  "--enable-webgl",
+  "--enable-unsafe-swiftshader",
+  "--use-angle=swiftshader"
+ ],
+ "viewport": [
+  1024,
+  600
+ ],
+ "dpr": 1,
+ "description": "Linux Chromium 触摸模拟。浏览器离线，按文件原样提供回环响应。冷启动为新建无痕进程，文件可能仍在系统缓存。无希沃硬件或物理触控。",
+ "network": {
+  "localFiles": {
+   "index.html": "4f6943a819dcc77293831bd4f9c3a2d662dfcd1a445d52b358ef066259886de8",
+   "app.css": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+   "app.js": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21"
+  },
+  "external": [],
+  "failed": [],
+  "pageErrors": []
+ },
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "5771071e03461383",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 21
+ },
+ "finished": "2026-12-27T12:13:53.297220+00:00"
+}
