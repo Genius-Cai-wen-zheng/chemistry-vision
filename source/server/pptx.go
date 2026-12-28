@@ -2,6 +2,7 @@ package main
 
 import (
 	"context"
+	"crypto/sha256"
 	"encoding/json"
 	"errors"
 	"fmt"
@@ -20,6 +21,7 @@ import (
 // InsertInput edits only an existing presentation supplied by the teacher or
 // authoring agent. In particular this endpoint has no slide or theme generator.
 type InsertInput struct {
+	Package    bool        `json:"package,omitempty" jsonschema:"送往教室或需随课件携带互动 HTML 时设为 true，另创建只含生成的 PPTX 和所链接本批 HTML 的 ZIP。检查返回的 archive，不向老师发送整个备课批次"`
 	Batch      string      `json:"batch" jsonschema:"export_materials 返回的 folder 或其末级目录名，限当前工作区备课素材内的一个批次"`
 	Template   string      `json:"template" jsonschema:"本批次或教案目录中已完成排版的普通 .pptx 文件名，勿带路径。原件不改动"`
 	Output     string      `json:"output,omitempty" jsonschema:"本批次内的新 .pptx 文件名，省略时自动命名。禁止覆盖"`
@@ -57,12 +59,14 @@ type insertedPlacement struct {
 	RevealOnClick bool     `json:"revealOnClick,omitempty"`
 }
 type insertReport struct {
-	Path     string              `json:"path"`
-	Slides   int                 `json:"slides"`
-	Size     [2]int64            `json:"slideSizeEMU"`
-	Inserted []insertedPlacement `json:"inserted"`
-	Linked   []pptxLinked        `json:"linked,omitempty"`
-	Warnings []string            `json:"warnings,omitempty"`
+	Archive     string              `json:"archive,omitempty"`
+	Attachments []string            `json:"attachments,omitempty"`
+	Path        string              `json:"path"`
+	Slides      int                 `json:"slides"`
+	Size        [2]int64            `json:"slideSizeEMU"`
+	Inserted    []insertedPlacement `json:"inserted"`
+	Linked      []pptxLinked        `json:"linked,omitempty"`
+	Warnings    []string            `json:"warnings,omitempty"`
 }
 
 type pptxJob struct {
@@ -346,6 +350,9 @@ func (l *Library) insertPPTX(ctx context.Context, in InsertInput) (any, error) {
 			return nil, fmt.Errorf("第 %d 项：%w", i+1, e)
 		}
 		uses[a.kind] = true
+		if a.kind == "html" {
+			verifiedHTML[p.Filename] = true
+		}
 		jobMap[p.Slide] = append(jobMap[p.Slide], pptxJob{p, i, a})
 	}
 	for i, name := range doc.slides {
@@ -391,17 +398,27 @@ func (l *Library) insertPPTX(ctx context.Context, in InsertInput) (any, error) {
 	if doc.webLinks {
 		out.Warnings = append(out.Warnings, "原件包含手动点击的网页链接，已保留。插入过程未访问这些网址。")
 	}
-	name, e := doc.save(ctx, root, in.Output)
+	digest := sha256.New()
+	name, e := doc.save(ctx, root, in.Output, digest)
 	if e != nil {
 		return nil, e
 	}
 	out.Path = filepath.Join(folder, name)
+	out.Attachments = classroomLinks(verifiedHTML)
+	if in.Package {
+		bundle, err := files.classroomArchive(ctx, name, digest.Sum(nil), out.Attachments)
+		if err != nil {
+			out.Warnings = append(out.Warnings, "保存了课件，随堂 ZIP 未成功。请勿只交付含配套网页的 PPTX。"+err.Error())
+		} else {
+			out.Archive = filepath.Join(folder, bundle)
+		}
+	}
 	return out, nil
 }
 
 // O_EXCL works on removable drives too, without assuming hard-link support.
 // A failed export removes only the new file that this call created.
-func (doc *pptxPackage) save(ctx context.Context, root *os.Root, name string) (string, error) {
+func (doc *pptxPackage) save(ctx context.Context, root *os.Root, name string, digest ...io.Writer) (string, error) {
 	var f *os.File
 	auto := name == ""
 	now := time.Now().Format("20060102-150405")
@@ -437,7 +454,11 @@ func (doc *pptxPackage) save(ctx context.Context, root *os.Root, name string) (s
 			}
 		}
 	}()
-	if e := doc.write(ctx, f); e != nil || f.Sync() != nil || f.Close() != nil {
+	output := io.Writer(f)
+	if len(digest) > 0 {
+		output = io.MultiWriter(f, digest[0])
+	}
+	if e := doc.write(ctx, output); e != nil || f.Sync() != nil || f.Close() != nil {
 		if ctx.Err() != nil {
 			return "", ctx.Err()
 		}

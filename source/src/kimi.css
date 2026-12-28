@@ -1,35 +1,49 @@
-.kIntro{display:grid;grid-template-columns:1.25fr 1fr;gap:1.7rem;line-height:1.75}
-.kIntro h3{font-size:1.12rem}
-.kIntro p{font-size:.96em;line-height:1.8;color:var(--sub)}
-.kIntro i,.materialIntro i{color:var(--teal);display:grid;place-content:center;flex:none;width:2.6rem;height:2.6rem;background:var(--mint);border-radius:12px}
-.kIntro .kSide>.row{align-items:flex-start}
-.kSide .row p{margin-top:.18em;font-size:.9em}
-.kSide .row:last-child{margin-top:auto;font-size:.92em}
-.kRef{background:#edf7f4;padding:.75em 1em;color:var(--deep);border-radius:10px;line-height:1.7}
-.kRef .ghost{min-height:2.2em}
-.kExample textarea{width:100%;min-height:125px;flex:1}
-.kTopics .seg{display:flex}
-.kTopics button{padding-inline:.62em}
-@media(max-width:760px){.kIntro{display:flex;flex-direction:column}.kExample textarea{flex:none}}
-
-.kSide .lessonSample{padding:.72em .9em .36em;background:#f1f7f6;border:1px solid #dceee9;border-radius:.65em;color:var(--deep)}
-.lessonSample b{font-size:.97em;display:block;margin-bottom:.45em}
-.lessonSample .btn{padding-inline:.72em;flex:auto;white-space:nowrap;font-size:.94em}
-.lessonSample .row:last-child{padding-top:.1em}
-
-.kimiInfo{width:min(68rem,95vw)}
-.kimiInfo .kIntro{grid-template-columns:1.14fr 1fr}
-.kimiInfo .kSide>.row:last-child{justify-content:space-between}
-.kimiInfo .kSide>.row:last-child button{min-height:var(--tap);padding-inline:.65em;flex:auto}
-.kimiInfo .kRef .ghost{min-height:var(--tap)}
-@media(min-width:761px) and (max-height:850px){
- .kimiInfo .modalHead{padding-block:.6rem}
+dialog.bigmodal.kimiInfo{width:min(54rem,94vw)}
+.kimiInfo .modalBody{padding:1.2rem 1.35rem}
+.lessonSample{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
+.sampleLead{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) 32%;gap:1rem;align-items:center;background:#ebf6f3;border-radius:1rem;padding:1rem 1.4rem 1rem 1.65rem}
+.sampleLead b{font-size:.91rem;color:var(--deep)}
+.sampleLead h3{font-size:1.64rem;line-height:1.38}
+.sampleLead p,.sampleInstall p{color:var(--sub);line-height:1.68}
+.sampleLead .row{margin-top:.45rem;gap:.65rem}
+.sampleLead .btn{min-width:44px;min-height:var(--tap);padding-inline:.9em}
+.sampleLead .sampleModel{flex-direction:column;border-color:transparent;padding:.45rem;background:transparent;color:var(--deep);font-size:.95rem}
+.sampleModel img{width:100%;height:10.5rem;object-fit:contain}
+.sampleModel span{display:flex;align-items:center;gap:.5em}
+.sampleModel:hover,.sampleModel:focus-visible{background:#fff9;border-color:#b6dace}
+.sampleFile.btn{justify-content:space-between;text-align:left;white-space:normal;gap:.85em;padding:.92em 1.1em;border-radius:.88rem;color:var(--ink);line-height:1.65}
+.sampleFile>.ico{color:var(--teal);font-size:1.09em}
+.sampleFile>.ico:first-child{font-size:1.35em}
+.sampleFile small{font-weight:400;color:var(--sub)}
+.sampleInstall{margin-top:1.15rem;border-top:1px solid var(--edge);padding-top:1.05rem}
+.sampleInstall .flex{flex:1 1 18rem}
+.sampleInstall p{font-size:.94rem;margin-top:.3rem}
+.sampleInstall button{padding-inline:.76em}
+@media(min-width:761px) and (max-height:780px){
+ .kimiInfo .modalHead{padding-block:.56rem}
  .kimiInfo .modalBody{padding-block:1rem}
- .kimiInfo .kSide{gap:.55rem}
- .kimiInfo .kSide p{line-height:1.65}
- .kimiInfo .lessonSample{padding-block:.5rem .3rem}
+ .sampleLead{padding-block:.8rem}
+ .sampleLead .col{gap:.55rem}
+ .sampleModel img{height:9.6rem}
+ .sampleFile.btn{padding-block:.7em}
+ .sampleInstall{margin-top:.9rem;padding-top:.85rem}
 }
-@media(min-width:761px) and (max-width:1100px){
- .kimiInfo .kIntro{grid-template-columns:1fr 1fr;gap:1.3rem}
- .kimiInfo .kSide>.row:last-child button{font-size:.97em;padding-inline:.48em}
+@media(max-width:760px){
+ .kimiInfo .modalBody{padding:1rem}
+ .sampleLead{padding:1rem;gap:.7rem;grid-template-columns:minmax(0,1fr) 28%}
+ .sampleLead h3{font-size:1.28rem}
+ .sampleLead .btn{padding-inline:.55rem}
+ .sampleLead .sampleModel{font-size:.88rem;white-space:normal}
+ .sampleModel img{height:8.5rem}
+ .sampleFile.btn{font-size:.95rem;padding:.78em}
+ .sampleFile>.ico:first-child{display:none}
+}
+@media(max-width:600px){
+ .lessonSample{display:flex;flex-direction:column;gap:.65rem}
+ .sampleLead{display:flex;flex-direction:column;align-items:stretch}
+ .sampleLead .row .btn{flex:auto}
+ .sampleLead .sampleModel{flex-direction:row;border-top:1px solid #baded5;border-radius:0;padding:.75rem 0 0;font-size:1rem;gap:1rem}
+ .sampleModel img{height:4.2rem;width:4.2rem}
+ .sampleFile>.ico:first-child{display:block;font-size:1.17em}
+ .sampleInstall{margin-top:.9rem;padding-top:.88rem}
 }

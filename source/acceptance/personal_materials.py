@@ -317,6 +317,7 @@ async def main(url, web):
         names = {v.name for v in (await s.list_tools()).tools}
         log(
             'tools',
+            expectsChoice=True,
             personal=sorted((n for n in names if 'personal' in n or 'review' in n or 'approv' in n or ('choose' in n))),
         )
         await read('B3-P66#2', False)
@@ -504,7 +505,7 @@ async def main(url, web):
 
 
 async def browser(url, chosen, style=False):
-    """Exercise the editor, prompt copy and evidence gates without leaving loopback."""
+    """Check the local editor and evidence gates without using a prompt form."""
     async with async_playwright() as p:
         # Chromium's local socket has a short path limit in deep checkouts.
         # Keep the browser home isolated while using the ordinary OS temp root.
@@ -528,7 +529,6 @@ async def browser(url, chosen, style=False):
             ctx = await b.new_context(
                 viewport={'width': 1440, 'height': 900},
                 locale='zh-CN',
-                permissions=['clipboard-read', 'clipboard-write'],
             )
             await ctx.route('**/*', lambda r: r.continue_() if r.request.url.startswith(url + '/') else r.abort())
             tab = await ctx.new_page()
@@ -547,18 +547,14 @@ async def browser(url, chosen, style=False):
                 log('whitespace-style-ui', text=status, success='预览已更新' in status)
                 await tab.screenshot(path=out / 'style-whitespace.png')
                 return
-            await act('mineAsk').click()
-            await tab.locator('#mineIdea').fill('请保留原稿，调为深色背景。')
-            await act('mineSend').click()
-            text = await tab.evaluate('navigator.clipboard.readText()')
+            # The optional editor must not send the teacher through a prompt-copy form.
+            # Conversation tools are exercised separately over MCP stdio.
             log(
-                'natural-language',
-                hasParent=chosen in text,
-                styleOnly='styleOnly=true' in text,
-                recheck='image=true' in text,
-                save='save_personal_material' in text,
+                'direct-dialogue-ui',
+                editorVisible=await act('go:personal:edit:' + chosen).is_visible(),
+                noPromptButton=await act('mineAsk').count() == 0,
+                noPromptForm=await tab.locator('#mineIdea, [data-act="mineSend"]').count() == 0,
             )
-            await act('close').click()
             await act('go:personal:edit:' + chosen).click()
             await act('meAdd:panel').click()
             added = tab.locator('#me-panelRows .meRow').last
@@ -641,11 +637,17 @@ def write_summary():
         if t == 'unit-done':
             ok = not e['active']
         if t == 'tools':
-            ok = sorted(e['personal']) == sorted(['read_personal_material', 'save_personal_material', 'search_personal_materials'])
+            required = ['read_personal_material', 'save_personal_material', 'search_personal_materials']
+            if e.get('expectsChoice'):
+                required.append('set_personal_choice')
+            ok = sorted(e['personal']) == sorted(required)
         if t == 'draft-lookup':
             ok = not e['general'] and e['all_versions'] == 1
         if t == 'new-style':
             ok = all((e[k] for k in ('contentEqual', 'hashEqual', 'distinct', 'previewDifferent')))
+        if t == 'direct-dialogue-ui':
+            ok = all(e[k] for k in ('editorVisible', 'noPromptButton', 'noPromptForm'))
+        # Earlier records verified the then-current clipboard workflow.
         if t == 'natural-language':
             ok = all((e[k] for k in ('styleOnly', 'save', 'recheck', 'hasParent')))
         if t == 'new-step-default':

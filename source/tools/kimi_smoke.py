@@ -2,6 +2,7 @@
 A deterministic mock can request only specific project tools. No account files are used.
 --installed --autodetect tests the ordinary install command with KIMI_CODE_HOME
 unset. Add --trace-version on Linux to check exec and exit in this test profile.
+--materials is a small installed database and file handoff check, with no slide generation.
 """
 import socket,os,sys,json,subprocess,threading,tempfile,shutil,time
 from pathlib import Path
@@ -123,6 +124,36 @@ capabilities = ["tool_use"]
    print('Clean install from',project.name,flush=True)
   else:
    config('register');config('register')
+  if '--materials' in sys.argv:
+   assert '--plugin' in sys.argv or '--installed' in sys.argv
+   ask('只看我传的文件，说一下盐类水解',False,[])
+   ask('请打开选择性必修2第57页，取出图2-2-17和水与氨的模型。',True,[
+    ('library_overview',{},'备课素材'),
+    ('search_chemistry',{'query':'请打开选择性必修2第57页','limit':1},'B4-P57'),
+    ('find_figures',{'query':'选必二 图2—2—17'},'B4-P57#1'),
+    ('read_visual',{'id':'lab/mol/H2O','geometry':True},'NIST'),
+    ('export_materials',{'title':'教材图与模型','figures':['B4-P57#1'],'visuals':['lab/mol/H2O/NH3']},'materials.json')
+   ])
+   assert any(skill and n>=19 for _,skill,n in initial)
+   manifests=list((home/'ChemistryVision'/'备课素材').glob('*/materials.json'))
+   assert len(manifests)==1
+   manifest=manifests[0]
+   items=json.loads(manifest.read_bytes())['materials']
+   image,pair=items
+   assert image['id']=='B4-P57#1' and pair['id']=='lab/mol/H2O/NH3' and len(pair['parts'])==2
+   import hashlib
+   def file_bytes(item,key):
+    p=manifest.parent/item['files'][key]
+    assert p.resolve().parent==manifest.parent.resolve()
+    return p.read_bytes()
+   raw=file_bytes(image,'png')
+   assert raw.startswith(bytes.fromhex('89504e470d0a1a0a')) and hashlib.sha256(raw).hexdigest()==image['pngSHA256']
+   for part in pair['parts']:
+    glb=file_bytes(part,'glb')
+    assert glb[:4]==b'glTF' and int.from_bytes(glb[8:12],'little')==len(glb)
+   assert b'<html' in file_bytes(pair,'html').lower() and file_bytes(pair,'mp4')[4:8]==b'ftyp'
+   print('PASS 19 tools, opted-out input, B4-P57, figure PNG, 2 GLB, HTML, MP4. Local stub only.')
+   sys.exit(0)
   ask('请比较 H₂O 和 NH₃ 的键角，说明有什么不同。',True,[])
   ask('请核对化学教材分子极性实验，查图与水的空间结构。',True,[
    ('library_overview',{},'备课素材'),

@@ -45,7 +45,7 @@ function fileInfo(){
   '<p>GLB 保留三维网格和原始姿态。当前视角、缩放、标记和辅助线不写进文件。坐标、结构说明和数据来源见 JSON。</p>'}
   <h3>保存当前模型组合</h3>
   <p>双击保存的文件会先看到这组模型。文件内含整个三维库，断网也可以切换模型、旋转和测量。</p>
-  <div class="row wrap gapSmall">${btn('saveEntry','MonitorPlay','保存互动网页','chosen')+btn('shareShelf','Copy','复制给 Kimi','ghost')}</div>
+  <div class="row wrap gapSmall">${btn('saveEntry','MonitorPlay','保存互动网页','chosen')+btn('modelRefs','BookOpen','来源与测量','ghost')}</div>
   <h3>在 PowerPoint 中使用</h3>
   <div class="row wrap gapSmall">${meshButtons()}<small>从课件中核对原生三维文件</small></div>
   <p>在支持三维的桌面版 PowerPoint 中使用「插入 → 3D 模型 → 此设备」，选取 GLB。要测角、对比和切换结构，可把互动网页一起带到教室。放映模式的手势和外部链接须用学校电脑实测。</p>
@@ -64,7 +64,7 @@ function explain(){
   <h3>从课件直接看网格</h3>
   <p>点「保存与取材 → 查看网格」，可转动 GLB 中真实的三角面。要核对课件中的对象，请选「核对 PPTX 或 GLB」，打开完整课件，点左侧页码切换模型。只在本机读取文件。</p>
   <h3>备课时带走</h3>
-  <p>点「保存与取材」保存三维对象、数据或本组互动网页，或复制选材要求给 Kimi。此文件是化学视界的离线三维导出，原页与课件索引在完整教材库中。</p>
+  <p>点「保存与取材」保存三维对象、数据或本组互动网页，也可以查看各模型的来源和测量范围。此文件是化学视界的离线三维导出，原页与课件索引在完整教材库中。</p>
   <p>分子用核间距，晶体用对应的晶格或归一化单位。晶体片段不表示一个独立分子。计算构象、理想化与实验坐标须分别说明。</p>
   <div class="row wrap gapSmall">${btn('fileInfo','Download','保存与取材','primary')+btn('credits','Info','版本和许可','ghost')}</div>
  </div>`)
@@ -103,9 +103,9 @@ on({
  page:(b,p)=>{
   const code='B'+(+b+1)+'-P'+p
   const phrase=refName([+b,+p])
-  modal('教材定位',`<div class="prose"><h3>${esc(phrase)}</h3><p>本文件只收录三维结构。需要原图和教学上下文时，在化学视界完整版的备课资料中打开这一页。</p><p>教材来源 ID　<b>${esc(code)}</b></p>${btn('referenceCopy:'+code,'Copy','复制原页取材要求','chosen')}</div>`)
+  modal('教材定位',`<div class="prose"><h3>${esc(phrase)}</h3><p>本文件只收录三维结构。需要原图和教学上下文时，在化学视界完整版的备课资料中打开这一页。</p><p>教材来源 ID　<b>${esc(code)}</b></p>${btn('referenceCopy:'+code,'Copy','复制原页编号','chosen')}</div>`)
  },
- referenceCopy:code=>copy('请用化学视界 read_chemistry_page 查看原图，传入 '+JSON.stringify({source:code,image:true})+'。请把原书表述和模型说明分开。'),
+ referenceCopy:code=>copy(code),
  getBinary:index=>{
   const id=current()[Number(index)]
   if(!catalog[id]?.file)return
@@ -117,16 +117,14 @@ on({
   if(!catalog[id])return
   save(catalog[id].stem+'.json',JSON.stringify(record(id),null,2)+'\n','application/json')
  },
- shareShelf:()=>{
-  const ids=current(),route=$('#app').dataset.visual
-  const modelName=id=>geometries[id].name||title(id)
-  const two=ids.filter(id=>geometries[id].model==='分子'&&geometries[id].positions.length===2)
-  const angles=ids.filter(id=>geometries[id].positions?.length>=3)
-  copy('请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n'+
-   ids.map(hint).join('\n')+'\n'+(ids.every(id=>catalog[id].file)?'PPTX 可插入三维文件 '+ids.map(id=>catalog[id].file.split('/').pop()).join('、')+'。':'原子轨道使用互动点云。')+
-   ' HTML 可使用本机三维模型库的入口 #'+route+' 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。'+
-   (two.length?' '+two.map(modelName).join('、')+'为双原子分子，只测核间距，不安排分子内测角。':'')+
-   (angles.length?' 讲解'+angles.map(modelName).join('、')+'的空间角时，可在同一结构中选三点，第二点为顶点。用正视与侧视观察投影变化，空间角取自坐标。三点共线时用横看与沿轴。':''))
+ modelRefs:()=>{
+  modal('来源与测量','<div class="prose">'+current().map(id=>{
+   const g=geometries[id],name=g.name||title(id)
+   const how=g.model==='分子'&&g.positions.length===2
+    ?name+'为双原子分子，只能测核间距。'
+    :g.positions?.length>=3?name+'可选三个粒子测空间角，第二个为顶点。空间角由三维坐标算得。':''
+   return '<section class="refModel"><h3>'+esc(title(id))+'</h3><p>'+esc(how)+'</p><p style="overflow-wrap:anywhere">'+esc(hint(id))+'</p></section>'
+  }).join('')+'</div>')
  },
  saveEntry:()=>{
   const ids=current(),route=$('#app').dataset.visual

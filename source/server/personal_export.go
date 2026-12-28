@@ -180,7 +180,7 @@ func (l *Library) selectedRevisions(ids []string) ([]*PersonalRevision, error) {
 			return nil, e
 		}
 		if entry.status != "已选用" {
-			return nil, fmt.Errorf("%s 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material", id)
+			return nil, fmt.Errorf("%s 尚未选用。可在对话中用 read_personal_material 显示校样。经老师明确选择后再调用 set_personal_choice，也可在本机个人资料中选用", id)
 		}
 		v := entry.rev
 		if e = l.validateRevision(v); e != nil {

@@ -68,7 +68,11 @@ func (l *Library) figures(in FigureInput) (FigureList, error) {
 	}
 	query := strings.TrimSpace(excerpt(in.Query, 500))
 	q := clean(query)
-	q = strings.NewReplacer("—", "-", "–", "-", "－", "-").Replace(q)
+	loc := locate(query, in.Book)
+	q = dashNormalizer.Replace(q)
+	if loc.figure != "" && !strings.Contains(q, "#") {
+		q = loc.figure
+	}
 	raw := q
 	if exact := l.exactCompound(query); exact != "" {
 		q = notation(exact)
@@ -78,7 +82,7 @@ func (l *Library) figures(in FigureInput) (FigureList, error) {
 	tokens := l.tokens(query)
 	all := []FigureHit{}
 	for _, p := range l.Pages {
-		if in.Source != "" && l.page[in.Source] != p || in.Lesson != "" && p.Lesson != in.Lesson || in.Book > 0 && p.Book != in.Book || len(p.Figures) == 0 {
+		if in.Source != "" && l.page[in.Source] != p || in.Lesson != "" && p.Lesson != in.Lesson || in.Book > 0 && p.Book != in.Book || len(p.Figures) == 0 || !loc.matches(p) {
 			continue
 		}
 		for i := range p.Figures {

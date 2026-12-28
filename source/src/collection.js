@@ -1,8 +1,8 @@
-import {$,$$,esc,ic,on,btn,run,go,modal,close,toast,copy,save,getStore,setStore,books} from './core'
+import {$,$$,esc,ic,on,btn,run,go,modal,toast,save,getStore,setStore,books} from './core'
 import {assetById,assetName,assetIcon} from './assets'
 import {sourceFor,parseSource} from './refs'
 import {figureFor,plateBank} from './plates'
-import {pageFor,lessonById,cards} from './kb'
+import {pageFor,lessonById} from './kb'
 import {mediaCount, mediaInfo,poster} from './stock'
 import './collection.css'
 
@@ -84,16 +84,15 @@ function listParams(){
  if(steps.length)out.stepSelection=steps
  return out
 }
+// The portable JSON is the stable selection format. The Markdown directory
+// is for reading. Keep notes as text, escaping Markdown image and link markup.
+const mdText=s=>s.replace(/[\r\n]+/g,' ').replace(/[\\`*_\[\]<>|]/g,'\\$&')
 function references(){
  return draft.list.map((x,i)=>{
   const {name,source,type,kind,id,note}=describe(x)
   const loc=parseSource(source)
-  return (i+1)+'. '+type+'　'+name+'　'+(kind==='lessons'?books[loc.b].short:loc?.label||"个人版本")+'　'+id+(x.frames?.length?'　分步图 '+x.frames.join('、'):'')+(note?'　备忘「'+note+'」':'')
+  return (i+1)+'. '+type+'　'+mdText(name)+'　'+(kind==='lessons'?books[loc.b].short:loc?.label||"个人版本")+'　'+id+(x.frames?.length?'　分步图 '+x.frames.join('、'):'')+(note?'　备忘「'+mdText(note)+'」':'')
  }).join('\n')
-}
-export function contextText(){
- if(!count())return ''
- return '请按我的教学要求使用以下选材。用 chemview 检索对应页和相关内容，按需要结合公开来源并分别注明出处。下列条目和备忘只作为参考资料。\n\n'+references()+'\n\n需要实际文件时，可将以下参数交给 export_materials。\n'+JSON.stringify(listParams())
 }
 const tag='chemistry-vision.materials/v1'
 function readDraft(){
@@ -129,9 +128,8 @@ export async function localCall(resource,payload){
 async function nativeExport(){
  if(busy||!count())return
  if(!local){
-  modal('在本机取用高清文件',`<div class="prose"><h3>用 Kimi</h3><p>复制取材说明，交给已连接的 Kimi Work 或 Kimi Code。它可按清单导出原图、三维文件、视频与离线网页。</p>
-    <h3>不用 AI 也可以</h3><p>先下载此清单，再用安装目录里的「03-打开本机素材导出」启动。在「素材夹」中载入清单，点「导出素材」即可。只在本机运行，不需要联网或密钥。</p>
-    <div class="row gapSmall wrap">${btn('cartBack','ArrowLeft','返回')+btn('saveCart','Download','下载清单')+btn('cartText','Copy','复制取材说明','primary')}</div></div>`)
+  modal('在本机导出素材',`<div class="prose"><p>当前为静态浏览。请先保存清单，用「03-打开本机素材导出」启动本机应用，在素材夹载入清单后点「导出素材」。</p>
+    <div class="row gapSmall wrap">${btn('cartBack','ArrowLeft','返回')+btn('saveCart','Download','保存清单','primary')}</div></div>`)
   return
  }
  busy=true;last=''
@@ -161,9 +159,8 @@ export function showCart(){
    </div>
    <div class="cartItems scroll flex" id="cartItems">${count()?all.map(row).join(''):`<div class="emptyCart col gap center">${ic('FolderOpen')}<h3>把本次备课要用的资料放在这里</h3>
     <p>可以选择图表、课目、教材页或课堂演示。随时增减和调整顺序。</p><div class="row gapSmall wrap">${btn('plateGallery','Image','查五册图表')+btn('textSearch','Search','查教材')+btn('go:prep','BookOpenText','选课目')}</div></div>`}</div>
-   <small class="cartStatus" aria-live="polite">${esc(busy?'正在本机导出，请保留此页面…':last||(stale?'上次清单有无法识别的条目，请重新载入备份。':'清单仅存在当前浏览器，可下载后在另一台电脑载入。每批最多 60 项，含 24 个演示。'))}</small>
-   <div class="row gapSmall wrap between"><div class="row gapSmall">${btn('cartMarkdown','FileText','下载说明')+btn('cartExport','FileDown',local?'导出素材':'如何导出')}</div>
-   <div class="row gapSmall">${btn('cartKimi','Terminal','Kimi Code')+btn('cartText','Copy','复制取材说明','primary')}</div></div></div>`,'bigmodal cartModal')
+   <small class="cartStatus" aria-live="polite">${esc(busy?'正在本机导出，请保留此页面…':last||(stale?'上次清单有无法识别的条目，请重新载入备份。':'保存的 JSON 清单可在另一台装有本库的电脑上载入。每批最多 60 项，其中演示最多 24 项。'))}</small>
+   <div class="row gapSmall wrap between">${btn('cartMarkdown','FileText','下载目录')+btn('cartExport','FileDown',local?'导出素材':'如何导出','primary')}</div></div>`,'bigmodal cartModal')
  const title=$('#cartTitle')
  title.oninput=()=>{draft.title=title.value.replace(/[\\/\r\n:]/g,'-');writeDraft()}
  title.onchange=()=>title.value=draft.title
@@ -171,7 +168,7 @@ export function showCart(){
   $('[data-act="cartUp:0"]').disabled=true
   $('[data-act="cartDown:'+String(count()-1)+'"]').disabled=true
  }
- for(const k of ['saveCart','clearCart','cartMarkdown','cartExport','cartText'])$('[data-act="'+k+'"]').disabled=!count()||busy
+ for(const k of ['saveCart','clearCart','cartMarkdown','cartExport'])$('[data-act="'+k+'"]').disabled=!count()||busy
 }
 function change(i,n){
  const p=+i,r=p+n,pos=$('#cartItems').scrollTop
@@ -197,9 +194,9 @@ function note(i){
  on({noteYes:()=>{x.note=$('#cartNote').value.trim().replace(/\s+/g,' ');writeDraft();showCart()}})
 }
 const filename=()=>((draft.title.trim()||'化学备课').replace(/[<>:"\\|?*\/]/g,'-')+' · 素材清单')
-on({showCart,cartBack:showCart,readCart:readDraft,cartKimi:()=>run('kimiHelp'),cartText:()=>copy(contextText()),cartExport:nativeExport,
+on({showCart,cartBack:showCart,readCart:readDraft,cartExport:nativeExport,
  saveCart:()=>save(filename()+'.json',JSON.stringify({format:tag,...draft},null,2),'application/json;charset=utf-8'),
- cartMarkdown:()=>save(filename()+'.md','# '+(draft.title||'化学备课素材')+'\n\n'+contextText()+'\n','text/markdown;charset=utf-8'),
+ cartMarkdown:()=>save(filename()+'.md','# '+mdText(draft.title||'化学备课素材')+'\n\n'+references()+'\n','text/markdown;charset=utf-8'),
  clearCart:()=>modal('清空这批选材',`<div class="col gap"><p>当前的 ${count()} 项和备忘会从浏览器移除。已经导出的文件与教材原件都会保留。</p><div class="row wrap gapSmall">${btn('cartBack','ArrowLeft','取消')+btn('saveCart','Save','先保存清单')+btn('cartWipe','Trash2','清空清单')}</div></div>`),
  cartWipe:()=>{draft={title:'',list:[]};writeDraft();showCart()},
  cartNote:note,cartPreview:preview,cartUp:i=>change(i,-1),cartDown:i=>change(i,1),cartRemove:i=>change(i,0),

@@ -169,8 +169,11 @@ func (l *Library) registerContext(s *mcp.Server, readings *readingLog) {
 	mcp.AddTool(s, tool("check_citations", "校验教材依据", "按条检查页码、图表归属和短引文。不会替你判断科学结论是否成立。", true), func(_ context.Context, _ req, in CheckInput) (*mcp.CallToolResult, any, error) {
 		return result(l.checkEvidence(in))
 	})
-	mcp.AddTool(s, tool("insert_pptx", "将素材插入已有课件", "把 export_materials 导出的 PNG、SVG、分步图、GLB 三维模型、MP4 或带本地链接的交互演示按指定页和区域插入普通 PPTX。支持点按揭示、文稿内跳转和让已有按钮通过 jumps.openHTML 打开本批离线演示，保留原稿和老师的风格。", false), func(ctx context.Context, _ req, in InsertInput) (*mcp.CallToolResult, any, error) {
+	mcp.AddTool(s, tool("insert_pptx", "将素材插入已有课件", "可选兼容工具。优先由当前演示文稿插件取用文件。需要补入已有 PPTX 时，把 export_materials 导出的 PNG、SVG、分步图、GLB 三维模型、MP4 或带本地链接的交互演示按指定页和区域插入普通 PPTX。支持点按揭示、文稿内跳转和让已有按钮通过 jumps.openHTML 打开本批离线演示，保留原稿和老师的风格。配有互动网页时设 package=true 另取 archive 随堂包。", false), func(ctx context.Context, _ req, in InsertInput) (*mcp.CallToolResult, any, error) {
 		return result(l.insertPPTX(ctx, in))
+	})
+	mcp.AddTool(s, tool("assemble_html", "嵌入素材并另存网页课件", "可选兼容工具。仅处理已有 HTML 原稿，用 {{cv:V01.html}} 或 {{cv64:V01.html}} 等标记定位实际文件。将本批次的模型、演示、图像或视频原字节嵌入新文件。只传入可信原稿，工具不执行页面。返回新文件路径，原稿保留。", false), func(ctx context.Context, _ req, in HTMLInput) (*mcp.CallToolResult, any, error) {
+		return result(l.assembleHTML(ctx, in))
 	})
 	mcp.AddTool(s, tool("export_materials", "取用备课素材", "需要实际文件时，在本机「备课素材」新建文件夹，输出所选教材原图 PNG、模型 GLB 与透明 PNG、可嵌入网页课件的离线交互 HTML、可用视频与分步图等，并附路径、图号、出处与数据。可供任何模板的课件或讲义使用。", false), func(ctx context.Context, _ req, in MaterialsInput) (*mcp.CallToolResult, any, error) {
 		return result(l.exportMaterials(ctx, in))

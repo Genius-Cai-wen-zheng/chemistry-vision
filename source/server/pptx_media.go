@@ -21,7 +21,7 @@ import (
 
 var (
 	pptxAssetName    = regexp.MustCompile(`^[A-Za-z0-9_-]{1,96}\.(png|svg|mp4|glb|html)$`)
-	pptxHTMLName     = regexp.MustCompile(`^V[0-9]{2}\.html$`)
+	pptxHTMLName     = regexp.MustCompile(`^[VU][0-9]{2}\.html$`)
 	pptxInvalidMedia = errors.New("素材缺失或与本机资源库不匹配，请重新导出对应素材")
 )
 
@@ -89,6 +89,9 @@ func pptxEncode(img image.Image) ([]byte, error) {
 // local-file launcher. Links and binary media must be actual library exports.
 func (b *pptxBatchFiles) verified(m *materialRecord, ext string) ([]byte, error) {
 	l := b.library
+	if ext == "html" && (!pptxHTMLName.MatchString(m.Files[ext]) || strings.HasPrefix(m.Files[ext], "U") != strings.HasPrefix(m.ID, "CV-")) {
+		return nil, pptxInvalidMedia
+	}
 	if strings.HasPrefix(m.ID, "CV-") {
 		return b.verifiedPersonal(m, ext)
 	}
@@ -167,6 +170,9 @@ func (b *pptxBatchFiles) preview(m *materialRecord, kind string) (image.Image, [
 		}
 		raw, e := pptxRead(b.root, name, 32<<20)
 		if e != nil {
+			return nil, nil, pptxInvalidMedia
+		}
+		if m.PNGDigest != "" && valueDigest(raw) != m.PNGDigest {
 			return nil, nil, pptxInvalidMedia
 		}
 		// A stale or swapped same-size preview can teach a different fact

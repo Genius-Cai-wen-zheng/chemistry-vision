@@ -20,3 +20,4 @@
 [data-cart-count]:empty{display:none}
 @media(max-width:680px){.cartModal .modalBody{padding:.75em}.cartRoot{min-height:360px}.cartRow{flex-direction:column;align-items:stretch}.cartActions{justify-content:flex-end}.cartItem{flex:auto}}
 
+.materialIntro i{color:var(--teal);display:grid;place-content:center;flex:none;width:2.6rem;height:2.6rem;background:var(--mint);border-radius:12px}

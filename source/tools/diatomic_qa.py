@@ -115,14 +115,17 @@ def run(b,kind,args):
         if max(counts)==2:
             check(d,'help','双原子分子' in about and '选完三点' not in about,'P2')
         act('close')
-        act('fileInfo');act('shareShelf')
-        text=t.locator('#modal textarea.copyText').input_value()
-        d['kimi']=text
-        check(d,'kimiIds',all('lab/mol/'+k in text for k in ids.split('/')),'P1')
-        check(d,'kimiOnly',('双原子分子' in text)==(2 in counts) and ('核间距' in text)==(2 in counts),'P2')
-        check(d,'kimiAngles',('空间角' in text)==(max(counts)>2),'P2')
-        if min(counts)==2 and max(counts)>2:
-            check(d,'kimiMixed',('讲解水的空间角' in text if ids.endswith('H2O') else '讲解甲烷的空间角' in text),'P2')
+        act('fileInfo')
+        check(d,'noComposer',not t.locator('#modal textarea,[data-act="shareShelf"]').count(),'P1')
+        act('modelRefs')
+        text=t.locator('#modal .prose').inner_text()
+        d['references']=text
+        check(d,'references',all('lab/mol/'+k in text for k in ids.split('/')),'P1')
+        check(d,'diatomicRefs',('双原子分子' in text)==(2 in counts) and ('核间距' in text)==(2 in counts),'P2')
+        check(d,'angleRefs',('空间角' in text)==(max(counts)>2),'P2')
+        for i,k in enumerate(counts):
+            one=t.locator('#modal .refModel').nth(i).inner_text()
+            check(d,'perModel-'+str(i),('空间角' in one)==(k>2) and ('双原子分子' in one)==(k==2),'P2')
         act('close')
     try:
         for args1 in cases(args.short):

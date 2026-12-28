@@ -1,6 +1,8 @@
 # 化学视界 1.0.0 验收记录
 
-**当前版本 R51**　[全库三维核对册](models/distance/Measure-Review.html) · [操作图解](classroom/r51/guide/Teacher-3D.pdf) · [修复前后的课件实测](models/distance/README.md) · [版本与复跑](update/r51/README.md) · [安装记录](installation/r51/README.md) · [浏览器性能](performance/r51/README.md)
+**[R52 数据库和接口交付记录](update/r52/README.md)**　[发布差异](update/r52/delta.json)
+
+**R51 历史资料**　[全库三维核对册](models/distance/Measure-Review.html) · [操作图解](classroom/r51/guide/Teacher-3D.pdf) · [修复前后的课件实测](models/distance/README.md) · [版本与复跑](update/r51/README.md) · [安装记录](installation/r51/README.md) · [浏览器性能](performance/r51/README.md)
 
 下表和各分目录保留早期版本的归档。请以与文件摘要对应的版本阅读各项结论。
 

@@ -1,8 +1,8 @@
 # 把一节课带到教室
 
-[教师操作图解](r51/guide/Teacher-3D.pdf) · [本版随堂包检查](r51/README.md) · [断网操作记录](r51/zip/status.json)
+[教师操作图解](r51/guide/Teacher-3D.pdf) · [R51 随堂包检查](r51/README.md) · [断网操作记录](r51/zip/status.json)
 
-本页下载的随堂包对应 R51，原生模型与课件互动网页可配套使用。早期截图、录屏与版本记录保留在原位置。现场设备、Windows 放映手势与最后一排的阅读距离请在到校后复核。
+本页下载的随堂包对应 R52，网页已移除备课任务表单。以下课堂验证数据对应 R51，原生模型与课件互动网页可配套使用。早期截图、录屏与版本记录保留在原位置。现场设备、Windows 放映手势与最后一排的阅读距离请在到校后复核。
 
 [下载随堂包](ChemistryVision-Classroom.zip) · [拿到希沃后填写的记录单](../Seewo-field-sheet.pdf) · [完整安装说明](../../README.md)
 

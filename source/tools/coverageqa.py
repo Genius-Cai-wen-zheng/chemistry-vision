@@ -1,4 +1,4 @@
-"""Re-read offline index IDs, prompts, controls, touch flows, and responsive layouts."""
+"""Re-read offline index IDs, citation records, controls, touch flows, and responsive layouts."""
 from tools.screens import launch,page,sync_playwright
 from playwright.sync_api import expect
 from pathlib import Path
@@ -29,6 +29,7 @@ with sync_playwright()as pc:
   t.context.set_offline(True)
   if firefox:t.goto(index.as_uri())
   else:t.set_content(html)
+  assert not issues,issues[:3]
   t.wait_for_selector('.line[aria-current=true]')
   def choose(k):t.locator('[data-type="'+k+'"]').tap()
   def query(q,first):
@@ -46,11 +47,11 @@ with sync_playwright()as pc:
   counts=t.evaluate("""()=>{
     const bad=[]
     for(const [k,rows] of Object.entries(every))for(const x of rows){
-      const body=requestText(x)
+      const body=citationRecord(x)
       if(!body.includes(x.p.id)||body.includes('undefined')||body.includes('\\\\n')||!body.includes('\\n'))bad.push(x.key)
       if(k==='topics'&&!x.r.visuals.every(v=>body.includes(v)))bad.push(x.key+' assets')
       if(k==='assets')for(const [i,step]of (db.states[x.key]||[]).entries()){
-        const msg=requestText(x,i+1)
+        const msg=citationRecord(x,i+1)
         if(!msg.includes(step[0])||!msg.includes(step[1]))bad.push(x.key+' steps')
       }
     }
@@ -72,14 +73,15 @@ with sync_playwright()as pc:
   query('C₆H₆','lab/mol/C6H6')
   assert '三维 GLB' in t.inner_text('#info')
   snap('molecule')
-  hit('ask');v=t.locator('#prompt').input_value()
+  hit('sourceInfo');v=t.locator('#citations').input_value()
+  assert t.locator('#citations').get_attribute('readonly') is not None and 'Kimi' not in v and not t.locator('#prompt').count()
   assert 'lab/mol/C6H6' in v and '\n' in v and '\\n' not in v
   hit('copy')
   expect(t.locator('#status')).not_to_be_empty()
   hit('close')
   query('explore/x3-no2','explore/x3-no2')
   t.locator('[data-step="2"]').tap()
-  assert '第 2 步' in t.locator('#prompt').input_value()
+  assert '第 2 步' in t.locator('#citations').input_value()
   hit('close')
   hit('clear');choose('figures');query('B4-P57#1','B4-P57#1')
   assert '分子极性实验'in t.inner_text('#info')

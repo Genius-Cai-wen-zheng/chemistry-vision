@@ -98,7 +98,7 @@ nav{padding:.6rem 0 .3rem}
 <svg aria-hidden="true" viewBox="0 0 42 42"><rect x="1" y="1" width="40" height="40" rx="11" fill="#00776b"/><g stroke="#ecfffa" fill="none" stroke-width="2.1"><path d="M9 14q7-3 12 2 5-5 12-2v15q-6-3-12 2-6-5-12-2zM21 16v15"/><path d="M12 20q3-1 6 1m-6 4q3-1 6 1M24 21l6-1m-6 6l6-1"/></g></svg>
 <strong class="brand">化学视界</strong><h1>五册教材与课堂素材索引</h1></div>
 <div class="meta" id="stats"></div><button id="help">使用说明</button></header>
-<nav><div class="tabs" id="tabs" role="group" aria-label="资料类别"></div><span class="quiet">离线查阅　·　选定条目可生成 Kimi 取材要求</span></nav>
+<nav><div class="tabs" id="tabs" role="group" aria-label="资料类别"></div><span class="quiet">离线查阅　·　教材页码与素材出处</span></nav>
 <div class="filters">
 <label class="find"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#587382" stroke-width="1.8"><circle cx="8.3" cy="8.4" r="6"/><path d="m13 13 5 5"/></svg><input type="search" id="query" aria-label="检索名称、化学式和编号" placeholder="输入课名、化学式或图号" autocomplete="off"></label>
 <select aria-label="册次" id="book"></select><select id="lesson" aria-label="课目或章末"></select><button id="clear">重置</button>
@@ -109,10 +109,10 @@ nav{padding:.6rem 0 .3rem}
 <div id="pager"><button id="prev">上一页</button><small id="index"></small><button id="next">下一页</button></div>
 </section>
 <article id="detail"><div id="info" tabindex="-1"></div>
-<div class="buttons"><button id="back">返回</button><div class="buttons2"><button id="print">打印本条</button><button id="ask" class="primary">交给 Kimi 取材</button></div></div></article></main>
+<div class="buttons"><button id="back">返回</button><div class="buttons2"><button id="print">打印本条</button><button id="sourceInfo" class="primary">查看出处</button></div></div></article></main>
 <footer class="foot"><small>编号可回查原书。图表含公式、插图和局部裁切。课后习题按原页查阅。</small><small id="build"></small></footer>
 <dialog id="modal" aria-labelledby="title"><h2 id="title"></h2><div id="content"></div>
-<div class="buttons"><button id="close">关闭</button><small id="status" role="status"></small><button class="primary" id="copy">复制要求</button></div></dialog>
+<div class="buttons"><button id="close">关闭</button><small id="status" role="status"></small><button class="primary" id="copy">复制出处</button></div></dialog>
 <script type="application/json" id="data">@@DATA@@</script>
 <script>
 'use strict'
@@ -213,8 +213,8 @@ function section(name,rows,kind,wide=false){return rows?.length?title(name+'　'
 function render(){
  const x=selected, info=$('info')
  refs.length=0
- $('ask').disabled=$('print').disabled=!x;$('back').disabled=!historyList.length
- if(!x){info.innerHTML='<p class="empty">选择一个主题、原页、图表或课堂素材，可查看出处和 Kimi 取材要求。</p>';return}
+ $('sourceInfo').disabled=$('print').disabled=!x;$('back').disabled=!historyList.length
+ if(!x){info.innerHTML='<p class="empty">选择一个主题、原页、图表或课堂素材，可查看教材页码与关联出处。</p>';return}
  const {t,p,l,r}=x
  const label=t==='topics'?bookName(p)+' · 第'+l.ch+'章 · '+l.chapter:t==='assets'?r.category:t==='figures'?r.category:p.id
  let html='<div class="cap">'+clean(label)+'</div><h2>'+clean(x.text)+'</h2>'+sml(p.location)
@@ -228,11 +228,11 @@ function render(){
    html+='<p class="strap">'+clean(r.tip)+'</p>'
    if(r.origin)html+='<div class="highlight"><b>资料与建模说明</b>'+clean(r.origin)+'</div>'
    const frames=db.states[r.id]||[]
-   if(frames.length)html+=title('分步定位　'+frames.length)+'<div class="grid single">'+frames.map(([n,s],i)=>'<button data-step="'+(i+1)+'" class="tile">'+(i+1)+'　'+clean(n)+sml(s+'　·　选用本步')+'</button>').join('')+'</div>'
+   if(frames.length)html+=title('分步定位　'+frames.length)+'<div class="grid single">'+frames.map(([n,s],i)=>'<button data-step="'+(i+1)+'" class="tile">'+(i+1)+'　'+clean(n)+sml(s+'　·　查看本步出处')+'</button>').join('')+'</div>'
    if(x.only) html+='<p class="strap">本条取自章末自我评价。按原页单列。</p>'
    html+=section('并排模型',r.parts,'assets')+section('结构对照',r.linkedModels,'assets')
  }else if(t==='figures'){
-   html+='<p class="strap">'+badge(r.id)+'</p><div class="highlight">将编号交给 Kimi，它可以提取原图并按图号、角标和条件回查整页。编目说明仅供检索。</div>'
+   html+='<p class="strap">'+badge(r.id)+'</p><div class="highlight">图表与局部选区可沿下方教材页核对原图、角标及适用条件。编目说明仅供检索。</div>'
  }else{
    html+='<p class="strap">'+badge(p.id)+'</p>'
  }
@@ -262,21 +262,28 @@ function openDialog(name,html,copy=false){
  $('title').textContent=name;$('content').innerHTML=html;$('copy').hidden=!copy;$('status').textContent=''
  $('modal').showModal()
 }
-function requestText(x,n){
+function citationRecord(x,n){
  const {r,p,t,l,key}=x
- const prompt=t==='topics'?'围绕“'+r.text+'”备课。请先看课目 '+l.id+'《'+l.title+'》和原页 '+p.id+'，核对内容后从以下素材中选用合适的演示，说明可在哪一步使用。\n'+r.visuals.join('、'):
- t==='assets'?'查找课堂素材 '+key+'《'+r.name+'》'+(n?'，选用第 '+n+' 步“'+db.states[key][n-1][0]+'”，回查该步骤的原页 '+db.states[key][n-1][1]:'，先核对教材页 '+p.id)+'。保留原始版本、科学条件和来源。':
- t==='figures'?'使用 read_chemistry_page 读取图表编号 '+key+'（image=true），回看 '+p.id+' 整页。核对图注、上下标和条件，选取适合讲解的范围。':
- '请查阅教材原页 '+p.id+'（'+p.location+'）。结合上下页说明相关概念，检索适合的演示和图表。'
- return '请把化学视界 chemview 作为参考来源之一，'+prompt+'\n请按我的教案和授课风格组织讲解，区分原书内容和补充说明。需要时查阅可靠公开资料，分列出处，公开检索时不发送私人材料。'
+ const lines=[x.text, p.location+'　·　'+p.id]
+ if(l)lines.push(lessonTitle(l))
+ if(t==='topics')lines.push('关联素材　'+r.visuals.join('、'))
+ if(t==='assets'){
+   if(n){
+     const [step,source]=db.states[key][n-1]
+     lines.push('第 '+n+' 步　'+step, '本步出处　'+P.get(source).location+'　·　'+source)
+   }
+   lines.push('课堂素材　'+key)
+   if(r.origin)lines.push(r.origin)
+ }
+ if(t==='figures')lines.push('图表索引　'+key)
+ return lines.join('\n')
 }
-function ask(n=0){
- const text=requestText(selected,n)
- openDialog('交给 Kimi 取材','<p>复制到已连接化学视界的 Kimi Code 或 Kimi Work。可继续补充课时、教案和希望使用的课件格式。</p><textarea id="prompt" aria-label="可编辑的取材要求" rows="7"></textarea><p class="quiet">本页只生成文字。由你选择是否发送给 Kimi。</p>',true)
- $('prompt').value=text
+function sourceInfo(n=0){
+ openDialog('教材与素材出处','<textarea readonly id="citations" aria-label="教材与素材出处"></textarea>',true)
+ $('citations').value=citationRecord(selected,n)
 }
 $('copy').onclick=async()=>{
- const e=$('prompt');let ok=false
+ const e=$('citations');let ok=false
  try{await navigator.clipboard.writeText(e.value);ok=true}catch{}
  if(!ok){e.focus();e.select();try{ok=document.execCommand('copy')}catch{}}
  $('status').textContent=ok?'已复制到剪贴板':'长按选中文本复制，或按 Ctrl+C'
@@ -307,12 +314,12 @@ $('info').onclick=e=>{
    if(more.length>12)b.textContent='继续查看其余 '+(more.length-12)+' 项'
    else b.remove()
    more[0]?.focus({preventScroll:true})
- }else if(b.hasAttribute('data-step'))ask(+b.dataset.step)
+ }else if(b.hasAttribute('data-step'))sourceInfo(+b.dataset.step)
  else if(b.hasAttribute('data-ref'))choose(refs[+b.dataset.ref],true)
 }
 $('back').onclick=()=>{if(historyList.length)restore(historyList.pop())}
 $('print').onclick=()=>window.print()
-$('ask').onclick=()=>ask()
+$('sourceInfo').onclick=()=>sourceInfo()
 $('stats').textContent=counts.chapters+' 章　'+counts.lessons+' 个课目　'+num(counts.steps)+' 个演示步骤'
 $('build').textContent='化学视界 '+db.stamp.version+'　·　'+db.stamp.build
 updateLessons();run()

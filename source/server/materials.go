@@ -39,6 +39,7 @@ type MaterialsInput struct {
 	VisualFormats []string         `json:"visualFormats,omitempty" jsonschema:"可选，选择 png、html、glb、json、mp4、svg 等格式。另加 steps 取得所有预设分步 PNG 和可用 SVG。默认仅输出常规格式，不展开分步。对照模型分开导出独立文件"`
 }
 type materialRecord struct {
+	PNGDigest string            `json:"pngSHA256,omitempty"`
 	ID        string            `json:"id"`
 	Type      string            `json:"type"`
 	Name      string            `json:"name"`
@@ -111,6 +112,7 @@ func savePNG(root *os.Root, r *materialRecord, im image.Image) error {
 		return err
 	}
 	r.Width, r.Height = im.Bounds().Dx(), im.Bounds().Dy()
+	r.PNGDigest = valueDigest(buf.Bytes())
 	return writeExport(root, r.Files["png"], buf.Bytes())
 }
 func toJSON(v any) []byte {

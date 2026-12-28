@@ -418,6 +418,7 @@ func snippet(text, match string, focused bool) string {
 	return clipSnippet(t, 170, focused)
 }
 func (l *Library) search(q string, b int, lesson string, figures bool, limit int) []PageHit {
+	loc := locate(q, b)
 	toks := l.tokens(q)
 	named := l.named(q, lesson)
 	cues := questionCues(q)
@@ -451,12 +452,15 @@ func (l *Library) search(q string, b int, lesson string, figures bool, limit int
 
 	all := []PageHit{}
 	for _, p := range l.Pages {
-		if b > 0 && p.Book != b || lesson != "" && lesson != p.Lesson || figures && len(p.Figures) == 0 {
+		if b > 0 && p.Book != b || lesson != "" && lesson != p.Lesson || figures && len(p.Figures) == 0 || !loc.matches(p) {
 			continue
 		}
 		score := 0.
 		matched := ""
-		if l.page[strings.ToUpper(strings.TrimSpace(q))] == p {
+		if loc.paper != 0 || loc.pdf != 0 || loc.figure != "" || loc.section != "" || l.page[strings.ToUpper(strings.TrimSpace(q))] == p {
+			score += 1e4
+		}
+		if loc.section != "" && l.lesson[loc.section] != nil && p.Paper == l.lesson[loc.section].Start {
 			score += 1e4
 		}
 		for _, t := range toks {

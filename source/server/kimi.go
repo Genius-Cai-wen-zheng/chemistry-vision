@@ -35,7 +35,7 @@ func cliArgs(version string) ([]string, error) {
 }
 func (l *Library) startKimi(exe string) error {
 	fmt.Println("化学视界  ·  Kimi Code 备课")
-	fmt.Println("直接描述教学思路，或把教案放入「教案」目录并告诉 Kimi 文件名。")
+	fmt.Println("直接在 Kimi 里说教学思路或提供教案和模板。已有教案保存在「教案」目录时，说文件名即可。")
 	fmt.Println("请先移除个人信息。交给模型的内容可能随会话发往服务提供方。")
 	path, err := exec.LookPath("kimi")
 	if err != nil || !filepath.IsAbs(path) {

@@ -77,6 +77,7 @@ type SaveRevision struct {
 	Reason    string           `json:"reason" jsonschema:"新建意图或此次修改说明"`
 }
 type PersonalRevision struct {
+	DetailedCredit bool             `json:"detailedCredit,omitempty"`
 	ParentDigest   string           `json:"parentDigest,omitempty"`
 	PreviewDigests []string         `json:"previewDigests,omitempty"`
 	Format         string           `json:"format"`
@@ -97,6 +98,7 @@ type reviewEvent struct {
 	ID       string `json:"id"`
 	Digest   string `json:"digest"`
 	Reviewed string `json:"reviewed"`
+	Via      string `json:"via,omitempty"`
 	Use      bool   `json:"use"`
 	Note     string `json:"note"`
 }
@@ -272,7 +274,7 @@ func (idx revisionIndex) get(id string) (*revisionEntry, error) {
 	return v, nil
 }
 func (idx revisionIndex) search(in PersonalSearch, chemical string) PersonalResults {
-	out := PersonalResults{Items: []RevisionSummary{}, Skipped: idx.skipped, Scope: "个人素材是独立参考，草稿和曾用版本请勿自动当作当前资料。只有老师能在本机界面选用一个版本。"}
+	out := PersonalResults{Items: []RevisionSummary{}, Skipped: idx.skipped, Scope: "个人素材是独立参考，草稿和曾用版本请勿自动当作当前资料。老师看过具体版本后可在 Kimi 对话中明确选择，或用本机界面选用。未选择的稿件不进入默认检索。"}
 	score := map[string]int{}
 	q := clean(in.Query)
 	for id, e := range idx.entries {
@@ -628,7 +630,7 @@ var errNewMolecule = errors.New("新增或更换分子会在另存时联网核�
 type offlinePreviewKey struct{}
 
 func (l *Library) newRevision(ctx context.Context, in SaveRevision) (*PersonalRevision, error) {
-	v := &PersonalRevision{Format: revisionFormat, ID: "CV-" + keySuffix(), Depth: 1, Created: time.Now().UTC().Format(time.RFC3339Nano)}
+	v := &PersonalRevision{Format: revisionFormat, DetailedCredit: true, ID: "CV-" + keySuffix(), Depth: 1, Created: time.Now().UTC().Format(time.RFC3339Nano)}
 	v.Family = v.ID
 	var old *PersonalRevision
 	var oldStyle *Appearance
@@ -805,7 +807,25 @@ type approvalInput struct {
 }
 
 func (l *Library) reviewRevision(in approvalInput) (reviewEvent, error) {
+	return l.recordReview(in, "", "")
+}
+func (l *Library) recordReview(in approvalInput, via, observed string) (reviewEvent, error) {
 	var event reviewEvent
+	// The GUI, Kimi Code and Kimi Work may be separate processes. Serialize
+	// the fresh index read, version check and append across all three.
+	root, e := l.subfolder(personalFolder, true)
+	if e != nil {
+		return event, e
+	}
+	defer root.Close()
+	guard, e := root.OpenFile(".choice.lock", os.O_RDWR|os.O_CREATE, 0600)
+	if e != nil {
+		return event, e
+	}
+	defer guard.Close()
+	if e = lockChoices(guard); e != nil {
+		return event, fmt.Errorf("暂时不能独占选用记录，请稍后重新查看当前版本再决定：%w", e)
+	}
 	idx, e := l.personalIndex()
 	if e != nil {
 		return event, e
@@ -815,6 +835,9 @@ func (l *Library) reviewRevision(in approvalInput) (reviewEvent, error) {
 		return event, e
 	}
 	v := record.rev
+	if observed != "" && observed != idx.choiceStamp(v.Family) {
+		return event, errors.New("当前选用记录已变化，请重新读回这个版本并核对老师希望保留哪一版")
+	}
 	if in.Digest != record.digest {
 		return event, errors.New("版本已变动，请刷新后复核")
 	}
@@ -838,12 +861,7 @@ func (l *Library) reviewRevision(in approvalInput) (reviewEvent, error) {
 		return event, errors.New("只可停止使用当前选定的版本")
 	}
 	now := time.Now().UTC()
-	event = reviewEvent{Format: reviewFormat, Family: v.Family, ID: v.ID, Digest: record.digest, Reviewed: now.Format(time.RFC3339Nano), Use: in.Use, Note: in.Note}
-	root, e := l.subfolder(personalFolder, true)
-	if e != nil {
-		return event, e
-	}
-	defer root.Close()
+	event = reviewEvent{Format: reviewFormat, Via: via, Family: v.Family, ID: v.ID, Digest: record.digest, Reviewed: now.Format(time.RFC3339Nano), Use: in.Use, Note: in.Note}
 	e = writeExport(root, fmt.Sprintf("review-%019d-%s.json", now.UnixNano(), keySuffix()), toJSON(event))
 	return event, e
 }

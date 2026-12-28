@@ -13,7 +13,7 @@ import (
 
 // The client uses this expression before starting the local recognizer. No wildcard
 // command, no user text in a shell argument. The second pass applies course scope.
-const hookPrefilter = `化学|化學|[氢氦锂铍硼碳氮氧氟氖钠镁铝硅磷硫氯氩钾钙铜铁银锌溴碘锰钡铵氨苯钝酚酯烷烯炔醇醛醚烃酰醋氰腈皂肽羧醣糖羟酸碱盐焓熵晶熔沸醌卤胶肟硝汞羰酮萃滴砷氘铬酶脂聚键焰锈胺萘]|\b[A-Z][a-z]?[A-Z₀-₉0-9⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻+−^-]|\bpH|Ksp|Kw|Ka|Kb|[σπ]键|sp[23²³]|[Vv][Ss][Ee][Pp][Rr]|[Cc]hem|[Bb][1-5]-[PpDd]|原子|离子|电子|光谱|分子|单质|化合|现象|有机|无机|物质|反应|溶液|电解|电离|配平|物料守恒|电极|杂化|实验|沉淀|电负性|试剂|滴定|元素|催化|结构式|浓度|高分子|蒸馏|盖斯|溶度|平衡|摩尔|勒夏|吸附|活化能|同位素|核素|比色|气体|物性|性质|解离|气态|固态|价层|配位|主族|异构|对映|化合价|蒿素|取代|官能团|质子|电子式|阿伏|分液|容量瓶|烧杯|试管|溶解|有机物|同系物|气密性|结构与|原电|鲁科|泡利|洪特|光度|银镜|守恒|碳链|价态|相似相溶|单体|石墨|金刚石|同素|周期律|三维模型|[Cc]ovalent|[Ii]onic|[Ee]lectrolysis|[Rr]edox|[Ss]toichiometr|[Hh]ydrogen|[Ee]nthalpy|[Mm]olecul|[Hh]ydrolysis|[Pp]eriodic table|[Aa]cid|[Oo]rganic|[Aa]lkane|[Hh]ybridization|[Ee]lectronegativity|[Cc]atalyst|酸雨|核磁|锈蚀|正四面体|蒸发|实验室|高考理综|丁达尔|配合物|价键|过渡态|电子云|水解|水的结构|合成|氨基|吸热|放热|阴极|阳极|勒[·沙]|周期性重复|吉布斯|能量最低|[0-9]-冠-|射线衍射|系统命名法|燃烧|标准状|标准态|电荷数|球棍|石油分馏|金属|腐蚀|有效碰撞|范德华|不饱和度|嘧啶|嘌呤|阿司匹林|维生素|空间构型|轨道重叠|热值计算|结构简式|过量少量|分散系|还原剂|还原性|质量数|咖啡因|香豆素|石灰|小苏打|质谱|芳香族|甲基橙|螯合物|裂化|裂解|电镀|配体|链节|尿素|共价|光气|电池|膨松剂|汽车限行|车用燃料|安全气囊|米酒|药品|量筒|玻璃仪器|过滤|中和热|选必|选择性必修|[图表]\s*\d+\s*[-－–—]|蛋白质|核外|合金|能级|肥皂|化肥|稀释|电导率|构造原理|[Mm]ol[/·]|[Vv]alence bond|[Ee]lementary reaction|[Aa]mmonia|[Ss]alts?\b|[Ss]odium|[Pp]olar|[Ee]th(?:ane|ene|yne|anol)|[Mm]eth(?:ane|anol)|[Ss]olub|选修[一二三123]|布赫纳|布赫讷|无细胞发酵`
+const hookPrefilter = `化学|[A-Z][a-z]?[(（](?:OH|NO|CO|SO|PO|HC|Cl|Mn|NH)|化學|[氢氦锂铍硼碳氮氧氟氖钠镁铝硅磷硫氯氩钾钙铜铁银锌溴碘锰钡铵氨苯钝酚酯烷烯炔醇醛醚烃酰醋氰腈皂肽羧醣糖羟酸碱盐焓熵晶熔沸醌卤胶肟硝汞羰酮萃滴砷氘铬酶脂聚键焰锈胺萘]|\b[A-Z][a-z]?[A-Z₀-₉0-9⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻+−^-]|\bpH|Ksp|Kw|Ka|Kb|[σπ]键|sp[23²³]|[Vv][Ss][Ee][Pp][Rr]|[Cc]hem|[Bb][1-5]-[PpDd]|原子|离子|电子|光谱|分子|单质|化合|现象|有机|无机|物质|反应|溶液|电解|电离|配平|物料守恒|电极|杂化|实验|沉淀|电负性|试剂|滴定|元素|催化|结构式|浓度|高分子|蒸馏|盖斯|溶度|平衡|摩尔|勒夏|吸附|活化能|同位素|核素|比色|气体|物性|性质|解离|气态|固态|价层|配位|主族|异构|对映|化合价|蒿素|取代|官能团|质子|电子式|阿伏|分液|容量瓶|烧杯|试管|溶解|有机物|同系物|气密性|结构与|原电|鲁科|泡利|洪特|光度|银镜|守恒|碳链|价态|相似相溶|单体|石墨|金刚石|同素|周期律|三维模型|[Cc]ovalent|[Ii]onic|[Ee]lectrolysis|[Rr]edox|[Ss]toichiometr|[Hh]ydrogen|[Ee]nthalpy|[Mm]olecul|[Hh]ydrolysis|[Pp]eriodic table|[Aa]cid|[Oo]rganic|[Aa]lkane|[Hh]ybridization|[Ee]lectronegativity|[Cc]atalyst|酸雨|核磁|锈蚀|正四面体|蒸发|实验室|高考理综|丁达尔|配合物|价键|过渡态|电子云|水解|水的结构|合成|氨基|吸热|放热|阴极|阳极|勒[·沙]|周期性重复|吉布斯|能量最低|[0-9]-冠-|射线衍射|系统命名法|燃烧|标准状|标准态|电荷数|球棍|石油分馏|金属|腐蚀|有效碰撞|范德华|不饱和度|嘧啶|嘌呤|阿司匹林|维生素|空间构型|轨道重叠|热值计算|结构简式|过量少量|分散系|还原剂|还原性|质量数|咖啡因|香豆素|石灰|小苏打|质谱|芳香族|甲基橙|螯合物|裂化|裂解|电镀|配体|链节|尿素|共价|光气|电池|膨松剂|汽车限行|车用燃料|安全气囊|米酒|药品|量筒|玻璃仪器|过滤|中和热|选必|选择性必修|[图表]\s*\d+\s*[-－–—]|蛋白质|核外|合金|能级|肥皂|化肥|稀释|电导率|构造原理|[Mm]ol[/·]|[Vv]alence bond|[Ee]lementary reaction|[Aa]mmonia|[Ss]alts?\b|[Ss]odium|[Pp]olar|[Ee]th(?:ane|ene|yne|anol)|[Mm]eth(?:ane|anol)|[Ss]olub|选修[一二三123]|布赫纳|布赫讷|无细胞发酵`
 
 // Negative instructions have to include their object: “别上网” still
 // permits the textbook, while “仅限附件” does not. Avoid matching the
@@ -22,17 +22,18 @@ const decline = `(?:不允许|不可以|不应该|不准|不应|不得|不能|�
 const localSource = `(?:教材|课本|原书|课内库|化学库|资料库|知识库|课程库|私有库|素材库|(?:本地|本机|校本|个人|学校|私有)的?(?:化学)?(?:库|题库|数据库|插件|索引|资料|资源|课程资源|检索|文件|工具|服务|知识库|资料库)|高中化学|chemview|化学视界|high-school-chemistry|skill|mcp|B[1-5]-[PD][0-9]+)`
 const consultLocal = `(?:调|用|读|翻|进|动|碰|查|搜|看|找|启动|开启|启用|接入|连接|使用|动用|采用|调用|查询|查找|查看|查阅|检索|搜索|打开|加载|读取|访问|浏览|结合|引用|参考|利用|基于|按|根据|调取|翻阅|触发)`
 const onlySource = `(?:^|[^不非勿别])(?:(?:只|仅仅?)(?:需要|需|要|允许|准|可|能|希望|想)?(?:仅限于?|限于?|用|从|以|凭|在|搜|使用|阅读|读|看|查|查阅|搜索|查找|检索|依据|依照|基于|根据|参考|参照|按照|按|靠|依靠)|限于|限用)`
-const supplied = `(?:我(?:给(?:出|你|您)?|提供|上传|发(?:给你)?|写|附上)的?|老师给的|我?给(?:你|您)的|我的|提供的|给定的|上传的|附上的|所给|所附|下列|以下|上面|下面|当前|本次的?|这次的?|这份|这张|这些|这段|这个|该|[一二两三四五六七八九十0-9]+(?:份|张|个)){0,3}`
+const supplied = `(?:我(?:给(?:出|你|您)?|提供|上传|传(?:给你)?|发(?:给你)?|写|附上)的?|老师给的|我?给(?:你|您)的|我的|提供的|给定的|上传的|附上的|所给|所附|下列|以下|上面|下面|当前|本次的?|这次的?|这份|这张|这些|这段|这个|该|[一二两三四五六七八九十0-9]+(?:份|张|个)){0,3}`
 const attachment = `(?:个人资料|个人库|个人素材|个人笔记|私人资料|内容|材料|资料|数据|笔记|课堂笔记|讲义|教案|课件|文本|文件|附件|附图|文档|题干|题面|这张图|这幅图|这几张图|该图|我提供的图|图片|图中|原文|PPTX?|PDF|DOCX?|幻灯片|(?:你|您)的?(?:自己的?)?(?:知识|常识)|已有知识|常识)`
-const publicWeb = `(?:网页|互联网|网络|外网|网上|线上|公开(?:资料|来源|数据|文献|信息|内容|论文|网站)|外部(?:来源|资料|数据|信息|内容|检索))`
+const publicWeb = `(?:网搜|网页|互联网|网络|外网|网上|线上|公开(?:资料|来源|数据|文献|信息|内容|论文|网站)|外部(?:来源|资料|数据|信息|内容|检索))`
 
-var excludeExplicit = regexp.MustCompile(`(?i)` + decline +
+var excludeExplicit = regexp.MustCompile(`(?i)(?:` + decline + `|忽略|排除|略过|跳过)` +
 	`(?:(?:再|先|去|在|主动|自动|额外|帮我|直接|从)|` + consultLocal + `){0,4}` +
 	`(?:任何|我的|自己的?|你自己的?|你的|这套|五册|本地的?|本机的?|私有的?|个人的?|学校的?|原版|鲁科版|高中的?|化学){0,3}` + localSource +
 	`|` + localSource + `(?:这次|本次|暂时|先|就|里|中|请|暂|都|再|本节课){0,3}` + decline + `(?:再|去|请)?(?:` + consultLocal + `)?(?:了)?(?:$|[,。;!、:？?])` +
 	`|` + decline + `(?:再|额外|自动|去)?(?:用库|调库|调用库|搜索|检索|(?:` + consultLocal + `|从)(?:本机|本地)(?:找|查|搜|读取|查找)?(?:资料|材料|内容)?|(?:读|读取|查|看|搜|搜索|检索|查阅|翻阅)(?:本地的?|本机的?|任何|相关|额外){0,2}(?:书|库|资料|文件))(?:$|[,。;!、:？?])` +
 	`|` + onlySource + supplied + attachment +
 	`|` + onlySource + publicWeb +
+	`|(?:按|根据|参考|基于|结合|用)` + supplied + attachment + `.{0,100}(?:其他|其余|别的|其它)(?:资料|材料|来源|数据库|信息源)(?:都|一律|全部)?(?:不用|别用|不要用|不需要|不参考|不采用|不要参考)` +
 	`|(?:^|[^不非勿别])(?:只|仅仅?)(?:需|要|允许)?(?:联网|上网)` +
 	`|(?:don['’]?t|donot|never|without|skip)(?:use|using|invoke|trigger|consult|consulting|read|reading|search|searching|check|calling|call|access|accessing|lookup|reference|referencing){0,2}(?:my|the|your|local|private|chemistry|any){0,3}(?:textbook|library|knowledgebase|chemview|chemistryvision|high-school-chemistry|mcp|skill)` +
 	`|(?:no(?:local|private|chemistry|the|my){0,2}(?:textbooks?|library|chemview|mcp|skills?)|(?:useonly|onlyuse|basedonlyon|solely(?:basedon)?|onlyfrom)(?:my|the|these|your|attached|provided|uploaded){0,3}(?:files?|attachments?|documents?|handout|slides?|notes|text|data|web|online|internet|pdf|ppt)|(?:web|online|internet|attachment|attachments)only)` +
@@ -119,6 +120,8 @@ func decide(input string, d scopeLex) trigger {
 const personalObject = `(?:我(?:的|自己(?:的)?|保存的)?|老师的|本机的?|本地的?)?(?:个人|私人)的?(?:资料库?|素材库?|知识库|库|档案|笔记|讲义|文件|收藏|版本)`
 
 var personalPhrase = regexp.MustCompile(personalObject)
+var outsideRequest = regexp.MustCompile(`(?:我和|我们|他们|两人|两个人|俩人|男女).{0,9}(?:之间|发生了|有了|产生了).{0,4}化学反应|(?:帮我买|下单|哪里买|购买|求购|代购).{0,12}(?:模型|器材|试剂|电池)`)
+var groupedFormula = regexp.MustCompile(`(?:^|[^a-zA-Z])(?:[A-Z][a-z]?[0-9]*){1,3}\((?:OH|NO3|CO3|SO4|PO4|SO3|HCO3|NO2|ClO3|MnO4|NH4)\)[2-9]`)
 var avoidPersonal = regexp.MustCompile(`(?:` + decline + `|忽略|排除|剔除|略过)(?:再|额外|自动|去|从|` + consultLocal + `){0,4}` + personalObject +
 	`|` + personalObject + `(?:这次|本次|暂时|先|就|请|暂|都|再|本节课){0,3}` + decline + `(?:再|去|请)?` + consultLocal + `(?:了)?(?:$|[,。;!、:？?])`)
 
@@ -170,6 +173,9 @@ func classify(input string, readLex func() (scopeLex, error)) trigger {
 		return trigger{true, "明确点名教材或工具"}
 	}
 	course := explicitCourse.MatchString(text)
+	if outsideRequest.MatchString(q) && !classroom.MatchString(q) {
+		return trigger{false, "非课程对话或采购"}
+	}
 	special := subject.MatchString(text) || science.MatchString(q)
 	concept, chemword := false, false
 	for _, s := range d.Terms {
@@ -195,7 +201,7 @@ func classify(input string, readLex func() (scopeLex, error)) trigger {
 			}
 		}
 	}
-	if chemicalPair.MatchString(q) || singleSpecies.MatchString(q) || chargeForm.MatchString(text) ||
+	if groupedFormula.MatchString(q) || chemicalPair.MatchString(q) || singleSpecies.MatchString(q) || chargeForm.MatchString(text) ||
 		distinctiveTopic.MatchString(q) || bareCore.MatchString(q) || speciesFollowup.MatchString(q) || englishTopic.MatchString(text) {
 		chemword = true
 	}
@@ -227,7 +233,7 @@ func classify(input string, readLex func() (scopeLex, error)) trigger {
 	if advanced.MatchString(text) && !(highSchool.MatchString(text) && (special || chemword || concept || weak)) {
 		return trigger{false, "超出高中课程"}
 	}
-	if figureLocator.MatchString(q) || textbookLocator.MatchString(q) && !otherTextbook.MatchString(q) {
+	if figureLocator.MatchString(q) || (textbookLocator.MatchString(q) || bookMarker.MatchString(q) && sectionMarker.MatchString(q)) && !otherTextbook.MatchString(q) {
 		return trigger{true, "查教材图表或页码"}
 	}
 	if (course || classroom.MatchString(q)) && lessonProject.MatchString(q) {
@@ -297,7 +303,7 @@ func runHook(root string, r io.Reader, w io.Writer) {
 	}
 	var memo strings.Builder
 	rules := sourcePreferences(strings.Join(strings.Fields(notationChars(questionText)), ""))
-	memo.WriteString("化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围，保留自定风格。")
+	memo.WriteString("化学视界已在本机查阅高中化学教材索引。适用于本次课程内容时，请参考 high-school-chemistry Skill 和 chemview MCP。遵守老师的资料范围。化学视界负责检索与取材，制作幻灯片请使用 Kimi 自带的演示文稿技能或 PPT 插件。")
 	if rules.excludePersonal {
 		memo.WriteString("检索时请为 search_chemistry、get_lesson、prepare_lesson 设置 excludePersonal=true，跳过个人资料和相关工具。")
 	}

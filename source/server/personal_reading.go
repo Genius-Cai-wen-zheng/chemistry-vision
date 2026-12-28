@@ -68,7 +68,7 @@ func (r *readingLog) reserve(want []readRequirement) (func(bool), error) {
 		taken[item.key] = stamp
 	}
 	if len(missing) > 0 {
-		return nil, fmt.Errorf("请在本次操作中实际查阅以下资料后再继续（本连接近一小时内，每次另存都须重新核查）　%s", strings.Join(missing, "，"))
+		return nil, fmt.Errorf("请在本次操作中实际查阅以下资料后再继续（本连接近一小时内，每次另存或选用都须重新核查）　%s", strings.Join(missing, "，"))
 	}
 	for k := range taken {
 		delete(r.seen, k)
@@ -99,7 +99,7 @@ func (l *Library) requiredReadings(in SaveRevision, accept bool, version *person
 		}
 		v := version.Revision
 		for i := 0; i <= v.countSteps(); i++ {
-			add(parentRead(v.ID, version.Digest, i), fmt.Sprintf("图文预览 %d", i+1))
+			add(parentRead(v.ID, version.Digest, i), fmt.Sprintf("read_personal_material(%s，step=%d，image=true)", v.ID, i))
 		}
 	} else if in.Parent != "" {
 		old, e := l.readPersonal(in.Parent, false)
@@ -183,8 +183,11 @@ func (l *Library) checkedSave(ctx context.Context, in SaveRevision, r *readingLo
 	return v, e
 }
 func (l *Library) checkedUse(in approvalInput, r *readingLog) (reviewEvent, error) {
+	return l.checkedReview(in, r, "", "")
+}
+func (l *Library) checkedReview(in approvalInput, r *readingLog, via, stamp string) (reviewEvent, error) {
 	if !in.Use {
-		return l.reviewRevision(in)
+		return l.recordReview(in, via, stamp)
 	}
 	d, e := l.readPersonal(in.ID, false)
 	if e != nil {
@@ -198,7 +201,7 @@ func (l *Library) checkedUse(in approvalInput, r *readingLog) (reviewEvent, erro
 	if e != nil {
 		return reviewEvent{}, e
 	}
-	v, e := l.reviewRevision(in)
+	v, e := l.recordReview(in, via, stamp)
 	done(e == nil)
 	return v, e
 }

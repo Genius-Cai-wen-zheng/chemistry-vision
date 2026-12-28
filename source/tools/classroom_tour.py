@@ -193,10 +193,10 @@ def record(quick=False, gpu=False):
             tap('selectPlate')
             pause(.3)
             tap('close')
-            sub('Kimi 备课','提供教案与素材，让 Kimi 按老师的思路和风格编排课件')
+            sub('课堂样课','试讲互动网页或下载演示包。备课和改稿直接在 Kimi 中沟通')
             tap('kimiHelp:422')
-            tap('kExample')
-            assert '氨' in t.input_value('#kIdea')
+            assert t.locator('.sampleModel').get_attribute('href')=='examples/polarity.html#p4'
+            assert not t.locator('.kimiInfo textarea').count()
             pause(4.2)
             event('end of tour',len(chapters))
             assert not errors,errors

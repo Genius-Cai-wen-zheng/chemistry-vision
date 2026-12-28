@@ -30,7 +30,7 @@ function render(){
 on({go:(...a)=>go(...a.slice(0,-1)),close,page:viewPage,ink:()=>ink.start(),full:async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{toast('请使用浏览器菜单切换全屏，或按 F11')}},help:()=>modal('化学视界 · 使用说明',`
  <div class="prose"><h3>教室大屏</h3><p>单指拖动三维模型，双指捏合缩放。点击右上角的笔会定格当前动态画面。完成批注时清空笔迹，继续原先的播放状态。用全屏键或 F11 增大演示区域。点击任意教材页码可核对纸书页与 PDF 页。</p>
  <div class="row gapSmall wrap">${btn('go:rehearsal','Monitor','希沃课堂演练','chosen')}<small>约 15 分钟，可导出本机实测记录</small></div>
- <h3>备课与投屏</h3><p>用右上角的文件夹收录当前演示，或从「备课资料」选课目、原页和图表。通过素材夹复制备课说明，也可以直接告诉 Kimi Work 或 Kimi Code 你的需求。它能结合私有教材和公开资料，按你的要求设计课件。网页本身不需要 API 密钥。</p>
+ <h3>备课与投屏</h3><p>在 Kimi Code 或 Kimi Work 里直接发教案、说需求或改稿。要自己选材时，可从右上角素材夹导出。离线授课无需 API 密钥。</p>
  <div class="row gapSmall wrap"><a class="btn chosen" target="_blank" rel="noopener" href="examples/polarity.html">${ic('Play')}试讲互动样课</a><small>分子的空间结构与极性 · 12 页</small></div>
  <h3>内容与边界</h3><p>以山东科学技术出版社鲁科版普通高中化学五册为索引，教学讲解、模型与示范数据为辅助材料。不同来源的数据可能有取舍差异。模拟仅用于课堂推理，不能替代实验规范。书籍和文本索引限授权范围内使用。</p>
  <h3>教材原件</h3>${books.map((b,i)=>'<p><a target="_blank" rel="noopener" href="books/'+b.asset+'">'+esc(b.title)+'　'+b.pages+' 页 '+ic('ExternalLink',16)+'</a></p>').join('')}

@@ -64,18 +64,11 @@ const prepare=()=>show('备课资料',`
  <a class="link" href="课程总表.html" target="_blank" rel="noopener">${ic('LibraryBig')}打开五册课程和素材索引 ${ic('ArrowUpRight')}</a>
  <h3>把原始资料带进课件</h3>
  <p>「课件」里的教案原文.docx 可在 Word 中查看。三维库内有 414 个分子、24 个晶体及相关结构和 7 个轨道。选择「保存与取材」可以带走原始三维文件、数据或交互组合。</p>
- <h3>在 Kimi 中试一试</h3>
- <p>把下面的要求连同「课件」里的教案交给已连接化学视界的 Kimi。可在末尾添加自己的版式要求。</p>
- <textarea readonly aria-label="示例提示">请读这份教案，按我的课堂顺序制作一节 35 分钟的课。先用教材液流实验提出问题，再用真实三维模型比较水、氨、甲烷和二氧化碳。核对原图、键角及出处，把来源和条件写进讲者备注。教材是参考来源之一，补充资料另列。保留教案和模型原件，给我一份新课件。</textarea>
- <button class="link" data-act="copy">${ic('Copy')}复制备课要求</button> <span id="result" role="status"></span>
- <p>仓库地址和自动安装入口在本包根目录 AGENTS.md 中。教师需要私有仓库读取权限。</p>`)
-async function copy(){
- const el=$('#body textarea'),result=$('#result')
- try{await navigator.clipboard.writeText(el.value);result.textContent='已复制'}
- catch{if(!el.isConnected)return;el.focus();el.select();result.textContent='已选中，请手动复制'}
-}
+ <h3>备课与修改</h3>
+ <p>已连接资料库后，在 Kimi Code 或 Kimi Work 里直接发教案或说想讲的内容。素材检索、制作、改稿和选用都可以在对话中完成。</p>
+ <p>本包可独立播放。需要配置资料库时，根目录 AGENTS.md 中有私有仓库地址。</p>`)
 const actions={
- prepare,pptx:ppt,sources,copy,
+ prepare,pptx:ppt,sources,
  close:()=>dialog.close(),
  full:async()=>{try{
   if(document.fullscreenElement)await document.exitFullscreen()

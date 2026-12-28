@@ -131,12 +131,10 @@ def run(browser,engine):
             action(dialog)
             assert t.locator('#modal').is_visible()
             if dialog=='prepare':
-                action('copy')
-                assert t.locator('textarea').first.input_value().startswith('请读这份教案')
-                t.wait_for_function("()=>document.querySelector('#result').innerText.startsWith('已')",timeout=4000)
-                q['copy']=t.locator('#result').inner_text()
-                if '手动' in q['copy']:
-                    assert t.locator('textarea').first.evaluate('e=>e.selectionStart===0 && e.selectionEnd===e.value.length')
+                q['noComposer']=t.locator('textarea,[data-act="copy"]').count()==0
+                assert q['noComposer']
+                assert 'Kimi Code 或 Kimi Work' in t.locator('#modal').inner_text()
+                assert t.locator('#modal a[href="课程总表.html"]').count()==1
             shot(t,dialog);action('close')
         if engine=='firefox':
             selectors=[('.go a','lesson'),('.shelf','shelf')]

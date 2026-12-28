@@ -68,9 +68,9 @@
 .mineStage .modalBody{flex:1;min-height:0;padding:0}
 .mineStage iframe{width:100%;height:100%;display:block;border:0}
 .minePath{padding:.9em 1em;border-radius:10px;background:var(--base)}
-.mineAsk label,.mineApprove label,.mineEdit label{font-size:.96em;font-weight:600;line-height:1.6;color:var(--sub);min-width:0}
-:is(.mineAsk,.mineApprove,.mineEdit,.mineSelect) :is(input[type=text],input[type=number],textarea,select){display:block;width:100%;border:1px solid #cbdbe3;background:#fbfcfd;border-radius:.65em;padding:.55em .72em;font-size:1rem;color:var(--ink);font-weight:400;min-height:var(--tap);resize:vertical;margin-top:.34em;line-height:1.56}
-:is(.mineAsk,.mineApprove,.mineEdit) [hidden]{display:none!important}
+.mineApprove label,.mineEdit label{font-size:.96em;font-weight:600;line-height:1.6;color:var(--sub);min-width:0}
+:is(.mineApprove,.mineEdit,.mineSelect) :is(input[type=text],input[type=number],textarea,select){display:block;width:100%;border:1px solid #cbdbe3;background:#fbfcfd;border-radius:.65em;padding:.55em .72em;font-size:1rem;color:var(--ink);font-weight:400;min-height:var(--tap);resize:vertical;margin-top:.34em;line-height:1.56}
+:is(.mineApprove,.mineEdit) [hidden]{display:none!important}
 .mineApprove input[type=checkbox],.meCheck input{flex:none;width:24px;height:24px;accent-color:var(--teal)}
 .mineApprove label.row,.meCheck{min-height:60px;border-radius:.7em;background:#eef6f3;padding:.55em .8em;cursor:pointer}
 .mineEdit{grid-template-columns:minmax(410px,40%) minmax(0,1fr)}

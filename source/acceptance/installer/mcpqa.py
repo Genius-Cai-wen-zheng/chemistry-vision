@@ -71,7 +71,7 @@ class Session:
 
 def overview(c):
     o = c.call('library_overview')
-    assert len(c.tools) == 17 and {'read_visual', 'check_citations', 'insert_pptx', 'export_materials'}.issubset(c.tools)
+    assert len(c.tools) == 19 and {'read_visual', 'check_citations', 'insert_pptx', 'export_materials', 'assemble_html', 'set_personal_choice'}.issubset(c.tools)
     assert len(o['books']) == 5 and o['pages'] == 778 and (o['lessonCount'] == 65)
     assert sum(o['figures'].values()) == 4874 and sum(o['visuals'].values()) == 1369
     assert Path(o['application']) == app and Path(o['workspace']) == area

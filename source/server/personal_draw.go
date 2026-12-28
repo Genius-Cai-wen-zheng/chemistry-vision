@@ -12,6 +12,7 @@ import (
 	"math"
 	"os"
 	"path/filepath"
+	"sort"
 	"strconv"
 	"strings"
 	"sync"
@@ -29,12 +30,13 @@ import (
 var previewFonts sync.Map
 
 type recordCanvas struct {
-	w, h    int
-	image   *image.RGBA
-	svg     strings.Builder
-	fonts   [2]*opentype.Font
-	faces   map[[2]int]font.Face
-	trouble error
+	w, h        int
+	image       *image.RGBA
+	svg         strings.Builder
+	fonts       [2]*opentype.Font
+	faces       map[[2]int]font.Face
+	trouble     error
+	scienceWrap bool
 }
 
 func (l *Library) pageCanvas(s Appearance) (*recordCanvas, error) {
@@ -153,6 +155,38 @@ func wordJoin(a, b rune) bool {
 	}
 	return part(a) && part(b)
 }
+
+// Keep a measured value, its unit, and the bonds in e.g. H—O—H together
+// on a line. Earlier drafts retain their original page layout.
+func (c *recordCanvas) joined(words []rune, end int) bool {
+	a, b := words[end-1], words[end]
+	if wordJoin(a, b) {
+		return true
+	}
+	if !c.scienceWrap {
+		return false
+	}
+	if strings.ContainsRune("°Å‰", b) || a == '°' && b == 'C' {
+		return true
+	}
+	formula := func(r rune) bool {
+		return r >= 'A' && r <= 'Z' || r >= 'a' && r <= 'z' || unicode.IsDigit(r) || strings.ContainsRune(subDigits+superDigits+"⁺⁻", r)
+	}
+	if strings.ContainsRune("—–≡", b) && formula(a) || strings.ContainsRune("—–≡", a) && formula(b) {
+		return true
+	}
+	if a == ' ' {
+		end--
+	}
+	if end == 0 || end >= len(words) || words[end] != ' ' || !unicode.IsDigit(words[end-1]) {
+		return false
+	}
+	unit := words[end+1:]
+	if len(unit) == 0 {
+		return false
+	}
+	return strings.ContainsRune("°℃Åμ%", unit[0]) || unit[0] >= 'A' && unit[0] <= 'Z' || unit[0] >= 'a' && unit[0] <= 'z'
+}
 func (c *recordCanvas) wrap(s string, width, size, bold int) []string {
 	words := []rune(strings.Join(strings.Fields(s), " "))
 	var out []string
@@ -166,7 +200,7 @@ func (c *recordCanvas) wrap(s string, width, size, bold int) []string {
 			}
 			taken += advance
 			end = j + 1
-			if end == len(words) || !wordJoin(ch, words[end]) {
+			if end == len(words) || !c.joined(words, end) {
 				breakAt = end
 			}
 		}
@@ -278,6 +312,7 @@ func (l *Library) drawRevision(v *PersonalRevision, step int, art image.Image) (
 		return nil, nil, e
 	}
 	defer c.close()
+	c.scienceWrap = v.DetailedCredit
 	pad := c.w / 22
 	w := c.w - 2*pad
 	source, e := l.revisionStepPage(v, step)
@@ -382,10 +417,73 @@ func (l *Library) drawRevision(v *PersonalRevision, step int, art image.Image) (
 		return nil, nil, e
 	}
 	c.box(pad, c.h-99, w, 2, s.Accent)
-	c.line(pad, c.h-47, w, 24, 0, "依据　"+credit, s.Ink, false)
+	if v.DetailedCredit {
+		label := "资料　"
+		if v.Input.Base != "" {
+			label = "底稿关联　"
+		} else if v.Geometry != nil {
+			label = "构象来源　"
+		}
+		c.line(pad, c.h-60, w, 23, 0, label+credit, s.Ink, false)
+		summary := l.creditList(v)
+		if c.measure(summary, 18, 0) > w {
+			summary = "查阅　" + strings.Join(l.citedPages(v), "、") + "　·　完整依据见个人稿"
+		}
+		c.line(pad, c.h-25, w, 23, 0, summary, s.Ink, false)
+	} else {
+		// Keep output of older signed-off versions consistent with their snapshots.
+		c.line(pad, c.h-47, w, 24, 0, "依据　"+credit, s.Ink, false)
+	}
 	if c.trouble != nil {
 		return nil, nil, c.trouble
 	}
 	c.svg.WriteString("</svg>")
 	return c.image, []byte(c.svg.String()), nil
+}
+
+// A model's curriculum link may point at an example experiment. Do not make
+// that page appear to be the sole source of the numerical values in the text.
+func (l *Library) creditList(v *PersonalRevision) string {
+	type pages struct{ paper, pdf []int }
+	groups := make([]pages, len(l.Books))
+	for _, id := range l.citedPages(v) {
+		p := l.page[id]
+		group := &groups[p.Book-1]
+		if p.Paper > 0 {
+			group.paper = append(group.paper, p.Paper)
+		} else {
+			group.pdf = append(group.pdf, p.PDF)
+		}
+	}
+	var sources []string
+	list := func(ns []int) string {
+		sort.Ints(ns)
+		parts := make([]string, len(ns))
+		for i, n := range ns {
+			parts[i] = strconv.Itoa(n)
+		}
+		return strings.Join(parts, "、") + " 页"
+	}
+	for i, g := range groups {
+		var refs []string
+		if len(g.paper) > 0 {
+			refs = append(refs, "第 "+list(g.paper))
+		}
+		if len(g.pdf) > 0 {
+			refs = append(refs, "PDF 第 "+list(g.pdf))
+		}
+		if len(refs) > 0 {
+			sources = append(sources, l.Books[i].Short+" "+strings.Join(refs, "，"))
+		}
+	}
+	others := 0
+	for _, e := range v.Input.Evidence {
+		if l.page[e.Ref] == nil && l.figure[e.Ref] == nil {
+			others++
+		}
+	}
+	if others > 0 {
+		sources = append(sources, fmt.Sprintf("公开资料 %d 项", others))
+	}
+	return "查阅　" + strings.Join(sources, "　·　")
 }

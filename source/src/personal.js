@@ -36,31 +36,6 @@ function consult(code='',title='查看出处'){
 }
 const chosen=(items,v)=>items.map(([key,label])=>`<option value="${esc(key)}"${key===v?' selected':''}>${esc(label)}</option>`).join('')
 const lectureOptions=[['','选择关联课目'],...lessons.map(l=>[l.id,lessonName(l.id)])]
-function requestText(idea,item={},mode='new'){
- const {id,title,base}=item
- const parent=id?'先用 read_personal_material 读取 '+id+' 并看实图，核对父版依据后保留原稿，另存时 parent 为 '+id+'。':'请新建一份个人资料草稿。'
- return [idea||'请帮我整理这份化学教学素材。',title?'当前素材《'+title+'》。':'',parent,
- base?'沿用化学视界底稿 '+base+'。先核对 read_visual 或 read_chemistry_page 对应的原始画面和出处，不改原文件。':'',
- mode==='style'&&id?'仅改样式，设置 styleOnly=true，省略 content。保留已有依据并逐一重新查证，保持元素图例、坐标、键角、轨迹、单位和计算方式不变。':'核实概念、语言、适用边界、反应条件和守恒关系。涉及反应式用 reactions 填写。涉及新三维分子先确认精确异构体及具体来源，再按技能规范建模。',
- '每次另存前用 image=true 调阅对应教材原页或图号、上版和底稿的每个所用分步，模型加 geometry=true。讲解步骤用 stepFrames 逐步指定配图，核对各步 state.source 并逐页列入 evidence。动态演示未绑定的步骤不配图。查本地教材，也可查公开权威资料，分清引用和自编解释。在 evidence 中逐条记录实际查阅的出处、位置和结论，verified 写复核结果。没有证据就先报告缺口，不能编造。',
- '凡内置可读的 PubChem 和 NIST WebBook 记录，即使同时引用教材也逐条调用 read_chemistry_reference。用 save_personal_material 另存新草稿。用 read_personal_material(image=true) 检查总览与每一步，告诉我版本号、核查过程及仍需确认的内容，留给我在「个人资料」选用。'].filter(Boolean).join('\n')
-}
-function askKimi(item={},kind='new'){
- const isOld=!!item.id,example=kind==='style'?'换成深蓝底，图在右边，文字放大，提高投影对比度。':item.base?'用这幅图讲清观察顺序，改成两步讲解，保留原图，适合教室大屏。':'为我整理一份氨和水的键角对比，分两步呈现，写清数据来源。'
- modal('交给 Kimi 修改或新建',`<div class="col gap mineAsk">
- <p>${esc(item.title||'新建个人素材')}${isOld?esc(' · '+version(item)):''}</p>
- ${isOld?`<div>${seg([['style','只改外观'],['full','修改内容']],kind,'mineAskKind')}</div>`:''}
- <label>说明你的想法<textarea id="mineIdea" rows="4" maxlength="3200" placeholder="${esc(example)}"></textarea></label>
- <div class="row gapSmall wrap">${btn('mineExample','Lightbulb','填入示例','ghost accent')}<div class="flex"></div>${btn('mineSend','Copy','复制给 Kimi','primary')}</div>
- <small>粘贴到已连接的 Kimi Work 或 Kimi Code。复制的文字会附上素材编号、查证和另存要求。只有你能在本机选用新版。</small>
- </div>`)
- on({mineAskKind:key=>{kind=key;$$('[data-act^="mineAskKind:"]').forEach(el=>el.classList.toggle('chosen',el.dataset.act==='mineAskKind:'+key))},
- mineExample:()=>{$('#mineIdea').value=example},mineSend:()=>{
- const idea=$('#mineIdea').value.trim()
- if(!idea){toast('写下想法，或先填入示例');return}
- copy(requestText(idea,item,kind))
- }})
-}
 function placeToolbar(tools){
  return `<div class="mineTop row wrap gapSmall">
  ${btn('go:prep','ChevronLeft','备课资料','ghost')}<div class="mineTrail"></div><h1>个人资料</h1>
@@ -68,13 +43,12 @@ function placeToolbar(tools){
 }
 function offline(el,base){
  const {name}=lookup(base)
- el.innerHTML=placeToolbar(btn('mineAsk','Sparkles','交给 Kimi','primary'))+`<div class="mineStandalone">
+ el.innerHTML=placeToolbar(btn('kimiHelp:422','Presentation','样课与安装'))+`<div class="mineStandalone">
  <div class="mineSign">${ic('NotebookPen')}</div>
- <h2>${esc(name||'在本机管理你的素材版本')}</h2>
- <p>你正在静态浏览。请从「01-打开化学视界」启动本机应用，进入「备课资料 → 个人资料」，即可对照、改稿和选用版本。原版教材和模型一直保留。</p>
- <p>你也可以现在复制要求，直接发给已连接的 Kimi Work 或 Kimi Code。</p>
- <div class="row wrap gapSmall center">${btn('mineAsk','Copy','写下想法','primary')+btn('kimiHelp:422','Link2','连接说明')}</div></div>`
- on({mineAsk:()=>askKimi({base,title:name})})
+ <h2>${esc(name||'个人资料')}</h2>
+ <p>在已连接的 Kimi Code 或 Kimi Work 中可直接改稿、核对和选用新版本。原件保留。</p>
+ <p>当前为静态浏览。如需在本机查看版本记录，请从「01-打开化学视界」进入「备课资料 → 个人资料」。</p>
+ ${base?consult(base,'查看底稿'):''}</div>`
 }
 let filter={query:'',all:true,family:'',offset:0,lesson:''}
 const inProgress=new Map()
@@ -97,7 +71,7 @@ function fault(root,err){
 }
 function browse(root,active){
  root.innerHTML=placeToolbar(
-  btn('mineRefresh','RefreshCcw','','','刷新 Kimi 新增的资料')+btn('mineNewAsk','Sparkles','交给 Kimi')+btn('go:personal:new','Plus','新建素材','primary'))+
+  btn('mineRefresh','RefreshCcw','','','刷新个人资料')+btn('go:personal:new','Plus','手动新建'))+
   `<div class="mineDesk flex">
   <aside class="mineShelf col">
    <label class="mineSearch row gapSmall">${ic('Search')}<input type="search" id="mineFilter" placeholder="搜索我的素材" aria-label="搜索我的素材" maxlength="180" value="${esc(filter.query)}"></label>
@@ -112,10 +86,10 @@ function browse(root,active){
  const activeSheet=()=>root.isConnected&&$('#mineSheet',root)
  const frame=(id,n=0)=>api('read',{id,step:n,image:true})
  function noEntry(empty){
-  const title=empty?'第一份素材，从课堂需要开始':'暂时没有匹配的版本'
-  const body=empty?'可以用教材原图、三维模型或演示的任一步作底稿，也可以从空白讲解卡开始。Kimi 新建的草稿也会出现在这里。':'试试其他关键词，或切换到所有版本。'
+  const title=empty?'还没有个人素材':'暂时没有匹配的版本'
+  const body=empty?'在 Kimi 对话中可以直接改稿、核对和选用版本。这里保留原件和历次修改，方便对比、试讲或手动编辑。':'试试其他关键词，或切换到所有版本。'
   $('#mineSheet').innerHTML=`<div class="mineFiller"><div class="mineSign">${ic(empty?'NotebookPen':'Search')}</div><h2>${title}</h2><p>${body}</p>
-   <div class="row wrap gapSmall center">${empty?btn('browseAssets','LayoutGrid','从演示改稿')+btn('plateGallery','Image','从教材图改稿')+btn('go:personal:new','Plus','新建','primary'):btn('mineClear','RefreshCcw','显示全部','primary')}</div>
+   <div class="row wrap gapSmall center">${empty?btn('browseAssets','LayoutGrid','浏览演示')+btn('plateGallery','Image','查看教材图'):btn('mineClear','RefreshCcw','显示全部','primary')}</div>
    ${empty?`<div class="minePolicy">${ic('ShieldCheck')} 另存新版本　·　查阅依据　·　教师复核后选用</div>`:''}</div>`
  }
  function showActive(){
@@ -171,7 +145,7 @@ function browse(root,active){
       ${stale?'<small>原稿预览</small>':btn('minePlay','MonitorPlay','试讲','chosen')}
      </div>
      <div class="row gapSmall wrap mineActions">
-       ${btn('mineAsk','Sparkles','让 Kimi 改','accent')+(stale?btn('mineShowRefs','BookOpen','查看依据'):btn('go:personal:style:'+s.id,'SlidersHorizontal','调外观')+btn('go:personal:edit:'+s.id,'Pencil','改内容'))}
+       ${stale?btn('mineShowRefs','BookOpen','查看依据'):btn('go:personal:style:'+s.id,'SlidersHorizontal','调外观')+btn('go:personal:edit:'+s.id,'Pencil','改内容')}
      </div>
     </div>
     <div class="mineDetails col">
@@ -223,7 +197,7 @@ function browse(root,active){
     (s.base?`<article><h3>原底稿</h3><p>${esc(lookup(s.base).name)}</p>${consult(s.base,'查看底稿')}</article>`:'')
   const evidenceList=z=>z.evidence.map(q=>[q.ref,q.locator,q.quote,q.finding].filter(Boolean).join('　')).join('\n')
   const frameList=z=>z.content.stepFrames?.map((n,i)=>(i+1)+'　'+(n===-1?'无图':n===0?'总览图':'原演示第 '+n+' 步')).join('\n')
-  if(kind==='diff')area.innerHTML=block('改动说明',a.reason)+block('复核意见',s.review?.note)+
+  if(kind==='diff')area.innerHTML=block('改动说明',a.reason)+block(s.review?.via==='kimi'?(s.review.use?'经 Kimi 转达的选用记录':'经 Kimi 转达的停用记录'):'复核意见',s.review?.note)+
     (prior?`<div class="row wrap gapSmall">${btn('mineCompare','GitCompareArrows','两版对照','chosen')+btn('mineOpen:'+prior.id,'ArrowLeft','打开上版')}</div>`:'')+
     block('当前排版',style(a.style))+(prior?block('上版排版',style(prior.input.style)):'')+
     (prior&&current.contentChanged?block('上版内容',sum(prior.input.content))+block('当前内容',sum(c)):'')+
@@ -298,7 +272,6 @@ function browse(root,active){
   mineHistory:()=>{filter={all:true,query:'',family:current.summary.family,lesson:'',offset:0};go('personal',current.summary.id)},
   minePrevOpen:()=>{close();open(current.prior.id)},
   minePrev:()=>{filter.offset-=40;refresh()},mineNext:()=>{filter.offset+=40;refresh()},
-  mineNewAsk:()=>askKimi(),mineAsk:()=>askKimi(current.summary,'style'),
   mineClear:all,mineId:()=>copy(current.summary.id),mineScope:key=>{filter.all=key==='all';filter.offset=0;go('personal')},
   mineMore:()=>{
    modal('按课目筛选',`<div class="col gap mineSelect"><select id="mineCourse" aria-label="关联课目">${chosen([['','全部课目'],...lectureOptions.slice(1)],filter.lesson)}</select>${btn('mineLimit','Check','确定','primary')}</div>`)
@@ -378,7 +351,7 @@ async function editView(root,mode,param){
  ${input('cid','PubChem CID',molecule.cid,9,'数字')+input('compound','已核对的中文名或登记名',molecule.name,54)+input('formula','登记分子式',molecule.formula,60,'C2H5Br')+input('inchikey','InChIKey',molecule.inchiKey,27,'完整的 27 字符物质标识')}<small>计算构象需标明来源，不能当作实测结果。此处不接受自填坐标。</small>`,!!c.molecule):''):''
  const art=ref.figure?.preview||(ref.visual?mediaArtwork(ref.code,ref.at):ref.src&&!record?await pageData(ref.src.b,ref.src.num):'')
  if(!root.isConnected)return
- root.innerHTML=placeToolbar(btn('meBack','ArrowLeft','返回')+btn('meAsk','Sparkles','让 Kimi 改')+btn('meSave','Save','另存草稿','primary'))+
+ root.innerHTML=placeToolbar(btn('meBack','ArrowLeft','返回')+btn('meSave','Save','另存草稿','primary'))+
  `<div class="mineEdit flex">
  <form class="meForm scroll" autocomplete="off">
    <div class="meHeading"><h2>${locked?'调整外观':clone?'另存新版本':'新建个人素材'}</h2>
@@ -552,7 +525,6 @@ async function editView(root,mode,param){
    remember();get('checked').checked=false;field.querySelector('input').focus()
   },meDel:b=>{b.closest('.meRow').remove();remember();get('checked').checked=false},
   meBack:()=>{if(modified)toast('未保存的编辑暂留在本次窗口中');back()},
-  meAsk:()=>askKimi(record?.summary||{title:from('title'),base},locked?'style':clone?'full':'new'),
   meDiscard:()=>{
    modal('放弃此次编辑？',`<div class="col gap"><p>只清除此窗口里尚未另存的更改，所有已保存版本均保留。</p><div class="row gapSmall wrap">${btn('close','','继续编辑')+btn('meClear','Trash2','确认放弃','primary')}</div></div>`)
    on({meClear:()=>{inProgress.delete(key);back()}})

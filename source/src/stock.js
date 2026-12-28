@@ -106,7 +106,7 @@ export function mediaInfo(id,source,chosen=[]){
   $('.stockFiles').innerHTML=`<a href="${download}" download="${esc(clean(a.name+'-'+label))}${movie?'.mp4':'.webp'}" class="btn">${ic('Download')}${movie?'保存 MP4':'保存 WebP'}</a>`+
     (a.kind==='compare'?id.split('/').slice(2).map((key,i)=>localFile('lab/mol/'+key,'glb',(i?'右侧':'左侧')+' GLB')).join(''):localFile(id,'glb','保存 GLB'))+
     (!movie&&f.includes('svg')?`<a href="${path()}.svg" download="${esc(clean(a.name+'-'+label))}.svg" class="btn">${ic('Image')}保存 SVG</a>`:'')+
-    btn('mineBase:'+id+(frame?'@'+frame:''),'Pencil','改稿')+btn('stockCopy','Copy','复制给 Kimi','ghost accent')
+    btn('mineBase:'+id+(frame?'@'+frame:''),'Pencil','手动改稿')+btn('stockCopy','Copy',frame?'复制分步编号':'复制编号','ghost accent')
   $('#stockModes').innerHTML=seg([['intro','资料','Info'],...(canStep?[['steps','分步 '+n,'Layers']]:[]),...(canPlay?[['movie','视频','PlayCircle']]:[])],view,'stockTab')
   const pane=$('#stockDetails'),before=pane.scrollTop
   if(view==='steps'){
@@ -131,7 +131,7 @@ export function mediaInfo(id,source,chosen=[]){
     ${movie?'<h3>用于放映</h3><p>可把录制的演示直接插入支持 H.264 的课件。要调节参数，请打开互动演示。</p>':''}
     <h3>课堂观察</h3><p>${esc(a.tip)}</p>
     ${a.origin?`<h3>模型来源</h3><p>${esc(a.origin)}</p>`:''}
-    <h3>取用方式</h3><p>收录后从素材夹导出，或复制编号给 Kimi Code、Kimi Work。网页课件可直接内嵌互动演示。${canStep?'纯 PPT 可用分步图逐次揭示。':''}</p>
+    <h3>取用方式</h3><p>收录后可从素材夹导出。网页课件可直接内嵌互动演示。${canStep?'纯 PPT 可用分步图逐次揭示。':''}</p>
     ${btn('page:'+ref.b+':'+ref.p,'BookOpen','查看关联教材','ref')}
     <small>${esc(a.id)}</small></div>`
    pane.scrollTop=0
@@ -139,7 +139,7 @@ export function mediaInfo(id,source,chosen=[]){
   $('.stockActions').innerHTML=btn('showCart','FolderOpen','','','我的素材夹')+btn('stockSelect','Plus',picks.size?'收录演示和 '+picks.size+' 张图':'收录到素材夹','primary flex')
  }
  on({
-   stockCopy:()=>copy('化学视界　'+a.name+'\n调用 read_visual 查看 '+id+'，按需结合教材、公开资料与独立推理。用 export_materials 获取文件。\n'+JSON.stringify(args())),
+   stockCopy:()=>copy(id+(frame?'@'+frame:'')),
    stockTab:k=>{view=k;movie=k==='movie';frame=k==='steps'?(frame||1):0;$('#stockDetails').scrollTop=0;draw()},
    stockAt:k=>{frame=+k;draw()},
    stockMove:d=>{frame=clamp(frame+Number(d),1,steps.length);draw()},
@@ -147,12 +147,6 @@ export function mediaInfo(id,source,chosen=[]){
    stockPick:k=>{const n=+k;frame=n;picks.has(n)?picks.delete(n):picks.add(n);draw()},
    stockSelect:()=>run('frameSave:'+id+':'+[...picks].join('-'))
  })
- function args(){
-  const selected=picks.size?[...picks]:frame?[frame]:[]
-  const settings={visuals:[id]}
-  if(selected.length)settings.stepSelection=[{id,numbers:selected}]
-  return settings
- }
  draw()
 }
 on({browseAssets:()=>stockGallery(),stockResume:()=>stockGallery(true)})

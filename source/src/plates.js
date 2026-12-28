@@ -114,7 +114,7 @@ export function plateBank({q='',book='all',kind='all',source='',lesson='',pick,b
     ${btn('backPlates','ArrowLeft','图表库')+btn('flipPlate:-1','ChevronLeft','','','上一张')+btn('flipPlate:1','ChevronRight','','','下一张')}
     ${other?btn('matePlate','BookOpenText',f.kind==='续表'?'表格上页':'查看续表'):''}</div>
     <div class="row gapSmall wrap">
-    ${btn('platePage','BookOpen','完整原页')+btn('mineBase:'+f.code,'Pencil','','','用此图改稿')+btn('plateCode','Copy','','','复制给 Kimi 的图号 '+f.code)+btn('platePNG','Download','','','保存带出处的 PNG')+btn('selectPlate','Plus',choose,'primary')}
+    ${btn('platePage','BookOpen','完整原页')+btn('mineBase:'+f.code,'Pencil','','','用此图手动改稿')+btn('plateCode','Copy','','','复制图号 '+f.code)+btn('platePNG','Download','','','保存带出处的 PNG')+btn('selectPlate','Plus',choose,'primary')}
     </div></div></div></div>`,'plateViewer')
   const dialog=$('#modal'),area=$('.plateStage')
   let active=true
@@ -129,7 +129,7 @@ export function plateBank({q='',book='all',kind='all',source='',lesson='',pick,b
   }).catch(e=>area.textContent=e.message)
   on({backPlates:launch,plateTable:()=>{bye();showRows(f,view,other,add)},flipPlate:k=>flip(+k),matePlate:()=>view(other),platePage:()=>{bye();run('page:'+p.b+':'+p.p)},
    plateZoom:t=>+t?viewer?.zoom(+t>0?1.4:1/1.4):viewer?.reset(),selectPlate:()=>add(f),
-   plateCode:()=>copy(f.name+' '+f.caption+'（'+pageLabel+'），figure 用 '+f.code),
+   plateCode:()=>copy(f.code),
    platePNG:async()=>{try{await savePlate(f)}catch(e){toast('保存失败，请确认教材页文件完整。')}}})
  }
  if(focus&&ids.has(focus)){list=findPlates({q,book,kind,lesson,source});view(ids.get(focus))}else launch()

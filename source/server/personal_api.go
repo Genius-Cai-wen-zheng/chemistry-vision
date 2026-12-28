@@ -8,23 +8,27 @@ import (
 	"fmt"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 	"net/http"
+	"path/filepath"
 	"strings"
 )
 
 type personalDetail struct {
-	Revision *PersonalRevision `json:"revision"`
-	Summary  RevisionSummary   `json:"summary"`
-	Digest   string            `json:"digest"`
-	Parent   *RevisionSummary  `json:"previous,omitempty"`
-	Prior    *PersonalRevision `json:"prior,omitempty"`
-	Changed  bool              `json:"contentChanged"`
-	Preview  string            `json:"preview,omitempty"`
-	Guide    string            `json:"guide"`
+	Revision    *PersonalRevision `json:"revision"`
+	Summary     RevisionSummary   `json:"summary"`
+	Digest      string            `json:"digest"`
+	Parent      *RevisionSummary  `json:"previous,omitempty"`
+	Prior       *PersonalRevision `json:"prior,omitempty"`
+	Changed     bool              `json:"contentChanged"`
+	Preview     string            `json:"preview,omitempty"`
+	Guide       string            `json:"guide"`
+	PreviewPath string            `json:"previewPath,omitempty"`
+	StepCount   int               `json:"stepCount"`
+	choiceStamp string
 }
 
 func (l *Library) detailOf(idx revisionIndex, entry *revisionEntry, includePrevious bool) (personalDetail, error) {
 	v := entry.rev
-	d := personalDetail{Revision: v, Summary: entry.summary(), Digest: entry.digest, Guide: "只有“已选用”版本默认参与后续检索。守恒和结构检查不能证明实际反应或引文成立，仍须核实条件、来源和版面。"}
+	d := personalDetail{Revision: v, StepCount: v.countSteps(), choiceStamp: idx.choiceStamp(v.Family), Summary: entry.summary(), Digest: entry.digest, Guide: "只有“已选用”版本默认参与后续检索。守恒和结构检查不能证明实际反应或引文成立，仍须核实条件、来源和版面。"}
 	if old := idx.entries[v.Input.Parent]; old != nil {
 		sum := old.summary()
 		d.Parent = &sum
@@ -71,21 +75,27 @@ func (l *Library) registerPersonal(s *mcp.Server, readings *readingLog) {
 	mcp.AddTool(s, tool("search_personal_materials", "查教师的独立资料", "查找老师的资料分组、已选版本和来源。allVersions=true 才包含待复核草稿、旧版及已停用版本。不得把草稿当成教材事实。", true), func(_ context.Context, _ req, in PersonalSearch) (*mcp.CallToolResult, any, error) {
 		return result(l.personalSearch(in))
 	})
-	mcp.AddTool(s, tool("read_personal_material", "读个人版本与证据", "指定版本读取完整数据、修订来源和检验结果，image=true 取得配图。引用和修改前应独立回查证据及适用条件。", true), func(_ context.Context, _ req, in PersonalRead) (*mcp.CallToolResult, any, error) {
+	mcp.AddTool(s, tool("read_personal_material", "读个人版本与证据", "指定版本读取完整数据、修订来源和检验结果，image=true 取得配图及可用的本机 previewPath，按 step=0 至 stepCount 逐一看图。向老师展示时在对话里直接附校样，不能改动原预览。引用和修改前应独立回查证据及适用条件。", true), func(_ context.Context, _ req, in PersonalRead) (*mcp.CallToolResult, any, error) {
 		d, e := l.readPersonal(in.ID, false)
-		r, _, e := result(d, e)
 		if e != nil || !in.Image {
-			return r, nil, e
+			return result(d, e)
 		}
 		b, e := l.privatePreview(d.Revision, in.Step)
 		if e != nil {
 			return nil, nil, e
 		}
-		readings.note(parentRead(d.Revision.ID, d.Digest, in.Step))
+		if len(d.Revision.PreviewDigests) > 0 {
+			d.PreviewPath = filepath.Join(l.workspace, personalFolder, cachedPreviewName(in.ID, in.Step))
+		}
+		r, _, e := result(d, nil)
+		if e != nil {
+			return nil, nil, e
+		}
+		readings.notePreview(d, in.Step)
 		r.Content = append(r.Content, &mcp.ImageContent{MIMEType: "image/jpeg", Data: b})
 		return r, nil, nil
 	})
-	save := tool("save_personal_material", "新建有依据的个人版本", "老师要求新增、修改或扩充时，每次保存前用 image=true 回查底稿、分步图、各条教材证据和上版（模型另加 geometry=true），直接支持的 PubChem、NIST 证据即使同时引用教材也须逐条用 read_chemistry_reference 查阅，其他文献独立查原文。实际查阅后按科学规范独立复核。保存全新本机草稿，保留原件及全部历史。只改外观时指定 parent 和 styleOnly=true。只有明确指定 molecule 时请求 PubChem 的公开数字 CID，接口不发送私有文档。需要本机复核后才进入正式取材。", false)
+	save := tool("save_personal_material", "新建有依据的个人版本", "老师要求新增、修改或扩充时，每次保存前用 image=true 回查底稿、分步图、各条教材证据和上版（模型另加 geometry=true），直接支持的 PubChem、NIST 证据即使同时引用教材也须逐条用 read_chemistry_reference 查阅，其他文献独立查原文。实际查阅后按科学规范独立复核。保存全新本机草稿，保留原件及全部历史。只改外观时指定 parent 和 styleOnly=true。只有明确指定 molecule 时请求 PubChem 的公开数字 CID，接口不发送私有文档。给老师在对话里看稿。只有老师看过后明确选用才可调用 set_personal_choice。", false)
 	yes := true
 	save.Annotations.OpenWorldHint = &yes
 	mcp.AddTool(s, save, func(ctx context.Context, _ req, in SaveRevision) (*mcp.CallToolResult, any, error) {
@@ -93,12 +103,12 @@ func (l *Library) registerPersonal(s *mcp.Server, readings *readingLog) {
 		if e != nil {
 			return nil, nil, e
 		}
-		return result(map[string]any{"id": v.ID, "family": v.Family, "parent": in.Parent, "status": "草稿", "checks": v.Checks, "source": v.Source, "styleOnly": in.StyleOnly, "guide": "使用 read_personal_material 的 image=true 审图，并复核依据。请老师从本机应用的个人资料选定版本。原件和历史都已保留。"}, nil)
+		return result(map[string]any{"id": v.ID, "family": v.Family, "parent": in.Parent, "status": "草稿", "checks": v.Checks, "source": v.Source, "styleOnly": in.StyleOnly, "guide": "原件和历史已保留。用 read_personal_material 带 image=true 检查总览和每一步，在当前对话呈现实际校样及来源。只改稿到此即可。老师看过后若明确要求以后使用这版，重新核实底稿和依据，再用 set_personal_choice 转达决定。无需打开网页。"}, nil)
 	})
+	l.registerChoice(s, readings)
 }
 
-// Exposed only inside the existing nonce- and origin-checked loopback GUI.
-// Review is deliberately not an MCP tool; a model cannot approve its own work.
+// The local classroom GUI remains usable without an AI client.
 func (l *Library) personalWeb(w http.ResponseWriter, r *http.Request, readings *readingLog) {
 	body := json.NewDecoder(http.MaxBytesReader(w, r.Body, 180<<10))
 	body.DisallowUnknownFields()

@@ -36,7 +36,7 @@ export function prep(id,pos){
   <h1>备课资料</h1><div class="row gapSmall libMeta">${ic('LibraryBig')}五册 · 15 章 · 65 课目</div></div>
   <div class="row gapSmall wrap prepTools">
    ${btn('textSearch','Search','查教材')+btn('plateGallery','Image','图表库')+btn('browseAssets','LayoutGrid','演示库')}<button data-act="showCart">${ic('FolderOpen')}素材夹 <span data-cart-count>${count()||''}</span></button>
-   ${btn('personal','Notebook','个人资料')+btn('kimiHelp:'+l.id,'Sparkles','Kimi 备课','primary')}
+   ${btn('personal','Notebook','个人资料')+btn('kimiHelp:'+l.id,'Presentation','样课与安装','primary')}
   </div></div>
   <div class="booksRow">
    ${books.map((bk,i)=>`<button class="bookTile ${i===b?'activeBook':''}" style="${bookColor(i)}" data-act="bookSel:${i}">
@@ -122,4 +122,4 @@ export function prep(id,pos){
  if(selected)selected.scrollIntoView({block:'nearest'})
  return ()=>observer?.disconnect()
 }
-on({kimiHelp:id=>kimiHelp(typeof id==='string'?id:getStore('lastLesson','422'))})
+on({kimiHelp})
