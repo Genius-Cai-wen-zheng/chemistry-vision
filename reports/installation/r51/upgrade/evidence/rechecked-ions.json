@@ -1,0 +1,51 @@
+{
+  "parentDigest": "da0191641f22e9b2276b5d8baded405031dfbfb954dfa86e92ab5e4f3ae456b9",
+  "previewDigests": [
+    "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3"
+  ],
+  "format": "chemistry-vision.material/v1",
+  "id": "CV-2dcf8707a849d074e658",
+  "family": "CV-c3eeecbe77b2d9523002",
+  "created": "2026-12-27T14:05:15.466330687Z",
+  "depth": 2,
+  "source": "B1-P61",
+  "baseHash": "0ea384fa7ed0494f0942c0b9c166e40a6160e18bad71d7320f55eaf8796f85cf",
+  "scientificHash": "5977fbf2d1e52d24dd74e073becc9060fe6753093f651d74bd12683420aab058",
+  "input": {
+    "parent": "CV-c3eeecbe77b2d9523002",
+    "base": "demos/ions",
+    "content": {
+      "group": "测试班",
+      "title": "甲班的氯化银沉淀记录",
+      "lessons": [
+        "122"
+      ],
+      "summary": "氯化钠溶液与硝酸银溶液混合，银离子与氯离子结合生成白色沉淀。",
+      "scope": "限于两种离子浓度足以产生明显沉淀时。"
+    },
+    "style": {
+      "layout": "right",
+      "background": "#f4f8fa",
+      "ink": "#183249",
+      "accent": "#00685d",
+      "size": 100,
+      "ratio": "16:9"
+    },
+    "evidence": [
+      {
+        "ref": "B1-P61",
+        "title": "山东科学技术出版社《化学必修第一册》第 61 页",
+        "finding": "硝酸银溶液与含氯离子的溶液反应生成氯化银沉淀。",
+        "locator": "离子反应的应用"
+      },
+      {
+        "ref": "B1-P58",
+        "title": "山东科学技术出版社《化学必修第一册》第 58 页",
+        "finding": "教材要求分析氯化钠溶液与硝酸银溶液混合后的变化。",
+        "locator": "交流研讨第四组"
+      }
+    ],
+    "verified": "核查两种试剂、氯离子检验和难溶电解质溶度积的适用范围，反应与沉淀示意一致。",
+    "reason": "升级后重新核查底稿，沿用原内容和外观"
+  }
+}

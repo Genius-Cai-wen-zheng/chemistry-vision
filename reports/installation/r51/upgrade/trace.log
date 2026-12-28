@@ -1,0 +1,272 @@
+=== 2026-12-27T13:59:19Z  baseline through disconnect ===
+Host x86_64 3.12.14
+Running baseline
+installed old 1.0.0-2288ce7ae9 17215
+temporary bytes 1666633728
+OLD COPY SECURED
+Running seed
+verified synthetic record 1 None True
+verified synthetic record 2 demos/ions True
+verified synthetic record 3 demos/cell True
+verified synthetic record 4 demos/cell/electrolysis True
+verified synthetic record 5 demos/balance True
+verified synthetic record 6 table True
+verified synthetic record 7 demos/ph True
+verified synthetic record 8 lab/mol/H2O True
+verified synthetic record 9 B3-P14 True
+temporary bytes 1678802944
+TEACHER PROFILE READY 45 1678802944
+Running upgrade
+installed upgraded 1.0.0-86a52e5994 17215
+temporary bytes 3343470592
+UPGRADED COPY SECURED 3343470592
+Running state
+Independent installed files 1.0.0-2288ce7ae9 17215
+Independent installed files 1.0.0-86a52e5994 17215
+temporary bytes 3343470592
+All profile checks passed {'教案': 2, '个人资料': 28, '备课素材': 15} 11
+Running clients
+Checked route Code 1.0.0-86a52e5994 1.0.0-86a52e5994 water 104.48
+Checked route Work 1.0.0-86a52e5994 1.0.0-86a52e5994 water 104.48
+Checked route Work 1.0.0-2288ce7ae9 1.0.0-86a52e5994 water 104.48
+Same records seen through each binary and all upgraded routes
+Blocked stale export, direct selection and style-only change demos/ions
+Blocked stale export, direct selection and style-only change demos/cell
+Blocked stale export, direct selection and style-only change demos/cell/electrolysis
+Blocked stale export, direct selection and style-only change demos/balance
+Blocked stale export, direct selection and style-only change table
+Blocked stale export, direct selection and style-only change demos/ph
+Blocked stale export, direct selection and style-only change lab/mol/H2O
+Running original_pages
+Confirmed B5-P85 3
+Confirmed B5-P84 2
+Confirmed B4-P75 1
+Confirmed B4-P123 8
+Confirmed B4-P124 3
+Confirmed B4-P92 2
+Confirmed B4-P44 2
+Confirmed B1-P69 2
+Confirmed B1-P70 2
+Confirmed B1-P71 2
+Confirmed B1-P89 2
+Confirmed B2-P98 1
+Confirmed B5-P29 1
+Confirmed B2-P81 1
+Confirmed B2-P110 1
+Confirmed B4-P126 2
+Confirmed B5-P53 1
+Confirmed B5-P154 1
+Running restore
+Work local MCP saved a separate unselected water draft after reading all required sources.
+Traceback (most recent call last):
+  File "/workspace/chemistry/work/upgrade51/checks/restore.py", line 199, in <module>
+    restore(*evidence_args())
+  File "/workspace/chemistry/work/upgrade51/checks/restore.py", line 157, in restore
+    events,version,denied=run_browser(p,data)
+                          ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/chemistry/work/upgrade51/checks/restore.py", line 38, in run_browser
+    with local_page(profile,personal=True) as (page,version,denied),interface(profile) as test:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/workspace/chemistry/work/upgrade51/checks/browser_local.py", line 45, in local_page
+    if service:page.goto(start,wait_until='domcontentloaded')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 9875, in goto
+    self._sync(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_page.py", line 560, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py", line 156, in goto
+    await self._channel.send(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://127.0.0.1:36345/#personal
+Call log:
+  - navigating to "http://127.0.0.1:36345/#personal", waiting until "domcontentloaded"
+
+restore did not pass, exit 1
+Test runner fix 01: Excluded the explicit 127.0.0.1 loopback address from the Chromium DNS block. Resume with the existing draft.
+=== 2026-12-27T14:03:38Z  restore through disconnect ===
+Host x86_64 3.12.14
+Running restore
+Entered via named review action demos/ions
+Draft absent from default demos/ions
+Selected via real local UI demos/ions
+Entered via named review action demos/cell
+Draft absent from default demos/cell
+Selected via real local UI demos/cell
+Entered via named review action demos/cell/electrolysis
+Draft absent from default demos/cell/electrolysis
+Selected via real local UI demos/cell/electrolysis
+Entered via named review action demos/balance
+Draft absent from default demos/balance
+Selected via real local UI demos/balance
+Entered via named review action table
+Draft absent from default table
+Selected via real local UI table
+Local browser stopped at 第 1 版 · 056e2
+12/27 14:00
+共 15 个版本
+底稿有更新
+第 1 版 · 43530　12/27 14:00
+版本记录
+己班的强酸强碱滴定
+16:9 · 讲解图
+原稿预览
+让 Kimi 改
+查看依据
+依据
+内容
+版本
+适用条件
+
+限于教材所示的氢氧化钠溶液滴定盐酸。
+
+1 山东科学技术出版社《化学选择性必修1化学反应原理》第 135 页
+滴定过程中溶液颜色的变化
+
+用氢氧化钠溶液滴定加入酚酞的盐酸，观察溶液颜色变化。
+
+查看原件
+B3-P135
+本次查证与复核
+
+已复查指示剂、滴定方向及观察终点标志的方法。
+
+只有“已选用”版本默认参与后续检索。守恒和结构检查不能证明实际反应或引文成立，仍须核实条件、来源和版面。
+底稿或播放器有更新，旧稿已保留。请查证并另存，选用后才能用于默认检索。
+核对并另存新版
+已选用此版，其他版本仍保留
+Traceback (most recent call last):
+  File "/workspace/chemistry/work/upgrade51/checks/restore.py", line 199, in <module>
+    restore(*evidence_args())
+  File "/workspace/chemistry/work/upgrade51/checks/restore.py", line 157, in restore
+    events,version,denied=run_browser(p,data)
+                          ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/chemistry/work/upgrade51/checks/restore.py", line 56, in run_browser
+    expect(mark).to_have_text('底稿有更新')
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 22839, in to_have_text
+    self._sync(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 648, in to_have_text
+    await self._expect_impl(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 128, in _expect_impl
+    _record_soft_or_raise(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 60, in _record_soft_or_raise
+    raise error
+AssertionError: Locator expected to have text '底稿有更新'
+Actual value: 已选用 
+Call log:
+  - Expect "to_have_text" with timeout 5000ms
+  - waiting for locator(".mineLead .mineMark")
+    4 × locator resolved to <span class="mineMark active">已选用</span>
+      - unexpected value "已选用"
+
+Aria snapshot:
+- text: 已选用
+restore did not pass, exit 1
+Test runner fix 02: Wait for the intended record title before checking its status. Recheck the same values on the existing session. Keep all previous records and the failure screenshot.
+=== 2026-12-27T14:14:02Z  restore through disconnect ===
+Host x86_64 3.12.14
+Running restore
+Entered via named review action demos/ph
+Draft absent from default demos/ph
+Selected via real local UI demos/ph
+Draft absent from default lab/mol/H2O
+Selected via real local UI lab/mol/H2O
+temporary bytes 3345764352
+Running retrieval
+Approved ions draft status label 内容有改动
+Code 1.0.0-86a52e5994 demos/ions 3 defaults + 3 explicit exclusions
+Code 1.0.0-86a52e5994 demos/cell 3 defaults + 3 explicit exclusions
+Code 1.0.0-86a52e5994 demos/cell/electrolysis 3 defaults + 3 explicit exclusions
+Code 1.0.0-86a52e5994 demos/balance 3 defaults + 3 explicit exclusions
+Code 1.0.0-86a52e5994 table 3 defaults + 3 explicit exclusions
+Code 1.0.0-86a52e5994 demos/ph 3 defaults + 3 explicit exclusions
+Code 1.0.0-86a52e5994 lab/mol/H2O 3 defaults + 3 explicit exclusions
+Work 1.0.0-86a52e5994 demos/ions 3 defaults + 3 explicit exclusions
+Work 1.0.0-86a52e5994 demos/cell 3 defaults + 3 explicit exclusions
+Work 1.0.0-86a52e5994 demos/cell/electrolysis 3 defaults + 3 explicit exclusions
+Work 1.0.0-86a52e5994 demos/balance 3 defaults + 3 explicit exclusions
+Work 1.0.0-86a52e5994 table 3 defaults + 3 explicit exclusions
+Work 1.0.0-86a52e5994 demos/ph 3 defaults + 3 explicit exclusions
+Work 1.0.0-86a52e5994 lab/mol/H2O 3 defaults + 3 explicit exclusions
+Work 1.0.0-2288ce7ae9 demos/ions 3 defaults + 3 explicit exclusions
+Work 1.0.0-2288ce7ae9 demos/cell 3 defaults + 3 explicit exclusions
+Work 1.0.0-2288ce7ae9 demos/cell/electrolysis 3 defaults + 3 explicit exclusions
+Work 1.0.0-2288ce7ae9 demos/balance 3 defaults + 3 explicit exclusions
+Work 1.0.0-2288ce7ae9 table 3 defaults + 3 explicit exclusions
+Work 1.0.0-2288ce7ae9 demos/ph 3 defaults + 3 explicit exclusions
+Work 1.0.0-2288ce7ae9 lab/mol/H2O 3 defaults + 3 explicit exclusions
+temporary bytes 3364913152
+Running attachments
+Exported classroom models Code 1.0.0-86a52e5994 [('lab/mol/H2O', 104.47984), ('lab/mol/NH3', 106.67315), ('lab/mol/CH4', 109.47122)]
+Exported classroom models Work 1.0.0-86a52e5994 [('lab/mol/H2O', 104.47984), ('lab/mol/NH3', 106.67315), ('lab/mol/CH4', 109.47122)]
+Exported classroom models Work 1.0.0-2288ce7ae9 [('lab/mol/H2O', 104.47984), ('lab/mol/NH3', 106.67315), ('lab/mol/CH4', 109.47122)]
+temporary bytes 3431800832
+Running offline
+Local browser stopped at This page is blocked
+
+Your organization doesn’t allow you to view this site
+Traceback (most recent call last):
+  File "/workspace/chemistry/work/upgrade51/checks/offline.py", line 110, in <module>
+    observe(*evidence_args())
+  File "/workspace/chemistry/work/upgrade51/checks/offline.py", line 54, in observe
+    page.goto(paths[kind].as_uri()+('#model' if kind=='pairHtml' else ''))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 9875, in goto
+    self._sync(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_page.py", line 560, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py", line 156, in goto
+    await self._channel.send(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///dev/shm/cv51.1nBRb8JI/s/profile/%E6%95%99%E5%B8%88%20Teacher%27s%20%E8%AF%BE%E5%A0%82/ChemistryVision/%E5%A4%87%E8%AF%BE%E7%B4%A0%E6%9D%90/20261227-140058-%E6%97%A7%E7%89%88%E6%B0%B4%E5%88%86%E5%AD%90%E7%9A%84%E8%AF%BE%E5%A0%82%E9%99%84%E4%BB%B6/V01.html
+Call log:
+  - navigating to "file:///dev/shm/cv51.1nBRb8JI/s/profile/%E6%95%99%E5%B8%88%20Teacher%27s%20%E8%AF%BE%E5%A0%82/ChemistryVision/%E5%A4%87%E8%AF%BE%E7%B4%A0%E6%9D%90/20261227-140058-%E6%97%A7%E7%89%88%E6%B0%B4%E5%88%86%E5%AD%90%E7%9A%84%E8%AF%BE%E5%A0%82%E9%99%84%E4%BB%B6/V01.html", waiting until "load"
+
+offline did not pass, exit 1
+Test runner change 03: Chromium policy rejected file:// navigation. Keep policy unchanged. Replay exact UTF-8 files in an offline about:blank document using Playwright set_content. No direct file opening claim.
+=== 2026-12-27T14:22:25Z  offline through disconnect ===
+Host x86_64 3.12.14
+Running offline
+Old export still usable, no new pose controls
+Measured standalone model currentHtml [2.9801, 7.4023, 7.9612]
+Measured standalone model pairHtml [5.8853, 13.4153, 14.6337]
+Measured standalone model teacherHtml [2.9847, 7.3692, 7.9316]
+temporary bytes 3431510016
+Running entries
+Five installed hook calls passed Code
+Five installed hook calls passed 1.0.0-86a52e5994
+Five installed hook calls passed 1.0.0-2288ce7ae9
+Doctor returned success []
+Doctor returned success ['--work-only']
+Running disconnect
+Ran launcher 05
+Ran launcher 06
+Ran launcher 07
+Ran launcher 07
+Ran launcher 06
+Ran launcher 07
+Work-only reinstall reused the same build, Code remained disconnected.
+temporary bytes 3431444480
+Checked all records.
+The final summary includes the separate Firefox and tab-navigation runs. Rechecked all evidence against the final collector.
+Temporary profile removed after the final checks.

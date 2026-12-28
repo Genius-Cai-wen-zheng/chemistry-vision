@@ -1,0 +1,77 @@
+{
+ "head": "7049895b034f21679366f7444bf04fa38be5f812",
+ "branch": "主要",
+ "tree": "2b1367a08e48edabe294db6280b7fd9499ad2629",
+ "tracked": 6764,
+ "manifest": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+ "changed": "",
+ "untrackedIncludingIgnored": "",
+ "trials": {
+  "installed": {
+   "sha": "c22e1d89b499d1a24ea110097fefe2dfa1c07aa537c593fa5429fa6d69f9c912",
+   "calls": {
+    "library_overview": 2,
+    "search_chemistry": 4,
+    "read_chemistry_page": 2,
+    "read_visual": 2,
+    "get_lesson": 2,
+    "prepare_lesson": 3,
+    "trace_chemistry": 1,
+    "find_visuals": 2,
+    "read_plan": 1,
+    "find_figures": 1,
+    "check_citations": 1,
+    "export_materials": 1,
+    "insert_pptx": 1
+   },
+   "scope": {
+    "true": 8,
+    "false": 5
+   }
+  },
+  "autodetect": {
+   "sha": "e7bc7edbea3c90f7f373af42c37b95a9e198eeb2931955788684da71db7e65de",
+   "calls": {
+    "library_overview": 2,
+    "search_chemistry": 4,
+    "read_chemistry_page": 2,
+    "read_visual": 2,
+    "get_lesson": 2,
+    "prepare_lesson": 3,
+    "trace_chemistry": 1,
+    "find_visuals": 2,
+    "read_plan": 1,
+    "find_figures": 1,
+    "check_citations": 1,
+    "export_materials": 1,
+    "insert_pptx": 1
+   },
+   "scope": {
+    "true": 8,
+    "false": 5
+   }
+  },
+  "plugin": {
+   "sha": "1259b167d72b27c29e5271623f55e789fe59418050d35deab4f761613b03a150",
+   "calls": {
+    "library_overview": 2,
+    "search_chemistry": 3,
+    "read_chemistry_page": 2,
+    "read_visual": 2,
+    "get_lesson": 2,
+    "prepare_lesson": 3,
+    "trace_chemistry": 1,
+    "find_visuals": 2,
+    "read_plan": 1,
+    "find_figures": 1,
+    "check_citations": 1,
+    "export_materials": 1,
+    "insert_pptx": 1
+   },
+   "scope": {
+    "true": 8,
+    "false": 4
+   }
+  }
+ }
+}

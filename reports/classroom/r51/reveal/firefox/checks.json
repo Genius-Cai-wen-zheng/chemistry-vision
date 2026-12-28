@@ -1,0 +1,2518 @@
+{
+ "file": "dbab019ec2a626a9c89e455a7582ecf731b76afeef90d2dfa20ab3a53d213b64",
+ "script": "c2ab6f186087c9b0db4d1acb40803117ba7ccb301a9b1ae381ef465ca205b3ad",
+ "engine": "firefox",
+ "version": "153.0",
+ "size": [
+  1366,
+  768
+ ],
+ "cycles": [
+  {
+   "round": 1,
+   "show": true,
+   "immediateVisible": true,
+   "after": 16630,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 14346,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 3,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 14351,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 8,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 14355,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 2,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 14360,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 7,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 14403,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 14404,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 14609,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 49,
+   "ok": true,
+   "shot": [
+    "00-show.png",
+    "b326363db47d9969421774e35c46131316c452593b0e5ed6c898ea4718b691e7"
+   ]
+  },
+  {
+   "round": 1,
+   "show": false,
+   "immediateVisible": false,
+   "after": 17909,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 17268,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 17269,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 17269,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 17270,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 17277,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 7,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 17278,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 17350,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 9,
+   "ok": true,
+   "shot": [
+    "00-hide.png",
+    "eb201092893d734b7523004520019a0be700b0bfac43de9d22e3ef2f18f22d82"
+   ]
+  },
+  {
+   "round": 2,
+   "show": true,
+   "immediateVisible": true,
+   "after": 23587,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 22935,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 22935,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 22936,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 22938,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 3,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 22955,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 5,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 22955,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 23016,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 19,
+   "ok": true
+  },
+  {
+   "round": 2,
+   "show": false,
+   "immediateVisible": false,
+   "after": 24817,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 23744,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 23744,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 23744,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 23745,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 23750,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 23750,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 23805,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 6,
+   "ok": true
+  },
+  {
+   "round": 3,
+   "show": true,
+   "immediateVisible": true,
+   "after": 28174,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 27551,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 2,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 27552,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 3,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 27552,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 27552,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 27558,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 5,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 27558,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 27600,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 6,
+   "ok": true
+  },
+  {
+   "round": 3,
+   "show": false,
+   "immediateVisible": false,
+   "after": 29287,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 28295,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 2,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 28295,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 2,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 28296,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 28296,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 28297,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 28298,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 28334,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 2,
+   "ok": true
+  },
+  {
+   "round": 4,
+   "show": true,
+   "immediateVisible": true,
+   "after": 31484,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 30887,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 30888,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 30888,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 30888,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 30890,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 30890,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 30931,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 2,
+   "ok": true
+  },
+  {
+   "round": 4,
+   "show": false,
+   "immediateVisible": false,
+   "after": 32245,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 31638,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 31638,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 31638,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 31638,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 31643,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 31644,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 31683,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 6,
+   "ok": true
+  },
+  {
+   "round": 5,
+   "show": true,
+   "immediateVisible": true,
+   "after": 35004,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 34402,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 3,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 34403,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 4,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 34403,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 34403,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 34404,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 34405,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 34443,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 2,
+   "ok": true
+  },
+  {
+   "round": 5,
+   "show": false,
+   "immediateVisible": false,
+   "after": 35707,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 35099,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 2,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 35099,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 2,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 35100,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 35100,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 35101,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 35101,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 35148,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 1,
+   "ok": true
+  },
+  {
+   "round": 6,
+   "show": true,
+   "immediateVisible": true,
+   "after": 39324,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 38548,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 38549,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 2,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 38553,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 4,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 38557,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 8,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 38581,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 38581,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 38718,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 28,
+   "ok": true
+  },
+  {
+   "round": 6,
+   "show": false,
+   "immediateVisible": false,
+   "after": 40539,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 39940,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 39940,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 39945,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 5,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 39946,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 6,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 39950,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 39950,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 39997,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 5,
+   "ok": true
+  },
+  {
+   "round": 7,
+   "show": true,
+   "immediateVisible": true,
+   "after": 43588,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 42944,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 42944,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 42945,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 42945,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 42956,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 6,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 42956,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 43029,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 11,
+   "ok": true
+  },
+  {
+   "round": 7,
+   "show": false,
+   "immediateVisible": false,
+   "after": 44293,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 43709,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 43710,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 43710,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 43710,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 43711,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 43712,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 43740,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 2,
+   "ok": true
+  },
+  {
+   "round": 8,
+   "show": true,
+   "immediateVisible": true,
+   "after": 46484,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 45859,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 45860,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 45860,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 45860,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 45861,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 45861,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 45903,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 1,
+   "ok": true
+  },
+  {
+   "round": 8,
+   "show": false,
+   "immediateVisible": false,
+   "after": 48413,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 47596,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 47597,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 47597,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 47597,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 47609,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 2,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 47609,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 47821,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 12,
+   "ok": true
+  },
+  {
+   "round": 9,
+   "show": true,
+   "immediateVisible": true,
+   "after": 52124,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 51412,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 51412,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 51412,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 51412,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 51414,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 51414,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 51446,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 2,
+   "ok": true
+  },
+  {
+   "round": 9,
+   "show": false,
+   "immediateVisible": false,
+   "after": 52902,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 52278,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 52278,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 52279,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 52279,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 52280,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 52281,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 52315,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 2,
+   "ok": true
+  },
+  {
+   "round": 10,
+   "show": true,
+   "immediateVisible": true,
+   "after": 55132,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 54542,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 54543,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 54543,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 54543,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 54544,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 54545,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 54564,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 2,
+   "ok": true
+  },
+  {
+   "round": 10,
+   "show": false,
+   "immediateVisible": false,
+   "after": 55880,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 55243,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 4,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 55243,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 4,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 55244,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 55245,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 2,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 55246,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 55246,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 55316,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 2,
+   "ok": true
+  },
+  {
+   "round": 11,
+   "show": true,
+   "immediateVisible": true,
+   "after": 61208,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 59721,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 59724,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 3,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 59732,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 3,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 59733,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 4,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 59749,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 59750,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 59850,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 18,
+   "ok": true
+  },
+  {
+   "round": 11,
+   "show": false,
+   "immediateVisible": false,
+   "after": 62018,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 61394,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 61394,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 61395,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 61395,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 61400,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 0,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 61401,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 61448,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 6,
+   "ok": true
+  },
+  {
+   "round": 12,
+   "show": true,
+   "immediateVisible": true,
+   "after": 65599,
+   "visible": true,
+   "caption": "收起答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 64605,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 3,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 64607,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 5,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 64611,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 4,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 64611,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 4,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 64622,
+     "hidden": true,
+     "caption": "看答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 3,
+     "xy": [
+      935,
+      581
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 64622,
+     "hidden": false,
+     "caption": "收起答案",
+     "old": ""
+    },
+    {
+     "kind": "immediate",
+     "t": 64683,
+     "hidden": false
+    }
+   ],
+   "upToChangeMs": 11,
+   "ok": true
+  },
+  {
+   "round": 12,
+   "show": false,
+   "immediateVisible": false,
+   "after": 66541,
+   "visible": false,
+   "caption": "看答案",
+   "events": [
+    {
+     "kind": "pointerdown",
+     "t": 65938,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchstart",
+     "t": 65938,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "pointerup",
+     "t": 65940,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 2,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "touchend",
+     "t": 65940,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": null,
+     "age": 2,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 0
+    },
+    {
+     "kind": "click",
+     "t": 65946,
+     "hidden": false,
+     "caption": "收起答案",
+     "trusted": true,
+     "target": "show",
+     "hit": "show",
+     "type": "touch",
+     "age": 1,
+     "xy": [
+      945,
+      630
+     ],
+     "detail": 1
+    },
+    {
+     "kind": "hidden",
+     "t": 65947,
+     "hidden": true,
+     "caption": "看答案",
+     "old": null
+    },
+    {
+     "kind": "immediate",
+     "t": 65984,
+     "hidden": true
+    }
+   ],
+   "upToChangeMs": 7,
+   "ok": true
+  }
+ ],
+ "errors": [],
+ "complete": true
+}

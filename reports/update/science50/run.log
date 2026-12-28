@@ -1,0 +1,21 @@
+start baseline
+finish {'name': 'baseline', 'elapsedSeconds': 0.334, 'exitCode': 0, 'sha256': 'bf2ad633e29b574cc10b4b6ced01e27c92be8d9929d25c13ef54bf6faeda7f36', 'fixtureMatched': 38, 'fixtureCases': 38}
+start models
+finish {'name': 'models', 'elapsedSeconds': 5.962, 'exitCode': 0, 'sha256': '18145806a34634451c9a05bf83b0c1b7ddc2e6e17673b6f58977f05fc55f68c6', 'counts': {'通过': 647}}
+start crystals
+finish {'name': 'crystals', 'elapsedSeconds': 1.615, 'exitCode': 0, 'sha256': 'ff56dcdf66ed1e8f077fef7c8ff46df0804c70a0b26ceadd1ac6dc9322d70d96', 'counts': {'通过': 78}}
+start secondary
+finish {'name': 'secondary', 'elapsedSeconds': 1.788, 'exitCode': 0, 'sha256': 'b483667bd870cc2c675a0c78726b35ea2486637eb8c91f6c982c9bb17fd06fe0', 'counts': {'通过': 123}}
+start crystal-pairs
+finish {'name': 'crystal-pairs', 'elapsedSeconds': 3.19, 'exitCode': 0, 'sha256': '768762297d692c26ab05b19e0c6a97e1361c9d12ca7a1e1d858e2037ad3f0b09', 'counts': {'通过': 107}}
+start material-values
+finish {'name': 'material-values', 'elapsedSeconds': 1.522, 'exitCode': 0, 'sha256': 'c96f50c5241fff66e8e73b47af954240fa1cd1ca599e22e574069b281f516be8', 'counts': {'通过': 12}}
+start textbook-examples
+finish {'name': 'textbook-examples', 'elapsedSeconds': 2.321, 'exitCode': 0, 'sha256': '93fe3d1b19c693f7c1a9347f8e68936f54a6127dfe6ae786d664a7babf48d639', 'counts': {'通过': 23}}
+start reactions
+finish {'name': 'reactions', 'elapsedSeconds': 0.523, 'exitCode': 0, 'sha256': 'fa46c2485a63c3a056ccf897ba6fdcd3f1a1dd3eb6e27a96452de95bfe954446', 'counts': {'通过': 218}}
+start books
+finish {'name': 'books', 'elapsedSeconds': 12.598, 'exitCode': 0, 'sha256': '96b1f49c4cfe85bc7597ae32752e3326b2594c0d1437e929df45e6aa5b8df2da', 'counts': {'通过': 2412}}
+start explore
+finish {'name': 'explore', 'elapsedSeconds': 3.888, 'exitCode': 0, 'sha256': '355c8c05d90f4bdbc66b60b969c7aa2d76284c5baf1ff0665c7f8eafafea5d3b', 'counts': {'通过': 493}}
+reports work/seewo-audit/science50 failed []

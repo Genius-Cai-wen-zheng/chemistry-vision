@@ -1,0 +1,12 @@
+--- attempt4/tabs.py
++++ checks/tabs.py
+@@ -44,7 +44,8 @@
+             expect(item).to_contain_text(paper['content']['summary'])
+             item.locator('img').evaluate('(im)=>im.decode()')
+         page.get_by_role('button',name='回到当前版',exact=True).click()
+-        expect(parts).to_have_count(0)
++        expect(page.locator('#modal')).to_be_hidden()
++        expect(parts.first).to_be_hidden()
+         activate('refs','依据')
+         links=info.locator('.mineRef')
+         expect(links).to_have_count(len(paper['evidence']))

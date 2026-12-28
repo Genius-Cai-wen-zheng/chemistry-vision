@@ -1,0 +1,470 @@
+{
+ "engine": "software",
+ "version": "156.0.8078.79",
+ "input": "edafeb30b79b897b141230448afc6c57b9ada892125973fdfb22d536a002c03b",
+ "script": "0bb8bea6662e956e9af7d15f297f69fac7dcaf3736e00a8ffadcc81defb483e1",
+ "inventory": "10f981aa8540914136854fb55042358edab1a0e7102e6c1dfa5bd44a94019ffa",
+ "trials": [
+  {
+   "id": "lab/solid/NaCl",
+   "cut": false,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Na⁺",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Na⁺·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "NaCl-whole.png",
+    "6c1a438b1bfa93f126f82066da9aa00352ba558952118767e8e332534e1d2613"
+   ]
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "cut": true,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Na⁺",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Na⁺·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "NaCl-cut.png",
+    "d2495582b050a42723df2a9e64c7899746450516237955597050dab0ffbf61b5"
+   ]
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "cut": false,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Cs⁺",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Cs⁺·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "CsCl-whole.png",
+    "935e040429b16986dd3b87ff2fd0ce924aeb52bcc07a1c92ad0d8c3984e03e5a"
+   ]
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "cut": true,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Cs⁺",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Cs⁺·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "CsCl-cut.png",
+    "0bb19ff8cabb2fdb06e517407b1c6214dbf4db1e620591fcd294e3c74538e494"
+   ]
+  },
+  {
+   "id": "lab/solid/C",
+   "cut": true,
+   "expected": 2,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "distance": "pass",
+    "twoSites": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有两个粒子 · 两点测距 · # 模型序号",
+   "centres": [
+    [
+     "C",
+     463.79171689639736,
+     188.13631929049834
+    ],
+    [
+     "C",
+     527.2222433015983,
+     128.03832620894303
+    ]
+   ],
+   "readings": [
+    "C·#1　再选一点测距",
+    "C·#1 — C·#2　252.2 pm　当前仅测距"
+   ],
+   "derivedPm": 252.1992501624063,
+   "shot": [
+    "C-cut.png",
+    "13bd0bc432ad12c03f3d1ddd6aeeec289c5c9ef96d899a7c7b0c4b4dce8e6aae"
+   ]
+  },
+  {
+   "id": "lab/solid/Fe",
+   "cut": false,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Fe",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Fe·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "Fe-whole.png",
+    "f43f3057913f6edd8cc254d5e0bc3f44b324ab0fa0ff294f063900407dcfd239"
+   ]
+  },
+  {
+   "id": "lab/solid/Fe",
+   "cut": true,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Fe",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Fe·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "Fe-cut.png",
+    "0e2f0e4333c1b676b51da7fc72c352988a19f32d8f9909b688da079f96fa8011"
+   ]
+  },
+  {
+   "id": "lab/solid/Si",
+   "cut": true,
+   "expected": 2,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "distance": "pass",
+    "twoSites": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有两个粒子 · 两点测距 · # 模型序号",
+   "centres": [
+    [
+     "Si",
+     491.45335219056403,
+     200.43666475304445
+    ],
+    [
+     "Si",
+     529.5017392523822,
+     132.4501305174119
+    ]
+   ],
+   "readings": [
+    "Si·#1　再选一点测距",
+    "Si·#1 — Si·#2　384.0 pm　当前仅测距"
+   ],
+   "derivedPm": 384.02552093240496,
+   "shot": [
+    "Si-cut.png",
+    "2b429b454b5ae5dfd31f1a46ace821e0211f3a25e0d4d8cd126d4865aae19ea3"
+   ]
+  },
+  {
+   "id": "lab/solid/Mg",
+   "cut": false,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Mg",
+     490.4015229509045,
+     200.64330518408727
+    ]
+   ],
+   "readings": [
+    "Mg·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "Mg-whole.png",
+    "12707d9f839c38012b1c8870959c89d6fb5ddc625bed0428aa99ac46f1e261a5"
+   ]
+  },
+  {
+   "id": "lab/solid/Mg",
+   "cut": true,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Mg",
+     490.4015229509045,
+     200.64330518408727
+    ]
+   ],
+   "readings": [
+    "Mg·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "Mg-cut.png",
+    "67ab80fb35bf3737ac9c63777f38b9bb5185ae5e6a2c7b1793e2ee105d32a4a6"
+   ]
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "cut": false,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Ti⁴⁺",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Ti⁴⁺·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "BaTiO3-whole.png",
+    "20f03778a1e04a867f37c55407c302a698ca6b3b160baa18a5baf06f1f3c5833"
+   ]
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "cut": true,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Ti⁴⁺",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Ti⁴⁺·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "BaTiO3-cut.png",
+    "5d6d4a538556cda3b1aec2c5752b066c6b11a1c50938a8275640a6febb504f0e"
+   ]
+  },
+  {
+   "id": "lab/solid/MgO",
+   "cut": false,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Mg²⁺",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Mg²⁺·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "MgO-whole.png",
+    "a4b12f541f538588f65ac82c12112a50881758f15a385da95f7219e45ed3584c"
+   ]
+  },
+  {
+   "id": "lab/solid/MgO",
+   "cut": true,
+   "expected": 1,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有一个粒子 · 选「全部」再测距 · # 模型序号",
+   "centres": [
+    [
+     "Mg²⁺",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Mg²⁺·#1　选「全部」再测距"
+   ],
+   "shot": [
+    "MgO-cut.png",
+    "395b5fab97ef5767eba63bfc3222f54fcd00d64500d5f721aba59f23c6d71849"
+   ]
+  },
+  {
+   "id": "lab/solid/SiC",
+   "cut": true,
+   "expected": 2,
+   "checks": {
+    "hint": "pass",
+    "noAngle": "pass",
+    "identified": "pass",
+    "distance": "pass",
+    "twoSites": "pass",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "当前仅有两个粒子 · 两点测距 · # 模型序号",
+   "centres": [
+    [
+     "C",
+     461.9645602007129,
+     204.00387030423082
+    ],
+    [
+     "C",
+     524.6829698590125,
+     130.76800368713594
+    ]
+   ],
+   "readings": [
+    "C·#1　再选一点测距",
+    "C·#1 — C·#2　307.5 pm　当前仅测距"
+   ],
+   "derivedPm": 307.45002845991087,
+   "shot": [
+    "SiC-cut.png",
+    "c0b63c5e5faef25bc9383dc67abf1e1e84c2ab170c9994f447e8c131aea8930d"
+   ]
+  }
+ ],
+ "errors": [],
+ "complete": true
+}

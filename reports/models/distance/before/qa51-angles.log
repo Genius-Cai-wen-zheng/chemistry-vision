@@ -1,0 +1,51 @@
+software 1366-H2O-single angle 104.48 ok
+software 1366-CH4-single angle 109.471 ok
+software 1366-NH3-single angle 106.673 ok
+software 1366-CO2-single angle 180.0 ok
+software 1366-C6H6-single angle 119.998 ok
+software 1366-H2O-pair0 angle 104.48 ok
+software 1366-NH3-pair1 angle 106.673 ok
+software 1920-H2O-single angle 104.48 ok
+software 3840-H2O-single angle 104.48 ok
+software 1024-H2O-single angle 104.48 ok
+software 1280-H2O-single angle 104.48 ok
+software 800-H2O-single angle 104.48 ok
+software 768-H2O-single angle 104.48 ok
+software 568-H2O-single angle 104.48 ok
+software 667-H2O-single angle 104.48 ok
+software 844-H2O-single angle 104.48 ok
+software 390-H2O-single angle 104.48 ok
+software 320-H2O-single angle 104.48 ok
+webgl 1366-H2O-single angle 104.48 ok
+webgl 1366-CH4-single angle 109.471 ok
+webgl 1366-NH3-single angle 106.673 ok
+webgl 1366-CO2-single angle 180.0 ok
+webgl 1366-C6H6-single angle 119.998 ok
+webgl 1366-H2O-pair0 angle 104.48 ok
+webgl 1366-NH3-pair1 angle 106.673 ok
+webgl 1920-H2O-single angle 104.48 ok
+webgl 3840-H2O-single angle 104.48 ok
+webgl 1024-H2O-single angle 104.48 ok
+webgl 1280-H2O-single angle 104.48 ok
+webgl 800-H2O-single angle 104.48 ok
+webgl 768-H2O-single angle 104.48 ok
+webgl 568-H2O-single angle 104.48 ok
+webgl 667-H2O-single angle 104.48 ok
+webgl 844-H2O-single angle 104.48 ok
+webgl 390-H2O-single angle 104.48 ok
+webgl 320-H2O-single angle 104.48 ok
+firefox 1366-H2O-single angle 104.48 ok
+firefox 1366-CH4-single angle 109.471 ok
+firefox 1366-NH3-single angle 106.673 ok
+firefox 1366-CO2-single angle 180.0 ok
+firefox 1366-C6H6-single angle 119.998 ok
+Traceback (most recent call last):
+  File "/workspace/chemistry/work/ver51/project/tools/measure_view_qa.py", line 215, in <module>
+    try:exercise(web,mode,opt)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/chemistry/work/ver51/project/tools/measure_view_qa.py", line 192, in exercise
+    sample(*item,1366,768)
+  File "/workspace/chemistry/work/ver51/project/tools/measure_view_qa.py", line 186, in sample
+    assert current.locator('#angleTools').is_hidden()and'两点测距'in current.locator('#measured').inner_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

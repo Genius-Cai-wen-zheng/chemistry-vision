@@ -1,0 +1,21 @@
+firefox 1366 1 model-static {'count': 72, 'p50': 16.66, 'p95': 17.32, 'maximum': 25.62, 'elapsed': 1209.12, 'meanFPS': 59.55, 'above33ms': 0, 'atLeast50ms': 0} 
+firefox 1366 1 model-spin {'count': 129, 'p50': 16.62, 'p95': 17.32, 'maximum': 46.74, 'elapsed': 2213.0, 'meanFPS': 58.29, 'above33ms': 2, 'atLeast50ms': 0} 
+firefox 1366 1 collision-static {'count': 73, 'p50': 16.52, 'p95': 17.26, 'maximum': 17.28, 'elapsed': 1216.1, 'meanFPS': 60.03, 'above33ms': 0, 'atLeast50ms': 0} [0, 0]
+firefox 1366 1 collision-active {'count': 114, 'p50': 16.68, 'p95': 33.98, 'maximum': 526.46, 'elapsed': 2676.54, 'meanFPS': 42.59, 'above33ms': 8, 'atLeast50ms': 3} [2, 118]
+firefox 1366 1 collision-paused {'count': 72, 'p50': 16.59, 'p95': 17.28, 'maximum': 17.34, 'elapsed': 1200.1, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} [128, 128]
+firefox 1366 1 collision-resumed {'count': 73, 'p50': 16.66, 'p95': 33.84, 'maximum': 787.16, 'elapsed': 2203.3, 'meanFPS': 33.13, 'above33ms': 13, 'atLeast50ms': 1} [131, 208]
+firefox 1366 1 empty {'count': 73, 'p50': 16.6, 'p95': 17.22, 'maximum': 17.44, 'elapsed': 1210.1, 'meanFPS': 60.33, 'above33ms': 0, 'atLeast50ms': 0} 
+firefox 1366 2 model-static {'count': 70, 'p50': 16.54, 'p95': 17.32, 'maximum': 49.9, 'elapsed': 1200.74, 'meanFPS': 58.3, 'above33ms': 1, 'atLeast50ms': 0} 
+firefox 1366 2 model-spin {'count': 127, 'p50': 16.54, 'p95': 17.34, 'maximum': 56.18, 'elapsed': 2205.16, 'meanFPS': 57.59, 'above33ms': 2, 'atLeast50ms': 1} 
+firefox 1366 2 collision-static {'count': 73, 'p50': 16.46, 'p95': 17.26, 'maximum': 17.34, 'elapsed': 1216.64, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} [0, 0]
+firefox 1366 2 collision-active {'count': 131, 'p50': 16.5, 'p95': 17.32, 'maximum': 33.54, 'elapsed': 2200.22, 'meanFPS': 59.54, 'above33ms': 1, 'atLeast50ms': 0} [2, 116]
+firefox 1366 2 collision-paused {'count': 63, 'p50': 16.66, 'p95': 17.32, 'maximum': 259.1, 'elapsed': 1292.94, 'meanFPS': 48.73, 'above33ms': 1, 'atLeast50ms': 1} [122, 122]
+firefox 1366 2 collision-resumed {'count': 99, 'p50': 16.6, 'p95': 17.48, 'maximum': 388.3, 'elapsed': 2327.5, 'meanFPS': 42.53, 'above33ms': 2, 'atLeast50ms': 2} [127, 219]
+firefox 1366 2 empty {'count': 73, 'p50': 16.62, 'p95': 17.32, 'maximum': 17.46, 'elapsed': 1203.34, 'meanFPS': 60.66, 'above33ms': 0, 'atLeast50ms': 0} 
+firefox 1366 3 model-static {'count': 72, 'p50': 16.56, 'p95': 17.26, 'maximum': 17.46, 'elapsed': 1200.08, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} 
+firefox 1366 3 model-spin {'count': 128, 'p50': 16.57, 'p95': 17.42, 'maximum': 50.88, 'elapsed': 2200.16, 'meanFPS': 58.18, 'above33ms': 2, 'atLeast50ms': 2} 
+firefox 1366 3 collision-static {'count': 70, 'p50': 16.61, 'p95': 17.32, 'maximum': 66.82, 'elapsed': 1215.96, 'meanFPS': 57.57, 'above33ms': 1, 'atLeast50ms': 1} [0, 0]
+firefox 1366 3 collision-active {'count': 120, 'p50': 16.66, 'p95': 33.44, 'maximum': 66.48, 'elapsed': 2217.08, 'meanFPS': 54.13, 'above33ms': 7, 'atLeast50ms': 2} [2, 117]
+firefox 1366 3 collision-paused {'count': 61, 'p50': 16.56, 'p95': 17.48, 'maximum': 147.9, 'elapsed': 1202.7, 'meanFPS': 50.72, 'above33ms': 3, 'atLeast50ms': 2} [122, 122]
+firefox 1366 3 collision-resumed {'count': 89, 'p50': 16.58, 'p95': 33.6, 'maximum': 527.84, 'elapsed': 2210.84, 'meanFPS': 40.26, 'above33ms': 5, 'atLeast50ms': 3} [127, 218]
+firefox 1366 3 empty {'count': 59, 'p50': 16.66, 'p95': 62.74, 'maximum': 103.8, 'elapsed': 1200.86, 'meanFPS': 49.13, 'above33ms': 4, 'atLeast50ms': 3} 

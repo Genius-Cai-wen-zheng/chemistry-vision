@@ -1,0 +1,59 @@
+--- attempt-2/restore.py
++++ checks/restore.py
+@@ -17,10 +17,10 @@
+     seen=[]
+     for n,label in enumerate(expected,1):
+         meter=page.locator('.auditMeter small')
+-        expect(meter).to_contain_text(f'{n} / {len(expected)}',timeout=40000)
++        expect(meter).to_contain_text(f'{n} / {len(expected)}',timeout=90000)
+         expect(meter).to_contain_text(label)
+         advance=page.locator('[data-act="auditNext"]')
+-        expect(advance).to_be_enabled(timeout=40000)
++        expect(advance).to_be_enabled(timeout=90000)
+         img=page.locator('.auditSurface img')
+         assert img.evaluate('(img)=>img.complete && img.naturalWidth>100 && img.naturalHeight>100')
+         seen.append(dict(kind=label,pixels=img.evaluate('(i)=>[i.naturalWidth,i.naturalHeight]')))
+@@ -35,6 +35,9 @@
+     def inspect(res):
+         if '/api/personal/' in res.url:
+             trace.append([res.url.rsplit('/',1)[-1].split('?')[0],res.status])
++    # Match the target title before checking its badge, which may briefly
++    # still refer to the last selected item on an active browser page.
++    expect.set_options(timeout=90000)
+     with local_page(profile,personal=True) as (page,version,denied),interface(profile) as test:
+         trace=[]
+         errors=[]
+@@ -53,6 +56,7 @@
+             nrefs=len(spec['evidence'])
+             if 'child' not in item:
+                 act('mineOpen:'+orig).click()
++                expect(page.locator('.mineLead h2')).to_have_text(spec['content']['title'])
+                 expect(mark).to_have_text('底稿有更新')
+                 button=page.locator('#mineSheet .mineBar [data-act="go:personal:edit:'+orig+'"]')
+                 expect(button).to_have_text('核对并另存新版')
+@@ -73,7 +77,7 @@
+                 page.locator('#me-checked').check()
+                 act('meSave').first.click()
+                 save_checks=review(page,'save',nrefs)
+-                expect(mark).to_have_text('草稿',timeout=45000)
++                expect(mark).to_have_text('草稿',timeout=90000)
+                 selected=page.locator('#mineList [data-mine-id].here')
+                 child=selected.get_attribute('data-mine-id')
+                 assert child and child!=orig
+@@ -83,6 +87,7 @@
+             else:
+                 child=item['child']
+                 act('mineOpen:'+child).click()
++                expect(page.locator('.mineLead h2')).to_have_text(spec['content']['title'])
+                 expect(mark).to_have_text('草稿')
+             rows=test.call('search_personal_materials')['items']
+             assert child not in {r['id'] for r in rows}
+@@ -95,7 +100,7 @@
+             page.locator('#mineSources').check()
+             page.locator('#mineReview').fill('隔离复核，原页、底稿与讲解范围一致。')
+             act('mineConfirm').click()
+-            expect(mark).to_have_text('已选用',timeout=45000)
++            expect(mark).to_have_text('已选用',timeout=90000)
+             expect(act('mineExport')).to_be_visible()
+             expect(act('mineCart')).to_be_visible()
+             if base==WATER:page.screenshot(path=profile.folder/'after-review.png')

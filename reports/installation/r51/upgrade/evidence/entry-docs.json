@@ -1,0 +1,70 @@
+{
+  "manifest": "86a52e5994cac2167b516567326029b89a8d2a767c640ba604a87e13da202b49",
+  "originalRootFiles": {
+    "README.md": "2d797fcea2a705c0035f55c8f5f02e591c8ead8f8594eb902f20a31864471aa4",
+    "AGENTS.md": "ab9e89a5d39ca372f7493c03b175a62b1602da7d1ee17865edd792c58263214c"
+  },
+  "reviewedRootFiles": {
+    "README.md": "4a5c95dc852bb2d3f37d260feee93f3ed38e00020b9d54d3238469ae246cc404",
+    "AGENTS.md": "ab9e89a5d39ca372f7493c03b175a62b1602da7d1ee17865edd792c58263214c"
+  },
+  "readmeTerms": [
+    "只根据附件",
+    "不要联网",
+    "Kimi Work",
+    "Plugin Builder",
+    "--work-only",
+    "--skill-only",
+    "sh install.sh",
+    "使用指南.txt",
+    "个人资料/说明.md",
+    "核对并另存新版",
+    "底稿有更新",
+    "复核并选用",
+    "内容有改动",
+    "「版本」",
+    "「两版对照」",
+    "「依据」",
+    "讲稿与排版",
+    "是否选用由老师决定",
+    "重新开会话",
+    "PPTX 和内嵌的 7 个三维对象保持原样",
+    "正视、侧视和转回",
+    "更新样课时请复制整个文件夹"
+  ],
+  "documentedProbes": [
+    {
+      "query": "分子极性",
+      "book": 4
+    },
+    {
+      "figure": "B4-P57#1",
+      "image": true
+    },
+    {
+      "id": "lab/mol/H2O",
+      "geometry": true,
+      "image": true
+    }
+  ],
+  "checkedProbesPerClient": 3,
+  "comparedGuideAndSkillFiles": {
+    "source/pack/guides/个人资料.md": "c13488b6ef70128d7c0e85bc5dff3fad6e3134c9404846a7c7705e060d16180d",
+    "source/pack/guides/使用指南.md": "e8d3478c7beacc375bd17b7c5d20f0e47940e4e2e13e4ee3665d8036a8f2d23c",
+    "kimi-work/skills/high-school-chemistry/SKILL.md": "fae2febcdb8eb75af2ccdcc1c166359bdc3829e1fb474ed5d9d304653cd4e016",
+    "kimi-work/skills/high-school-chemistry/references/database.md": "46ca6fb57083673200523a212324fc0e8f348ceddbdec01f10c1afadc39ab145",
+    "kimi-work/skills/high-school-chemistry/references/extension.md": "e45008348e34bdda6b527b955ba059bd51c1c674bdc1b359fbeacfc9af83d5b3",
+    "kimi-work/skills/high-school-chemistry/references/html.md": "5f06874bedc5bc1cff49831e4d074d67d648606c3e12d79558228df19465600c",
+    "kimi-work/skills/high-school-chemistry/references/pptx.md": "c62cb6cdb454b3745995c944262049eae7289844a9545466b59bde99c66b5b75",
+    "kimi-work/skills/high-school-chemistry/references/retrieval.md": "4464f8523203e7b4a6476b83f858ffa9eb39897d04d4cb29ec9474fd321d321a",
+    "kimi-work/skills/high-school-chemistry/references/visuals.md": "ff1c5127e0462ff91697e2a61636101064b264bab3f3b087a6ed3061b4e7c616"
+  },
+  "reviewSequence": [
+    "版本",
+    "两版对照",
+    "回到当前版",
+    "依据"
+  ],
+  "nativePptxObjects": 7,
+  "updatedHtmlInSample": 7
+}

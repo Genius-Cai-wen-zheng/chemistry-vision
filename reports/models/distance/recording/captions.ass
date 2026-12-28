@@ -1,0 +1,35 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 900
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Chapter,Noto Sans CJK SC,32,&H00B1E76B,&H00B1E76B,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,4,41,0,0,1
+Style: Bottom,Noto Sans CJK SC,31,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,265,0,0,1
+Style: Mark,Noto Sans CJK SC,23,&H00CCB69D,&H00CCB69D,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,1275,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:13.36,Chapter,,0,0,0,,{\pos(41,855)}从甲烷看起
+Dialogue: 0,0:00:00.00,0:00:13.36,Bottom,,0,0,0,,{\pos(257,855)}拖动原生三维模型，观察四个氢原子的前后位置
+Dialogue: 0,0:00:00.00,0:00:13.36,Mark,,0,0,0,,{\pos(1250,855)}浏览器演示  01
+Dialogue: 0,0:00:13.36,0:00:20.58,Chapter,,0,0,0,,{\pos(41,855)}切换网格
+Dialogue: 0,0:00:13.36,0:00:20.58,Bottom,,0,0,0,,{\pos(257,855)}每个球面和杆段都由三角面组成。转动时，背面的网格会被遮住
+Dialogue: 0,0:00:13.36,0:00:20.58,Mark,,0,0,0,,{\pos(1250,855)}浏览器演示  02
+Dialogue: 0,0:00:20.58,0:00:27.98,Chapter,,0,0,0,,{\pos(41,855)}双指放大
+Dialogue: 0,0:00:20.58,0:00:27.98,Bottom,,0,0,0,,{\pos(257,855)}放大网格，切回实体，再点复位。H—C—H 键角保持约 109.5°
+Dialogue: 0,0:00:20.58,0:00:27.98,Mark,,0,0,0,,{\pos(1250,855)}浏览器演示  03
+Dialogue: 0,0:00:27.98,0:00:35.10,Chapter,,0,0,0,,{\pos(41,855)}苯环侧视
+Dialogue: 0,0:00:27.98,0:00:35.10,Bottom,,0,0,0,,{\pos(257,855)}六个碳和六个氢在同一平面。将这个平面转到与视线平行
+Dialogue: 0,0:00:27.98,0:00:35.10,Mark,,0,0,0,,{\pos(1250,855)}浏览器演示  04
+Dialogue: 0,0:00:35.10,0:00:44.13,Chapter,,0,0,0,,{\pos(41,855)}转到正面
+Dialogue: 0,0:00:35.10,0:00:44.13,Bottom,,0,0,0,,{\pos(257,855)}圆圈表示离域。六条碳碳键等价，环内 C—C—C 键角约 120°
+Dialogue: 0,0:00:35.10,0:00:44.13,Mark,,0,0,0,,{\pos(1250,855)}浏览器演示  05
+Dialogue: 0,0:00:44.13,0:00:53.96,Chapter,,0,0,0,,{\pos(41,855)}氯化钠晶胞
+Dialogue: 0,0:00:44.13,0:00:53.96,Bottom,,0,0,0,,{\pos(257,855)}所选的是三个氯离子。564.0 pm 是前两个氯离子中心的距离
+Dialogue: 0,0:00:44.13,0:00:53.96,Mark,,0,0,0,,{\pos(1250,855)}浏览器演示  06
+Dialogue: 0,0:00:53.96,0:03:13.96,Chapter,,0,0,0,,{\pos(41,855)}回到水分子
+Dialogue: 0,0:00:53.96,0:03:13.96,Bottom,,0,0,0,,{\pos(257,855)}读数取自三维坐标。打开核对记录，查看选点、单位和结构来源
+Dialogue: 0,0:00:53.96,0:03:13.96,Mark,,0,0,0,,{\pos(1250,855)}浏览器演示  07

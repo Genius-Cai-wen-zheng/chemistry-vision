@@ -1,0 +1,2548 @@
+{
+ "started": "2026-12-27T13:59:25.155661+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+ "input": {
+  "dist/data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "src/solid.js": "4e6fb8667ec4c1f75c73a6a09950a272c757f0e597973360ba369c9bc5b5647c",
+  "src/lattices.js": "4f0aaf8524a42513db795a990e3459eff658d9417ffa9f17d7f91f5f8ca3ecfe",
+  "acceptance/crystals/basis.json": "50d7d98fe0418c8b8de909e6ff939d4d91de14287865f6dc4f59eabe11660007",
+  "acceptance/crystals/9003308.cif": "78f4a515a6a034b3d3a0308bc7eb1bd9618fb04da99329bd96f68bbf19be8103",
+  "acceptance/crystals/9008789.cif": "c3193ecd7daca9ca791de17b5d652d3fb6798b702c65b6f5ef2971c0809043da",
+  "acceptance/crystals/2300449.cif": "9641f6ae814b91f76c1ca302462e2d7dd730b031409fec3583d9b658918ee488",
+  "acceptance/crystals/2300702.cif": "342d889faac4def7e4051d28dd180d32c53588365d56b9b4c07e3a50e9050400",
+  "acceptance/crystals/5000216.cif": "d625eea1c308be603c645888beb1957de775713b79207aee366cd92a2092e155",
+  "acceptance/crystals/9006587.cif": "5fc173ceb1b648b440fd8cf6d79354b6dc44828c61d06c87f8b2b39b99919275",
+  "acceptance/crystals/9011577.cif": "2d4d20772a3d5fd084099ffa8216b6460bde97648dc4528b0e9e41363f8b3ec2"
+ },
+ "cases": [
+  {
+   "id": "lab/solid/NaCl",
+   "severity": "P0",
+   "expected": "CIF、适用条件、晶格参数和来源一致，周期近邻、化学组成、坐标及连接正确。",
+   "actual": {
+    "metadata": {
+     "lengths": [
+      5.6401,
+      5.6401,
+      5.6401
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Fm−3m",
+     "number": 225,
+     "condition": "25 ℃，原记录 P = 0.0 kbar"
+    },
+    "source": "https://www.crystallography.net/cod/9003308.html",
+    "reference": {
+     "code": "9003308",
+     "url": "https://qiserver.ugr.es/cod/9003308.cif",
+     "doi": null,
+     "temperatureK": "298.15",
+     "group": "F m -3 m",
+     "number": 225,
+     "cell": [
+      5.6401,
+      5.6401,
+      5.6401,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "orthogonalization_A": [
+      [
+       5.6401,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       5.6401,
+       -0.0
+      ],
+      [
+       0.0,
+       0.0,
+       5.6401
+      ]
+     ],
+     "fractional": [
+      [
+       "Cl",
+       0.0,
+       0.0,
+       0.5
+      ],
+      [
+       "Cl",
+       0.0,
+       0.5,
+       0.0
+      ],
+      [
+       "Cl",
+       0.5,
+       0.0,
+       0.0
+      ],
+      [
+       "Cl",
+       0.5,
+       0.5,
+       0.5
+      ],
+      [
+       "Na",
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       "Na",
+       0.0,
+       0.5,
+       0.5
+      ],
+      [
+       "Na",
+       0.5,
+       0.0,
+       0.5
+      ],
+      [
+       "Na",
+       0.5,
+       0.5,
+       0.0
+      ]
+     ],
+     "sha256": "78f4a515a6a034b3d3a0308bc7eb1bd9618fb04da99329bd96f68bbf19be8103",
+     "gemmi": "0.7.5"
+    },
+    "note": "取石盐端元，按常规立方晶胞展开。各轴的分数坐标同时平移 ½，以 Cl⁻ 为原点。连线表示最近邻异号离子之间的位置关系。",
+    "article": "https://doi.org/10.2138/am-2004-0124",
+    "citation": "Walker 等，American Mineralogist 89 (2004), 204–210，msl416031。",
+    "units": "晶格常数 a = 1",
+    "maxResidual_over_a": 0,
+    "coordination": {
+     "Cl⁻": 6,
+     "Na⁺": 6
+    },
+    "originShift": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "nearest_A": 2.82005,
+    "Z": 4
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "severity": "P0",
+   "expected": "CIF、适用条件、晶格参数和来源一致，周期近邻、化学组成、坐标及连接正确。",
+   "actual": {
+    "metadata": {
+     "lengths": [
+      4.123,
+      4.123,
+      4.123
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Pm−3m",
+     "number": 221,
+     "condition": "25 ℃（NBS 测定），COD 条目未列温压"
+    },
+    "source": "https://www.crystallography.net/cod/9008789.html",
+    "reference": {
+     "code": "9008789",
+     "url": "https://qiserver.ugr.es/cod/9008789.cif",
+     "doi": null,
+     "temperatureK": null,
+     "group": "P m -3 m",
+     "number": 221,
+     "cell": [
+      4.123,
+      4.123,
+      4.123,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "orthogonalization_A": [
+      [
+       4.123,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       4.123,
+       -0.0
+      ],
+      [
+       0.0,
+       0.0,
+       4.123
+      ]
+     ],
+     "fractional": [
+      [
+       "Cl",
+       0.5,
+       0.5,
+       0.5
+      ],
+      [
+       "Cs",
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sha256": "c3193ecd7daca9ca791de17b5d652d3fb6798b702c65b6f5ef2971c0809043da",
+     "gemmi": "0.7.5"
+    },
+    "note": "NBS 给出的 25 ℃ 晶格常数与 COD 汇编值一致。各轴的分数坐标同时平移 ½，以 Cl⁻ 为原点。顶点和体心的离子不同，布拉菲点阵为简单立方。",
+    "article": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v2.pdf#page=48",
+    "citation": "Swanson 与 Fuyat，NBS Circular 539 II (1953), 44–45。结构参照 Wyckoff，Crystal Structures 1 (1963)。",
+    "units": "晶格常数 a = 1",
+    "NBS": {
+     "volume": 2,
+     "paper": 44,
+     "pdf": 48,
+     "panels": "Swanson and Fuyat 1953，25 ℃。最后五条平均值 4.1230 Å。",
+     "sha256": "ad69a84ba964e66caf2de506b7ac044531e0721e2b626ddcfce6d1f839652426",
+     "a": 4.123
+    },
+    "maxResidual_over_a": 0,
+    "coordination": {
+     "Cl⁻": 8,
+     "Cs⁺": 8
+    },
+    "originShift": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "nearest_A": 3.5706227398032406,
+    "Z": 1
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "severity": "P0",
+   "expected": "CIF、适用条件、晶格参数和来源一致，周期近邻、化学组成、坐标及连接正确。",
+   "actual": {
+    "metadata": {
+     "lengths": [
+      5.463209,
+      5.463209,
+      5.463209
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Fm−3m",
+     "number": 225,
+     "condition": "298 K，混合粉末中的萤石相"
+    },
+    "source": "https://www.crystallography.net/cod/2300449.html",
+    "reference": {
+     "code": "2300449",
+     "url": "https://qiserver.ugr.es/cod/2300449.cif",
+     "doi": "10.1107/S1600576714003379",
+     "temperatureK": "298",
+     "group": "F m -3 m",
+     "number": 225,
+     "cell": [
+      5.463209,
+      5.463209,
+      5.463209,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "orthogonalization_A": [
+      [
+       5.463209,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       5.463209,
+       -0.0
+      ],
+      [
+       0.0,
+       0.0,
+       5.463209
+      ]
+     ],
+     "fractional": [
+      [
+       "Ca",
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       "Ca",
+       0.0,
+       0.5,
+       0.5
+      ],
+      [
+       "Ca",
+       0.5,
+       0.0,
+       0.5
+      ],
+      [
+       "Ca",
+       0.5,
+       0.5,
+       0.0
+      ],
+      [
+       "F",
+       0.25,
+       0.25,
+       0.25
+      ],
+      [
+       "F",
+       0.25,
+       0.25,
+       0.75
+      ],
+      [
+       "F",
+       0.25,
+       0.75,
+       0.25
+      ],
+      [
+       "F",
+       0.25,
+       0.75,
+       0.75
+      ],
+      [
+       "F",
+       0.75,
+       0.25,
+       0.25
+      ],
+      [
+       "F",
+       0.75,
+       0.25,
+       0.75
+      ],
+      [
+       "F",
+       0.75,
+       0.75,
+       0.25
+      ],
+      [
+       "F",
+       0.75,
+       0.75,
+       0.75
+      ]
+     ],
+     "sha256": "9641f6ae814b91f76c1ca302462e2d7dd730b031409fec3583d9b658918ee488",
+     "gemmi": "0.7.5"
+    },
+    "note": "按混合粉末 X 射线衍射中分离并精修的 CaF₂ 相展开。晶格常数为 5.463209(47) Å。以 Ca²⁺ 为原点，8 个 F⁻ 占据晶胞内部的四面体空隙。",
+    "article": "https://doi.org/10.1107/S1600576714003379",
+    "citation": "Schreyer 等，Journal of Applied Crystallography 47 (2014), 659–667，CaF2_BTEM。",
+    "units": "晶格常数 a = 1",
+    "maxResidual_over_a": 0,
+    "coordination": {
+     "Ca²⁺": 8,
+     "F⁻": 4
+    },
+    "originShift": [
+     0,
+     0,
+     0
+    ],
+    "nearest_A": 2.3656388900918897,
+    "Z": 4
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C",
+   "severity": "P0",
+   "expected": "CIF、适用条件、晶格参数和来源一致，周期近邻、化学组成、坐标及连接正确。",
+   "actual": {
+    "metadata": {
+     "lengths": [
+      3.566636,
+      3.566636,
+      3.566636
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Fd−3m",
+     "number": 227,
+     "condition": "293 K，100 kPa，二维中子衍射数据精修"
+    },
+    "source": "https://www.crystallography.net/cod/2300702.html",
+    "reference": {
+     "code": "2300702",
+     "url": "https://qiserver.ugr.es/cod/2300702.cif",
+     "doi": "10.1107/S1600576723002819",
+     "temperatureK": "293",
+     "group": "F d -3 m:2",
+     "number": 227,
+     "cell": [
+      3.566636,
+      3.566636,
+      3.566636,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "orthogonalization_A": [
+      [
+       3.566636,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       3.566636,
+       -0.0
+      ],
+      [
+       0.0,
+       0.0,
+       3.566636
+      ]
+     ],
+     "fractional": [
+      [
+       "C",
+       0.125,
+       0.125,
+       0.125
+      ],
+      [
+       "C",
+       0.125,
+       0.625,
+       0.625
+      ],
+      [
+       "C",
+       0.375,
+       0.375,
+       0.875
+      ],
+      [
+       "C",
+       0.375,
+       0.875,
+       0.375
+      ],
+      [
+       "C",
+       0.625,
+       0.125,
+       0.625
+      ],
+      [
+       "C",
+       0.625,
+       0.625,
+       0.125
+      ],
+      [
+       "C",
+       0.875,
+       0.375,
+       0.375
+      ],
+      [
+       "C",
+       0.875,
+       0.875,
+       0.875
+      ]
+     ],
+     "sha256": "342d889faac4def7e4051d28dd180d32c53588365d56b9b4c07e3a50e9050400",
+     "gemmi": "0.7.5"
+    },
+    "note": "晶格常数为 3.566636(7) Å。晶体学文件采用原点选择 2，三个分数坐标各加 ⅛ 后以碳原子为顶点。",
+    "article": "https://doi.org/10.1107/S1600576723002819",
+    "citation": "Houben 等，Journal of Applied Crystallography 56 (2023), 633–642，diamond 2D。",
+    "units": "晶格常数 a = 1",
+    "maxResidual_over_a": 0,
+    "coordination": {
+     "C": 4
+    },
+    "originShift": [
+     0.125,
+     0.125,
+     0.125
+    ],
+    "nearest_A": 1.5443986910260574,
+    "Z": 8
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu",
+   "severity": "P0",
+   "expected": "CIF、适用条件、晶格参数和来源一致，周期近邻、化学组成、坐标及连接正确。",
+   "actual": {
+    "metadata": {
+     "lengths": [
+      3.615,
+      3.615,
+      3.615
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Fm−3m",
+     "number": 225,
+     "condition": "25 ℃ 参考值（衍射表标 26 ℃），COD 条目未列温压"
+    },
+    "source": "https://www.crystallography.net/cod/5000216.html",
+    "reference": {
+     "code": "5000216",
+     "url": "https://qiserver.ugr.es/cod/5000216.cif",
+     "doi": null,
+     "temperatureK": null,
+     "group": "F m -3 m",
+     "number": 225,
+     "cell": [
+      3.615,
+      3.615,
+      3.615,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "orthogonalization_A": [
+      [
+       3.615,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       3.615,
+       -0.0
+      ],
+      [
+       0.0,
+       0.0,
+       3.615
+      ]
+     ],
+     "fractional": [
+      [
+       "Cu",
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       "Cu",
+       0.0,
+       0.5,
+       0.5
+      ],
+      [
+       "Cu",
+       0.5,
+       0.0,
+       0.5
+      ],
+      [
+       "Cu",
+       0.5,
+       0.5,
+       0.0
+      ]
+     ],
+     "sha256": "d625eea1c308be603c645888beb1957de775713b79207aee366cd92a2092e155",
+     "gemmi": "0.7.5"
+    },
+    "note": "采用 NBS 正文给出的 25 ℃ 参考值 3.6150 Å。表 5 的实测温度为 26 ℃。COD 5000216 书目误作 359，此处按原刊 539 引用。",
+    "article": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v1.pdf#page=19",
+    "citation": "Swanson 与 Tatge，NBS Circular 539 I (1953), 15–16，表 5。",
+    "units": "晶格常数 a = 1",
+    "NBS": {
+     "volume": 1,
+     "paper": 15,
+     "pdf": 19,
+     "panels": "Swanson and Tatge 1953。正文 25 ℃ 参考值与下一页表 5 的 26 ℃ 测量条件不同。",
+     "sha256": "003b872fbe7d403d38bbd1d752568ee92a96bdb010b6e381bdc82566929e2a6c",
+     "a": 3.615
+    },
+    "maxResidual_over_a": 0,
+    "coordination": {
+     "Cu": 12
+    },
+    "originShift": [
+     0,
+     0,
+     0
+    ],
+    "nearest_A": 2.5561910139893693,
+    "Z": 4
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe",
+   "severity": "P0",
+   "expected": "CIF、适用条件、晶格参数和来源一致，周期近邻、化学组成、坐标及连接正确。",
+   "actual": {
+    "metadata": {
+     "lengths": [
+      2.8654,
+      2.8654,
+      2.8654
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Im−3m",
+     "number": 229,
+     "condition": "298 K，加压实验前，原记录 P = 0.0 GPa"
+    },
+    "source": "https://www.crystallography.net/cod/9006587.html",
+    "reference": {
+     "code": "9006587",
+     "url": "https://qiserver.ugr.es/cod/9006587.cif",
+     "doi": "10.1007/s002690050178",
+     "temperatureK": "298",
+     "group": "I m -3 m",
+     "number": 229,
+     "cell": [
+      2.8654,
+      2.8654,
+      2.8654,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "orthogonalization_A": [
+      [
+       2.8654,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       2.8654,
+       -0.0
+      ],
+      [
+       0.0,
+       0.0,
+       2.8654
+      ]
+     ],
+     "fractional": [
+      [
+       "Fe",
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       "Fe",
+       0.5,
+       0.5,
+       0.5
+      ]
+     ],
+     "sha256": "5fc173ceb1b648b440fd8cf6d79354b6dc44828c61d06c87f8b2b39b99919275",
+     "gemmi": "0.7.5"
+    },
+    "note": "选取加压前纯铁的结构记录。体心与顶点是同种原子。这里的空间群只描述原子排列。",
+    "article": "https://doi.org/10.1007/s002690050178",
+    "citation": "Zhang 与 Guyot，Physics and Chemistry of Minerals 26 (1999), 206–211。",
+    "units": "晶格常数 a = 1",
+    "maxResidual_over_a": 0,
+    "coordination": {
+     "Fe": 8
+    },
+    "originShift": [
+     0,
+     0,
+     0
+    ],
+    "nearest_A": 2.4815091920039305,
+    "Z": 2
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/graphite",
+   "severity": "P0",
+   "expected": "CIF、适用条件、晶格参数和来源一致，周期近邻、化学组成、坐标及连接正确。",
+   "actual": {
+    "metadata": {
+     "lengths": [
+      2.464,
+      2.464,
+      6.711
+     ],
+     "angles": [
+      90,
+      90,
+      120
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "P6₃/mmc",
+     "number": 194,
+     "condition": "天然六方石墨，中子衍射，COD 条目未列温压"
+    },
+    "source": "https://www.crystallography.net/cod/9011577.html",
+    "reference": {
+     "code": "9011577",
+     "url": "https://qiserver.ugr.es/cod/9011577.cif",
+     "doi": "10.1038/258136a0",
+     "temperatureK": null,
+     "group": "P 63/m m c",
+     "number": 194,
+     "cell": [
+      2.464,
+      2.464,
+      6.711,
+      90.0,
+      90.0,
+      120.0
+     ],
+     "orthogonalization_A": [
+      [
+       2.464,
+       -1.2319999999999995,
+       0.0
+      ],
+      [
+       0.0,
+       2.133886594924857,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       6.711
+      ]
+     ],
+     "fractional": [
+      [
+       "C",
+       0.0,
+       0.0,
+       0.25
+      ],
+      [
+       "C",
+       0.0,
+       0.0,
+       0.75
+      ],
+      [
+       "C",
+       0.333333333,
+       0.666666667,
+       0.25
+      ],
+      [
+       "C",
+       0.666666667,
+       0.333333333,
+       0.75
+      ]
+     ],
+     "sha256": "2d4d20772a3d5fd084099ffa8216b6460bde97648dc4528b0e9e41363f8b3ec2",
+     "gemmi": "0.7.5"
+    },
+    "note": "AB 堆叠，晶胞沿 c 轴跨两层。模型的层内 C—C 间距为 a/√3，约 1.423 Å，层间距为 c/2，即 3.3555 Å。教材采用 0.142 nm 和 0.335 nm，讲解时区分取值来源。",
+    "article": "https://doi.org/10.1038/258136a0",
+    "citation": "Trucano 与 Chen，Nature 258 (1975), 136–137。",
+    "units": "Å",
+    "layers": [
+     31,
+     28
+    ],
+    "coincidentProjection": 14,
+    "CC_A": 1.422591063283238,
+    "spacing_A": 3.3555,
+    "maxResidual_A": 1.4225914951087431e-09,
+    "numberOfNeighbours": {
+     "1": 7,
+     "3": 33,
+     "2": 19
+    }
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 27,
+    "connections": 54,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 27,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/whole/edge/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 12,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/whole/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 6,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/whole/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 1,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 18,
+    "connections": 33,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 18,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/half/edge/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/half/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 5,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/1/half/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 1,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 125,
+    "connections": 300,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 125,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 27,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/whole/edge/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 54,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/whole/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 36,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/whole/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 75,
+    "connections": 170,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 75,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 18,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/half/edge/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 33,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/half/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 20,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/NaCl/2/half/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/1/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 9,
+    "connections": 8,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/1/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 9,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/1/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/1/whole/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 1,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/1/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 5,
+    "connections": 4,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/1/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 5,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/1/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/1/half/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 1,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/2/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 35,
+    "connections": 64,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/2/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 35,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/2/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 27,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/2/whole/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/2/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 22,
+    "connections": 32,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/2/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 22,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/2/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 18,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CsCl/2/half/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/1/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 22,
+    "connections": 32,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/1/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 22,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/1/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/1/whole/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 6,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/1/whole/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/1/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 13,
+    "connections": 16,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/1/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 13,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/1/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/1/half/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 5,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/1/half/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/2/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 127,
+    "connections": 256,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/2/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 127,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/2/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 27,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/2/whole/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 36,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/2/whole/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 64,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/2/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 70,
+    "connections": 128,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/2/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 70,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/2/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 18,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/2/half/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 20,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CaF2/2/half/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 32,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/1/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 18,
+    "connections": 16,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/1/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 18,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/1/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/1/whole/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 6,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/1/whole/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/1/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 11,
+    "connections": 8,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/1/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 11,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/1/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/1/half/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 5,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/1/half/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 2,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/2/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 95,
+    "connections": 128,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/2/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 95,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/2/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 27,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/2/whole/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 36,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/2/whole/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 32,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/2/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 54,
+    "connections": 64,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/2/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 54,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/2/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 18,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/2/half/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 20,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/C/2/half/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 16,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/1/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 14,
+    "connections": 36,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/1/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 14,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/1/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/1/whole/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 6,
+    "connections": 12,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/1/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 9,
+    "connections": 20,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/1/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 9,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/1/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/1/half/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 5,
+    "connections": 8,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/2/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 63,
+    "connections": 240,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/2/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 63,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/2/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 27,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/2/whole/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 36,
+    "connections": 96,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/2/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 38,
+    "connections": 128,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/2/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 38,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/2/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 18,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Cu/2/half/face/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 20,
+    "connections": 48,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/1/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 9,
+    "connections": 8,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/1/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 9,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/1/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/1/whole/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 1,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/1/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 5,
+    "connections": 4,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/1/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 5,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/1/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/1/half/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 1,
+    "connections": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/2/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 35,
+    "connections": 64,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/2/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 35,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/2/whole/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 27,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/2/whole/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 8,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/2/half/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 22,
+    "connections": 32,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/2/half/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 22,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/2/half/corner/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 18,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Fe/2/half/body/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 4,
+    "connections": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/graphite/1/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 59,
+    "connections": 72,
+    "edges": 0,
+    "layers": [
+     31,
+     28
+    ],
+    "coincidentProjection": 14,
+    "CC_A": 1.422591063283238,
+    "spacing_A": 3.3555,
+    "maxResidual_A": 1.4225914951087431e-09,
+    "numberOfNeighbours": {
+     "1": 7,
+     "3": 33,
+     "2": 19
+    }
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/graphite/1/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 59,
+    "connections": 0,
+    "edges": 0,
+    "layers": [
+     31,
+     28
+    ],
+    "coincidentProjection": 14,
+    "CC_A": 1.422591063283238,
+    "spacing_A": 3.3555,
+    "maxResidual_A": 1.4225914951087431e-09,
+    "numberOfNeighbours": {
+     "1": 7,
+     "3": 33,
+     "2": 19
+    }
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/graphite/2/whole/all/on",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 170,
+    "connections": 220,
+    "edges": 0,
+    "layers": [
+     58,
+     54,
+     58
+    ],
+    "coincidentProjection": 27,
+    "CC_A": 1.422591063283238,
+    "spacing_A": 3.3555,
+    "maxResidual_A": 1.4225914951087431e-09,
+    "numberOfNeighbours": {
+     "1": 12,
+     "3": 112,
+     "2": 46
+    }
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/graphite/2/whole/all/off",
+   "severity": "P0",
+   "expected": "切换范围、剖切、筛选和连线后，实际粒子坐标、种类、连线与 CIF 展开相符。",
+   "actual": {
+    "visible": 170,
+    "connections": 0,
+    "edges": 0,
+    "layers": [
+     58,
+     54,
+     58
+    ],
+    "coincidentProjection": 27,
+    "CC_A": 1.422591063283238,
+    "spacing_A": 3.3555,
+    "maxResidual_A": 1.4225914951087431e-09,
+    "numberOfNeighbours": {
+     "1": 12,
+     "3": 112,
+     "2": 46
+    }
+   },
+   "evidence": "secondary.json",
+   "steps": "python -B acceptance/secondary.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "040ff1d015bc538d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "crystal_data.py": "e4b778a508e2a5e813bc71afd53794888dd8127e51ed58511592295883450661",
+  "secondary.py": "df3c14d425616cebcba7137d69820974b82088786d811a0e58e4a72ceef0807e",
+  "crystals.py": "c8c15c4e7e95b4d54b976f0687f05b525eb27ba47a394d4a3407084cf30245ad",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "从 COD 原始 CIF 的等效位置独立展开六种常规晶胞和两至三层石墨。比较单胞、扩展、剖切、位置筛选和近邻开关。NBS 数字据下载的原刊指定页人工校读，保留校验值。",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "040ff1d015bc538d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 123
+ },
+ "finished": "2026-12-27T13:59:26.717286+00:00"
+}

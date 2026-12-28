@@ -1,0 +1,19 @@
+﻿用途,批次,资源,原始记录,项目 ID,Chromium,CDP End 指号,CDP 下个 Move 指号,预期,原左指 DOM ID,原右指 DOM ID,先抬起 DOM ID,应保留 DOM ID,后续 Move,新 Down,末段 Up,首次续拖 CSS px,判定,DOM 事件序列
+原触控项目,touch-auto,lab/mol/H2O,raw/touch-auto.json,TOUCH/pinch-to-drag,156.0.8078.79,2,1,原指继续,7,8,8,7,"[7, 7]",[],[7],4.0,原指继续,down7 down8 move8 move7 up8 move7 move7 up7
+原触控项目,inline-gestures-auto,compact/lab/mol/H2O/NH3,raw/inline-gestures-auto.json,compact/lab/mol/H2O/NH3,156.0.8078.79,2,1,原指继续,2,3,3,2,"[2, 2]",[],[2],4.0,原指继续,down2 down3 move3 move2 up3 move2 move2 up2
+原触控项目,touch-canvas,lab/mol/H2O,raw/touch-canvas.json,TOUCH/pinch-to-drag,156.0.8078.79,2,1,原指继续,7,8,8,7,"[7, 7]",[],[7],4.0,原指继续,down7 down8 move8 move7 up8 move7 move7 up7
+原触控项目,inline-gestures-canvas,compact/lab/mol/H2O/NH3,raw/inline-gestures-canvas.json,compact/lab/mol/H2O/NH3,156.0.8078.79,2,1,原指继续,2,3,3,2,"[2, 2]",[],[2],4.0,原指继续,down2 down3 move3 move2 up3 move2 move2 up2
+原触控项目,touch-webgl,lab/mol/H2O,raw/touch-webgl.json,TOUCH/pinch-to-drag,156.0.8078.79,2,1,原指继续,7,8,8,7,"[7, 7]",[],[7],4.0,原指继续,down7 down8 move8 move7 up8 move7 move7 up7
+原触控项目,inline-gestures-webgl,compact/lab/mol/H2O/NH3,raw/inline-gestures-webgl.json,compact/lab/mol/H2O/NH3,156.0.8078.79,2,1,原指继续,2,3,3,2,"[2, 2]",[],[2],4.0,原指继续,down2 down3 move3 move2 up3 move2 move2 up2
+补测,pinch-auto,lab/mol/H2O,supplement/pinch-auto.json,Auto-end2-move1,156.0.8078.79,2,1,原指继续,3,4,4,3,"[3, 3]",[],[3],4.0,原指继续,down3 down4 move4 move3 up4 move3 move3 up3
+补测,pinch-auto,lab/mol/H2O,supplement/pinch-auto.json,Auto-end1-move2,156.0.8078.79,1,2,原指继续,7,8,7,8,"[8, 8]",[],[8],4.0,原指继续,down7 down8 move8 move7 up7 move8 move8 up8
+诊断反例,pinch-auto,lab/mol/H2O,supplement/pinch-auto.json,Auto-end2-move2,156.0.8078.79,2,2,拒绝续拖结论,11,12,12,11,[13],[13],"[11, 13]",,拒绝续拖结论,down11 down12 move12 move11 up12 down13 move13 up11 up13
+诊断反例,pinch-auto,lab/mol/H2O,supplement/pinch-auto.json,Auto-end1-move1,156.0.8078.79,1,1,拒绝续拖结论,16,17,16,17,[18],[18],"[18, 17]",,拒绝续拖结论,down16 down17 move17 move16 up16 down18 move18 up18 up17
+补测,pinch-canvas,lab/mol/H2O,supplement/pinch-canvas.json,Canvas-end2-move1,156.0.8078.79,2,1,原指继续,3,4,4,3,"[3, 3]",[],[3],4.0,原指继续,down3 down4 move4 move3 up4 move3 move3 up3
+补测,pinch-canvas,lab/mol/H2O,supplement/pinch-canvas.json,Canvas-end1-move2,156.0.8078.79,1,2,原指继续,7,8,7,8,"[8, 8]",[],[8],4.0,原指继续,down7 down8 move8 move7 up7 move8 move8 up8
+诊断反例,pinch-canvas,lab/mol/H2O,supplement/pinch-canvas.json,Canvas-end2-move2,156.0.8078.79,2,2,拒绝续拖结论,11,12,12,11,[13],[13],"[11, 13]",,拒绝续拖结论,down11 down12 move12 move11 up12 down13 move13 up11 up13
+诊断反例,pinch-canvas,lab/mol/H2O,supplement/pinch-canvas.json,Canvas-end1-move1,156.0.8078.79,1,1,拒绝续拖结论,16,17,16,17,[18],[18],"[18, 17]",,拒绝续拖结论,down16 down17 move17 move16 up16 down18 move18 up18 up17
+补测,pinch-webgl,lab/mol/H2O,supplement/pinch-webgl.json,WebGL-end2-move1,156.0.8078.79,2,1,原指继续,3,4,4,3,"[3, 3]",[],[3],4.0,原指继续,down3 down4 move4 move3 up4 move3 move3 up3
+补测,pinch-webgl,lab/mol/H2O,supplement/pinch-webgl.json,WebGL-end1-move2,156.0.8078.79,1,2,原指继续,7,8,7,8,"[8, 8]",[],[8],4.0,原指继续,down7 down8 move8 move7 up7 move8 move8 up8
+诊断反例,pinch-webgl,lab/mol/H2O,supplement/pinch-webgl.json,WebGL-end2-move2,156.0.8078.79,2,2,拒绝续拖结论,11,12,12,11,[13],[13],"[11, 13]",,拒绝续拖结论,down11 down12 move12 move11 up12 down13 move13 up11 up13
+诊断反例,pinch-webgl,lab/mol/H2O,supplement/pinch-webgl.json,WebGL-end1-move1,156.0.8078.79,1,1,拒绝续拖结论,16,17,16,17,[18],[18],"[18, 17]",,拒绝续拖结论,down16 down17 move17 move16 up16 down18 move18 up18 up17

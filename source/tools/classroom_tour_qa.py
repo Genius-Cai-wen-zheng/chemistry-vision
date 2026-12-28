@@ -53,7 +53,22 @@ if __name__=='__main__':
               segments=[])
     cue=trace['playbackChapters']
     mesh=trace.get('topic')=='native'
-    assert len(cue)==(7 if mesh else 15)
+    angles=trace.get('topic')=='angles'
+    atlas=trace.get('topic')=='atlas'
+    assert len(cue)==(7 if mesh or angles or atlas else 15)
+    if atlas:
+        assert len(trace['gestures'])==8
+        assert all(g['end'][0]-g['start'][0]>=9 for g in trace['gestures'])
+        assert all(t['trusted'] for t in trace['touchEvents'])
+        assert not trace['errors'] and trace['requests']==['https://mesh-audit.invalid/']
+        checks={c['label']:c for c in trace['checks']}
+        assert abs(checks['edge']['normal'][2])<.006 and checks['face']['normal'][2]>.9999
+        assert checks['methane']['digest']==checks['home']['digest']
+        assert checks['mesh']['orientation']==checks['turned']['orientation']
+        assert checks['mesh']['digest']!=checks['turned']['digest']
+    if angles:
+        assert [s['id']for s in trace['selections']]==['H2O','CH4','CO2']
+        assert [v['view']for v in trace['measurements']]==['front','side','back']*3
     for i,(t,name,description) in enumerate(cue):
         end=cue[i+1][0] if i+1<len(cue) else b[-1]+.04
         sl=np.flatnonzero((b>=t)&(b<end))
@@ -65,5 +80,6 @@ if __name__=='__main__':
     args.out.write_text(json.dumps(data,ensure_ascii=False,indent=1)+'\n')
     assert data['minFrameStd']>10 and data['maxMeanAbs']<1.5
     moving=(1,2,4,5,6,7) if mesh else (1,2,3,4,5,7,8,9,10)
+    if angles or atlas:moving=tuple(range(1,8))
     assert all(data['segments'][i-1]['changesInside']>=5 for i in moving)
     print('All',len(b),'timestamps matched, video content checked, no blank application frames')

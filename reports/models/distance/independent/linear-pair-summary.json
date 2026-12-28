@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "html": "work/ver51/project/output/ChemistryVision-3D.html",
+    "digest": "0f921ee90b32f1406fc53b34e3f8b1cf24010193ad2f15e19cbacd41147f6926",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "engine": "chromium",
+    "version": "156.0.8078.79",
+    "size": [
+      1280,
+      800
+    ],
+    "touch": true
+  },
+  "valid": true,
+  "clipboard": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氧气 · O2　lab/mol/O2　B4-P39　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7782447&charge=0\n二氧化碳 · CO2　lab/mol/CO2　B4-P58　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=124389&charge=0\nPPTX 可插入三维文件 029_氧气 · O2.glb、005_二氧化碳 · CO2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/O2/CO2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氧气为双原子分子，只测核间距，不安排分子内测角。 讲解二氧化碳的空间角时，可在同一结构中选三点，第二点为顶点。用正视与侧视观察投影变化，空间角取自坐标。三点共线时用横看与沿轴。",
+  "errors": []
+}

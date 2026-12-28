@@ -1,0 +1,102 @@
+{
+ "engine": "software",
+ "version": "156.0.8078.79",
+ "input": "180ad28b38668bc8246833e86731f1d673a985e3a33892077d3d30d6d5f89760",
+ "script": "0bb8bea6662e956e9af7d15f297f69fac7dcaf3736e00a8ffadcc81defb483e1",
+ "inventory": "10f981aa8540914136854fb55042358edab1a0e7102e6c1dfa5bd44a94019ffa",
+ "trials": [
+  {
+   "id": "lab/solid/NaCl",
+   "cut": false,
+   "expected": 1,
+   "checks": {
+    "hint": "P2",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "P2",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+   "centres": [
+    [
+     "Na⁺",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Na⁺·#1　再选一点测距"
+   ],
+   "shot": [
+    "NaCl-whole.png",
+    "449a56a0bf2421f14f742713ed5b2d0c1959d1a519c67ff0d2ff4a197a52eaa3"
+   ]
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "cut": true,
+   "expected": 1,
+   "checks": {
+    "hint": "P2",
+    "noAngle": "pass",
+    "identified": "pass",
+    "needMore": "P2",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+   "centres": [
+    [
+     "Na⁺",
+     476,
+     175
+    ]
+   ],
+   "readings": [
+    "Na⁺·#1　再选一点测距"
+   ]
+  },
+  {
+   "id": "lab/solid/C",
+   "cut": true,
+   "expected": 2,
+   "checks": {
+    "hint": "P2",
+    "noAngle": "P2",
+    "identified": "pass",
+    "distance": "pass",
+    "twoSites": "P2",
+    "touch": "pass",
+    "restoreAll": "pass",
+    "reset": "pass"
+   },
+   "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+   "centres": [
+    [
+     "C",
+     463.79171689639736,
+     188.13631929049834
+    ],
+    [
+     "C",
+     527.2222433015983,
+     128.03832620894303
+    ]
+   ],
+   "readings": [
+    "C·#1　再选一点测距",
+    "C·#1 — C·#2　252.2 pm　再选一点测角"
+   ],
+   "derivedPm": 252.1992501624063,
+   "shot": [
+    "C-cut.png",
+    "cc6e3fae2e5b0d72d9afcd9c0b1fe0ae6996a62e5630b8ffb2d27b141196d470"
+   ]
+  }
+ ],
+ "errors": [],
+ "complete": true
+}

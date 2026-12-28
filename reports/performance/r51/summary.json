@@ -1,0 +1,34 @@
+{
+ "results": {
+  "normal": {
+   "samples": 24,
+   "underOrEqual": 15,
+   "above": 9,
+   "median": 17.34,
+   "max": 166.6
+  },
+  "repeats": {
+   "samples": 54,
+   "underOrEqual": 49,
+   "above": 5,
+   "median": 16.8,
+   "max": 33.98
+  }
+ },
+ "sha256": {
+  "normal/1366x768-auto.json": "889d6bbbed09bbdfd6cb449e5367a7b359bf2fad0ca48443c92ca3b873836e90",
+  "normal/1366x768-software.json": "de9ab44963437c6583762552745554b16c11bcf577bc4aa4bf4bab6c75ec7066",
+  "normal/1366x768-webgl.json": "4067eeaf6193f53173d2d888075d7a291c026ed25f68b3eb03b6200189c490fa",
+  "normal/1366x768-firefox.json": "d08974a652e6a7af0f0c9a2c314fd00b3dd2fb1b2d1845aa8864b3741de15a14",
+  "normal/1920x1080-auto.json": "ce990a07f652c49446f29bdc305bdfff3339bc1947741ce59eb3b660ab2c4eb6",
+  "normal/1920x1080-software.json": "876ce66f4bc2489e8b920a8e41382808b82ffb14365857558913d1d27ede469c",
+  "normal/1920x1080-webgl.json": "448ee2c4bc6e273f7d38296d11ddbe51683bf02545789a23393deca7d39254fa",
+  "normal/1920x1080-firefox.json": "df7e090361eed4f93f432a4151c0124436baa9368f016548da8bf778a5d65a78",
+  "repeats/1366x768-auto.json": "c324ff31afdbd7cc4433c0f95bba777a2eb237b02e2fb9e265d3f3f65bf594e7",
+  "repeats/1366x768-software.json": "188d1ebcb9db4aea562352cf95852da0244f92dae0b67de98f73a420b8741144",
+  "repeats/1366x768-firefox.json": "f012ba9ecebb6ebca913d61403d745f522e2303299301f71e6c8e8e37d75b891",
+  "repeats/1920x1080-auto.json": "fcac9e3bc841a51468de0446c7766ece5a589ee3f32d89dbcac63de87eb288e1",
+  "repeats/1920x1080-software.json": "e440ded38f95125a0bbddd883ec790354ac8da24dc5671a2bc43714fdaff74ec",
+  "repeats/1920x1080-firefox.json": "678f0a392a9d088497a7bd3462069e975d24921fd8b3eee6481f0b973a488bc4"
+ }
+}

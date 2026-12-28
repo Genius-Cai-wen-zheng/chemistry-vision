@@ -1,0 +1,7388 @@
+{
+ "timeline": [
+  {
+   "stamp": 1933,
+   "at": 2137.5,
+   "sampled": 0.25
+  },
+  {
+   "stamp": 1933,
+   "at": 2330,
+   "sampled": 0.25
+  },
+  {
+   "stamp": 2300,
+   "at": 2412.5,
+   "sampled": 0.75
+  },
+  {
+   "stamp": 2300,
+   "at": 2650,
+   "sampled": 0.75
+  },
+  {
+   "stamp": 2333,
+   "at": 2900,
+   "sampled": 1
+  },
+  {
+   "stamp": 2490,
+   "at": 3100,
+   "sampled": 1
+  }
+ ],
+ "totals": {
+  "sites": 6981,
+  "anglePairs": 11764,
+  "extra": 834,
+  "linear": 113,
+  "occluded": 1152,
+  "insufficientSites": 14,
+  "models": 438,
+  "companionPairs": 25196
+ },
+ "maxAbs": {
+  "centering": 3.552713678800501e-15,
+  "determinant": 2.6645352591003757e-15,
+  "orthogonality": 2.4424906541753444e-15,
+  "faceDepth": 3.2427631091956606e-15,
+  "faceAngleDeg": 1.8474111129762605e-13,
+  "edgeAlignment": 3.2427631091956606e-15,
+  "sideStepDeg": 5.684341886080802e-14,
+  "angleDeg": 3.126388037344441e-13,
+  "length": 2.886579864025407e-15,
+  "companion": 2.2009313928704765e-15,
+  "endOn": 1.1151305583798763e-15
+ },
+ "refused": [
+  "two",
+  "absent",
+  "repeat",
+  "0/1",
+  "0/0",
+  "NaN/0",
+  "Infinity/0"
+ ],
+ "models": [
+  {
+   "id": "lab/mol/CH3CH2OH",
+   "sites": 9,
+   "anglePairs": 13,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 107.80931751369793,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH4",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.47122063449069,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/H2O",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 104.47983881836642,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/NH3",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 106.67315208538834,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CO2",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 1,
+   "linear": 2,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 180,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     6
+    ],
+    "angleDeg": 119.99846240774873,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/C2H4",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 121.2017222533345,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/C2H2",
+   "sites": 4,
+   "anglePairs": 2,
+   "extra": 2,
+   "linear": 4,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 180,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/BF3",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 119.99989485022238,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CCl4",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 109.47122063449069,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/PCl5",
+   "sites": 6,
+   "anglePairs": 10,
+   "extra": 2,
+   "linear": 1,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 119.99959319992739,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/SF6",
+   "sites": 7,
+   "anglePairs": 15,
+   "extra": 2,
+   "linear": 4,
+   "occluded": 14,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 90,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/C2H6",
+   "sites": 8,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 110.90516928744833,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/C3H8",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 110.60141993839645,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/C6H12",
+   "sites": 18,
+   "anglePairs": 36,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     2,
+     1,
+     6
+    ],
+    "angleDeg": 111.27866760308966,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/C6H5OH",
+   "sites": 13,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     8
+    ],
+    "angleDeg": 108.46464900522449,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH3OH",
+   "sites": 6,
+   "anglePairs": 7,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.90985201023604,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH3OCH3",
+   "sites": 9,
+   "anglePairs": 13,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 109.44140696480748,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/HCHO",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 121.9304918089789,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH3CHO",
+   "sites": 7,
+   "anglePairs": 9,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 109.10288025663965,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH3COCH3",
+   "sites": 10,
+   "anglePairs": 15,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     5
+    ],
+    "angleDeg": 109.71232150858636,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/HCOOH",
+   "sites": 5,
+   "anglePairs": 4,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 106.29673725495364,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH3COOH",
+   "sites": 8,
+   "anglePairs": 10,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     5
+    ],
+    "angleDeg": 109.81797024809467,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH3COOCH2CH3",
+   "sites": 14,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     7
+    ],
+    "angleDeg": 107.69850100831349,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH3Cl",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 108.15901097142785,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/C2H5Cl",
+   "sites": 8,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 109.29978805857732,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/H2",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/N2",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/O2",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/Cl2",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/HCl",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/HF",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/H2S",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 92.10531093263153,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/H2O2",
+   "sites": 4,
+   "anglePairs": 2,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 94.80032267336084,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CO",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/CS2",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 1,
+   "linear": 2,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 180,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/SO2",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 1,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 119.4969170172958,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/SO3",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 120.00156852218089,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/O3",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 1,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 116.79615620287805,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/NO",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/NO2",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 1,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 134.10212543815345,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ClO",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/N2O4",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 135.39581341059127,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/F2",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/Br2",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/I2",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/HClO",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 102.44835409757651,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/HNO3",
+   "sites": 5,
+   "anglePairs": 4,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     5
+    ],
+    "angleDeg": 102.14964492998494,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/H2SO4",
+   "sites": 7,
+   "anglePairs": 8,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     6
+    ],
+    "angleDeg": 108.5017902758069,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/nButane",
+   "sites": 14,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.48879697580742,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/iButane",
+   "sites": 14,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     2,
+     1,
+     5
+    ],
+    "angleDeg": 109.47609442500539,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/nPentane",
+   "sites": 17,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.3286095964276,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/iPentane",
+   "sites": 17,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 112.3923123177457,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/neoPentane",
+   "sites": 17,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 18,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.47320505257801,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/C3H6",
+   "sites": 9,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 109.92054199694196,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/but1ene",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.43106559804616,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/cis2butene",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 123.82951447992872,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/trans2butene",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 123.83271572325498,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butadiene",
+   "sites": 10,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 123.35398961810542,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/isoprene",
+   "sites": 13,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     6
+    ],
+    "angleDeg": 109.09936814926847,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/cyclohexene",
+   "sites": 16,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.32654363471019,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/toluene",
+   "sites": 15,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 119.9986760639364,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylbenzene",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     5
+    ],
+    "angleDeg": 112.3592105656077,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/oXylene",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 120.00121244183174,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/mXylene",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     3,
+     1,
+     4
+    ],
+    "angleDeg": 119.99970776769125,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pXylene",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     3,
+     1,
+     5
+    ],
+    "angleDeg": 119.99156060273272,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/styrene",
+   "sites": 16,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 119.99992044280239,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/naphthalene",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 119.27730272812957,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/chloroethene",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 120.99836202760329,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/C2H5Br",
+   "sites": 8,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 109.89032036624228,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pr1Br",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 111.20587323106915,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH2Cl2",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 1,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     2
+    ],
+    "angleDeg": 111.15227536851194,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CCl3H",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     4,
+     2
+    ],
+    "angleDeg": 110.58171446031533,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/C2H4Br2",
+   "sites": 8,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 109.46925825799768,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dichloroethane",
+   "sites": 8,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 111.84614501097313,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tetrafluoroethylene",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     5,
+     2
+    ],
+    "angleDeg": 119.97503257461862,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pr1OH",
+   "sites": 12,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     1,
+     12
+    ],
+    "angleDeg": 107.5862978860212,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pr2OH",
+   "sites": 12,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     2,
+     1,
+     12
+    ],
+    "angleDeg": 107.93292190321247,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/glycol",
+   "sites": 10,
+   "anglePairs": 14,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     9
+    ],
+    "angleDeg": 107.53155278170959,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glycerol",
+   "sites": 14,
+   "anglePairs": 21,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     4,
+     1,
+     12
+    ],
+    "angleDeg": 107.99268929316833,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/ether",
+   "sites": 15,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.59751308348628,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzaldehyde",
+   "sites": 14,
+   "anglePairs": 21,
+   "extra": 1,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 119.99432188425789,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/propanal",
+   "sites": 10,
+   "anglePairs": 15,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 112.72626168443699,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/oxalic",
+   "sites": 8,
+   "anglePairs": 8,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     1,
+     7
+    ],
+    "angleDeg": 112.23508703096205,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzoic",
+   "sites": 15,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     9,
+     1,
+     15
+    ],
+    "angleDeg": 111.83426238721673,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylformate",
+   "sites": 8,
+   "anglePairs": 10,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     4
+    ],
+    "angleDeg": 115.31211886650307,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylAcetate",
+   "sites": 11,
+   "anglePairs": 16,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     5
+    ],
+    "angleDeg": 115.45006444940704,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/propanoic",
+   "sites": 11,
+   "anglePairs": 16,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     5,
+     1,
+     11
+    ],
+    "angleDeg": 111.88281674013447,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/chloropropanoic",
+   "sites": 11,
+   "anglePairs": 16,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     6,
+     2,
+     11
+    ],
+    "angleDeg": 111.91683589038696,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylpropanoate",
+   "sites": 14,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     5,
+     1,
+     6
+    ],
+    "angleDeg": 115.49361691977369,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/aceticAnhydride",
+   "sites": 13,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     5
+    ],
+    "angleDeg": 117.62800130167784,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/acetamide",
+   "sites": 9,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     2,
+     8
+    ],
+    "angleDeg": 120.89767473401429,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/urea",
+   "sites": 8,
+   "anglePairs": 9,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     2,
+     5
+    ],
+    "angleDeg": 121.611187796379,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH3NH2",
+   "sites": 7,
+   "anglePairs": 9,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     6
+    ],
+    "angleDeg": 109.91591629836839,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/aniline",
+   "sites": 14,
+   "anglePairs": 21,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     13
+    ],
+    "angleDeg": 120.03253115775004,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/halogenS",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     4,
+     2
+    ],
+    "angleDeg": 110.24934949353096,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/halogenR",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     4,
+     2
+    ],
+    "angleDeg": 110.24934949353096,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glyceraldehydeR",
+   "sites": 12,
+   "anglePairs": 17,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     4,
+     1,
+     11
+    ],
+    "angleDeg": 108.25373309797594,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glyceraldehydeS",
+   "sites": 12,
+   "anglePairs": 17,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     4,
+     1,
+     11
+    ],
+    "angleDeg": 108.25373309797594,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/lacticS",
+   "sites": 12,
+   "anglePairs": 17,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     11
+    ],
+    "angleDeg": 107.49633732211296,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/lacticR",
+   "sites": 12,
+   "anglePairs": 17,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     11
+    ],
+    "angleDeg": 107.49633732211296,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/alanineS",
+   "sites": 13,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     6,
+     1,
+     13
+    ],
+    "angleDeg": 111.86480173870669,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/alanineR",
+   "sites": 13,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     6,
+     1,
+     13
+    ],
+    "angleDeg": 111.86480173870669,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glycine",
+   "sites": 10,
+   "anglePairs": 13,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     1,
+     10
+    ],
+    "angleDeg": 111.89980535336863,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glyala",
+   "sites": 20,
+   "anglePairs": 31,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     9,
+     1,
+     20
+    ],
+    "angleDeg": 111.95688030270354,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/alagly",
+   "sites": 20,
+   "anglePairs": 31,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     10,
+     2,
+     20
+    ],
+    "angleDeg": 112.00085735831401,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glucoseLin",
+   "sites": 24,
+   "anglePairs": 38,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 9,
+   "first": {
+    "sites": [
+     7,
+     1,
+     19
+    ],
+    "angleDeg": 108.04390107220703,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/fructoseLin",
+   "sites": 24,
+   "anglePairs": 38,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     7,
+     1,
+     18
+    ],
+    "angleDeg": 107.96037170422028,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glucoseA",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 8,
+   "first": {
+    "sites": [
+     9,
+     1,
+     11
+    ],
+    "angleDeg": 113.31998732650342,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glucoseB",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 9,
+   "first": {
+    "sites": [
+     9,
+     1,
+     11
+    ],
+    "angleDeg": 112.55202640465029,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/fructoseB",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     8,
+     1,
+     10
+    ],
+    "angleDeg": 108.60834265094307,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/alphamaltose",
+   "sites": 45,
+   "anglePairs": 83,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 15,
+   "first": {
+    "sites": [
+     12,
+     1,
+     14
+    ],
+    "angleDeg": 111.34638362028173,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/sucrose",
+   "sites": 45,
+   "anglePairs": 83,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 11,
+   "first": {
+    "sites": [
+     12,
+     1,
+     15
+    ],
+    "angleDeg": 108.60371353924616,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ribose",
+   "sites": 20,
+   "anglePairs": 35,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     7,
+     1,
+     9
+    ],
+    "angleDeg": 108.93738229525422,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/deoxyribose",
+   "sites": 19,
+   "anglePairs": 34,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     6,
+     1,
+     8
+    ],
+    "angleDeg": 108.57947289082728,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/adenine",
+   "sites": 15,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     11
+    ],
+    "angleDeg": 112.11296733299001,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/guanine",
+   "sites": 16,
+   "anglePairs": 26,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     12
+    ],
+    "angleDeg": 116.33999520103487,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/thymine",
+   "sites": 15,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     6,
+     3,
+     9
+    ],
+    "angleDeg": 126.275275402906,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/cytosine",
+   "sites": 13,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     9
+    ],
+    "angleDeg": 116.72784448599282,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/uracil",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     3,
+     6
+    ],
+    "angleDeg": 126.11051837097507,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/artemisinin",
+   "sites": 42,
+   "anglePairs": 91,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 19,
+   "first": {
+    "sites": [
+     4,
+     1,
+     6
+    ],
+    "angleDeg": 109.84550375520091,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/aspirin",
+   "sites": 21,
+   "anglePairs": 32,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     5,
+     1,
+     12
+    ],
+    "angleDeg": 114.04517331257529,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/salicylic",
+   "sites": 16,
+   "anglePairs": 23,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     1,
+     15
+    ],
+    "angleDeg": 109.06960863250512,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/caffeine",
+   "sites": 24,
+   "anglePairs": 43,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     8,
+     3,
+     10
+    ],
+    "angleDeg": 119.51588692371679,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/oNitroPhenol",
+   "sites": 15,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     11
+    ],
+    "angleDeg": 109.87449367199426,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/mNitroPhenol",
+   "sites": 15,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     7,
+     1,
+     15
+    ],
+    "angleDeg": 108.89607509412986,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pNitroPhenol",
+   "sites": 15,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     8,
+     1,
+     15
+    ],
+    "angleDeg": 108.90672276384022,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/nitrobenzene",
+   "sites": 14,
+   "anglePairs": 21,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     2
+    ],
+    "angleDeg": 122.04070509202948,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/acrylic",
+   "sites": 9,
+   "anglePairs": 10,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     9
+    ],
+    "angleDeg": 112.05763706603938,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylcyanoacrylate",
+   "sites": 16,
+   "anglePairs": 23,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     4,
+     1,
+     6
+    ],
+    "angleDeg": 115.65151213015243,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexamethylene",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 7,
+   "first": {
+    "sites": [
+     7,
+     1,
+     21
+    ],
+    "angleDeg": 109.68138694418641,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/adipic",
+   "sites": 20,
+   "anglePairs": 32,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     9,
+     1,
+     19
+    ],
+    "angleDeg": 111.85857700788569,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/terephthalic",
+   "sites": 18,
+   "anglePairs": 26,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     11,
+     1,
+     17
+    ],
+    "angleDeg": 111.83416579984372,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/acrylonitrile",
+   "sites": 7,
+   "anglePairs": 7,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 121.83183005934596,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/vinylAcetate",
+   "sites": 12,
+   "anglePairs": 16,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     5
+    ],
+    "angleDeg": 113.9777350040076,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylmethacrylate",
+   "sites": 15,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     1,
+     7
+    ],
+    "angleDeg": 115.69960337381109,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/phenylacetic",
+   "sites": 18,
+   "anglePairs": 28,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     10,
+     1,
+     18
+    ],
+    "angleDeg": 111.860549943209,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/chloroacetic",
+   "sites": 8,
+   "anglePairs": 10,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     2,
+     8
+    ],
+    "angleDeg": 111.91281048227127,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glutamic",
+   "sites": 19,
+   "anglePairs": 29,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     9,
+     1,
+     18
+    ],
+    "angleDeg": 111.85508423321858,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/lysine",
+   "sites": 24,
+   "anglePairs": 40,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     10,
+     1,
+     24
+    ],
+    "angleDeg": 111.92950067466616,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/cysteine",
+   "sites": 14,
+   "anglePairs": 20,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     6,
+     1,
+     13
+    ],
+    "angleDeg": 96.92690101168579,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/phenylalanine",
+   "sites": 23,
+   "anglePairs": 37,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     9,
+     1,
+     23
+    ],
+    "angleDeg": 111.88154953264197,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methionine",
+   "sites": 20,
+   "anglePairs": 32,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     7,
+     1,
+     9
+    ],
+    "angleDeg": 98.29460704837491,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylButanolS",
+   "sites": 18,
+   "anglePairs": 31,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     3,
+     1,
+     18
+    ],
+    "angleDeg": 107.5314279384967,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylButanolR",
+   "sites": 18,
+   "anglePairs": 31,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     3,
+     1,
+     18
+    ],
+    "angleDeg": 107.5314279384967,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylcyanoacrylate",
+   "sites": 13,
+   "anglePairs": 17,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     6
+    ],
+    "angleDeg": 115.6519957526776,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butylcyanoacrylate",
+   "sites": 22,
+   "anglePairs": 35,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     6,
+     1,
+     8
+    ],
+    "angleDeg": 116.0631161614776,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/octylcyanoacrylate",
+   "sites": 34,
+   "anglePairs": 59,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 7,
+   "first": {
+    "sites": [
+     10,
+     1,
+     12
+    ],
+    "angleDeg": 116.06777764914567,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dichloro11",
+   "sites": 8,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     2
+    ],
+    "angleDeg": 109.92027828490305,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzylalcohol",
+   "sites": 16,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     1,
+     16
+    ],
+    "angleDeg": 108.28380682663166,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/2chloropropane",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 109.54435006128888,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/but1anol",
+   "sites": 15,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     4,
+     1,
+     15
+    ],
+    "angleDeg": 107.59246095155949,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/2butanolS",
+   "sites": 15,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     2,
+     1,
+     15
+    ],
+    "angleDeg": 107.56539920784348,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/2butanolR",
+   "sites": 15,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     2,
+     1,
+     15
+    ],
+    "angleDeg": 107.56539920784348,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/isoButanol",
+   "sites": 15,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     3,
+     1,
+     15
+    ],
+    "angleDeg": 107.05883176123481,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tertbutanol",
+   "sites": 15,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     2,
+     1,
+     15
+    ],
+    "angleDeg": 108.09421909849978,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/prMethoxy",
+   "sites": 15,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     3,
+     1,
+     5
+    ],
+    "angleDeg": 111.55256690577629,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/iprMethoxy",
+   "sites": 15,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     5
+    ],
+    "angleDeg": 111.41796300852548,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/isobutylcyanoacrylate",
+   "sites": 22,
+   "anglePairs": 35,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     5,
+     1,
+     8
+    ],
+    "angleDeg": 116.03344944977647,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/PH3",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 93.30308962200978,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/PCl3",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 100.10578538466598,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/P4",
+   "sites": 4,
+   "anglePairs": 12,
+   "extra": 1,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 60.00124590016459,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/HBr",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/HI",
+   "sites": 2,
+   "anglePairs": 0,
+   "extra": 0,
+   "linear": 0,
+   "occluded": 0
+  },
+  {
+   "id": "lab/mol/ClO2",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 1,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 117.59887707447407,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/NOCl",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 1,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 113.30237807130705,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/HNO2",
+   "sites": 4,
+   "anglePairs": 2,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 102.09775613431869,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/H2CO3",
+   "sites": 6,
+   "anglePairs": 5,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     5
+    ],
+    "angleDeg": 111.97266884317901,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/H3PO4",
+   "sites": 8,
+   "anglePairs": 9,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 103.93886926730171,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/HCN",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 2,
+   "linear": 3,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 180,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/COCl2",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 124.04500151449885,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CF4",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 109.47122063449069,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CBr4",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 109.47122063449069,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/cyclopropane",
+   "sites": 9,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 60.001444214917655,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/cyclobutane",
+   "sites": 12,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 87.15996181532844,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/cyclopentane",
+   "sites": 15,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 103.09094061666383,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylcyclohexane",
+   "sites": 21,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 9,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 110.85490963833655,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylcyclohexane",
+   "sites": 24,
+   "anglePairs": 48,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 11,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 110.85510475063577,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/cyclopentadiene",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 102.07663023897263,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/propyne",
+   "sites": 7,
+   "anglePairs": 8,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 110.8447659518489,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/but1yne",
+   "sites": 10,
+   "anglePairs": 14,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.31171808722485,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/but2yne",
+   "sites": 10,
+   "anglePairs": 14,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     5
+    ],
+    "angleDeg": 110.84139210101968,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylbutyne31",
+   "sites": 13,
+   "anglePairs": 20,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 110.66323860639537,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pent1ene",
+   "sites": 15,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.44115860073877,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pent1yne",
+   "sites": 13,
+   "anglePairs": 20,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.52410400875868,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/imethylpropene",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 116.16010703016005,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylbutene22",
+   "sites": 15,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 125.49981917149404,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexene2Z",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.43360907899388,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexene2E",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.43426406847199,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylpentene42Z",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 110.57622823803989,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylpentene42E",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 110.58075749368821,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylhexene32Z",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.99306852079151,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylhexene32E",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.98879719380349,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexadieneEE",
+   "sites": 16,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 123.16499479989037,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexadieneEZ",
+   "sites": 16,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 123.16788704371969,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexadieneZZ",
+   "sites": 16,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 123.16538189966114,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylpentane3",
+   "sites": 20,
+   "anglePairs": 36,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.03511702160289,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dimethylbutane22",
+   "sites": 20,
+   "anglePairs": 36,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 108.1887876221521,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dimethylbutane23",
+   "sites": 20,
+   "anglePairs": 36,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 114.08076782908319,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/trimethylbutane223",
+   "sites": 23,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 11,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 110.24703421279813,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/trimethylpentane223S",
+   "sites": 26,
+   "anglePairs": 48,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 12,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 112.38738346916747,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/trimethylpentane223R",
+   "sites": 26,
+   "anglePairs": 48,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 12,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 112.38738346916747,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tetramethylbutane2233",
+   "sites": 26,
+   "anglePairs": 48,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 18,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.99999111764578,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tetramethylpentane2233",
+   "sites": 29,
+   "anglePairs": 54,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 18,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 110.71791076919017,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tetramethylpentane2244",
+   "sites": 29,
+   "anglePairs": 54,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 7,
+   "first": {
+    "sites": [
+     3,
+     1,
+     4
+    ],
+    "angleDeg": 113.77725181668387,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/heptane",
+   "sites": 23,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.22220764609031,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/octane",
+   "sites": 26,
+   "anglePairs": 48,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 7,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 113.43909275438308,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/isooctane",
+   "sites": 26,
+   "anglePairs": 48,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 112.41882172890168,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/octene1",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 113.44294482257772,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexadecane",
+   "sites": 50,
+   "anglePairs": 96,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 14,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 113.323774431983,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/propylbenzene",
+   "sites": 21,
+   "anglePairs": 36,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 112.25850267982786,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/butylbenzene",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.24681365346194,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/secButylbenzeneS",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 113.1455119697778,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/secButylbenzeneR",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 113.1455119697778,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/isoButylbenzene",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 112.02317708581403,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tertButylbenzene",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.65494884704134,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/biphenyl",
+   "sites": 22,
+   "anglePairs": 36,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     6
+    ],
+    "angleDeg": 119.83580559632256,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/diphenylmethane",
+   "sites": 25,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 113.93367235355207,
+    "visible": 1
+   }
+  },
+  {
+   "id": "lab/mol/anthracene",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     5
+    ],
+    "angleDeg": 119.3032667970197,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzoapyrene",
+   "sites": 32,
+   "anglePairs": 60,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 120.9883507954573,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dimethylnaphthalene26",
+   "sites": 24,
+   "anglePairs": 42,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 119.28315525429214,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/diphenylbutadiene",
+   "sites": 30,
+   "anglePairs": 48,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     5
+    ],
+    "angleDeg": 119.9973028181475,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pentadieneZ",
+   "sites": 13,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 123.69750820807765,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pentadieneE",
+   "sites": 13,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 123.69171489078721,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH3I",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 111.09352596192451,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pr2Br",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 108.87253346021808,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dichloroetheneZ",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 122.67210684394729,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dichloroetheneE",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 122.67341464835602,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dichloroethene11",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     2
+    ],
+    "angleDeg": 118.1983988458215,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dibromoetheneZ",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 124.03369649750937,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dibromoetheneE",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 124.03078436258787,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tetrabromoethane",
+   "sites": 8,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     5,
+     2
+    ],
+    "angleDeg": 111.59903407377942,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dibromopropaneS",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 109.86735818879606,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dibromopropaneR",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 109.86735818879606,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/mesoDibromobutane",
+   "sites": 14,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 108.39568061287231,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/allylChloride",
+   "sites": 9,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 109.95064323884499,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dichloropropaneS",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 110.59153120164694,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dichloropropaneR",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 110.59153120164694,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/trichloropropane",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     1,
+     4,
+     5
+    ],
+    "angleDeg": 108.6382918219962,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butenediClZ",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     3,
+     5
+    ],
+    "angleDeg": 123.64287933887101,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butenediClE",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     3,
+     5
+    ],
+    "angleDeg": 123.64161469167355,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/halothaneS",
+   "sites": 8,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     6,
+     4
+    ],
+    "angleDeg": 107.61849475277018,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/halothaneR",
+   "sites": 8,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     6,
+     4
+    ],
+    "angleDeg": 107.61849475277018,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/chloroBenzene",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 120.00398724908214,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/bromoBenzene",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 120.00368804807984,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzylchloride",
+   "sites": 15,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 120.00025129954527,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzalchloride",
+   "sites": 15,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     3,
+     5
+    ],
+    "angleDeg": 119.99932190850718,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzenesulfonic",
+   "sites": 16,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 106.94814734329147,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/oNitrotoluene",
+   "sites": 17,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     2
+    ],
+    "angleDeg": 122.2092246429327,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pNitrotoluene",
+   "sites": 17,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     1,
+     3,
+     2
+    ],
+    "angleDeg": 122.00696714274328,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/TNT",
+   "sites": 21,
+   "anglePairs": 33,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     7,
+     3
+    ],
+    "angleDeg": 122.25418986258946,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/oHydroxybenzaldehyde",
+   "sites": 15,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     6
+    ],
+    "angleDeg": 120.10769239805978,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pHydroxybenzaldehyde",
+   "sites": 15,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     6,
+     1,
+     15
+    ],
+    "angleDeg": 108.90560342069072,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/anisole",
+   "sites": 16,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     8
+    ],
+    "angleDeg": 117.0819702376203,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/naphthol1",
+   "sites": 19,
+   "anglePairs": 31,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     19
+    ],
+    "angleDeg": 110.42598191235427,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/oCresol",
+   "sites": 16,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     16
+    ],
+    "angleDeg": 109.04591728167242,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/mCresol",
+   "sites": 16,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     5,
+     1,
+     16
+    ],
+    "angleDeg": 108.90292538205244,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pCresol",
+   "sites": 16,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     7,
+     1,
+     16
+    ],
+    "angleDeg": 108.90778062051277,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tribromoPhenol",
+   "sites": 13,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     4,
+     13
+    ],
+    "angleDeg": 108.47033552098114,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/eugenol",
+   "sites": 24,
+   "anglePairs": 38,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     6,
+     1,
+     11
+    ],
+    "angleDeg": 117.03485077448212,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/thymol",
+   "sites": 25,
+   "anglePairs": 43,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     6,
+     1,
+     25
+    ],
+    "angleDeg": 108.81597023151197,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/sesamol",
+   "sites": 16,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     6
+    ],
+    "angleDeg": 101.00644564544494,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/bisphenolA",
+   "sites": 33,
+   "anglePairs": 56,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 8,
+   "first": {
+    "sites": [
+     16,
+     1,
+     32
+    ],
+    "angleDeg": 108.90792565151635,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/bisDemethoxycurcumin",
+   "sites": 39,
+   "anglePairs": 62,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     22,
+     3,
+     38
+    ],
+    "angleDeg": 108.90860097250822,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tertAmylAlcohol",
+   "sites": 18,
+   "anglePairs": 31,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 6,
+   "first": {
+    "sites": [
+     2,
+     1,
+     18
+    ],
+    "angleDeg": 108.14843925994627,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/vinylOH",
+   "sites": 7,
+   "anglePairs": 7,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     7
+    ],
+    "angleDeg": 106.99778840835076,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethyleneoxide",
+   "sites": 7,
+   "anglePairs": 13,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 63.151888111951536,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylenechlorohydrin",
+   "sites": 9,
+   "anglePairs": 13,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     2,
+     9
+    ],
+    "angleDeg": 107.43050715360255,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/buteneDiolZ",
+   "sites": 14,
+   "anglePairs": 20,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     1,
+     13
+    ],
+    "angleDeg": 107.61571063018361,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/buteneDiolE",
+   "sites": 14,
+   "anglePairs": 20,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     1,
+     13
+    ],
+    "angleDeg": 107.67397560026848,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/diethyleneGlycol",
+   "sites": 17,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     4,
+     1,
+     5
+    ],
+    "angleDeg": 111.4889683757208,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/triethyleneglycol",
+   "sites": 24,
+   "anglePairs": 40,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 13,
+   "first": {
+    "sites": [
+     5,
+     1,
+     7
+    ],
+    "angleDeg": 111.49282842995524,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pentadecylcatechol4",
+   "sites": 59,
+   "anglePairs": 110,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 14,
+   "first": {
+    "sites": [
+     21,
+     1,
+     58
+    ],
+    "angleDeg": 109.0342007157781,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butanal",
+   "sites": 13,
+   "anglePairs": 21,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 111.51807059976501,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/isobutyraldehyde",
+   "sites": 13,
+   "anglePairs": 21,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 111.07756252498231,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butanone",
+   "sites": 13,
+   "anglePairs": 21,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 112.65847980766438,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/cyclohexanone",
+   "sites": 17,
+   "anglePairs": 33,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 110.92121336058065,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/heptanone2",
+   "sites": 22,
+   "anglePairs": 39,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 111.2374871718205,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pentanal",
+   "sites": 16,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 111.32894374532978,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylbutanal2S",
+   "sites": 16,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 110.62287125427433,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylbutanal2R",
+   "sites": 16,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 110.62287125427433,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylbutanal3",
+   "sites": 16,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 111.4389889370919,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dimethylpropanal",
+   "sites": 16,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 110.00252228102993,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pentanone2",
+   "sites": 16,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 111.5045777912074,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pentanone3",
+   "sites": 16,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     4,
+     2,
+     5
+    ],
+    "angleDeg": 112.72699881146077,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylbutanone3",
+   "sites": 16,
+   "anglePairs": 27,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 110.83894994211208,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glyoxal",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     3,
+     4
+    ],
+    "angleDeg": 119.23329536965697,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/lactonitrileS",
+   "sites": 10,
+   "anglePairs": 14,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     10
+    ],
+    "angleDeg": 107.61197810903299,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/lactonitrileR",
+   "sites": 10,
+   "anglePairs": 14,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     10
+    ],
+    "angleDeg": 107.61197810903299,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/acetoneCyanohydrin",
+   "sites": 13,
+   "anglePairs": 20,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     1,
+     13
+    ],
+    "angleDeg": 108.25879164474593,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/aldolS",
+   "sites": 14,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     3,
+     1,
+     14
+    ],
+    "angleDeg": 108.03043582743882,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/aldolR",
+   "sites": 14,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     3,
+     1,
+     14
+    ],
+    "angleDeg": 108.03043582743882,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/crotonaldehydeZ",
+   "sites": 11,
+   "anglePairs": 15,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 123.36952658742113,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/crotonaldehydeE",
+   "sites": 11,
+   "anglePairs": 15,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 123.37020661581822,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/acrolein",
+   "sites": 8,
+   "anglePairs": 9,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 119.24099796972753,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/retinol",
+   "sites": 51,
+   "anglePairs": 91,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     21,
+     1,
+     51
+    ],
+    "angleDeg": 107.58503498168328,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/retinal",
+   "sites": 49,
+   "anglePairs": 87,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     3,
+     2,
+     5
+    ],
+    "angleDeg": 111.59251330796228,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicS",
+   "sites": 11,
+   "anglePairs": 16,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     6,
+     2,
+     11
+    ],
+    "angleDeg": 111.85600378592305,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/alphaChloropropanoicR",
+   "sites": 11,
+   "anglePairs": 16,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     6,
+     2,
+     11
+    ],
+    "angleDeg": 111.85600378592305,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylpentanoic4",
+   "sites": 20,
+   "anglePairs": 34,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     8,
+     1,
+     20
+    ],
+    "angleDeg": 111.86066643486676,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/isobutyric",
+   "sites": 14,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     6,
+     1,
+     14
+    ],
+    "angleDeg": 111.88199797807377,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/succinic",
+   "sites": 14,
+   "anglePairs": 20,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     7,
+     1,
+     13
+    ],
+    "angleDeg": 111.91868981631221,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/maleic",
+   "sites": 12,
+   "anglePairs": 14,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     7,
+     1,
+     11
+    ],
+    "angleDeg": 112.04226737276429,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/fumaric",
+   "sites": 12,
+   "anglePairs": 14,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     6
+    ],
+    "angleDeg": 119.06778441464309,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/malicS",
+   "sites": 15,
+   "anglePairs": 21,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     6,
+     1,
+     13
+    ],
+    "angleDeg": 108.20577436333343,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tartaric",
+   "sites": 16,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     7,
+     1,
+     13
+    ],
+    "angleDeg": 107.77866111588412,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/citric",
+   "sites": 21,
+   "anglePairs": 31,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     8,
+     1,
+     18
+    ],
+    "angleDeg": 108.27415277993614,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/gallic",
+   "sites": 18,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     7,
+     1,
+     15
+    ],
+    "angleDeg": 108.39384499883327,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/chlorogenic",
+   "sites": 43,
+   "anglePairs": 73,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 13,
+   "first": {
+    "sites": [
+     11,
+     1,
+     17
+    ],
+    "angleDeg": 115.71353928437557,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/palmitic",
+   "sites": 50,
+   "anglePairs": 94,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 14,
+   "first": {
+    "sites": [
+     18,
+     1,
+     50
+    ],
+    "angleDeg": 111.92335838046917,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/stearic",
+   "sites": 56,
+   "anglePairs": 106,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 16,
+   "first": {
+    "sites": [
+     2,
+     1,
+     21
+    ],
+    "angleDeg": 111.00134636333547,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/oleic",
+   "sites": 54,
+   "anglePairs": 100,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 12,
+   "first": {
+    "sites": [
+     2,
+     1,
+     21
+    ],
+    "angleDeg": 110.26146809763883,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/elaidic",
+   "sites": 54,
+   "anglePairs": 100,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 14,
+   "first": {
+    "sites": [
+     2,
+     1,
+     21
+    ],
+    "angleDeg": 110.26117657959931,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/linoleic",
+   "sites": 52,
+   "anglePairs": 94,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 9,
+   "first": {
+    "sites": [
+     2,
+     1,
+     21
+    ],
+    "angleDeg": 110.26140515353538,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylformate",
+   "sites": 11,
+   "anglePairs": 16,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     1,
+     5
+    ],
+    "angleDeg": 115.74119402045218,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/propylacetate",
+   "sites": 17,
+   "anglePairs": 28,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     4,
+     1,
+     6
+    ],
+    "angleDeg": 115.83614664888816,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylbenzoate",
+   "sites": 18,
+   "anglePairs": 28,
+   "extra": 1,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     9,
+     1,
+     10
+    ],
+    "angleDeg": 116.87248232896427,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzylbenzoate",
+   "sites": 28,
+   "anglePairs": 46,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     4,
+     1,
+     8
+    ],
+    "angleDeg": 116.88211714428432,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzylacetate",
+   "sites": 21,
+   "anglePairs": 34,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     4,
+     1,
+     10
+    ],
+    "angleDeg": 115.7819052610071,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/phenylacetate",
+   "sites": 18,
+   "anglePairs": 28,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     1,
+     9
+    ],
+    "angleDeg": 114.1173389583379,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/mol/methylSalicylate",
+   "sites": 19,
+   "anglePairs": 29,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     12
+    ],
+    "angleDeg": 110.48777071976545,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/mHydroxybenzoic",
+   "sites": 16,
+   "anglePairs": 23,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     7,
+     1,
+     15
+    ],
+    "angleDeg": 108.90125614274076,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/mHydroxybenzoate",
+   "sites": 19,
+   "anglePairs": 29,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     10,
+     1,
+     11
+    ],
+    "angleDeg": 116.86416966840463,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/mHydroxymethylbenzoate",
+   "sites": 22,
+   "anglePairs": 35,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     8,
+     1,
+     19
+    ],
+    "angleDeg": 108.2839113129663,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/mMethylphthalate",
+   "sites": 21,
+   "anglePairs": 32,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     11,
+     1,
+     13
+    ],
+    "angleDeg": 116.8774884534293,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/CH3COCl",
+   "sites": 7,
+   "anglePairs": 9,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     3,
+     5
+    ],
+    "angleDeg": 109.9936486487746,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/formamide",
+   "sites": 6,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 121.28481665367251,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/propionamide",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     5,
+     2,
+     11
+    ],
+    "angleDeg": 122.3210134109985,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylamine",
+   "sites": 10,
+   "anglePairs": 15,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     9
+    ],
+    "angleDeg": 109.57331772092084,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylenediamine",
+   "sites": 12,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     3,
+     1,
+     9
+    ],
+    "angleDeg": 109.69712351249592,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pBenzenediamine",
+   "sites": 16,
+   "anglePairs": 24,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     13
+    ],
+    "angleDeg": 120.03580366570255,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/phenanthroline",
+   "sites": 22,
+   "anglePairs": 38,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     13
+    ],
+    "angleDeg": 118.97730747869714,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/crown12",
+   "sites": 28,
+   "anglePairs": 52,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     1,
+     11
+    ],
+    "angleDeg": 113.83871224749352,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/crown15",
+   "sites": 35,
+   "anglePairs": 65,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     6,
+     1,
+     8
+    ],
+    "angleDeg": 113.29506827854375,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/crown18",
+   "sites": 42,
+   "anglePairs": 78,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 12,
+   "first": {
+    "sites": [
+     7,
+     1,
+     18
+    ],
+    "angleDeg": 111.73360502700841,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/valine",
+   "sites": 19,
+   "anglePairs": 31,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     8,
+     1,
+     19
+    ],
+    "angleDeg": 111.81873774380021,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/leucine",
+   "sites": 22,
+   "anglePairs": 37,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     9,
+     1,
+     22
+    ],
+    "angleDeg": 111.8385827274539,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ile",
+   "sites": 22,
+   "anglePairs": 37,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     9,
+     1,
+     22
+    ],
+    "angleDeg": 111.87055949047608,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/thr",
+   "sites": 17,
+   "anglePairs": 26,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     5,
+     1,
+     16
+    ],
+    "angleDeg": 107.45390175081232,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/trp",
+   "sites": 27,
+   "anglePairs": 46,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     13,
+     1,
+     27
+    ],
+    "angleDeg": 111.86986676706793,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/alanineDipep",
+   "sites": 23,
+   "anglePairs": 37,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     11,
+     2,
+     23
+    ],
+    "angleDeg": 111.96432918005776,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/glutathione",
+   "sites": 37,
+   "anglePairs": 60,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     16,
+     1,
+     35
+    ],
+    "angleDeg": 96.48268228253734,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/vitaminc",
+   "sites": 20,
+   "anglePairs": 32,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     7,
+     1,
+     12
+    ],
+    "angleDeg": 110.06597736722242,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butylchloroacetate",
+   "sites": 20,
+   "anglePairs": 34,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     6,
+     2,
+     8
+    ],
+    "angleDeg": 115.94923788877006,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butylcyanoacetate",
+   "sites": 21,
+   "anglePairs": 35,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     6,
+     1,
+     8
+    ],
+    "angleDeg": 115.92471159409499,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeE",
+   "sites": 19,
+   "anglePairs": 28,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     18
+    ],
+    "angleDeg": 109.13157158736766,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/oCoumaraldehydeZ",
+   "sites": 19,
+   "anglePairs": 28,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     4,
+     1,
+     18
+    ],
+    "angleDeg": 109.12654315919363,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/oCoumaricE",
+   "sites": 20,
+   "anglePairs": 29,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     1,
+     19
+    ],
+    "angleDeg": 109.12977253907931,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/oCoumaricZ",
+   "sites": 20,
+   "anglePairs": 29,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     5,
+     1,
+     19
+    ],
+    "angleDeg": 109.13169763732635,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/coumarin",
+   "sites": 17,
+   "anglePairs": 28,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     11
+    ],
+    "angleDeg": 121.58598122532587,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/mesalazine",
+   "sites": 18,
+   "anglePairs": 26,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     8,
+     1,
+     17
+    ],
+    "angleDeg": 109.07021052004518,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/aminocaproic",
+   "sites": 22,
+   "anglePairs": 37,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     9,
+     1,
+     22
+    ],
+    "angleDeg": 111.85601925355625,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/chloroDiene",
+   "sites": 10,
+   "anglePairs": 12,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 120.00045932328938,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/divinylBenzeneM",
+   "sites": 20,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     4
+    ],
+    "angleDeg": 120.00054335278229,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/divinylBenzeneP",
+   "sites": 20,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     5
+    ],
+    "angleDeg": 120.00829106128776,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/divinylBenzeneO",
+   "sites": 20,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 119.99288703637436,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dibutylphthalate",
+   "sites": 42,
+   "anglePairs": 74,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 8,
+   "first": {
+    "sites": [
+     9,
+     1,
+     15
+    ],
+    "angleDeg": 116.08248305286084,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/epichlorohydrinS",
+   "sites": 10,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 63.0273606861812,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/epichlorohydrinR",
+   "sites": 10,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 63.0273606861812,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/furandioic",
+   "sites": 15,
+   "anglePairs": 21,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     6,
+     1,
+     7
+    ],
+    "angleDeg": 106.617772811794,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dimethylTerephthalate",
+   "sites": 24,
+   "anglePairs": 38,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     11,
+     1,
+     13
+    ],
+    "angleDeg": 116.37537723124343,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/BHET",
+   "sites": 32,
+   "anglePairs": 52,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     13,
+     1,
+     15
+    ],
+    "angleDeg": 116.8740338083508,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/alphaHydroxyIsobutyric",
+   "sites": 15,
+   "anglePairs": 23,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     4,
+     1,
+     14
+    ],
+    "angleDeg": 108.2175386699795,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methylmethacrylic",
+   "sites": 12,
+   "anglePairs": 16,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     5,
+     1,
+     12
+    ],
+    "angleDeg": 111.98642709808493,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butenoicZ",
+   "sites": 12,
+   "anglePairs": 16,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     6,
+     1,
+     12
+    ],
+    "angleDeg": 112.0443406382177,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butenoicE",
+   "sites": 12,
+   "anglePairs": 16,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     6,
+     1,
+     12
+    ],
+    "angleDeg": 112.0454071472882,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzoylAcetaldehyde",
+   "sites": 19,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     4,
+     3,
+     6
+    ],
+    "angleDeg": 120.00148998963323,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/benzoylAcetic",
+   "sites": 20,
+   "anglePairs": 31,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     12,
+     2,
+     20
+    ],
+    "angleDeg": 111.90046769023368,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicS",
+   "sites": 22,
+   "anglePairs": 35,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     4,
+     1,
+     20
+    ],
+    "angleDeg": 107.69800681277016,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hydroxyphenylPropionicR",
+   "sites": 22,
+   "anglePairs": 35,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     4,
+     1,
+     20
+    ],
+    "angleDeg": 107.69800681277016,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/cinnamicE",
+   "sites": 19,
+   "anglePairs": 28,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     11,
+     1,
+     19
+    ],
+    "angleDeg": 112.00134965882823,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/DMC",
+   "sites": 12,
+   "anglePairs": 17,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     5
+    ],
+    "angleDeg": 115.5752202014729,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/EMC",
+   "sites": 15,
+   "anglePairs": 23,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     4,
+     1,
+     6
+    ],
+    "angleDeg": 115.57405800101196,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/DEC",
+   "sites": 18,
+   "anglePairs": 29,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     4,
+     1,
+     8
+    ],
+    "angleDeg": 115.57112433031041,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethyleneCarbonate",
+   "sites": 10,
+   "anglePairs": 17,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     6
+    ],
+    "angleDeg": 107.01392959708075,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateS",
+   "sites": 13,
+   "anglePairs": 23,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     7
+    ],
+    "angleDeg": 106.84683888610874,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/propyleneCarbonateR",
+   "sites": 13,
+   "anglePairs": 23,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     4,
+     1,
+     7
+    ],
+    "angleDeg": 106.84683888610874,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateS",
+   "sites": 16,
+   "anglePairs": 29,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     4,
+     1,
+     8
+    ],
+    "angleDeg": 106.84501160768293,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butyleneCarbonateR",
+   "sites": 16,
+   "anglePairs": 29,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     4,
+     1,
+     8
+    ],
+    "angleDeg": 106.84501160768293,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/acrylatebutyl",
+   "sites": 21,
+   "anglePairs": 34,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     5,
+     1,
+     7
+    ],
+    "angleDeg": 115.84774747991943,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/tegdA",
+   "sites": 36,
+   "anglePairs": 58,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 14,
+   "first": {
+    "sites": [
+     7,
+     1,
+     9
+    ],
+    "angleDeg": 111.49276340519654,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/NF3",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 102.37160763979269,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/SiH4",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.47122063449069,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/GeH4",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.47122063449069,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/SnH4",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.47122063449069,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/AsH3",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 92.08178529424825,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/SbH3",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 91.55977802408026,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/H2Se",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 90.90463680401037,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/H2Te",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 90.26004462440005,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/HgCl2",
+   "sites": 3,
+   "anglePairs": 1,
+   "extra": 1,
+   "linear": 2,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 180,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/S8",
+   "sites": 8,
+   "anglePairs": 8,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 106.54756918645889,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/chloropropane1",
+   "sites": 11,
+   "anglePairs": 18,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 113.44235528157581,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethoxypropane",
+   "sites": 18,
+   "anglePairs": 31,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 7,
+   "first": {
+    "sites": [
+     3,
+     1,
+     4
+    ],
+    "angleDeg": 111.54933027971069,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butanenitrile",
+   "sites": 12,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 111.53118824059001,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylpropionate",
+   "sites": 17,
+   "anglePairs": 28,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     4,
+     1,
+     5
+    ],
+    "angleDeg": 115.49713156836951,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/ethylbenzoate",
+   "sites": 21,
+   "anglePairs": 34,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     4,
+     1,
+     7
+    ],
+    "angleDeg": 116.87678527630884,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/aminobutyricS",
+   "sites": 16,
+   "anglePairs": 25,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     7,
+     1,
+     16
+    ],
+    "angleDeg": 111.91099365799084,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methoxyethylcyanoacrylate",
+   "sites": 20,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     5,
+     1,
+     7
+    ],
+    "angleDeg": 115.6571693223055,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methoxyethanol",
+   "sites": 13,
+   "anglePairs": 20,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     3,
+     1,
+     5
+    ],
+    "angleDeg": 111.48961033361452,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/methoxyethane",
+   "sites": 12,
+   "anglePairs": 19,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 111.54390610387054,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexene1",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.27219336124742,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexene3Z",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     5
+    ],
+    "angleDeg": 111.39033154294056,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexene3E",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     3,
+     1,
+     5
+    ],
+    "angleDeg": 111.38818307356311,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/butyric",
+   "sites": 14,
+   "anglePairs": 22,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     6,
+     1,
+     14
+    ],
+    "angleDeg": 111.9281435517561,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/pentanoic",
+   "sites": 17,
+   "anglePairs": 28,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     7,
+     1,
+     17
+    ],
+    "angleDeg": 111.86472611019681,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/dimethylethylheptaneRR",
+   "sites": 35,
+   "anglePairs": 66,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 7,
+   "first": {
+    "sites": [
+     2,
+     1,
+     12
+    ],
+    "angleDeg": 110.24583535723845,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/jasmineE",
+   "sites": 33,
+   "anglePairs": 57,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 113.30769489662327,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/jasmineZ",
+   "sites": 33,
+   "anglePairs": 57,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 5,
+   "first": {
+    "sites": [
+     3,
+     2,
+     4
+    ],
+    "angleDeg": 113.30832282593599,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/artemether",
+   "sites": 47,
+   "anglePairs": 101,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 20,
+   "first": {
+    "sites": [
+     4,
+     1,
+     6
+    ],
+    "angleDeg": 110.1226693224886,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexane",
+   "sites": 20,
+   "anglePairs": 36,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 4,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.33941962209408,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/heptene1",
+   "sites": 21,
+   "anglePairs": 36,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.21009915214466,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/hexyne1",
+   "sites": 16,
+   "anglePairs": 26,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.36020119171086,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/heptyne1",
+   "sites": 19,
+   "anglePairs": 32,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 3,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 111.34575864729736,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/mol/C60",
+   "sites": 60,
+   "anglePairs": 180,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 107.99999925784375,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "sites": 27,
+   "anglePairs": 171,
+   "extra": 2,
+   "linear": 28,
+   "occluded": 53,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 90,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/CsCl",
+   "sites": 9,
+   "anglePairs": 28,
+   "extra": 1,
+   "linear": 4,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     5,
+     2
+    ],
+    "angleDeg": 70.52877936550931,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/CaF2",
+   "sites": 22,
+   "anglePairs": 84,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 37,
+   "first": {
+    "sites": [
+     6,
+     3,
+     7
+    ],
+    "angleDeg": 70.52877936550931,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/C",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 19,
+   "first": {
+    "sites": [
+     6,
+     3,
+     7
+    ],
+    "angleDeg": 109.47122063449069,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/solid/Cu",
+   "sites": 14,
+   "anglePairs": 192,
+   "extra": 2,
+   "linear": 12,
+   "occluded": 2,
+   "first": {
+    "sites": [
+     3,
+     1,
+     6
+    ],
+    "angleDeg": 59.99999999999999,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/Fe",
+   "sites": 9,
+   "anglePairs": 28,
+   "extra": 1,
+   "linear": 4,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     5,
+     2
+    ],
+    "angleDeg": 70.52877936550931,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/graphite",
+   "sites": 59,
+   "anglePairs": 118,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     1,
+     2,
+     3
+    ],
+    "angleDeg": 120.00000000000001,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/Si",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 19,
+   "first": {
+    "sites": [
+     6,
+     3,
+     7
+    ],
+    "angleDeg": 109.47122063449069,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/solid/Mg",
+   "sites": 9,
+   "anglePairs": 47,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 90.00000000000001,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "sites": 42,
+   "anglePairs": 14,
+   "extra": 2,
+   "linear": 15,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 180,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "sites": 15,
+   "anglePairs": 15,
+   "extra": 2,
+   "linear": 4,
+   "occluded": 15,
+   "first": {
+    "sites": [
+     3,
+     8,
+     6
+    ],
+    "angleDeg": 90,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/solid/ice-Ih",
+   "sites": 18,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.77071601844844,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/quartz",
+   "sites": 21,
+   "anglePairs": 34,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.4373438142168,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/SO4-ion",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 112.43799239885392,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/PO4-ion",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 109.78199032321683,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/ClO4-ion",
+   "sites": 5,
+   "anglePairs": 6,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 110.78642322914982,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/SO3-ion",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 105.84705707750115,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/ClO3-ion",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 106.85153766653337,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/CO3-ion",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 119.99999999984297,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/NO3-ion",
+   "sites": 4,
+   "anglePairs": 3,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 0,
+   "first": {
+    "sites": [
+     2,
+     1,
+     3
+    ],
+    "angleDeg": 119.99999999949999,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/MgO",
+   "sites": 27,
+   "anglePairs": 171,
+   "extra": 2,
+   "linear": 28,
+   "occluded": 53,
+   "first": {
+    "sites": [
+     2,
+     1,
+     4
+    ],
+    "angleDeg": 90,
+    "visible": 3
+   }
+  },
+  {
+   "id": "lab/solid/SiC",
+   "sites": 18,
+   "anglePairs": 30,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 19,
+   "first": {
+    "sites": [
+     6,
+     3,
+     7
+    ],
+    "angleDeg": 109.47122063449069,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/solid/I2-crystal",
+   "sites": 28,
+   "anglePairs": 0,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 1,
+   "first": {
+    "sites": [
+     1,
+     15,
+     28
+    ],
+    "angleDeg": 136.58551028394604,
+    "visible": 2
+   }
+  },
+  {
+   "id": "lab/solid/blackP",
+   "sites": 96,
+   "anglePairs": 196,
+   "extra": 2,
+   "linear": 0,
+   "occluded": 108,
+   "first": {
+    "sites": [
+     4,
+     2,
+     5
+    ],
+    "angleDeg": 102.11311429193343,
+    "visible": 2
+   }
+  }
+ ]
+}

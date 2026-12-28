@@ -1,0 +1,63 @@
+{
+ "librarySHA": "180ad28b38668bc8246833e86731f1d673a985e3a33892077d3d30d6d5f89760",
+ "mathSHA": "8fb46b293dc8905613cf98e69a92bace3177b4df71a0a96ce115a56ecaa22b31",
+ "qaSHA": "54804af78c20d968e65e6662f8c0aab94caccd852c3675a226d255fa527c53dc",
+ "cameras": {
+  "sites": 6981,
+  "anglePairs": 11764,
+  "extra": 834,
+  "linear": 113,
+  "occluded": 1152,
+  "insufficientSites": 14,
+  "models": 438,
+  "companionPairs": 25196
+ },
+ "bench": "Linux headless browser simulation only",
+ "engines": {
+  "software": {
+   "version": "156.0.8078.79",
+   "delivery": "intercept",
+   "sha": "9fcae060b56b0735c3efe37ba585efbdfa6b021498cfe937ba86e0722cb7c17c",
+   "cases": 18,
+   "transitions": 54,
+   "witnessesUpdatedLater": 0,
+   "wallClockMsToIdle": {
+    "median": 31.599999997764826,
+    "max": 1530.7999999970198
+   },
+   "maxFrontErrorDeg": 8.537736562175269e-07,
+   "maxSideGapPx": 1.1718571004216928e-13,
+   "minControlCSS": 44
+  },
+  "webgl": {
+   "version": "156.0.8078.79",
+   "delivery": "intercept",
+   "sha": "c5abfbadf9731b5208eee5bda103d969fc87d3ecae245ba696eb8e91d989cb1b",
+   "cases": 18,
+   "transitions": 54,
+   "witnessesUpdatedLater": 0,
+   "wallClockMsToIdle": {
+    "median": 17.80000000447035,
+    "max": 1077.2999999970198
+   },
+   "maxFrontErrorDeg": 8.537736562175269e-07,
+   "maxSideGapPx": 1.1718571004216928e-13,
+   "minControlCSS": 44
+  },
+  "firefox": {
+   "version": "153.0",
+   "delivery": "local file",
+   "sha": "d828f9edd4f2b5276c187993a9e9f54621d2276c3be75a00cde0c7db768b2de6",
+   "cases": 18,
+   "transitions": 54,
+   "witnessesUpdatedLater": 0,
+   "wallClockMsToIdle": {
+    "median": 37.0,
+    "max": 3020
+   },
+   "maxFrontErrorDeg": 8.537736562175269e-07,
+   "maxSideGapPx": 1.1718571004216928e-13,
+   "minControlCSS": 44
+  }
+ }
+}

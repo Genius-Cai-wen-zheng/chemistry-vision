@@ -1,0 +1,22 @@
+{
+ "version": "1.0.0",
+ "go": "go version go1.26.12 linux/amd64",
+ "binaries": {
+  "windows-amd64": "8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733",
+  "linux-amd64": "6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f",
+  "windows-arm64": "170037682bf777ba4cd1139dae04b61f6eaa2d4a6f57263dce9220e2f8c16e51",
+  "linux-arm64": "c34bbd507c814027b98c1bcdafc76b3b48450e4361c509b2c17ade96ce923a36",
+  "darwin-amd64": "b3fbe42a0f2c549f5f42805f1f00813906e300f115f300cf66a7fbda842887b9",
+  "darwin-arm64": "2aa096174fa983a83eb32d4b1ec4bd871d24e4f112cb60955e9c802156136970"
+ },
+ "plugins": {
+  "windows-amd64": "5d13bc025bfa1957785e8be63e92a3fbefc376c69d07cdf34d645b86dfa265cd",
+  "win.json": "3c6b5c50bb8d6073aec1d7acbd2b1fee84b27fb83bf9b7e29c9c68a7ab866dd8",
+  "linux-amd64": "8dd51eaaad9bb0247a58343b413304b99273aecff1f8156e32eed807605580e6",
+  "unix.json": "e6782386d7161b017e10f11a31f5417d3e8b507a8eb1de47eaea705169cbfde4",
+  "windows-arm64": "9c69b2b243bb8db9dcee197a9d84a8e3e33858602bd4bc04b48aaf3b88b6bcde",
+  "linux-arm64": "3de37e4135e13c8f76b300bb573c52a603a26f9f5cea42c7d4925d1e916899bd",
+  "darwin-amd64": "3b5a3b81c0634ad85df719b094ea27a7ec03dec8b4b3f77aa058f486e6967ef9",
+  "darwin-arm64": "2ab804948eae9a4db31244f4447470b592f39971fb3acff2aebb0ce52136dd59"
+ }
+}

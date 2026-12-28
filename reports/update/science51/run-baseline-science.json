@@ -1,0 +1,123 @@
+{
+ "groups": [
+  "baseline",
+  "science"
+ ],
+ "start": {
+  "version": "1.0.0",
+  "build": "040ff1d015bc538d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "results": [
+  {
+   "name": "baseline",
+   "elapsedSeconds": 0.148,
+   "exitCode": 0,
+   "sha256": "bf2ad633e29b574cc10b4b6ced01e27c92be8d9929d25c13ef54bf6faeda7f36",
+   "fixtureMatched": 38,
+   "fixtureCases": 38
+  },
+  {
+   "name": "models",
+   "elapsedSeconds": 6.617,
+   "exitCode": 0,
+   "sha256": "98bfb4c501f2a3c56d293622f2419abf3090ccb7feafb3f864dc1e61ed6c6f04",
+   "counts": {
+    "通过": 647
+   }
+  },
+  {
+   "name": "crystals",
+   "elapsedSeconds": 3.311,
+   "exitCode": 0,
+   "sha256": "8539db43953abe41cfacb82eb2d20830a83de8d6a21717770c49157c223ec3df",
+   "counts": {
+    "通过": 78
+   }
+  },
+  {
+   "name": "secondary",
+   "elapsedSeconds": 2.709,
+   "exitCode": 0,
+   "sha256": "bc2daac5c84f14153316f5fb51cdc4e3d8f01b61c811c1a3d956f194f8a6fda4",
+   "counts": {
+    "通过": 123
+   }
+  },
+  {
+   "name": "crystal-pairs",
+   "elapsedSeconds": 2.201,
+   "exitCode": 0,
+   "sha256": "119baf8dc84ae1b38c234d5e2336df985ec6752e5d28c887937ccaf2cf920d2e",
+   "counts": {
+    "通过": 107
+   }
+  },
+  {
+   "name": "material-values",
+   "elapsedSeconds": 1.371,
+   "exitCode": 0,
+   "sha256": "b92326ef0e622aa25002b878a07461e5189d740c90fb3a2d026a92558489beb4",
+   "counts": {
+    "通过": 12
+   }
+  },
+  {
+   "name": "textbook-examples",
+   "elapsedSeconds": 1.409,
+   "exitCode": 0,
+   "sha256": "6a8eb4089f7cfecf0c1b984e505134dbec2e49cd67ce0e8fc143906d71f70367",
+   "counts": {
+    "通过": 23
+   }
+  },
+  {
+   "name": "reactions",
+   "elapsedSeconds": 0.576,
+   "exitCode": 0,
+   "sha256": "1dc13e3ceb501053be6fed9e91ef8819564f20a320006e674274be7790649f35",
+   "counts": {
+    "通过": 218
+   }
+  },
+  {
+   "name": "books",
+   "elapsedSeconds": 8.402,
+   "exitCode": 0,
+   "sha256": "52b149669dfd22ef70323114275cfac0a31aa3129f25891d9a7401bc127201e4",
+   "counts": {
+    "通过": 2412
+   }
+  },
+  {
+   "name": "explore",
+   "elapsedSeconds": 1.747,
+   "exitCode": 0,
+   "sha256": "46f6b1d4356b46e7c542cbbe1215922998c98cead03534e6a22821769bdd934e",
+   "counts": {
+    "通过": 493
+   }
+  }
+ ],
+ "end": {
+  "version": "1.0.0",
+  "build": "040ff1d015bc538d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "countsWithoutBaseline": {
+  "通过": 4113
+ },
+ "failed": [],
+ "device": "希沃硬件未连接。所有现场项目待实机验证。"
+}

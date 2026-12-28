@@ -1,0 +1,2844 @@
+{
+ "version": "156.0.8078.79",
+ "engine": "software",
+ "library": "10e6ac5df804815118046eddb260d5db7870cce6386d271dfb8d666ba1966d43",
+ "script": "56a00e446b5ae8166c8d711eee8c5571aa8237c644f17ecd70fe53dfd93c1b83",
+ "requests": [
+  "https://distances.invalid/"
+ ],
+ "errors": [],
+ "cases": [
+  {
+   "id": "lab/mol/H2",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "H2",
+     "side": 0,
+     "sites": [
+      [
+       -0.3610497828735127,
+       0.021689020045045,
+       -0.08118577890539043,
+       0.294
+      ],
+      [
+       0.3610497828735127,
+       -0.021689020045045,
+       0.08118577890539043,
+       0.294
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 74.14,
+     "readouts": [
+      {
+       "at": [
+        431.4724943236196,
+        317.8196787803018
+       ],
+       "text": "H·#1　再选一点测距"
+      },
+      {
+       "at": [
+        595.1127303317323,
+        327.6498920287591
+       ],
+       "text": "H·#1 — H·#2　74.1 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 74.1,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 313.8671875,
+       "y": 502.703125,
+       "width": 393.359375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 707.2265625
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 651.6640625,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 695.6640625,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 313.8671875,
+       "y": 502.703125,
+       "width": 393.359375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 707.2265625
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-H2-0.png": "bd128b500b416f87cd6153c5561309d2693588e2698dc257ed348181b40c9919"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氢气 · H2　lab/mol/H2　B4-P39　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=1333740&charge=0\nPPTX 可插入三维文件 027_氢气 · H2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/H2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氢气 · H2为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/N2",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "N2",
+     "side": 0,
+     "sites": [
+      [
+       0.5345134093363468,
+       -0.03210934502487374,
+       0.1201908698766611,
+       0.446
+      ],
+      [
+       -0.5345134093363468,
+       0.03210934502487374,
+       -0.1201908698766611,
+       0.446
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 109.75999999999999,
+     "readouts": [
+      {
+       "at": [
+        594.1677041660669,
+        327.59312231881194
+       ],
+       "text": "N·#1　再选一点测距"
+      },
+      {
+       "at": [
+        432.2996853816126,
+        317.8693698874258
+       ],
+       "text": "N·#1 — N·#2　109.8 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 109.8,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 309.6640625,
+       "y": 502.703125,
+       "width": 401.765625,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 711.4296875
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 655.8671875,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 699.8671875,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 309.6640625,
+       "y": 502.703125,
+       "width": 401.765625,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 711.4296875
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-N2-0.png": "bae503318c34fb5ffe5f24dfa600ea0fbe3f0f644785abc7b3bde2fe057f231b"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氮气 · N2　lab/mol/N2　B4-P41　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7727379&charge=0\nPPTX 可插入三维文件 028_氮气 · N2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/N2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氮气 · N2为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/O2",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "O2",
+     "side": 0,
+     "sites": [
+      [
+       -0.5880329280007642,
+       0.03532437510708367,
+       -0.13222528733242375,
+       0.426
+      ],
+      [
+       0.5880329280007642,
+       -0.03532437510708367,
+       0.13222528733242375,
+       0.426
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 120.75,
+     "readouts": [
+      {
+       "at": [
+        427.55312037025624,
+        317.5842337412216
+       ],
+       "text": "O·#1　再选一点测距"
+      },
+      {
+       "at": [
+        599.6091006606418,
+        327.9199984540213
+       ],
+       "text": "O·#1 — O·#2　120.8 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 120.8,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 309.359375,
+       "y": 502.703125,
+       "width": 402.375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 711.734375
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 656.171875,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 700.171875,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 309.359375,
+       "y": 502.703125,
+       "width": 402.375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 711.734375
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-O2-0.png": "2abffb88f0e4f027fc01131a6f17d3f77493a03877841da9fc17eff21c614ce1"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氧气 · O2　lab/mol/O2　B4-P39　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7782447&charge=0\nPPTX 可插入三维文件 029_氧气 · O2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/O2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氧气 · O2为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/Cl2",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "Cl2",
+     "side": 0,
+     "sites": [
+      [
+       -0.9680750787351713,
+       0.058154306646270505,
+       -0.2176816966361285,
+       0.52
+      ],
+      [
+       0.9680750787351713,
+       -0.058154306646270505,
+       0.2176816966361285,
+       0.52
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 198.79,
+     "readouts": [
+      {
+       "at": [
+        417.98902900236374,
+        317.00969865151757
+       ],
+       "text": "Cl·#1　再选一点测距"
+      },
+      {
+       "at": [
+        610.7122655499805,
+        328.5869889281097
+       ],
+       "text": "Cl·#1 — Cl·#2　198.8 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 198.8,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 306.4140625,
+       "y": 502.703125,
+       "width": 408.265625,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 714.6796875
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 659.1171875,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 703.1171875,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 306.4140625,
+       "y": 502.703125,
+       "width": 408.265625,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 714.6796875
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-Cl2-0.png": "47ee3259da5b40f06afcceda6e457723aa314a16a7814ee599cf542ceda84d2f"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氯气 · Cl2　lab/mol/Cl2　B4-P57　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7782505&charge=0\nPPTX 可插入三维文件 030_氯气 · Cl2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/Cl2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氯气 · Cl2为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/HCl",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "HCl",
+     "side": 0,
+     "sites": [
+      [
+       -0.6207095403973285,
+       0.03728732795982513,
+       -0.13957296168439526,
+       0.52
+      ],
+      [
+       0.6207095403973285,
+       -0.03728732795982513,
+       0.13957296168439526,
+       0.294
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 127.46,
+     "readouts": [
+      {
+       "at": [
+        432.43567796774335,
+        317.8775392481802
+       ],
+       "text": "Cl·#1　再选一点测距"
+      },
+      {
+       "at": [
+        594.0124700650197,
+        327.5837970797757
+       ],
+       "text": "Cl·#1 — H·#2　127.5 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 127.5,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 307.9765625,
+       "y": 502.703125,
+       "width": 405.140625,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 713.1171875
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 657.5546875,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 701.5546875,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 307.9765625,
+       "y": 502.703125,
+       "width": 405.140625,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 713.1171875
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-HCl-0.png": "5b6971af0d54087d463cb341afdc20ed3dbf1e895fa813c3d6d817fe03bd9c1f"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氯化氢 · HCl　lab/mol/HCl　B4-P57　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7647010&charge=0\nPPTX 可插入三维文件 031_氯化氢 · HCl.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/HCl 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氯化氢 · HCl为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/HF",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "HF",
+     "side": 0,
+     "sites": [
+      [
+       -0.44646673986840635,
+       0.0268201963545957,
+       -0.10039266536345016,
+       0.393
+      ],
+      [
+       0.44646673986840635,
+       -0.0268201963545957,
+       0.10039266536345016,
+       0.294
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 91.67999999999999,
+     "readouts": [
+      {
+       "at": [
+        434.1219575558803,
+        317.9788376106873
+       ],
+       "text": "F·#1　再选一点测距"
+      },
+      {
+       "at": [
+        592.0906638185772,
+        327.4683501353958
+       ],
+       "text": "F·#1 — H·#2　91.7 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 91.7,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 315.1328125,
+       "y": 502.703125,
+       "width": 390.828125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 705.9609375
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 650.3984375,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 694.3984375,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 315.1328125,
+       "y": 502.703125,
+       "width": 390.828125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 705.9609375
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-HF-0.png": "b1415aa4d7f3a61462eeda93fbcdbc3dfd15d702bc23e24b58ac00cdad2d9011"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氟化氢 · HF　lab/mol/HF　B4-P78　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7664393&charge=0\nPPTX 可插入三维文件 032_氟化氢 · HF.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/HF 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氟化氢 · HF为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/CO",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "CO",
+     "side": 0,
+     "sites": [
+      [
+       -0.5494151133502794,
+       0.03300452173566195,
+       -0.12354167218918466,
+       0.467
+      ],
+      [
+       0.5494151133502794,
+       -0.03300452173566195,
+       0.12354167218918466,
+       0.426
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 112.82000000000001,
+     "readouts": [
+      {
+       "at": [
+        432.9291339467913,
+        317.9071821869897
+       ],
+       "text": "C·#1　再选一点测距"
+      },
+      {
+       "at": [
+        593.4495053180335,
+        327.5499786030414
+       ],
+       "text": "C·#1 — O·#2　112.8 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 112.8,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 310.1953125,
+       "y": 502.703125,
+       "width": 400.703125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 710.8984375
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 655.3359375,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 699.3359375,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 310.1953125,
+       "y": 502.703125,
+       "width": 400.703125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 710.8984375
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-CO-0.png": "e7cb79be46fec0be3af72d7ba882ca7841e4de8bb930bf64243fc48fdf8e00a1"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n一氧化碳 · CO　lab/mol/CO　B3-P68　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=630080&charge=0\nPPTX 可插入三维文件 035_一氧化碳 · CO.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/CO 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 一氧化碳 · CO为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/NO",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "NO",
+     "side": 0,
+     "sites": [
+      [
+       0.5604209470337719,
+       -0.0336656653194467,
+       0.126016447753336,
+       0.446
+      ],
+      [
+       -0.5604209470337719,
+       0.0336656653194467,
+       -0.126016447753336,
+       0.426
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 115.08,
+     "readouts": [
+      {
+       "at": [
+        595.9992346933358,
+        327.70314621081627
+       ],
+       "text": "N·#1　再选一点测距"
+      },
+      {
+       "at": [
+        430.697615685669,
+        317.7731301903061
+       ],
+       "text": "N·#1 — O·#2　115.1 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 115.1,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 309.5078125,
+       "y": 502.703125,
+       "width": 402.078125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 711.5859375
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 656.0234375,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 700.0234375,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 309.5078125,
+       "y": 502.703125,
+       "width": 402.078125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 711.5859375
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-NO-0.png": "14bbdd560e2d85aeaed7510a4351bd2689e02f3a3eccde35fe0bf0069d95451e"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n一氧化氮 · NO　lab/mol/NO　B1-P112　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=10102439&charge=0\nPPTX 可插入三维文件 040_一氧化氮 · NO.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/NO 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 一氧化氮 · NO为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/ClO",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "ClO",
+     "side": 0,
+     "sites": [
+      [
+       -0.7643697588322979,
+       0.045917299518077465,
+       -0.17187644803061888,
+       0.426
+      ],
+      [
+       0.7643697588322979,
+       -0.045917299518077465,
+       0.17187644803061888,
+       0.52
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 156.96,
+     "readouts": [
+      {
+       "at": [
+        425.4811605564114,
+        317.4597667561501
+       ],
+       "text": "O·#1　再选一点测距"
+      },
+      {
+       "at": [
+        601.9986221944706,
+        328.06354203970864
+       ],
+       "text": "O·#1 — Cl·#2　157.0 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 157.0,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 307.8828125,
+       "y": 502.703125,
+       "width": 405.328125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 713.2109375
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 657.6484375,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 701.6484375,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 307.8828125,
+       "y": 502.703125,
+       "width": 405.328125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 713.2109375
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-ClO-0.png": "14014fea574956cdaa8e05ea828921dc3b13b5b7bf3efc95c1556a5facaa2091"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n一氧化氯自由基 · ClO　lab/mol/ClO　B3-P80　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=14989301&charge=0\nPPTX 可插入三维文件 042_一氧化氯自由基 · ClO.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/ClO 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 一氧化氯自由基 · ClO为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/F2",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "F2",
+     "side": 0,
+     "sites": [
+      [
+       -0.6875724149435023,
+       0.0413039215020219,
+       -0.15460777075333257,
+       0.393
+      ],
+      [
+       0.6875724149435023,
+       -0.0413039215020219,
+       0.15460777075333257,
+       0.393
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 141.19,
+     "readouts": [
+      {
+       "at": [
+        419.90890799161946,
+        317.1250298215037
+       ],
+       "text": "F·#1　再选一点测距"
+      },
+      {
+       "at": [
+        608.4683652813973,
+        328.4521931181883
+       ],
+       "text": "F·#1 — F·#2　141.2 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 141.2,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 312.0703125,
+       "y": 502.703125,
+       "width": 396.953125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 709.0234375
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 653.4609375,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 697.4609375,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 312.0703125,
+       "y": 502.703125,
+       "width": 396.953125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 709.0234375
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-F2-0.png": "dd1345c14a2b2090ab2b97c1a562b47a4c15448b392851ca76ebb60f21478d9c"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氟气 · F2　lab/mol/F2　B2-P27　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7782414&charge=0\nPPTX 可插入三维文件 044_氟气 · F2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/F2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氟气 · F2为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/Br2",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "Br2",
+     "side": 0,
+     "sites": [
+      [
+       1.1108100279666613,
+       -0.06672869533685952,
+       0.2497771266296137,
+       0.572
+      ],
+      [
+       -1.1108100279666613,
+       0.06672869533685952,
+       -0.2497771266296137,
+       0.572
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 228.10000000000002,
+     "readouts": [
+      {
+       "at": [
+        612.2151673901637,
+        328.67727140350144
+       ],
+       "text": "Br·#1　再选一点测距"
+      },
+      {
+       "at": [
+        416.70678968217595,
+        316.9326718379387
+       ],
+       "text": "Br·#1 — Br·#2　228.1 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 228.1,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 304.2734375,
+       "y": 502.703125,
+       "width": 412.546875,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 716.8203125
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 661.2578125,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 705.2578125,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 304.2734375,
+       "y": 502.703125,
+       "width": 412.546875,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 716.8203125
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-Br2-0.png": "cfcb617ecf9bde6422398cf32c5c4123225ea1f1822d576880959375856448c4"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n溴分子 · Br2　lab/mol/Br2　B2-P36　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7726956&charge=0\nPPTX 可插入三维文件 045_溴分子 · Br2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/Br2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 溴分子 · Br2为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/I2",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "I2",
+     "side": 0,
+     "sites": [
+      [
+       -1.2980552957234264,
+       0.07797691250346298,
+       -0.29188116222325095,
+       0.645
+      ],
+      [
+       1.2980552957234264,
+       -0.07797691250346298,
+       0.29188116222325095,
+       0.645
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 266.55,
+     "readouts": [
+      {
+       "at": [
+        415.6386561768265,
+        316.8685068110997
+       ],
+       "text": "I·#1　再选一点测距"
+      },
+      {
+       "at": [
+        613.4697302679041,
+        328.75263563495594
+       ],
+       "text": "I·#1 — I·#2　266.6 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 266.6,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 315.8046875,
+       "y": 502.703125,
+       "width": 389.484375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 705.2890625
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 649.7265625,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 693.7265625,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 315.8046875,
+       "y": 502.703125,
+       "width": 389.484375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 705.2890625
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-I2-0.png": "d9755054a01a3ef52c87ddbd34f2c0aa86b07998f64f69ef595f28df4894bdf7"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n碘分子 · I2　lab/mol/I2　B2-P33　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7553562&charge=0\nPPTX 可插入三维文件 046_碘分子 · I2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/I2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 碘分子 · I2为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/HBr",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "HBr",
+     "side": 0,
+     "sites": [
+      [
+       0.704374284871181,
+       -0.02819004982123958,
+       -0.056515731467341415,
+       0.572
+      ],
+      [
+       -0.704374284871181,
+       0.02819004982123958,
+       0.056515731467341415,
+       0.294
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 141.44000000000003,
+     "readouts": [
+      {
+       "at": [
+        592.4147190702577,
+        325.8464661272663
+       ],
+       "text": "Br·#1　再选一点测距"
+      },
+      {
+       "at": [
+        426.68866564199965,
+        319.21387631931435
+       ],
+       "text": "Br·#1 — H·#2　141.4 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 141.4,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 306.90625,
+       "y": 502.703125,
+       "width": 407.28125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 714.1875
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 658.625,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 702.625,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 306.90625,
+       "y": 502.703125,
+       "width": 407.28125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 714.1875
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-HBr-0.png": "b5ff547e279e47516819760698ef0c3d9ca0a8a2dfea87a93a154eea5361d5ec"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n溴化氢 · HBr　lab/mol/HBr　B2-P25　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=10035106&charge=0\nPPTX 可插入三维文件 163_溴化氢 · HBr.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/HBr 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 溴化氢 · HBr为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/HI",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "HI",
+     "side": 0,
+     "sites": [
+      [
+       0.801385109738903,
+       -0.032072559510986094,
+       -0.06429943090868595,
+       0.645
+      ],
+      [
+       -0.801385109738903,
+       0.032072559510986094,
+       0.06429943090868595,
+       0.294
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 160.92000000000002,
+     "readouts": [
+      {
+       "at": [
+        592.7371683472854,
+        325.8593710009669
+       ],
+       "text": "I·#1　再选一点测距"
+      },
+      {
+       "at": [
+        426.3501867421059,
+        319.20032991755556
+       ],
+       "text": "I·#1 — H·#2　160.9 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 160.9,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 312.6796875,
+       "y": 502.703125,
+       "width": 395.734375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 708.4140625
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 652.8515625,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 696.8515625,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 312.6796875,
+       "y": 502.703125,
+       "width": 395.734375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 708.4140625
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1366-HI-0.png": "2f160137c660527f1d71b1145df953a111aecd3c4d5db0092706c7dcd8d398f9"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n碘化氢 · HI　lab/mol/HI　B4-P45　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=10034852&charge=0\nPPTX 可插入三维文件 164_碘化氢 · HI.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/HI 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 碘化氢 · HI为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/HCl/H2O",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    2,
+    3
+   ],
+   "tests": {
+    "threeAvailable": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "1-sequence1": "pass",
+    "1-next": "pass",
+    "1-sequence2": "pass",
+    "1-distance": "pass",
+    "1-noPseudoAngle": "pass",
+    "1-prompt": "pass",
+    "1-fit": "pass",
+    "1-clearButton": "pass",
+    "1-sequence3": "pass",
+    "1-angle": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass",
+    "kimiMixed": "P2"
+   },
+   "steps": [
+    {
+     "id": "HCl",
+     "side": 0,
+     "sites": [
+      [
+       -0.6207095403973285,
+       0.03728732795982513,
+       -0.13957296168439526,
+       0.52
+      ],
+      [
+       0.6207095403973285,
+       -0.03728732795982513,
+       0.13957296168439526,
+       0.294
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 127.46,
+     "readouts": [
+      {
+       "at": [
+        211.34842256483984,
+        336.36307436358055
+       ],
+       "text": "Cl·#1　再选一点测距"
+      },
+      {
+       "at": [
+        337.3783204007153,
+        343.933955472225
+       ],
+       "text": "Cl·#1 — H·#2　127.5 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 127.5,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 159.5625,
+       "width": 952.078125,
+       "height": 338.203125,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 307.9765625,
+       "y": 502.703125,
+       "width": 405.140625,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 713.1171875
+      },
+      "tools": {
+       "x": 195.1953125,
+       "y": 556.296875,
+       "width": 630.703125,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 825.8984375
+      },
+      "buttons": [
+       {
+        "x": 657.5546875,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 701.5546875,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 307.9765625,
+       "y": 502.703125,
+       "width": 405.140625,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 713.1171875
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    },
+    {
+     "id": "H2O",
+     "side": 1,
+     "sites": [
+      [
+       6.511458039426543e-17,
+       0.29325,
+       6.511458039426543e-17,
+       0.426
+      ],
+      [
+       -0.7572000000000001,
+       -0.29324999999999984,
+       -6.511458039426543e-17,
+       0.294
+      ],
+      [
+       0.7571999999999999,
+       -0.2932500000000002,
+       -6.511458039426543e-17,
+       0.294
+      ]
+     ],
+     "order": [
+      2,
+      1,
+      3
+     ],
+     "expectedPm": 95.77755948028745,
+     "readouts": [
+      {
+       "at": [
+        668.4711462266848,
+        371.14123069816384
+       ],
+       "text": "H·#2　再选一点测距"
+      },
+      {
+       "at": [
+        748.8203125,
+        308.90564430183616
+       ],
+       "text": "H·#2 — O·#1　95.8 pm　再选一点测角"
+      },
+      {
+       "at": [
+        829.1694787733151,
+        371.14123069816384
+       ],
+       "text": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+      }
+     ],
+     "seenPm": 95.8,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 159.5625,
+       "width": 952.078125,
+       "height": 338.203125,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 328.4296875,
+       "y": 502.703125,
+       "width": 364.234375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 692.6640625
+      },
+      "tools": {
+       "x": 195.1953125,
+       "y": 556.296875,
+       "width": 630.703125,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 825.8984375
+      },
+      "buttons": [
+       {
+        "x": 637.1015625,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 681.1015625,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 328.4296875,
+       "y": 502.703125,
+       "width": 364.234375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 692.6640625
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "两点测距 · 同一分子至少有三个原子时可测角 · # 模型序号",
+   "snapshots": {
+    "1366-HCl-H2O-0.png": "8631664aa501d2d78c39fa2d895582ab63c6addc8fe8dc1ef3fe5f768598e792"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。选完三点，点「正视」看三点所在平面，点「侧视」沿第一点与第三点的连线看。三点共线时可「横看」或「沿轴」观察。这两种观察都用正交投影，点「转回」可恢复选完三点时的视角、缩放和投影。双原子分子只能测距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氯化氢 · HCl　lab/mol/HCl　B4-P57　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7647010&charge=0\n水 · H2O　lab/mol/H2O　B4-P57　B4-P44　B4-P53　B4-P54　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7732185&charge=0\nPPTX 可插入三维文件 031_氯化氢 · HCl.glb、003_水 · H2O.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/HCl/H2O 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氯化氢 · HCl为双原子分子，只测核间距，不安排分子内测角。 讲解水 · H2O的空间角时，可在同一结构中选三点，第二点为顶点。用正视与侧视观察投影变化，空间角取自坐标。三点共线时用横看与沿轴。"
+  },
+  {
+   "id": "lab/mol/CH4/I2",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    5,
+    2
+   ],
+   "tests": {
+    "threeAvailable": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "0-sequence3": "pass",
+    "0-angle": "pass",
+    "1-sequence1": "pass",
+    "1-next": "pass",
+    "1-sequence2": "pass",
+    "1-distance": "pass",
+    "1-noPseudoAngle": "pass",
+    "1-prompt": "pass",
+    "1-fit": "pass",
+    "1-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass",
+    "kimiMixed": "P2"
+   },
+   "steps": [
+    {
+     "id": "CH4",
+     "side": 0,
+     "sites": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.467
+      ],
+      [
+       0.7711264595715659,
+       0.4513545627636681,
+       0.6191028363858789,
+       0.294
+      ],
+      [
+       -0.7595753496502962,
+       -0.447377466962044,
+       0.6360377113491434,
+       0.294
+      ],
+      [
+       0.44359600482149397,
+       -0.7673811243220681,
+       -0.6292806007979338,
+       0.294
+      ],
+      [
+       -0.4551471147427637,
+       0.763404028520444,
+       -0.6258599469370886,
+       0.294
+      ]
+     ],
+     "order": [
+      2,
+      1,
+      3
+     ],
+     "expectedPm": 108.70350868302275,
+     "readouts": [
+      {
+       "at": [
+        346.98774276437194,
+        296.2963471392252
+       ],
+       "text": "H·#2　再选一点测距"
+      },
+      {
+       "at": [
+        272.28125,
+        340.0234375
+       ],
+       "text": "H·#2 — C·#1　108.7 pm　再选一点测角"
+      },
+      {
+       "at": [
+        198.4109041238368,
+        383.53186393445844
+       ],
+       "text": "H·#2 — C·#1 — H·#3　空间角 109.5°"
+      }
+     ],
+     "seenPm": 108.7,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 159.5625,
+       "width": 952.078125,
+       "height": 338.203125,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 324.9453125,
+       "y": 502.703125,
+       "width": 371.203125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 696.1484375
+      },
+      "tools": {
+       "x": 195.1953125,
+       "y": 556.296875,
+       "width": 630.703125,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 825.8984375
+      },
+      "buttons": [
+       {
+        "x": 640.5859375,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 684.5859375,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 324.9453125,
+       "y": 502.703125,
+       "width": 371.203125,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 696.1484375
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    },
+    {
+     "id": "I2",
+     "side": 1,
+     "sites": [
+      [
+       -1.2980552957234264,
+       0.07797691250346298,
+       -0.29188116222325095,
+       0.645
+      ],
+      [
+       1.2980552957234264,
+       -0.07797691250346298,
+       0.29188116222325095,
+       0.645
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 266.55,
+     "readouts": [
+      {
+       "at": [
+        674.7858080679247,
+        335.5760290626577
+       ],
+       "text": "I·#1　再选一点测距"
+      },
+      {
+       "at": [
+        829.0940458589652,
+        344.84564954526564
+       ],
+       "text": "I·#1 — I·#2　266.6 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 266.6,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 159.5625,
+       "width": 952.078125,
+       "height": 338.203125,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 315.8046875,
+       "y": 502.703125,
+       "width": 389.484375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 705.2890625
+      },
+      "tools": {
+       "x": 195.1953125,
+       "y": 556.296875,
+       "width": 630.703125,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 825.8984375
+      },
+      "buttons": [
+       {
+        "x": 649.7265625,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 693.7265625,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 315.8046875,
+       "y": 502.703125,
+       "width": 389.484375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 705.2890625
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "两点测距 · 同一分子至少有三个原子时可测角 · # 模型序号",
+   "snapshots": {
+    "1366-CH4-I2-1.png": "624a7f5f30f21a87444eac12abfd43e62b6838519dac1e04446ac5b25fd3525d"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。选完三点，点「正视」看三点所在平面，点「侧视」沿第一点与第三点的连线看。三点共线时可「横看」或「沿轴」观察。这两种观察都用正交投影，点「转回」可恢复选完三点时的视角、缩放和投影。双原子分子只能测距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n甲烷 · CH4　lab/mol/CH4　B4-P49　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=74828&charge=0\n碘分子 · I2　lab/mol/I2　B2-P33　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7553562&charge=0\nPPTX 可插入三维文件 002_甲烷 · CH4.glb、046_碘分子 · I2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/CH4/I2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 碘分子 · I2为双原子分子，只测核间距，不安排分子内测角。 讲解甲烷 · CH4的空间角时，可在同一结构中选三点，第二点为顶点。用正视与侧视观察投影变化，空间角取自坐标。三点共线时用横看与沿轴。"
+  },
+  {
+   "id": "lab/mol/N2/O2",
+   "size": [
+    1024,
+    768
+   ],
+   "counts": [
+    2,
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "1-sequence1": "pass",
+    "1-next": "pass",
+    "1-sequence2": "pass",
+    "1-distance": "pass",
+    "1-noPseudoAngle": "pass",
+    "1-prompt": "pass",
+    "1-fit": "pass",
+    "1-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "N2",
+     "side": 0,
+     "sites": [
+      [
+       0.5345134093363468,
+       -0.03210934502487374,
+       0.1201908698766611,
+       0.446
+      ],
+      [
+       -0.5345134093363468,
+       0.03210934502487374,
+       -0.1201908698766611,
+       0.446
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 109.75999999999999,
+     "readouts": [
+      {
+       "at": [
+        266.66707383282267,
+        346.1515637885885
+       ],
+       "text": "N·#1　再选一点测距"
+      },
+      {
+       "at": [
+        128.84801783920162,
+        337.87248314700827
+       ],
+       "text": "N·#1 — N·#2　109.8 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 109.8,
+     "layout": {
+      "area": {
+       "x": 28.859375,
+       "y": 149.046875,
+       "width": 667.484375,
+       "height": 362.328125,
+       "bottom": 511.375,
+       "right": 696.34375
+      },
+      "line": {
+       "x": 166.6640625,
+       "y": 516.171875,
+       "width": 391.859375,
+       "height": 46,
+       "bottom": 562.171875,
+       "right": 558.5234375
+      },
+      "tools": {
+       "x": 166.78125,
+       "y": 568.234375,
+       "width": 391.625,
+       "height": 56.1875,
+       "bottom": 624.421875,
+       "right": 558.40625
+      },
+      "buttons": [
+       {
+        "x": 503.2734375,
+        "y": 516.171875,
+        "width": 44,
+        "height": 46,
+        "bottom": 562.171875,
+        "right": 547.2734375,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 166.6640625,
+       "y": 516.171875,
+       "width": 391.859375,
+       "height": 46,
+       "bottom": 562.171875,
+       "right": 558.5234375
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    },
+    {
+     "id": "O2",
+     "side": 1,
+     "sites": [
+      [
+       -0.5880329280007642,
+       0.03532437510708367,
+       -0.13222528733242375,
+       0.426
+      ],
+      [
+       0.5880329280007642,
+       -0.03532437510708367,
+       0.13222528733242375,
+       0.426
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 120.75,
+     "readouts": [
+      {
+       "at": [
+        459.0488442723896,
+        337.629710085383
+       ],
+       "text": "O·#1　再选一点测距"
+      },
+      {
+       "at": [
+        605.542221776775,
+        346.42987546942385
+       ],
+       "text": "O·#1 — O·#2　120.8 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 120.8,
+     "layout": {
+      "area": {
+       "x": 28.859375,
+       "y": 149.046875,
+       "width": 667.484375,
+       "height": 362.328125,
+       "bottom": 511.375,
+       "right": 696.34375
+      },
+      "line": {
+       "x": 166.359375,
+       "y": 516.171875,
+       "width": 392.46875,
+       "height": 46,
+       "bottom": 562.171875,
+       "right": 558.828125
+      },
+      "tools": {
+       "x": 166.78125,
+       "y": 568.234375,
+       "width": 391.625,
+       "height": 56.1875,
+       "bottom": 624.421875,
+       "right": 558.40625
+      },
+      "buttons": [
+       {
+        "x": 503.578125,
+        "y": 516.171875,
+        "width": 44,
+        "height": 46,
+        "bottom": 562.171875,
+        "right": 547.578125,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 166.359375,
+       "y": 516.171875,
+       "width": 392.46875,
+       "height": 46,
+       "bottom": 562.171875,
+       "right": 558.828125
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "1024-N2-O2-0.png": "9a9698010ed6e5c7d4a5020d3409f1ae670f9f5a7d67f3bfcbb1b87f049814af",
+    "1024-N2-O2-1.png": "4f47e66edbc399ce24376cf81687e8d872c6bb6e8866dc1d36aecd10ecb41d46"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氮气 · N2　lab/mol/N2　B4-P41　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7727379&charge=0\n氧气 · O2　lab/mol/O2　B4-P39　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7782447&charge=0\nPPTX 可插入三维文件 028_氮气 · N2.glb、029_氧气 · O2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/N2/O2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氮气 · N2、氧气 · O2为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/I2",
+   "size": [
+    320,
+    640
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "I2",
+     "side": 0,
+     "sites": [
+      [
+       -1.2980552957234264,
+       0.07797691250346298,
+       -0.29188116222325095,
+       0.645
+      ],
+      [
+       1.2980552957234264,
+       -0.07797691250346298,
+       0.29188116222325095,
+       0.645
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 266.55,
+     "readouts": [
+      {
+       "at": [
+        94.9147213783953,
+        246.06675288475404
+       ],
+       "text": "I·#1　再选一点测距"
+      },
+      {
+       "at": [
+        230.57031504084853,
+        254.2158697925412
+       ],
+       "text": "I·#1 — I·#2　266.6 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 266.6,
+     "layout": {
+      "area": {
+       "x": 17.1875,
+       "y": 130,
+       "width": 285.625,
+       "height": 239.953125,
+       "bottom": 369.953125,
+       "right": 302.8125
+      },
+      "line": {
+       "x": 18.8828125,
+       "y": 374.75,
+       "width": 282.234375,
+       "height": 46,
+       "bottom": 420.75,
+       "right": 301.1171875
+      },
+      "tools": {
+       "x": 20.3515625,
+       "y": 434.015625,
+       "width": 279.296875,
+       "height": 56.1875,
+       "bottom": 490.203125,
+       "right": 299.6484375
+      },
+      "buttons": [
+       {
+        "x": 245.8671875,
+        "y": 374.75,
+        "width": 44,
+        "height": 46,
+        "bottom": 420.75,
+        "right": 289.8671875,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 18.8828125,
+       "y": 374.75,
+       "width": 282.234375,
+       "height": 46,
+       "bottom": 420.75,
+       "right": 301.1171875
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "320-I2-0.png": "94a7fb6054cf73d573229720d44d7a9464b6f03c5dbe465bc4c75ecb0a02806f"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n碘分子 · I2　lab/mol/I2　B2-P33　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7553562&charge=0\nPPTX 可插入三维文件 046_碘分子 · I2.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/I2 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 碘分子 · I2为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/HCl",
+   "size": [
+    568,
+    320
+   ],
+   "counts": [
+    2
+   ],
+   "tests": {
+    "twoOnly": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "help": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "HCl",
+     "side": 0,
+     "sites": [
+      [
+       -0.6207095403973285,
+       0.03728732795982513,
+       -0.13957296168439526,
+       0.52
+      ],
+      [
+       0.6207095403973285,
+       -0.03728732795982513,
+       0.13957296168439526,
+       0.294
+      ]
+     ],
+     "order": [
+      1,
+      2
+     ],
+     "expectedPm": 127.46,
+     "readouts": [
+      {
+       "at": [
+        262.12667733096816,
+        163.78758598949045
+       ],
+       "text": "Cl·#1　再选一点测距"
+      },
+      {
+       "at": [
+        307.3681791182055,
+        166.5053381823372
+       ],
+       "text": "Cl·#1 — H·#2　127.5 pm　双原子分子仅测距"
+      }
+     ],
+     "seenPm": 127.5,
+     "layout": {
+      "area": {
+       "x": 17.1875,
+       "y": 116,
+       "width": 533.625,
+       "height": 98.203125,
+       "bottom": 214.203125,
+       "right": 550.8125
+      },
+      "line": {
+       "x": 108.2265625,
+       "y": 219,
+       "width": 351.546875,
+       "height": 46,
+       "bottom": 265,
+       "right": 459.7734375
+      },
+      "tools": {
+       "x": 26.5546875,
+       "y": 270,
+       "width": 514.890625,
+       "height": 50,
+       "bottom": 320,
+       "right": 541.4453125
+      },
+      "buttons": [
+       {
+        "x": 404.5234375,
+        "y": 219,
+        "width": 44,
+        "height": 46,
+        "bottom": 265,
+        "right": 448.5234375,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 108.2265625,
+       "y": 219,
+       "width": 351.546875,
+       "height": 46,
+       "bottom": 265,
+       "right": 459.7734375
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "双原子分子 · 选两点测距 · # 模型序号",
+   "snapshots": {
+    "568-HCl-0.png": "9373ba020752148a36e23cb9ae0a867a56bb4e13ba5a36a6170ccc2963a7935e"
+   },
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。双原子分子有两个原子核，选择两点可读出核间距。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n氯化氢 · HCl　lab/mol/HCl　B4-P57　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7647010&charge=0\nPPTX 可插入三维文件 031_氯化氢 · HCl.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/HCl 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 氯化氢 · HCl为双原子分子，只测核间距，不安排分子内测角。"
+  },
+  {
+   "id": "lab/mol/H2O",
+   "size": [
+    1366,
+    768
+   ],
+   "counts": [
+    3
+   ],
+   "tests": {
+    "threeAvailable": "pass",
+    "0-sequence1": "pass",
+    "0-next": "pass",
+    "0-sequence2": "pass",
+    "0-distance": "pass",
+    "0-noPseudoAngle": "pass",
+    "0-prompt": "pass",
+    "0-fit": "pass",
+    "0-clearButton": "pass",
+    "0-sequence3": "pass",
+    "0-angle": "pass",
+    "clear": "pass",
+    "reset": "pass",
+    "kimiIds": "pass",
+    "kimiOnly": "pass",
+    "kimiAngles": "pass"
+   },
+   "steps": [
+    {
+     "id": "H2O",
+     "side": 0,
+     "sites": [
+      [
+       6.511458039426543e-17,
+       0.29325,
+       6.511458039426543e-17,
+       0.426
+      ],
+      [
+       -0.7572000000000001,
+       -0.29324999999999984,
+       -6.511458039426543e-17,
+       0.294
+      ],
+      [
+       0.7571999999999999,
+       -0.2932500000000002,
+       -6.511458039426543e-17,
+       0.294
+      ]
+     ],
+     "order": [
+      2,
+      1,
+      3
+     ],
+     "expectedPm": 95.77755948028745,
+     "readouts": [
+      {
+       "at": [
+        407.5429358675447,
+        362.4649191643126
+       ],
+       "text": "H·#2　再选一点测距"
+      },
+      {
+       "at": [
+        510.5546875,
+        282.6757058356874
+       ],
+       "text": "H·#2 — O·#1　95.8 pm　再选一点测角"
+      },
+      {
+       "at": [
+        613.5664391324552,
+        362.4649191643126
+       ],
+       "text": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+      }
+     ],
+     "seenPm": 95.8,
+     "layout": {
+      "area": {
+       "x": 34.515625,
+       "y": 147.375,
+       "width": 952.078125,
+       "height": 350.390625,
+       "bottom": 497.765625,
+       "right": 986.59375
+      },
+      "line": {
+       "x": 328.4296875,
+       "y": 502.703125,
+       "width": 364.234375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 692.6640625
+      },
+      "tools": {
+       "x": 209.9921875,
+       "y": 556.296875,
+       "width": 601.109375,
+       "height": 56.46875,
+       "bottom": 612.765625,
+       "right": 811.1015625
+      },
+      "buttons": [
+       {
+        "x": 637.1015625,
+        "y": 502.703125,
+        "width": 44,
+        "height": 46,
+        "bottom": 548.703125,
+        "right": 681.1015625,
+        "act": "clearPick",
+        "text": "清除测量",
+        "hit": true
+       }
+      ],
+      "number": {
+       "x": 328.4296875,
+       "y": 502.703125,
+       "width": 364.234375,
+       "height": 46,
+       "bottom": 548.703125,
+       "right": 692.6640625
+      },
+      "overflow": 0,
+      "horizontal": 0
+     }
+    }
+   ],
+   "initial": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+   "instructions": "透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。选完三点，点「正视」看三点所在平面，点「侧视」沿第一点与第三点的连线看。三点共线时可「横看」或「沿轴」观察。这两种观察都用正交投影，点「转回」可恢复选完三点时的视角、缩放和投影。请用测量工具读取分子数据。",
+   "kimi": "请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n水 · H2O　lab/mol/H2O　B4-P57　B4-P44　B4-P53　B4-P54　NIST CCCBDB　https://cccbdb.nist.gov/exp2x.asp?casno=7732185&charge=0\nPPTX 可插入三维文件 003_水 · H2O.glb。 HTML 可使用本机三维模型库的入口 #lab/mol/H2O 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。 讲解水 · H2O的空间角时，可在同一结构中选三点，第二点为顶点。用正视与侧视观察投影变化，空间角取自坐标。三点共线时用横看与沿轴。"
+  }
+ ],
+ "complete": true
+}

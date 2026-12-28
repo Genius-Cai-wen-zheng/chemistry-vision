@@ -1,0 +1,511 @@
+{
+  "manifest": "86a52e5994cac2167b516567326029b89a8d2a767c640ba604a87e13da202b49",
+  "localBrowser": "156.0.8078.79",
+  "externalRequests": 0,
+  "scriptErrors": 0,
+  "records": [
+    {
+      "base": "lab/mol/H2O",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "originalDocument": "aba0e7178a9bb5941bfd0343d50ac7dc4fab5fc2ed8c318032c4cb765c1cb98f",
+      "childDocument": "861f4da2c03988220809ee9443326e3f85f1fc3216c768e26684fd349f6ce510",
+      "parentDigest": "aba0e7178a9bb5941bfd0343d50ac7dc4fab5fc2ed8c318032c4cb765c1cb98f",
+      "depth": 2,
+      "previousBaseHash": "a5dd244900c44397f6b271daca4c383b5b098928bf2093df33760196aec616c1",
+      "currentBaseHash": "d49095a3ef550959100fb25c8961b59db6fbd8e5ea4648316a246b1896f44b14",
+      "previousPreview": "12d63ed3b25027d3e94b0d65031394798576073033d4ceb30731ecf3b48f7c7f",
+      "currentPreview": "00a8d4539fda9431fd17c06bbbccf3d61504c29e8b0ab11a60aa1b3b7c996538",
+      "contentUnchanged": false,
+      "evidenceUnchanged": true,
+      "originalStillBlocked": true,
+      "missingReadingDenied": true,
+      "reusedReadingDenied": true,
+      "readBeforeSave": [
+        "B4-P57",
+        "B4-P44",
+        "lab/mol/H2O"
+      ],
+      "previewedBeforeSave": [],
+      "previousRead": true,
+      "revisedSummary": "以氧为顶点，依次选氢、氧、氢。从正视切到侧视，空间键角会变吗？画面会变，空间键角保持不变。",
+      "revisedSizePercent": 115,
+      "saveEntry": "Work local MCP",
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            980
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "demos/ions",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "originalDocument": "da0191641f22e9b2276b5d8baded405031dfbfb954dfa86e92ab5e4f3ae456b9",
+      "childDocument": "8668e59a4c7305bbf3b7de8df8d0a8d91062055fcf0035534acc35cb429d03c0",
+      "parentDigest": "da0191641f22e9b2276b5d8baded405031dfbfb954dfa86e92ab5e4f3ae456b9",
+      "depth": 2,
+      "previousBaseHash": "a2aba16d56af3b2398b9aeccd6d48ac95dc048d4703f3d5cc8a2aa7772470fc9",
+      "currentBaseHash": "0ea384fa7ed0494f0942c0b9c166e40a6160e18bad71d7320f55eaf8796f85cf",
+      "previousPreview": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3",
+      "currentPreview": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3",
+      "contentUnchanged": true,
+      "evidenceUnchanged": true,
+      "originalStillBlocked": true,
+      "saveEntry": "local personal editor",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            890
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            890
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "demos/cell",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "originalDocument": "c633aef25906657cd72b7ec06de99f94eac02a19414b35cce0bc1cf82daa94be",
+      "childDocument": "8ee73bdf832c65788d420e587bbb02f3e13f764c870412b46704a3e999ba76f3",
+      "parentDigest": "c633aef25906657cd72b7ec06de99f94eac02a19414b35cce0bc1cf82daa94be",
+      "depth": 2,
+      "previousBaseHash": "8fecf518863cdd6edbe12747f587358f60859291754243a683672a5fa6439faf",
+      "currentBaseHash": "800cf74dff39ea5243426162ad641c5b861e1296e568c5f310f0dc839cd1d3aa",
+      "previousPreview": "91aba096dd06c8030c60ad7a91520b0d3af69215c3632e73649fffb38f3e0130",
+      "currentPreview": "91aba096dd06c8030c60ad7a91520b0d3af69215c3632e73649fffb38f3e0130",
+      "contentUnchanged": true,
+      "evidenceUnchanged": true,
+      "originalStillBlocked": true,
+      "saveEntry": "local personal editor",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            991
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            991
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "demos/cell/electrolysis",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "originalDocument": "3f1230a8a1d15307953c8543ad2ff0338d9f875c596f41687c331dde0da9b006",
+      "childDocument": "9790d4ba602f2e02fe4b382a831864442e2549531b4c8cc52d0a6d70694214ed",
+      "parentDigest": "3f1230a8a1d15307953c8543ad2ff0338d9f875c596f41687c331dde0da9b006",
+      "depth": 2,
+      "previousBaseHash": "e98c5156defc9bd5e3eef9d22a408a35f2747846053c81d934ab96fb985a9715",
+      "currentBaseHash": "018a4cd2bab5bfffe11a84eda5a68e574c0d60bee9af4394c63c35dd4d44704a",
+      "previousPreview": "c4ef5efc33670760a51169fd86d2a74d8464901136377909d46109fff4184f10",
+      "currentPreview": "c4ef5efc33670760a51169fd86d2a74d8464901136377909d46109fff4184f10",
+      "contentUnchanged": true,
+      "evidenceUnchanged": true,
+      "originalStillBlocked": true,
+      "saveEntry": "local personal editor",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            991
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            991
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "demos/balance",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "originalDocument": "d04d4ae61f55e2cd450b973fab9561a27cc10d32766e1fc1a925ef065f9ece60",
+      "childDocument": "d39f7343a62e48c3f75ca82e950de9dd51163042bfe13324d148a0f36fb80ac2",
+      "parentDigest": "d04d4ae61f55e2cd450b973fab9561a27cc10d32766e1fc1a925ef065f9ece60",
+      "depth": 2,
+      "previousBaseHash": "f368056c9600266847e4622ec6c4849bf3c5f531ae15cdb0b3e676480da2ad5a",
+      "currentBaseHash": "c7ba8d3afcbc451fb490006cb81fbbd01339b759297960917c9a9089a32c1cb1",
+      "previousPreview": "09e923c2c690944a01fbb63e361fc19fd1c5b021b2a6cd87daf6babfe731af73",
+      "currentPreview": "09e923c2c690944a01fbb63e361fc19fd1c5b021b2a6cd87daf6babfe731af73",
+      "contentUnchanged": true,
+      "evidenceUnchanged": true,
+      "originalStillBlocked": true,
+      "saveEntry": "local personal editor",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            819
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            819
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "table",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "originalDocument": "b0c559e02afa45bda8c224a1491d090c77b362b5bff510cc380ba33039d4c2a9",
+      "childDocument": "74ddd00a7e4c99fe723ce7b79fa200cf2d5f3001205af08aee6504bba4bf4527",
+      "parentDigest": "b0c559e02afa45bda8c224a1491d090c77b362b5bff510cc380ba33039d4c2a9",
+      "depth": 2,
+      "previousBaseHash": "3aa36adb2472beadc949305b542c4e776c608d7542df51fe60a7ff173726efb8",
+      "currentBaseHash": "425451c669826ce474e9f9727981e46fb85597a5e7a9479277a903b99f0eb729",
+      "previousPreview": "69967f8743eafc533b8330b151a5ed6254688224e9036b180fbdd995e96c6905",
+      "currentPreview": "69967f8743eafc533b8330b151a5ed6254688224e9036b180fbdd995e96c6905",
+      "contentUnchanged": true,
+      "evidenceUnchanged": true,
+      "originalStillBlocked": true,
+      "saveEntry": "local personal editor",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            957
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            957
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "base": "demos/ph",
+      "parentStatus": "底稿有更新",
+      "childStatus": "已选用",
+      "originalDocument": "058bc3858e5067d69d0588bd547937336cf6d952056fba0e8706b32aec9a2192",
+      "childDocument": "4b31be57607369a587d2f2e1caeafa8959919580a614962b19af0cfcc19543cd",
+      "parentDigest": "058bc3858e5067d69d0588bd547937336cf6d952056fba0e8706b32aec9a2192",
+      "depth": 2,
+      "previousBaseHash": "bea6231a69b804b47b359d562f360db764f9ca5197aa4665a7da5aca12177c45",
+      "currentBaseHash": "44b55564a40d701acabfb41a43be63841bdc75d164668363b5cf26c633cc6c10",
+      "previousPreview": "6ea7bd47e996d779711033d504100919145c31faaa5ba145fcba90721d271514",
+      "currentPreview": "6ea7bd47e996d779711033d504100919145c31faaa5ba145fcba90721d271514",
+      "contentUnchanged": true,
+      "evidenceUnchanged": true,
+      "originalStillBlocked": true,
+      "saveEntry": "local personal editor",
+      "entryLabel": "核对并另存新版",
+      "entryAction": "go:personal:edit:<原稿编号>",
+      "noStaleChoosePlayCartExportOrStyle": true,
+      "editorOpened": true,
+      "previewedBeforeSave": [
+        {
+          "kind": "上版图文",
+          "pixels": [
+            1450,
+            815
+          ]
+        },
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            863
+          ]
+        }
+      ],
+      "draftExportRejected": true,
+      "draftAbsentFromDefault": true,
+      "selected": true,
+      "previewedBeforeSelection": [
+        {
+          "kind": "教材依据",
+          "pixels": [
+            1061,
+            1500
+          ]
+        },
+        {
+          "kind": "原始底稿",
+          "pixels": [
+            1500,
+            863
+          ]
+        },
+        {
+          "kind": "图文总览",
+          "pixels": [
+            1450,
+            815
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewedImages": 42,
+  "originalFilesStable": {
+    "教案": 2,
+    "个人资料": 28,
+    "备课素材": 15
+  },
+  "personalFilesAfter": 49,
+  "bytes": 3345764352
+}

@@ -58,7 +58,8 @@ function hint(id){
 function explain(){
  modal('三维模型库使用说明',`<div class="prose">
   <h3>直接触摸三维结构</h3>
-  <p>点「全部」按化学式或名称找模型。单指拖旋，双指缩放。也可以点「微调」和加减按钮。点「测量」后依次选两个或三个粒子，第三次选择后以第二点为角顶。</p>
+  <p>点「全部」按化学式或名称找模型。单指拖旋，双指缩放。也可以点「微调」和加减按钮。点「测量」后依次选两个或三个粒子，双原子分子只能测距。三个点须在同一结构中，第二点是角顶。</p>
+  <p>试着选水分子的氢、氧、氢。点「正视」看清夹角，再点「侧视」看两个氢前后重合，空间角始终约为 104.5°。点「转回」回到选完三点时的视角。三点共线时，按钮改为「横看」和「沿轴」。</p>
   <p>在分子中点「对比」可以同时观察两种结构。点「设置与下载」查看数据来源和渲染方式。模型的大小与屏幕投影不能直接作为距离或键角读数。</p>
   <h3>从课件直接看网格</h3>
   <p>点「保存与取材 → 查看网格」，可转动 GLB 中真实的三角面。要核对课件中的对象，请选「核对 PPTX 或 GLB」，打开完整课件，点左侧页码切换模型。只在本机读取文件。</p>
@@ -118,9 +119,14 @@ on({
  },
  shareShelf:()=>{
   const ids=current(),route=$('#app').dataset.visual
+  const modelName=id=>geometries[id].name||title(id)
+  const two=ids.filter(id=>geometries[id].model==='分子'&&geometries[id].positions.length===2)
+  const angles=ids.filter(id=>geometries[id].positions?.length>=3)
   copy('请在我的高中化学课件中采用以下结构，版式按我的要求。通过化学视界 read_visual 核对模型和数据来源，使用 read_chemistry_page 核验教材原图。可结合其他可靠资料，分别注明条件。\n'+
    ids.map(hint).join('\n')+'\n'+(ids.every(id=>catalog[id].file)?'PPTX 可插入三维文件 '+ids.map(id=>catalog[id].file.split('/').pop()).join('、')+'。':'原子轨道使用互动点云。')+
-   ' HTML 可使用本机三维模型库的入口 #'+route+' 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。')
+   ' HTML 可使用本机三维模型库的入口 #'+route+' 或通过 export_materials 导出独立交互。请保留可追溯的结构、计量、单位和出处。'+
+   (two.length?' '+two.map(modelName).join('、')+'为双原子分子，只测核间距，不安排分子内测角。':'')+
+   (angles.length?' 讲解'+angles.map(modelName).join('、')+'的空间角时，可在同一结构中选三点，第二点为顶点。用正视与侧视观察投影变化，空间角取自坐标。三点共线时用横看与沿轴。':''))
  },
  saveEntry:()=>{
   const ids=current(),route=$('#app').dataset.visual

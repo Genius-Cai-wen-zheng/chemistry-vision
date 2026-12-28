@@ -1,0 +1,2370 @@
+{
+ "started": "2026-12-27T13:59:22.182165+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/crystals.py --out work/seewo-audit/current",
+ "input": {
+  "src/solid.js": "4e6fb8667ec4c1f75c73a6a09950a272c757f0e597973360ba369c9bc5b5647c",
+  "src/cells.js": "866f5a6ed6e47a79b9d462f8b7841006fb1de834524fce0927062c6c44546c93",
+  "dist/data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "acceptance/crystals/basis.json": "50d7d98fe0418c8b8de909e6ff939d4d91de14287865f6dc4f59eabe11660007",
+  "acceptance/crystals/1010091.cif": "442c57bd5face615ac5dca65ef3cc93359b5e187d5019f01b8d272349f5076b1",
+  "acceptance/crystals/1010995.cif": "216c133127966921d83c9021752b886a1b96ff5ca9c47d19e143c1d0ea4ef017",
+  "acceptance/crystals/2022090.cif": "52ad8fb85cfc6aed584aa7778aafb69e06edf17a97d024af71f8e58564a1c774",
+  "acceptance/crystals/2300449.cif": "9641f6ae814b91f76c1ca302462e2d7dd730b031409fec3583d9b658918ee488",
+  "acceptance/crystals/2300702.cif": "342d889faac4def7e4051d28dd180d32c53588365d56b9b4c07e3a50e9050400",
+  "acceptance/crystals/3000228.cif": "aaf7ffab75f737f6bfde493c17ee3742eb3f79856f0632499036ba18880a687d",
+  "acceptance/crystals/4124842.cif": "300384aad4f179cad22d7cfbbf63e785330b3ce1b28465954e3b872f6115a7a2",
+  "acceptance/crystals/4307698.cif": "f118c7cfe37de7b76713b99be687ddd06253756efbc8ac8ff1f1fce0a484bb49",
+  "acceptance/crystals/5000216.cif": "d625eea1c308be603c645888beb1957de775713b79207aee366cd92a2092e155",
+  "acceptance/crystals/8107510.cif": "5da189e0b7f6a663995b9b9325daee649483f3883689f16243f4d3355471b98c",
+  "acceptance/crystals/9000490.cif": "fdd99db4336a56719bb59232d4e9e5eae32d053edb6aa417e164953b45493784",
+  "acceptance/crystals/9000965.cif": "26a570b996696a456f041b3ac196cf050926a74bd7e034e38623dca3e9367147",
+  "acceptance/crystals/9003308.cif": "78f4a515a6a034b3d3a0308bc7eb1bd9618fb04da99329bd96f68bbf19be8103",
+  "acceptance/crystals/9006587.cif": "5fc173ceb1b648b440fd8cf6d79354b6dc44828c61d06c87f8b2b39b99919275",
+  "acceptance/crystals/9007554.cif": "09986ae4a7be491b0f681952a7bc80fdf6752ca3d5b637ee0656be9e0c523099",
+  "acceptance/crystals/9007643.cif": "2a416c4a7169084ee2bd7e696b7209ee84cc3cd6f350ba8dccae4f901476c054",
+  "acceptance/crystals/9008789.cif": "c3193ecd7daca9ca791de17b5d652d3fb6798b702c65b6f5ef2971c0809043da",
+  "acceptance/crystals/9011079.cif": "fee76d4fc637ab706f92f3345044a893db4968979ce8e68d2013bd444a9904a9",
+  "acceptance/crystals/9011493.cif": "1c9412e46652cc21d0eaa6086e0d2c7227301d28474a9fc96740a24e01d11727",
+  "acceptance/crystals/9011577.cif": "2d4d20772a3d5fd084099ffa8216b6460bde97648dc4528b0e9e41363f8b3ec2",
+  "acceptance/crystals/9011924.cif": "e62e92e6d3e46537edbcb86d06834bbf6131f274d9547fdce6aa036d01eaf15c",
+  "acceptance/crystals/9011998.cif": "95dc2581030532665b9628c047407894b98f55bf67b74cb6f90f25bd18842f26",
+  "acceptance/crystals/9012001.cif": "3390cb7a27fa6f969bd8f8a4f0d8a6cf35c5e238e82582376b30d0fda0e13fe1",
+  "acceptance/crystals/9015208.cif": "68f2f63a8b093520c519b5628614f3377aa4d5c7baac1d983c59cbab1d70d042",
+  "acceptance/crystals/CO2-293.15.tsv": "d85888613e5b3068360a8fcc19de28de16320908fe6c01bc37a5a489e445d8e7",
+  "acceptance/crystals/CO2-298.15.tsv": "7b3a06a4256bd5bced787c1791d1b5446b7c594f61b85d556eab9f0b73b31b19"
+ },
+ "cases": [
+  {
+   "id": "B4-P106/CO2/293.15",
+   "severity": "P0",
+   "expected": "6.06 MPa 时的物态为 liquid。不能将常温下仅加压至该压力解释为直接制干冰。",
+   "actual": {
+    "row": {
+     "Temperature (K)": "293.150",
+     "Pressure (bar)": "60.6000",
+     "Density (mol/l)": "17.8261",
+     "Volume (l/mol)": "0.0560975",
+     "Internal Energy (kJ/mol)": "10.8367",
+     "Enthalpy (kJ/mol)": "11.1767",
+     "Entropy (J/mol*K)": "51.9214",
+     "Cv (J/mol*K)": "43.7752",
+     "Cp (J/mol*K)": "171.087",
+     "Sound Spd. (m/s)": "356.235",
+     "Joule-Thomson (K/bar)": "0.134778",
+     "Viscosity (uPa*s)": "68.6647",
+     "Therm. Cond. (W/m*K)": "0.0863531",
+     "Phase": "liquid"
+    },
+    "url": "https://webbook.nist.gov/cgi/fluid.cgi?T=293.15&PLow=60.6&PHigh=60.7&PInc=0.1&Applet=on&Digits=6&ID=C124389&Action=Data&Wide=on&Type=IsoTherm&RefState=DEF&TUnit=K&PUnit=bar&DUnit=mol%2Fl&HUnit=kJ%2Fmol&WUnit=m%2Fs&VisUnit=uPa*s&STUnit=N%2Fm",
+    "sha256": "d85888613e5b3068360a8fcc19de28de16320908fe6c01bc37a5a489e445d8e7"
+   },
+   "evidence": "crystals.json",
+   "steps": "对照 B4-P106 和 #lab/solid/CO2-dry 的来源说明，核 NIST Thermophysical Properties 的 60.6 bar 行。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "B4-P106/CO2/298.15",
+   "severity": "P0",
+   "expected": "6.06 MPa 时的物态为 vapor。不能将常温下仅加压至该压力解释为直接制干冰。",
+   "actual": {
+    "row": {
+     "Temperature (K)": "298.150",
+     "Pressure (bar)": "60.6000",
+     "Density (mol/l)": "4.44963",
+     "Volume (l/mol)": "0.224738",
+     "Internal Energy (kJ/mol)": "16.8570",
+     "Enthalpy (kJ/mol)": "18.2189",
+     "Entropy (J/mol*K)": "75.7473",
+     "Cv (J/mol*K)": "44.6497",
+     "Cp (J/mol*K)": "164.035",
+     "Sound Spd. (m/s)": "201.996",
+     "Joule-Thomson (K/bar)": "1.03216",
+     "Viscosity (uPa*s)": "18.1740",
+     "Therm. Cond. (W/m*K)": "0.0336881",
+     "Phase": "vapor"
+    },
+    "url": "https://webbook.nist.gov/cgi/fluid.cgi?T=298.15&PLow=60.6&PHigh=60.7&PInc=0.1&Applet=on&Digits=6&ID=C124389&Action=Data&Wide=on&Type=IsoTherm&RefState=DEF&TUnit=K&PUnit=bar&DUnit=mol%2Fl&HUnit=kJ%2Fmol&WUnit=m%2Fs&VisUnit=uPa*s&STUnit=N%2Fm",
+    "sha256": "7b3a06a4256bd5bced787c1791d1b5446b7c594f61b85d556eab9f0b73b31b19"
+   },
+   "evidence": "crystals.json",
+   "steps": "对照 B4-P106 和 #lab/solid/CO2-dry 的来源说明，核 NIST Thermophysical Properties 的 60.6 bar 行。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si",
+   "severity": "P0",
+   "expected": "核对 COD 晶胞、温度、空间群、化学计量、配位、键与近邻含义。",
+   "actual": {
+    "reference": {
+     "code": "9011998",
+     "url": "https://www.crystallography.net/cod/9011998.cif",
+     "doi": "10.1107/S0021889875010965",
+     "temperatureK": "298.15",
+     "group": "F d -3 m:1",
+     "number": 227,
+     "cell": [
+      5.430941,
+      5.430941,
+      5.430941,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "orthogonalization_A": [
+      [
+       5.430941,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       5.430941,
+       -0.0
+      ],
+      [
+       0.0,
+       0.0,
+       5.430941
+      ]
+     ],
+     "fractional": [
+      [
+       "Si",
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       "Si",
+       0.0,
+       0.5,
+       0.5
+      ],
+      [
+       "Si",
+       0.25,
+       0.25,
+       0.25
+      ],
+      [
+       "Si",
+       0.25,
+       0.75,
+       0.75
+      ],
+      [
+       "Si",
+       0.5,
+       0.0,
+       0.5
+      ],
+      [
+       "Si",
+       0.5,
+       0.5,
+       0.0
+      ],
+      [
+       "Si",
+       0.75,
+       0.25,
+       0.75
+      ],
+      [
+       "Si",
+       0.75,
+       0.75,
+       0.25
+      ]
+     ],
+     "sha256": "95dc2581030532665b9628c047407894b98f55bf67b74cb6f90f25bd18842f26",
+     "gemmi": "0.7.5"
+    },
+    "source": "COD 9011998 · 298.15 K",
+    "cell": {
+     "lengths": [
+      5.430941,
+      5.430941,
+      5.430941
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Fd−3m",
+     "number": 227,
+     "condition": "298.15 K"
+    },
+    "condition": "按金刚石型结构展开。图中立方体是常规晶胞，截取边界处的原子在完整晶体中同样为四配位。教材第 111 页第 7 题中的小立方体用来定位一组近邻。",
+    "links": [
+     [
+      6,
+      1,
+      1
+     ],
+     [
+      6,
+      3,
+      1
+     ],
+     [
+      7,
+      3,
+      1
+     ],
+     [
+      7,
+      5,
+      1
+     ],
+     [
+      8,
+      6,
+      1
+     ],
+     [
+      9,
+      6,
+      1
+     ],
+     [
+      10,
+      7,
+      1
+     ],
+     [
+      11,
+      7,
+      1
+     ],
+     [
+      12,
+      8,
+      1
+     ],
+     [
+      12,
+      10,
+      1
+     ],
+     [
+      13,
+      9,
+      1
+     ],
+     [
+      13,
+      11,
+      1
+     ],
+     [
+      15,
+      12,
+      1
+     ],
+     [
+      16,
+      12,
+      1
+     ],
+     [
+      16,
+      13,
+      1
+     ],
+     [
+      17,
+      13,
+      1
+     ]
+    ],
+    "maxResidual_over_a": 0,
+    "cellCounts": {
+     "Si": 8.0
+    },
+    "netCharge": 0,
+    "siteCount": 18,
+    "coordinationDistance_over_a": {
+     "Si": [
+      [
+       0.4330127,
+       0.4330127,
+       0.4330127,
+       0.4330127
+      ],
+      [
+       0.4330127,
+       0.4330127,
+       0.4330127,
+       0.4330127
+      ],
+      [
+       0.4330127,
+       0.4330127,
+       0.4330127,
+       0.4330127
+      ],
+      [
+       0.4330127,
+       0.4330127,
+       0.4330127,
+       0.4330127
+      ],
+      [
+       0.4330127,
+       0.4330127,
+       0.4330127,
+       0.4330127
+      ],
+      [
+       0.4330127,
+       0.4330127,
+       0.4330127,
+       0.4330127
+      ],
+      [
+       0.4330127,
+       0.4330127,
+       0.4330127,
+       0.4330127
+      ],
+      [
+       0.4330127,
+       0.4330127,
+       0.4330127,
+       0.4330127
+      ]
+     ]
+    }
+   },
+   "evidence": "crystals.json",
+   "steps": "python -B acceptance/crystals.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg",
+   "severity": "P0",
+   "expected": "核对 COD 晶胞、温度、空间群、化学计量、配位、键与近邻含义。",
+   "actual": {
+    "reference": {
+     "code": "9012001",
+     "url": "https://www.crystallography.net/cod/9012001.cif",
+     "doi": "10.1063/1.1698520",
+     "temperatureK": "298.15",
+     "group": "P 63/m m c",
+     "number": 194,
+     "cell": [
+      3.2093,
+      3.2093,
+      5.2103,
+      90.0,
+      90.0,
+      120.0
+     ],
+     "orthogonalization_A": [
+      [
+       3.2093,
+       -1.6046499999999992,
+       0.0
+      ],
+      [
+       0.0,
+       2.779335328365399,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       5.2103
+      ]
+     ],
+     "fractional": [
+      [
+       "Mg",
+       0.333333333,
+       0.666666667,
+       0.25
+      ],
+      [
+       "Mg",
+       0.666666667,
+       0.333333333,
+       0.75
+      ]
+     ],
+     "sha256": "3390cb7a27fa6f969bd8f8a4f0d8a6cf35c5e238e82582376b30d0fda0e13fe1",
+     "gemmi": "0.7.5"
+    },
+    "source": "COD 9012001 · 298.15 K",
+    "cell": {
+     "lengths": [
+      3.2093,
+      3.2093,
+      5.2103
+     ],
+     "angles": [
+      90,
+      90,
+      120
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "P6₃/mmc",
+     "number": 194,
+     "condition": "298.15 K"
+    },
+    "condition": "基矢 a、b 夹角为 120°。原点平移到镁原子，另一原子的分数坐标为 (⅔, ⅓, ½)。实验晶格的 c/a 约为 1.624，斜向近邻比同层近邻稍近。连线涵盖这两组近邻。",
+    "links": [
+     [
+      2,
+      1,
+      "近邻"
+     ],
+     [
+      3,
+      2,
+      "近邻"
+     ],
+     [
+      4,
+      1,
+      "近邻"
+     ],
+     [
+      5,
+      3,
+      "近邻"
+     ],
+     [
+      6,
+      1,
+      "近邻"
+     ],
+     [
+      6,
+      2,
+      "近邻"
+     ],
+     [
+      7,
+      2,
+      "近邻"
+     ],
+     [
+      7,
+      3,
+      "近邻"
+     ],
+     [
+      8,
+      1,
+      "近邻"
+     ],
+     [
+      8,
+      2,
+      "近邻"
+     ],
+     [
+      8,
+      4,
+      "近邻"
+     ],
+     [
+      8,
+      6,
+      "近邻"
+     ],
+     [
+      9,
+      2,
+      "近邻"
+     ],
+     [
+      9,
+      3,
+      "近邻"
+     ],
+     [
+      9,
+      5,
+      "近邻"
+     ],
+     [
+      9,
+      7,
+      "近邻"
+     ]
+    ],
+    "maxResidual_over_a": 5.77350190927372e-10,
+    "cellCounts": {
+     "Mg": 2.0
+    },
+    "netCharge": 0,
+    "siteCount": 9,
+    "coordinationDistance_over_a": {
+     "Mg": [
+      [
+       0.9961284,
+       0.9961284,
+       0.9961284,
+       0.9961284,
+       0.9961284,
+       0.9961284,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.9961284,
+       0.9961284,
+       0.9961284,
+       0.9961284,
+       0.9961284,
+       0.9961284,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "evidence": "crystals.json",
+   "steps": "python -B acceptance/crystals.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3",
+   "severity": "P0",
+   "expected": "核对 COD 晶胞、温度、空间群、化学计量、配位、键与近邻含义。",
+   "actual": {
+    "reference": {
+     "code": "4124842",
+     "url": "https://www.crystallography.net/cod/4124842.cif",
+     "doi": null,
+     "temperatureK": null,
+     "group": "P m -3 m",
+     "number": 221,
+     "cell": [
+      4.0335,
+      4.0335,
+      4.0335,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "orthogonalization_A": [
+      [
+       4.0335,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       4.0335,
+       -0.0
+      ],
+      [
+       0.0,
+       0.0,
+       4.0335
+      ]
+     ],
+     "fractional": [
+      [
+       "Ba",
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       "O",
+       0.0,
+       0.5,
+       0.5
+      ],
+      [
+       "O",
+       0.5,
+       0.0,
+       0.5
+      ],
+      [
+       "O",
+       0.5,
+       0.5,
+       0.0
+      ],
+      [
+       "Ti",
+       0.5,
+       0.5,
+       0.5
+      ]
+     ],
+     "sha256": "300384aad4f179cad22d7cfbbf63e785330b3ce1b28465954e3b872f6115a7a2",
+     "gemmi": "0.7.5"
+    },
+    "source": "COD 4124842 · 高温立方相",
+    "cell": {
+     "lengths": [
+      4.0335,
+      4.0335,
+      4.0335
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Pm−3m",
+     "number": 221,
+     "condition": "高温立方相"
+    },
+    "condition": "采用高温相的立方平均结构，所引晶体学条目未列具体温度。室温常见四方相存在偏移，不能用这里的中心对称立方相解释压电性。连线只标记 Ti 与近邻 O 的位置关系。",
+    "links": [
+     [
+      8,
+      3,
+      "近邻"
+     ],
+     [
+      8,
+      6,
+      "近邻"
+     ],
+     [
+      8,
+      7,
+      "近邻"
+     ],
+     [
+      9,
+      8,
+      "近邻"
+     ],
+     [
+      10,
+      8,
+      "近邻"
+     ],
+     [
+      13,
+      8,
+      "近邻"
+     ]
+    ],
+    "maxResidual_over_a": 0,
+    "cellCounts": {
+     "Ba²⁺": 1.0,
+     "O²⁻": 3.0,
+     "Ti⁴⁺": 1.0
+    },
+    "netCharge": 0,
+    "siteCount": 15,
+    "coordinationDistance_over_a": {
+     "Ba²⁺": [
+      [
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068
+      ]
+     ],
+     "O²⁻": [
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.5,
+       0.5
+      ]
+     ],
+     "Ti⁴⁺": [
+      [
+       0.5,
+       0.5,
+       0.5,
+       0.5,
+       0.5,
+       0.5
+      ]
+     ]
+    },
+    "oxygenOtherNeighbors": "另有 4 个 Ba²⁺，距离 a/√2"
+   },
+   "evidence": "crystals.json",
+   "steps": "python -B acceptance/crystals.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry",
+   "severity": "P0",
+   "expected": "核对 COD 晶胞、温度、空间群、化学计量、配位、键与近邻含义。",
+   "actual": {
+    "reference": {
+     "code": "9007643",
+     "url": "https://www.crystallography.net/cod/9007643.cif",
+     "doi": "10.1107/S0567740880009879",
+     "temperatureK": "150",
+     "group": "P a -3",
+     "number": 205,
+     "cell": [
+      5.624,
+      5.624,
+      5.624,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "orthogonalization_A": [
+      [
+       5.624,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       5.624,
+       -0.0
+      ],
+      [
+       0.0,
+       0.0,
+       5.624
+      ]
+     ],
+     "fractional": [
+      [
+       "C",
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       "C",
+       0.0,
+       0.5,
+       0.5
+      ],
+      [
+       "C",
+       0.5,
+       0.0,
+       0.5
+      ],
+      [
+       "C",
+       0.5,
+       0.5,
+       0.0
+      ],
+      [
+       "O",
+       0.1185,
+       0.1185,
+       0.1185
+      ],
+      [
+       "O",
+       0.1185,
+       0.3815,
+       0.6185
+      ],
+      [
+       "O",
+       0.3815,
+       0.6185,
+       0.1185
+      ],
+      [
+       "O",
+       0.3815,
+       0.8815,
+       0.6185
+      ],
+      [
+       "O",
+       0.6185,
+       0.1185,
+       0.3815
+      ],
+      [
+       "O",
+       0.6185,
+       0.3815,
+       0.8815
+      ],
+      [
+       "O",
+       0.8815,
+       0.6185,
+       0.3815
+      ],
+      [
+       "O",
+       0.8815,
+       0.8815,
+       0.8815
+      ]
+     ],
+     "sha256": "2a416c4a7169084ee2bd7e696b7209ee84cc3cd6f350ba8dccae4f901476c054",
+     "gemmi": "0.7.5"
+    },
+    "source": "COD 9007643 · 150 K",
+    "cell": {
+     "lengths": [
+      5.624,
+      5.624,
+      5.624
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Pa−3",
+     "number": 205,
+     "condition": "150 K"
+    },
+    "condition": "低压相的衍射平均位置。氧位点 (0.11850, 0.11850, 0.11850) 及其对称等价点给出 C—O 间距约 1.154 Å。不要与气相分子模型的 1.162 Å 混用。边界保留完整分子，剖切与筛选都按分子中心。常温仅加压至 6.06 MPa 不能直接得到干冰。",
+    "links": [
+     [
+      2,
+      1,
+      2
+     ],
+     [
+      3,
+      1,
+      2
+     ],
+     [
+      5,
+      4,
+      2
+     ],
+     [
+      6,
+      4,
+      2
+     ],
+     [
+      8,
+      7,
+      2
+     ],
+     [
+      9,
+      7,
+      2
+     ],
+     [
+      11,
+      10,
+      2
+     ],
+     [
+      12,
+      10,
+      2
+     ],
+     [
+      14,
+      13,
+      2
+     ],
+     [
+      15,
+      13,
+      2
+     ],
+     [
+      17,
+      16,
+      2
+     ],
+     [
+      18,
+      16,
+      2
+     ],
+     [
+      20,
+      19,
+      2
+     ],
+     [
+      21,
+      19,
+      2
+     ],
+     [
+      23,
+      22,
+      2
+     ],
+     [
+      24,
+      22,
+      2
+     ],
+     [
+      26,
+      25,
+      2
+     ],
+     [
+      27,
+      25,
+      2
+     ],
+     [
+      29,
+      28,
+      2
+     ],
+     [
+      30,
+      28,
+      2
+     ],
+     [
+      32,
+      31,
+      2
+     ],
+     [
+      33,
+      31,
+      2
+     ],
+     [
+      35,
+      34,
+      2
+     ],
+     [
+      36,
+      34,
+      2
+     ],
+     [
+      38,
+      37,
+      2
+     ],
+     [
+      39,
+      37,
+      2
+     ],
+     [
+      41,
+      40,
+      2
+     ],
+     [
+      42,
+      40,
+      2
+     ]
+    ],
+    "maxResidual_over_a": 9.614813431917819e-17,
+    "cellCounts": {
+     "C": 4.0,
+     "O": 8.0
+    },
+    "netCharge": 0,
+    "siteCount": 42,
+    "CO_A": [
+     1.1543148683994326,
+     1.1543148683994333
+    ],
+    "OCO_deg": [
+     179.99999914622634,
+     180.0
+    ],
+    "centers": 14,
+    "coordinationDistance_over_a": {
+     "C": [
+      [
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068
+      ],
+      [
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068
+      ],
+      [
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068
+      ],
+      [
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068,
+       0.7071068
+      ]
+     ]
+    }
+   },
+   "evidence": "crystals.json",
+   "steps": "python -B acceptance/crystals.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/1/whole/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 18,
+    "labels": {
+     "Si": 18
+    },
+    "bonds": 16,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 1、剖切 False、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/1/whole/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 18,
+    "labels": {
+     "Si": 18
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 1、剖切 False、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/1/whole/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 8,
+    "labels": {
+     "Si": 8
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 1、剖切 False、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/1/whole/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 6,
+    "labels": {
+     "Si": 6
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 1、剖切 False、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/1/whole/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 4,
+    "labels": {
+     "Si": 4
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 1、剖切 False、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/1/half/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 11,
+    "labels": {
+     "Si": 11
+    },
+    "bonds": 8,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 1、剖切 True、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/1/half/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 11,
+    "labels": {
+     "Si": 11
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 1、剖切 True、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/1/half/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 4,
+    "labels": {
+     "Si": 4
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 1、剖切 True、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/1/half/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 5,
+    "labels": {
+     "Si": 5
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 1、剖切 True、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/1/half/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 2,
+    "labels": {
+     "Si": 2
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 1、剖切 True、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/2/whole/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 95,
+    "labels": {
+     "Si": 95
+    },
+    "bonds": 128,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 2、剖切 False、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/2/whole/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 95,
+    "labels": {
+     "Si": 95
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 2、剖切 False、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/2/whole/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 27,
+    "labels": {
+     "Si": 27
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 2、剖切 False、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/2/whole/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 36,
+    "labels": {
+     "Si": 36
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 2、剖切 False、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/2/whole/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 32,
+    "labels": {
+     "Si": 32
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 2、剖切 False、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/2/half/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 54,
+    "labels": {
+     "Si": 54
+    },
+    "bonds": 64,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 2、剖切 True、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/2/half/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 54,
+    "labels": {
+     "Si": 54
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 2、剖切 True、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/2/half/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 18,
+    "labels": {
+     "Si": 18
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 2、剖切 True、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/2/half/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 20,
+    "labels": {
+     "Si": 20
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 2、剖切 True、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Si/2/half/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 16,
+    "labels": {
+     "Si": 16
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Si。设置重复数 2、剖切 True、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/1/whole/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 9,
+    "labels": {
+     "Mg": 9
+    },
+    "bonds": 16,
+    "edges": 12,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 1、剖切 False、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/1/whole/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 9,
+    "labels": {
+     "Mg": 9
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 1、剖切 False、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/1/whole/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 8,
+    "labels": {
+     "Mg": 8
+    },
+    "bonds": 10,
+    "edges": 12,
+    "maxResidual_over_a": 2.482534153247273e-16
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 1、剖切 False、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/1/whole/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 1,
+    "labels": {
+     "Mg": 1
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 1、剖切 False、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/1/half/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 5,
+    "labels": {
+     "Mg": 5
+    },
+    "bonds": 8,
+    "edges": 12,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 1、剖切 True、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/1/half/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 5,
+    "labels": {
+     "Mg": 5
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 1、剖切 True、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/1/half/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 4,
+    "labels": {
+     "Mg": 4
+    },
+    "bonds": 5,
+    "edges": 12,
+    "maxResidual_over_a": 2.482534153247273e-16
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 1、剖切 True、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/1/half/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 1,
+    "labels": {
+     "Mg": 1
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 1、剖切 True、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/2/whole/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 35,
+    "labels": {
+     "Mg": 35
+    },
+    "bonds": 106,
+    "edges": 27,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 2、剖切 False、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/2/whole/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 35,
+    "labels": {
+     "Mg": 35
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 2、剖切 False、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/2/whole/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 27,
+    "labels": {
+     "Mg": 27
+    },
+    "bonds": 48,
+    "edges": 27,
+    "maxResidual_over_a": 4.965068306494546e-16
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 2、剖切 False、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/2/whole/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 8,
+    "labels": {
+     "Mg": 8
+    },
+    "bonds": 10,
+    "edges": 27,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 2、剖切 False、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/2/half/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 22,
+    "labels": {
+     "Mg": 22
+    },
+    "bonds": 61,
+    "edges": 27,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 2、剖切 True、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/2/half/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 22,
+    "labels": {
+     "Mg": 22
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 2、剖切 True、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/2/half/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 18,
+    "labels": {
+     "Mg": 18
+    },
+    "bonds": 32,
+    "edges": 27,
+    "maxResidual_over_a": 4.965068306494546e-16
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 2、剖切 True、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/Mg/2/half/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 4,
+    "labels": {
+     "Mg": 4
+    },
+    "bonds": 5,
+    "edges": 27,
+    "maxResidual_over_a": 5.77350190927372e-10
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/Mg。设置重复数 2、剖切 True、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/1/whole/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 42,
+    "labels": {
+     "C": 14,
+     "O": 28
+    },
+    "bonds": 28,
+    "edges": 12,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 1、剖切 False、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/1/whole/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 42,
+    "labels": {
+     "C": 14,
+     "O": 28
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 1、剖切 False、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/1/whole/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 24,
+    "labels": {
+     "C": 8,
+     "O": 16
+    },
+    "bonds": 16,
+    "edges": 12,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 1、剖切 False、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/1/whole/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 18,
+    "labels": {
+     "C": 6,
+     "O": 12
+    },
+    "bonds": 12,
+    "edges": 12,
+    "maxResidual_over_a": 5.551115123125783e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 1、剖切 False、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/1/half/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 27,
+    "labels": {
+     "C": 9,
+     "O": 18
+    },
+    "bonds": 18,
+    "edges": 12,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 1、剖切 True、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/1/half/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 27,
+    "labels": {
+     "C": 9,
+     "O": 18
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 1、剖切 True、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/1/half/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 12,
+    "labels": {
+     "C": 4,
+     "O": 8
+    },
+    "bonds": 8,
+    "edges": 12,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 1、剖切 True、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/1/half/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 15,
+    "labels": {
+     "C": 5,
+     "O": 10
+    },
+    "bonds": 10,
+    "edges": 12,
+    "maxResidual_over_a": 5.551115123125783e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 1、剖切 True、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/2/whole/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 189,
+    "labels": {
+     "C": 63,
+     "O": 126
+    },
+    "bonds": 126,
+    "edges": 27,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 2、剖切 False、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/2/whole/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 189,
+    "labels": {
+     "C": 63,
+     "O": 126
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 2、剖切 False、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/2/whole/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 81,
+    "labels": {
+     "C": 27,
+     "O": 54
+    },
+    "bonds": 54,
+    "edges": 27,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 2、剖切 False、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/2/whole/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 108,
+    "labels": {
+     "C": 36,
+     "O": 72
+    },
+    "bonds": 72,
+    "edges": 27,
+    "maxResidual_over_a": 5.551115123125783e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 2、剖切 False、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/2/half/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 114,
+    "labels": {
+     "C": 38,
+     "O": 76
+    },
+    "bonds": 76,
+    "edges": 27,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 2、剖切 True、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/2/half/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 114,
+    "labels": {
+     "C": 38,
+     "O": 76
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 2、剖切 True、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/2/half/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 54,
+    "labels": {
+     "C": 18,
+     "O": 36
+    },
+    "bonds": 36,
+    "edges": 27,
+    "maxResidual_over_a": 9.614813431917819e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 2、剖切 True、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/CO2-dry/2/half/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 60,
+    "labels": {
+     "C": 20,
+     "O": 40
+    },
+    "bonds": 40,
+    "edges": 27,
+    "maxResidual_over_a": 5.551115123125783e-17
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/CO2-dry。设置重复数 2、剖切 True、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/1/whole/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 15,
+    "labels": {
+     "Ba²⁺": 8,
+     "O²⁻": 6,
+     "Ti⁴⁺": 1
+    },
+    "bonds": 6,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 1、剖切 False、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/1/whole/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 15,
+    "labels": {
+     "Ba²⁺": 8,
+     "O²⁻": 6,
+     "Ti⁴⁺": 1
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 1、剖切 False、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/1/whole/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 8,
+    "labels": {
+     "Ba²⁺": 8
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 1、剖切 False、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/1/whole/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 6,
+    "labels": {
+     "O²⁻": 6
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 1、剖切 False、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/1/whole/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 1,
+    "labels": {
+     "Ti⁴⁺": 1
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 1、剖切 False、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/1/half/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 10,
+    "labels": {
+     "Ba²⁺": 4,
+     "O²⁻": 5,
+     "Ti⁴⁺": 1
+    },
+    "bonds": 5,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 1、剖切 True、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/1/half/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 10,
+    "labels": {
+     "Ba²⁺": 4,
+     "O²⁻": 5,
+     "Ti⁴⁺": 1
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 1、剖切 True、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/1/half/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 4,
+    "labels": {
+     "Ba²⁺": 4
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 1、剖切 True、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/1/half/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 5,
+    "labels": {
+     "O²⁻": 5
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 1、剖切 True、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/1/half/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 1,
+    "labels": {
+     "Ti⁴⁺": 1
+    },
+    "bonds": 0,
+    "edges": 12,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 1、剖切 True、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/2/whole/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 71,
+    "labels": {
+     "Ba²⁺": 27,
+     "O²⁻": 36,
+     "Ti⁴⁺": 8
+    },
+    "bonds": 48,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 2、剖切 False、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/2/whole/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 71,
+    "labels": {
+     "Ba²⁺": 27,
+     "O²⁻": 36,
+     "Ti⁴⁺": 8
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 2、剖切 False、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/2/whole/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 27,
+    "labels": {
+     "Ba²⁺": 27
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 2、剖切 False、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/2/whole/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 36,
+    "labels": {
+     "O²⁻": 36
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 2、剖切 False、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/2/whole/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 8,
+    "labels": {
+     "Ti⁴⁺": 8
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 2、剖切 False、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/2/half/all/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 42,
+    "labels": {
+     "Ba²⁺": 18,
+     "O²⁻": 20,
+     "Ti⁴⁺": 4
+    },
+    "bonds": 24,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 2、剖切 True、晶胞位置 all、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/2/half/all/unlinked",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 42,
+    "labels": {
+     "Ba²⁺": 18,
+     "O²⁻": 20,
+     "Ti⁴⁺": 4
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 2、剖切 True、晶胞位置 all、连线 False。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/2/half/corner/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 18,
+    "labels": {
+     "Ba²⁺": 18
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 2、剖切 True、晶胞位置 corner、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/2/half/face/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 20,
+    "labels": {
+     "O²⁻": 20
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 2、剖切 True、晶胞位置 face、连线 True。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/BaTiO3/2/half/body/links",
+   "severity": "P0",
+   "expected": "晶胞变换后各可见粒子、筛选类别、棱边和近邻连接与独立展开一致。",
+   "actual": {
+    "visible": 4,
+    "labels": {
+     "Ti⁴⁺": 4
+    },
+    "bonds": 0,
+    "edges": 27,
+    "maxResidual_over_a": 0
+   },
+   "evidence": "crystals.json",
+   "steps": "进入 #lab/solid/BaTiO3。设置重复数 2、剖切 True、晶胞位置 body、连线 True。",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "040ff1d015bc538d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "crystal_data.py": "e4b778a508e2a5e813bc71afd53794888dd8127e51ed58511592295883450661",
+  "crystals.py": "c8c15c4e7e95b4d54b976f0687f05b525eb27ba47a394d4a3407084cf30245ad",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "从原始 CIF 等效展开后独立取晶胞，验证 4 种新增晶体单胞及扩展、剖切、全视图、位置筛选与连线。检查晶体模型生成程序的输出，真实浏览器与 GLB 在其他项分别检验。",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "040ff1d015bc538d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 78
+ },
+ "finished": "2026-12-27T13:59:24.190557+00:00"
+}

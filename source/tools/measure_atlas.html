@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>三维核对册 · 化学视界</title>
+<style>{{style}}</style>
+</head>
+<body>
+<header class="mast">
+ <div class="brand"><span class="brandmark" data-i="Box"></span><b>化学视界</b><i></i>三维核对册</div>
+ <button id="openLibrary"><span data-i="Search"></span>选模型</button>
+ <span class="spacer"></span>
+ <button id="how" aria-label="核对方法"><span data-i="CircleHelp"></span><span>核对方法</span></button>
+ <button id="data" class="mint"><span data-i="FileDown"></span><span>导出记录</span></button>
+</header>
+<div id="surface">
+ <aside id="sidebar" aria-label="模型目录">
+  <div class="lead"><b>结构目录</b><span id="count"></span><button id="closeList" aria-label="收起目录" data-i="X"></button></div>
+  <div class="finder"><span data-i="Search"></span><input id="find" aria-label="搜索结构" type="search" placeholder="名称、化学式、编号" spellcheck="false" autocomplete="off"></div>
+  <div class="segments categories" aria-label="模型类别" role="group">
+   <button data-filter="all" aria-pressed="true">全部</button><button data-filter="mol">分子</button><button data-filter="solid">晶体与离子</button>
+  </div>
+  <div id="items" aria-label="结构列表"></div>
+  <div class="itemNav"><button id="prev"><span data-i="ChevronLeft"></span>上一个</button><button id="next">下一个<span data-i="ChevronRight"></span></button></div>
+ </aside>
+ <main>
+  <section class="viewer" aria-label="三维文件">
+   <div class="headline"><div><div id="cat" class="small"></div><h1 id="name"></h1></div>
+    <div class="segments mode" aria-label="显示模式" role="group">
+     <button data-act="solid" aria-pressed="true"><span data-i="Box"></span>实体</button><button data-act="grid"><span data-i="Grid3x3"></span>网格</button>
+    </div>
+   </div>
+   <div class="frame">
+    <div id="meshStatus" role="status">正在核对原始三维文件</div>
+    <div id="mesh"></div>
+    <div class="direct"><span data-i="Hand"></span>拖动旋转　双指缩放</div>
+    <div id="level"></div>
+   </div>
+   <div class="toolbar" aria-label="模型操作" role="group">
+    <div><button data-act="left" aria-label="向左旋转" data-i="ArrowLeft"></button><button data-act="right" aria-label="向右旋转" data-i="ArrowRight"></button><button data-act="up" aria-label="向上旋转" data-i="ArrowUp"></button><button data-act="down" aria-label="向下旋转" data-i="ArrowDown"></button></div>
+    <div><button data-act="far" aria-label="缩小" data-i="ZoomOut"></button><button data-act="near" aria-label="放大" data-i="ZoomIn"></button><button data-act="home"><span data-i="RotateCcw"></span>复位</button></div>
+   </div>
+   <div class="fileBar">
+    <div id="meshFacts"></div>
+    <button id="glb" class="primary"><span data-i="Download"></span>保存 GLB</button>
+   </div>
+  </section>
+  <section class="record" aria-label="独立抽查">
+   <div class="cap"><h2>选点复核</h2><div class="ok" id="check" role="status"></div></div>
+   <div class="readings">
+    <div id="sample"></div>
+    <div class="metrics" id="measures"></div>
+    <div id="note"></div>
+    <section class="resource"><h3><span data-i="BookOpen"></span>教材关联</h3><div id="book"></div></section>
+    <section class="resource"><h3><span data-i="Waypoints"></span>结构来源</h3><div id="origin"></div></section>
+   </div>
+   <footer><button id="detail"><span data-i="ScanLine"></span>查看坐标与核对记录<span data-i="ChevronRight"></span></button></footer>
+  </section>
+ </main>
+</div>
+<dialog id="modal">
+ <div class="caption"><h2 id="topic"></h2><button id="dismiss" data-i="X" aria-label="关闭"></button></div>
+ <article id="details"></article>
+</dialog>
+<noscript>请使用允许本地 JavaScript 的浏览器查看此记录。</noscript>
+<script type="application/json" id="records">{{payload}}</script>
+<script>{{script}}</script>
+</body>
+</html>

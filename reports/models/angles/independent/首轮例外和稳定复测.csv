@@ -1,0 +1,6 @@
+﻿模型 ID,首轮记录,首轮投影,首轮点序,首轮实际读数,稳定复测点序,稳定复测投影,稳定两点结果,稳定三点结果,复测结果,复测截图
+mol/HCl,point selection,perspective,1-2,氯化氢 HCl 透视 球棍 比例 棍状 Cl 氯 H 氢,1-2,orthographic,Cl·#1 — H·#2　127.5 pm　再选一点测角,双原子，不进入三点模式,通过,retake-HCl.png
+mol/I2,point selection,perspective,1-2,碘分子 I₂ 透视 球棍 比例 棍状 I 碘 自动旋转,1-2,orthographic,I·#1 — I·#2　266.6 pm　再选一点测角,双原子，不进入三点模式,通过,retake-I2.png
+mol/HCN,missing controls,perspective,2-1-3,氰化氢 HCN 透视 球棍 比例 棍状 C 碳 N 氮,2-1-3,orthographic,N·#2 — C·#1　115.6 pm　再选一点测角,N·#2 — C·#1 — H·#3　空间角 180.0°,通过,retake-HCN.png
+mol/H2Te,missing controls,perspective,2-1-3,碲化氢 H₂Te 透视 球棍 比例 棍状 Te 碲 H 氢,2-1-3,orthographic,H·#2 — Te·#1　165.1 pm　再选一点测角,H·#2 — Te·#1 — H·#3　空间角 90.3°,通过,retake-H2Te.png
+mol/HgCl2,missing controls,perspective,1-2-3,气态二氯化汞 HgCl₂ 透视 球棍 比例 棍状 Cl 氯 Hg 汞,1-2-3,orthographic,Cl·#1 — Hg·#2　225.7 pm　再选一点测角,Cl·#1 — Hg·#2 — Cl·#3　空间角 180.0°,通过,retake-HgCl2.png

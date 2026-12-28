@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {measuredViews} from './measureView'
 import {pickLabels} from './pickLabels'
 import {renderer as rayRenderer,shellDepth,rodDepth} from './raycast'
 import {touchDrag,clamp,getStore,setStore,scenePaused} from './core'
@@ -191,10 +192,12 @@ function softwareDevice(gl){
 export function viewer(root,d,o,pick){
  let emphasis=[],partner=null,isMirror=false,leader=true
  function rotate(delta){
+  stopView()
   q.premultiply(delta).normalize()
   partner?.turn(delta,isMirror)
   dirty=true
  }
+ let glide=null,viewComplete=null
  let L=layout(d,o),q=L.q.clone(),scale=1,width=0,height=0,s=1,rotating=!!o.spin,dirty=true,selected=[],gl=null,group,software,frame,labels=!!o.labels,axis=!!o.axis
  let canvas=document.createElement('canvas')
  const overlay=document.createElement('canvas')
@@ -203,6 +206,7 @@ export function viewer(root,d,o,pick){
  orthographic.position.z=110
  let {eye,extent}=lens(L,!!o.perspective)
  function projection(enabled){
+  stopView()
   const view=lens(L,enabled);eye=view.eye;extent=view.extent
   root.dataset.projection=enabled?'perspective':'orthographic'
   dirty=true
@@ -372,21 +376,46 @@ export function viewer(root,d,o,pick){
    oc.beginPath();oc.moveTo(t.x,t.y);oc.lineTo(p.x,p.y);oc.lineWidth=1;oc.strokeStyle=c;oc.stroke();label(p.x,p.y,'xyz'[i],c,'#ffffffd0')
   }
  }
+ function orient([goal,k],clock,done){
+  stopView()
+  viewComplete=done
+  glide={from:q.clone(),goal,k,scale,clock}
+ }
+ function stopView(){
+  glide=null
+  if(viewComplete){
+   const finish=viewComplete
+   viewComplete=null
+   finish()
+  }
+ }
+ function stopPair(){stopView();partner?.stopView()}
  let last=0;function loop(now){
+  if(glide){
+   if(scenePaused()||pointers.size||partner?.held())stopView()
+   else{
+    const t=glide.clock(now),e=t*t*(3-2*t)
+    q.slerpQuaternions(glide.from,glide.goal,e).normalize()
+    scale=glide.scale+(glide.k-glide.scale)*e
+    if(t===1){q.copy(glide.goal);scale=glide.k;glide=null}
+    dirty=true
+   }
+  }
   if(rotating&&!scenePaused()&&!pointers.size&&(!partner||leader&&!partner.held())){
    rotate(new Q().setFromAxisAngle(vec(0,1),Math.min(66,now-(last||now))*.00053))
   }
   last=now
-  const moving=rotating||playing||pointers.size>0||partner?.held()
+  const moving=rotating||playing||glide!==null||pointers.size>0||partner?.held()
   if(dirty||grid>0&&!moving)draw(moving)
+  if(viewComplete&&!glide&&!dirty)stopView()
   if(!moving)previous=late=0
   frame=requestAnimationFrame(loop)
  }
  const pointers=new Map();let moved=false,orig=null
  function distance(){let [a,b]=Array.from(pointers.values());return Math.hypot(a.x-b.x,a.y-b.y)}
- function zoom(k,gesture=false){if(!Number.isFinite(k)||k<=0)return;scale=clamp(scale*k,.39,3.25);if(gesture)partner?.zoom(k);dirty=true}
+ function zoom(k,gesture=false){if(!Number.isFinite(k)||k<=0)return;stopPair();scale=clamp(scale*k,.39,3.25);if(gesture)partner?.zoom(k);dirty=true}
  function bind(){
- touchDrag(canvas);canvas.onpointerdown=e=>{if(e.button>0)return;canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});orig={x:e.clientX,y:e.clientY};moved=pointers.size!==1}
+ touchDrag(canvas);canvas.onpointerdown=e=>{if(e.button>0)return;stopPair();canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});orig={x:e.clientX,y:e.clientY};moved=pointers.size!==1}
  canvas.onpointermove=e=>{
   const old=pointers.get(e.pointerId);if(!old)return
   let prev=pointers.size===2?distance():0
@@ -423,6 +452,7 @@ export function viewer(root,d,o,pick){
  canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0014),true)},{passive:false})
  }
  function release(){
+  stopPair()
   for(const id of pointers.keys()){if(canvas.hasPointerCapture(id))canvas.releasePointerCapture(id)}
   pointers.clear();orig=null;moved=true
  }
@@ -477,14 +507,15 @@ export function viewer(root,d,o,pick){
   }
   dirty=true
  }
- return {moveAtoms,zoom,highlight,projection,nudge(direction){
+ return {moveAtoms,zoom,highlight,projection,orient,stopView,measureViews:(ids)=>measuredViews(L,ids,q),nudge(direction){
   const x=direction==='up'?1:direction==='down'?-1:0
   const y=direction==='left'?-1:direction==='right'?1:0
   if(x||y)rotate(new Q().setFromAxisAngle(vec(x,y,0),Math.PI/12))
  },turn(delta,mirror=false){
+  stopView()
   const adapted=delta.clone();if(mirror){adapted.y*=-1;adapted.z*=-1}
   q.premultiply(adapted).normalize();dirty=true
- },held(){return pointers.size>0},link(other,mirror,first){partner=other;isMirror=mirror;leader=first},reset(){release();q=L.q.clone();scale=1;dirty=true},spin(x){rotating=x},labels(x){labels=x;dirty=true},axis(x){axis=x;dirty=true},select(x){selected=x;dirty=true},pose(){return [q.clone(),scale]},restore([rot,z],paint=false){q=rot.clone();scale=z;dirty=true;if(paint)draw()},destroy(){
+ },held(){return pointers.size>0},link(other,mirror,first){stopView();partner=other;isMirror=mirror;leader=first},reset(){release();q=L.q.clone();scale=1;dirty=true},spin(x){stopView();rotating=x},labels(x){labels=x;dirty=true},axis(x){axis=x;dirty=true},select(x){stopView();selected=x;dirty=true},pose(){return [q.clone(),scale]},restore([rot,z],paint=false){stopView();q=rot.clone();scale=z;dirty=true;if(paint)draw()},destroy(){
  cancelAnimationFrame(frame);ro.disconnect();window.removeEventListener('blur',release);release();canvas.removeEventListener('webglcontextlost',lost);dropScene();gl?.forceContextLoss();canvas.remove();overlay.remove()
  }}
 }

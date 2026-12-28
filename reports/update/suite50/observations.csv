@@ -1,0 +1,185 @@
+﻿检查组,资源编号,严重度,初次结论,本次采用范围,原因或实测问题,对照批次
+angles-4k,3840x2160-H2O,P0,通过,本轮实测,,
+angles-4k,3840x2160-H2O/buttons,P2,通过,本轮实测,,
+angles-4k,3840x2160-double-left,P0,通过,本轮实测,,
+angles-4k,3840x2160-double-left/buttons,P2,通过,本轮实测,,
+angles-contact,Canvas-interruption-tap,P1,通过,本轮实测,,
+angles-contact,Canvas-interruption-key,P1,通过,本轮实测,,
+angles-contact,WebGL-interruption-tap,P1,通过,本轮实测,,
+angles-contact,WebGL-interruption-key,P1,通过,本轮实测,,
+angles-cpu,1024x600-H2O,P0,通过,本轮实测,,
+angles-cpu,1024x600-H2O/buttons,P2,通过,本轮实测,,
+angles-cpu,1024x600-double-left,P0,通过,本轮实测,,
+angles-cpu,1024x600-double-left/buttons,P2,通过,本轮实测,,
+angles-cpu,1366x768-H2O,P0,通过,本轮实测,,
+angles-cpu,1366x768-H2O/buttons,P2,通过,本轮实测,,
+angles-cpu,1366x768-double-left,P0,通过,本轮实测,,
+angles-cpu,1366x768-double-left/buttons,P2,通过,本轮实测,,
+angles-cpu,1920x1080-H2O,P0,通过,本轮实测,,
+angles-cpu,1920x1080-H2O/buttons,P2,通过,本轮实测,,
+angles-cpu,1920x1080-double-left,P0,通过,本轮实测,,
+angles-cpu,1920x1080-double-left/buttons,P2,通过,本轮实测,,
+angles-cpu,3840x2160-H2O,P1,失败,辅助留档,初轮以行框和内容高度差作为裁切预警。复查加入文本实际范围和各级裁切边界。,angles-4k
+angles-cpu,3840x2160-double-left,P1,失败,辅助留档,初轮以行框和内容高度差作为裁切预警。复查加入文本实际范围和各级裁切边界。,angles-4k
+angles-cpu,960x500-H2O,P0,通过,本轮实测,,
+angles-cpu,960x500-H2O/buttons,P2,通过,本轮实测,,
+angles-cpu,960x500-double-left,P0,通过,本轮实测,,
+angles-cpu,960x500-double-left/buttons,P2,通过,本轮实测,,
+angles-cpu,844x390-H2O,P0,通过,本轮实测,,
+angles-cpu,844x390-H2O/buttons,P2,通过,本轮实测,,
+angles-cpu,844x390-double-left,P0,通过,本轮实测,,
+angles-cpu,844x390-double-left/buttons,P2,通过,本轮实测,,
+angles-cpu,640x360-H2O,P0,通过,本轮实测,,
+angles-cpu,640x360-H2O/buttons,P2,通过,本轮实测,,
+angles-cpu,640x360-double-left,P0,通过,本轮实测,,
+angles-cpu,640x360-double-left/buttons,P2,通过,本轮实测,,
+angles-cpu,NH3,P0,通过,本轮实测,,
+angles-cpu,NH3/buttons,P2,通过,本轮实测,,
+angles-cpu,CH4,P0,通过,本轮实测,,
+angles-cpu,CH4/buttons,P2,通过,本轮实测,,
+angles-cpu,CO2,P0,通过,本轮实测,,
+angles-cpu,CO2/buttons,P2,通过,本轮实测,,
+angles-cpu,C6H6,P0,通过,本轮实测,,
+angles-cpu,C6H6/buttons,P2,通过,本轮实测,,
+angles-files,standalone,P1,失败,辅助留档,Firefox 初轮出现行框高度预警。复查实际文本范围和各级裁切边界。,angles-firefox
+angles-files,standalone/entry,P1,通过,本轮实测,,
+angles-files,sidecar-V02,P0,通过,本轮实测,,
+angles-files,sidecar-V02/buttons,P2,通过,本轮实测,,
+angles-files,sidecar-V02/entry,P1,通过,本轮实测,,
+angles-files,sidecar-V04,P1,失败,辅助留档,Firefox 初轮出现行框高度预警。复查实际文本范围和各级裁切边界。,angles-firefox
+angles-files,sidecar-V04/entry,P1,通过,本轮实测,,
+angles-files,lesson-p4,P0,通过,本轮实测,,
+angles-files,lesson-p4/buttons,P2,通过,本轮实测,,
+angles-files,lesson-p4/entry,P1,通过,本轮实测,,
+angles-files,lesson-p6,P0,通过,本轮实测,,
+angles-files,lesson-p6/buttons,P2,通过,本轮实测,,
+angles-files,lesson-p6/entry,P1,通过,本轮实测,,
+angles-firefox,standalone,P0,通过,本轮实测,,
+angles-firefox,standalone/buttons,P2,通过,本轮实测,,
+angles-firefox,standalone/entry,P1,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-firefox,sidecar-V02,P0,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-firefox,sidecar-V02/buttons,P2,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-firefox,sidecar-V02/entry,P1,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-firefox,sidecar-V04,P0,通过,本轮实测,,
+angles-firefox,sidecar-V04/buttons,P2,通过,本轮实测,,
+angles-firefox,sidecar-V04/entry,P1,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-firefox,lesson-p4,P0,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-firefox,lesson-p4/buttons,P2,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-firefox,lesson-p4/entry,P1,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-firefox,lesson-p6,P0,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-firefox,lesson-p6/buttons,P2,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-firefox,lesson-p6/entry,P1,通过,辅助留档,复查的相邻正例，保留首次结果，避免重复计数。,angles-files
+angles-fragments,solid-NaCl-inside,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-NaCl-inside/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-NaCl-cut,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-NaCl-cut/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-CsCl-inside,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-CsCl-inside/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-CsCl-cut,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-CsCl-cut/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-C-cut,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-C-cut/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-Fe-inside,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-Fe-inside/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-Fe-cut,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-Fe-cut/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-Si-cut,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-Si-cut/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-Mg-inside,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-Mg-inside/hint,P2,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-Mg-cut,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-Mg-cut/hint,P2,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-BaTiO3-inside,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-BaTiO3-inside/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-BaTiO3-cut,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-BaTiO3-cut/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-MgO-inside,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-MgO-inside/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-MgO-cut,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-MgO-cut/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-SiC-cut,P0,通过,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-fragments,solid-SiC-cut/hint,P2,失败,辅助留档,初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。,angles-sites
+angles-gpu,H2O,P0,通过,本轮实测,,
+angles-gpu,H2O/buttons,P2,通过,本轮实测,,
+angles-gpu,NH3,P0,通过,本轮实测,,
+angles-gpu,NH3/buttons,P2,通过,本轮实测,,
+angles-gpu,CH4,P0,通过,本轮实测,,
+angles-gpu,CH4/buttons,P2,通过,本轮实测,,
+angles-gpu,CO2,P0,通过,本轮实测,,
+angles-gpu,CO2/buttons,P2,通过,本轮实测,,
+angles-gpu,C6H6,P0,通过,本轮实测,,
+angles-gpu,C6H6/buttons,P2,通过,本轮实测,,
+angles-gpu,double-left,P0,通过,本轮实测,,
+angles-gpu,double-left/buttons,P2,通过,本轮实测,,
+angles-gpu,double-right,P0,通过,本轮实测,,
+angles-gpu,double-right/buttons,P2,通过,本轮实测,,
+angles-gpu,mirror,P0,通过,本轮实测,,
+angles-gpu,mirror/buttons,P2,通过,本轮实测,,
+angles-gpu,ortho-zoom,P0,通过,本轮实测,,
+angles-gpu,ortho-zoom/buttons,P2,通过,本轮实测,,
+angles-gpu,interrupt,P1,失败,辅助留档,高层触摸调用返回时已经结束转动，尚未满足打断条件。,angles-contact
+angles-gpu,two-H2,P0,通过,本轮实测,,
+angles-gpu,two-H2/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-N2,P0,通过,本轮实测,,
+angles-gpu,two-N2/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-O2,P0,通过,本轮实测,,
+angles-gpu,two-O2/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-Cl2,P0,通过,本轮实测,,
+angles-gpu,two-Cl2/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-HCl,P0,通过,本轮实测,,
+angles-gpu,two-HCl/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-HF,P0,通过,本轮实测,,
+angles-gpu,two-HF/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-CO,P0,通过,本轮实测,,
+angles-gpu,two-CO/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-NO,P0,通过,本轮实测,,
+angles-gpu,two-NO/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-ClO,P0,通过,本轮实测,,
+angles-gpu,two-ClO/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-F2,P0,通过,本轮实测,,
+angles-gpu,two-F2/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-Br2,P0,通过,本轮实测,,
+angles-gpu,two-Br2/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-I2,P0,通过,本轮实测,,
+angles-gpu,two-I2/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-HBr,P0,通过,本轮实测,,
+angles-gpu,two-HBr/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,two-HI,P0,通过,本轮实测,,
+angles-gpu,two-HI/hint,P2,失败,本轮实测,双原子模型提示继续点第三个原子。,
+angles-gpu,guidance/guides/使用指南.md,P2,通过,本轮实测,,
+angles-gpu,guidance/skill/references/visuals.md,P2,通过,本轮实测,,
+angles-gpu,guidance/skill/references/html.md,P2,通过,本轮实测,,
+angles-sites,solid-NaCl-inside,P0,通过,本轮实测,,
+angles-sites,solid-NaCl-inside/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-NaCl-cut,P0,通过,本轮实测,,
+angles-sites,solid-NaCl-cut/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-CsCl-inside,P0,通过,本轮实测,,
+angles-sites,solid-CsCl-inside/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-CsCl-cut,P0,通过,本轮实测,,
+angles-sites,solid-CsCl-cut/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-C-cut,P0,通过,本轮实测,,
+angles-sites,solid-C-cut/hint,P2,失败,本轮实测,当前可见 2 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-Fe-inside,P0,通过,本轮实测,,
+angles-sites,solid-Fe-inside/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-Fe-cut,P0,通过,本轮实测,,
+angles-sites,solid-Fe-cut/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-Si-cut,P0,通过,本轮实测,,
+angles-sites,solid-Si-cut/hint,P2,失败,本轮实测,当前可见 2 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-Mg-inside,P0,通过,本轮实测,,
+angles-sites,solid-Mg-inside/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-Mg-cut,P0,通过,本轮实测,,
+angles-sites,solid-Mg-cut/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-BaTiO3-inside,P0,通过,本轮实测,,
+angles-sites,solid-BaTiO3-inside/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-BaTiO3-cut,P0,通过,本轮实测,,
+angles-sites,solid-BaTiO3-cut/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-MgO-inside,P0,通过,本轮实测,,
+angles-sites,solid-MgO-inside/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-MgO-cut,P0,通过,本轮实测,,
+angles-sites,solid-MgO-cut/hint,P2,失败,本轮实测,当前可见 1 个粒子，已全部选完，仍提示继续点选。,
+angles-sites,solid-SiC-cut,P0,通过,本轮实测,,
+angles-sites,solid-SiC-cut/hint,P2,失败,本轮实测,当前可见 2 个粒子，已全部选完，仍提示继续点选。,
+angles-transition,Canvas-interruption-tap,P1,失败,辅助留档,探针坐标制式错误，未选中要求的三点，不能据此判定产品。,angles-contact
+angles-transition,Canvas-interruption-key,P1,失败,辅助留档,探针坐标制式错误，未选中要求的三点，不能据此判定产品。,angles-contact
+angles-transition,WebGL-interruption-tap,P1,失败,辅助留档,探针坐标制式错误，未选中要求的三点，不能据此判定产品。,angles-contact
+angles-transition,WebGL-interruption-key,P1,失败,辅助留档,探针坐标制式错误，未选中要求的三点，不能据此判定产品。,angles-contact

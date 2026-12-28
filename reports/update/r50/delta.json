@@ -1,0 +1,63 @@
+{
+ "baseline": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+ "candidate": "5cf1a4efa0e6f078f8b86cb4f0248256bcaa4818b181c3edfc4f84152219439e",
+ "changes": {
+  "files": {
+   "app.css": {
+    "before": "69480c72f741035437ec75a4d2d89958f079f898418b6062a89b0607268ba889",
+    "after": "976b28e90de75e1bd579eb0dc8ea60a139653ec6f8cf4534ec5c5bd2d47c2277"
+   },
+   "app.js": {
+    "before": "1791981bb51bd97b285da979877a157525e7e88e4f39ee756de49a9b8ca90e21",
+    "after": "ebcf11102eff5baa04e772515417bc70c21919fe64601eda876974f526920d34"
+   },
+   "data/stage.html": {
+    "before": "2d7333d92947adea88b4c9aaa32902d745de7ed4e751c5b393c2f4a27cdabc7c",
+    "after": "17bfe5cfeeea20ef3352442f70be97453ec7c9ea0d00f42df7eaed187d58cc69"
+   },
+   "examples/polarity.html": {
+    "before": "324a85b77cd9de96c8cedd3e8ad43f7f944c5a6e9b25ee249423950d02035204",
+    "after": "b42c88e9d308e503fd26b601d7e28fc39e98020a9eae44ed72d0d42c2618551f"
+   },
+   "examples/powerpoint.zip": {
+    "before": "dce8ef6e55280217a368de7768a7a5963e6389f5530ef85f6785039317e04a8c",
+    "after": "f22ee16d8d0f7655ecdce050e9f32b4d525667f0ce5e1d9ec38b9bcb534402e2"
+   },
+   "guides/使用指南.md": {
+    "before": "8d489338c3837c9f07c094a824e3798ac97613b096d62665edcdd89edebe2ddb",
+    "after": "d7e9fa5ea2e018989b948b35be98b7d6e5a274a4f3d39b4404a72fb7bebee84d"
+   },
+   "skill/references/html.md": {
+    "before": "058f08149a4533addc1183f890d8bd3c59814d27b242eb64117d7310816a46da",
+    "after": "db2bee43b5cbb2417596864399a8a53f00c450abc99305707329512441c370b4"
+   },
+   "skill/references/visuals.md": {
+    "before": "8cce59880a2411ad64fd35638fc1fe0cdf1ce085b238379fa582388e017e891e",
+    "after": "f8fd72088501e748b30a03693cd79c892ccbb848ec9a0ec6b9b249e6eab23c50"
+   }
+  },
+  "payload": {
+   "payload/examples-01.zip": {
+    "before": "fdd8b35e0ac8073050578ea1cbb807ead7319b7ca0b4032496a972e1676b8e31",
+    "after": "5afa4a7813886b316e56bc7b376338cd19a065c218de3e23f3eecdd2c17aad60"
+   },
+   "payload/guides-01.zip": {
+    "before": "91d6de851aa09051405a3f95c53f63b4ba6a0a8edf70588510396cbc15e70190",
+    "after": "1a2321d96fdd795df7211efbf9f96d021acdc38e3bd4db6c932d7edce907bdce"
+   },
+   "payload/skill-01.zip": {
+    "before": "6451ca54bf01fc164747c326351382d1b96cb255803bb5b545a7c8612ebd28f3",
+    "after": "cbb8854b7d8fa8a83bd89e1d8289bef27c7454110b73110a4e786653bdc4483e"
+   },
+   "payload/viewer-01.zip": {
+    "before": "150ec5bba68e45992963af40962253b53eb02b4c4338cedfb04e7a14de1c57b5",
+    "after": "1c05184bdedf2d3421d632f36942ccf3b6c75c48d6f7a4aa6e2d30dab0925f9d"
+   },
+   "payload/viewer-02.zip": {
+    "before": "1dba88b50ebb05865acc3dc629628a52e211da92946584d7c6690c800cfa8909",
+    "after": "0cd706d7a2dc061b003a9443840f4313e0b8730370ba8eadbc0c0b9a1e96ae08"
+   }
+  },
+  "binaries": {}
+ }
+}

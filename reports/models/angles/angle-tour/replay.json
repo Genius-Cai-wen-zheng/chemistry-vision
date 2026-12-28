@@ -1,0 +1,79 @@
+{
+ "source": "724cf78390e21fac74d2d9d6b463eda3704d8f4ff8ca1f801ab8fc4b0a8f337a",
+ "mp4": "a498d6287d15e67d1fc7694d39f2ee3c5196f0f6dcb2795abb8e755de15c07b8",
+ "rawFrames": 1604,
+ "omitted": 102,
+ "frames": 1502,
+ "firstPTS": 0.0,
+ "lastPTS": 60.04,
+ "stepSeconds": 0.04,
+ "comparison": "Upper 1440x800, 288x160 luma, area resampling",
+ "meanAbs": 0.07978410152204468,
+ "maxMeanAbs": 0.21100260416666666,
+ "minFrameStd": 25.25536497197741,
+ "segments": [
+  {
+   "chapter": 1,
+   "title": "转动水分子",
+   "start": 0,
+   "end": 7.232,
+   "frames": 181,
+   "changes": 37,
+   "changesInside": 36
+  },
+  {
+   "chapter": 2,
+   "title": "选三个原子",
+   "start": 7.232,
+   "end": 13.044,
+   "frames": 146,
+   "changes": 7,
+   "changesInside": 7
+  },
+  {
+   "chapter": 3,
+   "title": "正视",
+   "start": 13.044,
+   "end": 21.267,
+   "frames": 205,
+   "changes": 49,
+   "changesInside": 49
+  },
+  {
+   "chapter": 4,
+   "title": "侧视",
+   "start": 21.267,
+   "end": 27.653,
+   "frames": 160,
+   "changes": 26,
+   "changesInside": 26
+  },
+  {
+   "chapter": 5,
+   "title": "换成甲烷",
+   "start": 27.653,
+   "end": 34.052,
+   "frames": 160,
+   "changes": 11,
+   "changesInside": 11
+  },
+  {
+   "chapter": 6,
+   "title": "同一组原子",
+   "start": 34.052,
+   "end": 46.108,
+   "frames": 301,
+   "changes": 75,
+   "changesInside": 75
+  },
+  {
+   "chapter": 7,
+   "title": "二氧化碳",
+   "start": 46.108,
+   "end": 60.08,
+   "frames": 349,
+   "changes": 45,
+   "changesInside": 45
+  }
+ ]
+}

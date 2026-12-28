@@ -1,5 +1,7 @@
 # 从源码核对发行版
 
+[R51 源码重建](r51/README.md) · [构建与复算日志](r51/clean.log) · [六个目标平台](r51/host-builds.json)
+
 [R49 重建步骤和逐项结果](r49/README.md) · [日志](r49/clean.log) · [六个主程序与桥接程序摘要](r49/host-builds.json)
 
 ## 课件核对版

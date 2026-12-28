@@ -1,0 +1,325 @@
+{
+ "release": "5cf1a4efa0e6f078f8b86cb4f0248256bcaa4818b181c3edfc4f84152219439e",
+ "stamp": {
+  "version": "1.0.0",
+  "build": "69350c6f0f146867",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "baseline": {
+   "accepted": 17,
+   "rejected": 21,
+   "matched": 38
+  },
+  "models": {
+   "通过": 647
+  },
+  "crystals": {
+   "通过": 78
+  },
+  "secondary": {
+   "通过": 123
+  },
+  "crystal-pairs": {
+   "通过": 107
+  },
+  "material-values": {
+   "通过": 12
+  },
+  "textbook-examples": {
+   "通过": 23
+  },
+  "reactions": {
+   "通过": 218
+  },
+  "books": {
+   "通过": 2412
+  },
+  "explore": {
+   "通过": 493
+  }
+ },
+ "scope": {
+  "models": null,
+  "crystals": "从原始 CIF 等效展开后独立取晶胞，验证 4 种新增晶体单胞及扩展、剖切、全视图、位置筛选与连线。检查晶体模型生成程序的输出，真实浏览器与 GLB 在其他项分别检验。",
+  "secondary": "从 COD 原始 CIF 的等效位置独立展开六种常规晶胞和两至三层石墨。比较单胞、扩展、剖切、位置筛选和近邻开关。NBS 数字据下载的原刊指定页人工校读，保留校验值。",
+  "crystal-pairs": "独立展开 COD 常规晶胞和相邻周期平移，按第一配位层空隙分界，复查全部位置、标签、筛选和连线。黑磷为体相局部层片，单层也沿用体相坐标。",
+  "material-values": "真实 SVG、步骤 JSON 与鲁科版教材原页核对。物态采用 NIST Chemistry WebBook 的纯物质常压相变温度。冰、水计算使用 IAPWS 物性方程。谱图按原书简化读数，不做实验峰形拟合。",
+  "textbook-examples": "实际原书图式、题干和举例。只按原书实/虚楔读取立体符号。三维向量均来自交付世界坐标，单位 Å。其余来源、连线和 GLB 另见 models。",
+  "reactions": null,
+  "books": "纸书页与 PDF 页双向定位，课时全部证据短句逐条查原书，核对图框边界及本地资源、SQLite 展示字段与 JSON。全文释义、图片裁剪取舍及所有交互组合没有逐项人工审定。",
+  "explore": "提取探究动画的每步 SVG 文字及 JSON 标题、副标题、讲解、图题、读数。需同时有大写拉丁字母和反应或方向箭头。分类范围和排除原因按原文列出，不能由守恒推出所有课文判断和反应可行。"
+ },
+ "projectCount": 4113,
+ "grades": {
+  "P0": 4113
+ },
+ "projectConclusions": {
+  "通过": 4113
+ },
+ "world": {
+  "H2O": {
+   "shape": "折线形",
+   "source": "https://cccbdb.nist.gov/exp2x.asp?casno=7732185&charge=0",
+   "page": "B4-P57",
+   "glb": {
+    "file": "8b29e13e4e0de2a503.glb",
+    "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+    "maxWorldResidual": 3.906874823655926e-17,
+    "rodCount": 2
+   },
+   "world": {
+    "formula": "H2O",
+    "unit": "Å",
+    "referenceAngle": 104.48,
+    "referenceLength_A": 0.958,
+    "O-H": {
+     "values": [
+      0.9577755948028746,
+      0.9577755948028744
+     ],
+     "mean": 0.9577755948028746,
+     "maxRelativeDeviation": 1.1102230246251565e-16,
+     "reference_A": 0.958
+    },
+    "angles_deg": [
+     104.47983881836642
+    ]
+   }
+  },
+  "NH3": {
+   "shape": "三角锥形",
+   "source": "https://cccbdb.nist.gov/exp2x.asp?casno=7664417&charge=0",
+   "page": "B4-P51",
+   "glb": {
+    "file": "2326bf0533aee873fb.glb",
+    "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+    "maxWorldResidual": 1.3472894910096233e-16,
+    "rodCount": 3
+   },
+   "world": {
+    "formula": "NH3",
+    "unit": "Å",
+    "referenceAngle": 106.67,
+    "referenceLength_A": 1.012,
+    "N-H": {
+     "values": [
+      1.012373374798054,
+      1.0124189745357408,
+      1.0124189745357406
+     ],
+     "mean": 1.0124037746231782,
+     "maxRelativeDeviation": 3.0027372365015736e-05,
+     "reference_A": 1.012
+    },
+    "angles_deg": [
+     106.67315208538832,
+     106.67315208538832,
+     106.66955905866924
+    ]
+   }
+  },
+  "CH4": {
+   "shape": "正四面体",
+   "source": "https://cccbdb.nist.gov/exp2x.asp?casno=74828&charge=0",
+   "page": "B4-P49",
+   "glb": {
+    "file": "52bfd5074e79df033c.glb",
+    "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+    "maxWorldResidual": 1.1102230246251565e-16,
+    "rodCount": 4
+   },
+   "world": {
+    "formula": "CH4",
+    "unit": "Å",
+    "referenceAngle": 109.47,
+    "referenceLength_A": 1.087,
+    "C-H": {
+     "values": [
+      1.0870350868302276,
+      1.0870350868302276,
+      1.0870350868302276,
+      1.0870350868302276
+     ],
+     "mean": 1.0870350868302276,
+     "maxRelativeDeviation": 0.0,
+     "reference_A": 1.087
+    },
+    "angles_deg": [
+     109.47122063449069,
+     109.47122063449069,
+     109.47122063449069,
+     109.47122063449069,
+     109.47122063449069,
+     109.47122063449069
+    ]
+   }
+  },
+  "CO2": {
+   "shape": "直线形",
+   "source": "https://cccbdb.nist.gov/exp2x.asp?casno=124389&charge=0",
+   "page": "B4-P58",
+   "glb": {
+    "file": "274f5d08a7c9ff9e0b.glb",
+    "sha256": "1f5d73d9769650d16fc878ffdf8a471defeadc2bd7f9007fd787258e698ac6a7",
+    "maxWorldResidual": 0.0,
+    "rodCount": 4
+   },
+   "world": {
+    "formula": "CO2",
+    "unit": "Å",
+    "referenceAngle": 180.0,
+    "referenceLength_A": 1.162,
+    "C-O": {
+     "values": [
+      1.1621000000000001,
+      1.1621000000000001
+     ],
+     "mean": 1.1621000000000001,
+     "maxRelativeDeviation": 0.0,
+     "reference_A": 1.162
+    },
+    "angles_deg": [
+     179.99999914622634
+    ]
+   }
+  },
+  "C6H6": {
+   "shape": "平面六元环",
+   "source": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0",
+   "page": "B4-P51",
+   "glb": {
+    "file": "bc0558825d3f9f2c31.glb",
+    "sha256": "c6d012b96dcdb7b7697f99204b30fcdf722d684101cd5cb1b56ceff828fdc75e",
+    "maxWorldResidual": 4.47545209131181e-16,
+    "rodCount": 72
+   },
+   "world": {
+    "formula": "C6H6",
+    "unit": "Å",
+    "referenceAngle": 120.0,
+    "referenceLength_A": 1.397,
+    "C-C": {
+     "values": [
+      1.3969675336241714,
+      1.3970000000000002,
+      1.3969675336241711,
+      1.3969675336241714,
+      1.3970000000000002,
+      1.3969675336241711
+     ],
+     "mean": 1.3969783557494477,
+     "maxRelativeDeviation": 1.5493619112572077e-05,
+     "reference_A": 1.397
+    },
+    "maxCarbonPlaneRatio": 1.4261874509438994e-16,
+    "C-H": {
+     "values": [
+      1.0840000000000003,
+      1.0840246491662446,
+      1.084024649166245,
+      1.0840000000000003,
+      1.0840246491662446,
+      1.084024649166245
+     ],
+     "mean": 1.0840164327774966,
+     "maxRelativeDeviation": 1.5159159030608826e-05,
+     "reference_A": 1.084
+    },
+    "CH_over_CC": [
+     0.7759604832377367,
+     0.7759781278677647,
+     0.775978127867765,
+     0.7759604832377367,
+     0.7759781278677647,
+     0.775978127867765
+    ],
+    "maxHydrogenPlaneRatio": 3.3851423317853607e-16,
+    "outwardDeviation_deg": [
+     8.537736562175269e-07,
+     0.0015209790002757018,
+     0.0015209794795225662,
+     8.537736562175269e-07,
+     0.0015209790002757018,
+     0.0015209794795225662
+    ],
+    "angles_deg": [
+     119.99846240774873,
+     120.00076879612564,
+     120.00076879612566,
+     119.99846240774873,
+     120.00076879612564,
+     120.00076879612566
+    ]
+   }
+  }
+ },
+ "assets": {
+  "books": 5,
+  "pages": 778,
+  "anchors": 18,
+  "lessons": 65,
+  "assets": 1369,
+  "kinds": {
+   "mol": 414,
+   "solid": 24,
+   "cloud": 7,
+   "compare": 208,
+   "demo": 210,
+   "board": 17,
+   "table": 1,
+   "extra": 488
+  },
+  "figures": 4874,
+  "tables": 56,
+  "cells": 1127,
+  "modelRows": 445,
+  "atomRows": 6500,
+  "bondRows": 6282,
+  "angleRows": 10540,
+  "citations": 195,
+  "topics": 753,
+  "curationLinks": 272,
+  "reactionRows": 200,
+  "speciesRows": 727
+ },
+ "explore": {
+  "SVG": 2877,
+  "assets": 488,
+  "equations": 397,
+  "assetsWithArrow": 156,
+  "assetsWithEquation": 141
+ },
+ "methods": {
+  "NIST 气相参考坐标。参数可能含拟合或假定值": 65,
+  "RDKit · MMFF94。核验结构和标注，未重做量化计算或衍射实验": 17,
+  "PubChem 3D 计算构象": 308,
+  "PubChem 3D 计算构象的镜像": 19,
+  "气相实验内坐标重建": 1,
+  "PySCF · 气相 PBE0/def2-TZVP。核验结构和标注，未重做量化计算或衍射实验": 3,
+  "气相衍射拟合 · Hedberg 等。核验结构和标注，未重做量化计算或衍射实验": 1
+ },
+ "programs": {
+  "acceptance/run.py": "cdd805abe2ebbd22590707c8556ac0bfdddd9d4bfb1a4f9bce8cbedc1f45dcdc",
+  "acceptance/baseline.py": "6fc8fb4e4588fcb37634627cb90deb1101df793cae2b011662d9aea65a6cacf5",
+  "acceptance/checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "acceptance/ledger.py": "62d3a4d6db48a633f21ff299779257111f5d9f3ab8bba3137943866765443ebc",
+  "acceptance/evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab",
+  "acceptance/requirements.txt": "4d1e07fcecdbdfd2ba3a063758200b6d84deaada1011452a28fcf2dd077eee6f",
+  "acceptance/crystal_pairs.py": "db59ab9b1f73553704490b63a80abcda9b4f6a61aee5920c407f55952fe37ee5",
+  "acceptance/fragments.py": "316ca6b40e0a4f0d4088c8dd6103863121f60e06157454f16744e14944881510",
+  "acceptance/nist.py": "fcfee2bfb17b00d6741e84cf8aba9a856fa0ea76fc0fbead857dfc62599d830b",
+  "acceptance/crystal_data.py": "e4b778a508e2a5e813bc71afd53794888dd8127e51ed58511592295883450661",
+  "acceptance/pair_basis.py": "0b809626fe29bec89d4d69cd10d8ab29f9414404b368759eda2d3beb9030c00b",
+  "acceptance/public_data.py": "a27229acbc41bcd4833f7628d7676c57aed13d4600cfbf58a46f29a892225bc1",
+  "acceptance/crystals.py": "c8c15c4e7e95b4d54b976f0687f05b525eb27ba47a394d4a3407084cf30245ad",
+  "acceptance/models.py": "1c53cc57328bfa43d8ea9f0847924686f01779c4b4bf5acc21cc3c47ee62d991",
+  "acceptance/secondary.py": "df3c14d425616cebcba7137d69820974b82088786d811a0e58e4a72ceef0807e",
+  "acceptance/material_values.py": "bb8fc3aec5446d55b775c141747e21d322fe5e5706cf593cf6776f69559a388c",
+  "acceptance/textbook_examples.py": "ff873cd651fa76058d4125712b25aec2e6bf65bdedf71c5f4f5fb78fe186dedc",
+  "acceptance/reactions.py": "a3762f6b9e7beee8e5df313c4af236156d9f235584345726a8b458bdf32f621f",
+  "acceptance/books.py": "0d6b97a4d62908b777f7fe698e0557d6ddd2a6e4b3d31b4bfec019b51268969a",
+  "acceptance/explore.py": "99b40e1921a0ce392bbbb52e10204aefc186e4e8edeedf5685862f6116d8cb12"
+ },
+ "reportScript": "4fa647c3898fb79530e2fcd8ce7cbf943ca20d5192a831d1562dd3bc9c1bdb18"
+}

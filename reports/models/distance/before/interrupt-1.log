@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/chemistry/work/ver51/project/tools/measure_interrupt_qa.py", line 273, in <module>
+    try:test(browser,engine,opt)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/chemistry/work/ver51/project/tools/measure_interrupt_qa.py", line 219, in test
+    assert cleared['views'][0]['sha']==ref['views'][0]['sha']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

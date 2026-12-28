@@ -1,0 +1,3601 @@
+{
+ "started": "2026-12-27T13:59:27.777983+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+ "input": {
+  "dist/data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "dist/data/models.json": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "src/solid.js": "4e6fb8667ec4c1f75c73a6a09950a272c757f0e597973360ba369c9bc5b5647c",
+  "src/crystalComparisons.js": "e33e7964bf80c9d28301017a513b38b3e774203854b8db8028ee5733a2ed57ba",
+  "acceptance/crystals/pair-basis.json": "fbdac3b89663a73e7deaaf1de13f13e24e87a0866ad44aff2061ca8a287c8ef1",
+  "acceptance/crystals/9000490.cif": "fdd99db4336a56719bb59232d4e9e5eae32d053edb6aa417e164953b45493784",
+  "acceptance/crystals/1010995.cif": "216c133127966921d83c9021752b886a1b96ff5ca9c47d19e143c1d0ea4ef017",
+  "acceptance/crystals/1010091.cif": "442c57bd5face615ac5dca65ef3cc93359b5e187d5019f01b8d272349f5076b1",
+  "acceptance/crystals/4307698.cif": "f118c7cfe37de7b76713b99be687ddd06253756efbc8ac8ff1f1fce0a484bb49"
+ },
+ "cases": [
+  {
+   "id": "lab/solid/MgO",
+   "severity": "P0",
+   "expected": "几何、近邻关系、计数、化学式、物相和测量条件与衍射记录和教材相符。",
+   "actual": {
+    "cif": {
+     "code": "9000490",
+     "url": "https://qiserver.ugr.es/cod/9000490.cif",
+     "doi": null,
+     "temperatureK": "297.15",
+     "pressure_kPa": "100",
+     "Z": 4,
+     "group": "F m -3 m",
+     "number": 225,
+     "cell": [
+      4.211,
+      4.211,
+      4.211,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "fractional": [
+      [
+       "Mg",
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       "Mg",
+       0.0,
+       0.5,
+       0.5
+      ],
+      [
+       "Mg",
+       0.5,
+       0.0,
+       0.5
+      ],
+      [
+       "Mg",
+       0.5,
+       0.5,
+       0.0
+      ],
+      [
+       "O",
+       0.0,
+       0.0,
+       0.5
+      ],
+      [
+       "O",
+       0.0,
+       0.5,
+       0.0
+      ],
+      [
+       "O",
+       0.5,
+       0.0,
+       0.0
+      ],
+      [
+       "O",
+       0.5,
+       0.5,
+       0.5
+      ]
+     ],
+     "sha256": "fdd99db4336a56719bb59232d4e9e5eae32d053edb6aa417e164953b45493784",
+     "gemmi": "0.7.5"
+    },
+    "cell": {
+     "lengths": [
+      4.211,
+      4.211,
+      4.211
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Fm−3m",
+     "number": 225,
+     "condition": "24 ℃，原记录 1 atm"
+    },
+    "article": "https://www.crystallography.net/cod/9000490.html",
+    "note": "原点平移 (½, ½, ½)，使 O²⁻ 位于顶点和面心。按本组晶格参数算得 Mg—O 近邻间距 210.55 pm，对照模型的 Na—Cl 为 282.005 pm。分析表 3-2-3 时使用表中给出的 205 pm、276 pm。",
+    "citation": "Hazen，American Mineralogist 61 (1976), 266–271。标准装样。",
+    "page": "B4-P102",
+    "reference": {
+     "contacts": {
+      "Mg": {
+       "coordination": 6,
+       "lengths_A": [
+        2.1055,
+        2.1055,
+        2.1055,
+        2.1055,
+        2.1055,
+        2.1055
+       ],
+       "angles_deg": [
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        180.0,
+        180.0,
+        180.0
+       ]
+      },
+      "O": {
+       "coordination": 6,
+       "lengths_A": [
+        2.1055,
+        2.1055,
+        2.1055,
+        2.1055,
+        2.1055,
+        2.1055
+       ],
+       "angles_deg": [
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        180.0,
+        180.0,
+        180.0
+       ]
+      }
+     },
+     "next_A": 2.9776266555765516,
+     "threshold_A": 2.5415633277882757
+    },
+    "atomCount": 27,
+    "components": {
+     "O²⁻": 14,
+     "Mg²⁺": 13
+    },
+    "links": 54,
+    "positionCounts": {
+     "corner": 8,
+     "edge": 12,
+     "face": 6,
+     "body": 1
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "conventionalCellTotals": {
+     "O²⁻": 4.0,
+     "Mg²⁺": 4.0
+    }
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC",
+   "severity": "P0",
+   "expected": "几何、近邻关系、计数、化学式、物相和测量条件与衍射记录和教材相符。",
+   "actual": {
+    "cif": {
+     "code": "1010995",
+     "url": "https://qiserver.ugr.es/cod/1010995.cif",
+     "doi": null,
+     "temperatureK": null,
+     "pressure_kPa": null,
+     "Z": 4,
+     "group": "F -4 3 m",
+     "number": 216,
+     "cell": [
+      4.348,
+      4.348,
+      4.348,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "fractional": [
+      [
+       "C",
+       0.25,
+       0.25,
+       0.25
+      ],
+      [
+       "C",
+       0.25,
+       0.75,
+       0.75
+      ],
+      [
+       "C",
+       0.75,
+       0.25,
+       0.75
+      ],
+      [
+       "C",
+       0.75,
+       0.75,
+       0.25
+      ],
+      [
+       "Si",
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       "Si",
+       0.0,
+       0.5,
+       0.5
+      ],
+      [
+       "Si",
+       0.5,
+       0.0,
+       0.5
+      ],
+      [
+       "Si",
+       0.5,
+       0.5,
+       0.0
+      ]
+     ],
+     "sha256": "216c133127966921d83c9021752b886a1b96ff5ca9c47d19e143c1d0ea4ef017",
+     "gemmi": "0.7.5"
+    },
+    "cell": {
+     "lengths": [
+      4.348,
+      4.348,
+      4.348
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "F−43m",
+     "number": 216,
+     "condition": "合成立方型，COD 未列温压"
+    },
+    "article": "https://www.crystallography.net/cod/1010995.html",
+    "note": "碳化硅有多种晶型。这里选常规立方晶胞，a = 4.348(5) Å。Si 位于顶点和面心，一处 C 的分数坐标为 (¼, ¼, ¼)。Si—C 距离为 √3 a/4，约 188.3 pm。",
+    "citation": "Braekken，Zeitschrift für Kristallographie 75 (1930), 572–573。",
+    "page": "B4-P105",
+    "reference": {
+     "contacts": {
+      "C": {
+       "coordination": 4,
+       "lengths_A": [
+        1.8827392,
+        1.8827392,
+        1.8827392,
+        1.8827392
+       ],
+       "angles_deg": [
+        109.471221,
+        109.471221,
+        109.471221,
+        109.471221,
+        109.471221,
+        109.471221
+       ]
+      },
+      "Si": {
+       "coordination": 4,
+       "lengths_A": [
+        1.8827392,
+        1.8827392,
+        1.8827392,
+        1.8827392
+       ],
+       "angles_deg": [
+        109.471221,
+        109.471221,
+        109.471221,
+        109.471221,
+        109.471221,
+        109.471221
+       ]
+      }
+     },
+     "next_A": 3.0745002845991083,
+     "threshold_A": 2.478619756213239
+    },
+    "atomCount": 18,
+    "components": {
+     "Si": 14,
+     "C": 4
+    },
+    "links": 16,
+    "positionCounts": {
+     "corner": 8,
+     "face": 6,
+     "body": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "conventionalCellTotals": {
+     "Si": 4.0,
+     "C": 4
+    }
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal",
+   "severity": "P0",
+   "expected": "几何、近邻关系、计数、化学式、物相和测量条件与衍射记录和教材相符。",
+   "actual": {
+    "cif": {
+     "code": "1010091",
+     "url": "https://qiserver.ugr.es/cod/1010091.cif",
+     "doi": "10.1021/ja01393a009",
+     "temperatureK": null,
+     "pressure_kPa": null,
+     "Z": 4,
+     "group": "C m c a",
+     "number": 64,
+     "cell": [
+      7.255,
+      4.795,
+      9.78,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "fractional": [
+      [
+       "I",
+       0.0,
+       0.15,
+       0.117
+      ],
+      [
+       "I",
+       0.0,
+       0.35,
+       0.617
+      ],
+      [
+       "I",
+       0.0,
+       0.65,
+       0.383
+      ],
+      [
+       "I",
+       0.0,
+       0.85,
+       0.883
+      ],
+      [
+       "I",
+       0.5,
+       0.15,
+       0.383
+      ],
+      [
+       "I",
+       0.5,
+       0.35,
+       0.883
+      ],
+      [
+       "I",
+       0.5,
+       0.65,
+       0.117
+      ],
+      [
+       "I",
+       0.5,
+       0.85,
+       0.617
+      ]
+     ],
+     "sha256": "442c57bd5face615ac5dca65ef3cc93359b5e187d5019f01b8d272349f5076b1",
+     "gemmi": "0.7.5"
+    },
+    "cell": {
+     "lengths": [
+      7.255,
+      4.795,
+      9.78
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Cmce",
+     "number": 64,
+     "condition": "正交晶型，COD 未列温压"
+    },
+    "article": "https://doi.org/10.1021/ja01393a009",
+    "note": "图 3-2-12 的三条边约为 0.73、0.48、0.98 nm。分子中心分布在顶点和面心，但完整结构的布拉菲点阵是 C 底心正交。空间群早期写作 Cmca。此组坐标的分子内 I—I 距离约 270.3 pm。",
+    "citation": "Harris、Mack Jr. 与 Blake，JACS 50 (1928), 1583–1600。",
+    "page": "B4-P106",
+    "reference": {
+     "contacts": {
+      "I": {
+       "coordination": 1,
+       "lengths_A": [
+        2.7030734
+       ],
+       "angles_deg": []
+      }
+     },
+     "next_A": 3.537754152057488,
+     "threshold_A": 3.1204137977274184
+    },
+    "atomCount": 28,
+    "components": {
+     "I": 28
+    },
+    "links": 14,
+    "positionCounts": {
+     "corner": 16,
+     "face": 12
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 14,
+    "conventionalCellTotals": {
+     "I₂": 4.0
+    }
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/blackP",
+   "severity": "P0",
+   "expected": "几何、近邻关系、计数、化学式、物相和测量条件与衍射记录和教材相符。",
+   "actual": {
+    "cif": {
+     "code": "4307698",
+     "url": "https://qiserver.ugr.es/cod/4307698.cif",
+     "doi": "10.1021/ic062192q",
+     "temperatureK": "293",
+     "pressure_kPa": null,
+     "Z": 8,
+     "group": "C m c a",
+     "number": 64,
+     "cell": [
+      3.3164,
+      10.484,
+      4.3793,
+      90.0,
+      90.0,
+      90.0
+     ],
+     "fractional": [
+      [
+       "P",
+       0.0,
+       0.10162,
+       0.08068
+      ],
+      [
+       "P",
+       0.0,
+       0.39838,
+       0.58068
+      ],
+      [
+       "P",
+       0.0,
+       0.60162,
+       0.41932
+      ],
+      [
+       "P",
+       0.0,
+       0.89838,
+       0.91932
+      ],
+      [
+       "P",
+       0.5,
+       0.10162,
+       0.41932
+      ],
+      [
+       "P",
+       0.5,
+       0.39838,
+       0.91932
+      ],
+      [
+       "P",
+       0.5,
+       0.60162,
+       0.08068
+      ],
+      [
+       "P",
+       0.5,
+       0.89838,
+       0.58068
+      ]
+     ],
+     "sha256": "f118c7cfe37de7b76713b99be687ddd06253756efbc8ac8ff1f1fce0a484bb49",
+     "gemmi": "0.7.5"
+    },
+    "cell": {
+     "lengths": [
+      3.3164,
+      10.484,
+      4.3793
+     ],
+     "angles": [
+      90,
+      90,
+      90
+     ],
+     "lengthUnit": "Å",
+     "angleUnit": "°",
+     "spaceGroup": "Cmce",
+     "number": 64,
+     "condition": "室温，CIF 标为 293 K，论文摘要为 295 K"
+    },
+    "article": "https://doi.org/10.1021/ic062192q",
+    "note": "取黑磷晶体的 P 位点，空间群旧称 Cmca。两类层内键长约 222.5、224.5 pm。相邻层中面间隔 b/2，与跨层最近原子间距不同。单层视图截自体相晶体，未对自由磷烯做结构弛豫。",
+    "citation": "Lange、Schmidt 与 Nilges，Inorganic Chemistry 46 (2007), 4028–4035。",
+    "page": "B4-P109",
+    "reference": {
+     "contacts": {
+      "P": {
+       "coordination": 3,
+       "lengths_A": [
+        2.2246201,
+        2.2246201,
+        2.2448872
+       ],
+       "angles_deg": [
+        96.384477,
+        102.113114,
+        102.113114
+       ]
+      }
+     },
+     "next_A": 3.3164,
+     "threshold_A": 2.7806435931914395,
+     "layerCentreSpacing_A": 5.242,
+     "shortestAcrossLayers_A": 3.5956552017881283
+    },
+    "temperatureNote": {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17439206/",
+     "doi": "10.1021/ic062192q",
+     "abstract_K": 295,
+     "cif_K": 293,
+     "distinction": "此处按 COD 晶格和位点复算，保留论文摘要另报温度。"
+    },
+    "atomCount": 96,
+    "components": {
+     "P": 96
+    },
+    "links": 118,
+    "positionCounts": {
+     "layer1": 48,
+     "layer2": 48
+    },
+    "unit": "Å",
+    "maxError_A": 4.742874840267547e-16,
+    "degree": {
+     "2": 28,
+     "3": 56,
+     "1": 12
+    }
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/full/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 27,
+    "components": {
+     "O²⁻": 14,
+     "Mg²⁺": 13
+    },
+    "links": 54,
+    "positionCounts": {
+     "corner": 8,
+     "edge": 12,
+     "face": 6,
+     "body": 1
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "conventionalCellTotals": {
+     "O²⁻": 4.0,
+     "Mg²⁺": 4.0
+    },
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/full/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 27,
+    "components": {
+     "O²⁻": 14,
+     "Mg²⁺": 13
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 8,
+     "edge": 12,
+     "face": 6,
+     "body": 1
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "conventionalCellTotals": {
+     "O²⁻": 4.0,
+     "Mg²⁺": 4.0
+    },
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/full/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 8,
+    "components": {
+     "O²⁻": 8
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 8
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/full/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 8,
+    "components": {
+     "O²⁻": 8
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 8
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/full/edge/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "edge",
+     "links": true
+    },
+    "atomCount": 12,
+    "components": {
+     "Mg²⁺": 12
+    },
+    "links": 0,
+    "positionCounts": {
+     "edge": 12
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/full/edge/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "edge",
+     "links": false
+    },
+    "atomCount": 12,
+    "components": {
+     "Mg²⁺": 12
+    },
+    "links": 0,
+    "positionCounts": {
+     "edge": 12
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/full/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 6,
+    "components": {
+     "O²⁻": 6
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 6
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/full/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 6,
+    "components": {
+     "O²⁻": 6
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 6
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/full/body/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "body",
+     "links": true
+    },
+    "atomCount": 1,
+    "components": {
+     "Mg²⁺": 1
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 1
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/full/body/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "body",
+     "links": false
+    },
+    "atomCount": 1,
+    "components": {
+     "Mg²⁺": 1
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 1
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/cut/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 18,
+    "components": {
+     "O²⁻": 9,
+     "Mg²⁺": 9
+    },
+    "links": 33,
+    "positionCounts": {
+     "corner": 4,
+     "edge": 8,
+     "face": 5,
+     "body": 1
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/cut/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 18,
+    "components": {
+     "O²⁻": 9,
+     "Mg²⁺": 9
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 4,
+     "edge": 8,
+     "face": 5,
+     "body": 1
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/cut/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 4,
+    "components": {
+     "O²⁻": 4
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/cut/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 4,
+    "components": {
+     "O²⁻": 4
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/cut/edge/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "edge",
+     "links": true
+    },
+    "atomCount": 8,
+    "components": {
+     "Mg²⁺": 8
+    },
+    "links": 0,
+    "positionCounts": {
+     "edge": 8
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/cut/edge/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "edge",
+     "links": false
+    },
+    "atomCount": 8,
+    "components": {
+     "Mg²⁺": 8
+    },
+    "links": 0,
+    "positionCounts": {
+     "edge": 8
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/cut/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 5,
+    "components": {
+     "O²⁻": 5
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 5
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/cut/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 5,
+    "components": {
+     "O²⁻": 5
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 5
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/cut/body/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "body",
+     "links": true
+    },
+    "atomCount": 1,
+    "components": {
+     "Mg²⁺": 1
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 1
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/1/cut/body/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "body",
+     "links": false
+    },
+    "atomCount": 1,
+    "components": {
+     "Mg²⁺": 1
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 1
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/full/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 125,
+    "components": {
+     "O²⁻": 63,
+     "Mg²⁺": 62
+    },
+    "links": 300,
+    "positionCounts": {
+     "corner": 27,
+     "edge": 54,
+     "face": 36,
+     "body": 8
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "conventionalCellTotals": {
+     "O²⁻": 32.0,
+     "Mg²⁺": 32.0
+    },
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/full/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 125,
+    "components": {
+     "O²⁻": 63,
+     "Mg²⁺": 62
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 27,
+     "edge": 54,
+     "face": 36,
+     "body": 8
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "conventionalCellTotals": {
+     "O²⁻": 32.0,
+     "Mg²⁺": 32.0
+    },
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/full/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 27,
+    "components": {
+     "O²⁻": 27
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 27
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/full/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 27,
+    "components": {
+     "O²⁻": 27
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 27
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/full/edge/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "edge",
+     "links": true
+    },
+    "atomCount": 54,
+    "components": {
+     "Mg²⁺": 54
+    },
+    "links": 0,
+    "positionCounts": {
+     "edge": 54
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/full/edge/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "edge",
+     "links": false
+    },
+    "atomCount": 54,
+    "components": {
+     "Mg²⁺": 54
+    },
+    "links": 0,
+    "positionCounts": {
+     "edge": 54
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/full/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 36,
+    "components": {
+     "O²⁻": 36
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 36
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/full/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 36,
+    "components": {
+     "O²⁻": 36
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 36
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/full/body/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "body",
+     "links": true
+    },
+    "atomCount": 8,
+    "components": {
+     "Mg²⁺": 8
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 8
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/full/body/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "body",
+     "links": false
+    },
+    "atomCount": 8,
+    "components": {
+     "Mg²⁺": 8
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 8
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/cut/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 75,
+    "components": {
+     "O²⁻": 38,
+     "Mg²⁺": 37
+    },
+    "links": 170,
+    "positionCounts": {
+     "corner": 18,
+     "edge": 33,
+     "face": 20,
+     "body": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/cut/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 75,
+    "components": {
+     "O²⁻": 38,
+     "Mg²⁺": 37
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 18,
+     "edge": 33,
+     "face": 20,
+     "body": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/cut/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 18,
+    "components": {
+     "O²⁻": 18
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 18
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/cut/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 18,
+    "components": {
+     "O²⁻": 18
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 18
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/cut/edge/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "edge",
+     "links": true
+    },
+    "atomCount": 33,
+    "components": {
+     "Mg²⁺": 33
+    },
+    "links": 0,
+    "positionCounts": {
+     "edge": 33
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/cut/edge/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "edge",
+     "links": false
+    },
+    "atomCount": 33,
+    "components": {
+     "Mg²⁺": 33
+    },
+    "links": 0,
+    "positionCounts": {
+     "edge": 33
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/cut/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 20,
+    "components": {
+     "O²⁻": 20
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 20
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/cut/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 20,
+    "components": {
+     "O²⁻": 20
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 20
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/cut/body/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "body",
+     "links": true
+    },
+    "atomCount": 4,
+    "components": {
+     "Mg²⁺": 4
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/MgO/2/cut/body/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "body",
+     "links": false
+    },
+    "atomCount": 4,
+    "components": {
+     "Mg²⁺": 4
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/full/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 18,
+    "components": {
+     "Si": 14,
+     "C": 4
+    },
+    "links": 16,
+    "positionCounts": {
+     "corner": 8,
+     "face": 6,
+     "body": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "conventionalCellTotals": {
+     "Si": 4.0,
+     "C": 4
+    },
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/full/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 18,
+    "components": {
+     "Si": 14,
+     "C": 4
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 8,
+     "face": 6,
+     "body": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "conventionalCellTotals": {
+     "Si": 4.0,
+     "C": 4
+    },
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/full/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 8,
+    "components": {
+     "Si": 8
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 8
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/full/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 8,
+    "components": {
+     "Si": 8
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 8
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/full/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 6,
+    "components": {
+     "Si": 6
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 6
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/full/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 6,
+    "components": {
+     "Si": 6
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 6
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/full/body/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "body",
+     "links": true
+    },
+    "atomCount": 4,
+    "components": {
+     "C": 4
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/full/body/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "body",
+     "links": false
+    },
+    "atomCount": 4,
+    "components": {
+     "C": 4
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/cut/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 11,
+    "components": {
+     "Si": 9,
+     "C": 2
+    },
+    "links": 8,
+    "positionCounts": {
+     "corner": 4,
+     "face": 5,
+     "body": 2
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/cut/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 11,
+    "components": {
+     "Si": 9,
+     "C": 2
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 4,
+     "face": 5,
+     "body": 2
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/cut/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 4,
+    "components": {
+     "Si": 4
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/cut/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 4,
+    "components": {
+     "Si": 4
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 4
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/cut/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 5,
+    "components": {
+     "Si": 5
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 5
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/cut/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 5,
+    "components": {
+     "Si": 5
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 5
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/cut/body/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "body",
+     "links": true
+    },
+    "atomCount": 2,
+    "components": {
+     "C": 2
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 2
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/1/cut/body/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "body",
+     "links": false
+    },
+    "atomCount": 2,
+    "components": {
+     "C": 2
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 2
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/full/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 95,
+    "components": {
+     "Si": 63,
+     "C": 32
+    },
+    "links": 128,
+    "positionCounts": {
+     "corner": 27,
+     "face": 36,
+     "body": 32
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "conventionalCellTotals": {
+     "Si": 32.0,
+     "C": 32
+    },
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/full/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 95,
+    "components": {
+     "Si": 63,
+     "C": 32
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 27,
+     "face": 36,
+     "body": 32
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "conventionalCellTotals": {
+     "Si": 32.0,
+     "C": 32
+    },
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/full/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 27,
+    "components": {
+     "Si": 27
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 27
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/full/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 27,
+    "components": {
+     "Si": 27
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 27
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/full/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 36,
+    "components": {
+     "Si": 36
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 36
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/full/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 36,
+    "components": {
+     "Si": 36
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 36
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/full/body/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "body",
+     "links": true
+    },
+    "atomCount": 32,
+    "components": {
+     "C": 32
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 32
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/full/body/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "body",
+     "links": false
+    },
+    "atomCount": 32,
+    "components": {
+     "C": 32
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 32
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/cut/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 54,
+    "components": {
+     "Si": 38,
+     "C": 16
+    },
+    "links": 64,
+    "positionCounts": {
+     "corner": 18,
+     "face": 20,
+     "body": 16
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/cut/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 54,
+    "components": {
+     "Si": 38,
+     "C": 16
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 18,
+     "face": 20,
+     "body": 16
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/cut/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 18,
+    "components": {
+     "Si": 18
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 18
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/cut/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 18,
+    "components": {
+     "Si": 18
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 18
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/cut/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 20,
+    "components": {
+     "Si": 20
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 20
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/cut/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 20,
+    "components": {
+     "Si": 20
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 20
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/cut/body/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "body",
+     "links": true
+    },
+    "atomCount": 16,
+    "components": {
+     "C": 16
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 16
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/SiC/2/cut/body/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "body",
+     "links": false
+    },
+    "atomCount": 16,
+    "components": {
+     "C": 16
+    },
+    "links": 0,
+    "positionCounts": {
+     "body": 16
+    },
+    "unit": "a",
+    "maxError_A": 0.0,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/full/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 28,
+    "components": {
+     "I": 28
+    },
+    "links": 14,
+    "positionCounts": {
+     "corner": 16,
+     "face": 12
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 14,
+    "conventionalCellTotals": {
+     "I₂": 4.0
+    },
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/full/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 28,
+    "components": {
+     "I": 28
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 16,
+     "face": 12
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 14,
+    "conventionalCellTotals": {
+     "I₂": 4.0
+    },
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/full/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 16,
+    "components": {
+     "I": 16
+    },
+    "links": 8,
+    "positionCounts": {
+     "corner": 16
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 8,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/full/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 16,
+    "components": {
+     "I": 16
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 16
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 8,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/full/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 12,
+    "components": {
+     "I": 12
+    },
+    "links": 6,
+    "positionCounts": {
+     "face": 12
+    },
+    "unit": "a",
+    "maxError_A": 2.0136670109138776e-16,
+    "molecules": 6,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/full/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 12,
+    "components": {
+     "I": 12
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 12
+    },
+    "unit": "a",
+    "maxError_A": 2.0136670109138776e-16,
+    "molecules": 6,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/cut/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 18,
+    "components": {
+     "I": 18
+    },
+    "links": 9,
+    "positionCounts": {
+     "corner": 8,
+     "face": 10
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 9,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/cut/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 18,
+    "components": {
+     "I": 18
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 8,
+     "face": 10
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 9,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/cut/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 8,
+    "components": {
+     "I": 8
+    },
+    "links": 4,
+    "positionCounts": {
+     "corner": 8
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 4,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/cut/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 8,
+    "components": {
+     "I": 8
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 8
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 4,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/cut/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 10,
+    "components": {
+     "I": 10
+    },
+    "links": 5,
+    "positionCounts": {
+     "face": 10
+    },
+    "unit": "a",
+    "maxError_A": 2.0136670109138776e-16,
+    "molecules": 5,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/1/cut/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": true,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 10,
+    "components": {
+     "I": 10
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 10
+    },
+    "unit": "a",
+    "maxError_A": 2.0136670109138776e-16,
+    "molecules": 5,
+    "frameSegments": 12
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/full/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 126,
+    "components": {
+     "I": 126
+    },
+    "links": 63,
+    "positionCounts": {
+     "corner": 54,
+     "face": 72
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 63,
+    "conventionalCellTotals": {
+     "I₂": 32.0
+    },
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/full/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 126,
+    "components": {
+     "I": 126
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 54,
+     "face": 72
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 63,
+    "conventionalCellTotals": {
+     "I₂": 32.0
+    },
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/full/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 54,
+    "components": {
+     "I": 54
+    },
+    "links": 27,
+    "positionCounts": {
+     "corner": 54
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 27,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/full/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 54,
+    "components": {
+     "I": 54
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 54
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 27,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/full/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 72,
+    "components": {
+     "I": 72
+    },
+    "links": 36,
+    "positionCounts": {
+     "face": 72
+    },
+    "unit": "a",
+    "maxError_A": 2.0136670109138776e-16,
+    "molecules": 36,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/full/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 72,
+    "components": {
+     "I": 72
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 72
+    },
+    "unit": "a",
+    "maxError_A": 2.0136670109138776e-16,
+    "molecules": 36,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/cut/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 76,
+    "components": {
+     "I": 76
+    },
+    "links": 38,
+    "positionCounts": {
+     "corner": 36,
+     "face": 40
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 38,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/cut/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 76,
+    "components": {
+     "I": 76
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 36,
+     "face": 40
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 38,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/cut/corner/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "corner",
+     "links": true
+    },
+    "atomCount": 36,
+    "components": {
+     "I": 36
+    },
+    "links": 18,
+    "positionCounts": {
+     "corner": 36
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 18,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/cut/corner/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "corner",
+     "links": false
+    },
+    "atomCount": 36,
+    "components": {
+     "I": 36
+    },
+    "links": 0,
+    "positionCounts": {
+     "corner": 36
+    },
+    "unit": "a",
+    "maxError_A": 2.2513481602261207e-16,
+    "molecules": 18,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/cut/face/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "face",
+     "links": true
+    },
+    "atomCount": 40,
+    "components": {
+     "I": 40
+    },
+    "links": 20,
+    "positionCounts": {
+     "face": 40
+    },
+    "unit": "a",
+    "maxError_A": 2.0136670109138776e-16,
+    "molecules": 20,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/I2-crystal/2/cut/face/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": true,
+     "kind": "face",
+     "links": false
+    },
+    "atomCount": 40,
+    "components": {
+     "I": 40
+    },
+    "links": 0,
+    "positionCounts": {
+     "face": 40
+    },
+    "unit": "a",
+    "maxError_A": 2.0136670109138776e-16,
+    "molecules": 20,
+    "frameSegments": 27
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/blackP/1/full/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 96,
+    "components": {
+     "P": 96
+    },
+    "links": 118,
+    "positionCounts": {
+     "layer1": 48,
+     "layer2": 48
+    },
+    "unit": "Å",
+    "maxError_A": 4.742874840267547e-16,
+    "degree": {
+     "2": 28,
+     "3": 56,
+     "1": 12
+    },
+    "frameSegments": 0
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/blackP/1/full/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 1,
+     "cut": false,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 96,
+    "components": {
+     "P": 96
+    },
+    "links": 0,
+    "positionCounts": {
+     "layer1": 48,
+     "layer2": 48
+    },
+    "unit": "Å",
+    "maxError_A": 4.742874840267547e-16,
+    "degree": {
+     "2": 28,
+     "3": 56,
+     "1": 12
+    },
+    "frameSegments": 0
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/blackP/2/full/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 144,
+    "components": {
+     "P": 144
+    },
+    "links": 177,
+    "positionCounts": {
+     "layer1": 48,
+     "layer2": 48,
+     "layer3": 48
+    },
+    "unit": "Å",
+    "maxError_A": 4.742874840267547e-16,
+    "degree": {
+     "2": 42,
+     "3": 84,
+     "1": 18
+    },
+    "frameSegments": 0
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/blackP/2/full/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 2,
+     "cut": false,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 144,
+    "components": {
+     "P": 144
+    },
+    "links": 0,
+    "positionCounts": {
+     "layer1": 48,
+     "layer2": 48,
+     "layer3": 48
+    },
+    "unit": "Å",
+    "maxError_A": 4.742874840267547e-16,
+    "degree": {
+     "2": 42,
+     "3": 84,
+     "1": 18
+    },
+    "frameSegments": 0
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/blackP/3/full/all/lines",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 3,
+     "cut": false,
+     "kind": "all",
+     "links": true
+    },
+    "atomCount": 48,
+    "components": {
+     "P": 48
+    },
+    "links": 59,
+    "positionCounts": {
+     "layer1": 48
+    },
+    "unit": "Å",
+    "maxError_A": 4.742874840267547e-16,
+    "degree": {
+     "2": 14,
+     "3": 28,
+     "1": 6
+    },
+    "frameSegments": 0
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "lab/solid/blackP/3/full/all/plain",
+   "severity": "P0",
+   "expected": "按参考位点独立筛选，截面、近邻、层数或边框正确，碘保留完整定向分子，黑磷不跨层成键。",
+   "actual": {
+    "state": {
+     "repeat": 3,
+     "cut": false,
+     "kind": "all",
+     "links": false
+    },
+    "atomCount": 48,
+    "components": {
+     "P": 48
+    },
+    "links": 0,
+    "positionCounts": {
+     "layer1": 48
+    },
+    "unit": "Å",
+    "maxError_A": 4.742874840267547e-16,
+    "degree": {
+     "2": 14,
+     "3": 28,
+     "1": 6
+    },
+    "frameSegments": 0
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  },
+  {
+   "id": "crystal-pairs/coverage",
+   "severity": "P0",
+   "expected": "单胞与扩胞、剖面、筛选、连接显隐和一至三层均覆盖。",
+   "actual": {
+    "MgO": 40,
+    "SiC": 32,
+    "I2-crystal": 24,
+    "blackP": 6
+   },
+   "evidence": "crystal-pairs.json",
+   "steps": "python -B acceptance/crystal_pairs.py --out work/seewo-audit/current",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "040ff1d015bc538d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "crystal_pairs.py": "db59ab9b1f73553704490b63a80abcda9b4f6a61aee5920c407f55952fe37ee5",
+  "crystal_data.py": "e4b778a508e2a5e813bc71afd53794888dd8127e51ed58511592295883450661",
+  "pair_basis.py": "0b809626fe29bec89d4d69cd10d8ab29f9414404b368759eda2d3beb9030c00b",
+  "crystals.py": "c8c15c4e7e95b4d54b976f0687f05b525eb27ba47a394d4a3407084cf30245ad",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "独立展开 COD 常规晶胞和相邻周期平移，按第一配位层空隙分界，复查全部位置、标签、筛选和连线。黑磷为体相局部层片，单层也沿用体相坐标。",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "040ff1d015bc538d",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 107
+ },
+ "finished": "2026-12-27T13:59:29.105871+00:00"
+}

@@ -1,0 +1,195 @@
+﻿观测批次,实测编号,级别,结论,复现步骤,预期,实际摘要,世界坐标复算角°,raw.zip 记录,序号,截图
+angles-4k,3840x2160-H2O,P0,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-4k.json,1,images/i0562.png | images/i0561.png | images/i0563.png | images/i0560.png
+angles-4k,3840x2160-H2O/buttons,P2,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,113.2×113.2、168.5×113.2、168.5×113.2、168.5×113.2,,supplement/angles-4k.json,2,images/i0562.png
+angles-4k,3840x2160-double-left,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-4k.json,3,images/i0566.png | images/i0565.png | images/i0567.png | images/i0564.png
+angles-4k,3840x2160-double-left/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,113.2×113.2、168.5×113.2、168.5×113.2、168.5×113.2,,supplement/angles-4k.json,4,images/i0566.png
+angles-contact,Canvas-interruption-tap,P1,通过,点水分子测量，按 2→1→3 选点。用触控启动侧视，立即在画布上按下拖动，松手后观察并转回。,转动中能接管。松手后停止，读数不变，转回和清除可用。,,,supplement/angles-contact.json,1,images/i0569.png
+angles-contact,Canvas-interruption-key,P1,通过,点水分子测量，按 2→1→3 选点。让侧视按钮获得焦点并按回车，立即在画布上按下拖动，松手后观察并转回。,转动中能接管。松手后停止，读数不变，转回和清除可用。,,,supplement/angles-contact.json,2,images/i0568.png
+angles-contact,WebGL-interruption-tap,P1,通过,点水分子测量，按 2→1→3 选点。用触控启动侧视，立即在画布上按下拖动，松手后观察并转回。,转动中能接管。松手后停止，读数不变，转回和清除可用。,,,supplement/angles-contact.json,3,images/i0571.png
+angles-contact,WebGL-interruption-key,P1,通过,点水分子测量，按 2→1→3 选点。让侧视按钮获得焦点并按回车，立即在画布上按下拖动，松手后观察并转回。,转动中能接管。松手后停止，读数不变，转回和清除可用。,,,supplement/angles-contact.json,4,images/i0570.png
+angles-cpu,1024x600-H2O,P0,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,1,images/i0572.png | images/i0573.png | images/i0574.png | images/i0572.png
+angles-cpu,1024x600-H2O/buttons,P2,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-cpu.json,2,images/i0572.png
+angles-cpu,1024x600-double-left,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,3,images/i0575.png | images/i0576.png | images/i0577.png | images/i0575.png
+angles-cpu,1024x600-double-left/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-cpu.json,4,images/i0575.png
+angles-cpu,1366x768-H2O,P0,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,5,
+angles-cpu,1366x768-H2O/buttons,P2,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-cpu.json,6,
+angles-cpu,1366x768-double-left,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,7,
+angles-cpu,1366x768-double-left/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-cpu.json,8,
+angles-cpu,1920x1080-H2O,P0,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,9,
+angles-cpu,1920x1080-H2O/buttons,P2,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×58、88.2×58、88.2×58、88.2×58,,supplement/angles-cpu.json,10,
+angles-cpu,1920x1080-double-left,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,11,
+angles-cpu,1920x1080-double-left/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×58、88.2×58、88.2×58、88.2×58,,supplement/angles-cpu.json,12,
+angles-cpu,3840x2160-H2O,P1,失败,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,可按次序选点、切视角，控件完整，角度准确且可转回和复位。,"触控与显示 {'selected': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']], 'front': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']], 'side': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']], 'back': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']]}",104.479839,supplement/angles-cpu.json,13,images/i0578.png
+angles-cpu,3840x2160-double-left,P1,失败,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,可按次序选点、切视角，控件完整，角度准确且可转回和复位。,"触控与显示 {'selected': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']], 'front': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']], 'side': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']], 'back': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']]}",104.479839,supplement/angles-cpu.json,14,images/i0579.png
+angles-cpu,960x500-H2O,P0,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,15,
+angles-cpu,960x500-H2O/buttons,P2,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-cpu.json,16,
+angles-cpu,960x500-double-left,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,17,
+angles-cpu,960x500-double-left/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-cpu.json,18,
+angles-cpu,844x390-H2O,P0,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,19,images/i0582.png | images/i0581.png | images/i0583.png | images/i0580.png
+angles-cpu,844x390-H2O/buttons,P2,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-cpu.json,20,images/i0582.png
+angles-cpu,844x390-double-left,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,21,images/i0584.png | images/i0585.png | images/i0586.png | images/i0584.png
+angles-cpu,844x390-double-left/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-cpu.json,22,images/i0584.png
+angles-cpu,640x360-H2O,P0,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,23,
+angles-cpu,640x360-H2O/buttons,P2,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-cpu.json,24,
+angles-cpu,640x360-double-left,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-cpu.json,25,
+angles-cpu,640x360-double-left/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-cpu.json,26,
+angles-cpu,NH3,P0,通过,打开 lab/mol/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — N·#1 — H·#4　空间角 106.7°,106.673152,supplement/angles-cpu.json,27,
+angles-cpu,NH3/buttons,P2,通过,打开 lab/mol/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-cpu.json,28,
+angles-cpu,CH4,P0,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — C·#1 — H·#3　空间角 109.5°,109.471221,supplement/angles-cpu.json,29,
+angles-cpu,CH4/buttons,P2,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-cpu.json,30,
+angles-cpu,CO2,P0,通过,打开 lab/mol/CO2，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,O·#1 — C·#2 — O·#3　空间角 180.0°,180.0,supplement/angles-cpu.json,31,images/i0587.png | images/i0588.png | images/i0589.png | images/i0587.png
+angles-cpu,CO2/buttons,P2,通过,打开 lab/mol/CO2，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-cpu.json,32,images/i0587.png
+angles-cpu,C6H6,P0,通过,打开 lab/mol/C6H6，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,C·#6 — C·#1 — C·#2　空间角 120.0°,119.998462,supplement/angles-cpu.json,33,
+angles-cpu,C6H6/buttons,P2,通过,打开 lab/mol/C6H6，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-cpu.json,34,
+angles-files,standalone,P1,失败,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,可按次序选点、切视角，控件完整，角度准确且可转回和复位。,"触控与显示 {'selected': [['H·#2 — C·#1 — H·#3\u3000空间角 109.5°', '内容可能溢出']], 'front': [['H·#2 — C·#1 — H·#3\u3000空间角 109.5°', '内容可能溢出']], 'side': [['H·#2 — C·#1 — H·#3\u3000空间角 109.5°', '内容可能溢出']], 'back': [['H·#2 — C·#1 — H·#3\u3000空间角 109.5°', '内容可能溢出']]}",109.471221,supplement/angles-files.json,1,images/i0604.png | images/i0603.png | images/i0605.png | images/i0606.png | images/i0603.png
+angles-files,standalone/entry,P1,通过,Firefox 断网打开 三维/ChemistryVision-3D.html,断网从解压文件进入正确模型，样课返回原页。,lab/mol/CH4,,supplement/angles-files.json,2,
+angles-files,sidecar-V02,P0,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — C·#1 — H·#3　空间角 109.5°,109.471221,supplement/angles-files.json,3,images/i0596.png | images/i0597.png | images/i0598.png | images/i0596.png
+angles-files,sidecar-V02/buttons,P2,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-files.json,4,images/i0596.png
+angles-files,sidecar-V02/entry,P1,通过,Firefox 断网打开 课件/V02.html,断网从解压文件进入正确模型，样课返回原页。,lab/mol/CH4,,supplement/angles-files.json,5,
+angles-files,sidecar-V04,P1,失败,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,可按次序选点、切视角，控件完整，角度准确且可转回和复位。,"触控与显示 {'selected': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']], 'front': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']], 'side': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']], 'back': [['H·#2 — O·#1 — H·#3\u3000空间角 104.5°', '内容可能溢出']]}",104.479839,supplement/angles-files.json,6,images/i0600.png | images/i0599.png | images/i0601.png | images/i0602.png | images/i0599.png
+angles-files,sidecar-V04/entry,P1,通过,Firefox 断网打开 课件/V04.html,断网从解压文件进入正确模型，样课返回原页。,lab/mol/H2O/NH3,,supplement/angles-files.json,7,
+angles-files,lesson-p4,P0,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — C·#1 — H·#3　空间角 109.5°,109.471221,supplement/angles-files.json,8,images/i0590.png | images/i0591.png | images/i0592.png | images/i0590.png
+angles-files,lesson-p4/buttons,P2,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.2×46、64.2×46、64.2×46,,supplement/angles-files.json,9,images/i0590.png
+angles-files,lesson-p4/entry,P1,通过,Firefox 断网打开 课件/互动课件.html，样课第 4 页展开测量。,断网从解压文件进入正确模型，样课返回原页。,lab/mol/CH4,,supplement/angles-files.json,10,
+angles-files,lesson-p6,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-files.json,11,images/i0593.png | images/i0594.png | images/i0595.png | images/i0593.png
+angles-files,lesson-p6/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-files.json,12,images/i0593.png
+angles-files,lesson-p6/entry,P1,通过,Firefox 断网打开 课件/互动课件.html，样课第 6 页展开测量。,断网从解压文件进入正确模型，样课返回原页。,lab/mol/H2O/NH3,,supplement/angles-files.json,13,
+angles-firefox,standalone,P0,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — C·#1 — H·#3　空间角 109.5°,109.471221,supplement/angles-firefox.json,1,images/i0603.png | images/i0605.png | images/i0606.png | images/i0603.png
+angles-firefox,standalone/buttons,P2,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-firefox.json,2,images/i0603.png
+angles-firefox,standalone/entry,P1,通过,Firefox 断网打开 三维/ChemistryVision-3D.html,断网从解压文件进入正确模型，样课返回原页。,lab/mol/CH4,,supplement/angles-firefox.json,3,
+angles-firefox,sidecar-V02,P0,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — C·#1 — H·#3　空间角 109.5°,109.471221,supplement/angles-firefox.json,4,images/i0596.png | images/i0597.png | images/i0598.png | images/i0596.png
+angles-firefox,sidecar-V02/buttons,P2,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-firefox.json,5,images/i0596.png
+angles-firefox,sidecar-V02/entry,P1,通过,Firefox 断网打开 课件/V02.html,断网从解压文件进入正确模型，样课返回原页。,lab/mol/CH4,,supplement/angles-firefox.json,6,
+angles-firefox,sidecar-V04,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-firefox.json,7,images/i0599.png | images/i0601.png | images/i0602.png | images/i0599.png
+angles-firefox,sidecar-V04/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-firefox.json,8,images/i0599.png
+angles-firefox,sidecar-V04/entry,P1,通过,Firefox 断网打开 课件/V04.html,断网从解压文件进入正确模型，样课返回原页。,lab/mol/H2O/NH3,,supplement/angles-firefox.json,9,
+angles-firefox,lesson-p4,P0,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — C·#1 — H·#3　空间角 109.5°,109.471221,supplement/angles-firefox.json,10,images/i0590.png | images/i0591.png | images/i0592.png | images/i0590.png
+angles-firefox,lesson-p4/buttons,P2,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.2×46、64.2×46、64.2×46,,supplement/angles-firefox.json,11,images/i0590.png
+angles-firefox,lesson-p4/entry,P1,通过,Firefox 断网打开 课件/互动课件.html，样课第 4 页展开测量。,断网从解压文件进入正确模型，样课返回原页。,lab/mol/CH4,,supplement/angles-firefox.json,12,
+angles-firefox,lesson-p6,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-firefox.json,13,images/i0593.png | images/i0594.png | images/i0595.png | images/i0593.png
+angles-firefox,lesson-p6/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、63×46、63×46、63×46,,supplement/angles-firefox.json,14,images/i0593.png
+angles-firefox,lesson-p6/entry,P1,通过,Firefox 断网打开 课件/互动课件.html，样课第 6 页展开测量。,断网从解压文件进入正确模型，样课返回原页。,lab/mol/H2O/NH3,,supplement/angles-firefox.json,15,
+angles-fragments,solid-NaCl-inside,P0,通过,打开 lab/solid/NaCl，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Na⁺·#1　再选一点测距,,supplement/angles-fragments.json,1,images/i0619.png
+angles-fragments,solid-NaCl-inside/hint,P2,失败,打开 lab/solid/NaCl，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,2,images/i0619.png
+angles-fragments,solid-NaCl-cut,P0,通过,打开 lab/solid/NaCl，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Na⁺·#1　再选一点测距,,supplement/angles-fragments.json,3,images/i0618.png
+angles-fragments,solid-NaCl-cut/hint,P2,失败,打开 lab/solid/NaCl，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,4,images/i0618.png
+angles-fragments,solid-CsCl-inside,P0,通过,打开 lab/solid/CsCl，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Cs⁺·#1　再选一点测距,,supplement/angles-fragments.json,5,images/i0611.png
+angles-fragments,solid-CsCl-inside/hint,P2,失败,打开 lab/solid/CsCl，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,6,images/i0611.png
+angles-fragments,solid-CsCl-cut,P0,通过,打开 lab/solid/CsCl，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Cs⁺·#1　再选一点测距,,supplement/angles-fragments.json,7,images/i0610.png
+angles-fragments,solid-CsCl-cut/hint,P2,失败,打开 lab/solid/CsCl，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,8,images/i0610.png
+angles-fragments,solid-C-cut,P0,通过,打开 lab/solid/C，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,C·#2 — C·#1　252.2 pm　再选一点测角,,supplement/angles-fragments.json,9,images/i0609.png
+angles-fragments,solid-C-cut/hint,P2,失败,打开 lab/solid/C，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 2 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,10,images/i0609.png
+angles-fragments,solid-Fe-inside,P0,通过,打开 lab/solid/Fe，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Fe·#1　再选一点测距,,supplement/angles-fragments.json,11,images/i0613.png
+angles-fragments,solid-Fe-inside/hint,P2,失败,打开 lab/solid/Fe，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,12,images/i0613.png
+angles-fragments,solid-Fe-cut,P0,通过,打开 lab/solid/Fe，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Fe·#1　再选一点测距,,supplement/angles-fragments.json,13,images/i0612.png
+angles-fragments,solid-Fe-cut/hint,P2,失败,打开 lab/solid/Fe，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,14,images/i0612.png
+angles-fragments,solid-Si-cut,P0,通过,打开 lab/solid/Si，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Si·#2 — Si·#1　384.0 pm　再选一点测角,,supplement/angles-fragments.json,15,images/i0620.png
+angles-fragments,solid-Si-cut/hint,P2,失败,打开 lab/solid/Si，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 2 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,16,images/i0620.png
+angles-fragments,solid-Mg-inside,P0,通过,打开 lab/solid/Mg，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,两点测距，三点测角（第二点为顶点）· # 模型序号,,supplement/angles-fragments.json,17,images/i0615.png
+angles-fragments,solid-Mg-inside/hint,P2,通过,打开 lab/solid/Mg，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,两点测距，三点测角（第二点为顶点）· # 模型序号,,supplement/angles-fragments.json,18,images/i0615.png
+angles-fragments,solid-Mg-cut,P0,通过,打开 lab/solid/Mg，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,两点测距，三点测角（第二点为顶点）· # 模型序号,,supplement/angles-fragments.json,19,images/i0614.png
+angles-fragments,solid-Mg-cut/hint,P2,通过,打开 lab/solid/Mg，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,两点测距，三点测角（第二点为顶点）· # 模型序号,,supplement/angles-fragments.json,20,images/i0614.png
+angles-fragments,solid-BaTiO3-inside,P0,通过,打开 lab/solid/BaTiO3，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Ti⁴⁺·#1　再选一点测距,,supplement/angles-fragments.json,21,images/i0608.png
+angles-fragments,solid-BaTiO3-inside/hint,P2,失败,打开 lab/solid/BaTiO3，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,22,images/i0608.png
+angles-fragments,solid-BaTiO3-cut,P0,通过,打开 lab/solid/BaTiO3，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Ti⁴⁺·#1　再选一点测距,,supplement/angles-fragments.json,23,images/i0607.png
+angles-fragments,solid-BaTiO3-cut/hint,P2,失败,打开 lab/solid/BaTiO3，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,24,images/i0607.png
+angles-fragments,solid-MgO-inside,P0,通过,打开 lab/solid/MgO，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Mg²⁺·#1　再选一点测距,,supplement/angles-fragments.json,25,images/i0617.png
+angles-fragments,solid-MgO-inside/hint,P2,失败,打开 lab/solid/MgO，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,26,images/i0617.png
+angles-fragments,solid-MgO-cut,P0,通过,打开 lab/solid/MgO，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Mg²⁺·#1　再选一点测距,,supplement/angles-fragments.json,27,images/i0616.png
+angles-fragments,solid-MgO-cut/hint,P2,失败,打开 lab/solid/MgO，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,28,images/i0616.png
+angles-fragments,solid-SiC-cut,P0,通过,打开 lab/solid/SiC，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,C·#2 — C·#1　307.5 pm　再选一点测角,,supplement/angles-fragments.json,29,images/i0621.png
+angles-fragments,solid-SiC-cut/hint,P2,失败,打开 lab/solid/SiC，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 2 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-fragments.json,30,images/i0621.png
+angles-gpu,H2O,P0,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-gpu.json,1,images/i0549.png | images/i0629.png | images/i0630.png | images/i0549.png
+angles-gpu,H2O/buttons,P2,通过,打开 lab/mol/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-gpu.json,2,images/i0549.png
+angles-gpu,NH3,P0,通过,打开 lab/mol/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — N·#1 — H·#4　空间角 106.7°,106.673152,supplement/angles-gpu.json,3,images/i0631.png | images/i0632.png
+angles-gpu,NH3/buttons,P2,通过,打开 lab/mol/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-gpu.json,4,
+angles-gpu,CH4,P0,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — C·#1 — H·#3　空间角 109.5°,109.471221,supplement/angles-gpu.json,5,images/i0624.png | images/i0625.png
+angles-gpu,CH4/buttons,P2,通过,打开 lab/mol/CH4，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-gpu.json,6,
+angles-gpu,CO2,P0,通过,打开 lab/mol/CO2，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,O·#1 — C·#2 — O·#3　空间角 180.0°,180.0,supplement/angles-gpu.json,7,images/i0626.png | images/i0627.png | images/i0628.png | images/i0626.png
+angles-gpu,CO2/buttons,P2,通过,打开 lab/mol/CO2，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-gpu.json,8,images/i0626.png
+angles-gpu,C6H6,P0,通过,打开 lab/mol/C6H6，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,C·#6 — C·#1 — C·#2　空间角 120.0°,119.998462,supplement/angles-gpu.json,9,images/i0622.png | images/i0623.png
+angles-gpu,C6H6/buttons,P2,通过,打开 lab/mol/C6H6，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-gpu.json,10,
+angles-gpu,double-left,P0,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-gpu.json,11,images/i0634.png | images/i0635.png
+angles-gpu,double-left/buttons,P2,通过,打开 lab/mol/H2O/NH3，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-gpu.json,12,
+angles-gpu,double-right,P0,通过,打开 lab/mol/NH3/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-gpu.json,13,images/i0636.png | images/i0637.png | images/i0638.png | images/i0636.png
+angles-gpu,double-right/buttons,P2,通过,打开 lab/mol/NH3/H2O，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-gpu.json,14,images/i0636.png
+angles-gpu,mirror,P0,通过,打开 lab/mol/lacticR/lacticS，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,C·#5 — C·#4 — C·#6　空间角 111.3°,111.273754,supplement/angles-gpu.json,15,images/i0639.png | images/i0640.png
+angles-gpu,mirror/buttons,P2,通过,打开 lab/mol/lacticR/lacticS，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-gpu.json,16,
+angles-gpu,ortho-zoom,P0,通过,打开 lab/mol/H2O，放大一档，切正交，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,点序、间距、空间角与世界坐标一致。视角切换与转回保持构型与角值。,H·#2 — O·#1 — H·#3　空间角 104.5°,104.479839,supplement/angles-gpu.json,17,images/i0641.png | images/i0642.png | images/i0643.png | images/i0641.png
+angles-gpu,ortho-zoom/buttons,P2,通过,打开 lab/mol/H2O，放大一档，切正交，测量、按日志序号依次点三点，读角，切正视/横看、侧视/沿轴、转回，最后复位。,清除与观察按钮均达到 44 CSS px 项目建议。,44×46、64.8×46、64.8×46、64.8×46,,supplement/angles-gpu.json,18,images/i0641.png
+angles-gpu,interrupt,P1,失败,水 → 测量 → H、O、H → 侧视，转动中触摸拖旋。点转回，清除，重选，切换。,转动中可手动接管。,未观察到转动中状态，须补试,,supplement/angles-gpu.json,19,images/i0553.png
+angles-gpu,two-H2,P0,通过,打开 lab/mol/H2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,H·#1 — H·#2　74.1 pm　再选一点测角,,supplement/angles-gpu.json,20,images/i0649.png
+angles-gpu,two-H2/hint,P2,失败,打开 lab/mol/H2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,21,images/i0649.png
+angles-gpu,two-N2,P0,通过,打开 lab/mol/N2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,N·#1 — N·#2　109.8 pm　再选一点测角,,supplement/angles-gpu.json,22,images/i0655.png
+angles-gpu,two-N2/hint,P2,失败,打开 lab/mol/N2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,23,images/i0655.png
+angles-gpu,two-O2,P0,通过,打开 lab/mol/O2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,O·#1 — O·#2　120.8 pm　再选一点测角,,supplement/angles-gpu.json,24,images/i0657.png
+angles-gpu,two-O2/hint,P2,失败,打开 lab/mol/O2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,25,images/i0657.png
+angles-gpu,two-Cl2,P0,通过,打开 lab/mol/Cl2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,Cl·#1 — Cl·#2　198.8 pm　再选一点测角,,supplement/angles-gpu.json,26,images/i0646.png
+angles-gpu,two-Cl2/hint,P2,失败,打开 lab/mol/Cl2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,27,images/i0646.png
+angles-gpu,two-HCl,P0,通过,打开 lab/mol/HCl，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,Cl·#1 — H·#2　127.5 pm　再选一点测角,,supplement/angles-gpu.json,28,images/i0651.png
+angles-gpu,two-HCl/hint,P2,失败,打开 lab/mol/HCl，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,29,images/i0651.png
+angles-gpu,two-HF,P0,通过,打开 lab/mol/HF，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,F·#1 — H·#2　91.7 pm　再选一点测角,,supplement/angles-gpu.json,30,images/i0652.png
+angles-gpu,two-HF/hint,P2,失败,打开 lab/mol/HF，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,31,images/i0652.png
+angles-gpu,two-CO,P0,通过,打开 lab/mol/CO，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,C·#1 — O·#2　112.8 pm　再选一点测角,,supplement/angles-gpu.json,32,images/i0645.png
+angles-gpu,two-CO/hint,P2,失败,打开 lab/mol/CO，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,33,images/i0645.png
+angles-gpu,two-NO,P0,通过,打开 lab/mol/NO，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,N·#1 — O·#2　115.1 pm　再选一点测角,,supplement/angles-gpu.json,34,images/i0656.png
+angles-gpu,two-NO/hint,P2,失败,打开 lab/mol/NO，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,35,images/i0656.png
+angles-gpu,two-ClO,P0,通过,打开 lab/mol/ClO，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,O·#1 — Cl·#2　157.0 pm　再选一点测角,,supplement/angles-gpu.json,36,images/i0647.png
+angles-gpu,two-ClO/hint,P2,失败,打开 lab/mol/ClO，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,37,images/i0647.png
+angles-gpu,two-F2,P0,通过,打开 lab/mol/F2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,F·#1 — F·#2　141.2 pm　再选一点测角,,supplement/angles-gpu.json,38,images/i0648.png
+angles-gpu,two-F2/hint,P2,失败,打开 lab/mol/F2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,39,images/i0648.png
+angles-gpu,two-Br2,P0,通过,打开 lab/mol/Br2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,Br·#1 — Br·#2　228.1 pm　再选一点测角,,supplement/angles-gpu.json,40,images/i0644.png
+angles-gpu,two-Br2/hint,P2,失败,打开 lab/mol/Br2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,41,images/i0644.png
+angles-gpu,two-I2,P0,通过,打开 lab/mol/I2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,I·#1 — I·#2　266.6 pm　再选一点测角,,supplement/angles-gpu.json,42,images/i0654.png
+angles-gpu,two-I2/hint,P2,失败,打开 lab/mol/I2，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,43,images/i0654.png
+angles-gpu,two-HBr,P0,通过,打开 lab/mol/HBr，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,Br·#1 — H·#2　141.4 pm　再选一点测角,,supplement/angles-gpu.json,44,images/i0650.png
+angles-gpu,two-HBr/hint,P2,失败,打开 lab/mol/HBr，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,45,images/i0650.png
+angles-gpu,two-HI,P0,通过,打开 lab/mol/HI，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,两个原子的核间距与世界坐标相符，只能测距。,I·#1 — H·#2　160.9 pm　再选一点测角,,supplement/angles-gpu.json,46,images/i0653.png
+angles-gpu,two-HI/hint,P2,失败,打开 lab/mol/HI，点测量，依次触及两个原子的中心，检查读数、后续提示和清除。,完成测距后不提示选择不存在的第三点。,双原子模型提示继续点第三个原子。,,supplement/angles-gpu.json,47,images/i0653.png
+angles-gpu,guidance/guides/使用指南.md,P2,通过,检索发行文件 guides/使用指南.md，对照本次页面操作。,包含可核对的模型、观察操作和边界说明。,guides/使用指南.md,,supplement/angles-gpu.json,48,
+angles-gpu,guidance/skill/references/visuals.md,P2,通过,检索发行文件 skill/references/visuals.md，对照本次页面操作。,包含可核对的模型、观察操作和边界说明。,skill/references/visuals.md,,supplement/angles-gpu.json,49,
+angles-gpu,guidance/skill/references/html.md,P2,通过,检索发行文件 skill/references/html.md，对照本次页面操作。,包含可核对的模型、观察操作和边界说明。,skill/references/html.md,,supplement/angles-gpu.json,50,
+angles-sites,solid-NaCl-inside,P0,通过,打开 lab/solid/NaCl，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Na⁺·#1　再选一点测距,,supplement/angles-sites.json,1,images/i0619.png
+angles-sites,solid-NaCl-inside/hint,P2,失败,打开 lab/solid/NaCl，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,2,images/i0619.png
+angles-sites,solid-NaCl-cut,P0,通过,打开 lab/solid/NaCl，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Na⁺·#1　再选一点测距,,supplement/angles-sites.json,3,images/i0618.png
+angles-sites,solid-NaCl-cut/hint,P2,失败,打开 lab/solid/NaCl，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,4,images/i0618.png
+angles-sites,solid-CsCl-inside,P0,通过,打开 lab/solid/CsCl，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Cs⁺·#1　再选一点测距,,supplement/angles-sites.json,5,images/i0611.png
+angles-sites,solid-CsCl-inside/hint,P2,失败,打开 lab/solid/CsCl，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,6,images/i0611.png
+angles-sites,solid-CsCl-cut,P0,通过,打开 lab/solid/CsCl，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Cs⁺·#1　再选一点测距,,supplement/angles-sites.json,7,images/i0610.png
+angles-sites,solid-CsCl-cut/hint,P2,失败,打开 lab/solid/CsCl，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,8,images/i0610.png
+angles-sites,solid-C-cut,P0,通过,打开 lab/solid/C，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,C·#2 — C·#1　252.2 pm　再选一点测角,,supplement/angles-sites.json,9,images/i0658.png
+angles-sites,solid-C-cut/hint,P2,失败,打开 lab/solid/C，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 2 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,10,images/i0658.png
+angles-sites,solid-Fe-inside,P0,通过,打开 lab/solid/Fe，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Fe·#1　再选一点测距,,supplement/angles-sites.json,11,images/i0613.png
+angles-sites,solid-Fe-inside/hint,P2,失败,打开 lab/solid/Fe，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,12,images/i0613.png
+angles-sites,solid-Fe-cut,P0,通过,打开 lab/solid/Fe，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Fe·#1　再选一点测距,,supplement/angles-sites.json,13,images/i0612.png
+angles-sites,solid-Fe-cut/hint,P2,失败,打开 lab/solid/Fe，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,14,images/i0612.png
+angles-sites,solid-Si-cut,P0,通过,打开 lab/solid/Si，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Si·#2 — Si·#1　384.0 pm　再选一点测角,,supplement/angles-sites.json,15,images/i0620.png
+angles-sites,solid-Si-cut/hint,P2,失败,打开 lab/solid/Si，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 2 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,16,images/i0620.png
+angles-sites,solid-Mg-inside,P0,通过,打开 lab/solid/Mg，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Mg·#1　再选一点测距,,supplement/angles-sites.json,17,images/i0660.png
+angles-sites,solid-Mg-inside/hint,P2,失败,打开 lab/solid/Mg，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,18,images/i0660.png
+angles-sites,solid-Mg-cut,P0,通过,打开 lab/solid/Mg，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Mg·#1　再选一点测距,,supplement/angles-sites.json,19,images/i0659.png
+angles-sites,solid-Mg-cut/hint,P2,失败,打开 lab/solid/Mg，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,20,images/i0659.png
+angles-sites,solid-BaTiO3-inside,P0,通过,打开 lab/solid/BaTiO3，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Ti⁴⁺·#1　再选一点测距,,supplement/angles-sites.json,21,images/i0608.png
+angles-sites,solid-BaTiO3-inside/hint,P2,失败,打开 lab/solid/BaTiO3，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,22,images/i0608.png
+angles-sites,solid-BaTiO3-cut,P0,通过,打开 lab/solid/BaTiO3，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Ti⁴⁺·#1　再选一点测距,,supplement/angles-sites.json,23,images/i0607.png
+angles-sites,solid-BaTiO3-cut/hint,P2,失败,打开 lab/solid/BaTiO3，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,24,images/i0607.png
+angles-sites,solid-MgO-inside,P0,通过,打开 lab/solid/MgO，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Mg²⁺·#1　再选一点测距,,supplement/angles-sites.json,25,images/i0662.png
+angles-sites,solid-MgO-inside/hint,P2,失败,打开 lab/solid/MgO，单晶胞、内部，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,26,images/i0662.png
+angles-sites,solid-MgO-cut,P0,通过,打开 lab/solid/MgO，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,Mg²⁺·#1　再选一点测距,,supplement/angles-sites.json,27,images/i0661.png
+angles-sites,solid-MgO-cut/hint,P2,失败,打开 lab/solid/MgO，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 1 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,28,images/i0661.png
+angles-sites,solid-SiC-cut,P0,通过,打开 lab/solid/SiC，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,可见粒子可点、无虚构角度。两点时按正确晶胞参数换算核间距。,C·#2 — C·#1　307.5 pm　再选一点测角,,supplement/angles-sites.json,29,images/i0621.png
+angles-sites,solid-SiC-cut/hint,P2,失败,打开 lab/solid/SiC，单晶胞、内部、剖切，进入测量，按顺序点击可见粒子。检查读数、提示、清除和复位。,按可选粒子数说明能否继续测距或测角。,当前可见 2 个粒子，已全部选完，仍提示继续点选。,,supplement/angles-sites.json,30,images/i0621.png
+angles-transition,Canvas-interruption-tap,P1,失败,点水分子测量，按 2→1→3 选点。用触控启动侧视，立即在画布上按下拖动，松手后观察并转回。,转动中能接管。松手后停止，读数不变，转回和清除可用。,未成功选中三个原子,,supplement/angles-transition.json,1,images/i0663.png
+angles-transition,Canvas-interruption-key,P1,失败,点水分子测量，按 2→1→3 选点。让侧视按钮获得焦点并按回车，立即在画布上按下拖动，松手后观察并转回。,转动中能接管。松手后停止，读数不变，转回和清除可用。,"Locator.tap: Timeout 18000ms exceeded.
+Call log:
+  - waiting for locator(""[data-act=\""mv:reset\""]"").first
+    - locator resolved to <button type=""button"" class=""ghost"" data-act=""mv:reset"">…</button>
+  - attempting tap action
+    2 × waiting",,supplement/angles-transition.json,2,images/i0663.png
+angles-transition,WebGL-interruption-tap,P1,失败,点水分子测量，按 2→1→3 选点。用触控启动侧视，立即在画布上按下拖动，松手后观察并转回。,转动中能接管。松手后停止，读数不变，转回和清除可用。,未成功选中三个原子,,supplement/angles-transition.json,3,images/i0664.png
+angles-transition,WebGL-interruption-key,P1,失败,点水分子测量，按 2→1→3 选点。让侧视按钮获得焦点并按回车，立即在画布上按下拖动，松手后观察并转回。,转动中能接管。松手后停止，读数不变，转回和清除可用。,"Locator.tap: Timeout 18000ms exceeded.
+Call log:
+  - waiting for locator(""[data-act=\""mv:reset\""]"").first
+    - locator resolved to <button type=""button"" class=""ghost"" data-act=""mv:reset"">…</button>
+  - attempting tap action
+    2 × waiting",,supplement/angles-transition.json,4,images/i0664.png

@@ -139,6 +139,23 @@ python tools/model_pack_qa.py
 
 [Blender 复核脚本](../reports/models/blender-audit/README.md)使用独立的 glTF 导入器验证全部 GLB 和样课里的嵌入对象，不依赖网页渲染器。
 
+### 三维核对册与真实浏览器记录
+
+在 `source` 目录先用 Python 3.12 执行 `python -B tools/measure_archive.py`。给 `--id lab/mol/H2O` 可读取一项的 GLB 世界坐标、单位、教材页和来源。它直接检查下载到本地的课堂网页、核对册、独立选点表和浏览器记录，使用 Python 标准库。加 `--dist dist` 还将所有 GLB 与已展开的文件逐字节对读。
+
+[完整复现步骤](../reports/models/distance/REPLAY.md)包括重新录制、解码比对、按原件独立投射、两种抬指次序和晶体筛选。单独执行 `python -B tools/teacher_3d.py` 可从 R51 截图和课堂包生成 A4 图解及打印检查结果。要重新统计帧间隔，可执行 `python -B tools/frame_summary.py ../reports/performance/r51 --out work/frames-r51`。
+
+```bash
+source env.sh
+node tools/measure_views.cjs
+python -B tools/measure_view_qa.py
+python -B tools/measure_report.py
+python -B tools/measure_atlas.py --audit ../reports/models/distance/independent
+python -B tools/measure_atlas_qa.py --all --photos
+```
+
+独立表绑定相应课堂网页的 SHA-256。更改程序、模型或观测版本后，应先用独立重跑脚本采集新的全库选点表，再作为 `--audit` 的输入。历史记录应按原版本保留。
+
 ### 从实际 PPTX 读回 GLB
 
 先生成离线模型库。在上面的 Python 环境中安装 `trimesh==5.2.6` 和 `embreex==4.4.0.post1`。以下实测环境为 Linux x86_64。临时课件保存在测试目录。命令只处理自带的示例与临时资料。

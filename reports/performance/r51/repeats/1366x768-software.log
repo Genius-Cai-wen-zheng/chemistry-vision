@@ -1,0 +1,21 @@
+software 1366 1 model-static {'count': 73, 'p50': 16.7, 'p95': 16.7, 'maximum': 16.8, 'elapsed': 1216.6, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} 
+software 1366 1 model-spin {'count': 112, 'p50': 16.7, 'p95': 16.8, 'maximum': 266.7, 'elapsed': 2216.6, 'meanFPS': 50.53, 'above33ms': 3, 'atLeast50ms': 2} 
+software 1366 1 collision-static {'count': 70, 'p50': 16.7, 'p95': 16.7, 'maximum': 50.0, 'elapsed': 1200.1, 'meanFPS': 58.33, 'above33ms': 1, 'atLeast50ms': 1} [0, 0]
+software 1366 1 collision-active {'count': 125, 'p50': 16.7, 'p95': 16.8, 'maximum': 50.0, 'elapsed': 2216.6, 'meanFPS': 56.39, 'above33ms': 4, 'atLeast50ms': 1} [1, 116]
+software 1366 1 collision-paused {'count': 72, 'p50': 16.7, 'p95': 16.7, 'maximum': 16.8, 'elapsed': 1200.0, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} [120, 120]
+software 1366 1 collision-resumed {'count': 114, 'p50': 16.7, 'p95': 16.8, 'maximum': 216.7, 'elapsed': 2200.0, 'meanFPS': 51.82, 'above33ms': 4, 'atLeast50ms': 2} [121, 229]
+software 1366 1 empty {'count': 61, 'p50': 16.7, 'p95': 16.8, 'maximum': 200.0, 'elapsed': 1200.0, 'meanFPS': 50.83, 'above33ms': 1, 'atLeast50ms': 1} 
+software 1366 2 model-static {'count': 73, 'p50': 16.7, 'p95': 16.7, 'maximum': 16.8, 'elapsed': 1216.6, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} 
+software 1366 2 model-spin {'count': 129, 'p50': 16.7, 'p95': 16.8, 'maximum': 50.0, 'elapsed': 2216.6, 'meanFPS': 58.2, 'above33ms': 3, 'atLeast50ms': 1} 
+software 1366 2 collision-static {'count': 73, 'p50': 16.7, 'p95': 16.8, 'maximum': 16.8, 'elapsed': 1216.5, 'meanFPS': 60.01, 'above33ms': 0, 'atLeast50ms': 0} [0, 0]
+software 1366 2 collision-active {'count': 132, 'p50': 16.7, 'p95': 16.8, 'maximum': 33.4, 'elapsed': 2216.5, 'meanFPS': 59.55, 'above33ms': 1, 'atLeast50ms': 0} [1, 116]
+software 1366 2 collision-paused {'count': 73, 'p50': 16.7, 'p95': 16.8, 'maximum': 16.8, 'elapsed': 1216.6, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} [121, 121]
+software 1366 2 collision-resumed {'count': 127, 'p50': 16.7, 'p95': 16.8, 'maximum': 83.3, 'elapsed': 2200.0, 'meanFPS': 57.73, 'above33ms': 1, 'atLeast50ms': 1} [122, 236]
+software 1366 2 empty {'count': 69, 'p50': 16.7, 'p95': 16.7, 'maximum': 66.7, 'elapsed': 1200.0, 'meanFPS': 57.5, 'above33ms': 1, 'atLeast50ms': 1} 
+software 1366 3 model-static {'count': 73, 'p50': 16.7, 'p95': 16.7, 'maximum': 16.8, 'elapsed': 1216.6, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} 
+software 1366 3 model-spin {'count': 131, 'p50': 16.7, 'p95': 16.8, 'maximum': 33.3, 'elapsed': 2216.7, 'meanFPS': 59.1, 'above33ms': 0, 'atLeast50ms': 0} 
+software 1366 3 collision-static {'count': 71, 'p50': 16.7, 'p95': 16.8, 'maximum': 33.3, 'elapsed': 1200.0, 'meanFPS': 59.17, 'above33ms': 0, 'atLeast50ms': 0} [0, 0]
+software 1366 3 collision-active {'count': 127, 'p50': 16.7, 'p95': 16.8, 'maximum': 50.1, 'elapsed': 2216.6, 'meanFPS': 57.29, 'above33ms': 3, 'atLeast50ms': 1} [3, 118]
+software 1366 3 collision-paused {'count': 69, 'p50': 16.7, 'p95': 16.8, 'maximum': 66.6, 'elapsed': 1200.0, 'meanFPS': 57.5, 'above33ms': 1, 'atLeast50ms': 1} [121, 121]
+software 1366 3 collision-resumed {'count': 131, 'p50': 16.7, 'p95': 16.7, 'maximum': 33.4, 'elapsed': 2216.5, 'meanFPS': 59.1, 'above33ms': 1, 'atLeast50ms': 0} [123, 238]
+software 1366 3 empty {'count': 72, 'p50': 16.7, 'p95': 16.7, 'maximum': 16.8, 'elapsed': 1200.0, 'meanFPS': 60.0, 'above33ms': 0, 'atLeast50ms': 0} 

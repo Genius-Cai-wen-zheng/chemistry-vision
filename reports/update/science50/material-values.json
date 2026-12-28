@@ -1,0 +1,1343 @@
+{
+ "started": "2026-12-27T12:23:44.475968+00:00",
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.12.14",
+ "packages": {
+  "numpy": "2.3.5",
+  "rdkit": "2026.9.3",
+  "playwright": "1.62.0",
+  "lxml": "6.1.1",
+  "PyMuPDF": "1.26.6",
+  "python-pptx": "1.0.2",
+  "pillow": "13.0.0",
+  "scipy": "1.17.0"
+ },
+ "command": "python -B acceptance/material_values.py --out work/seewo-audit/current",
+ "input": {
+  "acceptance/phases.json": "87f6fbbbd6432a79b482b316af5620f75b77ff37b2e275b4b9ffc0953c61e07e",
+  "dist/data/library.json": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+  "dist/books/29-Chemistry-04.pdf": "d933b49ba0a6dc5cd7a9d219fd8039e2e9a980ca18538a66247ff9cf440568d5",
+  "dist/books/30-Chemistry-05.pdf": "ee437af18796525aacc98ebb261d02eaa90370236cda26cb120be4d515e64cf1"
+ },
+ "cases": [
+  {
+   "id": "explore/x4-icevolume/2",
+   "severity": "P0",
+   "expected": "0 ℃ 附近等质量冰体积较大。",
+   "actual": {
+    "source": "B4-P77",
+    "paper": 77,
+    "pdf": 83,
+    "imageSha256": "c51b5b5d33cafc5caccb5dc25bdcef77d580ff3fd4ef4e30f7a0082f97db1bda",
+    "svg": "4765c99f5ac7d85605.s02.svg",
+    "svgSha256": "38b9d5af81c511879b9d79841c952f37ce24487af3f2c7e6d2ad22743965355e",
+    "stateSha256": "b89375a22f4705aed77ffb85aba18e3951cb9743e5c3245f1014ca027314e097",
+    "labels": [
+     "同压、接近熔点时比较密度",
+     "第 77 页 · 冰的密度 · 物性计算",
+     "0.101325 MPa　0 ℃ 附近",
+     "ρ / (kg·m⁻³)　从零起画",
+     "六方冰",
+     "916.7",
+     "液态水",
+     "999.8",
+     "IAPWS 状态方程计算值　同质量的冰体积较大",
+     "孔穴",
+     "冰与水",
+     "约4℃",
+     "熔化焓",
+     "比较条件",
+     "同温同压",
+     "ρ",
+     "普通冰",
+     "较小",
+     "冰较大",
+     "等质量体积",
+     ""
+    ],
+    "row": {
+     "explanation": "用 V = m/ρ。体积比约为 999.8/916.7 ≈ 1.091，体积约增加 9%。所用物性数据见原页校注，不取自三维球的大小。",
+     "caption": "常压下普通冰的密度比液态水小，因而可以浮在水面。液态水中也有氢键，网络不断变化。",
+     "source": "B4-P77",
+     "question": "把相同质量的水冻成普通冰，体积约增加多少？",
+     "bounds": [
+      5,
+      7,
+      -5,
+      -8
+     ],
+     "minFont": 16,
+     "title": "同压、接近熔点时比较密度",
+     "sub": "第 77 页 · 冰的密度 · 物性计算",
+     "stats": [
+      [
+       "比较条件",
+       "同温同压"
+      ],
+      [
+       "ρ",
+       "普通冰"
+      ],
+      [
+       "较小",
+       "冰较大"
+      ],
+      [
+       "等质量体积",
+       ""
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "观察与论证",
+       "value": "冰与水"
+      }
+     ],
+     "input": [
+      [
+       0,
+       1
+      ]
+     ],
+     "name": "冰与水"
+    },
+    "pressure_MPa": 0.101325,
+    "temperature_C": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "ice_kg_m3": 916.7218325273816,
+    "water_kg_m3": [
+     999.8430855043256,
+     999.9430030065646,
+     999.9748691392678,
+     999.9429440395029,
+     999.851015936452
+    ],
+    "fusion_kJ_mol": 6.006671719815766,
+    "sourceEquations": [
+     "https://iapws.org/relguide/IAPWS95-2018.html",
+     "https://iapws.org/relguide/Ice-Rev2009.html"
+    ],
+    "sameMassVolumeRatio": 1.0906722737777288
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B4-P77，打开 #explore/x4-icevolume 第 2 步及单张导出 data/media/4765c99f5ac7d85605.s02.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-icevolume/3",
+   "severity": "P0",
+   "expected": "常压液态水在每隔 2 ℃ 的采样点中以 4 ℃ 密度最大。",
+   "actual": {
+    "source": "B4-P77",
+    "paper": 77,
+    "pdf": 83,
+    "imageSha256": "c51b5b5d33cafc5caccb5dc25bdcef77d580ff3fd4ef4e30f7a0082f97db1bda",
+    "svg": "4765c99f5ac7d85605.s03.svg",
+    "svgSha256": "f31624ef2ce0d5b7bf16febe686e2f726df9f7b40e0fe624bbece3e9d4076ed7",
+    "stateSha256": "b89375a22f4705aed77ffb85aba18e3951cb9743e5c3245f1014ca027314e097",
+    "labels": [
+     "液态水有一个密度极大值",
+     "第 77 页 · 水的密度 · 物性计算",
+     "ρ / (kg·m⁻³)　纵轴局部放大",
+     "0.101325 MPa　液态水",
+     "999.82",
+     "999.90",
+     "999.98",
+     "999.843",
+     "0 ℃",
+     "999.943",
+     "2 ℃",
+     "999.975",
+     "4 ℃",
+     "999.943",
+     "6 ℃",
+     "999.851",
+     "8 ℃",
+     "孔穴",
+     "冰与水",
+     "约4℃",
+     "熔化焓",
+     "计算方法",
+     "IAPWS-95",
+     "极大值附近",
+     "约 4 ℃",
+     "图上取点",
+     "每 2 ℃"
+    ],
+    "row": {
+     "explanation": "图的纵轴从 999.82 起，放大了微小差别。0 ℃ 和 4 ℃ 所示数值相差约 0.132 kg/m³。模型计算的极大值在约 3.98 ℃。",
+     "caption": "常压下从 0 ℃ 升到约 4 ℃，液态水密度增大。继续升温，密度减小。折线仅连接所选计算点。",
+     "source": "B4-P77",
+     "question": "相差一小格，密度就相差很多吗？",
+     "bounds": [
+      5,
+      4.299674987792969,
+      -5,
+      -8.000007629394531
+     ],
+     "minFont": 16,
+     "title": "液态水有一个密度极大值",
+     "sub": "第 77 页 · 水的密度 · 物性计算",
+     "stats": [
+      [
+       "计算方法",
+       "IAPWS-95"
+      ],
+      [
+       "极大值附近",
+       "约 4 ℃"
+      ],
+      [
+       "图上取点",
+       "每 2 ℃"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "观察与论证",
+       "value": "约4℃"
+      }
+     ],
+     "input": [
+      [
+       0,
+       2
+      ]
+     ],
+     "name": "约4℃"
+    },
+    "pressure_MPa": 0.101325,
+    "temperature_C": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "ice_kg_m3": 916.7218325273816,
+    "water_kg_m3": [
+     999.8430855043256,
+     999.9430030065646,
+     999.9748691392678,
+     999.9429440395029,
+     999.851015936452
+    ],
+    "fusion_kJ_mol": 6.006671719815766,
+    "sourceEquations": [
+     "https://iapws.org/relguide/IAPWS95-2018.html",
+     "https://iapws.org/relguide/Ice-Rev2009.html"
+    ]
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B4-P77，打开 #explore/x4-icevolume 第 3 步及单张导出 data/media/4765c99f5ac7d85605.s03.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x4-icevolume/4",
+   "severity": "P0",
+   "expected": "区分原书熔化热和 IAPWS 的焓差，注明破坏氢键的比例仅为教材简化估算。",
+   "actual": {
+    "source": "B4-P77",
+    "paper": 77,
+    "pdf": 83,
+    "imageSha256": "c51b5b5d33cafc5caccb5dc25bdcef77d580ff3fd4ef4e30f7a0082f97db1bda",
+    "svg": "4765c99f5ac7d85605.s04.svg",
+    "svgSha256": "30df6c2833f9b11e3b593c18e05ed0c440b32be64aa6d84be3390d847df7a1b5",
+    "stateSha256": "b89375a22f4705aed77ffb85aba18e3951cb9743e5c3245f1014ca027314e097",
+    "labels": [
+     "教材的 13% 是如何估计的",
+     "第 77 页 · 原页校注",
+     "按教材简化估算",
+     "5.0 ÷ (2 × 18.8) ≈ 13%",
+     "常压熔点附近",
+     "摩尔熔化焓约 6.01 kJ/mol",
+     "解释边界",
+     "仅凭熔化焓不能测得氢键断裂比例",
+     "孔穴",
+     "冰与水",
+     "约4℃",
+     "熔化焓",
+     "第一行",
+     "原书估算",
+     "第二行",
+     "物性计算",
+     "结论范围",
+     "定性讨论"
+    ],
+    "row": {
+     "explanation": "也不能。熔化伴随整个氢键网络重排，吸热并非只对应同一种氢键的断裂。用 IAPWS 的热力学数据可检验熔化焓，但不能直接数出氢键。",
+     "caption": "原书把熔化吸热全部用于破坏氢键，并给每条氢键同一能量。5.0 kJ/mol 是该算例采用的数值。",
+     "source": "B4-P77",
+     "question": "把算式中的 5.0 换成 6.01，就能准确求出断裂比例吗？",
+     "bounds": [
+      5,
+      12,
+      -5,
+      -8
+     ],
+     "minFont": 16,
+     "title": "教材的 13% 是如何估计的",
+     "sub": "第 77 页 · 原页校注",
+     "stats": [
+      [
+       "第一行",
+       "原书估算"
+      ],
+      [
+       "第二行",
+       "物性计算"
+      ],
+      [
+       "结论范围",
+       "定性讨论"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "观察与论证",
+       "value": "熔化焓"
+      }
+     ],
+     "input": [
+      [
+       0,
+       3
+      ]
+     ],
+     "name": "熔化焓"
+    },
+    "pressure_MPa": 0.101325,
+    "temperature_C": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "ice_kg_m3": 916.7218325273816,
+    "water_kg_m3": [
+     999.8430855043256,
+     999.9430030065646,
+     999.9748691392678,
+     999.9429440395029,
+     999.851015936452
+    ],
+    "fusion_kJ_mol": 6.006671719815766,
+    "sourceEquations": [
+     "https://iapws.org/relguide/IAPWS95-2018.html",
+     "https://iapws.org/relguide/Ice-Rev2009.html"
+    ],
+    "bookEstimate": 0.13297872340425532
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B4-P77，打开 #explore/x4-icevolume 第 4 步及单张导出 data/media/4765c99f5ac7d85605.s04.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-waxchains/2",
+   "severity": "P0",
+   "expected": "25 ℃、常压，五个纯正构烷烃化学式和物态均与 NIST 物性相符。",
+   "actual": {
+    "source": "B5-P25",
+    "paper": 25,
+    "pdf": 32,
+    "imageSha256": "bc3169b2e616c7e2ef3c5c29aa25e3a0fa8b6fa23c12c67b7de5083a3825ba0c",
+    "svg": "f2c1b8a6662c5e1ec6.s02.svg",
+    "svgSha256": "62b2d13babcdb0e9c6e41c9f7074339d5dbaa02355ab53920fafe1cfc0856a2e",
+    "stateSha256": "e6e37edde773b24d0c53f39a40f8bbeab4f525f9fcd2b0b36546d107d8c83d02",
+    "labels": [
+     "常温下的气、液、固三态",
+     "第 25 页 · 教学图解",
+     "正丁烷",
+     "C₄H₁₀",
+     "气体",
+     "十一烷",
+     "C₁₁H₂₄",
+     "液体",
+     "十三烷",
+     "C₁₃H₂₈",
+     "液体",
+     "二十七烷",
+     "C₂₇H₅₆",
+     "固体",
+     "二十九烷",
+     "C₂₉H₆₀",
+     "固体",
+     "来自哪里",
+     "比较物态",
+     "解释沸点",
+     "液层位置",
+     "气态示例",
+     "正丁烷",
+     "液态示例",
+     "十一烷",
+     "固态示例",
+     "二十七烷"
+    ],
+    "row": {
+     "explanation": "由正丁烷、十一烷到二十七烷，示例依次为气、液、固。碳数增多时，同系列沸点通常升高，熔点总体升高但还受晶体堆积影响。",
+     "caption": "取 25 ℃、常压，加入正丁烷作短链教学对照。每一行按纯正构烷烃比较，不从碳数直接推断所有异构体的物态。",
+     "source": "B5-P25",
+     "question": "同是饱和链烃，链长不同时常温物态相同吗？",
+     "bounds": [
+      5,
+      10.881596565246582,
+      -5,
+      -5.999995231628418
+     ],
+     "minFont": 16,
+     "title": "常温下的气、液、固三态",
+     "sub": "第 25 页 · 教学图解",
+     "stats": [
+      [
+       "气态示例",
+       "正丁烷"
+      ],
+      [
+       "液态示例",
+       "十一烷"
+      ],
+      [
+       "固态示例",
+       "二十七烷"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "结构与证据",
+       "value": "比较物态"
+      }
+     ],
+     "input": [
+      [
+       0,
+       1
+      ]
+     ],
+     "name": "比较物态"
+    },
+    "nist": {
+     "106978": {
+      "melting": {
+       "kelvin": 136.0,
+       "uncertainty": 3.0,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 8
+      },
+      "boiling": {
+       "kelvin": 273.0,
+       "uncertainty": 1.0,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 33
+      },
+      "name": "Butane",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Units=SI&Mask=4",
+      "referenceSha256": "2e86fcb7536a0c502e1889ad17a414a563ac37138c42fe26d11fc834442f00b7",
+      "at25C": "气体"
+     },
+     "1120214": {
+      "melting": {
+       "kelvin": 247.4,
+       "uncertainty": 0.8,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 25
+      },
+      "boiling": {
+       "kelvin": 468.0,
+       "uncertainty": 2.0,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 39
+      },
+      "name": "Undecane",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1120214&Units=SI&Mask=4",
+      "referenceSha256": "d3a4df0948b9a9ac3d8f14d18bba25807ae4dca90743c27aaae00524ddd76f1b",
+      "at25C": "液体"
+     },
+     "629505": {
+      "melting": {
+       "kelvin": 268.0,
+       "uncertainty": 1.0,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 19
+      },
+      "boiling": {
+       "kelvin": 507.0,
+       "uncertainty": 2.0,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 9
+      },
+      "name": "Tridecane",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C629505&Units=SI&Mask=4",
+      "referenceSha256": "9ba8e6d4bfc2fbcd2f16d9598a03f8f634a2b041aa3f909e72407556d863b14a",
+      "at25C": "液体"
+     },
+     "593497": {
+      "melting": {
+       "kelvin": 332.0,
+       "uncertainty": 1.0,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 19
+      },
+      "boiling": null,
+      "name": "Heptacosane",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C593497&Units=SI&Mask=4",
+      "referenceSha256": "66d9d7bc01d3e3f4bd3673f972e9956ed3302e5eed01e7be5f95850fc6aa4744",
+      "at25C": "固体"
+     },
+     "630035": {
+      "melting": {
+       "kelvin": 337.0,
+       "uncertainty": 2.0,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 10
+      },
+      "boiling": {
+       "kelvin": 714.0,
+       "uncertainty": null,
+       "method": "N/A",
+       "reference": "Weast and Grasselli, 1989",
+       "averaged": null
+      },
+      "name": "Nonacosane",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C630035&Units=SI&Mask=4",
+      "referenceSha256": "f79f8d015819c64361899c3586302fe7511a33b0e0e17729b6c609073a22fe5f",
+      "at25C": "固体"
+     }
+    }
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B5-P25，打开 #explore/x5-waxchains 第 2 步及单张导出 data/media/f2c1b8a6662c5e1ec6.s02.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-arenephases/1",
+   "severity": "P0",
+   "expected": "按课本取值，纯苯常压熔点约 5.5 ℃，沸点约 80 ℃。",
+   "actual": {
+    "source": "B5-P33",
+    "paper": 33,
+    "pdf": 40,
+    "imageSha256": "228f432b8a825aa0794258ec4f968eb340cca034e97640e70e0ae5eae2ad4c7a",
+    "svg": "d243236fa02f4e6d73.s01.svg",
+    "svgSha256": "ee9cf65d41de60b58ca9866f1938e31d1a7fa6e0272832fb7b82306e0c592b41",
+    "stateSha256": "481c6aae59a5356db3f5627889afcbadfb142f9bbf818fd3e7775a36615967e3",
+    "labels": [
+     "常压下的苯处于哪一相",
+     "第 33 页 · 教学图解",
+     "固",
+     "液",
+     "气",
+     "−20 ℃",
+     "5.5 ℃",
+     "80 ℃",
+     "100 ℃",
+     "熔点",
+     "沸点",
+     "25 ℃",
+     "常压下纯苯的相变温度",
+     "物态",
+     "水中分层",
+     "换侧链",
+     "换溶剂",
+     "常压熔点",
+     "5.5 ℃",
+     "常压沸点",
+     "约 80 ℃",
+     "25℃",
+     "无色液体"
+    ],
+    "row": {
+     "explanation": "25 ℃ 位于 5.5 ℃ 和 80 ℃ 之间，纯苯在常压下为液体。液态苯仍能挥发，苯和蒸气都有毒，切勿直接闻气味。",
+     "caption": "温度轴按线性比例绘制，纯苯的熔点和沸点采用教材约值。相变点上两相可以共存。",
+     "source": "B5-P33",
+     "question": "25 ℃ 对应哪段？在这个温度下苯会不会挥发？",
+     "bounds": [
+      5,
+      4.705450057983398,
+      -5,
+      -5.999994277954102
+     ],
+     "minFont": 16,
+     "title": "常压下的苯处于哪一相",
+     "sub": "第 33 页 · 教学图解",
+     "stats": [
+      [
+       "常压熔点",
+       "5.5 ℃"
+      ],
+      [
+       "常压沸点",
+       "约 80 ℃"
+      ],
+      [
+       "25℃",
+       "无色液体"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "结构与证据",
+       "value": "物态"
+      }
+     ],
+     "input": [
+      [
+       0,
+       0
+      ]
+     ],
+     "name": "物态"
+    },
+    "nist": {
+     "71432": {
+      "melting": {
+       "kelvin": 278.64,
+       "uncertainty": 0.08,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 57
+      },
+      "boiling": {
+       "kelvin": 353.3,
+       "uncertainty": 0.1,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 147
+      },
+      "name": "Benzene",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Units=SI&Mask=4",
+      "referenceSha256": "be29308c7e094fff684e077e57891f9240591e478a095c66d7e9c5c798b6a17c",
+      "at25C": "液体"
+     }
+    }
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B5-P33，打开 #explore/x5-arenephases 第 1 步及单张导出 data/media/d243236fa02f4e6d73.s01.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-arenephases/4",
+   "severity": "P0",
+   "expected": "对二甲苯在常温常压下为液体，核对结构式和乙醚混溶语境。",
+   "actual": {
+    "source": "B5-P33",
+    "paper": 33,
+    "pdf": 40,
+    "imageSha256": "228f432b8a825aa0794258ec4f968eb340cca034e97640e70e0ae5eae2ad4c7a",
+    "svg": "d243236fa02f4e6d73.s04.svg",
+    "svgSha256": "08e302139457dba8d916af853271a504060c22a69545de630a84e07601c1cc46",
+    "stateSha256": "481c6aae59a5356db3f5627889afcbadfb142f9bbf818fd3e7775a36615967e3",
+    "labels": [
+     "对二甲苯换到有机溶剂中",
+     "第 33 页 · 拓展视野 · 举例",
+     "CH₃",
+     "H₃C",
+     "对二甲苯 · PX",
+     "PX 层",
+     "水层",
+     "一层溶液",
+     "与水",
+     "与乙醚",
+     "物态",
+     "水中分层",
+     "换侧链",
+     "换溶剂",
+     "组成",
+     "C₈H₁₀",
+     "与水",
+     "难溶",
+     "与乙醚",
+     "可混溶"
+    ],
+    "row": {
+     "explanation": "溶解性要指明溶剂。对二甲苯难溶于水，可与乙醚等有机溶剂混溶。苯也能溶解多种物质。",
+     "caption": "对照本页 PX 案例。容器内用色块表示相数，示意常温下与乙醚混溶。只作纸面比较。",
+     "source": "B5-P33",
+     "question": "难溶于水是否意味着也难溶于其他溶剂？",
+     "bounds": [
+      5,
+      29,
+      -5,
+      -6
+     ],
+     "minFont": 16,
+     "title": "对二甲苯换到有机溶剂中",
+     "sub": "第 33 页 · 拓展视野 · 举例",
+     "stats": [
+      [
+       "组成",
+       "C₈H₁₀"
+      ],
+      [
+       "与水",
+       "难溶"
+      ],
+      [
+       "与乙醚",
+       "可混溶"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "结构与证据",
+       "value": "换溶剂"
+      }
+     ],
+     "input": [
+      [
+       0,
+       3
+      ]
+     ],
+     "name": "换溶剂"
+    },
+    "nist": {
+     "106423": {
+      "melting": {
+       "kelvin": 286.3,
+       "uncertainty": 0.2,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 18
+      },
+      "boiling": {
+       "kelvin": 411.4,
+       "uncertainty": 0.5,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 59
+      },
+      "name": "p-Xylene",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106423&Units=SI&Mask=4",
+      "referenceSha256": "f993c147dcdbe57fbc3337eb580b739c17587d8439929e87c83f32e0a1425619",
+      "at25C": "液体"
+     }
+    }
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B5-P33，打开 #explore/x5-arenephases 第 4 步及单张导出 data/media/d243236fa02f4e6d73.s04.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-makepropyl/2",
+   "severity": "P0",
+   "expected": "常压下 1-溴丙烷沸点约 71 ℃。",
+   "actual": {
+    "source": "B5-P54",
+    "paper": 54,
+    "pdf": 61,
+    "imageSha256": "36dea2cc4649c5863babbe842f5eca69ae80d81b68ab148853676f2345d49f84",
+    "svg": "ac2f8b83a724428252.s02.svg",
+    "svgSha256": "39cb390516dcb879cfe56d20026c33e04ffcdfd6b702c932f428bc0fced0e525",
+    "stateSha256": "166aaf4ae9833e5377424857d59adecdf4d8542b5e6d8f44daf299e23791c17a",
+    "labels": [
+     "与水分层时它在哪一层",
+     "第 54 页 · 案例 · 改绘",
+     "CH₃",
+     "CH₂",
+     "CH₂",
+     "Br",
+     "常压沸点约 71 ℃",
+     "无色液体，易溶于有机溶剂",
+     "水",
+     "1-溴丙烷",
+     "ρ",
+     "认识目标",
+     "物性",
+     "从烷烃",
+     "从烯烃",
+     "从醇",
+     "上层",
+     "水",
+     "下层",
+     "1-溴丙烷",
+     "分层原因",
+     "难溶于水"
+    ],
+    "row": {
+     "explanation": "不能。本例难溶于水、密度比水大，处在下层。换一种卤代烃，要重新查密度和溶解性。",
+     "caption": "第 54 页给出常压沸点约 71 ℃。分层图适用于室温下足量的 1-溴丙烷和水，颜色仅作分层标记。",
+     "source": "B5-P54",
+     "question": "能否据此断定所有卤代烃都沉在水下？",
+     "bounds": [
+      5,
+      12,
+      -5,
+      -6
+     ],
+     "minFont": 16,
+     "title": "与水分层时它在哪一层",
+     "sub": "第 54 页 · 案例 · 改绘",
+     "stats": [
+      [
+       "上层",
+       "水"
+      ],
+      [
+       "下层",
+       "1-溴丙烷"
+      ],
+      [
+       "分层原因",
+       "难溶于水"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "结构与证据",
+       "value": "物性"
+      }
+     ],
+     "input": [
+      [
+       0,
+       1
+      ]
+     ],
+     "name": "物性"
+    },
+    "nist": {
+     "106945": {
+      "melting": {
+       "kelvin": 162.7,
+       "uncertainty": null,
+       "method": "N/A",
+       "reference": "Van de Vloed, 1939",
+       "averaged": null
+      },
+      "boiling": {
+       "kelvin": 343.9,
+       "uncertainty": 0.5,
+       "method": "AVG",
+       "reference": "N/A",
+       "averaged": 26
+      },
+      "name": "Propane, 1-bromo-",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106945&Units=SI&Mask=4",
+      "referenceSha256": "d5187b0518a2d52eb9d054303a5d2aa2d6cff81cf33c3cfb73d3c2fcde1c286a",
+      "at25C": "液体"
+     }
+    }
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B5-P54，打开 #explore/x5-makepropyl 第 2 步及单张导出 data/media/ac2f8b83a724428252.s02.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-measurements/2",
+   "severity": "P0",
+   "expected": "由原页燃烧数据和总质量独立求最简式。",
+   "actual": {
+    "source": "B5-P133",
+    "paper": 133,
+    "pdf": 140,
+    "imageSha256": "3479fb45c9f6cb26182cd39e25cce8ffd258e82a6a0bbb85a558b8ff75dcc743",
+    "svg": "2b7e6d26ca3af0e0fe.s02.svg",
+    "svgSha256": "c234abbdedf95fc33e4a1ce55891506fe79cb7deafed68441bf8a97dcffde851",
+    "stateSha256": "b559a227347c1a4000591c7168d8d33756505a7d30c833dae977b10a39d95978",
+    "labels": [
+     "定量分析回答原子比例",
+     "第 133 页 · 案例 · 数量换算",
+     "C　1.6 mol",
+     "8",
+     "H　2.2 mol",
+     "11",
+     "N　0.2 mol",
+     "1",
+     "O　0.4 mol",
+     "2",
+     "最简整数比  8 ∶ 11 ∶ 1 ∶ 2",
+     "方法史",
+     "元素定量",
+     "色谱分离",
+     "质谱",
+     "光谱",
+     "核磁与衍射",
+     "方法或阶段",
+     "元素定量",
+     "解决的问题",
+     "最简整数比",
+     "证据边界",
+     "需相对分子质量"
+    ],
+    "row": {
+     "explanation": "每个 N₂ 有两个 N。由 CO₂ 和水求 C、H，按只含 C、H、N、O 用质量差求 O 为 6.4 g，即 0.4 mol。每格 0.2 mol。",
+     "caption": "19 世纪的元素定量分析和 20 世纪初的微量分析是两项进展。图中用第 133 页 30.6 g 医用胶作计算实例。",
+     "source": "B5-P133",
+     "question": "氮气为 0.1 mol，为什么柱图中 N 为 0.2 mol？",
+     "bounds": [
+      5,
+      5.881599426269531,
+      -5,
+      -5.999992370605469
+     ],
+     "minFont": 16,
+     "title": "定量分析回答原子比例",
+     "sub": "第 133 页 · 案例 · 数量换算",
+     "stats": [
+      [
+       "方法或阶段",
+       "元素定量"
+      ],
+      [
+       "解决的问题",
+       "最简整数比"
+      ],
+      [
+       "证据边界",
+       "需相对分子质量"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "结构与证据",
+       "value": "元素定量"
+      }
+     ],
+     "input": [
+      [
+       0,
+       1
+      ]
+     ],
+     "name": "元素定量"
+    },
+    "moles": [
+     1.6,
+     2.2,
+     0.2,
+     0.4
+    ],
+    "stoichiometry": [
+     8.0,
+     11.0,
+     1.0,
+     2.0
+    ],
+    "input": "30.6 g 样品。70.4 g CO₂，19.8 g H₂O，标准状况下 2.24 L N₂。教材采用 22.4 L/mol。"
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B5-P133，打开 #explore/x5-measurements 第 2 步及单张导出 data/media/2b7e6d26ca3af0e0fe.s02.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-measurements/4",
+   "severity": "P0",
+   "expected": "对照图 3-2-5 的五个 m/z 与第 133 页给定的医用胶相对分子质量，分别核算。",
+   "actual": {
+    "source": "B5-P134",
+    "paper": 134,
+    "pdf": 141,
+    "imageSha256": "1838f53f27b019d6109b4a7f298352ee8696cee2407cf29e58ebb2b43059b9af",
+    "svg": "2b7e6d26ca3af0e0fe.s04.svg",
+    "svgSha256": "3c0d16a11bdfe7af11e352162fc5466705acbce327fbeac65fc9de65a050295d",
+    "stateSha256": "b559a227347c1a4000591c7168d8d33756505a7d30c833dae977b10a39d95978",
+    "labels": [
+     "相对分子质量怎样用",
+     "第 134 页 · 图 3-2-5 · 读图",
+     "戊烷的部分离子",
+     "15",
+     "29",
+     "43",
+     "57",
+     "72",
+     "最强峰",
+     "M⁺·",
+     "m/z",
+     "医用胶样品",
+     "相对分子质量 153",
+     "153 ÷ 153 = 1",
+     "C₈H₁₁NO₂",
+     "方法史",
+     "元素定量",
+     "色谱分离",
+     "质谱",
+     "光谱",
+     "核磁与衍射",
+     "方法或阶段",
+     "质谱",
+     "解决的问题",
+     "质量与碎片",
+     "证据边界",
+     "需辨认离子"
+    ],
+    "row": {
+     "explanation": "43 来自碎片，72 是这里指认的单电荷分子离子。医用胶的相对分子质量为 153，恰好等于实验式式量。",
+     "caption": "左侧为第 134 页戊烷图的部分 m/z 位置，不表示丰度。右侧另用第 133 页医用胶的数据，两个样品不能混用。",
+     "source": "B5-P134",
+     "question": "戊烷的最强峰对应 43，为什么相对分子质量取 72？",
+     "bounds": [
+      5,
+      5.70544958114624,
+      -5,
+      -5.99999475479126
+     ],
+     "minFont": 16,
+     "title": "相对分子质量怎样用",
+     "sub": "第 134 页 · 图 3-2-5 · 读图",
+     "stats": [
+      [
+       "方法或阶段",
+       "质谱"
+      ],
+      [
+       "解决的问题",
+       "质量与碎片"
+      ],
+      [
+       "证据边界",
+       "需辨认离子"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "结构与证据",
+       "value": "质谱"
+      }
+     ],
+     "input": [
+      [
+       0,
+       3
+      ]
+     ],
+     "name": "质谱"
+    },
+    "pentane_m_z": [
+     15,
+     29,
+     43,
+     57,
+     72
+    ],
+    "otherSample_Mr": 153
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B5-P134，打开 #explore/x5-measurements 第 4 步及单张导出 data/media/2b7e6d26ca3af0e0fe.s04.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-measurements/5",
+   "severity": "P0",
+   "expected": "按教材图 3-2-6 查四处红外波数及对应基团。",
+   "actual": {
+    "source": "B5-P135",
+    "paper": 135,
+    "pdf": 142,
+    "imageSha256": "cf48c66f1061237c9bfe84bfc26fb8352705cfba08764bd6906eb4b17cf0476d",
+    "svg": "2b7e6d26ca3af0e0fe.s05.svg",
+    "svgSha256": "82187765bd0889aa24639db7753a73847d26aae92a4ae55722227c4258ad0765",
+    "stateSha256": "b559a227347c1a4000591c7168d8d33756505a7d30c833dae977b10a39d95978",
+    "labels": [
+     "吸收对应哪些化学键",
+     "第 135 页 · 图 3-2-6 · 标注",
+     "图中标出的四处吸收　波数 / cm⁻¹",
+     "C≡N",
+     "2237",
+     "酯中 C=O",
+     "1732",
+     "C=C",
+     "1616",
+     "C—O—C",
+     "1188",
+     "方法史",
+     "元素定量",
+     "色谱分离",
+     "质谱",
+     "光谱",
+     "核磁与衍射",
+     "方法或阶段",
+     "红外光谱",
+     "解决的问题",
+     "化学键",
+     "证据边界",
+     "结合其他证据"
+    ],
+    "row": {
+     "explanation": "该吸收提示羰基。结合 C—O 吸收和其他结构证据才支持酯基，不能仅凭一个吸收峰确定整个分子。",
+     "caption": "紫外与可见光谱可研究生色团。这里取医用胶红外图中四处标注，横轴从大到小，只表示位置，不模拟吸收强度。",
+     "source": "B5-P135",
+     "question": "为什么看到 1732 cm⁻¹ 的吸收还需看其他区域？",
+     "bounds": [
+      5,
+      4.8815999031066895,
+      -5,
+      -5.9999918937683105
+     ],
+     "minFont": 16,
+     "title": "吸收对应哪些化学键",
+     "sub": "第 135 页 · 图 3-2-6 · 标注",
+     "stats": [
+      [
+       "方法或阶段",
+       "红外光谱"
+      ],
+      [
+       "解决的问题",
+       "化学键"
+      ],
+      [
+       "证据边界",
+       "结合其他证据"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "结构与证据",
+       "value": "光谱"
+      }
+     ],
+     "input": [
+      [
+       0,
+       4
+      ]
+     ],
+     "name": "光谱"
+    },
+    "expectedPairs": [
+     [
+      "C≡N",
+      "2237"
+     ],
+     [
+      "酯中C=O",
+      "1732"
+     ],
+     [
+      "C=C",
+      "1616"
+     ],
+     [
+      "C—O—C",
+      "1188"
+     ]
+    ]
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B5-P135，打开 #explore/x5-measurements 第 5 步及单张导出 data/media/2b7e6d26ca3af0e0fe.s05.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-measurements/6",
+   "severity": "P0",
+   "expected": "教材图 3-2-7 的异丁酯氢谱积分合计 11。",
+   "actual": {
+    "source": "B5-P135",
+    "paper": 135,
+    "pdf": 142,
+    "imageSha256": "cf48c66f1061237c9bfe84bfc26fb8352705cfba08764bd6906eb4b17cf0476d",
+    "svg": "2b7e6d26ca3af0e0fe.s06.svg",
+    "svgSha256": "17273aebf6498f469fa9d32d769e84f5c8c55016c4c165d5983c29bc03925379",
+    "stateSha256": "b559a227347c1a4000591c7168d8d33756505a7d30c833dae977b10a39d95978",
+    "labels": [
+     "氢谱看环境，衍射补充空间信息",
+     "第 135 页 · 图 3-2-7 · 解析",
+     "C",
+     "C",
+     "Hₐ",
+     "Hᵦ",
+     "C≡N",
+     "COOR",
+     "1",
+     "1",
+     "2",
+     "1",
+     "6",
+     "R = CH₂CH(CH₃)₂　氢谱积分比  1 ∶ 1 ∶ 2 ∶ 1 ∶ 6",
+     "方法史",
+     "元素定量",
+     "色谱分离",
+     "质谱",
+     "光谱",
+     "核磁与衍射",
+     "方法或阶段",
+     "核磁共振",
+     "解决的问题",
+     "氢的环境",
+     "证据边界",
+     "还需空间信息"
+    ],
+    "row": {
+     "explanation": "双键另一端连着不同的基团，两氢所处环境不同。异丁基中的两个甲基在通常非手性环境中等效，合计六个氢。",
+     "caption": "柱高只表示氢谱积分。分子来自本节案例，是异丁酯。教材还介绍了 X 射线衍射对适宜晶体空间结构测定的作用。",
+     "source": "B5-P135",
+     "question": "末端双键的两个氢为何各占一份？另有六份来自哪里？",
+     "bounds": [
+      5,
+      8.705448150634766,
+      -5,
+      -5.999996185302734
+     ],
+     "minFont": 16,
+     "title": "氢谱看环境，衍射补充空间信息",
+     "sub": "第 135 页 · 图 3-2-7 · 解析",
+     "stats": [
+      [
+       "方法或阶段",
+       "核磁共振"
+      ],
+      [
+       "解决的问题",
+       "氢的环境"
+      ],
+      [
+       "证据边界",
+       "还需空间信息"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "结构与证据",
+       "value": "核磁与衍射"
+      }
+     ],
+     "input": [
+      [
+       0,
+       5
+      ]
+     ],
+     "name": "核磁与衍射"
+    },
+    "textbookIntegration": [
+     1,
+     1,
+     2,
+     1,
+     6
+    ]
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B5-P135，打开 #explore/x5-measurements 第 6 步及单张导出 data/media/2b7e6d26ca3af0e0fe.s06.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  },
+  {
+   "id": "explore/x5-butanolmap/2",
+   "severity": "P0",
+   "expected": "按教材简化分组核对 2-丁醇的红外与氢谱。",
+   "actual": {
+    "source": "B5-P41",
+    "paper": 41,
+    "pdf": 48,
+    "imageSha256": "1e74181959b1ab2f79b60958391f4497b74c8e1721b7f79980f0cd368876f6f5",
+    "svg": "a954cfc41344ff2adb.s02.svg",
+    "svgSha256": "83d4b3ebca29a9004dc2ee16353c2102f938853f8e8b73e6a28c79e4dab9155a",
+    "stateSha256": "c2dfeeed5f7d4e3621b3e11d1efa00a806930cd160056a577688f8861fa3e0ba",
+    "labels": [
+     "红外看羟基，氢谱看积分",
+     "第 41 页 · 图 1-4-4、5 · 归纳",
+     "CH₃",
+     "CH",
+     "CH₂",
+     "CH₃",
+     "OH",
+     "O—H　3363 cm⁻¹",
+     "1",
+     "1",
+     "2",
+     "3",
+     "3",
+     "氢谱积分比 · 简化分组",
+     "模型符号",
+     "仪器图谱",
+     "类别命名",
+     "性质反应",
+     "空间界限",
+     "项目样品",
+     "2-丁醇",
+     "分子式",
+     "C₄H₁₀O",
+     "本步依据",
+     "吸收与积分"
+    ],
+    "row": {
+     "explanation": "教材将五组氢按 1∶1∶2∶3∶3 处理，支持两个 CH₃、一个 CH₂、一个 CH 和一个 OH。实际谱中 OH 可交换，手性中心旁的 CH₂ 氢也可能不等效。",
+     "caption": "原图在 3363 cm⁻¹ 有强宽吸收。右图按第 41 页简化分组画积分，用条高表示各组氢数，不画实际峰形或位移。",
+     "source": "B5-P41",
+     "question": "红外已经提示羟基，氢谱的积分又提供了什么信息？",
+     "bounds": [
+      5,
+      12,
+      -5,
+      -6
+     ],
+     "minFont": 16,
+     "title": "红外看羟基，氢谱看积分",
+     "sub": "第 41 页 · 图 1-4-4、5 · 归纳",
+     "stats": [
+      [
+       "项目样品",
+       "2-丁醇"
+      ],
+      [
+       "分子式",
+       "C₄H₁₀O"
+      ],
+      [
+       "本步依据",
+       "吸收与积分"
+      ]
+     ],
+     "parameters": [
+      {
+       "label": "结构与证据",
+       "value": "仪器图谱"
+      }
+     ],
+     "input": [
+      [
+       0,
+       1
+      ]
+     ],
+     "name": "仪器图谱"
+    },
+    "textbookIntegration": [
+     1,
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   "evidence": "material-values.json",
+   "steps": "核对 B5-P41，打开 #explore/x5-butanolmap 第 2 步及单张导出 data/media/a954cfc41344ff2adb.s02.svg，按记录中的数据复算。",
+   "conclusion": "通过"
+  }
+ ],
+ "versionAtStart": {
+  "version": "1.0.0",
+  "build": "69350c6f0f146867",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "probeSha256": {
+  "material_values.py": "bb8fc3aec5446d55b775c141747e21d322fe5e5706cf593cf6776f69559a388c",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab"
+ },
+ "scope": "真实 SVG、步骤 JSON 与鲁科版教材原页核对。物态采用 NIST Chemistry WebBook 的纯物质常压相变温度。冰、水计算使用 IAPWS 物性方程。谱图按原书简化读数，不做实验峰形拟合。",
+ "iapws": "1.5.5",
+ "versionAtFinish": {
+  "version": "1.0.0",
+  "build": "69350c6f0f146867",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "counts": {
+  "通过": 12
+ },
+ "finished": "2026-12-27T12:23:44.848926+00:00"
+}

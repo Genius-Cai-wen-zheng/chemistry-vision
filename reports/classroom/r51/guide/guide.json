@@ -1,0 +1,112 @@
+{
+ "library": "0f921ee90b32f1406fc53b34e3f8b1cf24010193ad2f15e19cbacd41147f6926",
+ "images": {
+  "models/distance/measure/browser/webgl/1366-H2O-single-front.png": "b79a41859ce3d36250bee640a7206f747932e51e6b66eec65721c08b0defa621",
+  "models/distance/measure/browser/webgl/1366-H2O-single-side.png": "c45b59281ed2c2a3ddb19370358063481ce702b27d82b40926e28c7770311cc4",
+  "classroom/r51/zip/firefox-open-lesson.png": "9de4effe35f11a5a998abc3770fe688d510ff6535aa421af3304d32a5b40324a",
+  "classroom/r51/guide/canvas-grid.png": "0373dd795649005c90e08ff2a350b538cadc871f15346495f4232008cd1e0423",
+  "models/distance/recording/canvas-methane.png": "22b4490e5c5306bcf5feb2ee9d0411c8de7fa0eced66fa72bbb2a9a334314bc7"
+ },
+ "build": "040ff1d015bc538d",
+ "pptx": "f39db4ea7d94888ca3a61f2466e9ef5eebadd4ba72f49c4ad5648da997f91c41",
+ "native": [
+  {
+   "page": 1,
+   "relationship": "rId2",
+   "file": "ppt/media/chemview1.glb",
+   "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+   "id": "lab/mol/H2O"
+  },
+  {
+   "page": 4,
+   "relationship": "rId3",
+   "file": "ppt/media/chemview4.glb",
+   "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+   "id": "lab/mol/CH4"
+  },
+  {
+   "page": 5,
+   "relationship": "rId3",
+   "file": "ppt/media/chemview6.glb",
+   "sha256": "bbefae242aec61825e6671bd59d7f89d1a1510db3f4984c2f8cc80fceb395e5c",
+   "id": "lab/mol/CH4"
+  },
+  {
+   "page": 5,
+   "relationship": "rId5",
+   "file": "ppt/media/chemview8.glb",
+   "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+   "id": "lab/mol/NH3"
+  },
+  {
+   "page": 6,
+   "relationship": "rId3",
+   "file": "ppt/media/chemview10.glb",
+   "sha256": "249261c9214c4186b9eeeeafe7f3a19f272db74b907ac33611e4632b25cb6ed4",
+   "id": "lab/mol/NH3"
+  },
+  {
+   "page": 6,
+   "relationship": "rId5",
+   "file": "ppt/media/chemview12.glb",
+   "sha256": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+   "id": "lab/mol/H2O"
+  },
+  {
+   "page": 11,
+   "relationship": "rId4",
+   "file": "ppt/media/chemview21.glb",
+   "sha256": "b5e7553145dc8587dd5c41dd22733fa8134360a1664e4125b29a0c7f60030a8d",
+   "id": "lab/mol/CCl4"
+  }
+ ],
+ "recording": "Chromium offline, intercepted response of exact local HTML",
+ "page": "B4-P44",
+ "modelChecks": {
+  "lab/mol/H2O": 104.5,
+  "lab/mol/NH3": 106.7,
+  "lab/mol/CH4": 109.5
+ },
+ "sizes": [
+  {
+   "height": 0,
+   "width": 0,
+   "gap": 85.65625,
+   "safe": 37.78125,
+   "count": 2
+  },
+  {
+   "height": 0,
+   "width": 0,
+   "gap": 42.34375,
+   "safe": 37.78125,
+   "count": 3
+  }
+ ],
+ "checks": [
+  {
+   "page": 1,
+   "matches": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "images": 2
+  },
+  {
+   "page": 2,
+   "matches": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "images": 3
+  }
+ ],
+ "html": "c9a3e67d7539b36ea550da6c44fb35b567e4c9fb85813709d19faa0af0170898",
+ "pdf": "40178ca63199874ad03ef0e1642f0539390b5f6c0564bd923f63112ddf706990"
+}

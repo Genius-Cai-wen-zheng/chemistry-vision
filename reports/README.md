@@ -1,5 +1,9 @@
 # 化学视界 1.0.0 验收记录
 
+**当前版本 R51**　[全库三维核对册](models/distance/Measure-Review.html) · [操作图解](classroom/r51/guide/Teacher-3D.pdf) · [修复前后的课件实测](models/distance/README.md) · [版本与复跑](update/r51/README.md) · [安装记录](installation/r51/README.md) · [浏览器性能](performance/r51/README.md)
+
+下表和各分目录保留早期版本的归档。请以与文件摘要对应的版本阅读各项结论。
+
 **目前可以离线试讲，希沃教室现场尚未验收。** 先看[更新记录及复验范围](update/README.md)，到校后带上[双面打印单](Seewo-field-sheet.pdf)和[操作说明](independent/SEEWOCHECK.md)。所有试验在授权范围内使用，截图、表单和原页不得公开转发。
 
 | 需要核对的内容 | 记录 | 如何查看 |

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/chemistry/work/ver51/project/tools/measure_report.py", line 115, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/chemistry/work/ver51/project/tools/measure_report.py", line 85, in main
+    assert r['engine']==engine and r['complete'] and r['errors']==[]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

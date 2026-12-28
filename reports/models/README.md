@@ -1,10 +1,14 @@
 # 三维模型库与核验
 
+[同一原件自由转动](distance/Measure-Review.html) · [原生 GLB 实录](distance/GLB-Live.mp4) · [测角实录](angles/Measure-3D.mp4) · [独立核对表](distance/independent/全库逐件核对.csv)
+
+**R51 课堂网页已更新。** 选点后可点击「正视」「侧视」「转回」。共线时可选「横看」「沿轴」。14 个双原子分子只测距。晶体筛选只剩一两个粒子时按实际数量提示。详见[逐项测量、世界坐标和录像](distance/README.md)、[上轮测角记录](angles/README.md)与[本轮模型库测试](shelf/r51/browser.json)。
+
 [下载离线网页](ChemistryVision-3D.html) · [网页及全部 GLB](ChemistryVision-3D.zip) · [转动核对页](rotation/index.html) · [读取 PPTX](inspection/README.md) · [双机位独立渲染](blender-audit/results/report.md) · [深度与点取](geometry/REPORT.md)
 
 在 GitHub 的文件页点下载原文件。老师可只带一个 HTML 到教室，用新版浏览器离线打开。需要往 PowerPoint 里插入文件时，完整解压 ZIP。正式教学前请在目标电脑试放。
 
-![离线模型库实际打开水和氨的对比组合](shelf/webgl-1920-saved.png)
+![离线模型库实际打开水和氨的对比组合](shelf/r51/webgl-1920-saved.png)
 
 ## 课堂操作
 

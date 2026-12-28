@@ -1,0 +1,107 @@
+{
+ "ordinary": 7,
+ "rigid": 1,
+ "negative": 12,
+ "checks": [
+  [
+   "lab/mol/H2O",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/mol/CH4",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/mol/HCl",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/mol/C6H6",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/solid/Mg",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/solid/ice-Ih",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/solid/I2-crystal",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/mol/H2O",
+   "rigid motion",
+   "accepted"
+  ],
+  [
+   "lab/mol/H2O",
+   "root is not rigid",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "invalid quaternion",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "deformed sphere",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "coincident centres",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "world-space distance mismatch",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "species or ordinal",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "image content",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "sample indices",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "pm display",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "angle display",
+   "rejected"
+  ],
+  [
+   "lab/mol/HCl",
+   "two sites",
+   "rejected"
+  ],
+  [
+   "lab/solid/Mg",
+   "unit factor",
+   "rejected"
+  ]
+ ]
+}

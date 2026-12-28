@@ -1,0 +1,27 @@
+﻿批次,视口,配置,试次,缓冲就绪 ms,水分子旋转 p95 ms,碰撞示意 p95 ms,继续播放 p95 ms,超过 33.3 ms 的段数,记录文件
+normal,1366x768,Chromium 自动,1,2297,16.7,16.8,16.7,0,normal/1366x768-auto.json
+normal,1366x768,Chromium 软件三维,1,2263,16.7,16.8,16.8,0,normal/1366x768-software.json
+normal,1366x768,Chromium 强制 WebGL,1,2719,33.4,50,33.4,3,normal/1366x768-webgl.json
+normal,1366x768,Firefox,1,4442,17.26,17.48,17.32,0,normal/1366x768-firefox.json
+normal,1920x1080,Chromium 自动,1,2892,16.8,16.8,33.4,1,normal/1920x1080-auto.json
+normal,1920x1080,Chromium 软件三维,1,2717,16.8,33.3,16.8,0,normal/1920x1080-software.json
+normal,1920x1080,Chromium 强制 WebGL,1,3194,166.6,83.4,33.4,3,normal/1920x1080-webgl.json
+normal,1920x1080,Firefox,1,5415,17.36,50.02,50.12,2,normal/1920x1080-firefox.json
+repeats,1366x768,Chromium 自动,1,2410,16.8,16.8,16.7,0,repeats/1366x768-auto.json
+repeats,1366x768,Chromium 自动,2,1551,16.8,16.8,16.8,0,repeats/1366x768-auto.json
+repeats,1366x768,Chromium 自动,3,3226,33.3,16.8,16.8,0,repeats/1366x768-auto.json
+repeats,1366x768,Chromium 软件三维,1,3370,16.8,16.8,16.8,0,repeats/1366x768-software.json
+repeats,1366x768,Chromium 软件三维,2,3123,16.8,16.8,16.8,0,repeats/1366x768-software.json
+repeats,1366x768,Chromium 软件三维,3,2623,16.8,16.8,16.7,0,repeats/1366x768-software.json
+repeats,1366x768,Firefox,1,4088,17.32,33.98,33.84,2,repeats/1366x768-firefox.json
+repeats,1366x768,Firefox,2,5800,17.34,17.32,17.48,0,repeats/1366x768-firefox.json
+repeats,1366x768,Firefox,3,7207,17.42,33.44,33.6,2,repeats/1366x768-firefox.json
+repeats,1920x1080,Chromium 自动,1,5441,16.8,16.8,16.8,0,repeats/1920x1080-auto.json
+repeats,1920x1080,Chromium 自动,2,3042,16.8,16.8,16.8,0,repeats/1920x1080-auto.json
+repeats,1920x1080,Chromium 自动,3,3807,16.8,16.8,16.8,0,repeats/1920x1080-auto.json
+repeats,1920x1080,Chromium 软件三维,1,4439,16.8,16.8,16.8,0,repeats/1920x1080-software.json
+repeats,1920x1080,Chromium 软件三维,2,3023,16.8,16.7,16.7,0,repeats/1920x1080-software.json
+repeats,1920x1080,Chromium 软件三维,3,2015,16.7,16.8,16.8,0,repeats/1920x1080-software.json
+repeats,1920x1080,Firefox,1,4566,17.28,17.22,17.2,0,repeats/1920x1080-firefox.json
+repeats,1920x1080,Firefox,2,4708,17.36,33.32,17.26,1,repeats/1920x1080-firefox.json
+repeats,1920x1080,Firefox,3,5297,33.1,17.36,17.3,0,repeats/1920x1080-firefox.json

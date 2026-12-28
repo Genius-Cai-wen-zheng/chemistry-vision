@@ -1,0 +1,4780 @@
+{
+ "library": "0f921ee90b32f1406fc53b34e3f8b1cf24010193ad2f15e19cbacd41147f6926",
+ "engine": "firefox",
+ "version": "153.0",
+ "tests": "3994e8f9467c6df4e855cb1dca5757e8b76d7ac5fc15119f703dce0c11c61bf1",
+ "samples": [
+  {
+   "number": 1,
+   "id": "lab/mol/H2O",
+   "pane": 0,
+   "motion": "no-preference",
+   "taps": [
+    {
+     "target": [
+      191.934160829346,
+      371.10946952873024
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      272.28332710266113,
+      308.87388313240257
+     ],
+     "reading": "H·#2 — O·#1　95.8 pm　再选一点测角"
+    },
+    {
+     "target": [
+      352.6324933759762,
+      371.10946952873024
+     ],
+     "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.4166870117188,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.4166870117188,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.86669921875,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.6833648681641,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.683349609375,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.5000152587891,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.5,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.3166656494141,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 16440,
+    "frame": 257,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转动中",
+      "frame": 257,
+      "time": 16467,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 261,
+      "time": 17558,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "previous": {
+    "path": "before-0.png",
+    "sha": "7b44641836edc7ab4f2980a343bf89abcfb344bdc56e4fd02e78f19d7f159e5d"
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 39,
+      "t": 18318,
+      "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 19049,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 20252,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 18455,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 18455,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 18456,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 18455,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 18462,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 18456,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 18463,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 18456,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 18486,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 18485,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 18487,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 24,
+     "elapsedToPaintRequestMs": 25,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 45,
+      "t": 20529,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 20757,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 21443,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 20640,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 20639,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 20641,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 20639,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 20641,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 20641,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 20642,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 20641,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 20645,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 20645,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 20650,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 4,
+     "elapsedToPaintRequestMs": 9,
+     "passed": true
+    }
+   ],
+   "cleared": {
+    "path": "after-0.png",
+    "sha": "8eab651e140256cb617c473da3bcbfe7a54faad39aeddd4552b0c819fdb89f34"
+   }
+  },
+  {
+   "number": 2,
+   "id": "lab/mol/H2O",
+   "pane": 0,
+   "motion": "reduce",
+   "taps": [
+    {
+     "target": [
+      191.934160829346,
+      371.10946952873024
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      272.28332710266113,
+      308.87388313240257
+     ],
+     "reading": "H·#2 — O·#1　95.8 pm　再选一点测角"
+    },
+    {
+     "target": [
+      352.6324933759762,
+      371.10946952873024
+     ],
+     "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.4166870117188,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.4166870117188,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.86669921875,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.6833648681641,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.683349609375,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.5000152587891,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.5,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.3166656494141,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 23105,
+    "frame": 471,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转回",
+      "frame": 471,
+      "time": 23107,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 472,
+      "time": 23119,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 90,
+      "t": 23204,
+      "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 23427,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 24022,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 23314,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 23308,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 23315,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 23308,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 23315,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 23315,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 23315,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 23315,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 23321,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 23316,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 23322,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 6,
+     "elapsedToPaintRequestMs": 7,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 96,
+      "t": 24035,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 24472,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 25059,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 24129,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 24129,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 24130,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 24129,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 24130,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 24130,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 24130,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 24130,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 24132,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 24132,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 24143,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 2,
+     "elapsedToPaintRequestMs": 13,
+     "passed": true
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "lab/mol/NH3",
+   "pane": 1,
+   "motion": "no-preference",
+   "taps": [
+    {
+     "target": [
+      743.6255823421186,
+      384.8032848763437
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      753.3224731556144,
+      317.966865339083
+     ],
+     "reading": "H·#2 — N·#1　101.2 pm　再选一点测角"
+    },
+    {
+     "target": [
+      801.6284250811251,
+      344.89425878601367
+     ],
+     "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.25,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.25,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.7000122070312,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.5166778564453,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.5166625976562,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.3333282470703,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.3333129882812,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.1499786376953,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 28195,
+    "frame": 664,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转动中",
+      "frame": 664,
+      "time": 28209,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 672,
+      "time": 29227,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "previous": {
+    "path": "before-2.png",
+    "sha": "963831deb244c2c471cad9abc05fc65fc28d3c867ef0c959f87037c8298b3cb2"
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 141,
+      "t": 29554,
+      "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 29690,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 30295,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 29615,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 29615,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 29616,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 29615,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 29616,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 29616,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 29616,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 29616,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 29620,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 29619,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 29620,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 4,
+     "elapsedToPaintRequestMs": 4,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 147,
+      "t": 30721,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 30895,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 32388,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 30797,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 30796,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 30798,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 30796,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 30799,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 30799,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 30799,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 30799,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 30806,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 30801,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 30808,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 7,
+     "elapsedToPaintRequestMs": 9,
+     "passed": true
+    }
+   ],
+   "cleared": {
+    "path": "after-2.png",
+    "sha": "8eab651e140256cb617c473da3bcbfe7a54faad39aeddd4552b0c819fdb89f34"
+   }
+  },
+  {
+   "number": 4,
+   "id": "lab/mol/NH3",
+   "pane": 1,
+   "motion": "reduce",
+   "taps": [
+    {
+     "target": [
+      743.6255823421186,
+      384.8032848763437
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      753.3224731556144,
+      317.966865339083
+     ],
+     "reading": "H·#2 — N·#1　101.2 pm　再选一点测角"
+    },
+    {
+     "target": [
+      801.6284250811251,
+      344.89425878601367
+     ],
+     "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.25,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.25,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.7000122070312,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.5166778564453,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.5166625976562,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.3333282470703,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.3333129882812,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.1499786376953,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 33596,
+    "frame": 841,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转回",
+      "frame": 841,
+      "time": 33600,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 842,
+      "time": 33612,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 192,
+      "t": 33740,
+      "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 33906,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 35214,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 33795,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 33795,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 33796,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 33795,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 33796,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 33796,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 33796,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 33796,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 33799,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 33798,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 33799,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 3,
+     "elapsedToPaintRequestMs": 3,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 198,
+      "t": 35255,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 35426,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 36027,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 35331,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 35330,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 35331,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 35330,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 35332,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 35331,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 35332,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 35331,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 35335,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 35333,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 35338,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 3,
+     "elapsedToPaintRequestMs": 6,
+     "passed": true
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "lab/mol/H2O",
+   "pane": 0,
+   "motion": "no-preference",
+   "taps": [
+    {
+     "target": [
+      191.934160829346,
+      371.10946952873024
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      272.28332710266113,
+      308.87388313240257
+     ],
+     "reading": "H·#2 — O·#1　95.8 pm　再选一点测角"
+    },
+    {
+     "target": [
+      352.6324933759762,
+      371.10946952873024
+     ],
+     "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.4166870117188,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.4166870117188,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.86669921875,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.6833648681641,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.683349609375,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.5000152587891,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.5,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.3166656494141,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 39497,
+    "frame": 1018,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转动中",
+      "frame": 1018,
+      "time": 39499,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 1036,
+      "time": 40076,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 243,
+      "t": 40198,
+      "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 41548,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 42126,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 40286,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 40262,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 40287,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 40262,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 40289,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 40287,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 40289,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 40287,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 40291,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 40291,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 40292,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 2,
+     "elapsedToPaintRequestMs": 3,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 249,
+      "t": 42133,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 42402,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 43007,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 42198,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 42198,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 42199,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 42198,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 42199,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 42199,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 42201,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 42199,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 42203,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 42203,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 42205,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 4,
+     "elapsedToPaintRequestMs": 6,
+     "passed": true
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "lab/mol/H2O",
+   "pane": 0,
+   "motion": "reduce",
+   "taps": [
+    {
+     "target": [
+      191.934160829346,
+      371.10946952873024
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      272.28332710266113,
+      308.87388313240257
+     ],
+     "reading": "H·#2 — O·#1　95.8 pm　再选一点测角"
+    },
+    {
+     "target": [
+      352.6324933759762,
+      371.10946952873024
+     ],
+     "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.4166870117188,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.4166870117188,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.86669921875,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.6833648681641,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.683349609375,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.5000152587891,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.5,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.3166656494141,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 45345,
+    "frame": 1186,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转回",
+      "frame": 1186,
+      "time": 45348,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 1187,
+      "time": 45358,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 294,
+      "t": 45547,
+      "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 45742,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 46826,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 45672,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 45672,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 45673,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 45672,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 45673,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 45673,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 45673,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 45673,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 45675,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 45674,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 45675,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 2,
+     "elapsedToPaintRequestMs": 2,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 300,
+      "t": 46835,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 47017,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 47601,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 46924,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 46923,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 46924,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 46923,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 46925,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 46925,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 46925,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 46925,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 46928,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 46927,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 46931,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 3,
+     "elapsedToPaintRequestMs": 6,
+     "passed": true
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "lab/mol/NH3",
+   "pane": 1,
+   "motion": "no-preference",
+   "taps": [
+    {
+     "target": [
+      743.6255823421186,
+      384.8032848763437
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      753.3224731556144,
+      317.966865339083
+     ],
+     "reading": "H·#2 — N·#1　101.2 pm　再选一点测角"
+    },
+    {
+     "target": [
+      801.6284250811251,
+      344.89425878601367
+     ],
+     "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.25,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.25,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.7000122070312,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.5166778564453,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.5166625976562,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.3333282470703,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.3333129882812,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.1499786376953,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 49935,
+    "frame": 1396,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转动中",
+      "frame": 1396,
+      "time": 49953,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 1416,
+      "time": 50507,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 345,
+      "t": 50958,
+      "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 51826,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 52407,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 51640,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 51640,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 51645,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 51640,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 51645,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 51645,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 51648,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 51645,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 51652,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 51651,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 51655,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 7,
+     "elapsedToPaintRequestMs": 10,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 351,
+      "t": 52414,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 52558,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 53143,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 52459,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 52458,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 52460,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 52458,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 52460,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 52460,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 52460,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 52460,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 52462,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 52462,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 52489,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 2,
+     "elapsedToPaintRequestMs": 29,
+     "passed": true
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "lab/mol/NH3",
+   "pane": 1,
+   "motion": "reduce",
+   "taps": [
+    {
+     "target": [
+      743.6255823421186,
+      384.8032848763437
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      753.3224731556144,
+      317.966865339083
+     ],
+     "reading": "H·#2 — N·#1　101.2 pm　再选一点测角"
+    },
+    {
+     "target": [
+      801.6284250811251,
+      344.89425878601367
+     ],
+     "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.25,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.25,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.7000122070312,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.5166778564453,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.5166625976562,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.3333282470703,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.3333129882812,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.1499786376953,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 55140,
+    "frame": 1587,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转回",
+      "frame": 1587,
+      "time": 55151,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 1588,
+      "time": 55189,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 396,
+      "t": 55327,
+      "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 55594,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 56229,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 55444,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 55444,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 55444,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 55444,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 55445,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 55444,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 55445,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 55444,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 55446,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 55446,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 55447,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 1,
+     "elapsedToPaintRequestMs": 2,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 402,
+      "t": 57131,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 57886,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 58587,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 57261,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 57258,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 57262,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 57258,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 57286,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 57263,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 57286,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 57263,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 57288,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 57288,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 57298,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 2,
+     "elapsedToPaintRequestMs": 12,
+     "passed": true
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "id": "lab/mol/H2O",
+   "pane": 0,
+   "motion": "no-preference",
+   "taps": [
+    {
+     "target": [
+      191.934160829346,
+      371.10946952873024
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      272.28332710266113,
+      308.87388313240257
+     ],
+     "reading": "H·#2 — O·#1　95.8 pm　再选一点测角"
+    },
+    {
+     "target": [
+      352.6324933759762,
+      371.10946952873024
+     ],
+     "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.4166870117188,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.4166870117188,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.86669921875,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.6833648681641,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.683349609375,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.5000152587891,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.5,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.3166656494141,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 63415,
+    "frame": 1800,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转动中",
+      "frame": 1800,
+      "time": 63418,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 1816,
+      "time": 64138,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 447,
+      "t": 64334,
+      "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 64609,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 65242,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 64394,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 64394,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 64395,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 64394,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 64396,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 64395,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 64396,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 64395,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 64398,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 64398,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 64399,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 2,
+     "elapsedToPaintRequestMs": 3,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 453,
+      "t": 65250,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 65959,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 66550,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 65658,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 65658,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 65659,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 65658,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 65659,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 65659,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 65659,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 65659,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 65663,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 65659,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 65670,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 4,
+     "elapsedToPaintRequestMs": 11,
+     "passed": true
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "id": "lab/mol/H2O",
+   "pane": 0,
+   "motion": "reduce",
+   "taps": [
+    {
+     "target": [
+      191.934160829346,
+      371.10946952873024
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      272.28332710266113,
+      308.87388313240257
+     ],
+     "reading": "H·#2 — O·#1　95.8 pm　再选一点测角"
+    },
+    {
+     "target": [
+      352.6324933759762,
+      371.10946952873024
+     ],
+     "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.4166870117188,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.4166870117188,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.86669921875,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.6833648681641,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.683349609375,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.5000152587891,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.5,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.3166656494141,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 69457,
+    "frame": 1996,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转回",
+      "frame": 1996,
+      "time": 69461,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 1997,
+      "time": 70188,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 498,
+      "t": 70515,
+      "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 70814,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 71465,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 70643,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 70642,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 70643,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 70642,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 70643,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 70643,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 70643,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 70643,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 70658,
+       "reading": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 70658,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 70659,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 15,
+     "elapsedToPaintRequestMs": 16,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 504,
+      "t": 71495,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 72806,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 73543,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 71662,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 71650,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 71728,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 71650,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 71728,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 71728,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 71729,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 71728,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 71750,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 71730,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 71752,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 22,
+     "elapsedToPaintRequestMs": 24,
+     "passed": true
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "id": "lab/mol/NH3",
+   "pane": 1,
+   "motion": "no-preference",
+   "taps": [
+    {
+     "target": [
+      743.6255823421186,
+      384.8032848763437
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      753.3224731556144,
+      317.966865339083
+     ],
+     "reading": "H·#2 — N·#1　101.2 pm　再选一点测角"
+    },
+    {
+     "target": [
+      801.6284250811251,
+      344.89425878601367
+     ],
+     "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.25,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.25,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.7000122070312,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.5166778564453,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.5166625976562,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.3333282470703,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.3333129882812,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.1499786376953,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 77392,
+    "frame": 2218,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转动中",
+      "frame": 2218,
+      "time": 77410,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 2233,
+      "time": 78016,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 549,
+      "t": 78718,
+      "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 79100,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 79728,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 78855,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 78826,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 78886,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 78826,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 78887,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 78887,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 78887,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 78887,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 78923,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 78902,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 78925,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 36,
+     "elapsedToPaintRequestMs": 38,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 555,
+      "t": 79755,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 80076,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 81031,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 79910,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 79910,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 79910,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 79910,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 79910,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 79910,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 79911,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 79910,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 79915,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 79914,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 79918,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 5,
+     "elapsedToPaintRequestMs": 8,
+     "passed": true
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "id": "lab/mol/NH3",
+   "pane": 1,
+   "motion": "reduce",
+   "taps": [
+    {
+     "target": [
+      743.6255823421186,
+      384.8032848763437
+     ],
+     "reading": "H·#2　再选一点测距"
+    },
+    {
+     "target": [
+      753.3224731556144,
+      317.966865339083
+     ],
+     "reading": "H·#2 — N·#1　101.2 pm　再选一点测角"
+    },
+    {
+     "target": [
+      801.6284250811251,
+      344.89425878601367
+     ],
+     "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°"
+    }
+   ],
+   "buttons": [
+    {
+     "x": 535.25,
+     "y": 502.6333312988281,
+     "width": 44,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 579.25,
+     "act": "clearPick",
+     "text": "清除测量",
+     "hit": true
+    },
+    {
+     "x": 596.7000122070312,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 661.5166778564453,
+     "act": "angleLook:front",
+     "text": "正视",
+     "hit": true
+    },
+    {
+     "x": 661.5166625976562,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 726.3333282470703,
+     "act": "angleLook:side",
+     "text": "侧视",
+     "hit": true
+    },
+    {
+     "x": 726.3333129882812,
+     "y": 502.6333312988281,
+     "width": 64.81666564941406,
+     "height": 46,
+     "bottom": 548.6333312988281,
+     "right": 791.1499786376953,
+     "act": "angleLook:back",
+     "text": "转回",
+     "hit": true
+    }
+   ],
+   "lastAction": {
+    "act": "angleLook:back",
+    "at": 83257,
+    "frame": 2397,
+    "observed": [
+     {
+      "busy": "true",
+      "text": "转回",
+      "frame": 2397,
+      "time": 83290,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     },
+     {
+      "busy": null,
+      "text": "转回",
+      "frame": 2398,
+      "time": 83312,
+      "w": 64.81666564941406,
+      "h": 46,
+      "overflow": 0
+     }
+    ]
+   },
+   "presses": [
+    {
+     "key": "clearPick",
+     "before": {
+      "i": 600,
+      "t": 83475,
+      "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+      "visible": true,
+      "angles": true
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 83725,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "after": {
+      "t": 84330,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 83542,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 83541,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchstart",
+       "t": 83542,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 83541,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "pointerup",
+       "t": 83542,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 83542,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "touchend",
+       "t": 83543,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 83542,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 0,
+       "source": "path"
+      },
+      {
+       "kind": "click",
+       "t": 83544,
+       "reading": "H·#2 — N·#1 — H·#3　空间角 106.7°",
+       "visible": true,
+       "angles": true,
+       "target": "clearPick",
+       "hit": "clearPick",
+       "trusted": true,
+       "timeStamp": 83544,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        557,
+        525
+       ],
+       "detail": 1,
+       "source": "path"
+      },
+      {
+       "kind": "mutation",
+       "t": 83548,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "angleTools",
+         "childList",
+         null
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 2,
+     "elapsedToPaintRequestMs": 6,
+     "passed": true
+    },
+    {
+     "key": "mv:reset",
+     "before": {
+      "i": 606,
+      "t": 84353,
+      "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+      "visible": true,
+      "angles": false
+     },
+     "immediate": true,
+     "snapshot": {
+      "t": 85633,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "after": {
+      "t": 86292,
+      "reading": "",
+      "visible": false,
+      "angles": false
+     },
+     "events": [
+      {
+       "kind": "pointerdown",
+       "t": 84506,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 84505,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchstart",
+       "t": 84506,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 84505,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "pointerup",
+       "t": 84506,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 84506,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "touchend",
+       "t": 84507,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 84506,
+       "pointer": null,
+       "origin": null,
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 0,
+       "source": "SPAN"
+      },
+      {
+       "kind": "click",
+       "t": 84514,
+       "reading": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+       "visible": true,
+       "angles": false,
+       "target": "mv:reset",
+       "hit": "mv:reset",
+       "trusted": true,
+       "timeStamp": 84514,
+       "pointer": 0,
+       "origin": "touch",
+       "xy": [
+        777,
+        584
+       ],
+       "detail": 1,
+       "source": "SPAN"
+      },
+      {
+       "kind": "mutation",
+       "t": 84516,
+       "reading": "",
+       "visible": false,
+       "angles": false,
+       "items": [
+        [
+         "angleTools",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "attributes",
+         "hidden"
+        ],
+        [
+         "measured",
+         "childList",
+         null
+        ]
+       ]
+      }
+     ],
+     "elapsedToClickMs": 8,
+     "elapsedToPaintRequestMs": 10,
+     "passed": true
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "complete": true,
+ "rounds": 12,
+ "delayed": 0
+}

@@ -1,5 +1,7 @@
 # 安装与 Kimi 连接核验
 
+[R51 安装与复现](r51/README.md) · [从私有仓库重新安装 R49](private-clone-r49/verified.json)
+
 [R49 版升级、Windows 兼容检查和三处 MCP 入口](r49/README.md) · [教材检索与个人稿](../scope/r49/README.md)
 
 ## 从 GitHub 重新取得首版安装包

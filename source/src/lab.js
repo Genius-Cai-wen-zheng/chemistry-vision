@@ -3,6 +3,7 @@ import {$,$$,btn,ic,seg,esc,sub,on,modal,close,go,toast,norm,ref,findLesson} fro
 import molecules from './models.json'
 import {crystals,orbitals,solidModel} from './solid'
 import {linkPair,viewer,thumbnail,atoms,dist,angle,rendererMode,setRendererMode} from './render3d'
+import {companionPose,cameraClock} from './measureView'
 import './lab.css'
 const sets={mol:molecules,solid:crystals,cloud:orbitals}
 const types={mol:'分子',solid:'晶体与离子',cloud:'原子轨道'}
@@ -10,7 +11,9 @@ export function lab(type='mol',key,compare,downloads){
  if(!Object.hasOwn(sets,type))type='mol'
  let list=sets[type],d=list.find(x=>x.id===key)||list[0],second=type==='mol'&&compare&&compare!==d.id&&list.find(x=>x.id===compare)
  const solid=!!d.solid,cloud=!!d.cloud,graphite=d.id==='graphite',layered=graphite||d.layered,ice=d.id==='ice-Ih'
- let highlight=['',''],sync=false,adjust=false
+ const pairOnly=type==='mol'&&[d,second].filter(Boolean).every(x=>x.atoms.length===2)
+ const mixed=type==='mol'&&second&&!pairOnly&&(d.atoms.length===2||second.atoms.length===2)
+ let highlight=['',''],sync=false,adjust=false,siteCount=0
  const mirrored=Boolean(second&&d.id.slice(0,-1)===second.id.slice(0,-1)&&/[RS]$/.test(d.id)&&/[RS]$/.test(second.id))
  if(mirrored)sync=true
  let opts={perspective:!cloud,style:'ball',labels:false,spin:false,axis:true,pairs:false,links:true,repeat:1,cut:false,kind:'all'},measure=false,chosen=[],views=[],focus=false
@@ -132,7 +135,7 @@ export function lab(type='mol',key,compare,downloads){
  <div class="row between screenHead">${second?'<div id="syncBtn">'+syncLabel()+'</div><div class="linkedZoom row">'+zoomButtons+'</div>':viewTitle(d)}<div class="row gap" id="mode">${lensButton()}${mode()}</div>${btn('mv:focus','Expand','','focusBtn','专注演示')}</div>
  <div class="screenArea ${second?'double':''}">${[d,second].filter(Boolean).map((x,i)=>`<div class="scene">${second?viewTitle(x):''}<div class="viewport" id="scene${i}"></div>${anglePad(i)}${second?'<small>'+x.shape+'　'+x.tag+'</small>':''}</div>`).join('')}</div>
  ${second?'':'<div class="zoom col">'+zoomButtons+'</div>'}
- <div id="measured" hidden></div><div id="legend" class="legend">${cloud?'<span><i style="--atom:#078981"></i>正相位</span><span><i style="--atom:#e86f38"></i>负相位</span>':legend(d)+(second?names(second).filter(x=>!names(d).includes(x)).map(k=>'<span><i style="--atom:'+atoms[k][1]+'"></i>'+k+' '+atoms[k][0]+'</span>').join(''):'')}</div>
+ <div class="readoutLine"><div id="measured" hidden></div><div id="angleTools" role="group" aria-label="观察所选三点" hidden></div></div><div id="legend" class="legend">${cloud?'<span><i style="--atom:#078981"></i>正相位</span><span><i style="--atom:#e86f38"></i>负相位</span>':legend(d)+(second?names(second).filter(x=>!names(d).includes(x)).map(k=>'<span><i style="--atom:'+atoms[k][1]+'"></i>'+k+' '+atoms[k][0]+'</span>').join(''):'')}</div>
  <div class="hint">${ic('Hand')} 单指旋转　双指缩放</div>
  <div class="row tools" id="tools">${tools()}</div></div>${preview()}</section>
  <aside class="panel labInfo col"><div class="types">${seg([['mol','分子'],['solid','晶体·离子'],['cloud','原子轨道']],type,'domain')}</div>
@@ -168,6 +171,7 @@ export function lab(type='mol',key,compare,downloads){
  for(let v of views)v.destroy()
  views=[d,second].filter(Boolean).map((x,index)=>{
   let data=x.solid?solidModel(x,opts):x
+  if(index===0)siteCount=data.atoms?.length||0
   const v=viewer($('#scene'+index),data,opts,i=>handlePick(i,index,data))
   if(highlight[index])v.highlight(data.marks.find(k=>k.name===highlight[index]).atoms)
   if(poses[index])v.restore(poses[index])
@@ -177,10 +181,15 @@ export function lab(type='mol',key,compare,downloads){
  if(keepMeasure&&chosen.length)views[pickIndex]?.select(chosen)
  else clearPick()
  }
+ let sampled=null
  function clearPick(){
+ sampled=null;$('#angleTools').hidden=true;$('#angleTools').replaceChildren()
  chosen=[];views.forEach(v=>v.select([]))
  $('.stage').classList.toggle('measuring',measure)
- let m=$('#measured');m.hidden=!measure;m.innerHTML=measure?'两点测距，三点测角（第二点为顶点）· # 模型序号':''
+ const instruction=solid&&siteCount<2?'当前仅有一个粒子 · 选「全部」再测距'
+  :solid&&siteCount===2?'当前仅有两个粒子 · 两点测距'
+  :pairOnly?'双原子分子 · 选两点测距':mixed?'两点测距 · 同一分子至少有三个原子时可测角':'两点测距，三点测角（第二点为顶点）'
+ let m=$('#measured');m.hidden=!measure;m.textContent=measure?instruction+' · # 模型序号':''
  }
  let pickIndex=-1
  function handlePick(i,index,x){
@@ -205,10 +214,53 @@ export function lab(type='mol',key,compare,downloads){
   const [a,b,c]=chosen.map(k=>x.atoms[k])
   const toPm=solid&&!graphite&&!d.angstrom?100*d.cell.lengths[0]:100
   let result=chosen.map(k=>x.atoms[k][0]+'·#'+(k+1)).join(' — ')
-  if(c)result+='　'+angle(a,b,c).toFixed(1)+'°'
-  else if(b)result+='　'+(Math.round(dist(a,b)*toPm*10+1e-8)/10).toFixed(1)+' pm　再选一点测角'
-  else result+='　再选一点测距'
+  if(c)result+='　空间角 '+angle(a,b,c).toFixed(1)+'°'
+  else if(b){
+   const next=x.atoms.length>=3?'再选一点测角':solid?'当前仅测距':'双原子分子仅测距'
+   result+='　'+(Math.round(dist(a,b)*toPm*10+1e-8)/10).toFixed(1)+' pm　'+next
+  }else result+=solid&&siteCount<2?'　选「全部」再测距':'　再选一点测距'
   $('#measured').innerHTML='<b>'+result+'</b>'+btn('clearPick','X','','ghost','清除测量')
+  if(c){
+   const framing=views[index].measureViews(chosen)
+   if(!framing)return
+   sampled={framing,poses:views.map(v=>v.pose()),perspective:opts.perspective}
+   const row=$('#angleTools'),line=framing.collinear
+   row.innerHTML=btn('angleLook:front','',line?'横看':'正视','',line?'横看三点所在直线':'正视三点所在平面')+
+    btn('angleLook:side','',line?'沿轴':'侧视','',line?'沿轴看三点重合':'侧视，沿第一点与第三点的连线看')+
+    btn('angleLook:back','','转回','','转回选完三点时的视角')
+   row.hidden=false
+  }
+ }
+ function angleLook(which){
+  if(!sampled||views.some(v=>v.held()))return
+  const back=which==='back',{poses,framing,perspective}=sampled
+  if(opts.spin){opts.spin=false;views.forEach(v=>v.spin(false));$('#tools').innerHTML=tools()}
+  const desired=back?perspective:false
+  if(opts.perspective!==desired){
+   opts.perspective=desired;views.forEach(v=>v.projection(desired))
+   $('#mode').innerHTML=lensButton()+mode()
+  }
+  views.forEach(v=>v.stopView())
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+  const clock=cameraClock(reduced?0:550),target=framing[which]
+  const from=views[pickIndex].pose()[0]
+  const button=$('[data-act="angleLook:'+which+'"]'),caption=$('span',button),text=caption.textContent
+  let pending=sync?views.length:1
+  button.setAttribute('aria-busy','true')
+  if(!reduced)caption.textContent='转动中'
+  const done=()=>{
+   if(--pending===0){
+    caption.textContent=text
+    button.removeAttribute('aria-busy')
+   }
+  }
+  views.forEach((v,i)=>{
+   if(i!==pickIndex&&!sync)return
+   if(back)v.orient(poses[i],clock,done)
+   else if(i===pickIndex)v.orient([target,1],clock,done)
+   else v.orient([companionPose(from,target,v.pose()[0],mirrored),1],clock,done)
+  })
+  if(which==='front'&&framing.count<3)toast('有选中的粒子被遮挡。可拖动查看，空间角保持不变。')
  }
  function markOn(index,num){
   const x=[d,second][index],m=x.marks[num],chosen=m.name!==highlight[index]
@@ -233,7 +285,7 @@ export function lab(type='mol',key,compare,downloads){
   }
   on({libraryTab:t=>{group=t;update()}});update();$('#modelSearch').oninput=update
  }
- on({markOn,syncPair,lib:()=>library(),compareLib:()=>library(true),other:id=>go('lab','mol',d.id,id),domain:k=>go('lab',k),model:id=>{if(second&&id!==second.id)go('lab',type,id,second.id);else go('lab',type,id)},shift:n=>$('.thumbScroll').scrollBy({left:Number(n)*$('.thumbScroll').clientWidth*.78,behavior:'smooth'}),clearPick,
+ on({markOn,syncPair,angleLook,lib:()=>library(),compareLib:()=>library(true),other:id=>go('lab','mol',d.id,id),domain:k=>go('lab',k),model:id=>{if(second&&id!==second.id)go('lab',type,id,second.id);else go('lab',type,id)},shift:n=>$('.thumbScroll').scrollBy({left:Number(n)*$('.thumbScroll').clientWidth*.78,behavior:'smooth'}),clearPick,
  style:k=>{opts.style=k;if(k==='space')opts.pairs=false;mount(true);$('#mode').innerHTML=lensButton()+mode();details()},
  cut:k=>{opts.cut=k==='cut';mount(true);$('#mode').innerHTML=lensButton()+mode()},repeat:k=>{opts.repeat=Number(k);mount();$('#mode').innerHTML=lensButton()+mode()},kind:k=>{opts.kind=k;mount(true);details()},
  rotateStep:(i,key)=>{
@@ -282,11 +334,17 @@ export function lab(type='mol',key,compare,downloads){
  ${cloud?'<p>用氢原子定态波函数的径向分布 r²|R|² 与角分布 |Y|² 采样，截断极远的尾部。a₀ 表示玻尔半径。半剖面保留 x ≤ 0 的部分。点云不代表电子的运动轨迹。3d 图形为课外拓展。</p>':d.fragment?'<p>这是晶体结构截取的局部，可测量原子间距和夹角。单击两点测距，选择三点时以第二点为顶点。标尺为 1 Å = 100 pm，球半径仅作示意。'+d.linkMeaning+'。</p>':ice?'<p>实线为分子内的共价键。青色虚线为氢键，点击「氢键」可单独隐藏虚线。两种视图都保留完整的水分子。点击原子可识别它所属的分子。</p>':d.id==='blackP'?'<p>切换单层、双层或三层视图。层数按皱褶层计算。边界处的磷原子只显示片段内的邻居。</p>':graphite?'<p>显示 AB 堆叠的两层或三层局部片段，边缘处的连接未画全。可沿层面观察相邻层的错位。</p>':solid?'<p>按教材结构类型或所列晶体学数据建立晶格或局部片段。球半径只作示意。离子晶体中的连线只表示近邻关系，不能把相邻离子看作独立分子。剖切保留一半空间和截面，均摊始终按完整常规晶胞计算。扩展时共用的位置只绘制一次。</p>':'<p>NIST CCCBDB 模型通常采用实验数据页的 Cartesians 坐标，按内坐标重建的模型另有标注。部分几何参数是拟合或假定值，测量值按所列坐标计算，可能与同页内坐标表有小差异。计算构象来自 PubChem 3D、RDKit 的 ETKDGv3 与 MMFF94 优化，或 PySCF 气相计算。每个模型只显示一种构象，教学用颜色与连杆均为示意。双键与三键用固定的平行杆表示，沿某些方向观察会重叠，请转动模型查看。数值可能因实验方法、物态或取整与教材略有差异。模型中 1 Å = 100 pm。</p><p>球棍和棍状模型突出成键关系。比例模型以常用范德华半径近似原子占据空间，模型自动适配画面，对比时独立缩放。测量模式中的 # 是模型内的原子序号，与有机物命名的位次无关。测量值来自原子核坐标，非成键原子间距不等于键长。孤电子对仅示意空间朝向。苯环内圆表示离域。稠合芳环和芳香杂环采用一种凯库勒式，实际存在电子离域。点亮结构会淡化其他原子，遇到遮挡可旋转观察。</p>'}
  ${[d,second].filter(Boolean).map(x=>`<h3>${x.name}</h3><p>${x.info}</p>${methodNote(x)}${x.id==='C60'?'<p>按 Hedberg 等报道的两种热平均键长 145.8 pm 和 140.1 pm 构建二十面体对称模型。理想静态几何直径为 712.4 pm，文献报告的热平均直径为 711.3 pm。杆表示连接。</p>':''} ${x.reflection?'<p>采用同一构象的镜像。<a href="'+x.reflection.url+'" rel="noopener" target="_blank">原构象 · '+x.reflection.from+' ↗</a>　<a href="'+x.url+'" rel="noopener" target="_blank">构型核对 · '+x.reflection.identity+' ↗</a></p>':x.url?'<p><a href="'+x.url+'" rel="noopener" target="_blank">'+x.source+' ↗</a></p>':''}${x.ref?ref(...x.ref):''}`).join('')}
  ${mirrored?'<p>镜像联动只改变观察方向。为了比较同一构象，R 体坐标由 S 体整体镜像生成，并从坐标重新核对构型。</p>':''}
- ${cloud?'':'<p>透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。'+(solid?'用测量工具选择两个粒子，读取三维中心间距。选择第三个粒子，以第二个为顶点测角。按当前结构的单位换算，1 Å = 100 pm。两点间的距离本身不能证明成键。':'请用测量工具读取分子数据。')+'</p>'}
+ ${cloud?'':'<p>透视投影近大远小，正交投影便于比较平行关系。投影不会改变三维坐标。画面上的角度和距离受观察方向影响。'+(solid&&siteCount<3?'按晶胞位置筛选或剖切后，可选择的粒子不足三个。点「全部」恢复各位置的粒子，必要时再关闭剖切。':pairOnly?'双原子分子有两个原子核，选择两点可读出核间距。':'选完三点，点「正视」看三点所在平面，点「侧视」沿第一点与第三点的连线看。三点共线时可「横看」或「沿轴」观察。这两种观察都用正交投影，点「转回」可恢复选完三点时的视角、缩放和投影。')+(mixed?'双原子分子只能测距。':'')+(solid?'用测量工具选择两个粒子，读取三维中心间距。若还有第三个粒子，可以第二个为顶点测角。按当前结构的单位换算，1 Å = 100 pm。两点间的距离本身不能证明成键。':'请用测量工具读取分子数据。')+'</p>'}
  </div>`)
  })
  function keystroke(e){if(e.key==='Escape'&&focus&&!$('#modal').open){focus=false;document.body.classList.remove('focusMode');$('.focusBtn').innerHTML=ic('Expand')}}
  window.addEventListener('keydown',keystroke)
  shell()
- return ()=>{stripObserver?.disconnect();dialogObserver?.disconnect();views.forEach(v=>v.destroy());window.removeEventListener('keydown',keystroke)}
+ const readout=$('.readoutLine'),panel=readout.parentElement
+ const observer=new ResizeObserver(()=>{
+  const h=readout.offsetHeight
+  panel.style.setProperty('--reading-height',h+'px')
+ })
+ observer.observe(readout)
+ return ()=>{observer.disconnect();stripObserver?.disconnect();dialogObserver?.disconnect();views.forEach(v=>v.destroy());window.removeEventListener('keydown',keystroke)}
 }

@@ -1,0 +1,114 @@
+{
+  "small": [
+    {
+      "mode": "568-320-single-",
+      "success": true,
+      "box": [
+        17.1875,
+        116,
+        533.625,
+        98.203125
+      ]
+    },
+    {
+      "mode": "568-320-pair-",
+      "success": true,
+      "box": [
+        284.5,
+        160,
+        266.3125,
+        54.203125
+      ]
+    },
+    {
+      "mode": "667-375-single-",
+      "success": true,
+      "box": [
+        17.1875,
+        116,
+        632.625,
+        146.203125
+      ]
+    },
+    {
+      "mode": "667-375-pair-",
+      "success": true,
+      "box": [
+        334,
+        160,
+        315.8125,
+        102.203125
+      ]
+    }
+  ],
+  "perspective": [
+    {
+      "engine": "chromium",
+      "protocol": "https:",
+      "version": "156.0.8078.79",
+      "key": "mol/CH4",
+      "ok": true
+    },
+    {
+      "engine": "chromium",
+      "protocol": "https:",
+      "version": "156.0.8078.79",
+      "key": "mol/H2O",
+      "ok": true
+    },
+    {
+      "engine": "chromium",
+      "protocol": "https:",
+      "version": "156.0.8078.79",
+      "key": "mol/CO2",
+      "ok": true
+    },
+    {
+      "engine": "chromium",
+      "protocol": "https:",
+      "version": "156.0.8078.79",
+      "key": "mol/C6H6",
+      "ok": true
+    },
+    {
+      "engine": "firefox",
+      "protocol": "file:",
+      "version": "153.0",
+      "key": "mol/CH4",
+      "ok": true
+    },
+    {
+      "engine": "firefox",
+      "protocol": "file:",
+      "version": "153.0",
+      "key": "mol/H2O",
+      "ok": true
+    },
+    {
+      "engine": "firefox",
+      "protocol": "file:",
+      "version": "153.0",
+      "key": "mol/CO2",
+      "ok": true
+    },
+    {
+      "engine": "firefox",
+      "protocol": "file:",
+      "version": "153.0",
+      "key": "mol/C6H6",
+      "ok": true
+    }
+  ],
+  "motion": {
+    "total": 222,
+    "verified": 222,
+    "min_iou": 0.9914900449582531,
+    "marker_frames": 212,
+    "max_err_px": 0.08266731267265222,
+    "max_hull_px": 1.0277454634942984,
+    "min_marker_iou": 0.9938116988360101,
+    "min_step": 0.0,
+    "max_orth_error": 4.503243999920414e-09,
+    "max_det_drift": 5.324732210709726e-09
+  }
+}

@@ -1,0 +1,1006 @@
+{
+  "manifest": "86a52e5994cac2167b516567326029b89a8d2a767c640ba604a87e13da202b49",
+  "routes": [
+    {
+      "kind": "Code",
+      "build": "1.0.0-86a52e5994",
+      "application": "1.0.0-86a52e5994",
+      "checks": [
+        {
+          "base": "demos/ions",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "氯化银沉淀"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "氯化银沉淀"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "122"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "双液铜锌原电池"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "双液铜锌原电池"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "312"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 3,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "电解熔融氯化钠"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "电解熔融氯化钠"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "313"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "工业合成氨"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "工业合成氨"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "324"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "元素周期表"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "元素周期表"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "412"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "强酸强碱滴定"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "强酸强碱滴定"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "334"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "lab/mol/H2O",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "水分子键角"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "lab/mol/H2O",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "水分子键角"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "lab/mol/H2O",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "422"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        }
+      ],
+      "all": 16,
+      "active": 9
+    },
+    {
+      "kind": "Work",
+      "build": "1.0.0-86a52e5994",
+      "application": "1.0.0-86a52e5994",
+      "checks": [
+        {
+          "base": "demos/ions",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "氯化银沉淀"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "氯化银沉淀"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "122"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "双液铜锌原电池"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "双液铜锌原电池"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "312"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 3,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "电解熔融氯化钠"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "电解熔融氯化钠"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "313"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "工业合成氨"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "工业合成氨"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "324"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "元素周期表"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "元素周期表"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "412"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "强酸强碱滴定"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "强酸强碱滴定"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "334"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "lab/mol/H2O",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "水分子键角"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "lab/mol/H2O",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "水分子键角"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "lab/mol/H2O",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "422"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        }
+      ],
+      "all": 16,
+      "active": 9
+    },
+    {
+      "kind": "Work",
+      "build": "1.0.0-2288ce7ae9",
+      "application": "1.0.0-86a52e5994",
+      "checks": [
+        {
+          "base": "demos/ions",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "氯化银沉淀"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "氯化银沉淀"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ions",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "122"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "双液铜锌原电池"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "双液铜锌原电池"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 2,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "312"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 3,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "电解熔融氯化钠"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "电解熔融氯化钠"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "313"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "工业合成氨"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "工业合成氨"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/balance",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "324"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "元素周期表"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "元素周期表"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "table",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "412"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "强酸强碱滴定"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "强酸强碱滴定"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "demos/ph",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "334"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "lab/mol/H2O",
+          "tool": "search_chemistry",
+          "arguments": {
+            "query": "水分子键角"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "lab/mol/H2O",
+          "tool": "prepare_lesson",
+          "arguments": {
+            "segments": [
+              "水分子键角"
+            ]
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        },
+        {
+          "base": "lab/mol/H2O",
+          "tool": "get_lesson",
+          "arguments": {
+            "id": "422"
+          },
+          "visibleByDefault": true,
+          "currentRank": 1,
+          "staleSkipped": true,
+          "returnedCount": 1,
+          "excludedCount": 0
+        }
+      ],
+      "all": 16,
+      "active": 9
+    }
+  ],
+  "defaultChecks": 63,
+  "excludedChecks": 63,
+  "selectedExports": [
+    {
+      "base": "table",
+      "formats": [
+        "html",
+        "json",
+        "png",
+        "svg"
+      ],
+      "copiedSources": [
+        "B4-P16"
+      ],
+      "reviewFieldsAbsent": true,
+      "privateMarkersAbsent": 3,
+      "publicJsonAndHtmlMatch": true,
+      "contentAndStyleMatch": true,
+      "files": {
+        "html": "c1ca624d086ee560c967d9b98bcacf0a78687122e97a07c4e3b882d6834df2e5",
+        "json": "cf69d9f025c8e91c25cec64e976f0ea872834013230fd03df91e9e94a5674dc2",
+        "png": "c165e95d2162f412df6b31c2df77e909102efad1f149ea3b20d36c8086317eac",
+        "svg": "64de109d1760b40e674ffa159c4a7012c821b6af7008e8e12e138405b8ee9a87"
+      }
+    },
+    {
+      "base": "lab/mol/H2O",
+      "formats": [
+        "html",
+        "json",
+        "png",
+        "svg"
+      ],
+      "copiedSources": [
+        "B4-P44",
+        "B4-P57"
+      ],
+      "reviewFieldsAbsent": true,
+      "privateMarkersAbsent": 3,
+      "publicJsonAndHtmlMatch": true,
+      "contentAndStyleMatch": true,
+      "files": {
+        "html": "5b15c22f890e73e40936dfab094012ca3711d1fd651e6c5fa2748e2a7f02ab6d",
+        "json": "d37a2309c73e17aacec3249150fc4c06e844dfc4fe5f2d0aa97d5a66c8a122a0",
+        "png": "c7aad1e34dfde5d8ceb73daaea5b6605188af27c01c5ce5767b6aa14b0d73ae9",
+        "svg": "e480016bdccea839c5471ed23b71cef1453bcb2b2e13d8eec723196d47978784"
+      }
+    }
+  ],
+  "statusLabel": {
+    "base": "demos/ions",
+    "browser": "156.0.8078.79",
+    "stage": "已核对另存，复核选用第二版，打开个人资料的版本页",
+    "title": "甲班的氯化银沉淀记录",
+    "lessonId": "122",
+    "lessonTitle": "电解质的电离　离子反应",
+    "visibleLabel": "内容有改动",
+    "header": "已选用\n第 2 版 · 4e658　12/27 14:05\n内容有改动\n版本记录\n甲班的氯化银沉淀记录",
+    "footer": "已纳入默认检索，可供 Kimi 引用。",
+    "versionText": "改动说明\n\n升级后重新核查底稿，沿用原内容和外观\n\n复核意见\n\n隔离复核，原页、底稿与讲解范围一致。\n\n两版对照\n打开上版\n当前排版\n\n左图右文　100%　16:9　#f4f8fa　#183249　#00685d\n\n上版排版\n\n左图右文　100%　16:9　#F4F8FA　#183249　#00685D\n\n上版内容\n\n甲班的氯化银沉淀记录\n氯化钠溶液与硝酸银溶液混合，银离子与氯离子结合生成白色沉淀。\n限于两种离子浓度足以产生明显沉淀时。\n\n当前内容\n\n甲班的氯化银沉淀记录\n氯化钠溶液与硝酸银溶液混合，银离子与氯离子结合生成白色沉淀。\n限于两种离子浓度足以产生明显沉淀时。\n\n版本号\n\nCV-2dcf8707a849d074e658\n\n复制版本号",
+    "screenshot": "comparison.png",
+    "screenshotSha256": "94a2be74c2f6f5043646498f5c773021563a350ab238d9c78990eedd98feda71",
+    "comparison": "both-in-view.png",
+    "comparisonSha256": "860fc1e1df7a2ca466854cee2b7ee38d6ce7eb1856b7eb5104926905f491323b",
+    "externalRequests": [],
+    "records": [
+      {
+        "phase": "original",
+        "draftSha256": "da0191641f22e9b2276b5d8baded405031dfbfb954dfa86e92ab5e4f3ae456b9",
+        "reviewSha256": "81c53274221be2e7a406144a98ed8992b3f32891e2efdcdb0e8dc400455609f1",
+        "previewSha256": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3",
+        "reviewed": "2026-12-27T14:00:16.130480603Z",
+        "approved": true,
+        "note": "隔离合成资料的升级验收。"
+      },
+      {
+        "phase": "rechecked",
+        "draftSha256": "8668e59a4c7305bbf3b7de8df8d0a8d91062055fcf0035534acc35cb429d03c0",
+        "reviewSha256": "b57b892a3d020c63b3579ce4c4b633c3e4d708db400ec09205ddb8842ad8bcb4",
+        "previewSha256": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3",
+        "reviewed": "2026-12-27T14:06:03.835805487Z",
+        "approved": true,
+        "note": "隔离复核，原页、底稿与讲解范围一致。"
+      }
+    ],
+    "selectedExport": {
+      "base": "demos/ions",
+      "formats": [
+        "html",
+        "json",
+        "png",
+        "svg"
+      ],
+      "copiedSources": [
+        "B1-P58",
+        "B1-P61"
+      ],
+      "reviewFieldsAbsent": true,
+      "privateMarkersAbsent": 3,
+      "publicJsonAndHtmlMatch": true,
+      "contentAndStyleMatch": true,
+      "files": {
+        "html": "fd21edebb6614254452f6d2f0d8af08516dfad8e45815209ee9e053131531027",
+        "json": "0692e4725f4cdc83cdf50c6a0e82fc1f1e14ef5f9710f198e99dac3fd44fbf77",
+        "png": "4829f3a66cda7bf0ca196d151d8ee81e392f8a8f19d14edff0b6c97a4f5697f6",
+        "svg": "b6cb39028aab914129837aad68dfda1561664e1bc4745790b749f81ce0b99e55"
+      }
+    }
+  },
+  "changeFlags": [
+    {
+      "base": "demos/ions",
+      "reportedContentChanged": true,
+      "scientificHashBefore": "e7b17a503cdbf6bef901afd7a563715056210abdd783c610b709201ecfdf74d1",
+      "scientificHashAfter": "5977fbf2d1e52d24dd74e073becc9060fe6753093f651d74bd12683420aab058",
+      "sameContent": true,
+      "sameEvidence": true,
+      "samePreview": true
+    },
+    {
+      "base": "demos/cell",
+      "reportedContentChanged": true,
+      "scientificHashBefore": "d7e0310d7d03aafcaa9a2620a0a0218366382ea6ace2a1565a036fc59715b74b",
+      "scientificHashAfter": "cd7721e505ab14baa18c0bfd3f2ad712edd954bdd65f11474e3ec5eaa82d09f5",
+      "sameContent": true,
+      "sameEvidence": true,
+      "samePreview": true
+    },
+    {
+      "base": "demos/cell/electrolysis",
+      "reportedContentChanged": true,
+      "scientificHashBefore": "f9d7f2261782f7a71f459dee12613d73389f6508dc078cb2ae04cb642af00e00",
+      "scientificHashAfter": "db0cd6e5ea53f01d55df0211eeb76c70dcdc717567b1584ebf00313c84a81073",
+      "sameContent": true,
+      "sameEvidence": true,
+      "samePreview": true
+    },
+    {
+      "base": "demos/balance",
+      "reportedContentChanged": true,
+      "scientificHashBefore": "2ee4a5953223a4252aa5d2f2562b61852fdcebbce296f507d9b6f8fe12427e2f",
+      "scientificHashAfter": "3d4e0f591a2fd4756a18d0c6c70fc78e33ea234d1a86422a563f4fc89cef51c4",
+      "sameContent": true,
+      "sameEvidence": true,
+      "samePreview": true
+    },
+    {
+      "base": "table",
+      "reportedContentChanged": true,
+      "scientificHashBefore": "dc875780ec84f49158133fada453f021a95d2276f2f9b118592b683ec98b9922",
+      "scientificHashAfter": "45dfccfa541be008260ab8f6ffd6deb4508445fbf15b8e74079c7e64bcbca80c",
+      "sameContent": true,
+      "sameEvidence": true,
+      "samePreview": true
+    },
+    {
+      "base": "demos/ph",
+      "reportedContentChanged": true,
+      "scientificHashBefore": "59a01d197b89ad8b2e93f4e30123298be4dcae10366d08cf3c6c2a5a00d937e5",
+      "scientificHashAfter": "970c1f9ef997f8f1af47ab3b0f1fbc903427ada650447dde05716ee9f5321246",
+      "sameContent": true,
+      "sameEvidence": true,
+      "samePreview": true
+    },
+    {
+      "base": "lab/mol/H2O",
+      "reportedContentChanged": true,
+      "scientificHashBefore": "a3fe1fd072e712ae91dd102674a3aaf1c1623fa2b10f8406c3037eb84fd70b5a",
+      "scientificHashAfter": "06a58daaac86bba167c34a27bf2f670db098a647e4b38ff22403b2b9bde59660",
+      "sameContent": false,
+      "sameEvidence": true,
+      "samePreview": false
+    }
+  ],
+  "exportFiles": 20,
+  "bytes": 3364913152
+}

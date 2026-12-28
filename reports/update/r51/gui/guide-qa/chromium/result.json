@@ -1,0 +1,1398 @@
+{
+ "version": "156.0.8078.79",
+ "app": "ce5e496484c7b3f28a959c60fd64b2f42484799aab055502b13a9d4028b4dde9",
+ "stage": "1b4477ed5485d01c7677d7a870fd77d2243ac135115c6d0cce5014d80f8cc23d",
+ "catalog": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b",
+ "checks": [
+  {
+   "visual": "demos/ions",
+   "case": "title/demos/ions",
+   "expected": "氯化银沉淀",
+   "actual": "氯化银沉淀",
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "direct/demos/ions/B1-P58",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "reference/demos/ions",
+   "expected": {
+    "title": "氯化银沉淀",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "氯化银沉淀",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "help/precipHelp/B3-P120",
+   "expected": {
+    "opened": true,
+    "uriSHA": "c1b91b1c34787faaf2c98598f02e905c1bc44a236d6217859490d6d9f43061fe",
+    "pdf": 126
+   },
+   "actual": {
+    "opened": true,
+    "uriSHA": "c1b91b1c34787faaf2c98598f02e905c1bc44a236d6217859490d6d9f43061fe",
+    "pdf": 126
+   },
+   "ok": true,
+   "screen": "proof-004.png"
+  },
+  {
+   "visual": "demos/ions",
+   "case": "zoom-and-rotate",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "restore-image",
+   "expected": [
+    "429.464px",
+    "607px",
+    "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)"
+   ],
+   "actual": [
+    "429.464px",
+    "607px",
+    "translate(-50%, -50%) translate(0px, 0px) rotate(0deg)"
+   ],
+   "ok": true,
+   "screen": "proof-006.png"
+  },
+  {
+   "visual": "demos/ions",
+   "case": "title/demos/cell",
+   "expected": "双液铜锌原电池",
+   "actual": "双液铜锌原电池",
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "direct/demos/cell/B3-P14",
+   "expected": [
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true
+   ],
+   "ok": true,
+   "screen": "proof-008.png"
+  },
+  {
+   "visual": "demos/ions",
+   "case": "reference/demos/cell",
+   "expected": {
+    "title": "双液铜锌原电池",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "双液铜锌原电池",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "locator-label/demos/cell",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "title/demos/cell/electrolysis",
+   "expected": "电解熔融氯化钠",
+   "actual": "电解熔融氯化钠",
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "direct/demos/cell/electrolysis/B3-P24",
+   "expected": [
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true
+   ],
+   "ok": true,
+   "screen": "proof-012.png"
+  },
+  {
+   "visual": "demos/ions",
+   "case": "direct/demos/cell/electrolysis/B3-P25",
+   "expected": [
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true
+   ],
+   "ok": true,
+   "screen": "proof-013.png"
+  },
+  {
+   "visual": "demos/ions",
+   "case": "reference/demos/cell/electrolysis",
+   "expected": {
+    "title": "电解熔融氯化钠",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "电解熔融氯化钠",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "locator-label/demos/cell/electrolysis",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "title/demos/motion",
+   "expected": "氯原子与氢分子碰撞",
+   "actual": "氯原子与氢分子碰撞",
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "direct/demos/motion/B3-P78",
+   "expected": [
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "reference/demos/motion",
+   "expected": {
+    "title": "氯原子与氢分子碰撞",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "氯原子与氢分子碰撞",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "locator-label/demos/motion",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "title/demos/ions",
+   "expected": "氯化银沉淀",
+   "actual": "氯化银沉淀",
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "direct/demos/ions/B1-P58",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/ions",
+   "case": "reference/demos/ions",
+   "expected": {
+    "title": "氯化银沉淀",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "氯化银沉淀",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/balance",
+   "case": "title/demos/balance",
+   "expected": "合成氨的动态平衡",
+   "actual": "合成氨的动态平衡",
+   "ok": true
+  },
+  {
+   "visual": "demos/balance",
+   "case": "direct/demos/balance/B3-P84",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/balance",
+   "case": "reference/demos/balance",
+   "expected": {
+    "title": "合成氨的动态平衡",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "合成氨的动态平衡",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/balance",
+   "case": "help/eqNote/B3-P85",
+   "expected": {
+    "opened": true,
+    "uriSHA": "a208af8bb9c89cecfc4faa2ee2735fff7ee270e623c4ef73ca1959b0581d25f6",
+    "pdf": 91
+   },
+   "actual": {
+    "opened": true,
+    "uriSHA": "a208af8bb9c89cecfc4faa2ee2735fff7ee270e623c4ef73ca1959b0581d25f6",
+    "pdf": 91
+   },
+   "ok": true,
+   "screen": "proof-026.png"
+  },
+  {
+   "visual": "demos/balance",
+   "case": "help/eqNote/B3-P87",
+   "expected": {
+    "opened": true,
+    "uriSHA": "625e126937dd581d74119883d8e7053cb07a5c9c35257d2f8697dd40482d9b16",
+    "pdf": 93
+   },
+   "actual": {
+    "opened": true,
+    "uriSHA": "625e126937dd581d74119883d8e7053cb07a5c9c35257d2f8697dd40482d9b16",
+    "pdf": 93
+   },
+   "ok": true
+  },
+  {
+   "visual": "table",
+   "case": "title/table",
+   "expected": "元素周期表",
+   "actual": "元素周期表",
+   "ok": true
+  },
+  {
+   "visual": "table",
+   "case": "reference/table",
+   "expected": {
+    "title": "元素周期表",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "元素周期表",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "table",
+   "case": "help/eInfo/B2-P14",
+   "expected": {
+    "opened": true,
+    "uriSHA": "fe9d7449512db311f0ba1073f0eb91b16dad7ddfb432da4ac954b785cada6043",
+    "pdf": 21
+   },
+   "actual": {
+    "opened": true,
+    "uriSHA": "fe9d7449512db311f0ba1073f0eb91b16dad7ddfb432da4ac954b785cada6043",
+    "pdf": 21
+   },
+   "ok": true,
+   "screen": "proof-030.png"
+  },
+  {
+   "visual": "table",
+   "case": "help/eInfo/B4-P21",
+   "expected": {
+    "opened": true,
+    "uriSHA": "64ce92f65d01cd91cb9ef7af8d9bdfc60fce736ebf98eb4073255335b9d608f8",
+    "pdf": 27
+   },
+   "actual": {
+    "opened": true,
+    "uriSHA": "64ce92f65d01cd91cb9ef7af8d9bdfc60fce736ebf98eb4073255335b9d608f8",
+    "pdf": 27
+   },
+   "ok": true
+  },
+  {
+   "visual": "table",
+   "case": "metric/cat",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "table",
+   "case": "metric/block",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "table",
+   "case": "metric/r",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "table",
+   "case": "metric/en",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "table",
+   "case": "metric/ie",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "title/demos/cell",
+   "expected": "双液铜锌原电池",
+   "actual": "双液铜锌原电池",
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "direct/demos/cell/B3-P14",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "reference/demos/cell",
+   "expected": {
+    "title": "双液铜锌原电池",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "双液铜锌原电池",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "help/cellExplain/B3-P14",
+   "expected": {
+    "opened": true,
+    "uriSHA": "43e03ada8b035e9f4b76b26e7c8571d93ac88e2887a7125bff5dfdffac9d1042",
+    "pdf": 20
+   },
+   "actual": {
+    "opened": true,
+    "uriSHA": "43e03ada8b035e9f4b76b26e7c8571d93ac88e2887a7125bff5dfdffac9d1042",
+    "pdf": 20
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "help/cellExplain/B3-P24",
+   "expected": {
+    "opened": true,
+    "uriSHA": "e52aa4037ca161adae18fd936e9c5df65c347fa422be0022501d631699b12672",
+    "pdf": 30
+   },
+   "actual": {
+    "opened": true,
+    "uriSHA": "e52aa4037ca161adae18fd936e9c5df65c347fa422be0022501d631699b12672",
+    "pdf": 30
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "title/demos/cell/electrolysis",
+   "expected": "电解熔融氯化钠",
+   "actual": "电解熔融氯化钠",
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "direct/demos/cell/electrolysis/B3-P24",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "direct/demos/cell/electrolysis/B3-P25",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "reference/demos/cell/electrolysis",
+   "expected": {
+    "title": "电解熔融氯化钠",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "电解熔融氯化钠",
+    "tip": true,
+    "source": true
+   },
+   "ok": true,
+   "screen": "proof-045.png"
+  },
+  {
+   "visual": "demos/cell",
+   "case": "locator-label/demos/cell/electrolysis",
+   "expected": false,
+   "actual": false,
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "title/demos/cell",
+   "expected": "双液铜锌原电池",
+   "actual": "双液铜锌原电池",
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "direct/demos/cell/B3-P14",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/cell",
+   "case": "reference/demos/cell",
+   "expected": {
+    "title": "双液铜锌原电池",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "双液铜锌原电池",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "title/demos/cell/electrolysis",
+   "expected": "电解熔融氯化钠",
+   "actual": "电解熔融氯化钠",
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "direct/demos/cell/electrolysis/B3-P24",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "direct/demos/cell/electrolysis/B3-P25",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "reference/demos/cell/electrolysis",
+   "expected": {
+    "title": "电解熔融氯化钠",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "电解熔融氯化钠",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "help/cellExplain/B3-P14",
+   "expected": {
+    "opened": true,
+    "uriSHA": "43e03ada8b035e9f4b76b26e7c8571d93ac88e2887a7125bff5dfdffac9d1042",
+    "pdf": 20
+   },
+   "actual": {
+    "opened": true,
+    "uriSHA": "43e03ada8b035e9f4b76b26e7c8571d93ac88e2887a7125bff5dfdffac9d1042",
+    "pdf": 20
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "help/cellExplain/B3-P24",
+   "expected": {
+    "opened": true,
+    "uriSHA": "e52aa4037ca161adae18fd936e9c5df65c347fa422be0022501d631699b12672",
+    "pdf": 30
+   },
+   "actual": {
+    "opened": true,
+    "uriSHA": "e52aa4037ca161adae18fd936e9c5df65c347fa422be0022501d631699b12672",
+    "pdf": 30
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "title/demos/cell",
+   "expected": "双液铜锌原电池",
+   "actual": "双液铜锌原电池",
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "direct/demos/cell/B3-P14",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "reference/demos/cell",
+   "expected": {
+    "title": "双液铜锌原电池",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "双液铜锌原电池",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "locator-label/demos/cell",
+   "expected": false,
+   "actual": false,
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "title/demos/cell/electrolysis",
+   "expected": "电解熔融氯化钠",
+   "actual": "电解熔融氯化钠",
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "direct/demos/cell/electrolysis/B3-P24",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "direct/demos/cell/electrolysis/B3-P25",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/cell/electrolysis",
+   "case": "reference/demos/cell/electrolysis",
+   "expected": {
+    "title": "电解熔融氯化钠",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "电解熔融氯化钠",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/ph",
+   "case": "title/demos/ph",
+   "expected": "强酸强碱滴定",
+   "actual": "强酸强碱滴定",
+   "ok": true
+  },
+  {
+   "visual": "demos/ph",
+   "case": "direct/demos/ph/B3-P135",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/ph",
+   "case": "reference/demos/ph",
+   "expected": {
+    "title": "强酸强碱滴定",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "强酸强碱滴定",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/ph",
+   "case": "help/phNote/B3-P135",
+   "expected": {
+    "opened": true,
+    "uriSHA": "7a19dc53219c10467f8644f2798f7014572a512badb57d7e8dc67b66f02315af",
+    "pdf": 141
+   },
+   "actual": {
+    "opened": true,
+    "uriSHA": "7a19dc53219c10467f8644f2798f7014572a512badb57d7e8dc67b66f02315af",
+    "pdf": 141
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "title/demos/motion",
+   "expected": "氯原子与氢分子碰撞",
+   "actual": "氯原子与氢分子碰撞",
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "direct/demos/motion/B3-P78",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "reference/demos/motion",
+   "expected": {
+    "title": "氯原子与氢分子碰撞",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "氯原子与氢分子碰撞",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "title/demos/motion/1",
+   "expected": "倾斜碰撞与原子交换",
+   "actual": "倾斜碰撞与原子交换",
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "direct/demos/motion/1/B3-P78",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "reference/demos/motion/1",
+   "expected": {
+    "title": "倾斜碰撞与原子交换",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "倾斜碰撞与原子交换",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "title/demos/motion/2",
+   "expected": "垂直侧碰与散射",
+   "actual": "垂直侧碰与散射",
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "direct/demos/motion/2/B3-P78",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "reference/demos/motion/2",
+   "expected": {
+    "title": "垂直侧碰与散射",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "垂直侧碰与散射",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "title/demos/motion/3",
+   "expected": "低能正碰与散射",
+   "actual": "低能正碰与散射",
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "direct/demos/motion/3/B3-P78",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "reference/demos/motion/3",
+   "expected": {
+    "title": "低能正碰与散射",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "低能正碰与散射",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "title/demos/motion/4",
+   "expected": "偏心碰撞与散射",
+   "actual": "偏心碰撞与散射",
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "direct/demos/motion/4/B3-P78",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "reference/demos/motion/4",
+   "expected": {
+    "title": "偏心碰撞与散射",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "偏心碰撞与散射",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "title/demos/motion",
+   "expected": "氯原子与氢分子碰撞",
+   "actual": "氯原子与氢分子碰撞",
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "direct/demos/motion/B3-P78",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/motion",
+   "case": "reference/demos/motion",
+   "expected": {
+    "title": "氯原子与氢分子碰撞",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "氯原子与氢分子碰撞",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "title/demos/organic/2",
+   "expected": "乙醇氧化",
+   "actual": "乙醇氧化",
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "direct/demos/organic/2/B2-P110",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "direct/demos/organic/2/B5-P48",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "direct/demos/organic/2/B5-P64",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "reference/demos/organic/2",
+   "expected": {
+    "title": "乙醇氧化",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "乙醇氧化",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "title/demos/organic/5",
+   "expected": "乙酸酯化",
+   "actual": "乙酸酯化",
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "direct/demos/organic/5/B5-P64",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "direct/demos/organic/5/B2-P113",
+   "expected": [
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "direct/demos/organic/5/B5-P70",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "reference/demos/organic/5",
+   "expected": {
+    "title": "乙酸酯化",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "乙酸酯化",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "locator-label/demos/organic/5",
+   "expected": false,
+   "actual": false,
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "title/demos/organic/2",
+   "expected": "乙醇氧化",
+   "actual": "乙醇氧化",
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "direct/demos/organic/2/B2-P110",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "direct/demos/organic/2/B5-P48",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "direct/demos/organic/2/B5-P64",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "visual": "demos/organic/2",
+   "case": "reference/demos/organic/2",
+   "expected": {
+    "title": "乙醇氧化",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "乙醇氧化",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "board/0",
+   "case": "title/board/0",
+   "expected": "铁与氯气 · 配平",
+   "actual": "铁与氯气 · 配平",
+   "ok": true
+  },
+  {
+   "visual": "board/0",
+   "case": "reference/board/0",
+   "expected": {
+    "title": "铁与氯气 · 配平",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "铁与氯气 · 配平",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "board/0",
+   "case": "title/board/4",
+   "expected": "合成氨 · 配平",
+   "actual": "合成氨 · 配平",
+   "ok": true
+  },
+  {
+   "visual": "board/0",
+   "case": "reference/board/4",
+   "expected": {
+    "title": "合成氨 · 配平",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "合成氨 · 配平",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "board/0",
+   "case": "locator-label/board/4",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "board/0",
+   "case": "title/board/0",
+   "expected": "铁与氯气 · 配平",
+   "actual": "铁与氯气 · 配平",
+   "ok": true
+  },
+  {
+   "visual": "board/0",
+   "case": "reference/board/0",
+   "expected": {
+    "title": "铁与氯气 · 配平",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "铁与氯气 · 配平",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "board/0",
+   "case": "manual-input",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "visual": "board/0",
+   "case": "title/board/0",
+   "expected": "铁与氯气 · 配平",
+   "actual": "铁与氯气 · 配平",
+   "ok": true
+  },
+  {
+   "visual": "board/0",
+   "case": "reference/board/0",
+   "expected": {
+    "title": "铁与氯气 · 配平",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "铁与氯气 · 配平",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "explore/x1-origins",
+   "case": "title/explore/x1-origins",
+   "expected": "从古代技艺到化学科学",
+   "actual": "从古代技艺到化学科学",
+   "ok": true
+  },
+  {
+   "visual": "explore/x1-origins",
+   "case": "reference/explore/x1-origins",
+   "expected": {
+    "title": "从古代技艺到化学科学",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "从古代技艺到化学科学",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "explore/x1-origins",
+   "case": "title/explore/x1-milestones",
+   "expected": "五次突破与化学观念",
+   "actual": "五次突破与化学观念",
+   "ok": true
+  },
+  {
+   "visual": "explore/x1-origins",
+   "case": "reference/explore/x1-milestones",
+   "expected": {
+    "title": "五次突破与化学观念",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "五次突破与化学观念",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "explore/x1-origins",
+   "case": "locator-label/explore/x1-milestones",
+   "expected": false,
+   "actual": false,
+   "ok": true
+  },
+  {
+   "visual": "explore/x1-origins",
+   "case": "title/explore/x1-origins",
+   "expected": "从古代技艺到化学科学",
+   "actual": "从古代技艺到化学科学",
+   "ok": true
+  },
+  {
+   "visual": "explore/x1-origins",
+   "case": "reference/explore/x1-origins",
+   "expected": {
+    "title": "从古代技艺到化学科学",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "从古代技艺到化学科学",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  },
+  {
+   "visual": "lab/mol/H2O",
+   "case": "title/lab/mol/H2O",
+   "expected": "水 · H2O",
+   "actual": "水 · H2O",
+   "ok": true
+  },
+  {
+   "visual": "lab/mol/H2O",
+   "case": "reference/lab/mol/H2O",
+   "expected": {
+    "title": "水 · H2O",
+    "tip": true,
+    "source": true
+   },
+   "actual": {
+    "title": "水 · H2O",
+    "tip": true,
+    "source": true
+   },
+   "ok": true
+  }
+ ],
+ "errors": [],
+ "exported": {
+  "demos/ions": "149148f6a1d669b1585790ed577fd82350d32097f67360321cb4d89a23a525e3",
+  "demos/balance": "3e8e0cbb4624efc3aa3c48274dd4415cf837aca38a06725c5e2e0b4593256302",
+  "table": "e41480f16d4a18a982e148bc602db63d099d5bfc25ea4a0512b1473fd4bd17a6",
+  "demos/cell": "378bda005f6585d3782e18f2721d0ae1e72fadd87e78cfcfcfd3441f6cb14699",
+  "demos/cell/electrolysis": "fb313d17a63431eb1628da084c90ad36c8a250cb2793d00b61724b45d66c7572",
+  "demos/ph": "0eff80022b22f2115291525931bbf6d64458153dd81c15996af48ccdc488a46b",
+  "demos/motion": "a0cecc34f066416040d46d1eb2be95e03a8740cac1e55c507919e491e1ec3302",
+  "demos/organic/2": "84e85240973b703c7de98ff0bfb01cc2b58b4c9b956898f7c6b170afb4f096d0",
+  "board/0": "5172fea4bed283d08b705afe3f6dd192a2c8271823eed0ef3d96f683452afbad",
+  "explore/x1-origins": "cdbd9482c76aee900084008757fa241b1b4dbc48afc21a0f7bcf5cd81a1d28b0",
+  "lab/mol/H2O": "d6d5a6a7ac82a1cb5856a82498fc1c24887e9fc0f15ce329250eeeb9b596c20a"
+ }
+}

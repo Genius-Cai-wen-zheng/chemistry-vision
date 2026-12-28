@@ -1,0 +1,272 @@
+<build-dir>
+== 14:33:39 node -v
+v24.22.3
+-- 14:33:39 complete
+== 14:33:39 go version
+go version go1.26.12 linux/amd64
+-- 14:33:40 complete
+== 14:33:40 python -V
+Python 3.12.14
+-- 14:33:40 complete
+== 14:33:40 sha256sum ../repo/distribution.json
+86a52e5994cac2167b516567326029b89a8d2a767c640ba604a87e13da202b49  ../repo/distribution.json
+-- 14:33:40 complete
+== 14:33:40 python -B tools/restore.py --from ../repo
+17215 resources verified 86a52e5994
+-- 14:36:00 complete
+== 14:36:00 npm ci --no-audit --no-fund
+
+added 5 packages in 25s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.25.10 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+-- 14:36:27 complete
+== 14:36:27 bash build.sh
+册次 5 页 778 图表定位 4874 活动 1369 章节链接 138
+SQLite 30 MiB
+-- 14:37:15 complete
+== 14:37:15 python -B tools/restore.py --from ../repo --verify
+17215 resources verified 86a52e5994
+-- 14:37:39 complete
+== 14:37:39 npm test
+
+> chemistry-vision@1.0.0 test
+> node tools/model_classes.cjs && node tools/boardcheck.cjs && node tools/glbcheck.cjs
+
+414 models, 379 source entries, 4 invalid variants rejected
+{ correct: 12, unbalanced: 8, rejected: 10, solvedAndRechecked: 17 }
+{ count: 438, pairs: 78393, bad: 0 }
+-- 14:38:06 complete
+== 14:38:06 python -B tools/model_pack.py
+{ mol: 414, solid: 24, cloud: 7 } 8725991 0f921ee90b32f1406fc53b34e3f8b1cf24010193ad2f15e19cbacd41147f6926
+ZIP ChemistryVision-3D.zip 446 10879643 40affb69ff1a3f0ca01833584a3f96d99302104ea3d9fd5588149bf8700ae5b8
+-- 14:38:25 complete
+== 14:38:25 cmp ../repo/reports/models/ChemistryVision-3D.html output/ChemistryVision-3D.html
+-- 14:38:25 complete
+== 14:38:25 cmp ../repo/reports/models/ChemistryVision-3D.zip output/ChemistryVision-3D.zip
+-- 14:38:25 complete
+== 14:38:25 python -B tools/measure_atlas.py --audit ../repo/reports/models/distance/independent
+{'models': 438, 'sites': 6981, 'rods': 12733, 'angleModels': 424, 'angleSitesClear': 410, 'distanceMaxPm': 0.05000000000001137, 'angleMaxDeg': 0.04935676115501053}
+output/Measure-Review.html 8335794 b54627157d77ef60a134521e75f692d8dc3c015bda01763a09187cb9677e7f68
+-- 14:38:36 complete
+== 14:38:36 cmp ../repo/reports/models/distance/Measure-Review.html output/Measure-Review.html
+-- 14:38:37 complete
+== 14:38:37 cmp ../repo/reports/models/distance/source/measurements.json work/measure-atlas/measurements.json
+-- 14:38:37 complete
+== 14:38:37 python -B tools/measure_archive.py --records ../repo/reports/models/distance --dist dist --out work/rebuilt-world.json
+{
+ "build": "040ff1d015bc538d",
+ "library": "0f921ee90b32f1406fc53b34e3f8b1cf24010193ad2f15e19cbacd41147f6926",
+ "atlas": "b54627157d77ef60a134521e75f692d8dc3c015bda01763a09187cb9677e7f68",
+ "table": "8b42f20842ea5223e8fbdfaf746ef0a994add03155ff0aff8b0f297df971792d",
+ "assets": 438,
+ "angles": 424,
+ "distances": 438,
+ "centres": 6981,
+ "segments": 12733,
+ "faces": 20266536,
+ "pairs": 78393,
+ "maxPairErrorAngstrom": 1.4210854715202004e-14,
+ "archivedReadings": {
+  "chromium": 438,
+  "firefox": 438
+ },
+ "installedChecked": true
+}
+-- 14:38:41 complete
+== 14:38:41 cmp ../repo/reports/models/distance/source/world.json work/rebuilt-world.json
+-- 14:38:41 complete
+== 14:38:41 python -B tools/measure_archive_qa.py --records ../repo/reports/models/distance
+{
+ "ordinary": 7,
+ "rigid": 1,
+ "negative": 12,
+ "checks": [
+  [
+   "lab/mol/H2O",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/mol/CH4",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/mol/HCl",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/mol/C6H6",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/solid/Mg",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/solid/ice-Ih",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/solid/I2-crystal",
+   "original",
+   "accepted"
+  ],
+  [
+   "lab/mol/H2O",
+   "rigid motion",
+   "accepted"
+  ],
+  [
+   "lab/mol/H2O",
+   "root is not rigid",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "invalid quaternion",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "deformed sphere",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "coincident centres",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "world-space distance mismatch",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "species or ordinal",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "image content",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "sample indices",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "pm display",
+   "rejected"
+  ],
+  [
+   "lab/mol/H2O",
+   "angle display",
+   "rejected"
+  ],
+  [
+   "lab/mol/HCl",
+   "two sites",
+   "rejected"
+  ],
+  [
+   "lab/solid/Mg",
+   "unit factor",
+   "rejected"
+  ]
+ ]
+}
+-- 14:38:42 complete
+== 14:38:42 python -B tools/measure_report.py --evidence ../repo/reports/models/distance/measure --page output/ChemistryVision-3D.html --out work/from-evidence
+54 browser cases, 162 button transitions checked
+-- 14:38:42 complete
+== 14:38:42 diff -r ../repo/reports/models/distance/measure/report work/from-evidence
+-- 14:38:42 complete
+== 14:38:42 python -B tools/classroom_tour_qa.py --raw-dir ../repo/reports/models/distance/recording --movie ../repo/reports/models/distance/GLB-Live.mp4 --out work/readback.json
+All 1557 timestamps matched, video content checked, no blank application frames
+-- 14:39:30 complete
+== 14:39:30 python -B tools/atlas_trace.py --folder ../repo/reports/models/distance/recording --movie ../repo/reports/models/distance/GLB-Live.mp4 --out work/ray-check.json
+gestures 8 357
+{'samples': 570456, 'hits': 63935, 'visible': 63934, 'rawOff': 1, 'interiorOff': 0, 'surfaceColors': 48481, 'offColor': 0}
+Recorded checkpoints 12 max pixel difference in object region 0.756
+-- 14:40:22 complete
+== 14:40:22 python -B tools/teacher_3d.py --reports ../repo/reports
+[{'height': 0, 'width': 0, 'gap': 85.65625, 'safe': 37.78125, 'count': 2}, {'height': 0, 'width': 0, 'gap': 42.34375, 'safe': 37.78125, 'count': 3}]
+pages 2
+[{'page': 1, 'matches': [True, True, True, True, True], 'images': 2}, {'page': 2, 'matches': [True, True, True, True, True], 'images': 3}]
+-- 14:40:51 complete
+== 14:40:51 cmp ../repo/reports/classroom/r51/guide/Teacher-3D.html work/teacher-3d/Teacher-3D.html
+-- 14:40:51 complete
+== 14:40:51 python -B tools/kimi_start/make.py --reports ../repo/reports
+work/kimi-start/Kimi-Start.html 550846 f552fdadb8a35c8f9a52c628bb3ed8cc3ee69cc7fcaaea75c322dbc133e74b59
+-- 14:40:57 complete
+== 14:40:57 cmp ../repo/reports/installation/r51/start/Kimi-Start.html work/kimi-start/Kimi-Start.html
+-- 14:40:57 complete
+== 14:40:57 cmp ../repo/reports/installation/r51/start/package.json work/kimi-start/package.json
+-- 14:40:57 complete
+== 14:40:57 bash tools/server.sh
+-- 14:50:06 complete
+== 14:50:07 sha256sum work/chemview dist/chemview.exe
+b6e703831e449b1d5ae6ba0ee4757d125edca99c639641469fed19b42d2a4ce2  work/chemview
+8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733  dist/chemview.exe
+-- 14:50:07 complete
+== 14:50:07 cmp dist/chemview.exe ../repo/runtime/windows-amd64/chemview.exe
+-- 14:50:08 complete
+== 14:50:08 npm run test:server
+
+> chemistry-vision@1.0.0 test:server
+> cd server && go test -count=1 ./...
+
+ok  	chemview	245.602s
+?   	chemview/cmd/workbridge	[no test files]
+-- 14:55:11 complete
+== 14:55:11 work/chemview --root <build-dir>/clean51/dist verify
+5 册 · 778 页 · 65 课 · 195 引文 · 4874 图表索引 · 1369 演示入口 · 28 条主题串讲
+-- 14:55:25 complete
+== 14:55:25 python -B tools/restore.py --from ../repo --verify
+17215 resources verified 86a52e5994
+-- 14:55:45 complete
+== 14:55:45 python -B ../ver51/hostcheck.py
+windows-amd64
+8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733 and plugin identical
+linux-amd64
+6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f and plugin identical
+windows-arm64
+170037682bf777ba4cd1139dae04b61f6eaa2d4a6f57263dce9220e2f8c16e51 and plugin identical
+linux-arm64
+c34bbd507c814027b98c1bcdafc76b3b48450e4361c509b2c17ade96ce923a36 and plugin identical
+darwin-amd64
+b3fbe42a0f2c549f5f42805f1f00813906e300f115f300cf66a7fbda842887b9 and plugin identical
+darwin-arm64
+Traceback (most recent call last):
+  File "<build-dir>/clean51/../ver51/hostcheck.py", line 14, in <module>
+    subprocess.run(['go','build','-trimpath','-buildvcs=false','-ldflags','-s -w','-o',str(binary.absolute()),'.'],cwd='server',check=True,env=dict(os.environ,GOOS=system,GOARCH=arch,CGO_ENABLED='0'))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['go', 'build', '-trimpath', '-buildvcs=false', '-ldflags', '-s -w', '-o', '<build-dir>/clean51/work/qa/chemview', '.']' died with <Signals.SIGINT: 2>.
+
+FOLLOW-UP HOST BUILD, 2026-12-28 UTC
+Mon Dec 28 09:07:40 UTC 2026
+windows-amd64
+8b7987407fbd65198eb7556bbb742e4cd0e911b061913f7194d3392048662733 and plugin identical
+linux-amd64
+6d59ee1d7f4c4ce0e628bbc409efb4d5257e04786c00735709cce735e07b936f and plugin identical
+windows-arm64
+170037682bf777ba4cd1139dae04b61f6eaa2d4a6f57263dce9220e2f8c16e51 and plugin identical
+linux-arm64
+c34bbd507c814027b98c1bcdafc76b3b48450e4361c509b2c17ade96ce923a36 and plugin identical
+darwin-amd64
+b3fbe42a0f2c549f5f42805f1f00813906e300f115f300cf66a7fbda842887b9 and plugin identical
+darwin-arm64
+2aa096174fa983a83eb32d4b1ec4bd871d24e4f112cb60955e9c802156136970 and plugin identical
+6/6 main programs, 6/6 plugin bridges, 2/2 descriptors reproduced from exported source
+Mon Dec 28 09:11:13 UTC 2026

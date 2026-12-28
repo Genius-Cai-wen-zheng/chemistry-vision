@@ -1,0 +1,12 @@
+chromium models 1 0
+Traceback (most recent call last):
+  File "/workspace/chemistry/work/ver51/project/tools/measure_atlas_qa.py", line 328, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/chemistry/work/ver51/project/tools/measure_atlas_qa.py", line 325, in main
+    try:primary(b,opt,engine)
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/chemistry/work/ver51/project/tools/measure_atlas_qa.py", line 267, in primary
+    assert pinch['zoom']>1.08 and pinch['busy'] and one['orientation']!=pinch['orientation']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

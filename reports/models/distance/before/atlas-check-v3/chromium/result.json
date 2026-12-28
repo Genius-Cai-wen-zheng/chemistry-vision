@@ -1,0 +1,3093 @@
+{
+ "input": "e112244a4306ac981e626694d63fe0800f6fb9b85463a0d4febeb231441e6ef1",
+ "reference": "8b42f20842ea5223e8fbdfaf746ef0a994add03155ff0aff8b0f297df971792d",
+ "library": "0f921ee90b32f1406fc53b34e3f8b1cf24010193ad2f15e19cbacd41147f6926",
+ "runner": "996268ccc7efb5a5a5dbbd492761c9c6724678a4974d1609efefe0e0484eb1e2",
+ "browser": "156.0.8078.79",
+ "engine": "chromium",
+ "network": "Chromium interception of local HTML",
+ "os": "Linux",
+ "arch": "x86_64",
+ "python": "3.12.14",
+ "playwright": "1.62.0",
+ "target": 9,
+ "errors": [],
+ "models": [
+  {
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67675,
+   "box": [
+    279,
+    158,
+    775,
+    465
+   ],
+   "digest": "ca59f5c168ca984994a7df1368e309d14d2703eda44566a39b2d2bec348ea438",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "id": "lab/mol/CH4",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 14024,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 71121,
+   "box": [
+    301,
+    127,
+    752,
+    496
+   ],
+   "digest": "756d66032b7cd217da99fd749d61a6aa7907ffb7df6fc60e10b3fa2574093f27",
+   "title": "甲烷",
+   "formula": "CH₄",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "C #1",
+    "H #5"
+   ],
+   "readings": [
+    "108.7 pm",
+    "109.5°"
+   ],
+   "figures": [
+    5,
+    4,
+    14024
+   ],
+   "book": "B4-P49",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/CH4",
+   "count": 1
+  },
+  {
+   "id": "lab/mol/HCl",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 5552,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 77176,
+   "box": [
+    271,
+    183,
+    797,
+    440
+   ],
+   "digest": "85bdb09cc09a225b1d5d02945e87d05659807f8e91287f1dd42d51cac486a241",
+   "title": "氯化氢",
+   "formula": "HCl",
+   "checked": "GLB 一致",
+   "sites": [
+    "Cl #1",
+    "H #2"
+   ],
+   "readings": [
+    "127.5 pm"
+   ],
+   "figures": [
+    2,
+    1,
+    5552
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/HCl",
+   "count": 1
+  },
+  {
+   "id": "lab/mol/C6H6",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 39648,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 62783,
+   "box": [
+    283,
+    63,
+    774,
+    509
+   ],
+   "digest": "8c294ee51caf0726e1d72c89be438d834c5e05ccfae63930b2806d9fab0f9fc1",
+   "title": "苯",
+   "formula": "C₆H₆",
+   "checked": "GLB 一致",
+   "sites": [
+    "C #2",
+    "C #1",
+    "C #6"
+   ],
+   "readings": [
+    "139.7 pm",
+    "120.0°"
+   ],
+   "figures": [
+    12,
+    72,
+    39648
+   ],
+   "book": "B4-P51",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/C6H6",
+   "count": 1
+  },
+  {
+   "id": "lab/mol/diphenylbutadiene",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 96528,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    641
+   ],
+   "ink": 26023,
+   "box": [
+    255,
+    211,
+    800,
+    428
+   ],
+   "digest": "475edc90e8a77bfb422e82c983aaccac764dc89fdc761b5f998165311dabd46c",
+   "title": "(1E,3E)-1,4-二苯基-1,3-丁二烯",
+   "formula": "C₁₆H₁₄",
+   "checked": "GLB 一致",
+   "sites": [
+    "C #3",
+    "C #1",
+    "C #5"
+   ],
+   "readings": [
+    "145.5 pm",
+    "120.0°"
+   ],
+   "figures": [
+    30,
+    153,
+    96528
+   ],
+   "book": "B5-P112",
+   "source": "PubChem 3D · CID 641683",
+   "active": "lab/mol/diphenylbutadiene",
+   "count": 1
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 79992,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 96933,
+   "box": [
+    282,
+    103,
+    734,
+    562
+   ],
+   "digest": "934f1169f49b48f5f18c166e6ed9e31599824c191d56a580287d71e3fc47fde9",
+   "title": "氯化钠",
+   "formula": "NaCl",
+   "checked": "GLB 一致",
+   "sites": [
+    "Cl⁻ #9",
+    "Cl⁻ #3",
+    "Cl⁻ #21"
+   ],
+   "readings": [
+    "564.0 pm",
+    "90.0°"
+   ],
+   "figures": [
+    27,
+    66,
+    79992
+   ],
+   "book": "B4-P101",
+   "source": "COD 9003308 · 25 ℃，原记录 P = 0.0 kbar",
+   "active": "lab/solid/NaCl",
+   "count": 1
+  },
+  {
+   "id": "lab/solid/C",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 51792,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 48603,
+   "box": [
+    284,
+    106,
+    731,
+    560
+   ],
+   "digest": "59ae20d3a9b2e0d13904eb1baa31bce3f322c3080e57602e0229e2ed2282f3f9",
+   "title": "金刚石",
+   "formula": "C",
+   "checked": "GLB 一致",
+   "sites": [
+    "C #5",
+    "C #2",
+    "C #15"
+   ],
+   "readings": [
+    "356.7 pm",
+    "90.0°"
+   ],
+   "figures": [
+    18,
+    28,
+    51792
+   ],
+   "book": "B4-P104",
+   "source": "COD 2300702 · 293 K，100 kPa，二维中子衍射数据精修",
+   "active": "lab/solid/C",
+   "count": 1
+  },
+  {
+   "id": "lab/solid/SO4-ion",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 14024,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 47429,
+   "box": [
+    334,
+    144,
+    701,
+    501
+   ],
+   "digest": "5d7cd97b7de020845354e4a80cef37404bf871d89fe7e3f61a54d89d7f4f1f6b",
+   "title": "硫酸根",
+   "formula": "SO₄²⁻",
+   "checked": "GLB 一致",
+   "sites": [
+    "O #2",
+    "S #1",
+    "O #5"
+   ],
+   "readings": [
+    "146.4 pm",
+    "109.6°"
+   ],
+   "figures": [
+    5,
+    4,
+    14024
+   ],
+   "book": "B4-P54",
+   "source": "COD 8107510 · BaSO₄（重晶石） · 293 K",
+   "active": "lab/solid/SO4-ion",
+   "count": 1
+  },
+  {
+   "id": "lab/mol/CO2",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8568,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 55842,
+   "box": [
+    261,
+    221,
+    793,
+    402
+   ],
+   "digest": "089d69c016e20c4eef618dba10bb3020c3f235b5d51e1d257619192fa5b486e7",
+   "title": "二氧化碳",
+   "formula": "CO₂",
+   "checked": "GLB 一致",
+   "sites": [
+    "O #1",
+    "C #2",
+    "O #3"
+   ],
+   "readings": [
+    "116.2 pm",
+    "180.0°"
+   ],
+   "figures": [
+    3,
+    4,
+    8568
+   ],
+   "book": "B4-P58",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/CO2",
+   "count": 1
+  }
+ ],
+ "breakpoints": [
+  {
+   "errors": [],
+   ".viewer": [
+    8,
+    68,
+    304,
+    576
+   ],
+   ".record": [
+    8,
+    653.91,
+    304,
+    669.31
+   ],
+   ".readings": [
+    9,
+    717.09,
+    302,
+    537.13
+   ],
+   ".frame": [
+    9,
+    144.34,
+    302,
+    252.48
+   ],
+   ".fileBar": [
+    9,
+    523.84,
+    302,
+    119.16
+   ],
+   ".record footer": [
+    9,
+    1254.22,
+    302,
+    68
+   ],
+   "size": [
+    320,
+    568
+   ],
+   "id": "lab/mol/H2O"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    8,
+    68,
+    359,
+    528
+   ],
+   ".record": [
+    8,
+    605.91,
+    359,
+    669.31
+   ],
+   ".readings": [
+    9,
+    669.09,
+    357,
+    537.13
+   ],
+   ".frame": [
+    9,
+    138.25,
+    357,
+    320.75
+   ],
+   ".fileBar": [
+    9,
+    527.63,
+    357,
+    67.38
+   ],
+   ".record footer": [
+    9,
+    1206.22,
+    357,
+    68
+   ],
+   "size": [
+    375,
+    812
+   ],
+   "id": "lab/mol/CH4"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    8,
+    68,
+    374,
+    528
+   ],
+   ".record": [
+    8,
+    605.91,
+    374,
+    581.66
+   ],
+   ".readings": [
+    9,
+    669.09,
+    372,
+    449.47
+   ],
+   ".frame": [
+    9,
+    138.25,
+    372,
+    320.75
+   ],
+   ".fileBar": [
+    9,
+    527.63,
+    372,
+    67.38
+   ],
+   ".record footer": [
+    9,
+    1118.56,
+    372,
+    68
+   ],
+   "size": [
+    390,
+    844
+   ],
+   "id": "lab/mol/HCl"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    12,
+    80,
+    616,
+    472
+   ],
+   ".record": [
+    12,
+    564,
+    616,
+    647.63
+   ],
+   ".readings": [
+    13,
+    627.19,
+    614,
+    513.44
+   ],
+   ".frame": [
+    13,
+    161.09,
+    614,
+    242.02
+   ],
+   ".fileBar": [
+    13,
+    473.73,
+    614,
+    77.27
+   ],
+   ".record footer": [
+    13,
+    1140.63,
+    614,
+    70
+   ],
+   "size": [
+    640,
+    360
+   ],
+   "id": "lab/mol/C6H6"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    12,
+    80,
+    744,
+    655.36
+   ],
+   ".record": [
+    12,
+    747.36,
+    744,
+    647.63
+   ],
+   ".readings": [
+    13,
+    810.55,
+    742,
+    513.44
+   ],
+   ".frame": [
+    13,
+    157,
+    742,
+    429.47
+   ],
+   ".fileBar": [
+    13,
+    657.09,
+    742,
+    77.27
+   ],
+   ".record footer": [
+    13,
+    1323.98,
+    742,
+    70
+   ],
+   "size": [
+    768,
+    1024
+   ],
+   "id": "lab/mol/diphenylbutadiene"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    12,
+    80,
+    495,
+    508
+   ],
+   ".record": [
+    519,
+    80,
+    300,
+    508
+   ],
+   ".readings": [
+    520,
+    140.92,
+    298,
+    372.56
+   ],
+   ".frame": [
+    13,
+    161.09,
+    493,
+    267.14
+   ],
+   ".fileBar": [
+    13,
+    509.73,
+    493,
+    77.27
+   ],
+   ".record footer": [
+    520,
+    513.48,
+    298,
+    73.52
+   ],
+   "size": [
+    831,
+    600
+   ],
+   "id": "lab/solid/NaCl"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    12,
+    80,
+    688,
+    508
+   ],
+   ".record": [
+    712,
+    80,
+    300,
+    508
+   ],
+   ".readings": [
+    713,
+    140.92,
+    298,
+    372.56
+   ],
+   ".frame": [
+    13,
+    161.09,
+    686,
+    267.14
+   ],
+   ".fileBar": [
+    13,
+    509.73,
+    686,
+    77.27
+   ],
+   ".record footer": [
+    713,
+    513.48,
+    298,
+    73.52
+   ],
+   "size": [
+    1024,
+    600
+   ],
+   "id": "lab/solid/C"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    12,
+    80,
+    744,
+    558
+   ],
+   ".record": [
+    768,
+    80,
+    300,
+    558
+   ],
+   ".readings": [
+    769,
+    140.92,
+    298,
+    422.56
+   ],
+   ".frame": [
+    13,
+    161.09,
+    742,
+    317.14
+   ],
+   ".fileBar": [
+    13,
+    559.73,
+    742,
+    77.27
+   ],
+   ".record footer": [
+    769,
+    563.48,
+    298,
+    73.52
+   ],
+   "size": [
+    1080,
+    650
+   ],
+   "id": "lab/solid/SO4-ion"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    249,
+    80,
+    508,
+    508
+   ],
+   ".record": [
+    769,
+    80,
+    300,
+    508
+   ],
+   ".readings": [
+    770,
+    140.92,
+    298,
+    372.56
+   ],
+   ".frame": [
+    250,
+    161.09,
+    506,
+    267.14
+   ],
+   ".fileBar": [
+    250,
+    509.73,
+    506,
+    77.27
+   ],
+   ".record footer": [
+    770,
+    513.48,
+    298,
+    73.52
+   ],
+   "size": [
+    1081,
+    600
+   ],
+   "id": "lab/mol/CO2"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    249,
+    80,
+    627,
+    583
+   ],
+   ".record": [
+    888,
+    80,
+    300,
+    583
+   ],
+   ".readings": [
+    889,
+    140.92,
+    298,
+    447.56
+   ],
+   ".frame": [
+    250,
+    163.73,
+    625,
+    339.5
+   ],
+   ".fileBar": [
+    250,
+    584.73,
+    625,
+    77.27
+   ],
+   ".record footer": [
+    889,
+    588.48,
+    298,
+    73.52
+   ],
+   "size": [
+    1200,
+    675
+   ],
+   "id": "lab/mol/H2O"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    269.61,
+    85.41,
+    580.58,
+    572.19
+   ],
+   ".record": [
+    867.59,
+    85.41,
+    316,
+    572.19
+   ],
+   ".readings": [
+    868.59,
+    146.33,
+    314,
+    436.75
+   ],
+   ".frame": [
+    270.61,
+    176.34,
+    578.58,
+    316.36
+   ],
+   ".fileBar": [
+    270.61,
+    574.2,
+    578.58,
+    82.39
+   ],
+   ".record footer": [
+    868.59,
+    583.08,
+    314,
+    73.52
+   ],
+   "size": [
+    1201,
+    675
+   ],
+   "id": "lab/mol/CH4"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    287.34,
+    86.55,
+    635.56,
+    614.91
+   ],
+   ".record": [
+    941.45,
+    86.55,
+    320,
+    614.91
+   ],
+   ".readings": [
+    942.45,
+    147.47,
+    318,
+    479.47
+   ],
+   ".frame": [
+    288.34,
+    179.67,
+    633.56,
+    356.89
+   ],
+   ".fileBar": [
+    288.34,
+    618.06,
+    633.56,
+    82.39
+   ],
+   ".record footer": [
+    942.45,
+    626.94,
+    318,
+    73.52
+   ],
+   "size": [
+    1280,
+    720
+   ],
+   "id": "lab/mol/HCl"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    306.66,
+    87.8,
+    678.25,
+    660.41
+   ],
+   ".record": [
+    1004.7,
+    87.8,
+    341.5,
+    660.41
+   ],
+   ".readings": [
+    1005.7,
+    148.72,
+    339.5,
+    524.97
+   ],
+   ".frame": [
+    307.66,
+    183.31,
+    676.25,
+    400
+   ],
+   ".fileBar": [
+    307.66,
+    664.81,
+    676.25,
+    82.39
+   ],
+   ".record footer": [
+    1005.7,
+    673.69,
+    339.5,
+    73.52
+   ],
+   "size": [
+    1366,
+    768
+   ],
+   "id": "lab/mol/C6H6"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    344.81,
+    94.06,
+    762.66,
+    747.67
+   ],
+   ".record": [
+    1129.73,
+    94.06,
+    384,
+    747.67
+   ],
+   ".readings": [
+    1130.73,
+    158.28,
+    382,
+    607.41
+   ],
+   ".frame": [
+    345.81,
+    181.92,
+    760.66,
+    489.45
+   ],
+   ".fileBar": [
+    345.81,
+    754.42,
+    760.66,
+    86.31
+   ],
+   ".record footer": [
+    1130.73,
+    765.69,
+    382,
+    75.05
+   ],
+   "size": [
+    1536,
+    864
+   ],
+   "id": "lab/mol/diphenylbutadiene"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    431.02,
+    117.58,
+    953.33,
+    934.59
+   ],
+   ".record": [
+    1412.17,
+    117.58,
+    480,
+    934.59
+   ],
+   ".readings": [
+    1413.17,
+    197.64,
+    478,
+    760.2
+   ],
+   ".frame": [
+    432.02,
+    246.86,
+    951.33,
+    594.61
+   ],
+   ".fileBar": [
+    432.02,
+    942.8,
+    951.33,
+    108.38
+   ],
+   ".record footer": [
+    1413.17,
+    957.84,
+    478,
+    93.33
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "id": "lab/solid/NaCl"
+  },
+  {
+   "errors": [],
+   ".viewer": [
+    627,
+    152.5,
+    2453,
+    1965.5
+   ],
+   ".record": [
+    3122,
+    152.5,
+    676,
+    1965.5
+   ],
+   ".readings": [
+    3123,
+    287.44,
+    674,
+    1704.25
+   ],
+   ".frame": [
+    628,
+    321.64,
+    2451,
+    1528.17
+   ],
+   ".fileBar": [
+    628,
+    1983.11,
+    2451,
+    133.89
+   ],
+   ".record footer": [
+    3123,
+    1991.69,
+    674,
+    125.31
+   ],
+   "size": [
+    3840,
+    2160
+   ],
+   "id": "lab/solid/C"
+  }
+ ],
+ "actions": [
+  {
+   "phase": "init",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67675,
+   "box": [
+    279,
+    158,
+    775,
+    465
+   ],
+   "digest": "ca59f5c168ca984994a7df1368e309d14d2703eda44566a39b2d2bec348ea438",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "drag",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "-0.260543 0.395660 -0.017941 0.880482",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 62947,
+   "box": [
+    323,
+    168,
+    720,
+    484
+   ],
+   "digest": "bc6b49b97d2e37f7c783e934490eb5aadc7dcb4746dbf127a5b243087b06c602",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "home",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67675,
+   "box": [
+    279,
+    158,
+    775,
+    465
+   ],
+   "digest": "ca59f5c168ca984994a7df1368e309d14d2703eda44566a39b2d2bec348ea438",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "right",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.195090 0.000000 0.980785",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 66922,
+   "box": [
+    279,
+    158,
+    749,
+    474
+   ],
+   "digest": "6b31cdf7c69bdb1bda7bb8fb1fe57f13dd9f1eae8a01c2419f6f978466f3c861",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "up",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "-0.191342 0.191342 -0.038060 0.961940",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67314,
+   "box": [
+    273,
+    165,
+    755,
+    480
+   ],
+   "digest": "e7857181798af3ced9d325e4d51c8b73b0292a196eb2bc5a176af8babe77a770",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "left",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "-0.180240 0.000000 -0.074658 0.980785",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 68142,
+   "box": [
+    263,
+    164,
+    767,
+    490
+   ],
+   "digest": "5b003c877ff7f6c65c95f8a05be6c942b48926a740abaabf1a7556ecd3b29b74",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "down",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.014565 0.014565 -0.073223 0.997103",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67569,
+   "box": [
+    268,
+    158,
+    759,
+    489
+   ],
+   "digest": "191e51568c6b817ed1d72e37ec47296e348b9375fa510cbab719d3cca24b62b7",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "near",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.014565 0.014565 -0.073223 0.997103",
+   "zoom": 1.22,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 100552,
+   "box": [
+    211,
+    125,
+    810,
+    528
+   ],
+   "digest": "4139076701e281e7416758b825a01d8f82af149ce7ba18704824bd9e95d3c994",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "far",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.014565 0.014565 -0.073223 0.997103",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67569,
+   "box": [
+    268,
+    158,
+    759,
+    489
+   ],
+   "digest": "191e51568c6b817ed1d72e37ec47296e348b9375fa510cbab719d3cca24b62b7",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "home",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67675,
+   "box": [
+    279,
+    158,
+    775,
+    465
+   ],
+   "digest": "ca59f5c168ca984994a7df1368e309d14d2703eda44566a39b2d2bec348ea438",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "grid",
+   "id": "lab/mol/H2O",
+   "mode": "grid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67675,
+   "box": [
+    279,
+    158,
+    775,
+    465
+   ],
+   "digest": "725a69caeba0a7b95ef8c9191048b26bb2e355314234b6e49749f20533fc355c",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "solid",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67675,
+   "box": [
+    279,
+    158,
+    775,
+    465
+   ],
+   "digest": "ca59f5c168ca984994a7df1368e309d14d2703eda44566a39b2d2bec348ea438",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "lift-1-pinch",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1.3846,
+   "busy": true,
+   "size": [
+    676,
+    400
+   ],
+   "ink": 53296,
+   "box": [
+    118,
+    63,
+    557,
+    336
+   ],
+   "digest": "c97a100a7688b8d6891c0edb50c8e10e0ea55c1ed80cd886ead8e87f62985ecc",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "lift-1-lift",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1.3846,
+   "busy": true,
+   "size": [
+    676,
+    400
+   ],
+   "ink": 53296,
+   "box": [
+    118,
+    63,
+    557,
+    336
+   ],
+   "digest": "c97a100a7688b8d6891c0edb50c8e10e0ea55c1ed80cd886ead8e87f62985ecc",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "lift-1-first",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.037476 0.028102 0.001054 0.998902",
+   "zoom": 1.3846,
+   "busy": true,
+   "size": [
+    676,
+    400
+   ],
+   "ink": 53102,
+   "box": [
+    117,
+    63,
+    554,
+    336
+   ],
+   "digest": "72206b2c94925ad22469136f059739ad29635c2e4ca6d44112bd86e9d95327a0",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "lift-1-continuation",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.233892 0.160716 0.028723 0.958457",
+   "zoom": 1.3846,
+   "busy": true,
+   "size": [
+    676,
+    400
+   ],
+   "ink": 51401,
+   "box": [
+    122,
+    66,
+    533,
+    350
+   ],
+   "digest": "43c380d2a5dfa41c3f76c8859d821d6cd7bea0fa091de119b2741a9e4be38c09",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "lift-1-finish",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.233892 0.160716 0.028723 0.958457",
+   "zoom": 1.3846,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 125088,
+   "box": [
+    191,
+    103,
+    832,
+    546
+   ],
+   "digest": "f20ed4053b605844985b7054ff88f540efce02c0f55f1a25c898d9fde2be9baf",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "recovered-1",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67675,
+   "box": [
+    279,
+    158,
+    775,
+    465
+   ],
+   "digest": "ca59f5c168ca984994a7df1368e309d14d2703eda44566a39b2d2bec348ea438",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "lift-2-pinch",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1.3846,
+   "busy": true,
+   "size": [
+    676,
+    400
+   ],
+   "ink": 53296,
+   "box": [
+    118,
+    63,
+    557,
+    336
+   ],
+   "digest": "c97a100a7688b8d6891c0edb50c8e10e0ea55c1ed80cd886ead8e87f62985ecc",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "lift-2-lift",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1.3846,
+   "busy": true,
+   "size": [
+    676,
+    400
+   ],
+   "ink": 53296,
+   "box": [
+    118,
+    63,
+    557,
+    336
+   ],
+   "digest": "c97a100a7688b8d6891c0edb50c8e10e0ea55c1ed80cd886ead8e87f62985ecc",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "lift-2-first",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.037471 -0.032784 -0.001230 0.998759",
+   "zoom": 1.3846,
+   "busy": true,
+   "size": [
+    676,
+    400
+   ],
+   "ink": 53089,
+   "box": [
+    121,
+    63,
+    558,
+    337
+   ],
+   "digest": "53ede18dc4a365b38f58eba19f5b18a513e266cf9f4282ea8250863b723ff997",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "lift-2-continuation",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.233928 -0.160646 -0.029065 0.958450",
+   "zoom": 1.3846,
+   "busy": true,
+   "size": [
+    676,
+    400
+   ],
+   "ink": 51408,
+   "box": [
+    142,
+    66,
+    553,
+    350
+   ],
+   "digest": "07f638cd0d2f429d3f215bd53bb82bdb44044a732840fdd20c64f5aee57e95be",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "lift-2-finish",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.233928 -0.160646 -0.029065 0.958450",
+   "zoom": 1.3846,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 125096,
+   "box": [
+    222,
+    103,
+    863,
+    546
+   ],
+   "digest": "24dbfedbc9d6418c206303a591e6aa70191dc72b2da81e624cc5879767b1a08f",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  },
+  {
+   "phase": "recovered-2",
+   "id": "lab/mol/H2O",
+   "mode": "solid",
+   "engine": "glb-indexed-zbuffer",
+   "triangles": 8376,
+   "orientation": "0.000000 0.000000 0.000000 1.000000",
+   "zoom": 1,
+   "busy": false,
+   "size": [
+    1055,
+    624
+   ],
+   "ink": 67675,
+   "box": [
+    279,
+    158,
+    775,
+    465
+   ],
+   "digest": "ca59f5c168ca984994a7df1368e309d14d2703eda44566a39b2d2bec348ea438",
+   "title": "水",
+   "formula": "H₂O",
+   "checked": "GLB 一致",
+   "sites": [
+    "H #2",
+    "O #1",
+    "H #3"
+   ],
+   "readings": [
+    "95.8 pm",
+    "104.5°"
+   ],
+   "figures": [
+    3,
+    2,
+    8376
+   ],
+   "book": "B4-P57",
+   "source": "NIST CCCBDB",
+   "active": "lab/mol/H2O",
+   "count": 1
+  }
+ ],
+ "search": [
+  {
+   "term": "H₂O",
+   "first": "lab/mol/H2O",
+   "count": 9
+  },
+  {
+   "term": "SO4^2-",
+   "first": "lab/solid/SO4-ion",
+   "count": 1
+  },
+  {
+   "term": "硫酸根",
+   "first": "lab/solid/SO4-ion",
+   "count": 2
+  },
+  {
+   "term": "NaCl",
+   "first": "lab/solid/NaCl",
+   "count": 1
+  },
+  {
+   "term": "lab/mol/diphenylbutadiene",
+   "first": "lab/mol/diphenylbutadiene",
+   "count": 1
+  },
+  {
+   "term": "甲烷",
+   "first": "lab/mol/CH4",
+   "count": 8
+  },
+  {
+   "term": "二氧化碳",
+   "first": "lab/mol/CO2",
+   "count": 1
+  }
+ ],
+ "exports": [
+  {
+   "id": "lab/mol/H2O",
+   "glb": "8aae74c8e7ab51e971d39fbff65d145c829d7101f7d2673d896cc9d31686e0d6",
+   "json": "b92d824cfb833ee8a83b477611f64aa9abfca2e4b222958f01364a5a137db69c"
+  },
+  {
+   "id": "lab/mol/HCl",
+   "glb": "5d1f6484f22a3716834558db036360637d57089b0a46b8a6b48445abc27bfd7e",
+   "json": "00b3e634aa7dcd7db946588632bad52d2801f48009aa8cb518e38b6035962d61"
+  },
+  {
+   "id": "lab/solid/NaCl",
+   "glb": "0b484beb77a25d46d20f3591bec769b868a7cb233ced22239bce7654519f37c0",
+   "json": "c42673e389cf81de76e64ed5b542fdd55a7ed853a813ad0e7424206a3d59d39a"
+  },
+  {
+   "id": "lab/solid/SO4-ion",
+   "glb": "d2098ef635af7b59816a0626e7c1b2f1003c467e8b8b90f1da1ecf0ca315f29a",
+   "json": "4a13203d46f579c280d9688b05378c339cf924dae75ec582ed4b1430352ce77a"
+  },
+  {
+   "id": "lab/mol/diphenylbutadiene",
+   "glb": "47d6d2d2794adf1c7cbaa349b9972a2f139c237e0fa4fce8f4a767dc655ab2fa",
+   "json": "27c1524eb72433ddf4195e7a0f8c9dace84d1597018b44ec7566009f13324504"
+  }
+ ],
+ "complete": true,
+ "contacts": [
+  {
+   "lift": 1,
+   "keep": 2,
+   "steps": [
+    {
+     "phase": "one",
+     "input": {
+      "type": "touchStart",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 594,
+        "y": 383
+       }
+      ]
+     },
+     "end": 1
+    },
+    {
+     "phase": "two",
+     "input": {
+      "type": "touchStart",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 594,
+        "y": 383
+       },
+       {
+        "id": 2,
+        "x": 698,
+        "y": 383
+       }
+      ]
+     },
+     "end": 2
+    },
+    {
+     "phase": "pinch",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 574,
+        "y": 383
+       },
+       {
+        "id": 2,
+        "x": 718,
+        "y": 383
+       }
+      ]
+     },
+     "end": 6,
+     "observation": {
+      "id": "lab/mol/H2O",
+      "mode": "solid",
+      "engine": "glb-indexed-zbuffer",
+      "triangles": 8376,
+      "orientation": "0.000000 0.000000 0.000000 1.000000",
+      "zoom": 1.3846,
+      "busy": true,
+      "size": [
+       676,
+       400
+      ],
+      "ink": 53296,
+      "box": [
+       118,
+       63,
+       557,
+       336
+      ],
+      "digest": "c97a100a7688b8d6891c0edb50c8e10e0ea55c1ed80cd886ead8e87f62985ecc",
+      "title": "水",
+      "formula": "H₂O",
+      "checked": "GLB 一致",
+      "sites": [
+       "H #2",
+       "O #1",
+       "H #3"
+      ],
+      "readings": [
+       "95.8 pm",
+       "104.5°"
+      ],
+      "figures": [
+       3,
+       2,
+       8376
+      ],
+      "book": "B4-P57",
+      "source": "NIST CCCBDB",
+      "active": "lab/mol/H2O",
+      "count": 1
+     }
+    },
+    {
+     "phase": "lift",
+     "input": {
+      "type": "touchEnd",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 574,
+        "y": 383
+       }
+      ]
+     },
+     "end": 8,
+     "observation": {
+      "id": "lab/mol/H2O",
+      "mode": "solid",
+      "engine": "glb-indexed-zbuffer",
+      "triangles": 8376,
+      "orientation": "0.000000 0.000000 0.000000 1.000000",
+      "zoom": 1.3846,
+      "busy": true,
+      "size": [
+       676,
+       400
+      ],
+      "ink": 53296,
+      "box": [
+       118,
+       63,
+       557,
+       336
+      ],
+      "digest": "c97a100a7688b8d6891c0edb50c8e10e0ea55c1ed80cd886ead8e87f62985ecc",
+      "title": "水",
+      "formula": "H₂O",
+      "checked": "GLB 一致",
+      "sites": [
+       "H #2",
+       "O #1",
+       "H #3"
+      ],
+      "readings": [
+       "95.8 pm",
+       "104.5°"
+      ],
+      "figures": [
+       3,
+       2,
+       8376
+      ],
+      "book": "B4-P57",
+      "source": "NIST CCCBDB",
+      "active": "lab/mol/H2O",
+      "count": 1
+     }
+    },
+    {
+     "phase": "first",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 2,
+        "x": 724,
+        "y": 391
+       }
+      ]
+     },
+     "end": 9,
+     "observation": {
+      "id": "lab/mol/H2O",
+      "mode": "solid",
+      "engine": "glb-indexed-zbuffer",
+      "triangles": 8376,
+      "orientation": "0.037476 0.028102 0.001054 0.998902",
+      "zoom": 1.3846,
+      "busy": true,
+      "size": [
+       676,
+       400
+      ],
+      "ink": 53102,
+      "box": [
+       117,
+       63,
+       554,
+       336
+      ],
+      "digest": "72206b2c94925ad22469136f059739ad29635c2e4ca6d44112bd86e9d95327a0",
+      "title": "水",
+      "formula": "H₂O",
+      "checked": "GLB 一致",
+      "sites": [
+       "H #2",
+       "O #1",
+       "H #3"
+      ],
+      "readings": [
+       "95.8 pm",
+       "104.5°"
+      ],
+      "figures": [
+       3,
+       2,
+       8376
+      ],
+      "book": "B4-P57",
+      "source": "NIST CCCBDB",
+      "active": "lab/mol/H2O",
+      "count": 1
+     }
+    },
+    {
+     "phase": "continuation",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 2,
+        "x": 753,
+        "y": 434
+       }
+      ]
+     },
+     "end": 10,
+     "observation": {
+      "id": "lab/mol/H2O",
+      "mode": "solid",
+      "engine": "glb-indexed-zbuffer",
+      "triangles": 8376,
+      "orientation": "0.233892 0.160716 0.028723 0.958457",
+      "zoom": 1.3846,
+      "busy": true,
+      "size": [
+       676,
+       400
+      ],
+      "ink": 51401,
+      "box": [
+       122,
+       66,
+       533,
+       350
+      ],
+      "digest": "43c380d2a5dfa41c3f76c8859d821d6cd7bea0fa091de119b2741a9e4be38c09",
+      "title": "水",
+      "formula": "H₂O",
+      "checked": "GLB 一致",
+      "sites": [
+       "H #2",
+       "O #1",
+       "H #3"
+      ],
+      "readings": [
+       "95.8 pm",
+       "104.5°"
+      ],
+      "figures": [
+       3,
+       2,
+       8376
+      ],
+      "book": "B4-P57",
+      "source": "NIST CCCBDB",
+      "active": "lab/mol/H2O",
+      "count": 1
+     }
+    },
+    {
+     "phase": "finish",
+     "input": {
+      "type": "touchCancel",
+      "touchPoints": []
+     },
+     "end": 12,
+     "observation": {
+      "id": "lab/mol/H2O",
+      "mode": "solid",
+      "engine": "glb-indexed-zbuffer",
+      "triangles": 8376,
+      "orientation": "0.233892 0.160716 0.028723 0.958457",
+      "zoom": 1.3846,
+      "busy": false,
+      "size": [
+       1055,
+       624
+      ],
+      "ink": 125088,
+      "box": [
+       191,
+       103,
+       832,
+       546
+      ],
+      "digest": "f20ed4053b605844985b7054ff88f540efce02c0f55f1a25c898d9fde2be9baf",
+      "title": "水",
+      "formula": "H₂O",
+      "checked": "GLB 一致",
+      "sites": [
+       "H #2",
+       "O #1",
+       "H #3"
+      ],
+      "readings": [
+       "95.8 pm",
+       "104.5°"
+      ],
+      "figures": [
+       3,
+       2,
+       8376
+      ],
+      "book": "B4-P57",
+      "source": "NIST CCCBDB",
+      "active": "lab/mol/H2O",
+      "count": 1
+     }
+    }
+   ],
+   "helper": "80497ef73599dc08f7c03a9080107e7d03409a414bdfc135a8f881b2ea40e40a",
+   "events": [
+    {
+     "type": "pointerdown",
+     "id": 73,
+     "kind": "touch",
+     "trusted": true,
+     "x": 594,
+     "y": 383,
+     "time": 56698.70000000298,
+     "held": true
+    },
+    {
+     "type": "pointerdown",
+     "id": 74,
+     "kind": "touch",
+     "trusted": true,
+     "x": 698,
+     "y": 383,
+     "time": 56749.39999999851,
+     "held": true
+    },
+    {
+     "type": "gotpointercapture",
+     "id": 74,
+     "kind": "touch",
+     "trusted": true,
+     "x": 718,
+     "y": 383,
+     "time": 56819.70000000298,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 74,
+     "kind": "touch",
+     "trusted": true,
+     "x": 718,
+     "y": 383,
+     "time": 56819.70000000298,
+     "held": true
+    },
+    {
+     "type": "gotpointercapture",
+     "id": 73,
+     "kind": "touch",
+     "trusted": true,
+     "x": 574,
+     "y": 383,
+     "time": 56819.70000000298,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 73,
+     "kind": "touch",
+     "trusted": true,
+     "x": 574,
+     "y": 383,
+     "time": 56819.70000000298,
+     "held": true
+    },
+    {
+     "type": "pointerup",
+     "id": 73,
+     "kind": "touch",
+     "trusted": true,
+     "x": 574,
+     "y": 383,
+     "time": 57047.70000000298,
+     "held": true
+    },
+    {
+     "type": "lostpointercapture",
+     "id": 73,
+     "kind": "touch",
+     "trusted": true,
+     "x": 574,
+     "y": 383,
+     "time": 57047.70000000298,
+     "held": false
+    },
+    {
+     "type": "pointermove",
+     "id": 74,
+     "kind": "touch",
+     "trusted": true,
+     "x": 724,
+     "y": 391,
+     "time": 57226.89999999851,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 74,
+     "kind": "touch",
+     "trusted": true,
+     "x": 753,
+     "y": 434,
+     "time": 57339.10000000149,
+     "held": true
+    },
+    {
+     "type": "pointercancel",
+     "id": 74,
+     "kind": "touch",
+     "trusted": true,
+     "x": 753,
+     "y": 434,
+     "time": 57433.10000000149,
+     "held": true
+    },
+    {
+     "type": "lostpointercapture",
+     "id": 74,
+     "kind": "touch",
+     "trusted": true,
+     "x": 753,
+     "y": 434,
+     "time": 57433.10000000149,
+     "held": false
+    }
+   ],
+   "releasedPointer": 73,
+   "continuedPointer": 74,
+   "valid": true
+  },
+  {
+   "lift": 2,
+   "keep": 1,
+   "steps": [
+    {
+     "phase": "one",
+     "input": {
+      "type": "touchStart",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 594,
+        "y": 383
+       }
+      ]
+     },
+     "end": 1
+    },
+    {
+     "phase": "two",
+     "input": {
+      "type": "touchStart",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 594,
+        "y": 383
+       },
+       {
+        "id": 2,
+        "x": 698,
+        "y": 383
+       }
+      ]
+     },
+     "end": 2
+    },
+    {
+     "phase": "pinch",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 574,
+        "y": 383
+       },
+       {
+        "id": 2,
+        "x": 718,
+        "y": 383
+       }
+      ]
+     },
+     "end": 6,
+     "observation": {
+      "id": "lab/mol/H2O",
+      "mode": "solid",
+      "engine": "glb-indexed-zbuffer",
+      "triangles": 8376,
+      "orientation": "0.000000 0.000000 0.000000 1.000000",
+      "zoom": 1.3846,
+      "busy": true,
+      "size": [
+       676,
+       400
+      ],
+      "ink": 53296,
+      "box": [
+       118,
+       63,
+       557,
+       336
+      ],
+      "digest": "c97a100a7688b8d6891c0edb50c8e10e0ea55c1ed80cd886ead8e87f62985ecc",
+      "title": "水",
+      "formula": "H₂O",
+      "checked": "GLB 一致",
+      "sites": [
+       "H #2",
+       "O #1",
+       "H #3"
+      ],
+      "readings": [
+       "95.8 pm",
+       "104.5°"
+      ],
+      "figures": [
+       3,
+       2,
+       8376
+      ],
+      "book": "B4-P57",
+      "source": "NIST CCCBDB",
+      "active": "lab/mol/H2O",
+      "count": 1
+     }
+    },
+    {
+     "phase": "lift",
+     "input": {
+      "type": "touchEnd",
+      "touchPoints": [
+       {
+        "id": 2,
+        "x": 718,
+        "y": 383
+       }
+      ]
+     },
+     "end": 8,
+     "observation": {
+      "id": "lab/mol/H2O",
+      "mode": "solid",
+      "engine": "glb-indexed-zbuffer",
+      "triangles": 8376,
+      "orientation": "0.000000 0.000000 0.000000 1.000000",
+      "zoom": 1.3846,
+      "busy": true,
+      "size": [
+       676,
+       400
+      ],
+      "ink": 53296,
+      "box": [
+       118,
+       63,
+       557,
+       336
+      ],
+      "digest": "c97a100a7688b8d6891c0edb50c8e10e0ea55c1ed80cd886ead8e87f62985ecc",
+      "title": "水",
+      "formula": "H₂O",
+      "checked": "GLB 一致",
+      "sites": [
+       "H #2",
+       "O #1",
+       "H #3"
+      ],
+      "readings": [
+       "95.8 pm",
+       "104.5°"
+      ],
+      "figures": [
+       3,
+       2,
+       8376
+      ],
+      "book": "B4-P57",
+      "source": "NIST CCCBDB",
+      "active": "lab/mol/H2O",
+      "count": 1
+     }
+    },
+    {
+     "phase": "first",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 567,
+        "y": 391
+       }
+      ]
+     },
+     "end": 9,
+     "observation": {
+      "id": "lab/mol/H2O",
+      "mode": "solid",
+      "engine": "glb-indexed-zbuffer",
+      "triangles": 8376,
+      "orientation": "0.037471 -0.032784 -0.001230 0.998759",
+      "zoom": 1.3846,
+      "busy": true,
+      "size": [
+       676,
+       400
+      ],
+      "ink": 53089,
+      "box": [
+       121,
+       63,
+       558,
+       337
+      ],
+      "digest": "53ede18dc4a365b38f58eba19f5b18a513e266cf9f4282ea8250863b723ff997",
+      "title": "水",
+      "formula": "H₂O",
+      "checked": "GLB 一致",
+      "sites": [
+       "H #2",
+       "O #1",
+       "H #3"
+      ],
+      "readings": [
+       "95.8 pm",
+       "104.5°"
+      ],
+      "figures": [
+       3,
+       2,
+       8376
+      ],
+      "book": "B4-P57",
+      "source": "NIST CCCBDB",
+      "active": "lab/mol/H2O",
+      "count": 1
+     }
+    },
+    {
+     "phase": "continuation",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 539,
+        "y": 434
+       }
+      ]
+     },
+     "end": 10,
+     "observation": {
+      "id": "lab/mol/H2O",
+      "mode": "solid",
+      "engine": "glb-indexed-zbuffer",
+      "triangles": 8376,
+      "orientation": "0.233928 -0.160646 -0.029065 0.958450",
+      "zoom": 1.3846,
+      "busy": true,
+      "size": [
+       676,
+       400
+      ],
+      "ink": 51408,
+      "box": [
+       142,
+       66,
+       553,
+       350
+      ],
+      "digest": "07f638cd0d2f429d3f215bd53bb82bdb44044a732840fdd20c64f5aee57e95be",
+      "title": "水",
+      "formula": "H₂O",
+      "checked": "GLB 一致",
+      "sites": [
+       "H #2",
+       "O #1",
+       "H #3"
+      ],
+      "readings": [
+       "95.8 pm",
+       "104.5°"
+      ],
+      "figures": [
+       3,
+       2,
+       8376
+      ],
+      "book": "B4-P57",
+      "source": "NIST CCCBDB",
+      "active": "lab/mol/H2O",
+      "count": 1
+     }
+    },
+    {
+     "phase": "finish",
+     "input": {
+      "type": "touchCancel",
+      "touchPoints": []
+     },
+     "end": 12,
+     "observation": {
+      "id": "lab/mol/H2O",
+      "mode": "solid",
+      "engine": "glb-indexed-zbuffer",
+      "triangles": 8376,
+      "orientation": "0.233928 -0.160646 -0.029065 0.958450",
+      "zoom": 1.3846,
+      "busy": false,
+      "size": [
+       1055,
+       624
+      ],
+      "ink": 125096,
+      "box": [
+       222,
+       103,
+       863,
+       546
+      ],
+      "digest": "24dbfedbc9d6418c206303a591e6aa70191dc72b2da81e624cc5879767b1a08f",
+      "title": "水",
+      "formula": "H₂O",
+      "checked": "GLB 一致",
+      "sites": [
+       "H #2",
+       "O #1",
+       "H #3"
+      ],
+      "readings": [
+       "95.8 pm",
+       "104.5°"
+      ],
+      "figures": [
+       3,
+       2,
+       8376
+      ],
+      "book": "B4-P57",
+      "source": "NIST CCCBDB",
+      "active": "lab/mol/H2O",
+      "count": 1
+     }
+    }
+   ],
+   "helper": "80497ef73599dc08f7c03a9080107e7d03409a414bdfc135a8f881b2ea40e40a",
+   "events": [
+    {
+     "type": "pointerdown",
+     "id": 76,
+     "kind": "touch",
+     "trusted": true,
+     "x": 594,
+     "y": 383,
+     "time": 58034.70000000298,
+     "held": true
+    },
+    {
+     "type": "pointerdown",
+     "id": 77,
+     "kind": "touch",
+     "trusted": true,
+     "x": 698,
+     "y": 383,
+     "time": 58061.89999999851,
+     "held": true
+    },
+    {
+     "type": "gotpointercapture",
+     "id": 77,
+     "kind": "touch",
+     "trusted": true,
+     "x": 718,
+     "y": 383,
+     "time": 58127,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 77,
+     "kind": "touch",
+     "trusted": true,
+     "x": 718,
+     "y": 383,
+     "time": 58127,
+     "held": true
+    },
+    {
+     "type": "gotpointercapture",
+     "id": 76,
+     "kind": "touch",
+     "trusted": true,
+     "x": 574,
+     "y": 383,
+     "time": 58127,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 76,
+     "kind": "touch",
+     "trusted": true,
+     "x": 574,
+     "y": 383,
+     "time": 58127,
+     "held": true
+    },
+    {
+     "type": "pointerup",
+     "id": 77,
+     "kind": "touch",
+     "trusted": true,
+     "x": 718,
+     "y": 383,
+     "time": 58243.70000000298,
+     "held": true
+    },
+    {
+     "type": "lostpointercapture",
+     "id": 77,
+     "kind": "touch",
+     "trusted": true,
+     "x": 718,
+     "y": 383,
+     "time": 58243.70000000298,
+     "held": false
+    },
+    {
+     "type": "pointermove",
+     "id": 76,
+     "kind": "touch",
+     "trusted": true,
+     "x": 567,
+     "y": 391,
+     "time": 58346.60000000149,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 76,
+     "kind": "touch",
+     "trusted": true,
+     "x": 539,
+     "y": 434,
+     "time": 58441,
+     "held": true
+    },
+    {
+     "type": "pointercancel",
+     "id": 76,
+     "kind": "touch",
+     "trusted": true,
+     "x": 539,
+     "y": 434,
+     "time": 58565.60000000149,
+     "held": true
+    },
+    {
+     "type": "lostpointercapture",
+     "id": 76,
+     "kind": "touch",
+     "trusted": true,
+     "x": 539,
+     "y": 434,
+     "time": 58565.60000000149,
+     "held": false
+    }
+   ],
+   "releasedPointer": 77,
+   "continuedPointer": 76,
+   "valid": true
+  }
+ ],
+ "injected": {
+  "input": "710b275dabe4cd63638dfc4edc007ba3fb68dc79f695e7e0be729f25761bb598",
+  "status": "三维文件与报告中的原件不一致。请重新取得完整核对册。",
+  "recovered": "氨NH₃"
+ }
+}

@@ -1,10 +1,16 @@
 # 本次更新与复验
 
-**当前安装标识为 `1.0.0-2288ce7ae9`。** 网页构建 `5771071e03461383`，场景 `75ca6398b267311f`。请用根目录 `distribution.json` 的 SHA-256 判断复验范围。独立科学记录、课堂操作记录、安装记录和真机记录分开保存。
+[R51 版本变动与运行证据](r51/README.md) · [R51 独立科学检验](science51/README.md) · [R50 独立科学检验](science50/README.md) · [R51 三维选择与测量](../models/distance/README.md)
+
+**当前安装标识为 `1.0.0-86a52e5994`。** 网页构建 `040ff1d015bc538d`，场景 `75ca6398b267311f`。安装前可用根目录的校验表核对分卷与程序。现场演练仍待 Windows 希沃设备。
+
+## R49 历史记录
+
+**R49 安装标识为 `1.0.0-2288ce7ae9`。** 网页构建 `5771071e03461383`，场景 `75ca6398b267311f`。请用根目录 `distribution.json` 的 SHA-256 判断复验范围。独立科学记录、课堂操作记录、安装记录和真机记录分开保存。
 
 [R49 复验证据](suite49/README.md) · [R48 的 11,224 项独立复验](suite48/README.md) · [科学检查与独立基准](science48/README.md) · [五种气相构型实测](science48/NUMBERS.md) · [三维课件与触控](r48/README.md) · [安装升级](../installation/r48/README.md) · [真机待测项](../independent/SEEWOCHECK.md)
 
-## 先核对当前安装
+### 单独复核 R49
 
 - 发行清单 SHA-256 为 `2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344`。在发行根目录运行 `sha256sum -c SHA256SUMS` 核对安装入口、主程序和分卷。[逐项对照](../scope/r49/delta.json)显示 17,215 个安装资源中只有 `app.css`、`app.js`、`data/scope.json` 更改。另有六个平台的主程序及 49 卷中的两卷更新。
 - [隔离构建](../build/r49/README.md)、[升级核验](../installation/r49/README.md)、[课程范围和排序](../scope/r49/README.md)、[原书页码](reader/README.md)、[GUI 与个人稿](../sessions/app-r49/README.md)、[流畅度](../performance/r49/README.md)使用 R49。浏览器初次打开个人稿曾超过 5 秒，原限时复验通过，保留两次日志。

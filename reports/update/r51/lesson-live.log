@@ -1,0 +1,62 @@
+chromium-1366 1 0
+chromium-1366 2 0
+chromium-1366 3 0
+chromium-1366 4 0
+chromium-1366 5 0
+chromium-1366 6 0
+chromium-1366 7 0
+chromium-1366 8 0
+chromium-1366 9 0
+chromium-1366 10 0
+chromium-1366 11 0
+chromium-1366 12 0
+chromium-1366 external [] issues []
+firefox-1366 1 0
+firefox-1366 2 0
+firefox-1366 3 0
+Last captured actions [{'event': 'after', 'ms': 24124, 'page': '04 / 12', 'modal': False, 'hasScene': False, 'target': 'next', 'defaultPrevented': True}, {'event': 'pointerdown', 'ms': 34065, 'page': '04 / 12', 'modal': False, 'hasScene': False, 'target': 'show', 'hit': 'show', 'trusted': True, 'detail': 0, 'type': 'touch', 'x': 935, 'y': 581, 'age': 40}, {'event': 'touchstart', 'ms': 34769, 'page': '04 / 12', 'modal': False, 'hasScene': False, 'target': 'show', 'hit': 'show', 'trusted': True, 'detail': 0, 'type': None, 'x': 935, 'y': 581, 'age': 744}, {'event': 'pointerup', 'ms': 34781, 'page': '04 / 12', 'modal': False, 'hasScene': False, 'target': 'show', 'hit': 'show', 'trusted': True, 'detail': 0, 'type': 'touch', 'x': 935, 'y': 581, 'age': 5}, {'event': 'touchend', 'ms': 34782, 'page': '04 / 12', 'modal': False, 'hasScene': False, 'target': 'show', 'hit': 'show', 'trusted': True, 'detail': 0, 'type': None, 'x': 935, 'y': 581, 'age': 6}]
+firefox-1366 external [] issues [['test', 'Traceback (most recent call last):\n  File "/workspace/chemistry/work/ver51/project/work/lesson-demo/liveqa.py", line 172, in check\n    assert t.locator(\'#answer\').is_visible()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n']]
+chromium-1024 1 0
+chromium-1024 2 0
+chromium-1024 3 0
+chromium-1024 4 0
+chromium-1024 5 0
+chromium-1024 6 0
+chromium-1024 7 0
+chromium-1024 8 0
+chromium-1024 9 0
+chromium-1024 10 0
+chromium-1024 11 0
+chromium-1024 12 0
+chromium-1024 external [] issues []
+chromium-1920 1 0
+chromium-1920 2 0
+chromium-1920 3 0
+chromium-1920 4 0
+chromium-1920 5 0
+chromium-1920 6 0
+chromium-1920 7 0
+chromium-1920 8 0
+chromium-1920 9 0
+chromium-1920 10 0
+chromium-1920 11 0
+chromium-1920 12 0
+chromium-1920 external [] issues []
+chromium-3840 1 0
+chromium-3840 2 0
+chromium-3840 3 0
+chromium-3840 4 0
+chromium-3840 5 0
+chromium-3840 6 0
+chromium-3840 7 0
+chromium-3840 8 0
+chromium-3840 9 0
+chromium-3840 10 0
+chromium-3840 11 0
+chromium-3840 12 0
+chromium-3840 external [] issues []
+Traceback (most recent call last):
+  File "/workspace/chemistry/work/ver51/project/work/lesson-demo/liveqa.py", line 232, in <module>
+    assert not sum(check(pc,*args)for args in tests if len(sys.argv)==1 or args[0]+'-'+str(args[1])in sys.argv)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

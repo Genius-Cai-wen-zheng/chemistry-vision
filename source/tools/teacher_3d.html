@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>化学视界 · 用三维模型上课</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--teal:#006d63;--ink:#112e45;--gray:#435d6b;--line:#b7cecf}
+body{margin:0;background:#edf2f4;font:11pt/1.62 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+article{position:relative;isolation:isolate;background:white;margin:6mm auto;break-after:page;width:210mm;height:297mm;padding:11mm 14mm 10mm;display:flex;flex-direction:column}
+article:last-child{break-after:auto}
+header,footer,.cap{display:flex;align-items:center;justify-content:space-between}
+header{padding-bottom:3mm;font-size:9.8pt;color:var(--teal);font-weight:600;border-bottom:.6mm solid var(--teal)}
+header span{font-size:9pt;color:var(--gray);font-weight:500}
+h1,h2,p,figure,dl,dd{margin:0}
+h1{letter-spacing:-.4pt;font-size:24.5pt;line-height:1.25;margin:5.1mm 0 2.3mm}
+h2{font-size:14pt;line-height:1.38;margin:5mm 0 1.8mm}
+p{color:#263f52}
+b,dt{font-weight:700}
+strong{color:var(--teal)}
+.sub{color:var(--gray);font-size:10pt}
+.number{font-family:'Liberation Sans','Noto Sans CJK SC',sans-serif;letter-spacing:.5pt}
+img{display:block}
+.open{display:grid;grid-template-columns:1fr 1px 1fr;gap:4.5mm;align-items:center;padding:3.1mm 4mm;margin:4mm 0 4.4mm;border-radius:2.5mm;background:#e9f6f2;font-size:10.2pt}
+.open i{height:100%;width:1px;background:#9dcbc4}
+.open b,.open strong{display:block}
+.step{display:grid;grid-template-columns:8mm 1fr;gap:2.8mm;margin-top:3mm}
+.step .dot{height:7mm;width:7mm;line-height:7mm;text-align:center;color:white;background:var(--teal);border-radius:50%;font-family:'Liberation Sans',sans-serif;font-weight:bold;font-size:11pt}
+.step>div>p{margin-top:.6mm}
+.step:first-child{margin-top:0}
+.phases{margin:4.1mm 0;display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.crop{width:100%;height:62mm;overflow:hidden;position:relative;border:.3mm solid #c9dcde;border-radius:2.5mm;background:#f6fbfc}
+.crop img{position:absolute;top:-22.4mm;left:-28%;width:208.6%;height:auto}
+figcaption{font-size:9.5pt;margin:1.5mm .4mm 0;color:var(--gray);line-height:1.5}
+.nuance{margin-top:5mm;border-left:1mm solid #108575;padding:1mm 0 1mm 4mm}
+.nuance h2{margin:0 0 1.2mm}
+.notes{margin-top:3.7mm;color:var(--gray);font-size:9.5pt}
+footer{margin-top:auto;border-top:.3mm solid var(--line);padding-top:2.8mm;line-height:1.4;color:var(--gray);font-size:8.7pt}
+footer b{color:var(--teal)}
+.format{display:grid;grid-template-columns:52mm 1fr;gap:5mm;align-items:center;padding:3.7mm 0;border-top:.25mm solid var(--line)}
+.format.first{margin-top:4.4mm}
+.format img{width:100%;height:auto;border-radius:1mm}
+.format h2{margin:0 0 1mm;font-size:13pt}
+.format p{font-size:10.25pt}
+.format .image{width:52mm;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.format .mesh img{width:86mm;flex-shrink:0}
+.format .mesh,.format .solid{background:#f2f8fa;height:42mm;border-radius:1.5mm}
+.format .solid img{width:86mm;flex-shrink:0}
+.prompt{margin:4.8mm 0 0;border-radius:2.4mm;padding:3.6mm 4.4mm;background:#e9f6f2}
+.prompt p{font-size:10.4pt;margin-top:1.1mm}
+.routine{display:grid;grid-template-columns:1fr 1fr;gap:6mm;font-size:10.1pt}
+.routine strong{display:block;margin-bottom:.5mm}
+@media print{body{background:#fff}article{margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+<article>
+<header>化学视界　／　教师操作页<span>立体结构　　<span class="number">01 / 02</span></span></header>
+<section>
+<h1>侧面只看见一个氢，另一个在哪儿？</h1>
+<p>用同一个水分子演示视角与键角。先请学生预测，再拖动模型，最后读数。</p>
+<div class="open"><div><strong>打开随堂包</strong>全部解压，打开「00-打开化学视界.html」，选择「三维模型库」。</div><i></i><div><strong>已经有单文件模型库</strong>直接用新版 Edge 或 Chrome 打开 ChemistryVision-3D.html。</div></div>
+<div class="step"><span class="dot">1</span><div><b>找到水，依次点氢、氧、氢</b><p>点「全部」搜索 H2O，选择「水」。点「测量」，再点一个白球、红球、另一个白球。第二点是角顶。若点错，用读数旁的 × 清除，重新选择。</p></div></div>
+<div class="step"><span class="dot">2</span><div><b>对比「正视」和「侧视」</b><p>先正视三个原子所在平面，再沿两个氢原子中心的连线侧视。让学生指出哪个球被遮住，并核对两次读数。</p></div></div>
+<div class="phases">
+<figure><div class="crop"><img src="{{front}}" alt="正视时两个白色氢球分列两侧"></div><figcaption><strong>正视</strong>　能直接看出水分子的折线形。</figcaption></figure>
+<figure><div class="crop"><img src="{{side}}" alt="侧视时两个氢球前后重合"></div><figcaption><strong>侧视</strong>　氢的投影重合，空间角仍约 104.5°。</figcaption></figure>
+</div>
+<div class="step"><span class="dot">3</span><div><b>点「转回」，再让学生看一次</b><p>单指斜拖或点「微调」改变视角，用双指或加减按钮缩放。看清远处的白球后点「复位」。换一个问题时，可与直线形的二氧化碳对比。</p></div></div>
+<div class="nuance"><h2>为什么转动后读数不变？</h2>
+<p>键角取自两条 O—H 键在空间中的夹角。转动整个分子时，两个键的相对方向保持不变。屏幕上看见的夹角随投影方向变化。拿量角器量任意一张截图，可能得到另一个值。</p></div>
+<p class="notes">教材对照　鲁科版《化学》选择性必修 2，第 44 页图 2-1-10（PDF 第 50 页）。图中的氨标为 107.3°，本库所取 NIST 气相参考坐标给出约 106.7°。讲解时分别标明来源。</p>
+</section>
+<footer><b>化学视界　·　随堂演示</b><span>图为课堂模型库实录　／　课前请在教室设备试放</span></footer>
+</article>
+<article>
+<header>化学视界　／　教师操作页<span>备课与放映　　<span class="number">02 / 02</span></span></header>
+<section>
+<h1>把能转动的模型带进课件</h1>
+<p>先想好课堂上要做的动作，再选文件。以下三种方式都可在课前准备好。</p>
+<div class="format first"><figure class="image"><img src="{{lesson}}" alt="互动课件的水分子首页"></figure>
+<div><h2>现场拖动、测角或批注　用互动网页</h2><p>在随堂包首页点「开始授课」，也可打开「课件」里的「互动课件.html」。要单独带走一组模型，请在模型库点「保存与取材 → 保存互动网页」。</p></div></div>
+<div class="format"><figure class="image mesh"><img src="{{mesh}}" alt="甲烷 GLB 在网格模式下的原子表面"></figure>
+<div><h2>把立体对象放进 PowerPoint　用 GLB</h2><p>在模型库选好模型，点「保存与取材 → 三维文件 GLB」。在支持该功能的桌面版 PowerPoint 里选「插入 → 3D 模型 → 此设备」。先在编辑视图中拖动试转，再试放映。放映时的操作取决于本机播放器。</p></div></div>
+<div class="format"><figure class="image solid"><img src="{{methane}}" alt="甲烷在初始视角可见四个氢"></figure>
+<div><h2>只需演示旋转　插入本地视频</h2><p>在 PowerPoint 中插入「课件」里的「甲烷旋转.mp4」。视频播放路线固定。如果要从自由角度观察甲烷，直接打开同文件夹中的 V02.html。</p></div></div>
+<div class="prompt"><strong>可直接发给 Kimi Code 或 Kimi Work</strong>
+<p>按我的教案制作 12 页课件，沿用我的版式。请查化学视界里的教材原页和模型，注明教材页码与坐标出处。先让学生预测，再对比水与二氧化碳的键角。给我可放映的 PPTX 和配套互动网页。涉及补充资料时请核实外部来源，列出与教材的口径差异。</p></div>
+<h2>到教室先试第 4 页和第 6 页</h2>
+<div class="routine"><p><strong>第 4 页　甲烷</strong>在配套网页选 H、C、H，核对约 109.5°。确认能旋转、复位并返回课件。</p><p><strong>第 6 页　水与氨</strong>打开双模型网页，切换联动和单独旋转。若链接受限，直接打开 V04.html。</p></div>
+<p class="notes">整份「课件」文件夹一起复制，保留 PPTX 与 V01 等网页的相对位置。学校限制外部链接时，请保留原安全设置。断网后试播，走到最后一排检查读数与按钮是否清楚。</p>
+</section>
+<footer><b>化学视界　·　随堂演示</b><span>示例课件《分子的空间结构与极性》　／　学校内部教学使用</span></footer>
+</article>
+</html>

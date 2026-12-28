@@ -1,0 +1,4248 @@
+{
+ "engine": "webgl",
+ "version": "156.0.8078.79",
+ "librarySHA": "0f921ee90b32f1406fc53b34e3f8b1cf24010193ad2f15e19cbacd41147f6926",
+ "script": "167f5fbd73a1b066cb469ca31a35e7cb7e05eac7b7530ea1caa017018f4c7ea8",
+ "states": [
+  {
+   "route": "lab/mol/H2O",
+   "angle": "",
+   "busy": 0,
+   "buttons": [],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      952,
+      395,
+      952,
+      395
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "b30c07a37feac959b37a8b8d0e752ecd9f19cbac91d33aaddfeb320a9268c617"
+    }
+   ],
+   "id": "initial"
+  },
+  {
+   "route": "lab/mol/H2O",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      952,
+      350,
+      952,
+      350
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        372.9882483675447,
+        214.8946066643126
+       ],
+       [
+        476,
+        135.10539333568738
+       ],
+       [
+        579.0117516324552,
+        214.89460666431265
+       ]
+      ],
+      "time": 10036.40000000596,
+      "frame": 88,
+      "last": 10018,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "415456abb061f1c40b1b9c808123ea7090589a63398a086d74f9209991873208"
+    }
+   ],
+   "id": "pick"
+  },
+  {
+   "route": "lab/mol/H2O",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "orthographic",
+     "pipeline": "webgl-mesh",
+     "size": [
+      952,
+      350,
+      952,
+      350
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        368.8899497375911,
+        216.48180433102405
+       ],
+       [
+        476,
+        133.51819566897595
+       ],
+       [
+        583.1100502624089,
+        216.48180433102405
+       ]
+      ],
+      "time": 11074.20000000298,
+      "frame": 118,
+      "last": 11034.5,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "57a678b90bd32271da708619f4a826bfd01c105848e02c6efc1ae5f16ebffca2"
+    }
+   ],
+   "id": "front"
+  },
+  {
+   "route": "lab/mol/H2O",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      952,
+      350,
+      952,
+      350
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        372.9882483675447,
+        214.8946066643126
+       ],
+       [
+        476,
+        135.10539333568738
+       ],
+       [
+        579.0117516324552,
+        214.89460666431265
+       ]
+      ],
+      "time": 12606.40000000596,
+      "frame": 141,
+      "last": 12584.5,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "415456abb061f1c40b1b9c808123ea7090589a63398a086d74f9209991873208"
+    }
+   ],
+   "id": "rapid-back"
+  },
+  {
+   "route": "lab/mol/H2O",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "orthographic",
+     "pipeline": "webgl-mesh",
+     "size": [
+      952,
+      350,
+      952,
+      350
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        476,
+        216.48180433102408
+       ],
+       [
+        476,
+        133.51819566897595
+       ],
+       [
+        476,
+        216.48180433102405
+       ]
+      ],
+      "time": 13813.10000000149,
+      "frame": 161,
+      "last": 13767.8,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "7251a589b0099759b5ad5f34c64865b4ea35223830b9f86da755841ea5bbb5a6"
+    }
+   ],
+   "id": "rapid-side"
+  },
+  {
+   "route": "lab/mol/H2O",
+   "angle": "",
+   "busy": 0,
+   "buttons": [],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      952,
+      395,
+      952,
+      395
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        476,
+        216.48180433102408
+       ],
+       [
+        476,
+        133.51819566897595
+       ],
+       [
+        476,
+        216.48180433102405
+       ]
+      ],
+      "time": 13813.10000000149,
+      "frame": 161,
+      "last": 13767.8,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "b30c07a37feac959b37a8b8d0e752ecd9f19cbac91d33aaddfeb320a9268c617"
+    }
+   ],
+   "id": "reset-during-motion"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "",
+   "busy": 0,
+   "buttons": [],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      292,
+      476,
+      292
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "a01c7980a6e2ce73678c2e7283ef10df216e1fd36ef0be9d579c3ca9d1c4ea65"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      292,
+      476,
+      292
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "bdb0e3db6ff9e3f69ef58c9d94584ba5b3ffd815206a4b91cd21a2088b69a2fc"
+    }
+   ],
+   "id": "initial-pair"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        157.65083372668488,
+        167.61779319816384
+       ],
+       [
+        238,
+        105.38220680183616
+       ],
+       [
+        318.3491662733151,
+        167.61779319816387
+       ]
+      ],
+      "time": 19040.40000000596,
+      "frame": 263,
+      "last": 19034.2,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "58e2e037546e09a8449e26757deb390cc36fcb43d020ad6caab6434e58379f4a"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "5ce2ee317ec6a3cee271777de7a58af4676e1bd763bca191e43b3c94c23a4189"
+    }
+   ],
+   "id": "pick-pair"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        157.65083372668488,
+        167.61779319816384
+       ],
+       [
+        238,
+        105.38220680183616
+       ],
+       [
+        318.3491662733151,
+        167.61779319816387
+       ]
+      ],
+      "time": 20316.60000000149,
+      "frame": 290,
+      "last": 20300.8,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "58e2e037546e09a8449e26757deb390cc36fcb43d020ad6caab6434e58379f4a"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "5ce2ee317ec6a3cee271777de7a58af4676e1bd763bca191e43b3c94c23a4189"
+    }
+   ],
+   "id": "pair-rapid-back"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "orthographic",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        238,
+        168.8558073781988
+       ],
+       [
+        238,
+        104.14419262180124
+       ],
+       [
+        238,
+        168.85580737819876
+       ]
+      ],
+      "time": 21804.30000000447,
+      "frame": 316,
+      "last": 21800.8,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "0a007ae32d8ece2a3e85ac2c8ee5d5bcecaa8db3e1a4a84126b66ddff00a5bdc"
+    },
+    {
+     "id": "scene1",
+     "projection": "orthographic",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "958989895ce1e8e1e75b9f63bcdc47a50d41d034ecc274fa5598a1e03f1216c1"
+    }
+   ],
+   "id": "pair-side"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "orthographic",
+     "pipeline": "webgl-mesh",
+     "size": [
+      366,
+      168,
+      366,
+      168
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        183,
+        103.91126607889156
+       ],
+       [
+        183,
+        64.08873392110846
+       ],
+       [
+        183,
+        103.91126607889154
+       ]
+      ],
+      "time": 22563,
+      "frame": 336,
+      "last": 22350.8,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "e907db553bbbbfffadf7c60a8295dfdd1485a59ee58122cb4cefe668a1d808f7"
+    },
+    {
+     "id": "scene1",
+     "projection": "orthographic",
+     "pipeline": "webgl-mesh",
+     "size": [
+      366,
+      168,
+      366,
+      168
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "6048a869bc29bd521b7eb7a0f3cbf2b36c53d5189a43e00c032f73af8c0047f0"
+    }
+   ],
+   "id": "portrait"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        157.65083372668488,
+        167.61779319816384
+       ],
+       [
+        238,
+        105.38220680183616
+       ],
+       [
+        318.3491662733151,
+        167.61779319816387
+       ]
+      ],
+      "time": 24595.30000000447,
+      "frame": 383,
+      "last": 24584.1,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "58e2e037546e09a8449e26757deb390cc36fcb43d020ad6caab6434e58379f4a"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "5ce2ee317ec6a3cee271777de7a58af4676e1bd763bca191e43b3c94c23a4189"
+    }
+   ],
+   "id": "resized-back"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        126.94474406145757,
+        184.67846393996496
+       ],
+       [
+        240.945318567153,
+        96.60328790956049
+       ],
+       [
+        332.2244022783216,
+        164.38435952629357
+       ]
+      ],
+      "time": 26486.5,
+      "frame": 436,
+      "last": 26484,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "12702a8fa50bbee6ec5aece0296db135dea1b6f696b9d038e2dde88c6f83d021"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "91de7e5ed6f5419eb91123ca69c191559d31a17bae57a3a6ccd1f17f5425f159"
+    }
+   ],
+   "id": "pinch-lift-1-continue-cancel"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        157.65083372668488,
+        167.61779319816384
+       ],
+       [
+        238,
+        105.38220680183616
+       ],
+       [
+        318.3491662733151,
+        167.61779319816387
+       ]
+      ],
+      "time": 28016.90000000596,
+      "frame": 483,
+      "last": 28000.5,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "58e2e037546e09a8449e26757deb390cc36fcb43d020ad6caab6434e58379f4a"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "5ce2ee317ec6a3cee271777de7a58af4676e1bd763bca191e43b3c94c23a4189"
+    }
+   ],
+   "id": "pinch-restored-1"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        143.90430037898955,
+        164.67459252187945
+       ],
+       [
+        234.92612696495445,
+        96.60283547959196
+       ],
+       [
+        349.2006490231762,
+        184.3649137488713
+       ]
+      ],
+      "time": 29607.30000000447,
+      "frame": 525,
+      "last": 29600.6,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "de3ad0f0649d84e42ba960cf0563510afa2075896000e5007ac3d9eeb6a6b09d"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "ce52798c566027208fed1dc2430ff38c7866b6c0b458729eb5cd94caa24168d3"
+    }
+   ],
+   "id": "pinch-lift-2-continue-cancel"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        157.65083372668488,
+        167.61779319816384
+       ],
+       [
+        238,
+        105.38220680183616
+       ],
+       [
+        318.3491662733151,
+        167.61779319816387
+       ]
+      ],
+      "time": 31116.90000000596,
+      "frame": 560,
+      "last": 31083.8,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "58e2e037546e09a8449e26757deb390cc36fcb43d020ad6caab6434e58379f4a"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "5ce2ee317ec6a3cee271777de7a58af4676e1bd763bca191e43b3c94c23a4189"
+    }
+   ],
+   "id": "pinch-restored-2"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        257.372264031069,
+        159.0736275509705
+       ],
+       [
+        253.53519913763793,
+        110.07336274420048
+       ],
+       [
+        175.40852239741113,
+        165.97219212944495
+       ]
+      ],
+      "time": 32890.80000000447,
+      "frame": 585,
+      "last": 32883.7,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "f572e741b16c08a471af27e4465ee70cf12d783a5a158f2a1a0cbfae80f67575"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "41916fa4e78084467e14996ce215d80ca33e36bbb41042b8f36b3ceeec3e65a0"
+    }
+   ],
+   "id": "drag-outside"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        157.65083372668488,
+        167.61779319816384
+       ],
+       [
+        238,
+        105.38220680183616
+       ],
+       [
+        318.3491662733151,
+        167.61779319816387
+       ]
+      ],
+      "time": 34586.10000000149,
+      "frame": 638,
+      "last": 34533.6,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "58e2e037546e09a8449e26757deb390cc36fcb43d020ad6caab6434e58379f4a"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "5ce2ee317ec6a3cee271777de7a58af4676e1bd763bca191e43b3c94c23a4189"
+    }
+   ],
+   "id": "outside-restored"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "raycast-zbuffer",
+     "size": [
+      476,
+      273,
+      690,
+      396
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        166.13190200324988,
+        166.31205881586317
+       ],
+       [
+        236.29022767190486,
+        106.2503198974522
+       ],
+       [
+        298.5591460905529,
+        168.45215126485556
+       ]
+      ],
+      "time": 36190.20000000298,
+      "frame": 663,
+      "last": 36150.2,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "dec94b4e1a2f3ded747fa9d18b3f707962744b1f73f6da07c49e428c76f98338"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "98e914e35600806a89e6e45edf56fafe48bd6a5e196369f59bce1ef0bad1d4a0"
+    }
+   ],
+   "id": "driver-loss-during-touch"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "orthographic",
+     "pipeline": "raycast-zbuffer",
+     "size": [
+      476,
+      273,
+      690,
+      396
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        154.45416079532106,
+        168.85580737819876
+       ],
+       [
+        238,
+        104.14419262180124
+       ],
+       [
+        321.54583920467894,
+        168.85580737819876
+       ]
+      ],
+      "time": 37512.5,
+      "frame": 708,
+      "last": 37466.9,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "d2a87759e050763f8c5686ba92661b2d30d4e6ada0a77a7f7f99ad69436c7333"
+    },
+    {
+     "id": "scene1",
+     "projection": "orthographic",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "6c4395d317fb6a7f9f1830acd37ad5d77d997ef729bc1a176c2b1e2dd3299a94"
+    }
+   ],
+   "id": "mixed-front"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "orthographic",
+     "pipeline": "raycast-zbuffer",
+     "size": [
+      476,
+      273,
+      690,
+      396
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        238,
+        168.8558073781988
+       ],
+       [
+        238,
+        104.14419262180124
+       ],
+       [
+        238,
+        168.85580737819876
+       ]
+      ],
+      "time": 40247.20000000298,
+      "frame": 773,
+      "last": 40233.5,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "e5b0a08f495d8c5cab51fb087e39c9bc8faa105a802855682e0cd5cc9f36b45b"
+    },
+    {
+     "id": "scene1",
+     "projection": "orthographic",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "958989895ce1e8e1e75b9f63bcdc47a50d41d034ecc274fa5598a1e03f1216c1"
+    }
+   ],
+   "id": "mixed-side"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "raycast-zbuffer",
+     "size": [
+      476,
+      273,
+      690,
+      396
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        157.65083372668488,
+        167.61779319816384
+       ],
+       [
+        238,
+        105.38220680183616
+       ],
+       [
+        318.3491662733151,
+        167.61779319816387
+       ]
+      ],
+      "time": 42377.10000000149,
+      "frame": 810,
+      "last": 42366.6,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "a6ce42d26864afff8e8532f7bc15a8e6c94a7eed26fdd454e11ac5b0d9992a6e"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "5ce2ee317ec6a3cee271777de7a58af4676e1bd763bca191e43b3c94c23a4189"
+    }
+   ],
+   "id": "mixed-restored"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "H·#2 — O·#1 — H·#3　空间角 104.5°",
+   "busy": 0,
+   "buttons": [
+    [
+     "angleLook:front",
+     "正视"
+    ],
+    [
+     "angleLook:side",
+     "侧视"
+    ],
+    [
+     "angleLook:back",
+     "转回"
+    ]
+   ],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        157.65083372668488,
+        167.61779319816384
+       ],
+       [
+        238,
+        105.38220680183616
+       ],
+       [
+        318.3491662733151,
+        167.61779319816387
+       ]
+      ],
+      "time": 44406,
+      "frame": 836,
+      "last": 43833.3,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "58e2e037546e09a8449e26757deb390cc36fcb43d020ad6caab6434e58379f4a"
+    },
+    {
+     "id": "scene1",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "5ce2ee317ec6a3cee271777de7a58af4676e1bd763bca191e43b3c94c23a4189"
+    }
+   ],
+   "id": "mesh-restored"
+  },
+  {
+   "route": "lab/mol/H2O/NH3",
+   "angle": "两点测距，三点测角（第二点为顶点） · # 模型序号",
+   "busy": 0,
+   "buttons": [],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "orthographic",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": {
+      "points": [
+       [
+        157.65083372668488,
+        167.61779319816384
+       ],
+       [
+        238,
+        105.38220680183616
+       ],
+       [
+        318.3491662733151,
+        167.61779319816387
+       ]
+      ],
+      "time": 44406,
+      "frame": 836,
+      "last": 43833.3,
+      "v": "H·#2 — O·#1 — H·#3　空间角 104.5°"
+     },
+     "sha": "c4ed850bf68d24ead542bc30c5518d3282d1c16a26d9afc42617559ab3272d49"
+    },
+    {
+     "id": "scene1",
+     "projection": "orthographic",
+     "pipeline": "webgl-mesh",
+     "size": [
+      476,
+      273,
+      476,
+      273
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "6c4395d317fb6a7f9f1830acd37ad5d77d997ef729bc1a176c2b1e2dd3299a94"
+    }
+   ],
+   "id": "cleared-pair"
+  },
+  {
+   "route": "lab/mol/CH4",
+   "angle": "",
+   "busy": 0,
+   "buttons": [],
+   "views": [
+    {
+     "id": "scene0",
+     "projection": "perspective",
+     "pipeline": "webgl-mesh",
+     "size": [
+      952,
+      395,
+      952,
+      395
+     ],
+     "layers": 2,
+     "touch": "none",
+     "tail": null,
+     "sha": "8a07e7b3745960c07631fda03a1792eb986b7363b961ac1c70960c003827115c"
+    }
+   ],
+   "id": "other-model"
+  }
+ ],
+ "captures": [
+  [
+   "portrait.png",
+   "721862f49e5a00c47d8625470ca53fc173978d61c3f4c7a4de739f4304219e8c"
+  ],
+  [
+   "mixed-front.png",
+   "61f93143dc153e8eb1a39ae51a85b88a1f91925f6f5d50abebdce2611c021f69"
+  ],
+  [
+   "mesh-restored.png",
+   "ea7e761c3ff87423982011a5c17d09e843f8a7f4216e54ca6a2ed444d9938818"
+  ]
+ ],
+ "requests": [
+  "https://interrupt.invalid/"
+ ],
+ "errors": [],
+ "completed": true,
+ "bursts": [
+  [
+   {
+    "act": "angleLook:front",
+    "inFlight": "angleLook:side",
+    "shown": true
+   },
+   {
+    "act": "angleLook:side",
+    "inFlight": "angleLook:front",
+    "shown": true
+   },
+   {
+    "act": "angleLook:back",
+    "inFlight": "angleLook:side",
+    "shown": true
+   }
+  ],
+  [
+   {
+    "act": "angleLook:front",
+    "inFlight": "angleLook:front",
+    "shown": true
+   },
+   {
+    "act": "angleLook:side",
+    "inFlight": "angleLook:front",
+    "shown": true
+   }
+  ],
+  [
+   {
+    "act": "mv:reset",
+    "inFlight": "angleLook:back",
+    "shown": true
+   }
+  ],
+  [
+   {
+    "act": "angleLook:front",
+    "inFlight": "angleLook:side",
+    "shown": true
+   },
+   {
+    "act": "angleLook:back",
+    "inFlight": "angleLook:front",
+    "shown": true
+   }
+  ],
+  [
+   {
+    "act": "clearPick",
+    "inFlight": "angleLook:side",
+    "shown": true
+   }
+  ]
+ ],
+ "portrait": {
+  "area": {
+   "x": 17.1875,
+   "y": 137.25,
+   "width": 733.625,
+   "height": 232.703125,
+   "bottom": 369.953125,
+   "right": 750.8125
+  },
+  "line": {
+   "x": 110.5625,
+   "y": 374.75,
+   "width": 546.875,
+   "height": 46,
+   "bottom": 420.75,
+   "right": 657.4375
+  },
+  "tools": {
+   "x": 31.5546875,
+   "y": 434.015625,
+   "width": 704.890625,
+   "height": 56.1875,
+   "bottom": 490.203125,
+   "right": 736.4453125
+  },
+  "buttons": [
+   {
+    "x": 407.5,
+    "y": 374.75,
+    "width": 44,
+    "height": 46,
+    "bottom": 420.75,
+    "right": 451.5,
+    "act": "clearPick",
+    "text": "清除测量",
+    "hit": true
+   },
+   {
+    "x": 468.4375,
+    "y": 374.75,
+    "width": 63,
+    "height": 46,
+    "bottom": 420.75,
+    "right": 531.4375,
+    "act": "angleLook:front",
+    "text": "正视",
+    "hit": true
+   },
+   {
+    "x": 531.4375,
+    "y": 374.75,
+    "width": 63,
+    "height": 46,
+    "bottom": 420.75,
+    "right": 594.4375,
+    "act": "angleLook:side",
+    "text": "侧视",
+    "hit": true
+   },
+   {
+    "x": 594.4375,
+    "y": 374.75,
+    "width": 63,
+    "height": 46,
+    "bottom": 420.75,
+    "right": 657.4375,
+    "act": "angleLook:back",
+    "text": "转回",
+    "hit": true
+   }
+  ],
+  "number": {
+   "x": 110.5625,
+   "y": 374.75,
+   "width": 352.1875,
+   "height": 46,
+   "bottom": 420.75,
+   "right": 462.75
+  },
+  "overflow": 0,
+  "horizontal": 0
+ },
+ "contacts": [
+  {
+   "lift": 1,
+   "keep": 2,
+   "steps": [
+    {
+     "phase": "one",
+     "input": {
+      "type": "touchStart",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 237,
+        "y": 340
+       }
+      ]
+     },
+     "end": 1
+    },
+    {
+     "phase": "two",
+     "input": {
+      "type": "touchStart",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 237,
+        "y": 340
+       },
+       {
+        "id": 2,
+        "x": 308,
+        "y": 340
+       }
+      ]
+     },
+     "end": 2
+    },
+    {
+     "phase": "pinch",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 223,
+        "y": 340
+       },
+       {
+        "id": 2,
+        "x": 321,
+        "y": 340
+       }
+      ]
+     },
+     "end": 6,
+     "observation": [
+      [
+       127.0955169748608,
+       179.45132018901484
+      ],
+      [
+       238,
+       93.54867981098512
+      ],
+      [
+       348.90448302513914,
+       179.45132018901492
+      ]
+     ]
+    },
+    {
+     "phase": "lift",
+     "input": {
+      "type": "touchEnd",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 223,
+        "y": 340
+       }
+      ]
+     },
+     "end": 8,
+     "observation": [
+      [
+       127.0955169748608,
+       179.45132018901484
+      ],
+      [
+       238,
+       93.54867981098512
+      ],
+      [
+       348.90448302513914,
+       179.45132018901492
+      ]
+     ]
+    },
+    {
+     "phase": "first",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 2,
+        "x": 326,
+        "y": 345
+       }
+      ]
+     },
+     "end": 9,
+     "observation": [
+      [
+       126.39256401948583,
+       179.93450934480455
+      ],
+      [
+       238.0958401462492,
+       93.43581341514351
+      ],
+      [
+       346.6803016022627,
+       178.38416463441212
+      ]
+     ]
+    },
+    {
+     "phase": "continuation",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 2,
+        "x": 345,
+        "y": 374
+       }
+      ]
+     },
+     "end": 10,
+     "observation": [
+      [
+       126.94474406145757,
+       184.67846393996496
+      ],
+      [
+       240.945318567153,
+       96.60328790956049
+      ],
+      [
+       332.2244022783216,
+       164.38435952629357
+      ]
+     ]
+    },
+    {
+     "phase": "finish",
+     "input": {
+      "type": "touchCancel",
+      "touchPoints": []
+     },
+     "end": 12,
+     "observation": [
+      [
+       126.94474406145757,
+       184.67846393996496
+      ],
+      [
+       240.945318567153,
+       96.60328790956049
+      ],
+      [
+       332.2244022783216,
+       164.38435952629357
+      ]
+     ]
+    }
+   ],
+   "helper": "80497ef73599dc08f7c03a9080107e7d03409a414bdfc135a8f881b2ea40e40a",
+   "events": [
+    {
+     "type": "pointerdown",
+     "id": 18,
+     "kind": "touch",
+     "trusted": true,
+     "x": 237,
+     "y": 340,
+     "time": 25682.70000000298,
+     "held": true
+    },
+    {
+     "type": "pointerdown",
+     "id": 19,
+     "kind": "touch",
+     "trusted": true,
+     "x": 308,
+     "y": 340,
+     "time": 25738.5,
+     "held": true
+    },
+    {
+     "type": "gotpointercapture",
+     "id": 19,
+     "kind": "touch",
+     "trusted": true,
+     "x": 321,
+     "y": 340,
+     "time": 25793.90000000596,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 19,
+     "kind": "touch",
+     "trusted": true,
+     "x": 321,
+     "y": 340,
+     "time": 25793.90000000596,
+     "held": true
+    },
+    {
+     "type": "gotpointercapture",
+     "id": 18,
+     "kind": "touch",
+     "trusted": true,
+     "x": 223,
+     "y": 340,
+     "time": 25793.90000000596,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 18,
+     "kind": "touch",
+     "trusted": true,
+     "x": 223,
+     "y": 340,
+     "time": 25793.90000000596,
+     "held": true
+    },
+    {
+     "type": "pointerup",
+     "id": 18,
+     "kind": "touch",
+     "trusted": true,
+     "x": 223,
+     "y": 340,
+     "time": 26125,
+     "held": true
+    },
+    {
+     "type": "lostpointercapture",
+     "id": 18,
+     "kind": "touch",
+     "trusted": true,
+     "x": 223,
+     "y": 340,
+     "time": 26125,
+     "held": false
+    },
+    {
+     "type": "pointermove",
+     "id": 19,
+     "kind": "touch",
+     "trusted": true,
+     "x": 326,
+     "y": 345,
+     "time": 26192.10000000149,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 19,
+     "kind": "touch",
+     "trusted": true,
+     "x": 345,
+     "y": 374,
+     "time": 26456.10000000149,
+     "held": true
+    },
+    {
+     "type": "pointercancel",
+     "id": 19,
+     "kind": "touch",
+     "trusted": true,
+     "x": 345,
+     "y": 374,
+     "time": 26692.40000000596,
+     "held": true
+    },
+    {
+     "type": "lostpointercapture",
+     "id": 19,
+     "kind": "touch",
+     "trusted": true,
+     "x": 345,
+     "y": 374,
+     "time": 26692.40000000596,
+     "held": false
+    }
+   ],
+   "releasedPointer": 18,
+   "continuedPointer": 19,
+   "valid": true,
+   "magnification": 1.380281690140845
+  },
+  {
+   "lift": 2,
+   "keep": 1,
+   "steps": [
+    {
+     "phase": "one",
+     "input": {
+      "type": "touchStart",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 237,
+        "y": 340
+       }
+      ]
+     },
+     "end": 1
+    },
+    {
+     "phase": "two",
+     "input": {
+      "type": "touchStart",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 237,
+        "y": 340
+       },
+       {
+        "id": 2,
+        "x": 308,
+        "y": 340
+       }
+      ]
+     },
+     "end": 2
+    },
+    {
+     "phase": "pinch",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 223,
+        "y": 340
+       },
+       {
+        "id": 2,
+        "x": 321,
+        "y": 340
+       }
+      ]
+     },
+     "end": 6,
+     "observation": [
+      [
+       127.0955169748608,
+       179.45132018901484
+      ],
+      [
+       238,
+       93.54867981098512
+      ],
+      [
+       348.90448302513914,
+       179.45132018901492
+      ]
+     ]
+    },
+    {
+     "phase": "lift",
+     "input": {
+      "type": "touchEnd",
+      "touchPoints": [
+       {
+        "id": 2,
+        "x": 321,
+        "y": 340
+       }
+      ]
+     },
+     "end": 8,
+     "observation": [
+      [
+       127.0955169748608,
+       179.45132018901484
+      ],
+      [
+       238,
+       93.54867981098512
+      ],
+      [
+       348.90448302513914,
+       179.45132018901492
+      ]
+     ]
+    },
+    {
+     "phase": "first",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 219,
+        "y": 345
+       }
+      ]
+     },
+     "end": 9,
+     "observation": [
+      [
+       128.9465606542729,
+       178.53556332555183
+      ],
+      [
+       237.92331755856173,
+       93.43577035745871
+      ],
+      [
+       349.3973699395894,
+       179.77604587027193
+      ]
+     ]
+    },
+    {
+     "phase": "continuation",
+     "input": {
+      "type": "touchMove",
+      "touchPoints": [
+       {
+        "id": 1,
+        "x": 199,
+        "y": 374
+       }
+      ]
+     },
+     "end": 10,
+     "observation": [
+      [
+       143.90430037898955,
+       164.67459252187945
+      ],
+      [
+       234.92612696495445,
+       96.60283547959196
+      ],
+      [
+       349.2006490231762,
+       184.3649137488713
+      ]
+     ]
+    },
+    {
+     "phase": "finish",
+     "input": {
+      "type": "touchCancel",
+      "touchPoints": []
+     },
+     "end": 12,
+     "observation": [
+      [
+       143.90430037898955,
+       164.67459252187945
+      ],
+      [
+       234.92612696495445,
+       96.60283547959196
+      ],
+      [
+       349.2006490231762,
+       184.3649137488713
+      ]
+     ]
+    }
+   ],
+   "helper": "80497ef73599dc08f7c03a9080107e7d03409a414bdfc135a8f881b2ea40e40a",
+   "events": [
+    {
+     "type": "pointerdown",
+     "id": 21,
+     "kind": "touch",
+     "trusted": true,
+     "x": 237,
+     "y": 340,
+     "time": 28593.30000000447,
+     "held": true
+    },
+    {
+     "type": "pointerdown",
+     "id": 22,
+     "kind": "touch",
+     "trusted": true,
+     "x": 308,
+     "y": 340,
+     "time": 28689.30000000447,
+     "held": true
+    },
+    {
+     "type": "gotpointercapture",
+     "id": 22,
+     "kind": "touch",
+     "trusted": true,
+     "x": 321,
+     "y": 340,
+     "time": 28758.10000000149,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 22,
+     "kind": "touch",
+     "trusted": true,
+     "x": 321,
+     "y": 340,
+     "time": 28758.10000000149,
+     "held": true
+    },
+    {
+     "type": "gotpointercapture",
+     "id": 21,
+     "kind": "touch",
+     "trusted": true,
+     "x": 223,
+     "y": 340,
+     "time": 28758.10000000149,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 21,
+     "kind": "touch",
+     "trusted": true,
+     "x": 223,
+     "y": 340,
+     "time": 28758.10000000149,
+     "held": true
+    },
+    {
+     "type": "pointerup",
+     "id": 22,
+     "kind": "touch",
+     "trusted": true,
+     "x": 321,
+     "y": 340,
+     "time": 29038.90000000596,
+     "held": true
+    },
+    {
+     "type": "lostpointercapture",
+     "id": 22,
+     "kind": "touch",
+     "trusted": true,
+     "x": 321,
+     "y": 340,
+     "time": 29038.90000000596,
+     "held": false
+    },
+    {
+     "type": "pointermove",
+     "id": 21,
+     "kind": "touch",
+     "trusted": true,
+     "x": 219,
+     "y": 345,
+     "time": 29115.80000000447,
+     "held": true
+    },
+    {
+     "type": "pointermove",
+     "id": 21,
+     "kind": "touch",
+     "trusted": true,
+     "x": 199,
+     "y": 374,
+     "time": 29572.20000000298,
+     "held": true
+    },
+    {
+     "type": "pointercancel",
+     "id": 21,
+     "kind": "touch",
+     "trusted": true,
+     "x": 199,
+     "y": 374,
+     "time": 29852.40000000596,
+     "held": true
+    },
+    {
+     "type": "lostpointercapture",
+     "id": 21,
+     "kind": "touch",
+     "trusted": true,
+     "x": 199,
+     "y": 374,
+     "time": 29852.40000000596,
+     "held": false
+    }
+   ],
+   "releasedPointer": 22,
+   "continuedPointer": 21,
+   "valid": true,
+   "magnification": 1.380281690140845
+  }
+ ],
+ "events": [
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "mv:measure",
+   "t": 8356.60000000149,
+   "trusted": true,
+   "id": 2,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "mv:measure",
+   "t": 8359.70000000298,
+   "trusted": true,
+   "id": 2,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "mv:measure",
+   "t": 8368,
+   "trusted": true,
+   "id": 2,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "mv:measure",
+   "t": 8368,
+   "trusted": true,
+   "id": 2,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "mv:measure",
+   "t": 8381.20000000298,
+   "trusted": true,
+   "id": 2,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 9407.20000000298,
+   "trusted": true,
+   "id": 3,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 9407.60000000149,
+   "trusted": true,
+   "id": 3,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": "scene0",
+   "action": null,
+   "t": 9407.60000000149,
+   "trusted": true,
+   "id": 3,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 9408.80000000447,
+   "trusted": true,
+   "id": 3,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": "scene0",
+   "action": null,
+   "t": 9544.5,
+   "trusted": true,
+   "id": 3,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 9727.5,
+   "trusted": true,
+   "id": 4,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 9727.70000000298,
+   "trusted": true,
+   "id": 4,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": "scene0",
+   "action": null,
+   "t": 9727.70000000298,
+   "trusted": true,
+   "id": 4,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 9728.30000000447,
+   "trusted": true,
+   "id": 4,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": "scene0",
+   "action": null,
+   "t": 9744.70000000298,
+   "trusted": true,
+   "id": 4,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 10004.60000000149,
+   "trusted": true,
+   "id": 5,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 10005.40000000596,
+   "trusted": true,
+   "id": 5,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": "scene0",
+   "action": null,
+   "t": 10005.40000000596,
+   "trusted": true,
+   "id": 5,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 10008.20000000298,
+   "trusted": true,
+   "id": 5,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": "scene0",
+   "action": null,
+   "t": 10035.20000000298,
+   "trusted": true,
+   "id": 5,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 10490.40000000596,
+   "trusted": true,
+   "id": 6,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 10490.60000000149,
+   "trusted": true,
+   "id": 6,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 10490.60000000149,
+   "trusted": true,
+   "id": 6,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 10490.60000000149,
+   "trusted": true,
+   "id": 6,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 10507.40000000596,
+   "trusted": true,
+   "id": 6,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 11973.90000000596,
+   "trusted": true,
+   "id": 7,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 11974.10000000149,
+   "trusted": true,
+   "id": 7,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 11974.10000000149,
+   "trusted": true,
+   "id": 7,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 11974.10000000149,
+   "trusted": true,
+   "id": 7,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 11985.70000000298,
+   "trusted": true,
+   "id": 7,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 11986.90000000596,
+   "trusted": false,
+   "id": -1,
+   "pointer": ""
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 11987.70000000298,
+   "trusted": false,
+   "id": -1,
+   "pointer": ""
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 11988.30000000447,
+   "trusted": false,
+   "id": -1,
+   "pointer": ""
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 13059.5,
+   "trusted": true,
+   "id": 8,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 13060,
+   "trusted": true,
+   "id": 8,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 13060,
+   "trusted": true,
+   "id": 8,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 13060,
+   "trusted": true,
+   "id": 8,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 13080.5,
+   "trusted": true,
+   "id": 8,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 13088.20000000298,
+   "trusted": false,
+   "id": -1,
+   "pointer": ""
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 13092.20000000298,
+   "trusted": false,
+   "id": -1,
+   "pointer": ""
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 14322.5,
+   "trusted": true,
+   "id": 9,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 14323.60000000149,
+   "trusted": true,
+   "id": 9,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 14323.60000000149,
+   "trusted": true,
+   "id": 9,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 14323.60000000149,
+   "trusted": true,
+   "id": 9,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 14326.60000000149,
+   "trusted": true,
+   "id": 9,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "mv:reset",
+   "t": 14328.70000000298,
+   "trusted": false,
+   "id": -1,
+   "pointer": ""
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "syncPair",
+   "t": 17667.90000000596,
+   "trusted": true,
+   "id": 10,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "syncPair",
+   "t": 17673.60000000149,
+   "trusted": true,
+   "id": 10,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "syncPair",
+   "t": 17673.70000000298,
+   "trusted": true,
+   "id": 10,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "syncPair",
+   "t": 17673.70000000298,
+   "trusted": true,
+   "id": 10,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "syncPair",
+   "t": 17685.60000000149,
+   "trusted": true,
+   "id": 10,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "mv:measure",
+   "t": 17842.10000000149,
+   "trusted": true,
+   "id": 11,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "mv:measure",
+   "t": 17842.20000000298,
+   "trusted": true,
+   "id": 11,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "mv:measure",
+   "t": 17842.20000000298,
+   "trusted": true,
+   "id": 11,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "mv:measure",
+   "t": 17842.20000000298,
+   "trusted": true,
+   "id": 11,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "mv:measure",
+   "t": 17850,
+   "trusted": true,
+   "id": 11,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 18413.20000000298,
+   "trusted": true,
+   "id": 12,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 18413.40000000596,
+   "trusted": true,
+   "id": 12,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": "scene0",
+   "action": null,
+   "t": 18413.40000000596,
+   "trusted": true,
+   "id": 12,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 18413.90000000596,
+   "trusted": true,
+   "id": 12,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": "scene0",
+   "action": null,
+   "t": 18427.40000000596,
+   "trusted": true,
+   "id": 12,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 18770.40000000596,
+   "trusted": true,
+   "id": 13,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 18770.70000000298,
+   "trusted": true,
+   "id": 13,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": "scene0",
+   "action": null,
+   "t": 18770.70000000298,
+   "trusted": true,
+   "id": 13,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 18771.5,
+   "trusted": true,
+   "id": 13,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": "scene0",
+   "action": null,
+   "t": 18793.70000000298,
+   "trusted": true,
+   "id": 13,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 19021.10000000149,
+   "trusted": true,
+   "id": 14,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 19021.5,
+   "trusted": true,
+   "id": 14,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": "scene0",
+   "action": null,
+   "t": 19021.5,
+   "trusted": true,
+   "id": 14,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 19025,
+   "trusted": true,
+   "id": 14,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": "scene0",
+   "action": null,
+   "t": 19039.60000000149,
+   "trusted": true,
+   "id": 14,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 19565.60000000149,
+   "trusted": true,
+   "id": 15,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 19565.90000000596,
+   "trusted": true,
+   "id": 15,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 19565.90000000596,
+   "trusted": true,
+   "id": 15,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 19565.90000000596,
+   "trusted": true,
+   "id": 15,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 19575.70000000298,
+   "trusted": true,
+   "id": 15,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 19577.5,
+   "trusted": false,
+   "id": -1,
+   "pointer": ""
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 19582,
+   "trusted": false,
+   "id": -1,
+   "pointer": ""
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 21053.60000000149,
+   "trusted": true,
+   "id": 16,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 21063.5,
+   "trusted": true,
+   "id": 16,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 21063.5,
+   "trusted": true,
+   "id": 16,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 21063.5,
+   "trusted": true,
+   "id": 16,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 21080.10000000149,
+   "trusted": true,
+   "id": 16,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 23953.90000000596,
+   "trusted": true,
+   "id": 17,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 23956.80000000447,
+   "trusted": true,
+   "id": 17,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 23956.80000000447,
+   "trusted": true,
+   "id": 17,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 23956.80000000447,
+   "trusted": true,
+   "id": 17,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 23963.5,
+   "trusted": true,
+   "id": 17,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 25687.20000000298,
+   "trusted": true,
+   "id": 18,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 25754.30000000447,
+   "trusted": true,
+   "id": 19,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 25818.80000000447,
+   "trusted": true,
+   "id": 19,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 25820.90000000596,
+   "trusted": true,
+   "id": 18,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": "scene0",
+   "action": null,
+   "t": 26140.20000000298,
+   "trusted": true,
+   "id": 18,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 26140.40000000596,
+   "trusted": true,
+   "id": 18,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointercancel",
+   "scene": "scene0",
+   "action": null,
+   "t": 26703.10000000149,
+   "trusted": true,
+   "id": 19,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 26703.20000000298,
+   "trusted": true,
+   "id": 19,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 27356.10000000149,
+   "trusted": true,
+   "id": 20,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 27356.20000000298,
+   "trusted": true,
+   "id": 20,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 27356.30000000447,
+   "trusted": true,
+   "id": 20,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 27356.30000000447,
+   "trusted": true,
+   "id": 20,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 27382.40000000596,
+   "trusted": true,
+   "id": 20,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 28611.5,
+   "trusted": true,
+   "id": 21,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 28707.90000000596,
+   "trusted": true,
+   "id": 22,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 28784.70000000298,
+   "trusted": true,
+   "id": 22,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 28785,
+   "trusted": true,
+   "id": 21,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": "scene0",
+   "action": null,
+   "t": 29055,
+   "trusted": true,
+   "id": 22,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 29055,
+   "trusted": true,
+   "id": 22,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointercancel",
+   "scene": "scene0",
+   "action": null,
+   "t": 29859.90000000596,
+   "trusted": true,
+   "id": 21,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 29860,
+   "trusted": true,
+   "id": 21,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 30307.5,
+   "trusted": true,
+   "id": 23,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 30307.60000000149,
+   "trusted": true,
+   "id": 23,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 30307.60000000149,
+   "trusted": true,
+   "id": 23,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 30307.60000000149,
+   "trusted": true,
+   "id": 23,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 30328.80000000447,
+   "trusted": true,
+   "id": 23,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 32528.10000000149,
+   "trusted": true,
+   "id": 24,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 32551.10000000149,
+   "trusted": true,
+   "id": 24,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": "scene0",
+   "action": null,
+   "t": 33112.60000000149,
+   "trusted": true,
+   "id": 24,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 33112.60000000149,
+   "trusted": true,
+   "id": 24,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 33919.5,
+   "trusted": true,
+   "id": 25,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 33919.90000000596,
+   "trusted": true,
+   "id": 25,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 33919.90000000596,
+   "trusted": true,
+   "id": 25,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 33919.90000000596,
+   "trusted": true,
+   "id": 25,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 33931.10000000149,
+   "trusted": true,
+   "id": 25,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": "scene0",
+   "action": null,
+   "t": 35893.5,
+   "trusted": true,
+   "id": 26,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": "scene0",
+   "action": null,
+   "t": 35934.70000000298,
+   "trusted": true,
+   "id": 26,
+   "pointer": "touch"
+  },
+  {
+   "event": "webglcontextlost",
+   "scene": "scene0",
+   "action": null,
+   "t": 36157.10000000149,
+   "trusted": true,
+   "id": null,
+   "pointer": null
+  },
+  {
+   "event": "lostpointercapture",
+   "target": "#document",
+   "t": 36258.70000000298,
+   "trusted": true,
+   "id": 26
+  },
+  {
+   "event": "pointercancel",
+   "scene": "scene0",
+   "action": null,
+   "t": 36258.80000000447,
+   "trusted": true,
+   "id": 26,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 36857.80000000447,
+   "trusted": true,
+   "id": 27,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 36858,
+   "trusted": true,
+   "id": 27,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 36858.10000000149,
+   "trusted": true,
+   "id": 27,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 36858.10000000149,
+   "trusted": true,
+   "id": 27,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:front",
+   "t": 36875.30000000447,
+   "trusted": true,
+   "id": 27,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 39663.70000000298,
+   "trusted": true,
+   "id": 28,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 39668,
+   "trusted": true,
+   "id": 28,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 39668.20000000298,
+   "trusted": true,
+   "id": 28,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 39668.20000000298,
+   "trusted": true,
+   "id": 28,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 39681.80000000447,
+   "trusted": true,
+   "id": 28,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 41803.60000000149,
+   "trusted": true,
+   "id": 29,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 41803.70000000298,
+   "trusted": true,
+   "id": 29,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 41803.70000000298,
+   "trusted": true,
+   "id": 29,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 41803.70000000298,
+   "trusted": true,
+   "id": 29,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:back",
+   "t": 41814.80000000447,
+   "trusted": true,
+   "id": 29,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "sources",
+   "t": 42776.90000000596,
+   "trusted": true,
+   "id": 30,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "sources",
+   "t": 42779,
+   "trusted": true,
+   "id": 30,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "sources",
+   "t": 42779.10000000149,
+   "trusted": true,
+   "id": 30,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "sources",
+   "t": 42779.10000000149,
+   "trusted": true,
+   "id": 30,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "sources",
+   "t": 42784.20000000298,
+   "trusted": true,
+   "id": 30,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "choose3d:gpu",
+   "t": 43822.90000000596,
+   "trusted": true,
+   "id": 31,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "choose3d:gpu",
+   "t": 43823.20000000298,
+   "trusted": true,
+   "id": 31,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "choose3d:gpu",
+   "t": 43825.5,
+   "trusted": true,
+   "id": 31,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "choose3d:gpu",
+   "t": 43825.5,
+   "trusted": true,
+   "id": 31,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "choose3d:gpu",
+   "t": 43838,
+   "trusted": true,
+   "id": 31,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 46709.40000000596,
+   "trusted": true,
+   "id": 32,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 46709.60000000149,
+   "trusted": true,
+   "id": 32,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 46709.70000000298,
+   "trusted": true,
+   "id": 32,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 46709.70000000298,
+   "trusted": true,
+   "id": 32,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "angleLook:side",
+   "t": 46728,
+   "trusted": true,
+   "id": 32,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "clearPick",
+   "t": 46729.80000000447,
+   "trusted": false,
+   "id": -1,
+   "pointer": ""
+  },
+  {
+   "event": "pointerdown",
+   "scene": null,
+   "action": "mv:reset",
+   "t": 47357,
+   "trusted": true,
+   "id": 33,
+   "pointer": "touch"
+  },
+  {
+   "event": "gotpointercapture",
+   "scene": null,
+   "action": "mv:reset",
+   "t": 47357.5,
+   "trusted": true,
+   "id": 33,
+   "pointer": "touch"
+  },
+  {
+   "event": "pointerup",
+   "scene": null,
+   "action": "mv:reset",
+   "t": 47357.5,
+   "trusted": true,
+   "id": 33,
+   "pointer": "touch"
+  },
+  {
+   "event": "lostpointercapture",
+   "scene": null,
+   "action": "mv:reset",
+   "t": 47357.60000000149,
+   "trusted": true,
+   "id": 33,
+   "pointer": "touch"
+  },
+  {
+   "event": "click",
+   "scene": null,
+   "action": "mv:reset",
+   "t": 47365.70000000298,
+   "trusted": true,
+   "id": 33,
+   "pointer": "touch"
+  }
+ ],
+ "actions": [
+  {
+   "act": "angleLook:front",
+   "at": 10507.30000000447,
+   "frame": 111,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 111,
+     "time": 10510.30000000447,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "正视",
+     "frame": 118,
+     "time": 11111.60000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:side",
+   "at": 11985.60000000149,
+   "frame": 135,
+   "observed": [
+    {
+     "busy": null,
+     "text": "侧视",
+     "frame": 135,
+     "time": 12001,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:front",
+   "at": 11986.80000000447,
+   "frame": 135,
+   "observed": [
+    {
+     "busy": null,
+     "text": "正视",
+     "frame": 135,
+     "time": 12001.10000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:side",
+   "at": 11987.70000000298,
+   "frame": 135,
+   "observed": [
+    {
+     "busy": null,
+     "text": "侧视",
+     "frame": 135,
+     "time": 12001.10000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:back",
+   "at": 11988.20000000298,
+   "frame": 135,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 135,
+     "time": 12001.10000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "转回",
+     "frame": 141,
+     "time": 12607.5,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:front",
+   "at": 13080.5,
+   "frame": 158,
+   "observed": [
+    {
+     "busy": null,
+     "text": "正视",
+     "frame": 158,
+     "time": 13093.60000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:front",
+   "at": 13088.10000000149,
+   "frame": 158,
+   "observed": [
+    {
+     "busy": null,
+     "text": "正视",
+     "frame": 158,
+     "time": 13093.70000000298,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:side",
+   "at": 13092,
+   "frame": 158,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 158,
+     "time": 13093.70000000298,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "侧视",
+     "frame": 161,
+     "time": 13816,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:back",
+   "at": 14326.60000000149,
+   "frame": 181,
+   "observed": [
+    {
+     "busy": null,
+     "text": "转回",
+     "frame": 181,
+     "time": 14334.60000000149,
+     "w": 0,
+     "h": 0,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:side",
+   "at": 19575.60000000149,
+   "frame": 286,
+   "observed": [
+    {
+     "busy": null,
+     "text": "侧视",
+     "frame": 286,
+     "time": 19583.40000000596,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:front",
+   "at": 19577.5,
+   "frame": 286,
+   "observed": [
+    {
+     "busy": null,
+     "text": "正视",
+     "frame": 286,
+     "time": 19583.5,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:back",
+   "at": 19582,
+   "frame": 286,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 286,
+     "time": 19583.5,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "转回",
+     "frame": 290,
+     "time": 20317.80000000447,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:side",
+   "at": 21080,
+   "frame": 311,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 311,
+     "time": 21081.60000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "侧视",
+     "frame": 316,
+     "time": 21805.70000000298,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:back",
+   "at": 23963.5,
+   "frame": 379,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 379,
+     "time": 23965.20000000298,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "转回",
+     "frame": 383,
+     "time": 24608.70000000298,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:back",
+   "at": 27382.30000000447,
+   "frame": 479,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 479,
+     "time": 27383.5,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "转回",
+     "frame": 483,
+     "time": 28018.30000000447,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:back",
+   "at": 30328.80000000447,
+   "frame": 555,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 555,
+     "time": 30329.80000000447,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "转回",
+     "frame": 560,
+     "time": 31120.60000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:back",
+   "at": 33931,
+   "frame": 635,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 635,
+     "time": 33932.20000000298,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "转回",
+     "frame": 638,
+     "time": 34602.30000000447,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:front",
+   "at": 36875.20000000298,
+   "frame": 703,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 703,
+     "time": 36877.10000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "正视",
+     "frame": 708,
+     "time": 37520.10000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:side",
+   "at": 39681.80000000447,
+   "frame": 769,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 769,
+     "time": 39682.60000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "侧视",
+     "frame": 773,
+     "time": 40248.60000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:back",
+   "at": 41814.80000000447,
+   "frame": 805,
+   "observed": [
+    {
+     "busy": "true",
+     "text": "转动中",
+     "frame": 805,
+     "time": 41816.40000000596,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    },
+    {
+     "busy": null,
+     "text": "转回",
+     "frame": 810,
+     "time": 42386.10000000149,
+     "w": 64.828125,
+     "h": 46,
+     "overflow": 0
+    }
+   ]
+  },
+  {
+   "act": "angleLook:side",
+   "at": 46727.90000000596,
+   "frame": 910,
+   "observed": [
+    {
+     "busy": null,
+     "text": "侧视",
+     "frame": 910,
+     "time": 46738.10000000149,
+     "w": 0,
+     "h": 0,
+     "overflow": 0
+    }
+   ]
+  }
+ ]
+}

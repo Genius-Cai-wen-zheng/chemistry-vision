@@ -1,0 +1,3340 @@
+{
+ "version": {
+  "version": "1.0.0",
+  "build": "69350c6f0f146867",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "before": {
+  "version": "1.0.0",
+  "build": "228b2e9e54286732",
+  "sceneVersion": "75ca6398b267311f"
+ },
+ "status": {
+  "基准": {
+   "通过": 38
+  },
+  "项目": {
+   "通过": 11224
+  },
+  "附加反例": {
+   "通过": 11
+  },
+  "模拟性能": {
+   "通过": 8,
+   "失败": 16
+  },
+  "现场": {
+   "待实机验证": 8
+  }
+ },
+ "batches": {
+  "science50": {
+   "基准": {
+    "通过": 38
+   },
+   "项目": {
+    "通过": 4113
+   }
+  },
+  "classroom": {
+   "项目": {
+    "通过": 1481
+   },
+   "附加反例": {
+    "通过": 9
+   }
+  },
+  "模拟性能": {
+   "模拟性能": {
+    "通过": 3,
+    "失败": 9
+   }
+  },
+  "layouts": {
+   "项目": {
+    "通过": 644
+   }
+  },
+  "playback": {
+   "项目": {
+    "通过": 2273
+   }
+  },
+  "links": {
+   "项目": {
+    "通过": 239
+   }
+  },
+  "source": {
+   "项目": {
+    "通过": 108
+   }
+  },
+  "local": {
+   "项目": {
+    "通过": 648
+   }
+  },
+  "slides": {
+   "项目": {
+    "通过": 186
+   },
+   "附加反例": {
+    "通过": 2
+   }
+  },
+  "stability": {
+   "项目": {
+    "通过": 48
+   },
+   "模拟性能": {
+    "失败": 7,
+    "通过": 5
+   }
+  },
+  "export": {
+   "项目": {
+    "通过": 115
+   }
+  },
+  "media": {
+   "项目": {
+    "通过": 1369
+   }
+  },
+  "真机": {
+   "现场": {
+    "待实机验证": 8
+   }
+  }
+ },
+ "inputs": {
+  "课本、源数据或临时演示夹具": 76,
+  "发行清单": 338,
+  "与发行页图逐字节一致": 3,
+  "只保留输入哈希": 6,
+  "隔离复验的构建标记": 1,
+  "Linux x64": 1,
+  "Windows x64": 1,
+  "入口命令": 3
+ },
+ "supplements": [],
+ "changedCriteria": [],
+ "issues": [],
+ "files": {
+  "baseline": "bf2ad633e29b574cc10b4b6ced01e27c92be8d9929d25c13ef54bf6faeda7f36",
+  "models": "18145806a34634451c9a05bf83b0c1b7ddc2e6e17673b6f58977f05fc55f68c6",
+  "crystals": "ff56dcdf66ed1e8f077fef7c8ff46df0804c70a0b26ceadd1ac6dc9322d70d96",
+  "secondary": "b483667bd870cc2c675a0c78726b35ea2486637eb8c91f6c982c9bb17fd06fe0",
+  "crystal-pairs": "768762297d692c26ab05b19e0c6a97e1361c9d12ca7a1e1d858e2037ad3f0b09",
+  "material-values": "c96f50c5241fff66e8e73b47af954240fa1cd1ca599e22e574069b281f516be8",
+  "textbook-examples": "93fe3d1b19c693f7c1a9347f8e68936f54a6127dfe6ae786d664a7babf48d639",
+  "reactions": "fa46c2485a63c3a056ccf897ba6fdcd3f1a1dd3eb6e27a96452de95bfe954446",
+  "books": "96b1f49c4cfe85bc7597ae32752e3326b2594c0d1437e929df45e6aa5b8df2da",
+  "explore": "355c8c05d90f4bdbc66b60b969c7aa2d76284c5baf1ff0665c7f8eafafea5d3b",
+  "board": "71170308e7ed940b15812eea7d91f965dc176561bfb561ee46b2a4b14bcc4a76",
+  "conditions": "16039de7dc762d010143a3a577087626d890f4ee079d926b523e5eb8ef986c1e",
+  "categories": "34248424c4d19abe8081abd960510e04d60fe8900b467fc60424914b0b52c8c0",
+  "monomer": "7cc69abde918e5cd10c0b480e6d34e7192ad75e07305b1cf12511bcaa836824e",
+  "diagram-labels": "751f656d0cd0fb6c758f10b0edc4daf15c5bd7a957d336952051b104d83df168",
+  "dynamics": "60e0b2765d852bd901aa9695b2357df1956a61eab3444b6d9f32369067218910",
+  "crystal-touch": "fafec0cb9d82127bdcba092ccaf66712f3b44cc5891617c4132f64f6f38ffcc7",
+  "ice-ih": "1bb0cd76eefd04c0449c09b4c0d03577f56eb3fd921a970ffc0c0391c5591476",
+  "lattice": "33e202daa00596c7a69632f86ef29273447773db8437c46b8eaccddef9eec715",
+  "units": "957e30514353702f709392aae143393e3f9eab06887b853c2e24fba7b0b45e73",
+  "fragment-touch-webgl": "6f0e997624d3112fc8b4c570957894447a65837abd03d7b367b41f73430ffdc8",
+  "fragment-touch-auto": "fd6b3bc9c4282c28b69f48510913f91b6071a6b2a01a88d6fa679d8df31c561a",
+  "readouts-webgl": "509d2eb1f0d259983bd795e5b677640788c4df192b4c1698ae435b2f485b4ed6",
+  "readouts-auto": "a315a5817109724c5312eab0e6b316cc58481f2b3e752c752e5f745443f84528",
+  "solid-readings-webgl": "493c23fe616d5e5326830c6f169be9ab70960c7bd9bbfd75f8d9311c8e207002",
+  "solid-readings-auto": "c64978d2621c1ffcaddaaf7e72542935e0d695d492c8cb81d2471564b0f49a5c",
+  "field-export": "5225bc1144a2172d12eab6169e67b699d456c6bb0139eb6f48618c0df67dbc7f",
+  "simulation": "41238b505baee9f2ded9076f70b8bc3ad7880a4e2ca1553d37fd8172fa4d2a18",
+  "browser-modes": "f18aa15c0b0d54f186f41a9bcb7049b2914bd6e6e7cd60b042fc3f3aed362229",
+  "renderer": "0987972433353b65fb980df7078e63b3e69c817ad4c06a3e9ab67e4963b24c51",
+  "depth-auto": "a35f9bb9ccd617847016d66ee5cd89af446b58f15ed8ce95d949f6a5f635b523",
+  "depth-canvas": "8042f1e03ca9b455ec7f53921d6cd2db744eeed78969c466bb80b08c18da3446",
+  "depth-webgl": "be0918c25c4f0f0d382fe637aeb649f52da861a2c262c3e76a71198978e55829",
+  "mesh": "27deb854cf64f400cbad5ca02192ef697793d4e376b61e33985c0ecaa8819709",
+  "library": "3db956a5b7392aaa856c65470cb6c205a0c04dad0e80d12e113f7c24a3b53c6e",
+  "layout": "11035ff437e07ff23c12792ae1c96ff296508be0726e7b4609ec39d33862192b",
+  "overlays": "6bb377241f105a587a5b90c611ce67b3a662235382db79f28c5e483ab77ebd59",
+  "sweep": "69b5fabc3b783381622f863170c27040355d6e750eb23638b4a2a325d93693ad",
+  "semantics": "06583c34e6cd7c4768168adfbd638e6266a47eeefc3287ef4b82f1409a85cd34",
+  "panels": "7ae5d47e979891f843eecb0101aad85cd229eafab7d85fd942c5d15bb14c39dd",
+  "review-sources": "d34767dfaf98fdc97c5484a30639abce8b096c88ac6e00ca2efa2b1502ab8c4d",
+  "step-pages": "c9bfc639d7b2a26d20c25ef0d60e348523f2d4f573a7087a29a5242f70a17ef5",
+  "step-html": "66dc5a8610f3329c0f580241303726a9489988636328861e06f07f40ad70b2b0",
+  "printed-pages": "832c4dee1e08151310d67f34d4f27041d3d63fef3a1a21a80531bcfab17c33a1",
+  "launchers": "4196fd98916638e43675d25d97e74ccbc52b4a3fb654295e572565459fe4ea64",
+  "lesson-files": "e1e0423395f977fea360b165efbedd776ca195ba2ea49e7fe3564ab5f53d6d36",
+  "lesson-layout": "2dccf04863291bebd3c84fe70f9c4fe0e8b35147ef3f707eb5d1e2034461875f",
+  "lesson-offline": "61824cd38781a11e27829e8ae630daaadbe6a9708b497671615cff91621727d1",
+  "lesson-touch": "1534f6c232411d1fdc63d3b767606684d290beb8c2e1af80242a53959602bd25",
+  "pen-repeat": "38d28f0e8be54474d9164751358d6d08e8dc94bbee641ddb857acbac77a48d62",
+  "pen-guards": "d8d78ea9b57bc0586a58e5fe5ed146f75fabd31f1829bac826dc1182ce7457e5",
+  "pen-actions": "5b569cdb1516aedc4dbaf4714382328fbb9a8e8d35b022361005a337b5f6472f",
+  "pen-noclick": "021880247a5d52af824efca1a54df7f0bf9187f22b8205c7cac641b5cef28bba",
+  "touch-auto": "5dc39965222a870dad3ec5bdc4856eb436381df9c91ec06e1fd6016c9e8ccbfc",
+  "touch-canvas": "0b85d918ffb1c44972e2c7e2a895d178123242168119f040d65659a3e4dca3a0",
+  "touch-webgl": "fc4a54fc1eff6779f360876283c5c75883ba1836f9ce9798bfe5c7cce74ff971",
+  "presentation": "663820a9b8cb99416f7db8e89041cb1e3b62f136fb534e76d0bddf507addf578",
+  "portable": "6679b9e275e97f86c924cecd93dcb661ab1bbf040a1749ca236642994bf3aac6",
+  "step-references": "5dfe9108a9272d354601729aca6edf672db71f8377c37425605672c938471f8c",
+  "inline-export": "6ebe40543b79e68dd85622bb34600c1d825a9f8a0783719eb25455ccbc153034",
+  "inline-view": "2a87c9b50f73490dd84a3c7737f39e2c085303d59d02f17a0e27bc2f0ae2e6c6",
+  "inline-gestures-auto": "1d785765398fe4c46909ccf3b0859ea9010150bdc99e3189879c448594415807",
+  "inline-gestures-canvas": "956a39a24328ce2cef4e9d96228fb364f7cc3f9ac0047ddfdb90bccbc431445a",
+  "inline-gestures-webgl": "e8394ef27bc15a4dc7287a86a9e2541afd16f628c337870aa4d0340a45a6f053",
+  "app-pen": "ce589f9d6ccec18543b7e26bf719f6329ff1ab2b165e946a5ed58df67c31b75f",
+  "app-fast": "ca6aa3c8c1c722b8cab7a9dc5315782b2b6d9ad31bad7b79880b050e0e2ab200",
+  "media": "9cf3d4a2802eec83006a84a7ff37ab6552df8fc3d3c3ff2ad0468837c7eff593",
+  "cold-recheck": "08b4d713a4f1b2e6b483f16ef9ccc438ef20c3fe3c46e32f10823b99dbc959a3",
+  "overlay-replay": "c9e09555068c476ff77e662e081f0b0fbb4c4193ab5fd5c44db7d1124d607ca9",
+  "scope-boundary": "64d543dd27dd89d6cfa7631944cd188f4214cf3e129d8f171cbb65e1ed26046e",
+  "organic-entry": "e2aada9a3dc7277cf711c09e920a5821e0e25a0c14feb15c0a0b5aa92f99630f",
+  "service-speed": "857ef2380e8a80d5c38a6246096dd58510bed9bf9e2cf4c1821743861309b5bf",
+  "on-site": "324a71d604b140cc0662622ae13bd09712e7df0d00fb9c0e9523272c491577b5"
+ },
+ "scriptIds": {
+  "crystal_pairs.py": "db59ab9b1f73553704490b63a80abcda9b4f6a61aee5920c407f55952fe37ee5",
+  "fragments.py": "316ca6b40e0a4f0d4088c8dd6103863121f60e06157454f16744e14944881510",
+  "nist.py": "fcfee2bfb17b00d6741e84cf8aba9a856fa0ea76fc0fbead857dfc62599d830b",
+  "crystal_data.py": "e4b778a508e2a5e813bc71afd53794888dd8127e51ed58511592295883450661",
+  "pair_basis.py": "0b809626fe29bec89d4d69cd10d8ab29f9414404b368759eda2d3beb9030c00b",
+  "public_data.py": "a27229acbc41bcd4833f7628d7676c57aed13d4600cfbf58a46f29a892225bc1",
+  "crystals.py": "c8c15c4e7e95b4d54b976f0687f05b525eb27ba47a394d4a3407084cf30245ad",
+  "models.py": "1c53cc57328bfa43d8ea9f0847924686f01779c4b4bf5acc21cc3c47ee62d991",
+  "checks.py": "fbd6eb20fdcfa85fe9f8eea0d5d929a028cf46090e3296615f662532970eebb5",
+  "evidence.py": "7d1aca66483d4bba7f009374af96be80e720004c3d1f97a4ed6afccbf616d2ab",
+  "secondary.py": "df3c14d425616cebcba7137d69820974b82088786d811a0e58e4a72ceef0807e",
+  "material_values.py": "bb8fc3aec5446d55b775c141747e21d322fe5e5706cf593cf6776f69559a388c",
+  "textbook_examples.py": "ff873cd651fa76058d4125712b25aec2e6bf65bdedf71c5f4f5fb78fe186dedc",
+  "reactions.py": "a3762f6b9e7beee8e5df313c4af236156d9f235584345726a8b458bdf32f621f",
+  "books.py": "0d6b97a4d62908b777f7fe698e0557d6ddd2a6e4b3d31b4bfec019b51268969a",
+  "explore.py": "99b40e1921a0ce392bbbb52e10204aefc186e4e8edeedf5685862f6116d8cb12",
+  "screen.py": "acabe0c4d4efc74fba113293b4da2961fb1f89c631d39cc816a11c76eedf865f",
+  "board.py": "df77ac67166231293e16316677f0990ae72cc93a50e5a73ca94d5d61ceb6cbf8",
+  "baseline.py": "6fc8fb4e4588fcb37634627cb90deb1101df793cae2b011662d9aea65a6cacf5",
+  "touch.py": "d8f7c46689ae9e0d5c8936ce6656788d381aba671dd8638238a91e4cfd682712",
+  "conditions.py": "30b277f8cefc5aa10ef60e39581cee2cf5acd191d3f884a39a2e038b8854c952",
+  "categories.py": "7b38d1be1fd5b704748a0a90da9efef88c60de9270be87346bf10bd21a349621",
+  "panels.py": "863726e428f0f318834ebe2c6a8afadf18f1eb4a91d45fb5d9c15d46dc907841",
+  "monomer.py": "4810be4c89e136ecbf431f301eb12e5abbe3eea08b769beca3b483a170f509ad",
+  "step_pages.py": "66af3eb8eccd62eb6ad752791c607c85b420a4f1258af3a120cbc4904adcf07c",
+  "diagram_labels.py": "1d57d943148402b76c41a47b15518f41985aceea7a6b7378115e9d256b057122",
+  "review_sources.py": "fedeed7a4c8349c5410d40c374399b9f429bc5a45f7e65cc935afdcfbbba64ba",
+  "dynamics.py": "c6dcdeeb5494def653293109a83fe6592b45327a3c96d770250bf817665ea98f",
+  "crystal_touch.py": "dba7381ca3e9d73272f8f452b334c1e0f54fa0b6f8c0600b9136b0103ebe9b6b",
+  "ice_ih.py": "98c3100706f9aa59c380bc4a70700f8c59d1fff36e7ee5f3387d92a617c1b70d",
+  "lattice.py": "eda3d135db2eb718d0adaf88a68d4794452fb0853b31f829a37149821741b8d1",
+  "units.py": "018c9ef2a45596702e687b6505699e6136dad54719029e74add8c89c4e6803f1",
+  "crystal_measure.py": "ef07cb161485607399fbf7fdec037cdfd69717033d630ff73da161db7dce035b",
+  "depth.py": "2d351d3d5dcb9a58db46b58d47514fdc60f16606b074e5b912ce101d3d62013f",
+  "readouts.py": "77b01231bc442e570b584a19f50c586ae525e0f7f88550df9940682e9007bafc",
+  "solid_readings.py": "1e76de48eb25deee4ab31f89b9ee15ed43eb4c018d1aaa6664b898a1f4b4e06f",
+  "field.py": "4cc09633bbd5237e89b9dda8de5d0263115e5f5b17cb8233f0e8cf5a75abf8d3",
+  "field_export.py": "3e4bbbd24fd6edbeae231b923ed0325c67f97af24dac8f8794541299bfaa47de",
+  "publish.py": "8bdc484244eb8c20856b66dea31d9e6902269a2a424f310f121cd3372db232c1",
+  "renderer.py": "dc4b1fd99d91f3b82f32f72b982203beeb165949c62a836d409533d0a3c0775d",
+  "browser_modes.py": "6a0cb44db873b4712ab667a47c6c672acc49225371d6cd01ccf887b575286335",
+  "mesh.py": "385f5fb267d92d5e327b35f8deb8f1477e5f545546fe78b639ee2de2b567f4ac",
+  "library.py": "1287025d3b2dfe608a7e13050381603e3478cabf9e701274d9fa579dc873c4bb",
+  "layout.py": "60c64b4f06cd25a616a44f8455ea5c0620bb75c3d42ce2284614ac763fb1983f",
+  "overlays.py": "1a13d088f187794da64e6d675dfd8990ca61c25f195f0123cc655bcd32e0801f",
+  "sweep.py": "af7fb9283afd435c48b13f32e784b1aab7a0f90ea67d01d6b39c270428702d07",
+  "semantics.py": "1bfb0ff9e71880f3bed17656882fb3dc65a88893ce8d663ca56ab6a871ad7c4b",
+  "step_html.py": "1bb6488654dbf66e63cad72b5953c07dd6c03950322cfc48f5c861d371584856",
+  "printed_pages.py": "12abd67ad18d6f6c5aaad95a0b51cee84be14c9fd420c1bffcbe5abe69fc8b7b",
+  "launchers.py": "8c489e68a333854c8685b83c09f1425025a603764ea58ed3622d212f37bf3ece",
+  "movie_stream.py": "f5e6bdfb434fa20c8e78681027539b68b3164c0869da2995467907df2c534400",
+  "lesson_files.py": "aafc630c831a4411f06271ac36aff75c136ed4e2f46662c5263a1b7404f3338b",
+  "lesson_touch.py": "6dd01d618cccea505329e52a19c4e5e2f8b767538a00088dee82df7f7aa807c4",
+  "lesson_layout.py": "c315fa4d1380876716ab099c320cd2f4b6faf6aa52de4be13f2862f7b10862dc",
+  "lesson_offline.py": "fc1088cefb7b92bb13106a73b1479139d2236485ce8ea640117c6133e116b7bd",
+  "pen_repeat.py": "810179584d7bf5f92b2cfb727577358bac48f5702de3e1496d3b83d7ac3e78d2",
+  "pen_guards.py": "eac74815daac153e9ccc3b2e6d396a53430b509ad767ee090a6db4cae9eca5ff",
+  "pen_actions.py": "069f61cddaa3a6d33368ac303765f969abeb77924ea5dffd6bb4c4083e939f82",
+  "pen_noclick.py": "9f3d5addc272e5fbc109118cc3d28821271e8894e5cefdca0a158a0184d108d8",
+  "presentation.py": "c25317f36ac34e7c9f0282dfbb61c787672f09eea46362a722cf02f0ad92f869",
+  "portable.py": "023b6e8ef7a98887cce1fb591ff5265e06a09e25e8cf7dec41a7dea67405b8ac",
+  "step_references.py": "a3f85f4f67899d09b1675f470037cdea6c4411a3aaa32147523bb9f94f3d26bf",
+  "inline_export.py": "10ee641da562d7cccbd198b1e6f66300a92a6567117b9d5c0f1d403134b5ee52",
+  "inline_view.py": "33613eda4259912a85c7a3af709e021c21458f5063f5cd511be8a9a2a60fbc98",
+  "inline_gestures.py": "71c595385fdebda5643529b45e5a5c6b0a17d2ac3a36d01a1d4408d460e6354f",
+  "app_pen.py": "812e70a04770ba0e8f93638448444c3450050d90eaf9a2297ae50bad699639b4",
+  "app_fast.py": "5bd8b8bbaa7fd4b837aae452b559e3b56327be0c361766852229fd451f20d5ed",
+  "media.py": "70a48e54f75aca625f14581159a7b1a12fa36a5c527823d3a581079c47ae2f97",
+  "cold_recheck.py": "6398804944bdd890dc9dbd61ae492c29d89fcdcbd4e8ab127e1e2c6e63ab2233",
+  "overlay_replay.py": "8725e5d117f351e08bcbd8b34d09df6b7209fb7093f107e92de8e8a8a0a4635b",
+  "scope_boundary.py": "a994933e50d266d73e61a9e358e2ec5fe7f6c0ea7d07a0a4f3d4668eabdc47b3",
+  "organic_entry.py": "6a512d063c5ff8d1471601843aa9a5f18cea5bb89577760b03ce4d20c09b3cde",
+  "service_speed.py": "021168be866610fd40abc074a1ce94710ca835342d975889703b959a1bf2157e"
+ },
+ "joinedPageSets": true,
+ "historyResults": {
+  "通过": 181
+ },
+ "stepDetails": {
+  "cross": 180,
+  "home": 254,
+  "workedSteps": 219,
+  "courses": 107,
+  "crossCourses": 68,
+  "workedCourses": 46,
+  "steps": 434,
+  "bothButtons": 868,
+  "sha256": "3e871ed55439863a236de17565d256e1b9bf71a65bb2778c457cb069ef7982f9"
+ },
+ "extraPageControls": {
+  "page-control": {
+   "index": "r50-page.json",
+   "shots": 64,
+   "source": "db51b7be092722ccae671d31e8d08c3ec661fd5473055219c4ed8f2853b0db24",
+   "cases": {
+    "chromium-1366": {
+     "verdict": "通过"
+    },
+    "chromium-1024": {
+     "verdict": "通过"
+    },
+    "chromium-1920": {
+     "verdict": "通过"
+    },
+    "chromium-3840": {
+     "verdict": "通过"
+    },
+    "firefox-1366": {
+     "verdict": "通过"
+    },
+    "firefox-1024": {
+     "verdict": "通过"
+    },
+    "firefox-1920": {
+     "verdict": "通过"
+    },
+    "firefox-3840": {
+     "verdict": "通过"
+    }
+   },
+   "checks": 56
+  }
+ },
+ "assets": {
+  "assets": 1369,
+  "kinds": {
+   "mol": 414,
+   "solid": 24,
+   "cloud": 7,
+   "compare": 208,
+   "demo": 210,
+   "board": 17,
+   "table": 1,
+   "extra": 488
+  },
+  "groups": {
+   "sweep": "逐页打开",
+   "media": "媒体检查",
+   "models": "模型坐标或组合",
+   "semantics": "分子语义",
+   "units": "GLB 单位及出处",
+   "solid-readings-auto": "自动绘制点测",
+   "solid-readings-webgl": "WebGL 点测",
+   "explore": "探究图解",
+   "step-references": "探究分步出处",
+   "panels": "探究回放"
+  },
+  "assetCount": {
+   "sweep": 1369,
+   "media": 1369,
+   "models": 646,
+   "semantics": 414,
+   "units": 438,
+   "solid-readings-auto": 24,
+   "solid-readings-webgl": 24,
+   "explore": 488,
+   "step-references": 488,
+   "panels": 488
+  },
+  "recordsCount": {
+   "sweep": 1369,
+   "media": 1369,
+   "models": 646,
+   "semantics": 414,
+   "units": 438,
+   "solid-readings-auto": 96,
+   "solid-readings-webgl": 96,
+   "explore": 488,
+   "step-references": 488,
+   "panels": 488
+  },
+  "sha256": "6af0d1c9e4257ada5b7c2ee56ac9057b23af9dd0142f9e0dceb4b68fc2221980",
+  "scienceSha256": "1900b2d20132431ad93930564b2d52cc8ae3e7a262d1fad15dbca057135dc6de",
+  "librarySha256": "1f257baf7a1207362c9de7fb3864c10bd6d8ee1d4edd48e3a7997e71811a065b"
+ },
+ "priorCoverage": {
+  "原件相同，保留旧测": {
+   "prior": 6292,
+   "direct": 6292,
+   "passed": 6292,
+   "failed": 0,
+   "missing": 0
+  },
+  "R49 实际复跑": {
+   "prior": 945,
+   "direct": 945,
+   "passed": 945,
+   "failed": 0,
+   "missing": 0
+  },
+  "本版未直接复验": {
+   "prior": 3987,
+   "direct": 3987,
+   "passed": 3987,
+   "failed": 0,
+   "missing": 0
+  }
+ },
+ "media": {
+  "version": {
+   "version": "1.0.0",
+   "build": "69350c6f0f146867",
+   "sceneVersion": "75ca6398b267311f"
+  },
+  "distribution": "5cf1a4efa0e6f078f8b86cb4f0248256bcaa4818b181c3edfc4f84152219439e",
+  "gallery": {
+   "referenced": 11472,
+   "byType": {
+    ".svg": 3400,
+    ".webp": 6273,
+    ".mp4": 663,
+    ".json": 698,
+    ".glb": 438
+   },
+   "formats": {
+    "html": 1369,
+    "png": 1369,
+    "glb": 646,
+    "json": 653,
+    "mp4": 663,
+    "svg": 493,
+    "steps": 698
+   },
+   "frames": 3535,
+   "unreferenced": []
+  },
+  "galleryFiles": 11472,
+  "galleryAssets": 1369,
+  "sources": {
+   "raw/media.json": "9cf3d4a2802eec83006a84a7ff37ab6552df8fc3d3c3ff2ad0468837c7eff593",
+   "raw/lesson-files.json": "e1e0423395f977fea360b165efbedd776ca195ba2ea49e7fe3564ab5f53d6d36",
+   "control/media-extra.json": "a14025d8c000c6466870006ffc1dca5f5ae7fcfcf6e9d63c0d80d25b00342684",
+   "control/distribution.json.gz": "2414eb00c9d9d6c4dd73ac308a927b15fc5c80fdab94b40ceb6f752d5500b5c3"
+  },
+  "videoFiles": 663,
+  "metadataFrames": 130609,
+  "durationS": 5378.5,
+  "samples": 10755,
+  "fewestDistinct": 16,
+  "minLight": 174.21,
+  "minRange": 99,
+  "resolution": {
+   "960×960": 445,
+   "1920×960": 208,
+   "1440×810": 10
+  },
+  "sidecarRechecks": 3,
+  "extra": {
+   "page-payload": 778,
+   "cover": 5,
+   "preview": 4874,
+   "ppt-glb": 28,
+   "ppt-png": 48,
+   "ppt-svg": 12,
+   "bundle-mp4": 3,
+   "bundle-glb": 876
+  },
+  "extraFiles": 6624,
+  "flat": [
+   "pages/4/142.js"
+  ],
+  "flatPageSource": "3efda7718388f8326126b7fec6e8e7807fdb740e0bfd64a42b0b5c0dd9f89439",
+  "uniqueUnpackedWebP": 11152,
+  "pageImages": 778,
+  "reuse": false,
+  "mediaRows": 18096,
+  "streamRows": 666,
+  "mediaSHA": "4d9de8d26688d42b105e324a8d140c72b735c3be521f23f07570331b4e3f381b",
+  "streamsSHA": "59f53d11d57e26b8a4b9e3221a1adf382f95b516984f8dde9c4990cceac0f626"
+ },
+ "measurements": {
+  "measurements": 128,
+  "groups": {
+   "fragment-touch-auto": 28,
+   "fragment-touch-webgl": 28,
+   "readouts-auto": 12,
+   "readouts-webgl": 12,
+   "solid-readings-auto": 24,
+   "solid-readings-webgl": 24
+  },
+  "paired": 64,
+  "sha256": "31b595e49d80a4084298aedd486d91d5d2f9c0f4b5774bd1f0ebff93d37f1634",
+  "modelSha256": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e"
+ },
+ "screenshots": {
+  "indexed": 787,
+  "unique": 673,
+  "bytes": 167479235
+ },
+ "rawSha256": "5daad5c8f206042e55c798a39db0fe9e57dae8416cd58fbe4c917613e1f64c22",
+ "continuation": {
+  "原触控项目": 6,
+  "补测": 6,
+  "诊断反例": 6
+ },
+ "camera": {
+  "version": {
+   "version": "1.0.0",
+   "build": "69350c6f0f146867",
+   "sceneVersion": "75ca6398b267311f"
+  },
+  "reports": [
+   "supplement/angles-4k.json",
+   "supplement/angles-contact.json",
+   "supplement/angles-cpu.json",
+   "supplement/angles-files.json",
+   "supplement/angles-firefox.json",
+   "supplement/angles-fragments.json",
+   "supplement/angles-gpu.json",
+   "supplement/angles-sites.json",
+   "supplement/angles-transition.json"
+  ],
+  "sourceSHA": {
+   "angles-4k": "e759be63825dd62bb847e3d0dffd33fff41352b81ababa942261376506bfb3cf",
+   "angles-contact": "a7f4f6517d5f3b1305bd8fdc1a3029dd58e6e83e5e1350ced07d41577a9aca0b",
+   "angles-cpu": "e45fe9f8a4e39bb62da2d0a4e723c86d7a50851bb8b91da078fa19e685942659",
+   "angles-files": "e46ff2f23d96ad84623d87c6ef537da6973c06afe520241c22269cc82d456b8b",
+   "angles-firefox": "da95941f8e6c9ffbbc3b1b804216aa7a6c16469095aa81ccf7f5e22bbbf0bc06",
+   "angles-fragments": "1eb47ef5a4fdf55924070eff6722c3f1701383c5b08636f4a8b5f04bda711adc",
+   "angles-gpu": "fde2523ab844a9614ac8b1b6bcd702cfdaaac4a46faefc2cfbad3c4f7f449436",
+   "angles-sites": "120f8be90ee1cf73ad98700756f0b40547588f6ce49f993eae25cb4d027ab35e",
+   "angles-transition": "5174e511e35c0e288f3c17cfd95c3d77b98e974f2b1434c9e68a94da83118fcc"
+  },
+  "levels": {
+   "P0": {
+    "通过": 79
+   },
+   "P2": {
+    "通过": 40,
+    "失败": 42
+   },
+   "P1": {
+    "通过": 14,
+    "失败": 9
+   }
+  },
+  "counts": {
+   "angles-4k": {
+    "通过": 4
+   },
+   "angles-contact": {
+    "通过": 4
+   },
+   "angles-cpu": {
+    "通过": 32,
+    "失败": 2
+   },
+   "angles-files": {
+    "失败": 2,
+    "通过": 11
+   },
+   "angles-firefox": {
+    "通过": 15
+   },
+   "angles-fragments": {
+    "通过": 17,
+    "失败": 13
+   },
+   "angles-gpu": {
+    "通过": 35,
+    "失败": 15
+   },
+   "angles-sites": {
+    "通过": 15,
+    "失败": 15
+   },
+   "angles-transition": {
+    "失败": 4
+   }
+  },
+  "failures": [
+   [
+    "angles-cpu",
+    "3840x2160-H2O",
+    "P1",
+    "触控与显示 {'selected': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']], 'front': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']], 'side': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']], 'back': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']]}"
+   ],
+   [
+    "angles-cpu",
+    "3840x2160-double-left",
+    "P1",
+    "触控与显示 {'selected': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']], 'front': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']], 'side': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']], 'back': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']]}"
+   ],
+   [
+    "angles-files",
+    "standalone",
+    "P1",
+    "触控与显示 {'selected': [['H·#2 — C·#1 — H·#3\\u3000空间角 109.5°', '内容可能溢出']], 'front': [['H·#2 — C·#1 — H·#3\\u3000空间角 109.5°', '内容可能溢出']], 'side': [['H·#2 — C·#1 — H·#3\\u3000空间角 109.5°', '内容可能溢出']], 'back': [['H·#2 — C·#1 — H·#3\\u3000空间角 109.5°', '内容可能溢出']]}"
+   ],
+   [
+    "angles-files",
+    "sidecar-V04",
+    "P1",
+    "触控与显示 {'selected': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']], 'front': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']], 'side': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']], 'back': [['H·#2 — O·#1 — H·#3\\u3000空间角 104.5°', '内容可能溢出']]}"
+   ],
+   [
+    "angles-fragments",
+    "solid-NaCl-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-NaCl-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-CsCl-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-CsCl-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-C-cut/hint",
+    "P2",
+    "当前可见 2 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-Fe-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-Fe-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-Si-cut/hint",
+    "P2",
+    "当前可见 2 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-BaTiO3-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-BaTiO3-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-MgO-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-MgO-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-fragments",
+    "solid-SiC-cut/hint",
+    "P2",
+    "当前可见 2 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-gpu",
+    "interrupt",
+    "P1",
+    "未观察到转动中状态，须补试"
+   ],
+   [
+    "angles-gpu",
+    "two-H2/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-N2/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-O2/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-Cl2/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-HCl/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-HF/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-CO/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-NO/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-ClO/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-F2/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-Br2/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-I2/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-HBr/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-gpu",
+    "two-HI/hint",
+    "P2",
+    "双原子模型提示继续点第三个原子。"
+   ],
+   [
+    "angles-sites",
+    "solid-NaCl-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-NaCl-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-CsCl-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-CsCl-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-C-cut/hint",
+    "P2",
+    "当前可见 2 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-Fe-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-Fe-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-Si-cut/hint",
+    "P2",
+    "当前可见 2 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-Mg-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-Mg-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-BaTiO3-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-BaTiO3-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-MgO-inside/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-MgO-cut/hint",
+    "P2",
+    "当前可见 1 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-sites",
+    "solid-SiC-cut/hint",
+    "P2",
+    "当前可见 2 个粒子，已全部选完，仍提示继续点选。"
+   ],
+   [
+    "angles-transition",
+    "Canvas-interruption-tap",
+    "P1",
+    "未成功选中三个原子"
+   ],
+   [
+    "angles-transition",
+    "Canvas-interruption-key",
+    "P1",
+    "Locator.tap: Timeout 18000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-act=\\\"mv:reset\\\"]\").first\n    - locator resolved to <button type=\"button\" class=\"ghost\" data-act=\"mv:reset\">…</button>\n  - attempting tap action\n    2 × waiting"
+   ],
+   [
+    "angles-transition",
+    "WebGL-interruption-tap",
+    "P1",
+    "未成功选中三个原子"
+   ],
+   [
+    "angles-transition",
+    "WebGL-interruption-key",
+    "P1",
+    "Locator.tap: Timeout 18000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-act=\\\"mv:reset\\\"]\").first\n    - locator resolved to <button type=\"button\" class=\"ghost\" data-act=\"mv:reset\">…</button>\n  - attempting tap action\n    2 × waiting"
+   ]
+  ],
+  "rows": 184,
+  "completeViewSequences": 35,
+  "completeDiatomicTouches": 14,
+  "csvSHA": "3727ab175a3d4f127685b93053835ec14747c8eb141e0418987b5e2c775fd362",
+  "classification": {
+   "focus": {
+    "measurements": [
+     {
+      "key": "two-H2",
+      "group": "angles-gpu",
+      "route": "lab/mol/H2",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 74.14,
+      "displayPm": 74.1,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "H·#1 — H·#2　74.1 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-N2",
+      "group": "angles-gpu",
+      "route": "lab/mol/N2",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 109.75999999999999,
+      "displayPm": 109.8,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "N·#1 — N·#2　109.8 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-O2",
+      "group": "angles-gpu",
+      "route": "lab/mol/O2",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 120.75,
+      "displayPm": 120.8,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "O·#1 — O·#2　120.8 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-Cl2",
+      "group": "angles-gpu",
+      "route": "lab/mol/Cl2",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 198.79,
+      "displayPm": 198.8,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Cl·#1 — Cl·#2　198.8 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-HCl",
+      "group": "angles-gpu",
+      "route": "lab/mol/HCl",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 127.46,
+      "displayPm": 127.5,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Cl·#1 — H·#2　127.5 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-HF",
+      "group": "angles-gpu",
+      "route": "lab/mol/HF",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 91.67999999999999,
+      "displayPm": 91.7,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "F·#1 — H·#2　91.7 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-CO",
+      "group": "angles-gpu",
+      "route": "lab/mol/CO",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 112.82000000000001,
+      "displayPm": 112.8,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "C·#1 — O·#2　112.8 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-NO",
+      "group": "angles-gpu",
+      "route": "lab/mol/NO",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 115.08,
+      "displayPm": 115.1,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "N·#1 — O·#2　115.1 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-ClO",
+      "group": "angles-gpu",
+      "route": "lab/mol/ClO",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 156.96,
+      "displayPm": 157.0,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "O·#1 — Cl·#2　157.0 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-F2",
+      "group": "angles-gpu",
+      "route": "lab/mol/F2",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 141.19,
+      "displayPm": 141.2,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "F·#1 — F·#2　141.2 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-Br2",
+      "group": "angles-gpu",
+      "route": "lab/mol/Br2",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 228.10000000000002,
+      "displayPm": 228.1,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Br·#1 — Br·#2　228.1 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-I2",
+      "group": "angles-gpu",
+      "route": "lab/mol/I2",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 266.55,
+      "displayPm": 266.6,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "I·#1 — I·#2　266.6 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-HBr",
+      "group": "angles-gpu",
+      "route": "lab/mol/HBr",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 141.44,
+      "displayPm": 141.4,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Br·#1 — H·#2　141.4 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "two-HI",
+      "group": "angles-gpu",
+      "route": "lab/mol/HI",
+      "count": 2,
+      "angstromPerUnit": 1,
+      "expectedPm": 160.92,
+      "displayPm": 160.9,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "I·#1 — H·#2　160.9 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-NaCl-inside",
+      "group": "angles-sites",
+      "route": "lab/solid/NaCl",
+      "count": 1,
+      "angstromPerUnit": 5.6401,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Na⁺·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-NaCl-cut",
+      "group": "angles-sites",
+      "route": "lab/solid/NaCl",
+      "count": 1,
+      "angstromPerUnit": 5.6401,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Na⁺·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-CsCl-inside",
+      "group": "angles-sites",
+      "route": "lab/solid/CsCl",
+      "count": 1,
+      "angstromPerUnit": 4.123,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Cs⁺·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-CsCl-cut",
+      "group": "angles-sites",
+      "route": "lab/solid/CsCl",
+      "count": 1,
+      "angstromPerUnit": 4.123,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Cs⁺·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-C-cut",
+      "group": "angles-sites",
+      "route": "lab/solid/C",
+      "count": 2,
+      "angstromPerUnit": 3.566636,
+      "expectedPm": 252.19925016240632,
+      "displayPm": 252.2,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "C·#2 — C·#1　252.2 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-Fe-inside",
+      "group": "angles-sites",
+      "route": "lab/solid/Fe",
+      "count": 1,
+      "angstromPerUnit": 2.8654,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Fe·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-Fe-cut",
+      "group": "angles-sites",
+      "route": "lab/solid/Fe",
+      "count": 1,
+      "angstromPerUnit": 2.8654,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Fe·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-Si-cut",
+      "group": "angles-sites",
+      "route": "lab/solid/Si",
+      "count": 2,
+      "angstromPerUnit": 5.430941,
+      "expectedPm": 384.02552093240496,
+      "displayPm": 384.0,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Si·#2 — Si·#1　384.0 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-Mg-inside",
+      "group": "angles-sites",
+      "route": "lab/solid/Mg",
+      "count": 1,
+      "angstromPerUnit": 3.2093,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Mg·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-Mg-cut",
+      "group": "angles-sites",
+      "route": "lab/solid/Mg",
+      "count": 1,
+      "angstromPerUnit": 3.2093,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Mg·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-BaTiO3-inside",
+      "group": "angles-sites",
+      "route": "lab/solid/BaTiO3",
+      "count": 1,
+      "angstromPerUnit": 4.0335,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Ti⁴⁺·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-BaTiO3-cut",
+      "group": "angles-sites",
+      "route": "lab/solid/BaTiO3",
+      "count": 1,
+      "angstromPerUnit": 4.0335,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Ti⁴⁺·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-MgO-inside",
+      "group": "angles-sites",
+      "route": "lab/solid/MgO",
+      "count": 1,
+      "angstromPerUnit": 4.211,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Mg²⁺·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-MgO-cut",
+      "group": "angles-sites",
+      "route": "lab/solid/MgO",
+      "count": 1,
+      "angstromPerUnit": 4.211,
+      "expectedPm": null,
+      "displayPm": null,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "Mg²⁺·#1　再选一点测距",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     },
+     {
+      "key": "solid-SiC-cut",
+      "group": "angles-sites",
+      "route": "lab/solid/SiC",
+      "count": 2,
+      "angstromPerUnit": 4.348,
+      "expectedPm": 307.45002845991087,
+      "displayPm": 307.5,
+      "initial": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "text": "C·#2 — C·#1　307.5 pm　再选一点测角",
+      "cleared": "两点测距，三点测角（第二点为顶点）· # 模型序号",
+      "hint": "失败"
+     }
+    ],
+    "mixed": []
+   },
+   "rows": [
+    {
+     "group": "angles-4k",
+     "id": "3840x2160-H2O",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-4k",
+     "id": "3840x2160-H2O/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-4k",
+     "id": "3840x2160-double-left",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-4k",
+     "id": "3840x2160-double-left/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-contact",
+     "id": "Canvas-interruption-tap",
+     "role": "本轮实测",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-contact",
+     "id": "Canvas-interruption-key",
+     "role": "本轮实测",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-contact",
+     "id": "WebGL-interruption-tap",
+     "role": "本轮实测",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-contact",
+     "id": "WebGL-interruption-key",
+     "role": "本轮实测",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1024x600-H2O",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1024x600-H2O/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1024x600-double-left",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1024x600-double-left/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1366x768-H2O",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1366x768-H2O/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1366x768-double-left",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1366x768-double-left/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1920x1080-H2O",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1920x1080-H2O/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1920x1080-double-left",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "1920x1080-double-left/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "3840x2160-H2O",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "失败",
+     "explanation": "初轮以行框和内容高度差作为裁切预警。复查加入文本实际范围和各级裁切边界。",
+     "paired": "angles-4k"
+    },
+    {
+     "group": "angles-cpu",
+     "id": "3840x2160-double-left",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "失败",
+     "explanation": "初轮以行框和内容高度差作为裁切预警。复查加入文本实际范围和各级裁切边界。",
+     "paired": "angles-4k"
+    },
+    {
+     "group": "angles-cpu",
+     "id": "960x500-H2O",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "960x500-H2O/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "960x500-double-left",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "960x500-double-left/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "844x390-H2O",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "844x390-H2O/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "844x390-double-left",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "844x390-double-left/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "640x360-H2O",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "640x360-H2O/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "640x360-double-left",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "640x360-double-left/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "NH3",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "NH3/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "CH4",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "CH4/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "CO2",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "CO2/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "C6H6",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-cpu",
+     "id": "C6H6/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "standalone",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "失败",
+     "explanation": "Firefox 初轮出现行框高度预警。复查实际文本范围和各级裁切边界。",
+     "paired": "angles-firefox"
+    },
+    {
+     "group": "angles-files",
+     "id": "standalone/entry",
+     "role": "本轮实测",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "sidecar-V02",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "sidecar-V02/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "sidecar-V02/entry",
+     "role": "本轮实测",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "sidecar-V04",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "失败",
+     "explanation": "Firefox 初轮出现行框高度预警。复查实际文本范围和各级裁切边界。",
+     "paired": "angles-firefox"
+    },
+    {
+     "group": "angles-files",
+     "id": "sidecar-V04/entry",
+     "role": "本轮实测",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "lesson-p4",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "lesson-p4/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "lesson-p4/entry",
+     "role": "本轮实测",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "lesson-p6",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "lesson-p6/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-files",
+     "id": "lesson-p6/entry",
+     "role": "本轮实测",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-firefox",
+     "id": "standalone",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-firefox",
+     "id": "standalone/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-firefox",
+     "id": "standalone/entry",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-firefox",
+     "id": "sidecar-V02",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-firefox",
+     "id": "sidecar-V02/buttons",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-firefox",
+     "id": "sidecar-V02/entry",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-firefox",
+     "id": "sidecar-V04",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-firefox",
+     "id": "sidecar-V04/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-firefox",
+     "id": "sidecar-V04/entry",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-firefox",
+     "id": "lesson-p4",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-firefox",
+     "id": "lesson-p4/buttons",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-firefox",
+     "id": "lesson-p4/entry",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-firefox",
+     "id": "lesson-p6",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-firefox",
+     "id": "lesson-p6/buttons",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-firefox",
+     "id": "lesson-p6/entry",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "通过",
+     "explanation": "复查的相邻正例，保留首次结果，避免重复计数。",
+     "paired": "angles-files"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-NaCl-inside",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-NaCl-inside/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-NaCl-cut",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-NaCl-cut/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-CsCl-inside",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-CsCl-inside/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-CsCl-cut",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-CsCl-cut/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-C-cut",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-C-cut/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-Fe-inside",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-Fe-inside/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-Fe-cut",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-Fe-cut/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-Si-cut",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-Si-cut/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-Mg-inside",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-Mg-inside/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-Mg-cut",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-Mg-cut/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-BaTiO3-inside",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-BaTiO3-inside/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-BaTiO3-cut",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-BaTiO3-cut/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-MgO-inside",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-MgO-inside/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-MgO-cut",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-MgO-cut/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-SiC-cut",
+     "role": "辅助留档",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-fragments",
+     "id": "solid-SiC-cut/hint",
+     "role": "辅助留档",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "初轮未强制验证球体命中，Mg 的两个点位偏离球心。改用当前绘制程序的矩阵并检查粒子序号。",
+     "paired": "angles-sites"
+    },
+    {
+     "group": "angles-gpu",
+     "id": "H2O",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "H2O/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "NH3",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "NH3/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "CH4",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "CH4/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "CO2",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "CO2/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "C6H6",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "C6H6/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "double-left",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "double-left/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "double-right",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "double-right/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "mirror",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "mirror/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "ortho-zoom",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "ortho-zoom/buttons",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "interrupt",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "失败",
+     "explanation": "高层触摸调用返回时已经结束转动，尚未满足打断条件。",
+     "paired": "angles-contact"
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-H2",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-H2/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-N2",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-N2/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-O2",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-O2/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-Cl2",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-Cl2/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-HCl",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-HCl/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-HF",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-HF/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-CO",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-CO/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-NO",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-NO/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-ClO",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-ClO/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-F2",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-F2/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-Br2",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-Br2/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-I2",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-I2/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-HBr",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-HBr/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-HI",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "two-HI/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "双原子模型提示继续点第三个原子。",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "guidance/guides/使用指南.md",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "guidance/skill/references/visuals.md",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-gpu",
+     "id": "guidance/skill/references/html.md",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-NaCl-inside",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-NaCl-inside/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-NaCl-cut",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-NaCl-cut/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-CsCl-inside",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-CsCl-inside/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-CsCl-cut",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-CsCl-cut/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-C-cut",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-C-cut/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 2 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-Fe-inside",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-Fe-inside/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-Fe-cut",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-Fe-cut/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-Si-cut",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-Si-cut/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 2 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-Mg-inside",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-Mg-inside/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-Mg-cut",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-Mg-cut/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-BaTiO3-inside",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-BaTiO3-inside/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-BaTiO3-cut",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-BaTiO3-cut/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-MgO-inside",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-MgO-inside/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-MgO-cut",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-MgO-cut/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 1 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-SiC-cut",
+     "role": "本轮实测",
+     "severity": "P0",
+     "outcome": "通过",
+     "explanation": "",
+     "paired": ""
+    },
+    {
+     "group": "angles-sites",
+     "id": "solid-SiC-cut/hint",
+     "role": "本轮实测",
+     "severity": "P2",
+     "outcome": "失败",
+     "explanation": "当前可见 2 个粒子，已全部选完，仍提示继续点选。",
+     "paired": ""
+    },
+    {
+     "group": "angles-transition",
+     "id": "Canvas-interruption-tap",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "失败",
+     "explanation": "探针坐标制式错误，未选中要求的三点，不能据此判定产品。",
+     "paired": "angles-contact"
+    },
+    {
+     "group": "angles-transition",
+     "id": "Canvas-interruption-key",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "失败",
+     "explanation": "探针坐标制式错误，未选中要求的三点，不能据此判定产品。",
+     "paired": "angles-contact"
+    },
+    {
+     "group": "angles-transition",
+     "id": "WebGL-interruption-tap",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "失败",
+     "explanation": "探针坐标制式错误，未选中要求的三点，不能据此判定产品。",
+     "paired": "angles-contact"
+    },
+    {
+     "group": "angles-transition",
+     "id": "WebGL-interruption-key",
+     "role": "辅助留档",
+     "severity": "P1",
+     "outcome": "失败",
+     "explanation": "探针坐标制式错误，未选中要求的三点，不能据此判定产品。",
+     "paired": "angles-contact"
+    }
+   ],
+   "actual": {
+    "P0/通过": 61,
+    "P2/通过": 35,
+    "P1/通过": 9,
+    "P2/失败": 29
+   },
+   "auxiliary": {
+    "angles-cpu": 2,
+    "angles-files": 2,
+    "angles-firefox": 11,
+    "angles-fragments": 30,
+    "angles-gpu": 1,
+    "angles-transition": 4
+   },
+   "unverified": [],
+   "rangeChecks": {
+    "angles-cpu/3840x2160-H2O": {
+     "recheck": "angles-4k",
+     "states": [
+      {
+       "state": "selected",
+       "marginCSS": [
+        30.09375,
+        181.359375,
+        28.5625,
+        29.59375
+       ],
+       "source": "angles-4k/3840x2160-H2O-selected.png"
+      },
+      {
+       "state": "front",
+       "marginCSS": [
+        30.09375,
+        181.359375,
+        28.5625,
+        29.59375
+       ],
+       "source": "angles-4k/3840x2160-H2O-front.png"
+      },
+      {
+       "state": "side",
+       "marginCSS": [
+        30.09375,
+        181.359375,
+        28.5625,
+        29.59375
+       ],
+       "source": "angles-4k/3840x2160-H2O-side.png"
+      },
+      {
+       "state": "back",
+       "marginCSS": [
+        30.09375,
+        181.359375,
+        28.5625,
+        29.59375
+       ],
+       "source": "angles-4k/3840x2160-H2O-back.png"
+      }
+     ]
+    },
+    "angles-cpu/3840x2160-double-left": {
+     "recheck": "angles-4k",
+     "states": [
+      {
+       "state": "selected",
+       "marginCSS": [
+        30.09375,
+        181.359375,
+        28.5625,
+        29.59375
+       ],
+       "source": "angles-4k/3840x2160-double-left-selected.png"
+      },
+      {
+       "state": "front",
+       "marginCSS": [
+        30.09375,
+        181.359375,
+        28.5625,
+        29.59375
+       ],
+       "source": "angles-4k/3840x2160-double-left-front.png"
+      },
+      {
+       "state": "side",
+       "marginCSS": [
+        30.09375,
+        181.359375,
+        28.5625,
+        29.59375
+       ],
+       "source": "angles-4k/3840x2160-double-left-side.png"
+      },
+      {
+       "state": "back",
+       "marginCSS": [
+        30.09375,
+        181.359375,
+        28.5625,
+        29.59375
+       ],
+       "source": "angles-4k/3840x2160-double-left-back.png"
+      }
+     ]
+    },
+    "angles-files/standalone": {
+     "recheck": "angles-firefox",
+     "states": [
+      {
+       "state": "selected",
+       "marginCSS": [
+        11.583328247070312,
+        70.24998474121094,
+        11.499969482421875,
+        11.500030517578125
+       ],
+       "source": "angles-firefox/standalone-selected.png"
+      },
+      {
+       "state": "front",
+       "marginCSS": [
+        11.583328247070312,
+        70.24998474121094,
+        11.499969482421875,
+        11.500030517578125
+       ],
+       "source": "angles-firefox/standalone-front.png"
+      },
+      {
+       "state": "side",
+       "marginCSS": [
+        11.583328247070312,
+        70.24998474121094,
+        11.499969482421875,
+        11.500030517578125
+       ],
+       "source": "angles-firefox/standalone-side.png"
+      },
+      {
+       "state": "back",
+       "marginCSS": [
+        11.583328247070312,
+        70.24998474121094,
+        11.499969482421875,
+        11.500030517578125
+       ],
+       "source": "angles-firefox/standalone-back.png"
+      }
+     ]
+    },
+    "angles-files/sidecar-V04": {
+     "recheck": "angles-firefox",
+     "states": [
+      {
+       "state": "selected",
+       "marginCSS": [
+        11.583328247070312,
+        70.25001525878906,
+        11.499969482421875,
+        11.500030517578125
+       ],
+       "source": "angles-firefox/sidecar-V04-selected.png"
+      },
+      {
+       "state": "front",
+       "marginCSS": [
+        11.583328247070312,
+        70.25001525878906,
+        11.499969482421875,
+        11.500030517578125
+       ],
+       "source": "angles-firefox/sidecar-V04-front.png"
+      },
+      {
+       "state": "side",
+       "marginCSS": [
+        11.583328247070312,
+        70.25001525878906,
+        11.499969482421875,
+        11.500030517578125
+       ],
+       "source": "angles-firefox/sidecar-V04-side.png"
+      },
+      {
+       "state": "back",
+       "marginCSS": [
+        11.583328247070312,
+        70.25001525878906,
+        11.499969482421875,
+        11.500030517578125
+       ],
+       "source": "angles-firefox/sidecar-V04-back.png"
+      }
+     ]
+    }
+   },
+   "timelines": {
+    "Canvas-interruption-tap": {
+     "firstActive": 4278.5,
+     "contact": 4310.89999999851,
+     "browserDelayMs": 32.399999998509884,
+     "released": true,
+     "backMatches": true
+    },
+    "Canvas-interruption-key": {
+     "firstActive": 8812.5,
+     "contact": 8842.70000000298,
+     "browserDelayMs": 30.200000002980232,
+     "released": true,
+     "backMatches": true
+    },
+    "WebGL-interruption-tap": {
+     "firstActive": 13095.10000000149,
+     "contact": 13116.5,
+     "browserDelayMs": 21.399999998509884,
+     "released": true,
+     "backMatches": true
+    },
+    "WebGL-interruption-key": {
+     "firstActive": 17414.39999999851,
+     "contact": 17437.30000000447,
+     "browserDelayMs": 22.900000005960464,
+     "released": true,
+     "backMatches": true
+    }
+   },
+   "hints": [
+    {
+     "group": "angles-gpu",
+     "key": "two-H2/hint",
+     "outcome": "失败",
+     "text": "H·#1 — H·#2　74.1 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-N2/hint",
+     "outcome": "失败",
+     "text": "N·#1 — N·#2　109.8 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-O2/hint",
+     "outcome": "失败",
+     "text": "O·#1 — O·#2　120.8 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-Cl2/hint",
+     "outcome": "失败",
+     "text": "Cl·#1 — Cl·#2　198.8 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-HCl/hint",
+     "outcome": "失败",
+     "text": "Cl·#1 — H·#2　127.5 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-HF/hint",
+     "outcome": "失败",
+     "text": "F·#1 — H·#2　91.7 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-CO/hint",
+     "outcome": "失败",
+     "text": "C·#1 — O·#2　112.8 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-NO/hint",
+     "outcome": "失败",
+     "text": "N·#1 — O·#2　115.1 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-ClO/hint",
+     "outcome": "失败",
+     "text": "O·#1 — Cl·#2　157.0 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-F2/hint",
+     "outcome": "失败",
+     "text": "F·#1 — F·#2　141.2 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-Br2/hint",
+     "outcome": "失败",
+     "text": "Br·#1 — Br·#2　228.1 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-I2/hint",
+     "outcome": "失败",
+     "text": "I·#1 — I·#2　266.6 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-HBr/hint",
+     "outcome": "失败",
+     "text": "Br·#1 — H·#2　141.4 pm　再选一点测角"
+    },
+    {
+     "group": "angles-gpu",
+     "key": "two-HI/hint",
+     "outcome": "失败",
+     "text": "I·#1 — H·#2　160.9 pm　再选一点测角"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-NaCl-inside/hint",
+     "outcome": "失败",
+     "text": "Na⁺·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-NaCl-cut/hint",
+     "outcome": "失败",
+     "text": "Na⁺·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-CsCl-inside/hint",
+     "outcome": "失败",
+     "text": "Cs⁺·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-CsCl-cut/hint",
+     "outcome": "失败",
+     "text": "Cs⁺·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-C-cut/hint",
+     "outcome": "失败",
+     "text": "C·#2 — C·#1　252.2 pm　再选一点测角"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-Fe-inside/hint",
+     "outcome": "失败",
+     "text": "Fe·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-Fe-cut/hint",
+     "outcome": "失败",
+     "text": "Fe·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-Si-cut/hint",
+     "outcome": "失败",
+     "text": "Si·#2 — Si·#1　384.0 pm　再选一点测角"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-Mg-inside/hint",
+     "outcome": "失败",
+     "text": "Mg·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-Mg-cut/hint",
+     "outcome": "失败",
+     "text": "Mg·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-BaTiO3-inside/hint",
+     "outcome": "失败",
+     "text": "Ti⁴⁺·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-BaTiO3-cut/hint",
+     "outcome": "失败",
+     "text": "Ti⁴⁺·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-MgO-inside/hint",
+     "outcome": "失败",
+     "text": "Mg²⁺·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-MgO-cut/hint",
+     "outcome": "失败",
+     "text": "Mg²⁺·#1　再选一点测距"
+    },
+    {
+     "group": "angles-sites",
+     "key": "solid-SiC-cut/hint",
+     "outcome": "失败",
+     "text": "C·#2 — C·#1　307.5 pm　再选一点测角"
+    }
+   ],
+   "primaryRecords": 134
+  }
+ },
+ "depth": {
+  "pairs": 88,
+  "modelsSha": "c72d1423584e01fa442cce304798027155f9e133896587b003174823a504492e",
+  "geometrySha": "d6c587fcf189225407f810ce7907abb985a2078ae965b4ee4343c769f8b1c38d",
+  "pageSha": "d3363aa2f0ece408a5bdc5effe1117d9ac59d9c8d2edc6e34fc0b803fe5f682d"
+ },
+ "excludedGeneratedTeachingFiles": 54,
+ "assessedProject": 11224,
+ "remainingProject": 0,
+ "statusText": "本版已取得 11,224 条项目实测。Linux 桌面模拟无法确认教室希沃上的可用性。测角、双原子和晶体过滤提示另见“测角与视角”。分组结论只针对记录中的动作和数据。",
+ "manifest": "5cf1a4efa0e6f078f8b86cb4f0248256bcaa4818b181c3edfc4f84152219439e"
+}

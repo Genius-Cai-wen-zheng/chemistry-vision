@@ -1,0 +1,13 @@
+
+> chemistry-vision@1.0.0 test
+> node tools/model_classes.cjs && node tools/boardcheck.cjs && node tools/glbcheck.cjs
+
+414 models, 379 source entries, 4 invalid variants rejected
+{ correct: 12, unbalanced: 8, rejected: 10, solvedAndRechecked: 17 }
+{ count: 438, pairs: 78393, bad: 0 }
+
+> chemistry-vision@1.0.0 test:server
+> cd server && go test -count=1 ./...
+
+ok  	chemview	44.634s
+?   	chemview/cmd/workbridge	[no test files]

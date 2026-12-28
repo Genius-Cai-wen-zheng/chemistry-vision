@@ -1,0 +1,11 @@
+--- attempt-1/browser_local.py
++++ checks/browser_local.py
+@@ -28,7 +28,7 @@
+             os.environ.update(HOME=location,TMPDIR=location,XDG_CONFIG_HOME=location,XDG_CACHE_HOME=location)
+             with sync_playwright() as pw:
+                 chromium=shutil.which('chromium') or shutil.which('chromium-browser')
+-                browser=pw.chromium.launch(executable_path=chromium,headless=True,timeout=120000,args=['--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE localhost','--disable-background-networking','--disable-dev-shm-usage','--enable-unsafe-swiftshader','--use-angle=swiftshader'])
++                browser=pw.chromium.launch(executable_path=chromium,headless=True,timeout=120000,args=['--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE localhost, EXCLUDE 127.0.0.1','--disable-background-networking','--disable-dev-shm-usage','--enable-unsafe-swiftshader','--use-angle=swiftshader'])
+                 context=browser.new_context(viewport={'width':1500,'height':960},service_workers='block',offline=not personal)
+                 page=context.new_page()
+                 page.set_default_timeout(100000)

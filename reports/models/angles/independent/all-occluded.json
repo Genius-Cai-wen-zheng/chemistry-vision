@@ -1,0 +1,394 @@
+[
+ {
+  "key": "mol/SF6",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 3,
+    "particle": "F 3",
+    "foreground": "F 3",
+    "hidden": false,
+    "delta_z": -4.739082004645567e-05
+   },
+   {
+    "id": 1,
+    "particle": "S 1",
+    "foreground": "F 7",
+    "hidden": true,
+    "delta_z": 1.4136999994756496
+   },
+   {
+    "id": 4,
+    "particle": "F 4",
+    "foreground": "F 4",
+    "hidden": false,
+    "delta_z": -4.739081876897755e-05
+   }
+  ]
+ },
+ {
+  "key": "mol/neoPentane",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 3,
+    "particle": "C 3",
+    "foreground": "C 3",
+    "hidden": false,
+    "delta_z": -6.6183394403784845e-06
+   },
+   {
+    "id": 1,
+    "particle": "C 1",
+    "foreground": "H 16",
+    "hidden": true,
+    "delta_z": 1.805012923277633
+   },
+   {
+    "id": 4,
+    "particle": "C 4",
+    "foreground": "C 4",
+    "hidden": false,
+    "delta_z": -4.9754615406738534e-05
+   }
+  ]
+ },
+ {
+  "key": "mol/alphamaltose",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 3,
+    "particle": "O 3",
+    "foreground": "O 3",
+    "hidden": false,
+    "delta_z": -0.000425323785533005
+   },
+   {
+    "id": 21,
+    "particle": "C 21",
+    "foreground": "C 21",
+    "hidden": false,
+    "delta_z": -0.00014272962881051177
+   },
+   {
+    "id": 19,
+    "particle": "C 19",
+    "foreground": "H 42",
+    "hidden": true,
+    "delta_z": 1.7588491657108662
+   }
+  ]
+ },
+ {
+  "key": "mol/glutamic",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 7,
+    "particle": "C 7",
+    "foreground": "H 17",
+    "hidden": true,
+    "delta_z": 1.7962748902433603
+   },
+   {
+    "id": 6,
+    "particle": "C 6",
+    "foreground": "C 6",
+    "hidden": false,
+    "delta_z": -8.661115829050603e-05
+   },
+   {
+    "id": 8,
+    "particle": "C 8",
+    "foreground": "C 8",
+    "hidden": false,
+    "delta_z": -0.00011521528596286634
+   }
+  ]
+ },
+ {
+  "key": "mol/dimethylbutane22",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 3,
+    "particle": "C 3",
+    "foreground": "C 3",
+    "hidden": false,
+    "delta_z": -2.5761773593480086e-05
+   },
+   {
+    "id": 1,
+    "particle": "C 1",
+    "foreground": "H 16",
+    "hidden": true,
+    "delta_z": 1.883798534492175
+   },
+   {
+    "id": 4,
+    "particle": "C 4",
+    "foreground": "C 4",
+    "hidden": false,
+    "delta_z": -4.528402635339823e-05
+   }
+  ]
+ },
+ {
+  "key": "mol/trimethylbutane223",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 3,
+    "particle": "C 3",
+    "foreground": "C 3",
+    "hidden": false,
+    "delta_z": -5.479011947667756e-05
+   },
+   {
+    "id": 1,
+    "particle": "C 1",
+    "foreground": "H 13",
+    "hidden": true,
+    "delta_z": 1.9545234308884099
+   },
+   {
+    "id": 5,
+    "particle": "C 5",
+    "foreground": "C 5",
+    "hidden": false,
+    "delta_z": -1.4295799373675866e-05
+   }
+  ]
+ },
+ {
+  "key": "mol/trimethylpentane223S",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 4,
+    "particle": "C 4",
+    "foreground": "C 4",
+    "hidden": false,
+    "delta_z": -2.1278405580249515e-05
+   },
+   {
+    "id": 1,
+    "particle": "C 1",
+    "foreground": "H 19",
+    "hidden": true,
+    "delta_z": 1.9404921035533567
+   },
+   {
+    "id": 5,
+    "particle": "C 5",
+    "foreground": "C 5",
+    "hidden": false,
+    "delta_z": -3.676924619722133e-06
+   }
+  ]
+ },
+ {
+  "key": "mol/trimethylpentane223R",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 4,
+    "particle": "C 4",
+    "foreground": "C 4",
+    "hidden": false,
+    "delta_z": -2.1278405580249515e-05
+   },
+   {
+    "id": 1,
+    "particle": "C 1",
+    "foreground": "H 19",
+    "hidden": true,
+    "delta_z": 1.9404921035533562
+   },
+   {
+    "id": 5,
+    "particle": "C 5",
+    "foreground": "C 5",
+    "hidden": false,
+    "delta_z": -3.6769246199441774e-06
+   }
+  ]
+ },
+ {
+  "key": "mol/tetramethylbutane2233",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 3,
+    "particle": "C 3",
+    "foreground": "C 3",
+    "hidden": false,
+    "delta_z": -5.418922592798081e-05
+   },
+   {
+    "id": 1,
+    "particle": "C 1",
+    "foreground": "C 7",
+    "hidden": true,
+    "delta_z": 2.5166019899636556
+   },
+   {
+    "id": 4,
+    "particle": "C 4",
+    "foreground": "C 4",
+    "hidden": false,
+    "delta_z": -5.4087074416619974e-05
+   }
+  ]
+ },
+ {
+  "key": "mol/tetramethylpentane2233",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 6,
+    "particle": "C 6",
+    "foreground": "C 6",
+    "hidden": false,
+    "delta_z": -6.689746448079736e-05
+   },
+   {
+    "id": 2,
+    "particle": "C 2",
+    "foreground": "H 22",
+    "hidden": true,
+    "delta_z": 2.018911035990228
+   },
+   {
+    "id": 8,
+    "particle": "C 8",
+    "foreground": "C 8",
+    "hidden": false,
+    "delta_z": -0.00016535988835547633
+   }
+  ]
+ },
+ {
+  "key": "mol/thymol",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 2,
+    "particle": "C 2",
+    "foreground": "H 15",
+    "hidden": true,
+    "delta_z": 1.8016451166050618
+   },
+   {
+    "id": 3,
+    "particle": "C 3",
+    "foreground": "C 3",
+    "hidden": false,
+    "delta_z": -3.293898130707351e-05
+   },
+   {
+    "id": 7,
+    "particle": "C 7",
+    "foreground": "C 7",
+    "hidden": false,
+    "delta_z": -8.512561579943068e-05
+   }
+  ]
+ },
+ {
+  "key": "mol/chlorogenic",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 12,
+    "particle": "C 12",
+    "foreground": "C 12",
+    "hidden": false,
+    "delta_z": -5.446013209070566e-05
+   },
+   {
+    "id": 10,
+    "particle": "C 10",
+    "foreground": "C 10",
+    "hidden": false,
+    "delta_z": -0.0005473214191727416
+   },
+   {
+    "id": 13,
+    "particle": "C 13",
+    "foreground": "O 4",
+    "hidden": true,
+    "delta_z": 2.0548505706518383
+   }
+  ]
+ },
+ {
+  "key": "mol/thr",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 6,
+    "particle": "C 6",
+    "foreground": "O 2",
+    "hidden": true,
+    "delta_z": 2.2213832989074556
+   },
+   {
+    "id": 5,
+    "particle": "C 5",
+    "foreground": "C 5",
+    "hidden": false,
+    "delta_z": -1.4451024640427246e-05
+   },
+   {
+    "id": 7,
+    "particle": "C 7",
+    "foreground": "C 7",
+    "hidden": false,
+    "delta_z": -6.530346153454936e-05
+   }
+  ]
+ },
+ {
+  "key": "solid/blackP",
+  "arcs": 2,
+  "expected": 2,
+  "results": [
+   {
+    "id": 78,
+    "particle": "P 78",
+    "foreground": "P 78",
+    "hidden": false,
+    "delta_z": -0.0007451853605845993
+   },
+   {
+    "id": 80,
+    "particle": "P 80",
+    "foreground": "P 80",
+    "hidden": false,
+    "delta_z": -0.0004074174304606326
+   },
+   {
+    "id": 79,
+    "particle": "P 79",
+    "foreground": "rod",
+    "hidden": true,
+    "delta_z": 0.13220991518689235
+   }
+  ]
+ }
+]

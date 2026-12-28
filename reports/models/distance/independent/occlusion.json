@@ -1,0 +1,284 @@
+[
+ {
+  "k": "mol/CO2",
+  "ids": [
+   1,
+   2,
+   3
+  ],
+  "d": "front",
+  "det": 1.0,
+  "volume": null,
+  "opposing_pixels": 0,
+  "near_agreement": null,
+  "proper_cos": null,
+  "reflected_cos": null
+ },
+ {
+  "k": "mol/CO2",
+  "ids": [
+   1,
+   2,
+   3
+  ],
+  "d": "side",
+  "det": 1.0,
+  "volume": null,
+  "opposing_pixels": 0,
+  "near_agreement": null,
+  "proper_cos": null,
+  "reflected_cos": null
+ },
+ {
+  "k": "mol/CO2",
+  "ids": [
+   2,
+   1,
+   3
+  ],
+  "d": "front",
+  "det": 1.0,
+  "volume": null,
+  "opposing_pixels": 0,
+  "near_agreement": null,
+  "proper_cos": null,
+  "reflected_cos": null
+ },
+ {
+  "k": "mol/CO2",
+  "ids": [
+   2,
+   1,
+   3
+  ],
+  "d": "side",
+  "det": 1.0,
+  "volume": null,
+  "opposing_pixels": 0,
+  "near_agreement": null,
+  "proper_cos": null,
+  "reflected_cos": null
+ },
+ {
+  "k": "mol/C6H6",
+  "ids": [
+   6,
+   1,
+   2
+  ],
+  "d": "front",
+  "det": 1.0000000000000002,
+  "volume": null,
+  "opposing_pixels": 0,
+  "near_agreement": null,
+  "proper_cos": null,
+  "reflected_cos": null
+ },
+ {
+  "k": "mol/C6H6",
+  "ids": [
+   6,
+   1,
+   2
+  ],
+  "d": "side",
+  "det": 1.0000000000000002,
+  "volume": null,
+  "opposing_pixels": 0,
+  "near_agreement": null,
+  "proper_cos": null,
+  "reflected_cos": null
+ },
+ {
+  "k": "mol/halogenS",
+  "ids": [
+   1,
+   4,
+   2
+  ],
+  "d": "front",
+  "det": 1.0,
+  "volume": [
+   3.487343248000001,
+   3.487343248000001
+  ],
+  "opposing_pixels": 2413,
+  "near_agreement": 0.9995855781185247,
+  "proper_cos": 0.999127122715781,
+  "reflected_cos": 0.940419935807833
+ },
+ {
+  "k": "mol/halogenS",
+  "ids": [
+   1,
+   4,
+   2
+  ],
+  "d": "side",
+  "det": 1.0,
+  "volume": [
+   3.487343248000001,
+   3.487343248
+  ],
+  "opposing_pixels": 8517,
+  "near_agreement": 0.9627803217095221,
+  "proper_cos": 0.9863493366277929,
+  "reflected_cos": 0.7466370788284417
+ },
+ {
+  "k": "mol/halogenR",
+  "ids": [
+   1,
+   4,
+   2
+  ],
+  "d": "front",
+  "det": 1.0,
+  "volume": [
+   -3.487343248000001,
+   -3.487343248000001
+  ],
+  "opposing_pixels": 2413,
+  "near_agreement": 0.9991711562370493,
+  "proper_cos": 0.9991769352155353,
+  "reflected_cos": 0.9400599959937159
+ },
+ {
+  "k": "mol/halogenR",
+  "ids": [
+   1,
+   4,
+   2
+  ],
+  "d": "side",
+  "det": 1.0,
+  "volume": [
+   -3.487343248000001,
+   -3.487343248
+  ],
+  "opposing_pixels": 8517,
+  "near_agreement": 0.9977691675472584,
+  "proper_cos": 0.9952168449653273,
+  "reflected_cos": 0.7206457658040746
+ },
+ {
+  "k": "mol/lacticR",
+  "ids": [
+   1,
+   4,
+   6
+  ],
+  "d": "front",
+  "det": 1.0,
+  "volume": null,
+  "opposing_pixels": 3049,
+  "near_agreement": 0.9504755657592653,
+  "proper_cos": 0.9994820520087577,
+  "reflected_cos": 0.9556031136592398
+ },
+ {
+  "k": "mol/lacticR",
+  "ids": [
+   1,
+   4,
+   6
+  ],
+  "d": "side",
+  "det": 1.0,
+  "volume": null,
+  "opposing_pixels": 8014,
+  "near_agreement": 0.9653107062640379,
+  "proper_cos": 0.9933797557944016,
+  "reflected_cos": 0.8054430819394708
+ },
+ {
+  "k": "mol/lacticS",
+  "ids": [
+   1,
+   4,
+   6
+  ],
+  "d": "front",
+  "det": 1.0,
+  "volume": null,
+  "opposing_pixels": 3049,
+  "near_agreement": 0.9353886520170548,
+  "proper_cos": 0.999405096629267,
+  "reflected_cos": 0.9555666362659501
+ },
+ {
+  "k": "mol/lacticS",
+  "ids": [
+   1,
+   4,
+   6
+  ],
+  "d": "side",
+  "det": 1.0,
+  "volume": null,
+  "opposing_pixels": 8014,
+  "near_agreement": 0.9804092837534315,
+  "proper_cos": 0.9949491041433454,
+  "reflected_cos": 0.7983946552942648
+ },
+ {
+  "k": "solid/quartz",
+  "ids": [
+   2,
+   1,
+   4
+  ],
+  "d": "front",
+  "det": 1.0000000000000004,
+  "volume": null,
+  "opposing_pixels": 519,
+  "near_agreement": 0.9980732177263969,
+  "proper_cos": 0.997255234681354,
+  "reflected_cos": 0.9282682233872096
+ },
+ {
+  "k": "solid/quartz",
+  "ids": [
+   2,
+   1,
+   4
+  ],
+  "d": "side",
+  "det": 1.0000000000000004,
+  "volume": null,
+  "opposing_pixels": 488,
+  "near_agreement": 0.6516393442622951,
+  "proper_cos": 0.9791346966288434,
+  "reflected_cos": 0.9599468007979286
+ },
+ {
+  "k": "solid/ice-Ih",
+  "ids": [
+   2,
+   1,
+   3
+  ],
+  "d": "front",
+  "det": 1.0,
+  "volume": null,
+  "opposing_pixels": 18,
+  "near_agreement": 1.0,
+  "proper_cos": 0.9998723701104618,
+  "reflected_cos": 0.8289375919974856
+ },
+ {
+  "k": "solid/ice-Ih",
+  "ids": [
+   2,
+   1,
+   3
+  ],
+  "d": "side",
+  "det": 1.0,
+  "volume": null,
+  "opposing_pixels": 0,
+  "near_agreement": null,
+  "proper_cos": null,
+  "reflected_cos": null
+ }
+]

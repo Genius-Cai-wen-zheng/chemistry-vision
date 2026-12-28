@@ -1,0 +1,533 @@
+{
+  "previous": "2288ce7ae999cb87deac0352deb068465ffc45d102c15564c418fe4660b08344",
+  "current": "86a52e5994cac2167b516567326029b89a8d2a767c640ba604a87e13da202b49",
+  "routes": [
+    {
+      "kind": "Code",
+      "build": "1.0.0-86a52e5994",
+      "application": "1.0.0-86a52e5994",
+      "tools": 17,
+      "books": 5,
+      "toolNames": [
+        "check_citations",
+        "export_materials",
+        "find_figures",
+        "find_visuals",
+        "get_lesson",
+        "insert_pptx",
+        "library_overview",
+        "prepare_lesson",
+        "read_chemistry_page",
+        "read_chemistry_reference",
+        "read_personal_material",
+        "read_plan",
+        "read_visual",
+        "save_personal_material",
+        "search_chemistry",
+        "search_personal_materials",
+        "trace_chemistry"
+      ],
+      "planFound": true,
+      "pair": {
+        "key": "lab/mol/H2O/NH3",
+        "position": 1,
+        "candidates": [
+          "lab/mol/H2O/NH3",
+          "lab/mol/NH3",
+          "lab/mol/H2O",
+          "lab/mol/H2O/CO2",
+          "explore/x3-hydration",
+          "explore/x4-ionicliquid",
+          "explore/x4-pairs",
+          "lab/mol/CH4/NH3",
+          "demos/organic/119",
+          "lab/solid/ice-Ih",
+          "explore/x2-water",
+          "explore/x1-ammonia"
+        ],
+        "previewSha256": "ecd1769267cee69eafb5efe2f60d1d34e1786dd1a8e527e617356f97dc6cd4b9",
+        "parts": [
+          "lab/mol/H2O",
+          "lab/mol/NH3"
+        ],
+        "waterGeometryMatchesSingle": true
+      },
+      "searchCandidates": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60",
+        "B4-P71",
+        "B4-P56",
+        "B4-P59",
+        "B4-P73",
+        "B4-P86"
+      ],
+      "figure": {
+        "code": "B4-P57#1",
+        "caption": "分子极性实验",
+        "image": {
+          "sha256": "da55c727bec05dbe7dca11aa2c7d9619c437d3dee5c4059577598bc77f17515d",
+          "size": [
+            594,
+            472
+          ]
+        }
+      },
+      "water": {
+        "source": "NIST CCCBDB",
+        "coordinates": [
+          [
+            "O",
+            0,
+            0,
+            0.1173
+          ],
+          [
+            "H",
+            0,
+            0.7572,
+            -0.4692
+          ],
+          [
+            "H",
+            0,
+            -0.7572,
+            -0.4692
+          ]
+        ],
+        "angle": 104.4798,
+        "image": {
+          "sha256": "951db763df798311a90972179450a072004fe3106531aafcc51769c0bbaa95fe",
+          "size": [
+            1250,
+            816
+          ]
+        }
+      },
+      "active": 2,
+      "all": 9
+    },
+    {
+      "kind": "Work",
+      "build": "1.0.0-86a52e5994",
+      "application": "1.0.0-86a52e5994",
+      "tools": 17,
+      "books": 5,
+      "toolNames": [
+        "check_citations",
+        "export_materials",
+        "find_figures",
+        "find_visuals",
+        "get_lesson",
+        "insert_pptx",
+        "library_overview",
+        "prepare_lesson",
+        "read_chemistry_page",
+        "read_chemistry_reference",
+        "read_personal_material",
+        "read_plan",
+        "read_visual",
+        "save_personal_material",
+        "search_chemistry",
+        "search_personal_materials",
+        "trace_chemistry"
+      ],
+      "planFound": true,
+      "pair": {
+        "key": "lab/mol/H2O/NH3",
+        "position": 1,
+        "candidates": [
+          "lab/mol/H2O/NH3",
+          "lab/mol/NH3",
+          "lab/mol/H2O",
+          "lab/mol/H2O/CO2",
+          "explore/x3-hydration",
+          "explore/x4-ionicliquid",
+          "explore/x4-pairs",
+          "lab/mol/CH4/NH3",
+          "demos/organic/119",
+          "lab/solid/ice-Ih",
+          "explore/x2-water",
+          "explore/x1-ammonia"
+        ],
+        "previewSha256": "ecd1769267cee69eafb5efe2f60d1d34e1786dd1a8e527e617356f97dc6cd4b9",
+        "parts": [
+          "lab/mol/H2O",
+          "lab/mol/NH3"
+        ],
+        "waterGeometryMatchesSingle": true
+      },
+      "searchCandidates": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60",
+        "B4-P71",
+        "B4-P56",
+        "B4-P59",
+        "B4-P73",
+        "B4-P86"
+      ],
+      "figure": {
+        "code": "B4-P57#1",
+        "caption": "分子极性实验",
+        "image": {
+          "sha256": "da55c727bec05dbe7dca11aa2c7d9619c437d3dee5c4059577598bc77f17515d",
+          "size": [
+            594,
+            472
+          ]
+        }
+      },
+      "water": {
+        "source": "NIST CCCBDB",
+        "coordinates": [
+          [
+            "O",
+            0,
+            0,
+            0.1173
+          ],
+          [
+            "H",
+            0,
+            0.7572,
+            -0.4692
+          ],
+          [
+            "H",
+            0,
+            -0.7572,
+            -0.4692
+          ]
+        ],
+        "angle": 104.4798,
+        "image": {
+          "sha256": "951db763df798311a90972179450a072004fe3106531aafcc51769c0bbaa95fe",
+          "size": [
+            1250,
+            816
+          ]
+        }
+      },
+      "active": 2,
+      "all": 9
+    },
+    {
+      "kind": "Work",
+      "build": "1.0.0-2288ce7ae9",
+      "application": "1.0.0-86a52e5994",
+      "tools": 17,
+      "books": 5,
+      "toolNames": [
+        "check_citations",
+        "export_materials",
+        "find_figures",
+        "find_visuals",
+        "get_lesson",
+        "insert_pptx",
+        "library_overview",
+        "prepare_lesson",
+        "read_chemistry_page",
+        "read_chemistry_reference",
+        "read_personal_material",
+        "read_plan",
+        "read_visual",
+        "save_personal_material",
+        "search_chemistry",
+        "search_personal_materials",
+        "trace_chemistry"
+      ],
+      "planFound": true,
+      "pair": {
+        "key": "lab/mol/H2O/NH3",
+        "position": 1,
+        "candidates": [
+          "lab/mol/H2O/NH3",
+          "lab/mol/NH3",
+          "lab/mol/H2O",
+          "lab/mol/H2O/CO2",
+          "explore/x3-hydration",
+          "explore/x4-ionicliquid",
+          "explore/x4-pairs",
+          "lab/mol/CH4/NH3",
+          "demos/organic/119",
+          "lab/solid/ice-Ih",
+          "explore/x2-water",
+          "explore/x1-ammonia"
+        ],
+        "previewSha256": "ecd1769267cee69eafb5efe2f60d1d34e1786dd1a8e527e617356f97dc6cd4b9",
+        "parts": [
+          "lab/mol/H2O",
+          "lab/mol/NH3"
+        ],
+        "waterGeometryMatchesSingle": true
+      },
+      "searchCandidates": [
+        "B4-P58",
+        "B4-P57",
+        "B4-P60",
+        "B4-P71",
+        "B4-P56",
+        "B4-P59",
+        "B4-P73",
+        "B4-P86"
+      ],
+      "figure": {
+        "code": "B4-P57#1",
+        "caption": "分子极性实验",
+        "image": {
+          "sha256": "da55c727bec05dbe7dca11aa2c7d9619c437d3dee5c4059577598bc77f17515d",
+          "size": [
+            594,
+            472
+          ]
+        }
+      },
+      "water": {
+        "source": "NIST CCCBDB",
+        "coordinates": [
+          [
+            "O",
+            0,
+            0,
+            0.1173
+          ],
+          [
+            "H",
+            0,
+            0.7572,
+            -0.4692
+          ],
+          [
+            "H",
+            0,
+            -0.7572,
+            -0.4692
+          ]
+        ],
+        "angle": 104.4798,
+        "image": {
+          "sha256": "951db763df798311a90972179450a072004fe3106531aafcc51769c0bbaa95fe",
+          "size": [
+            1250,
+            816
+          ]
+        }
+      },
+      "active": 2,
+      "all": 9
+    }
+  ],
+  "recordsByBinary": [
+    {
+      "build": "1.0.0-2288ce7ae9",
+      "records": [
+        {
+          "base": null,
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "c4f1566eafe1b09379cbc521640c74067b63f92048ed162aea0649131855deaa",
+          "baseHash": "2b5eeab39854e924e6c710670c0c2c05b01fbdc87aad16ede823de50ab90ce86",
+          "documentSha256": "7ed977526f95397106804355b0b738e311945bd518cbf87fc2e196276844ae34"
+        },
+        {
+          "base": "demos/ions",
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3",
+          "baseHash": "a2aba16d56af3b2398b9aeccd6d48ac95dc048d4703f3d5cc8a2aa7772470fc9",
+          "documentSha256": "da0191641f22e9b2276b5d8baded405031dfbfb954dfa86e92ab5e4f3ae456b9"
+        },
+        {
+          "base": "demos/cell",
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "91aba096dd06c8030c60ad7a91520b0d3af69215c3632e73649fffb38f3e0130",
+          "baseHash": "8fecf518863cdd6edbe12747f587358f60859291754243a683672a5fa6439faf",
+          "documentSha256": "c633aef25906657cd72b7ec06de99f94eac02a19414b35cce0bc1cf82daa94be"
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "c4ef5efc33670760a51169fd86d2a74d8464901136377909d46109fff4184f10",
+          "baseHash": "e98c5156defc9bd5e3eef9d22a408a35f2747846053c81d934ab96fb985a9715",
+          "documentSha256": "3f1230a8a1d15307953c8543ad2ff0338d9f875c596f41687c331dde0da9b006"
+        },
+        {
+          "base": "demos/balance",
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "09e923c2c690944a01fbb63e361fc19fd1c5b021b2a6cd87daf6babfe731af73",
+          "baseHash": "f368056c9600266847e4622ec6c4849bf3c5f531ae15cdb0b3e676480da2ad5a",
+          "documentSha256": "d04d4ae61f55e2cd450b973fab9561a27cc10d32766e1fc1a925ef065f9ece60"
+        },
+        {
+          "base": "table",
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "69967f8743eafc533b8330b151a5ed6254688224e9036b180fbdd995e96c6905",
+          "baseHash": "3aa36adb2472beadc949305b542c4e776c608d7542df51fe60a7ff173726efb8",
+          "documentSha256": "b0c559e02afa45bda8c224a1491d090c77b362b5bff510cc380ba33039d4c2a9"
+        },
+        {
+          "base": "demos/ph",
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "6ea7bd47e996d779711033d504100919145c31faaa5ba145fcba90721d271514",
+          "baseHash": "bea6231a69b804b47b359d562f360db764f9ca5197aa4665a7da5aca12177c45",
+          "documentSha256": "058bc3858e5067d69d0588bd547937336cf6d952056fba0e8706b32aec9a2192"
+        },
+        {
+          "base": "lab/mol/H2O",
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "12d63ed3b25027d3e94b0d65031394798576073033d4ceb30731ecf3b48f7c7f",
+          "baseHash": "a5dd244900c44397f6b271daca4c383b5b098928bf2093df33760196aec616c1",
+          "documentSha256": "aba0e7178a9bb5941bfd0343d50ac7dc4fab5fc2ed8c318032c4cb765c1cb98f"
+        },
+        {
+          "base": "B3-P14",
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "5476104312f0c58d1e0e7fec29aaa664e6dc4ca2010d7744fbd1cd55f96a50ca",
+          "baseHash": "9c96f2507da71419dcb5e13b10a3a277013c0a49756f55a80d0036d04b39e2ff",
+          "documentSha256": "d7ddd1ec6f95cc854e0ee8e43e42aeeb8e361a5d18dff283048ee67e1fe0444c"
+        }
+      ],
+      "active": 9,
+      "all": 9
+    },
+    {
+      "build": "1.0.0-86a52e5994",
+      "records": [
+        {
+          "base": null,
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "c4f1566eafe1b09379cbc521640c74067b63f92048ed162aea0649131855deaa",
+          "baseHash": "2b5eeab39854e924e6c710670c0c2c05b01fbdc87aad16ede823de50ab90ce86",
+          "documentSha256": "7ed977526f95397106804355b0b738e311945bd518cbf87fc2e196276844ae34"
+        },
+        {
+          "base": "demos/ions",
+          "status": "底稿有更新",
+          "active": false,
+          "previewSha256": "408bfe99a1e5c5eca0236bc89aa8b9fd9f23ba812c223045aba992c766ba0ba3",
+          "baseHash": "a2aba16d56af3b2398b9aeccd6d48ac95dc048d4703f3d5cc8a2aa7772470fc9",
+          "documentSha256": "da0191641f22e9b2276b5d8baded405031dfbfb954dfa86e92ab5e4f3ae456b9"
+        },
+        {
+          "base": "demos/cell",
+          "status": "底稿有更新",
+          "active": false,
+          "previewSha256": "91aba096dd06c8030c60ad7a91520b0d3af69215c3632e73649fffb38f3e0130",
+          "baseHash": "8fecf518863cdd6edbe12747f587358f60859291754243a683672a5fa6439faf",
+          "documentSha256": "c633aef25906657cd72b7ec06de99f94eac02a19414b35cce0bc1cf82daa94be"
+        },
+        {
+          "base": "demos/cell/electrolysis",
+          "status": "底稿有更新",
+          "active": false,
+          "previewSha256": "c4ef5efc33670760a51169fd86d2a74d8464901136377909d46109fff4184f10",
+          "baseHash": "e98c5156defc9bd5e3eef9d22a408a35f2747846053c81d934ab96fb985a9715",
+          "documentSha256": "3f1230a8a1d15307953c8543ad2ff0338d9f875c596f41687c331dde0da9b006"
+        },
+        {
+          "base": "demos/balance",
+          "status": "底稿有更新",
+          "active": false,
+          "previewSha256": "09e923c2c690944a01fbb63e361fc19fd1c5b021b2a6cd87daf6babfe731af73",
+          "baseHash": "f368056c9600266847e4622ec6c4849bf3c5f531ae15cdb0b3e676480da2ad5a",
+          "documentSha256": "d04d4ae61f55e2cd450b973fab9561a27cc10d32766e1fc1a925ef065f9ece60"
+        },
+        {
+          "base": "table",
+          "status": "底稿有更新",
+          "active": false,
+          "previewSha256": "69967f8743eafc533b8330b151a5ed6254688224e9036b180fbdd995e96c6905",
+          "baseHash": "3aa36adb2472beadc949305b542c4e776c608d7542df51fe60a7ff173726efb8",
+          "documentSha256": "b0c559e02afa45bda8c224a1491d090c77b362b5bff510cc380ba33039d4c2a9"
+        },
+        {
+          "base": "demos/ph",
+          "status": "底稿有更新",
+          "active": false,
+          "previewSha256": "6ea7bd47e996d779711033d504100919145c31faaa5ba145fcba90721d271514",
+          "baseHash": "bea6231a69b804b47b359d562f360db764f9ca5197aa4665a7da5aca12177c45",
+          "documentSha256": "058bc3858e5067d69d0588bd547937336cf6d952056fba0e8706b32aec9a2192"
+        },
+        {
+          "base": "lab/mol/H2O",
+          "status": "底稿有更新",
+          "active": false,
+          "previewSha256": "12d63ed3b25027d3e94b0d65031394798576073033d4ceb30731ecf3b48f7c7f",
+          "baseHash": "a5dd244900c44397f6b271daca4c383b5b098928bf2093df33760196aec616c1",
+          "documentSha256": "aba0e7178a9bb5941bfd0343d50ac7dc4fab5fc2ed8c318032c4cb765c1cb98f"
+        },
+        {
+          "base": "B3-P14",
+          "status": "已选用",
+          "active": true,
+          "previewSha256": "5476104312f0c58d1e0e7fec29aaa664e6dc4ca2010d7744fbd1cd55f96a50ca",
+          "baseHash": "9c96f2507da71419dcb5e13b10a3a277013c0a49756f55a80d0036d04b39e2ff",
+          "documentSha256": "d7ddd1ec6f95cc854e0ee8e43e42aeeb8e361a5d18dff283048ee67e1fe0444c"
+        }
+      ],
+      "active": 2,
+      "all": 9
+    }
+  ],
+  "rejections": [
+    {
+      "base": "demos/ions",
+      "export": "<旧稿> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noExportCreated": true,
+      "choose": "choose {\"message\":\"当前记录或底稿已变动，需复核后另存\"}\n",
+      "styleOnly": "preflight {\"message\":\"上版科学内容或定位与当前底稿不一致，请恢复原资料或完整复核后另存\"}\n"
+    },
+    {
+      "base": "demos/cell",
+      "export": "<旧稿> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noExportCreated": true,
+      "choose": "choose {\"message\":\"当前记录或底稿已变动，需复核后另存\"}\n",
+      "styleOnly": "preflight {\"message\":\"上版科学内容或定位与当前底稿不一致，请恢复原资料或完整复核后另存\"}\n"
+    },
+    {
+      "base": "demos/cell/electrolysis",
+      "export": "<旧稿> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noExportCreated": true,
+      "choose": "choose {\"message\":\"当前记录或底稿已变动，需复核后另存\"}\n",
+      "styleOnly": "preflight {\"message\":\"上版科学内容或定位与当前底稿不一致，请恢复原资料或完整复核后另存\"}\n"
+    },
+    {
+      "base": "demos/balance",
+      "export": "<旧稿> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noExportCreated": true,
+      "choose": "choose {\"message\":\"当前记录或底稿已变动，需复核后另存\"}\n",
+      "styleOnly": "preflight {\"message\":\"上版科学内容或定位与当前底稿不一致，请恢复原资料或完整复核后另存\"}\n"
+    },
+    {
+      "base": "table",
+      "export": "<旧稿> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noExportCreated": true,
+      "choose": "choose {\"message\":\"当前记录或底稿已变动，需复核后另存\"}\n",
+      "styleOnly": "preflight {\"message\":\"上版科学内容或定位与当前底稿不一致，请恢复原资料或完整复核后另存\"}\n"
+    },
+    {
+      "base": "demos/ph",
+      "export": "<旧稿> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noExportCreated": true,
+      "choose": "choose {\"message\":\"当前记录或底稿已变动，需复核后另存\"}\n",
+      "styleOnly": "preflight {\"message\":\"上版科学内容或定位与当前底稿不一致，请恢复原资料或完整复核后另存\"}\n"
+    },
+    {
+      "base": "lab/mol/H2O",
+      "export": "<旧稿> 尚未选用。请在个人资料中核对并选用该版本。草稿预览可用 read_personal_material",
+      "noExportCreated": true,
+      "choose": "choose {\"message\":\"当前记录或底稿已变动，需复核后另存\"}\n",
+      "styleOnly": "preflight {\"message\":\"上版科学内容或定位与当前底稿不一致，请恢复原资料或完整复核后另存\"}\n"
+    }
+  ],
+  "physicalClients": false
+}
